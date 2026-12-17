@@ -1,0 +1,15 @@
+# Future Reality Inspire
+
+> A bilingual survey of designing futures, compiled by Reality Design Lab: futures studies and foresight, anticipation and expectations, speculative and critical design, design fiction, experiential and participatory futures, science fiction theory and classic works, SF on screen, futurisms (Afrofuturism, Indigenous futurisms, Sinofuturism, solarpunk, accelerationism described, not endorsed), theory of time and lost futures, SF prototyping and SF as research, and AI narratives, forecasting and hyperstition. Each field has a short history. Entries were checked against their sources (Crossref, arXiv, Open Library, Wikipedia/Wikidata or the work's own page); the few that could not be checked are marked. No full texts are hosted.
+
+573 works (Futures Studies (41), Foresight Methods (40), Anticipation, Expectations & Imaginaries (45), Speculative & Critical Design (49), Design Fiction (34), Experiential & Participatory Futures (52), Science Fiction Theory (48), Science Fiction Literature (71), Futures on Screen (52), Futurisms & Movements (50), Philosophy & Culture of the Future (32), Science Fiction in Practice (25), AI & Futures (34)); 113 with papers (19 preprints), 60 groups and people; updated 2026-12-17. Bilingual (English / Simplified Chinese).
+
+## Full catalog
+
+- [English catalog](https://future.reality.design/catalog.md): every field and sub-field with all works, then groups & people
+- [Chinese catalog](https://future.reality.design/catalog.zh.md): 中文版完整目录
+- [Raw data (JSON)](https://future.reality.design/data/entries.json)
+
+## Website
+
+- [https://future.reality.design](https://future.reality.design): images and videos, field histories and key concepts, a timeline, filters by field, mode of futuring, lens, type and status; starring and SKILL.md export
