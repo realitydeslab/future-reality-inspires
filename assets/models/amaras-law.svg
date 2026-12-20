@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Amara&#x27;s law: expectations of a technology outrun its effects at first, and fall behind them later</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="ln" d="M80 420H740" marker-end="url(#arr)"/><path class="ln" d="M80 420V50" marker-end="url(#arr)"/>
+  <path class="sb" d="M90 400 C160 200 260 170 720 150" stroke-dasharray="8 6"/>
+  <path class="sa" d="M90 405 C400 400 520 300 720 60"/>
+  <path class="ln-soft" d="M250 219V383" stroke-width="1.5" marker-start="url(#arr-soft)" marker-end="url(#arr-soft)"/>
+  <path class="ln-soft" d="M690 104V143" stroke-width="1.5" marker-start="url(#arr-soft)" marker-end="url(#arr-soft)"/>
+  <text x="264" y="297" text-anchor="start" data-en="overestimate" data-zh="高估">overestimate</text>
+  <text x="264" y="315" text-anchor="start" class="t-s" data-en="in the short run" data-zh="短期内">in the short run</text>
+  <text x="636" y="104" text-anchor="end" data-en="underestimate" data-zh="低估">underestimate</text>
+  <text x="636" y="122" text-anchor="end" class="t-s" data-en="in the long run" data-zh="长期内">in the long run</text>
+  <text x="200" y="160" text-anchor="middle" class="t-b" data-en="expectations" data-zh="预期">expectations</text>
+  <text x="600" y="300" text-anchor="middle" class="t-a" data-en="actual effect" data-zh="实际影响">actual effect</text>
+  <text x="740" y="442" text-anchor="end" class="t-s" data-en="time" data-zh="时间">time</text>
+  <text x="92" y="44" text-anchor="start" class="t-s" data-en="schematic" data-zh="示意">schematic</text>
+  <text x="28" y="476" text-anchor="start" class="t-s" data-en="after Amara (attributed)" data-zh="据 Amara（归名）重绘">after Amara (attributed)</text>
+</svg>

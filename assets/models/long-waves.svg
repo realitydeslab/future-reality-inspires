@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Long waves: five surges of technological change since 1771, after Perez (schematic)</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="ln" d="M80 380H750" marker-end="url(#arr)"/>
+  <path class="fa" d="M107 380C147 380 145 260 180 260C215 260 214 380 254 380Z"/>
+  <path class="sa" d="M107 380C147 380 145 260 180 260C215 260 214 380 254 380" stroke-width="1.75"/>
+  <path class="ln" d="M107 380V387"/>
+  <text x="107" y="404" text-anchor="middle" class="t-s" data-en="1771" data-zh="1771">1771</text>
+  <text x="180" y="212" text-anchor="middle" font-size="13.5" data-en="industrial" data-zh="工业">industrial</text>
+  <text x="180" y="230" text-anchor="middle" font-size="13.5" data-en="revolution" data-zh="革命">revolution</text>
+  <path class="fa" d="M249 380C289 380 287 260 322 260C357 260 355 380 395 380Z"/>
+  <path class="sa" d="M249 380C289 380 287 260 322 260C357 260 355 380 395 380" stroke-width="1.75"/>
+  <path class="ln" d="M249 380V387"/>
+  <text x="249" y="404" text-anchor="middle" class="t-s" data-en="1829" data-zh="1829">1829</text>
+  <path class="ln-soft" d="M322 146V252"/>
+  <text x="322" y="122" text-anchor="middle" font-size="13.5" data-en="steam and" data-zh="蒸汽机">steam and</text>
+  <text x="322" y="140" text-anchor="middle" font-size="13.5" data-en="railways" data-zh="与铁路">railways</text>
+  <path class="fa" d="M361 380C401 380 399 260 434 260C469 260 468 380 508 380Z"/>
+  <path class="sa" d="M361 380C401 380 399 260 434 260C469 260 468 380 508 380" stroke-width="1.75"/>
+  <path class="ln" d="M361 380V387"/>
+  <text x="361" y="404" text-anchor="middle" class="t-s" data-en="1875" data-zh="1875">1875</text>
+  <text x="434" y="212" text-anchor="middle" font-size="13.5" data-en="steel, electricity," data-zh="钢铁、电力">steel, electricity,</text>
+  <text x="434" y="230" text-anchor="middle" font-size="13.5" data-en="heavy engineering" data-zh="与重工业">heavy engineering</text>
+  <path class="fa" d="M442 380C482 380 480 260 515 260C550 260 548 380 588 380Z"/>
+  <path class="sa" d="M442 380C482 380 480 260 515 260C550 260 548 380 588 380" stroke-width="1.75"/>
+  <path class="ln" d="M442 380V387"/>
+  <text x="442" y="404" text-anchor="middle" class="t-s" data-en="1908" data-zh="1908">1908</text>
+  <path class="ln-soft" d="M515 146V252"/>
+  <text x="515" y="122" text-anchor="middle" font-size="13.5" data-en="oil, cars," data-zh="石油、汽车">oil, cars,</text>
+  <text x="515" y="140" text-anchor="middle" font-size="13.5" data-en="mass production" data-zh="与大批量生产">mass production</text>
+  <path class="fa" d="M596 380C636 380 634 260 669 260C704 260 702 380 742 380Z"/>
+  <path class="sa" d="M596 380C636 380 634 260 669 260C704 260 702 380 742 380" stroke-width="1.75"/>
+  <path class="ln" d="M596 380V387"/>
+  <text x="596" y="404" text-anchor="middle" class="t-s" data-en="1971" data-zh="1971">1971</text>
+  <text x="669" y="212" text-anchor="middle" font-size="13.5" data-en="information," data-zh="信息">information,</text>
+  <text x="669" y="230" text-anchor="middle" font-size="13.5" data-en="telecoms" data-zh="与通信">telecoms</text>
+  <text x="750" y="404" text-anchor="end" class="t-s" data-en="year a surge begins" data-zh="浪潮起始年份">year a surge begins</text>
+  <text x="28" y="60" text-anchor="start" class="t-s" data-en="schematic: the waves&#x27; existence and timing are contested" data-zh="示意：长波是否存在、何时起落，均有争议">schematic: the waves' existence and timing are contested</text>
+  <text x="28" y="476" text-anchor="start" class="t-s" data-en="after Perez 2002; Kondratiev 1925" data-zh="据 Perez（2002）、Kondratiev（1925）重绘">after Perez 2002; Kondratiev 1925</text>
+</svg>

@@ -1,0 +1,988 @@
+{
+ "popper-1957-poverty-historicism": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Poverty of Historicism"
+  }
+ ],
+ "grunberg-1954-predictability-social-events": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "simon-1954-bandwagon-underdog-effects-possibility": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "merton-1936-unanticipated-consequences-purposive-social": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "festinger-1956-when-prophecy-fails": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "When Prophecy Fails"
+  }
+ ],
+ "beecher-1955-powerful-placebo": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "snyder-1977-social-perception-interpersonal-behavior": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "jussim-1986-self-fulfilling-prophecies-theoretical": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "henshel-1982-boundary-self-fulfilling-prophecy": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "goodhart-1975-problems-monetary-management-u": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Goodhart's law"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "lucas-1976-econometric-policy-evaluation-critique": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "campbell-1979-assessing-impact-planned-social": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "azariadis-1981-self-fulfilling-prophecies": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "diamond-1983-bank-runs-deposit-insurance": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "soros-1987-alchemy-finance": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "The Alchemy of Finance"
+  }
+ ],
+ "obstfeld-1996-models-currency-crises-with": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "hacking-1995-looping-effects-human-kinds": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "biggs-2009-self-fulfilling-prophecies": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "perdomo-2020-performative-prediction": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "austin-1962-how-do-things-with": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "How to Do Things with Words"
+  }
+ ],
+ "sorel-1908-reflexions-sur-la-violence": [
+  {
+   "what": "year",
+   "mine": 1908,
+   "openlibrary": 1910,
+   "ol": "https://openlibrary.org/works/OL1586028W"
+  }
+ ],
+ "barnes-1983-social-life-as-bootstrapped": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "mackenzie-2003-constructing-market-performing-theory": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "esposito-2013-structures-uncertainty-performativity-unpredictability": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "butler-2010-performative-agency": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "mackenzie-2014-formula-that-killed-wall": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "muniesa-2014-provoked-economy-economic-reality": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "mackenzie-2015-production-prediction-what-does": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "rindzeviciute-2016-struggle-soviet-future-birth": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "mallard-2011-how-claims-know-future": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "hajer-2018-2050an-energetic-odyssey-understanding": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "oomen-2022-techniques-futuring-how-imagined": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "beck-2018-politics-anticipation-ipcc-negative": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "aykut-2019-politics-anticipatory-expertise-plurality": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "esposito-2022-artificial-communication-how-algorithms": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "semiconductor-industry-1998-international-technology-roadmap-semiconductors": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "International Technology Roadmap for Semiconductors"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "cybernetic-culture-2017-ccru-writings-19972003": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": []
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "land-1993-machinic-desire": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "deleuze-1972-l-anti-dipe-anti": [
+  {
+   "what": "year",
+   "mine": 1972,
+   "openlibrary": 1999,
+   "ol": "https://openlibrary.org/works/OL8092062W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Anti-Oedipus"
+  }
+ ],
+ "lyotard-1974-economie-libidinale-libidinal-economy": [
+  {
+   "what": "year",
+   "mine": 1974,
+   "openlibrary": 1990,
+   "ol": "https://openlibrary.org/works/OL566243W"
+  }
+ ],
+ "burroughs-1970-electronic-revolution": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "shea-1975-illuminatus-trilogy": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "The Illuminatus! Trilogy"
+  }
+ ],
+ "simon-1977-necronomicon-simon-necronomicon": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "morrison-1994-invisibles": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "The Invisibles"
+  }
+ ],
+ "fisher-1999-flatline-constructs-gothic-materialism": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "reynolds-1999-renegade-academia-cybernetic-culture": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "cybernetic-culture-2004-lemurian-time-war": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "negarestani-2008-cyclonopedia-complicity-with-anonymous": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Cyclonopedia"
+  }
+ ],
+ "carstens-2009-hyperstition-introduction-delphi-carstens": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "land-2012-dark-enlightenment": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Dark Enlightenment"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "mackay-2014-accelerate-accelerationist-reader": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "roth-2015-hyperstition": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "osullivan-2017-accelerationism-hyperstition-myth-science": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "burrows-2019-fictioning-myth-functions-contemporary": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bastani-2019-fully-automated-luxury-communism": [
+  {
+   "what": "dead-link",
+   "url": "https://www.versobooks.com/products/856-fully-automated-luxury-communism",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  }
+ ],
+ "colquhoun-2020-egress-mourning-melancholy-mark": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "campagna-2021-prophetic-culture-recreation-adolescents": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "jezos-2022-notes-e-acc-principles": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ireland-2024-cute-accelerationism": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "osullivan-2024-theory-fiction": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "heinlein-1942-waldo": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "clarke-1945-extra-terrestrial-relays-can": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Geostationary orbit"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "vonbraun-1952-man-will-conquer-space": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Man Will Conquer Space Soon!"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kimball-1955-man-space": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Man in Space"
+  },
+  {
+   "what": "youtube",
+   "spec": "Disney Man in Space 1955|Disney",
+   "error": "no video from the expected channel",
+   "candidates": [
+    {
+     "id": "WFXza9RH7-E",
+     "title": "Disneyland - Man in Space (1955)",
+     "channel": "Lukas Dziatkowski"
+    },
+    {
+     "id": "8zcU85O82XE",
+     "title": "Disneyland 1955 - Man in Space - Wernher von Braun",
+     "channel": "Fight for Space"
+    },
+    {
+     "id": "GKcjwJ70fKw",
+     "title": "\"Man in Space\" (1955) - Walt Disney",
+     "channel": "Retro Lad's 20th Century Memorabilia, Etc."
+    },
+    {
+     "id": "S_N3EYMgya4",
+     "title": "Disneyland - Man and the Moon (1955)",
+     "channel": "Lukas Dziatkowski"
+    }
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bridges-1979-china-syndrome": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "The China Syndrome"
+  },
+  {
+   "what": "youtube",
+   "spec": "The China Syndrome trailer|Columbia|Sony Pictures|Rotten Tomatoes Classic Trailers|Movieclips",
+   "error": "no video from the expected channel",
+   "candidates": [
+    {
+     "id": "bIGH1AfIS18",
+     "title": "The China Syndrome (1979) ORIGINAL TRAILER [HD 1080p]",
+     "channel": "HD Retro Trailers"
+    },
+    {
+     "id": "nemYBeT4aQY",
+     "title": "The China Syndrome \"Turbine Trip\" scene with newly composed soundtrack by Philip DeWalt",
+     "channel": "mudsharkbytes"
+    },
+    {
+     "id": "jR-r5tq16OQ",
+     "title": "The China Syndrome 1979 TV trailer #2",
+     "channel": "robatsea2009"
+    },
+    {
+     "id": "XdTRYon-V9E",
+     "title": "The China Syndrome Power Up Plant",
+     "channel": "Salvatore Ciriello"
+    }
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "badham-1983-wargames": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "WarGames"
+  }
+ ],
+ "benedikt-1991-cyberspace-first-steps": [
+  {
+   "what": "year",
+   "mine": 1991,
+   "openlibrary": 2013,
+   "ol": "https://openlibrary.org/works/OL20721826W"
+  }
+ ],
+ "mccurdy-1997-space-american-imagination": [
+  {
+   "what": "year",
+   "mine": 1997,
+   "openlibrary": 2011,
+   "ol": "https://openlibrary.org/works/OL19358333W"
+  }
+ ],
+ "vinge-2001-true-names-opening-cyberspace": [
+  {
+   "what": "year",
+   "mine": 2001,
+   "openlibrary": 1984,
+   "ol": "https://openlibrary.org/works/OL1975716W"
+  }
+ ],
+ "jones-2005-how-william-shatner-changed": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "How William Shatner Changed the World"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "x-2015-x": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "parliament-2017-civil-law-rules-robotics": [
+  {
+   "what": "page-title",
+   "url": "https://www.europarl.europa.eu/doceo/document/TA-8-2017-0051_EN.html",
+   "got": "",
+   "expect": "Civil Law Rules on Robotics"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "lepore-2021-elon-musk-is-building": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ball-2022-metaverse-how-it-will": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "singler-2018-roko-s-basilisk-pascal": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bender-2021-dangers-stochastic-parrots-can": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "janus-2022-simulators": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "nardo-2023-waluigi-effect-mega-post": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "shanahan-2023-role-play-with-large": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "alemohammad-2023-self-consuming-generative-models": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "berglund-2023-taken-out-context-measuring": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "shumailov-2024-ai-models-collapse-when": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "laine-2024-me-myself-ai-situational": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "roose-2024-how-do-you-change": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "greenblatt-2024-alignment-faking-large-language": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "herndon-2021-holly": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "herndon-2024-all-media-is-training": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": []
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "turner-2025-self-fulfilling-misalignment-data": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "betley-2025-emergent-misalignment-narrow-finetuning": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "anthropic-2025-system-card-claude-opus": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "nostalgebraist-2025-void": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "chen-2025-persona-vectors-monitoring-controlling": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "cloud-2025-subliminal-learning-language-models": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "tice-2026-alignment-pretraining-ai-discourse": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "milicka-2026-sydney-telling-fables-ai": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "person:robert-k-merton": [
+  {
+   "what": "person-wiki",
+   "title": "Robert K. Merton",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:w-i-thomas": [
+  {
+   "what": "person-wiki",
+   "title": "W. I. Thomas",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:dorothy-swaine-thomas": [
+  {
+   "what": "person-wiki",
+   "title": "Dorothy Swaine Thomas",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:karl-popper": [
+  {
+   "what": "person-wiki",
+   "title": "Karl Popper",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:robert-rosenthal": [
+  {
+   "what": "person-wiki",
+   "title": "Robert Rosenthal (psychologist)",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:leon-festinger": [
+  {
+   "what": "person-wiki",
+   "title": "Leon Festinger",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:george-soros": [
+  {
+   "what": "person-wiki",
+   "title": "George Soros",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:ian-hacking": [
+  {
+   "what": "person-wiki",
+   "title": "Ian Hacking",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:charles-goodhart": [
+  {
+   "what": "person-wiki",
+   "title": "Charles Goodhart",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:jean-pierre-dupuy": [
+  {
+   "what": "person-wiki",
+   "title": "Jean-Pierre Dupuy",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:j-l-austin": [
+  {
+   "what": "person-wiki",
+   "title": "J. L. Austin",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:michel-callon": [
+  {
+   "what": "person-wiki",
+   "title": "Michel Callon",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:donald-mackenzie": [
+  {
+   "what": "person-wiki",
+   "title": "Donald MacKenzie (sociologist)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:elena-esposito": [
+  {
+   "what": "person-wiki",
+   "title": "Elena Esposito",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:georges-sorel": [
+  {
+   "what": "person-wiki",
+   "title": "Georges Sorel",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:jean-baudrillard": [
+  {
+   "what": "person-wiki",
+   "title": "Jean Baudrillard",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:william-s-burroughs": [
+  {
+   "what": "person-wiki",
+   "title": "William S. Burroughs",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:nick-land": [
+  {
+   "what": "person-wiki",
+   "title": "Nick Land",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:sadie-plant": [
+  {
+   "what": "person-wiki",
+   "title": "Sadie Plant",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:reza-negarestani": [
+  {
+   "what": "person-wiki",
+   "title": "Reza Negarestani",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:maya-b-kronic": [
+  {
+   "what": "person-wiki",
+   "title": "Maya B. Kronic",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:kodwo-eshun": [
+  {
+   "what": "person-wiki",
+   "title": "Kodwo Eshun",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:kode9": [
+  {
+   "what": "person-wiki",
+   "title": "Kode9",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:benjamin-noys": [
+  {
+   "what": "person-wiki",
+   "title": "Benjamin Noys",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:nick-srnicek": [
+  {
+   "what": "person-wiki",
+   "title": "Nick Srnicek",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:armen-avanessian": [
+  {
+   "what": "person-wiki",
+   "title": "Armen Avanessian",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:helen-hester": [
+  {
+   "what": "person-wiki",
+   "title": "Helen Hester",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:simon-o-sullivan": [
+  {
+   "what": "person-wiki",
+   "title": "Simon O'Sullivan",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:murray-shanahan": [
+  {
+   "what": "person-wiki",
+   "title": "Murray Shanahan",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:beth-singler": [
+  {
+   "what": "person-wiki",
+   "title": "Beth Singler",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:thomas-m-disch": [
+  {
+   "what": "person-wiki",
+   "title": "Thomas M. Disch",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "event:1995-hyperstition-word-is-coined-at": [
+  {
+   "what": "wiki",
+   "title": "Hyperstition",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1998-nick-land-resigns-from-warwick": [
+  {
+   "what": "wiki",
+   "title": "Nick Land",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:2015-spacex-names-its-drone-ships": [
+  {
+   "what": "wiki",
+   "title": "Autonomous spaceport drone ship",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:2021-facebook-renames-itself-meta": [
+  {
+   "what": "wiki",
+   "title": "Meta Platforms",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:2023-bing-s-sydney-persona": [
+  {
+   "what": "wiki",
+   "title": "Sydney (Microsoft)",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ]
+}

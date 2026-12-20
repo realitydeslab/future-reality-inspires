@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">The Futures Literacy Framework: two reasons to imagine the future, both filtered by anticipatory assumptions</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <circle class="fa" cx="110" cy="250" r="70"/><circle class="sa" cx="110" cy="250" r="70"/>
+  <text x="110" y="246" text-anchor="middle" class="t-a" data-en="the present" data-zh="当下">the present</text>
+  <text x="110" y="266" text-anchor="middle" class="t-s" data-en="where we act" data-zh="我们行动之处">where we act</text>
+  <rect class="f0" x="250" y="120" width="34" height="260" rx="17"/><rect class="ln" x="250" y="120" width="34" height="260" rx="17"/>
+  <text x="267" y="104" text-anchor="middle" data-en="anticipatory assumptions" data-zh="预期假设">anticipatory assumptions</text>
+  <text x="267" y="408" text-anchor="middle" class="t-s" data-en="made explicit in a" data-zh="在未来素养实验室中">made explicit in a</text>
+  <text x="267" y="426" text-anchor="middle" class="t-s" data-en="Futures Literacy Lab" data-zh="被显明">Futures Literacy Lab</text>
+  <path class="sb" d="M178 228C240 200 320 166 400 158C500 150 580 150 642 150" marker-end="url(#arr)"/>
+  <circle class="fb" cx="680" cy="150" r="32"/><circle class="sb" cx="680" cy="150" r="32"/>
+  <text x="680" y="155" text-anchor="middle" class="t-b" data-en="goal" data-zh="目标">goal</text>
+  <text x="470" y="112" text-anchor="middle" class="t-b" data-en="anticipation for the future" data-zh="为未来而预期">anticipation for the future</text>
+  <text x="470" y="132" text-anchor="middle" class="t-s" data-en="preparation and planning" data-zh="准备与规划">preparation and planning</text>
+  <path class="sc" d="M176 276C260 330 400 362 520 362C600 362 640 340 630 318C620 296 560 292 480 296C380 300 270 304 186 266" marker-end="url(#arr)"/>
+  <text x="520" y="404" text-anchor="middle" class="t-c" data-en="anticipation for emergence" data-zh="为涌现而预期">anticipation for emergence</text>
+  <text x="520" y="424" text-anchor="middle" class="t-s" data-en="using the future to notice novelty now" data-zh="借未来察觉当下的新事物">using the future to notice novelty now</text>
+  <text x="776" y="474" text-anchor="end" class="t-s" data-en="after Miller 2018" data-zh="据 Miller（2018）重绘">after Miller 2018</text>
+</svg>

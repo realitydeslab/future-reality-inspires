@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">The doughnut: a social foundation inside, an ecological ceiling outside, and the safe and just space between</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="fb" fill-rule="evenodd" d="M85 250a215 215 0 1 0 430 0a215 215 0 1 0 -430 0zM130 250a170 170 0 1 0 340 0a170 170 0 1 0 -340 0z"/>
+  <path class="fc" fill-rule="evenodd" d="M130 250a170 170 0 1 0 340 0a170 170 0 1 0 -340 0zM200 250a100 100 0 1 0 200 0a100 100 0 1 0 -200 0z"/>
+  <circle class="fb" cx="300" cy="250" r="100"/>
+  <path class="ln-soft" d="M300 80L300 35M409 120L438 85M467 220L512 213M447 335L486 358M358 410L374 452M242 410L226 452M153 335L114 358M133 220L88 213M191 120L162 85M316 190L326 153M344 206L371 179M360 234L397 224M360 266L397 276M344 294L371 321M316 310L326 347M284 310L274 347M256 294L229 321M240 266L203 276M240 234L203 224M256 206L229 179M284 190L274 153"/>
+  <circle class="ln" cx="300" cy="250" r="170"/><circle class="ln" cx="300" cy="250" r="100"/>
+  <text x="300" y="256" text-anchor="middle" class="t-b" data-en="shortfall" data-zh="短缺">shortfall</text>
+  <text x="300" y="120" text-anchor="middle" class="t-c" data-en="safe and just space" data-zh="安全而公正的空间">safe and just space</text>
+  <text x="300" y="140" text-anchor="middle" class="t-s" data-en="for humanity" data-zh="属于人类">for humanity</text>
+  <text x="300" y="448" text-anchor="middle" class="t-b" data-en="overshoot" data-zh="超载">overshoot</text>
+  <path class="ln" stroke-width="1" d="M540 125L449 168"/><circle class="dot" cx="449" cy="168" r="3"/>
+  <path class="ln" stroke-width="1" d="M540 305L394 284"/><circle class="dot" cx="394" cy="284" r="3"/>
+  <text x="548" y="120" text-anchor="start" data-en="ecological ceiling" data-zh="生态上限">ecological ceiling</text>
+  <text x="548" y="140" text-anchor="start" class="t-s" data-en="nine planetary boundaries" data-zh="九条行星边界">nine planetary boundaries</text>
+  <text x="548" y="158" text-anchor="start" class="t-s" data-en="(Rockström et al. 2009)" data-zh="（Rockström 等，2009）">(Rockström et al. 2009)</text>
+  <text x="548" y="300" text-anchor="start" data-en="social foundation" data-zh="社会基础">social foundation</text>
+  <text x="548" y="320" text-anchor="start" class="t-s" data-en="twelve social dimensions" data-zh="十二个社会维度">twelve social dimensions</text>
+  <text x="548" y="338" text-anchor="start" class="t-s" data-en="(eleven in 2012)" data-zh="（2012 年为十一个）">(eleven in 2012)</text>
+  <text x="776" y="474" text-anchor="end" class="t-s" data-en="after Raworth 2012, 2017" data-zh="据 Raworth（2012、2017）重绘">after Raworth 2012, 2017</text>
+</svg>

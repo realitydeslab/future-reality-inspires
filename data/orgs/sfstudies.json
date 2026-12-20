@@ -1,0 +1,117 @@
+{
+ "batch": "sfstudies",
+ "orgs": [
+  {
+   "id": "sfra",
+   "name": "Science Fiction Research Association",
+   "type": "community",
+   "fields": [
+    "sfstudies"
+   ],
+   "based": "Founded October 1970, North America",
+   "based_zh": "1970 年 10 月成立于北美",
+   "url": "https://sfra.org/",
+   "description": "The oldest professional organisation for the study of SF and fantasy; it gives the Pilgrim Award for lifetime contributions to SF scholarship.",
+   "description_zh": "历史最久的科幻与奇幻研究专业组织，颁发表彰终身学术贡献的朝圣者奖。",
+   "people": [
+    "Thomas D. Clareson"
+   ],
+   "founded": 1970
+  },
+  {
+   "id": "science-fiction-foundation",
+   "name": "Science Fiction Foundation",
+   "type": "institute",
+   "fields": [
+    "sfstudies"
+   ],
+   "based": "London (founded 1971)",
+   "based_zh": "伦敦（1971 年成立）",
+   "url": "https://www.sf-foundation.org/",
+   "description": "British research body set up in 1971 at North East London Polytechnic; it publishes Foundation and holds the largest SF library in Europe.",
+   "description_zh": "1971 年在北伦敦理工学院成立的英国研究机构，出版《Foundation》期刊，拥有欧洲最大的科幻图书馆。",
+   "people": [
+    "George Hay",
+    "Peter Nicholls"
+   ],
+   "founded": 1971,
+   "image": {
+    "url": "https://static.wixstatic.com/media/3cd1ca_e84b81134e264c77adb20ba4c2b9ea03%7Emv2.gif/v1/fit/w_2500,h_1330,al_c/3cd1ca_e84b81134e264c77adb20ba4c2b9ea03%7Emv2.gif",
+    "kind": "lab",
+    "credit": "© SF Foundation Org",
+    "licence": "© SF Foundation Org, from their site",
+    "source": "https://www.sf-foundation.org/"
+   }
+  },
+  {
+   "id": "gunn-center",
+   "name": "J. Wayne and Elsie M. Gunn Center for the Study of Science Fiction",
+   "type": "institute",
+   "fields": [
+    "sfstudies"
+   ],
+   "based": "University of Kansas, Lawrence",
+   "based_zh": "堪萨斯大学",
+   "url": "https://sfcenter.ku.edu/",
+   "description": "The University of Kansas centre founded by the writer James Gunn for teaching and studying SF.",
+   "description_zh": "作家 James Gunn 在堪萨斯大学创办的科幻教学与研究中心。",
+   "people": [
+    "James Gunn"
+   ],
+   "image": {
+    "url": "https://sfcenter.ku.edu/libraries/ku-web-styleguide/images/cms_metatemplate_open_graph.png",
+    "kind": "lab",
+    "credit": "© J. Wayne and Elsie M. Gunn Center for the Study of Science Fiction",
+    "licence": "© J. Wayne and Elsie M. Gunn Center for the Study of Science Fiction, from their site",
+    "source": "https://sfcenter.ku.edu/"
+   }
+  },
+  {
+   "id": "eaton-collection",
+   "name": "Eaton Collection of Science Fiction & Fantasy",
+   "type": "museum",
+   "fields": [
+    "sfstudies"
+   ],
+   "based": "University of California, Riverside",
+   "based_zh": "加州大学河滨分校",
+   "url": "https://library.ucr.edu/collections/eaton-collection-of-science-fiction-fantasy",
+   "description": "One of the largest public collections of SF, fantasy and fan material, at the UC Riverside library.",
+   "description_zh": "加州大学河滨分校图书馆的科幻、奇幻与粉丝资料馆藏，是规模最大的公开收藏之一。"
+  },
+  {
+   "id": "cofutures",
+   "name": "CoFutures",
+   "type": "lab",
+   "fields": [
+    "sfstudies",
+    "futurisms"
+   ],
+   "based": "Oslo (founded 2018)",
+   "based_zh": "奥斯陆（2018 年成立）",
+   "url": "https://cofutures.org/",
+   "description": "An international research group on global futures and futurisms founded in Oslo in 2018, with ERC funding.",
+   "description_zh": "2018 年在奥斯陆成立的全球未来与未来主义国际研究组，获欧洲研究理事会资助。",
+   "people": [
+    "Bodhisattva Chattopadhyay"
+   ],
+   "founded": 2018
+  },
+  {
+   "id": "sustech-csi",
+   "name": "SUSTech Center for Science and Human Imagination",
+   "type": "lab",
+   "fields": [
+    "sfstudies"
+   ],
+   "based": "Southern University of Science and Technology, Shenzhen",
+   "based_zh": "深圳南方科技大学",
+   "url": "",
+   "description": "Wu Yan's centre for SF studies and the study of science and the human imagination in China.",
+   "description_zh": "吴岩主持的科学与人类想象力研究中心，推动中国科幻研究。",
+   "people": [
+    "Wu Yan (吴岩)"
+   ]
+  }
+ ]
+}

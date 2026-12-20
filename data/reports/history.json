@@ -1,0 +1,403 @@
+{
+ "anonymous-1882-i-ching-book-changes": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "I Ching"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "cicero-1923-de-divinatione-divination": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "De Divinatione"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "hippo-426-de-civitate-dei-city": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The City of God"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "anonymous-1885-li-ki-li-yun": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Book of Rites"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "anonymous-1840-vishnu-purana": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Vishnu Purana"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "li-650-tui-bei-tu": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Tui bei tu"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "scribes-1100-dresden-codex": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Dresden Codex"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "fiore-1200-liber-figurarum": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Liber Figurarum"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "khaldun-1377-muqaddimah": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Muqaddimah"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "nostradamus-1555-les-propheties": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Les Prophéties"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "shipton-1641-prophesie-mother-shipton": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Mother Shipton"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "halley-1693-estimate-degrees-mortality-mankind": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "moore-1697-old-moore-s-almanack": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Old Moore's Almanack"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bernoulli-1713-ars-conjectandi": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Ars Conjectandi"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "madden-1733-memoirs-twentieth-century": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Memoirs of the Twentieth Century"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "turgot-1750-tableau-philosophique-des-progres": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Anne Robert Jacques Turgot"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kant-1784-idee-zu-einer-allgemeinen": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "degrainville-1805-le-dernier-homme-last": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Le Dernier Homme"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "laplace-1814-essai-philosophique-sur-les": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "A Philosophical Essay on Probabilities"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "comte-1830-cours-de-philosophie-positive": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Course of Positive Philosophy"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bodin-1834-le-roman-de-l": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "detocqueville-1835-de-la-democratie-en": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Democracy in America"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "marx-1848-manifest-der-kommunistischen-partei": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Communist Manifesto"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "spencer-1857-progress-its-law-cause": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "jevons-1865-coal-question": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Coal Question"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "suehiro-1886-setchubai-plum-blossoms-snow": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "richet-1892-dans-cent-ans": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "watkins-1900-what-may-happen-next": [
+  {
+   "what": "archived",
+   "url": "https://www.yorktownhistory.org/wp-content/archives/homepages/1900_predictions.htm",
+   "archive": "https://web.archive.org/web/20260720033029/http://yorktownhistory.org/wp-content/archives/homepages/1900_predictions.htm"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "wells-1901-anticipations-reaction-mechanical-scientific": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "wells-1902-discovery-future": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "haldane-1923-daedalus-science-future": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "russell-1924-icarus-future-science": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ogden-1923-day-morrow": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "low-1925-future": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kondratiev-1925-long-waves-economic-life": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "spengler-1918-der-untergang-des-abendlandes": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Decline of the West"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "adams-1918-education-henry-adams": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Education of Henry Adams"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bogdanov-1912-tektology": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Tectology"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "state-electrification-1920-goelro-plan": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "GOELRO"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "yatsen-1922-international-development-china": [
+  {
+   "what": "year",
+   "mine": 1922,
+   "openlibrary": 1920,
+   "ol": "https://openlibrary.org/works/OL1231596W"
+  }
+ ],
+ "bernal-1929-world-flesh-devil-enquiry": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "keynes-1930-economic-possibilities-our-grandchildren": [
+  {
+   "what": "page-unrelated",
+   "url": "http://www.econ.yale.edu/smith/econ116a/keynes1.pdf",
+   "got": ""
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "mumford-1934-technics-civilization": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Technics and Civilization"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "toynbee-1934-study-history": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "A Study of History"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "lasswell-1941-garrison-state": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "flechtheim-1945-teaching-future-contribution-intellectual": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "vernadsky-1945-biosphere-noosphere": [
+  {
+   "what": "crossref",
+   "error": "no Crossref match",
+   "candidates": [
+    [
+     "The Transition From the Biosphere To the Noösphere",
+     "10.1162/anti.5czd"
+    ],
+    [
+     "Living Matter in the Biosphere",
+     "10.1007/978-1-4612-1750-3_4"
+    ],
+    [
+     "The Limits of Life in the Biosphere",
+     "10.1007/978-1-4612-1750-3_11"
+    ]
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ]
+}

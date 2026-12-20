@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Diffusion of innovations: adopter categories under a bell curve, with cumulative adoption and Moore&#x27;s chasm</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="fa" d="M100 400L100 399.8 L110 399.6 L120 399.4 L130 399.1 L140 398.7 L150 398.0 L160 397.1 L170 395.8 L180 394.1 L190 391.7 L200 388.6 L210 384.5 L220 379.3 L230 372.8 L240 364.8 L250 355.2 L260 343.8 L270 330.6 L280 315.6 L290 299.0 L300 281.0 L310 261.9 L320 242.3 L330 222.7 L340 203.7 L350 186.1 L360 170.6 L370 157.7 L380 148.0 L390 142.0 L400 140.0 L410 142.0 L420 148.0 L430 157.7 L440 170.6 L450 186.1 L460 203.7 L470 222.7 L480 242.3 L490 261.9 L500 281.0 L510 299.0 L520 315.6 L530 330.6 L540 343.8 L550 355.2 L560 364.8 L570 372.8 L580 379.3 L590 384.5 L600 388.6 L610 391.7 L620 394.1 L630 395.8 L640 397.1 L650 398.0 L660 398.7 L670 399.1 L680 399.4 L690 399.6 L700 399.8L700 400Z"/>
+  <path class="sa" d="M100 399.8L100 399.8 L110 399.6 L120 399.4 L130 399.1 L140 398.7 L150 398.0 L160 397.1 L170 395.8 L180 394.1 L190 391.7 L200 388.6 L210 384.5 L220 379.3 L230 372.8 L240 364.8 L250 355.2 L260 343.8 L270 330.6 L280 315.6 L290 299.0 L300 281.0 L310 261.9 L320 242.3 L330 222.7 L340 203.7 L350 186.1 L360 170.6 L370 157.7 L380 148.0 L390 142.0 L400 140.0 L410 142.0 L420 148.0 L430 157.7 L440 170.6 L450 186.1 L460 203.7 L470 222.7 L480 242.3 L490 261.9 L500 281.0 L510 299.0 L520 315.6 L530 330.6 L540 343.8 L550 355.2 L560 364.8 L570 372.8 L580 379.3 L590 384.5 L600 388.6 L610 391.7 L620 394.1 L630 395.8 L640 397.1 L650 398.0 L660 398.7 L670 399.1 L680 399.4 L690 399.6 L700 399.8" stroke-width="2"/>
+  <path class="ln-soft" d="M240 400V364.8" stroke-width="1.5"/>
+  <path class="ln-soft" d="M320 400V242.3" stroke-width="1.5"/>
+  <path class="ln-soft" d="M480 400V242.3" stroke-width="1.5"/>
+  <path class="sb" d="M314 400V258M326 400V234" stroke-width="1.5"/>
+  <path class="ln-dash" d="M100 400.0L100 400.0 L110 400.0 L120 399.9 L130 399.9 L140 399.8 L150 399.7 L160 399.6 L170 399.4 L180 399.1 L190 398.7 L200 398.1 L210 397.4 L220 396.3 L230 395.0 L240 393.2 L250 390.9 L260 388.0 L270 384.4 L280 380.0 L290 374.6 L300 368.3 L310 360.9 L320 352.4 L330 342.8 L340 332.0 L350 320.2 L360 307.4 L370 293.9 L380 279.6 L390 264.9 L400 250.0 L410 235.1 L420 220.4 L430 206.1 L440 192.6 L450 179.8 L460 168.0 L470 157.2 L480 147.6 L490 139.1 L500 131.7 L510 125.4 L520 120.0 L530 115.6 L540 112.0 L550 109.1 L560 106.8 L570 105.0 L580 103.7 L590 102.6 L600 101.9 L610 101.3 L620 100.9 L630 100.6 L640 100.4 L650 100.3 L660 100.2 L670 100.1 L680 100.1 L690 100.0 L700 100.0"/>
+  <path class="ln" d="M90 400H720" marker-end="url(#arr)"/>
+  <text x="185" y="424" text-anchor="middle" data-en="Innovators" data-zh="创新者">Innovators</text>
+  <text x="185" y="442" text-anchor="middle" class="t-s" data-en="2.5%" data-zh="2.5%">2.5%</text>
+  <text x="280" y="424" text-anchor="middle" data-en="Early" data-zh="早期">Early</text>
+  <text x="280" y="442" text-anchor="middle" data-en="adopters" data-zh="采用者">adopters</text>
+  <text x="280" y="460" text-anchor="middle" class="t-s" data-en="13.5%" data-zh="13.5%">13.5%</text>
+  <text x="360" y="424" text-anchor="middle" data-en="Early" data-zh="早期">Early</text>
+  <text x="360" y="442" text-anchor="middle" data-en="majority" data-zh="大众">majority</text>
+  <text x="360" y="460" text-anchor="middle" class="t-s" data-en="34%" data-zh="34%">34%</text>
+  <text x="440" y="424" text-anchor="middle" data-en="Late" data-zh="晚期">Late</text>
+  <text x="440" y="442" text-anchor="middle" data-en="majority" data-zh="大众">majority</text>
+  <text x="440" y="460" text-anchor="middle" class="t-s" data-en="34%" data-zh="34%">34%</text>
+  <text x="560" y="424" text-anchor="middle" data-en="Laggards" data-zh="落后者">Laggards</text>
+  <text x="560" y="442" text-anchor="middle" class="t-s" data-en="16%" data-zh="16%">16%</text>
+  <text x="320" y="120" text-anchor="middle" class="t-b" data-en="the chasm" data-zh="鸿沟">the chasm</text>
+  <text x="320" y="138" text-anchor="middle" class="t-s" data-en="Moore 1991" data-zh="Moore（1991）">Moore 1991</text>
+  <path class="sb" d="M320 146V180" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="690" y="90" text-anchor="end" class="t-s" data-en="cumulative adoption" data-zh="累计采用率">cumulative adoption</text>
+  <text x="28" y="40" text-anchor="start" class="t-s" data-en="after Rogers 1962, 2003" data-zh="据 Rogers（1962、2003）重绘">after Rogers 1962, 2003</text>
+</svg>

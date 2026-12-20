@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Stirling&#x27;s uncertainty matrix: knowledge about probabilities and about outcomes</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <rect class="fa" x="230" y="84" width="245" height="176" rx="6"/>
+  <rect class="fb" x="485" y="84" width="245" height="176" rx="6"/>
+  <rect class="fc" x="230" y="270" width="245" height="176" rx="6"/>
+  <rect class="fd" x="485" y="270" width="245" height="176" rx="6"/>
+  <text x="480" y="36" text-anchor="middle" class="t-s" data-en="knowledge about outcomes" data-zh="对结果的认识">knowledge about outcomes</text>
+  <text x="352" y="66" text-anchor="middle" data-en="not problematic" data-zh="没有问题">not problematic</text>
+  <text x="607" y="66" text-anchor="middle" data-en="problematic" data-zh="有问题">problematic</text>
+  <text x="125" y="36" text-anchor="middle" class="t-s" data-en="knowledge about probabilities" data-zh="对概率的认识">knowledge about probabilities</text>
+  <text x="125" y="177" text-anchor="middle" data-en="not problematic" data-zh="没有问题">not problematic</text>
+  <text x="125" y="363" text-anchor="middle" data-en="problematic" data-zh="有问题">problematic</text>
+  <text x="352" y="134" text-anchor="middle" class="t-a" font-size="19" data-en="Risk" data-zh="风险">Risk</text>
+  <text x="352" y="176" text-anchor="middle" class="t-s" data-en="risk assessment" data-zh="风险评估">risk assessment</text>
+  <text x="352" y="198" text-anchor="middle" class="t-s" data-en="cost–benefit, decision analysis" data-zh="成本收益与决策分析">cost–benefit, decision analysis</text>
+  <text x="352" y="220" text-anchor="middle" class="t-s" data-en="Monte Carlo, Bayesian methods" data-zh="蒙特卡洛与贝叶斯方法">Monte Carlo, Bayesian methods</text>
+  <text x="607" y="134" text-anchor="middle" class="t-b" font-size="19" data-en="Ambiguity" data-zh="模糊性">Ambiguity</text>
+  <text x="607" y="176" text-anchor="middle" class="t-s" data-en="participatory deliberation" data-zh="参与式审议">participatory deliberation</text>
+  <text x="607" y="198" text-anchor="middle" class="t-s" data-en="multi-criteria mapping" data-zh="多准则映射">multi-criteria mapping</text>
+  <text x="607" y="220" text-anchor="middle" class="t-s" data-en="scenario workshops" data-zh="情景工作坊">scenario workshops</text>
+  <text x="352" y="320" text-anchor="middle" class="t-c" font-size="19" data-en="Uncertainty" data-zh="不确定性">Uncertainty</text>
+  <text x="352" y="362" text-anchor="middle" class="t-s" data-en="sensitivity analysis" data-zh="敏感性分析">sensitivity analysis</text>
+  <text x="352" y="384" text-anchor="middle" class="t-s" data-en="interval analysis" data-zh="区间分析">interval analysis</text>
+  <text x="352" y="406" text-anchor="middle" class="t-s" data-en="decision heuristics" data-zh="决策启发法">decision heuristics</text>
+  <text x="607" y="320" text-anchor="middle" class="t-d" font-size="19" data-en="Ignorance" data-zh="无知">Ignorance</text>
+  <text x="607" y="362" text-anchor="middle" class="t-s" data-en="horizon scanning, research" data-zh="地平线扫描与定向研究">horizon scanning, research</text>
+  <text x="607" y="384" text-anchor="middle" class="t-s" data-en="open-ended monitoring" data-zh="开放式监测">open-ended monitoring</text>
+  <text x="607" y="406" text-anchor="middle" class="t-s" data-en="flexibility, diversity, resilience" data-zh="灵活、多样、韧性">flexibility, diversity, resilience</text>
+  <text x="776" y="474" text-anchor="end" class="t-s" data-en="after Stirling 2007" data-zh="据 Stirling（2007）重绘">after Stirling 2007</text>
+</svg>

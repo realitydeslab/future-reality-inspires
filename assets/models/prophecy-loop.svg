@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">The loop of self-making futures: four readings and the self-defeating branch</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <rect class="f0" x="225" y="64" width="150" height="52" rx="8"/><rect class="ln" x="225" y="64" width="150" height="52" rx="8"/>
+  <text x="300" y="86" text-anchor="middle" data-en="a statement" data-zh="一个关于">a statement</text>
+  <text x="300" y="105" text-anchor="middle" data-en="about the future" data-zh="未来的陈述">about the future</text>
+  <rect class="f0" x="400" y="176" width="150" height="52" rx="8"/><rect class="ln" x="400" y="176" width="150" height="52" rx="8"/>
+  <text x="475" y="198" text-anchor="middle" data-en="is believed" data-zh="被相信">is believed</text>
+  <text x="475" y="217" text-anchor="middle" data-en="or used" data-zh="或被使用">or used</text>
+  <rect class="f0" x="338" y="350" width="150" height="52" rx="8"/><rect class="ln" x="338" y="350" width="150" height="52" rx="8"/>
+  <text x="413" y="372" text-anchor="middle" data-en="people act" data-zh="人们据此">people act</text>
+  <text x="413" y="391" text-anchor="middle" data-en="on it" data-zh="行动">on it</text>
+  <rect class="f0" x="112" y="350" width="150" height="52" rx="8"/><rect class="ln" x="112" y="350" width="150" height="52" rx="8"/>
+  <text x="187" y="372" text-anchor="middle" data-en="the world" data-zh="世界">the world</text>
+  <text x="187" y="391" text-anchor="middle" data-en="changes" data-zh="随之改变">changes</text>
+  <rect class="f0" x="50" y="176" width="150" height="52" rx="8"/><rect class="ln" x="50" y="176" width="150" height="52" rx="8"/>
+  <text x="125" y="198" text-anchor="middle" data-en="the statement" data-zh="陈述">the statement</text>
+  <text x="125" y="217" text-anchor="middle" data-en="gains evidence" data-zh="获得证据">gains evidence</text>
+  <path class="ln" d="M379 100Q450 112 468 170" marker-end="url(#arr)"/>
+  <path class="ln" d="M470 232Q458 300 430 344" marker-end="url(#arr)"/>
+  <path class="ln" d="M334 376H268" marker-end="url(#arr)"/>
+  <path class="ln" d="M170 346Q140 290 130 234" marker-end="url(#arr)"/>
+  <path class="ln" d="M130 172Q150 112 219 98" marker-end="url(#arr)"/>
+  <path class="ln-dash" d="M450 406Q490 434 548 438" marker-end="url(#arr-soft)"/>
+  <text x="556" y="434" text-anchor="start" class="t-s" data-en="self-defeating:" data-zh="自我挫败：">self-defeating:</text>
+  <text x="556" y="452" text-anchor="start" class="t-s" data-en="the action cancels" data-zh="行动取消了">the action cancels</text>
+  <text x="556" y="470" text-anchor="start" class="t-s" data-en="the statement" data-zh="所预言之事">the statement</text>
+  <text x="620" y="60" text-anchor="start" class="t-s" data-en="what drives the loop" data-zh="驱动这个环的是什么">what drives the loop</text>
+  <text x="620" y="98" text-anchor="start" class="t-a" data-en="Merton 1948" data-zh="Merton 1948">Merton 1948</text>
+  <text x="620" y="118" text-anchor="start" class="t-s" data-en="belief" data-zh="信念">belief</text>
+  <text x="620" y="158" text-anchor="start" class="t-b" data-en="MacKenzie 2006" data-zh="MacKenzie 2006">MacKenzie 2006</text>
+  <text x="620" y="178" text-anchor="start" class="t-s" data-en="use of a model" data-zh="模型的使用">use of a model</text>
+  <text x="620" y="218" text-anchor="start" class="t-c" data-en="Beckert 2016" data-zh="Beckert 2016">Beckert 2016</text>
+  <text x="620" y="238" text-anchor="start" class="t-s" data-en="coordination" data-zh="在不确定中">coordination</text>
+  <text x="620" y="256" text-anchor="start" class="t-s" data-en="under uncertainty" data-zh="协调行动">under uncertainty</text>
+  <text x="620" y="296" text-anchor="start" class="t-d" data-en="CCRU, 1990s" data-zh="CCRU，1990 年代">CCRU, 1990s</text>
+  <text x="620" y="316" text-anchor="start" class="t-s" data-en="circulation of a fiction" data-zh="一个虚构的流传">circulation of a fiction</text>
+  <text x="620" y="334" text-anchor="start" class="t-s" data-en="that makes itself real" data-zh="让它自身成真">that makes itself real</text>
+  <circle class="f0" cx="244" cy="64" r="6"/><circle class="fd" cx="244" cy="64" r="6"/><circle class="sd" cx="244" cy="64" r="6" stroke-width="1.5"/>
+  <circle class="f0" cx="419" cy="176" r="6"/><circle class="fa" cx="419" cy="176" r="6"/><circle class="sa" cx="419" cy="176" r="6" stroke-width="1.5"/>
+  <circle class="f0" cx="435" cy="176" r="6"/><circle class="fb" cx="435" cy="176" r="6"/><circle class="sb" cx="435" cy="176" r="6" stroke-width="1.5"/>
+  <circle class="f0" cx="357" cy="350" r="6"/><circle class="fc" cx="357" cy="350" r="6"/><circle class="sc" cx="357" cy="350" r="6" stroke-width="1.5"/>
+  <circle class="fa" cx="606" cy="93" r="6"/><circle class="sa" cx="606" cy="93" r="6" stroke-width="1.5"/>
+  <circle class="fb" cx="606" cy="153" r="6"/><circle class="sb" cx="606" cy="153" r="6" stroke-width="1.5"/>
+  <circle class="fc" cx="606" cy="213" r="6"/><circle class="sc" cx="606" cy="213" r="6" stroke-width="1.5"/>
+  <circle class="fd" cx="606" cy="291" r="6"/><circle class="sd" cx="606" cy="291" r="6" stroke-width="1.5"/>
+  <text x="28" y="474" text-anchor="start" class="t-s" data-en="synthesis by this site" data-zh="本站的综合">synthesis by this site</text>
+</svg>

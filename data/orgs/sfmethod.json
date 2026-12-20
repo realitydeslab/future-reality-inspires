@@ -1,0 +1,189 @@
+{
+ "batch": "sfmethod",
+ "orgs": [
+  {
+   "id": "asu-csi",
+   "name": "ASU Center for Science and the Imagination",
+   "type": "lab",
+   "fields": [
+    "sfmethod"
+   ],
+   "based": "Arizona State University, Tempe",
+   "based_zh": "亚利桑那州立大学",
+   "url": "https://csi.asu.edu/",
+   "description": "Ed Finn's centre for collaborative imagination: Project Hieroglyph, Future Tense Fiction, and anthologies on space, solar and climate futures.",
+   "description_zh": "Ed Finn 主持的协作想象中心：Hieroglyph、Future Tense Fiction，以及关于太空、太阳能与气候未来的选集。",
+   "people": [
+    "Ed Finn",
+    "Joey Eschrich"
+   ]
+  },
+  {
+   "id": "mpib-chm",
+   "name": "Center for Humans and Machines",
+   "type": "lab",
+   "fields": [
+    "sfmethod",
+    "ai"
+   ],
+   "based": "Max Planck Institute for Human Development, Berlin",
+   "based_zh": "柏林马克斯·普朗克人类发展研究所",
+   "url": "https://www.mpib-berlin.mpg.de/chm",
+   "description": "Iyad Rahwan's centre for machine behaviour and the science fiction science method.",
+   "description_zh": "Iyad Rahwan 主持的研究中心：机器行为学与“科幻科学”方法。",
+   "people": [
+    "Iyad Rahwan",
+    "Nils Köbis"
+   ],
+   "image": {
+    "url": "https://www.mpib-berlin.mpg.de/2490805/original-1794866677.jpeg?t=ZXlKM2FXUjBhQ0k2TVRJd01Dd2lhR1ZwWjJoMElqcHVkV3hzTENKbWFYUWlPbTUxYkd3c0ltOWlhbDlwWkNJNk1qUTVNRGd3TlgwPS0tZjA4ZDY1NjI3MTE5YjRlNzgzOGFmMWUwOTAzZjc5OWUzNWE1OTgyMw",
+    "kind": "lab",
+    "credit": "© Center for Humans and Machines",
+    "licence": "© Center for Humans and Machines, from their site",
+    "source": "https://www.mpib-berlin.mpg.de/chm"
+   }
+  },
+  {
+   "id": "scalable-cooperation",
+   "name": "Scalable Cooperation (MIT Media Lab)",
+   "type": "lab",
+   "fields": [
+    "sfmethod"
+   ],
+   "based": "MIT Media Lab, Cambridge, Massachusetts (2015–2020)",
+   "based_zh": "麻省理工学院媒体实验室（2015–2020）",
+   "url": "https://www.media.mit.edu/groups/scalable-cooperation/overview/",
+   "description": "Iyad Rahwan's Media Lab group, active from January 2015 to July 2020, which built the Moral Machine.",
+   "description_zh": "Iyad Rahwan 在媒体实验室的研究组，2015 年 1 月至 2020 年 7 月间活跃，打造了 Moral Machine。",
+   "people": [
+    "Iyad Rahwan",
+    "Edmond Awad",
+    "Sohan Dsouza"
+   ],
+   "founded": 2015,
+   "closed": 2020,
+   "image": {
+    "url": "https://dam-prod.media.mit.edu/thumb/2017/11/28/coop.JPG.1400x1400.jpg",
+    "kind": "lab",
+    "credit": "© MIT Media Lab",
+    "licence": "© MIT Media Lab, from their site",
+    "source": "https://www.media.mit.edu/groups/scalable-cooperation/overview/"
+   }
+  },
+  {
+   "id": "threatcasting-lab",
+   "name": "Threatcasting Lab",
+   "type": "lab",
+   "fields": [
+    "sfmethod"
+   ],
+   "based": "Arizona State University",
+   "based_zh": "亚利桑那州立大学",
+   "url": "https://threatcasting.asu.edu/",
+   "description": "Brian David Johnson's lab that runs threatcasting workshops and publishes their futures as reports and graphic novellas.",
+   "description_zh": "Brian David Johnson 的实验室，举办威胁推演工作坊，并把推演出的未来做成报告与图像小说出版。",
+   "people": [
+    "Brian David Johnson"
+   ]
+  },
+  {
+   "id": "creative-science-foundation",
+   "name": "Creative Science Foundation",
+   "type": "community",
+   "fields": [
+    "sfmethod"
+   ],
+   "based": "United Kingdom",
+   "based_zh": "英国",
+   "url": "https://creative-science.org/",
+   "description": "Not-for-profit that promotes science fiction prototyping, micro (flash-fiction) prototypes and Creative Science workshops, held since 2010.",
+   "description_zh": "推广科幻原型、微型（闪小说）原型与 Creative Science 工作坊（2010 年起）的非营利组织。",
+   "people": [
+    "Vic Callaghan",
+    "Brian David Johnson"
+   ]
+  },
+  {
+   "id": "sigma",
+   "name": "SIGMA Forum",
+   "type": "community",
+   "fields": [
+    "sfmethod"
+   ],
+   "based": "United States",
+   "based_zh": "美国",
+   "url": "https://www.sigmaforum.org/",
+   "description": "A group of SF writers, many with doctorates in technical fields, who offer futurism consulting to the US government.",
+   "description_zh": "一群科幻作家（不少人拥有理工科博士学位）组成的团体，为美国政府提供未来研判咨询。",
+   "people": [
+    "Arlan Andrews"
+   ]
+  },
+  {
+   "id": "scifutures",
+   "name": "SciFutures",
+   "type": "company",
+   "fields": [
+    "sfmethod"
+   ],
+   "based": "United States",
+   "based_zh": "美国",
+   "url": "https://www.scifutures.com/",
+   "description": "Consultancy that uses science fiction writers and SF prototyping to help companies imagine their preferred futures.",
+   "description_zh": "借助科幻作家与科幻原型，帮助企业想象其“理想未来”的咨询公司。",
+   "people": [
+    "Ari Popper"
+   ]
+  },
+  {
+   "id": "comma-press",
+   "name": "Comma Press",
+   "type": "company",
+   "fields": [
+    "sfmethod"
+   ],
+   "based": "Manchester",
+   "based_zh": "曼彻斯特",
+   "url": "https://commapress.co.uk/",
+   "description": "Not-for-profit short-story publisher behind the '+100' anthologies and the science-into-fiction series pairing writers with researchers.",
+   "description_zh": "非营利短篇小说出版社，出版“+100”系列选集，以及让作家与研究者结对的“科学进入小说”系列。",
+   "people": [
+    "Ra Page"
+   ]
+  },
+  {
+   "id": "future-tense",
+   "name": "Future Tense",
+   "type": "journal",
+   "fields": [
+    "sfmethod"
+   ],
+   "based": "Slate, New America and Arizona State University",
+   "based_zh": "Slate、New America 与亚利桑那州立大学",
+   "url": "https://slate.com/technology/future-tense",
+   "description": "A partnership of Slate, New America and ASU on emerging technology, which publishes Future Tense Fiction with expert responses.",
+   "description_zh": "Slate、New America 与亚利桑那州立大学关于新兴技术的合作项目，刊发 Future Tense Fiction 并附专家回应。",
+   "image": {
+    "url": "https://dot.cdnslate.com/static/media/sites/slate-com/icon.400x400.09ec623.png",
+    "kind": "lab",
+    "credit": "© Slate Magazine",
+    "licence": "© Slate Magazine, from their site",
+    "source": "https://slate.com/technology/future-tense"
+   }
+  },
+  {
+   "id": "faa",
+   "name": "Future Affairs Administration (未来事务管理局)",
+   "type": "studio",
+   "fields": [
+    "sfmethod",
+    "sflit"
+   ],
+   "based": "Beijing",
+   "based_zh": "北京",
+   "url": "",
+   "description": "Beijing SF studio that publishes, translates and commissions Chinese SF and runs the Gravity Award.",
+   "description_zh": "北京的科幻机构，出版、翻译、委约中国科幻并举办“引力奖”。"
+  }
+ ]
+}

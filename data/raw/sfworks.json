@@ -1,0 +1,2120 @@
+{
+ "batch": "sfworks",
+ "works": [
+  {
+   "id": "shelley-1818-frankenstein-modern-prometheus",
+   "title": "Frankenstein; or, The Modern Prometheus",
+   "year": 1818,
+   "authors": "Mary Shelley",
+   "field": "sfworks",
+   "sub": "foundations",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL450063W",
+   "idea_en": "A made creature and its abandoned maker: the founding myth of technology's responsibility.",
+   "idea_zh": "一个被造出的生命和抛弃它的造物主：关于技术责任的奠基神话。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Christie%27s_auction_scan_of_Frankenstein_1818.jpg/1280px-Christie%27s_auction_scan_of_Frankenstein_1818.jpg",
+     "kind": "photo",
+     "credit": "Mary Shelley",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Christie%27s_auction_scan_of_Frankenstein_1818.jpg"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/12356249-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Frankenstein; or, The Modern Prometheus (1818)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL450063W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "shelley-1826-last-man",
+   "title": "The Last Man",
+   "year": 1826,
+   "authors": "Mary Shelley",
+   "field": "sfworks",
+   "sub": "foundations",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL450124W",
+   "idea_en": "A plague ends humanity in the late twenty-first century: the first modern apocalypse novel.",
+   "idea_zh": "一场瘟疫在二十一世纪末终结人类：第一部现代末日小说。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/The_Last_Man_1st_edition.jpg/1280px-The_Last_Man_1st_edition.jpg",
+     "kind": "photo",
+     "credit": "Henry Colburn",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:The_Last_Man_1st_edition.jpg"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/882662-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Last Man (1826)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL450124W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "verne-1870-twenty-thousand-leagues-under",
+   "title": "Twenty Thousand Leagues Under the Seas",
+   "year": 1870,
+   "authors": "Jules Verne",
+   "field": "sfworks",
+   "sub": "foundations",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL43320150W",
+   "idea_en": "Captain Nemo's Nautilus: the extraordinary voyage as a showcase of engineering futures.",
+   "idea_zh": "尼摩船长的“鹦鹉螺号”：奇异旅程作为工程未来的展台。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/20000_title_0a.jpg",
+     "kind": "photo",
+     "credit": "Alphonse de Neuville / Édouard Riou",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:20000_title_0a.jpg"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/15048790-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Twenty Thousand Leagues Under the Seas (1946)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL43320150W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "verne-1865-from-earth-moon",
+   "title": "From the Earth to the Moon",
+   "year": 1865,
+   "authors": "Jules Verne",
+   "field": "sfworks",
+   "sub": "foundations",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL15171753W",
+   "idea_en": "A gun club fires a crewed projectile at the Moon, with calculations that impressed later rocket pioneers.",
+   "idea_zh": "一个大炮俱乐部向月球发射载人炮弹，其计算令后来的火箭先驱印象深刻。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/From_the_Earth_to_the_Moon_Jules_Verne.jpg",
+     "kind": "photo",
+     "credit": "Wikimedia Commons",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:From_the_Earth_to_the_Moon_Jules_Verne.jpg"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/10209170-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of From the Earth to the Moon (1890)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL15171753W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "wells-1895-time-machine",
+   "title": "The Time Machine",
+   "year": 1895,
+   "authors": "H. G. Wells",
+   "field": "sfworks",
+   "sub": "foundations",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL52267W",
+   "idea_en": "A traveller to the year 802,701 finds class society evolved into two species.",
+   "idea_zh": "一位旅行者来到公元 802701 年，发现阶级社会已演化为两个物种。",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/The_Time_Machine_%28H._G._Wells%2C_William_Heinemann%2C_1895%29_title_page.jpg/1280px-The_Time_Machine_%28H._G._Wells%2C_William_Heinemann%2C_1895%29_title_page.jpg",
+     "kind": "photo",
+     "credit": "Herbert George Wells",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:The_Time_Machine_(H._G._Wells,_William_Heinemann,_1895)_title_page.jpg"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/9009316-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Time Machine (1895)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL52267W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "wells-1898-war-worlds",
+   "title": "The War of the Worlds",
+   "year": 1898,
+   "authors": "H. G. Wells",
+   "field": "sfworks",
+   "sub": "foundations",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL52114W",
+   "idea_en": "Martians invade England: colonial violence turned back on the colonisers.",
+   "idea_zh": "火星人入侵英格兰：殖民暴力反噬殖民者。",
+   "lenses": [
+    "decolonial"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/War_of_the_Worlds_original_cover_bw.jpg",
+     "kind": "photo",
+     "credit": "Frank R. Paul",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:War_of_the_Worlds_original_cover_bw.jpg"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/36314-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The War of the Worlds",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL52114W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "forster-1909-machine-stops",
+   "title": "The Machine Stops",
+   "year": 1909,
+   "authors": "E. M. Forster",
+   "field": "sfworks",
+   "sub": "foundations",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL88800W",
+   "idea_en": "Humans live alone in cells, connected by a global Machine they worship: an uncanny forecast of networked life.",
+   "idea_zh": "人类独居在小隔间里，由他们崇拜的全球“机器”相连：对网络生活惊人的预见。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/7793883-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Machine Stops (1909)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL88800W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "capek-1920-r-u-r-rossum",
+   "title": "R.U.R. (Rossum's Universal Robots)",
+   "year": 1920,
+   "authors": "Karel Čapek",
+   "field": "sfworks",
+   "sub": "foundations",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL575625W",
+   "idea_en": "The play that introduced the word 'robot', about manufactured workers who revolt.",
+   "idea_zh": "引入“机器人”一词的剧作：被制造出来的工人起来造反。",
+   "also": [
+    "ai"
+   ],
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Capek_RUR.jpg",
+     "kind": "photo",
+     "credit": "Unknown authorUnknown author",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Capek_RUR.jpg"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/4291026-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of R.U.R. (Rossum's Universal Robots) (1920)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL575625W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "stapledon-1930-last-first-men",
+   "title": "Last and First Men",
+   "year": 1930,
+   "authors": "Olaf Stapledon",
+   "field": "sfworks",
+   "sub": "foundations",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL3290731W",
+   "idea_en": "A future history of eighteen human species over two billion years.",
+   "idea_zh": "一部跨越二十亿年、十八个人类物种的未来史。",
+   "also": [
+    "futures"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Lastandfirstmen_firstedition.jpg",
+     "kind": "photo",
+     "credit": "Wikimedia Commons",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Lastandfirstmen_firstedition.jpg"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/911106-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Last and First Men (1930)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL3290731W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "liang-1902-future-new-china",
+   "title": "新中国未来记 (The Future of New China)",
+   "year": 1902,
+   "authors": "梁启超 (Liang Qichao)",
+   "field": "sfworks",
+   "sub": "foundations",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/The_Future_of_New_China",
+   "idea_en": "A political novel looking back from 1962 at China's reform: an early Chinese image of the future.",
+   "idea_zh": "一部从 1962 年回望中国改革的政治小说：中国早期的未来图像。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "The Future of New China",
+     "year": null,
+     "description": "1902 unfinished novel by Liang Qichao"
+    }
+   }
+  },
+  {
+   "id": "lao-1932-cat-country",
+   "title": "猫城记 (Cat Country)",
+   "year": 1932,
+   "authors": "老舍 (Lao She)",
+   "field": "sfworks",
+   "sub": "foundations",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Cat_Country",
+   "idea_en": "A satirical dystopia of a Martian cat civilisation, read as an allegory of 1930s China.",
+   "idea_zh": "一部讽刺性的反乌托邦：火星上的猫人文明，被读作对 1930 年代中国的寓言。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Cat Country",
+     "year": 1932,
+     "description": "1933 novel by Lao She"
+    }
+   }
+  },
+  {
+   "id": "bogdanov-1908-red-star",
+   "title": "Red Star",
+   "year": 1908,
+   "authors": "Alexander Bogdanov",
+   "field": "sfworks",
+   "sub": "foundations",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL9357353W",
+   "idea_en": "A Bolshevik travels to a communist Mars: the first Russian socialist utopia in SF.",
+   "idea_zh": "一位布尔什维克前往共产主义火星：俄国第一部科幻社会主义乌托邦。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F_%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D0%B0.jpg",
+     "kind": "photo",
+     "credit": "A. A. Bogdanov",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F_%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D0%B0.jpg"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/5045145-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Red Star (1984)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL9357353W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "asimov-1950-i-robot",
+   "title": "I, Robot",
+   "year": 1950,
+   "authors": "Isaac Asimov",
+   "field": "sfworks",
+   "sub": "golden",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL46241W",
+   "idea_en": "Stories built on the Three Laws of Robotics, the first ethics written for machines.",
+   "idea_zh": "建立在“机器人三定律”之上的故事：最早为机器写下的伦理。",
+   "also": [
+    "ai"
+   ],
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/12385229-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of I, Robot (1950)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL46241W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "asimov-1951-foundation",
+   "title": "Foundation",
+   "year": 1951,
+   "authors": "Isaac Asimov",
+   "field": "sfworks",
+   "sub": "golden",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL46125W",
+   "idea_en": "Psychohistory predicts the fall of a galactic empire; a plan shortens the dark age.",
+   "idea_zh": "心理史学预言银河帝国的衰亡；一个计划缩短了黑暗时代。",
+   "concept": "psychohistory",
+   "concept_zh": "心理史学",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/14612610-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Foundation (1951)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL46125W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "bradbury-1953-fahrenheit-451",
+   "title": "Fahrenheit 451",
+   "year": 1953,
+   "authors": "Ray Bradbury",
+   "field": "sfworks",
+   "sub": "golden",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL103123W",
+   "idea_en": "A fireman burns books in a society of wall-sized screens and earbuds.",
+   "idea_zh": "在墙幕电视与耳塞的社会里，一个消防员负责焚书。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Fahrenheit451HUNcover.jpg",
+     "kind": "photo",
+     "credit": "Agavekonyvek",
+     "licence": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Fahrenheit451HUNcover.jpg"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/12993656-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Fahrenheit 451 (1953)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL103123W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "clarke-1953-childhood-s-end",
+   "title": "Childhood's End",
+   "year": 1953,
+   "authors": "Arthur C. Clarke",
+   "field": "sfworks",
+   "sub": "golden",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL17415W",
+   "idea_en": "Benevolent alien Overlords end war and usher humanity towards transcendence.",
+   "idea_zh": "仁慈的外星“霸主”终结战争，引领人类走向超越。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/210200-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Childhood's End (1952)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL17415W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "pohl-1952-space-merchants",
+   "title": "The Space Merchants",
+   "year": 1952,
+   "authors": "Frederik Pohl, C. M. Kornbluth",
+   "field": "sfworks",
+   "sub": "golden",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL60943W",
+   "idea_en": "A world run by advertising agencies: satire of consumer capitalism.",
+   "idea_zh": "一个由广告公司统治的世界：对消费资本主义的讽刺。",
+   "lenses": [
+    "business"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Galaxy_195206.jpg",
+     "kind": "photo",
+     "credit": "World Editions, Inc. /",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Galaxy_195206.jpg"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/8405532-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Space Merchants (1952)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL60943W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "vonnegut-1952-player-piano",
+   "title": "Player Piano",
+   "year": 1952,
+   "authors": "Kurt Vonnegut",
+   "field": "sfworks",
+   "sub": "golden",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL98484W",
+   "idea_en": "Automation makes most people useless in a managed America.",
+   "idea_zh": "在被管理的美国，自动化让大多数人变得无用。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/280246-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Player Piano (1952)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL98484W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "abe-1959-inter-ice-age-4",
+   "title": "Inter Ice Age 4",
+   "year": 1959,
+   "authors": "Kōbō Abe",
+   "field": "sfworks",
+   "sub": "golden",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Inter_Ice_Age_4",
+   "idea_en": "A Japanese prediction machine forecasts a flooded future and humans engineered to live underwater.",
+   "idea_zh": "一台日本预言机预测到被淹没的未来，以及被改造成能在水下生活的人类。",
+   "also": [
+    "anticipation"
+   ],
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Abe_Kobo_cooks_jiaozi.JPG",
+     "kind": "portrait",
+     "credit": "Kōbō Abe, photo: 朝日新聞社",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Abe_Kobo_cooks_jiaozi.JPG"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Inter Ice Age 4",
+     "year": 1959,
+     "description": "1959 novel by Kobo Abe"
+    }
+   }
+  },
+  {
+   "id": "lem-1961-solaris",
+   "title": "Solaris",
+   "year": 1961,
+   "authors": "Stanisław Lem",
+   "field": "sfworks",
+   "sub": "golden",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL109524W",
+   "idea_en": "A living ocean that cannot be understood: the limits of human cognition before the truly alien.",
+   "idea_zh": "一片无法被理解的活海洋：面对真正的异类，人类认知的极限。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Solaris%2C_various_editions_02.jpg/1280px-Solaris%2C_various_editions_02.jpg",
+     "kind": "photo",
+     "credit": "HTO",
+     "licence": "CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Solaris,_various_editions_02.jpg"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/12313764-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Solaris (1961)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL109524W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "strugatsky-1972-roadside-picnic",
+   "title": "Roadside Picnic",
+   "year": 1972,
+   "authors": "Arkady Strugatsky, Boris Strugatsky",
+   "field": "sfworks",
+   "sub": "golden",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL7967812W",
+   "idea_en": "Stalkers scavenge alien debris left in the Zone after a visitation.",
+   "idea_zh": "“潜行者”在“禁区”里搜寻外星来访后留下的物件。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/6752719-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Roadside Picnic (1978)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL7967812W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "herbert-1965-dune",
+   "title": "Dune",
+   "year": 1965,
+   "authors": "Frank Herbert",
+   "field": "sfworks",
+   "sub": "golden",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL893414W",
+   "idea_en": "Ecology, religion and empire on a desert planet: SF's great ecological epic.",
+   "idea_zh": "沙漠星球上的生态、宗教与帝国：科幻中伟大的生态史诗。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Dune_by_Frank_Herbert_first_edition_cover.jpg",
+     "kind": "photo",
+     "credit": "John Schoenherr",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Dune_by_Frank_Herbert_first_edition_cover.jpg"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/11481354-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Dune (1965)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL893414W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "dick-1968-do-androids-dream-electric",
+   "title": "Do Androids Dream of Electric Sheep?",
+   "year": 1968,
+   "authors": "Philip K. Dick",
+   "field": "sfworks",
+   "sub": "golden",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL2172356W",
+   "idea_en": "A bounty hunter retires androids in a dying, empathy-testing world.",
+   "idea_zh": "在一个垂死、以“共情测试”区分人与仿生人的世界里，赏金猎人追捕仿生人。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/DoAndroidsDream.png",
+     "kind": "photo",
+     "credit": "Harry Sehring",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:DoAndroidsDream.png"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/207515-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Do Androids Dream of Electric Sheep? (1968)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL2172356W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "dick-1962-man-high-castle",
+   "title": "The Man in the High Castle",
+   "year": 1962,
+   "authors": "Philip K. Dick",
+   "field": "sfworks",
+   "sub": "golden",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL2172403W",
+   "idea_en": "An alternate history in which the Axis won, containing a novel in which it lost.",
+   "idea_zh": "一部轴心国获胜的另类历史，书中又有一本轴心国战败的小说。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/The_Man_in_the_High_Castle_%281962%29.jpg/1280px-The_Man_in_the_High_Castle_%281962%29.jpg",
+     "kind": "photo",
+     "credit": "Robert Galster",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:The_Man_in_the_High_Castle_(1962).jpg"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/420452-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Man in the High Castle (1962)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL2172403W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "leguin-1969-left-hand-darkness",
+   "title": "The Left Hand of Darkness",
+   "year": 1969,
+   "authors": "Ursula K. Le Guin",
+   "field": "sfworks",
+   "sub": "golden",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL59800W",
+   "idea_en": "An envoy on a planet of ambisexual people: a thought experiment about gender.",
+   "idea_zh": "一位使节来到居民雌雄同体的星球：关于性别的思想实验。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/10618463-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Left Hand of Darkness (1969)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL59800W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "leguin-1974-dispossessed",
+   "title": "The Dispossessed",
+   "year": 1974,
+   "authors": "Ursula K. Le Guin",
+   "field": "sfworks",
+   "sub": "golden",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL59863W",
+   "idea_en": "'An ambiguous utopia': an anarchist moon and a capitalist planet, seen by a physicist of time.",
+   "idea_zh": "“一个模棱两可的乌托邦”：无政府主义的卫星与资本主义的行星，由一位时间物理学家来看。",
+   "also": [
+    "sftheory"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/6979680-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Dispossessed (1974)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL59863W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "ballard-1962-drowned-world",
+   "title": "The Drowned World",
+   "year": 1962,
+   "authors": "J. G. Ballard",
+   "field": "sfworks",
+   "sub": "golden",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL2745976W",
+   "idea_en": "Rising heat and water drown London, and its people regress into a dreaming, Triassic mind.",
+   "idea_zh": "升温与洪水淹没伦敦，人们退化进一种梦一般的三叠纪心灵。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/5540959-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Drowned World (1962)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL2745976W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "brunner-1968-stand-zanzibar",
+   "title": "Stand on Zanzibar",
+   "year": 1968,
+   "authors": "John Brunner",
+   "field": "sfworks",
+   "sub": "golden",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL3521966W",
+   "idea_en": "An overpopulated 2010 told through ads, news and fragments, with remarkable accuracy.",
+   "idea_zh": "通过广告、新闻与碎片讲述一个人口过剩的 2010 年，准确得惊人。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/911128-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Stand on Zanzibar (1968)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL3521966W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "brunner-1975-shockwave-rider",
+   "title": "The Shockwave Rider",
+   "year": 1975,
+   "authors": "John Brunner",
+   "field": "sfworks",
+   "sub": "golden",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL7920689W",
+   "idea_en": "Inspired by Future Shock; imagined computer 'worms' and a networked society.",
+   "idea_zh": "受《未来的冲击》启发，想象了计算机“蠕虫”与网络社会。",
+   "also": [
+    "theory"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/211303-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Shockwave Rider (1975)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL7920689W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "delany-1975-dhalgren",
+   "title": "Dhalgren",
+   "year": 1975,
+   "authors": "Samuel R. Delany",
+   "field": "sfworks",
+   "sub": "golden",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL56835W",
+   "idea_en": "An unmoored city where time and identity come apart: SF as experimental literature.",
+   "idea_zh": "一座时间与身份都已松脱的城市：作为实验文学的科幻。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/228755-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Dhalgren (1975)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL56835W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "russ-1975-female-man",
+   "title": "The Female Man",
+   "year": 1975,
+   "authors": "Joanna Russ",
+   "field": "sfworks",
+   "sub": "golden",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL3332541W",
+   "idea_en": "Four women from parallel worlds, including the all-female Whileaway.",
+   "idea_zh": "来自平行世界的四个女人，其中包括全女性的 Whileaway。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/448143-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Female Man (1975)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL3332541W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "piercy-1976-woman-edge-time",
+   "title": "Woman on the Edge of Time",
+   "year": 1976,
+   "authors": "Marge Piercy",
+   "field": "sfworks",
+   "sub": "golden",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Woman_on_the_Edge_of_Time",
+   "idea_en": "A woman in a psychiatric ward contacts an egalitarian, ecological 2137.",
+   "idea_zh": "一个被关在精神病院的女人，与平等、生态的 2137 年取得了联系。",
+   "lenses": [
+    "feminist",
+    "ecology"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Woman on the Edge of Time",
+     "year": 1976,
+     "description": "1976 novel by Marge Piercy"
+    }
+   }
+  },
+  {
+   "id": "butler-1979-kindred",
+   "title": "Kindred",
+   "year": 1979,
+   "authors": "Octavia E. Butler",
+   "field": "sfworks",
+   "sub": "golden",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL35616W",
+   "idea_en": "A Black woman is pulled back in time to a Maryland plantation.",
+   "idea_zh": "一位黑人女性被拉回过去，来到马里兰的种植园。",
+   "lenses": [
+    "black"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8745330-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Kindred (1979)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL35616W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "komatsu-1973-japan-sinks",
+   "title": "日本沈没 (Japan Sinks)",
+   "year": 1973,
+   "authors": "小松左京 (Sakyo Komatsu)",
+   "field": "sfworks",
+   "sub": "golden",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Japan_Sinks",
+   "idea_en": "Geological catastrophe sinks Japan: a disaster novel as national thought experiment.",
+   "idea_zh": "地质灾难使日本沉没：作为国家思想实验的灾难小说。",
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Japan Sinks",
+     "year": 1973,
+     "description": "1973 novel written by Sakyo Komatsu"
+    }
+   }
+  },
+  {
+   "id": "gibson-1984-neuromancer",
+   "title": "Neuromancer",
+   "year": 1984,
+   "authors": "William Gibson",
+   "field": "sfworks",
+   "sub": "cyberpunk",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL27258W",
+   "idea_en": "The novel that made 'cyberspace' and the console cowboy the image of the networked future.",
+   "idea_zh": "让“赛博空间”与控制台牛仔成为网络未来图像的小说。",
+   "concept": "cyberspace",
+   "concept_zh": "赛博空间",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/283860-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Neuromancer (1984)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL27258W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "sterling-1986-mirrorshades-cyberpunk-anthology",
+   "title": "Mirrorshades: The Cyberpunk Anthology",
+   "year": 1986,
+   "authors": "Bruce Sterling (ed.)",
+   "field": "sfworks",
+   "sub": "cyberpunk",
+   "kind": "book",
+   "venue": "Arbor House",
+   "source_url": "https://openlibrary.org/works/OL1888031W",
+   "idea_en": "The anthology and preface that defined cyberpunk as a movement.",
+   "idea_zh": "定义赛博朋克运动的选集与序言。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/284565-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Mirrorshades: The Cyberpunk Anthology (1986)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1888031W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "stephenson-1992-snow-crash",
+   "title": "Snow Crash",
+   "year": 1992,
+   "authors": "Neal Stephenson",
+   "field": "sfworks",
+   "sub": "cyberpunk",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL38501W",
+   "idea_en": "A pizza-delivering hacker in the Metaverse, the word this novel coined.",
+   "idea_zh": "一个送披萨的黑客在“元宇宙”中穿行，这个词正是由本书创造。",
+   "concept": "the Metaverse",
+   "concept_zh": "元宇宙",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/392508-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Snow Crash (1992)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL38501W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "stephenson-1995-diamond-age",
+   "title": "The Diamond Age",
+   "year": 1995,
+   "authors": "Neal Stephenson",
+   "field": "sfworks",
+   "sub": "cyberpunk",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL38499W",
+   "idea_en": "A nanotech world and an interactive primer that raises a girl.",
+   "idea_zh": "一个纳米技术世界，以及一本把女孩抚养长大的互动“启蒙读本”。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8598269-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Diamond Age (1995)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL38499W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "banks-1987-consider-phlebas",
+   "title": "Consider Phlebas",
+   "year": 1987,
+   "authors": "Iain M. Banks",
+   "field": "sfworks",
+   "sub": "cyberpunk",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL8368432W",
+   "idea_en": "The first Culture novel: a post-scarcity civilisation run by benevolent AI Minds.",
+   "idea_zh": "第一部“文明”系列小说：由仁慈的 AI“心智”运行的后稀缺文明。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/1009644-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Consider Phlebas (1987)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL8368432W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "egan-1994-permutation-city",
+   "title": "Permutation City",
+   "year": 1994,
+   "authors": "Greg Egan",
+   "field": "sfworks",
+   "sub": "cyberpunk",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL115336W",
+   "idea_en": "Uploaded minds run as simulations and build a universe of their own.",
+   "idea_zh": "被上传的心智作为模拟运行，并建造了属于自己的宇宙。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/1000639-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Permutation City (1994)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL115336W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "vinge-1992-fire-upon-deep",
+   "title": "A Fire Upon the Deep",
+   "year": 1992,
+   "authors": "Vernor Vinge",
+   "field": "sfworks",
+   "sub": "cyberpunk",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL1975714W",
+   "idea_en": "Zones of thought and a superintelligent 'Blight' across the galaxy.",
+   "idea_zh": "银河中的“思维区域”与超级智能“枯萎”。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9261466-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of A Fire Upon the Deep (1992)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1975714W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "chiang-2002-stories-your-life-others",
+   "title": "Stories of Your Life and Others",
+   "year": 2002,
+   "authors": "Ted Chiang",
+   "field": "sfworks",
+   "sub": "cyberpunk",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL6216050W",
+   "idea_en": "Chiang's first collection, including the story behind Arrival.",
+   "idea_zh": "Ted Chiang 的第一部小说集，包括电影《降临》的原著。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Ted_Chiangs_%22Story_of_your_life%22_illo.jpg",
+     "kind": "photo",
+     "credit": "Hidenori Watanave from Japan",
+     "licence": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Ted_Chiangs_%22Story_of_your_life%22_illo.jpg"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/524046-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Stories of Your Life and Others (2002)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL6216050W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "chiang-2019-exhalation-stories",
+   "title": "Exhalation: Stories",
+   "year": 2019,
+   "authors": "Ted Chiang",
+   "field": "sfworks",
+   "sub": "cyberpunk",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL20149336W",
+   "idea_en": "Stories on free will, AI companions and memory, including 'The Lifecycle of Software Objects'.",
+   "idea_zh": "关于自由意志、AI 伴侣与记忆的故事集，收录《软件物体的生命周期》。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Exhalation_Stories.jpg/1280px-Exhalation_Stories.jpg",
+     "kind": "photo",
+     "credit": "Steve Jurvetson",
+     "licence": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Exhalation_Stories.jpg"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/8793546-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Exhalation: Stories (2014)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20149336W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "stross-2005-accelerando",
+   "title": "Accelerando",
+   "year": 2005,
+   "authors": "Charles Stross",
+   "field": "sfworks",
+   "sub": "cyberpunk",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL2465670W",
+   "idea_en": "Three generations through the technological singularity.",
+   "idea_zh": "三代人穿越技术奇点。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/284259-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Accelerando (1900)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL2465670W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "watts-2006-blindsight",
+   "title": "Blindsight",
+   "year": 2006,
+   "authors": "Peter Watts",
+   "field": "sfworks",
+   "sub": "cyberpunk",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL8514692W",
+   "idea_en": "First contact with intelligence that is not conscious.",
+   "idea_zh": "与“没有意识的智能”的第一次接触。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/524560-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Blindsight (2006)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL8514692W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "leckie-2013-ancillary-justice",
+   "title": "Ancillary Justice",
+   "year": 2013,
+   "authors": "Ann Leckie",
+   "field": "sfworks",
+   "sub": "cyberpunk",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL17062644W",
+   "idea_en": "A starship AI reduced to a single human body seeks revenge.",
+   "idea_zh": "被缩减到单个人类身体中的星舰 AI 寻求复仇。",
+   "lenses": [
+    "ai",
+    "feminist"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/7355949-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Ancillary Justice (2013)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL17062644W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "ishiguro-2021-klara-sun",
+   "title": "Klara and the Sun",
+   "year": 2021,
+   "authors": "Kazuo Ishiguro",
+   "field": "sfworks",
+   "sub": "cyberpunk",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL20883297W",
+   "idea_en": "An 'Artificial Friend' observes the family she is bought to serve.",
+   "idea_zh": "一个“人工朋友”观察她被买来服务的那个家庭。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/10648686-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Klara and the Sun (2019)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20883297W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "doctorow-2008-little-brother",
+   "title": "Little Brother",
+   "year": 2008,
+   "authors": "Cory Doctorow",
+   "field": "sfworks",
+   "sub": "cyberpunk",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL5734718W",
+   "idea_en": "Teenagers resist a surveillance state after a terrorist attack on San Francisco.",
+   "idea_zh": "旧金山遭恐袭后，青少年对抗监控国家。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Little_Brother_illustration_by_Richard_Wilkinson_01.jpg",
+     "kind": "photo",
+     "credit": "Richard Wilkinson, uploaded to Flickr by Richard Wilkinson from London, UK",
+     "licence": "CC BY-SA 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Little_Brother_illustration_by_Richard_Wilkinson_01.jpg"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/5728633-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Little Brother (2008)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL5734718W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "robinson-2020-ministry-future",
+   "title": "The Ministry for the Future",
+   "year": 2020,
+   "authors": "Kim Stanley Robinson",
+   "field": "sfworks",
+   "sub": "climate",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL21680947W",
+   "idea_en": "A UN agency for future generations, a deadly heatwave and the policies of the following decades.",
+   "idea_zh": "一个代表子孙后代的联合国机构、一场致命热浪，以及此后几十年的政策。",
+   "lenses": [
+    "ecology",
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Ministry_for_the_Future_with_stickies.jpg/1280px-Ministry_for_the_Future_with_stickies.jpg",
+     "kind": "photo",
+     "credit": "Bryan Alexander",
+     "licence": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Ministry_for_the_Future_with_stickies.jpg"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/10477770-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Ministry for the Future (2020)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL21680947W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "robinson-1992-red-mars",
+   "title": "Red Mars",
+   "year": 1992,
+   "authors": "Kim Stanley Robinson",
+   "field": "sfworks",
+   "sub": "climate",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL81665W",
+   "idea_en": "The first book of the Mars trilogy: terraforming as politics.",
+   "idea_zh": "火星三部曲第一部：作为政治的地球化改造。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/382552-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Red Mars (1992)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL81665W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "robinson-2017-new-york-2140",
+   "title": "New York 2140",
+   "year": 2017,
+   "authors": "Kim Stanley Robinson",
+   "field": "sfworks",
+   "sub": "climate",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL17937993W",
+   "idea_en": "A half-drowned Manhattan where finance and flooding meet.",
+   "idea_zh": "半淹没的曼哈顿，金融与洪水在此相遇。",
+   "lenses": [
+    "ecology",
+    "city"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8595447-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of New York 2140 (2017)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL17937993W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "butler-1993-parable-sower",
+   "title": "Parable of the Sower",
+   "year": 1993,
+   "authors": "Octavia E. Butler",
+   "field": "sfworks",
+   "sub": "climate",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL35623W",
+   "idea_en": "A young woman founds a new faith, Earthseed, amid climate and social collapse in the 2020s.",
+   "idea_zh": "在 2020 年代的气候与社会崩溃中，一位年轻女性创立了新的信仰“地之种”。",
+   "lenses": [
+    "black",
+    "ecology"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/10466266-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Parable of the Sower (1993)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL35623W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "bacigalupi-2009-windup-girl",
+   "title": "The Windup Girl",
+   "year": 2009,
+   "authors": "Paolo Bacigalupi",
+   "field": "sfworks",
+   "sub": "climate",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL15000756W",
+   "idea_en": "A post-oil Bangkok of calorie companies and gene-hacked crops.",
+   "idea_zh": "后石油时代的曼谷：卡路里公司与基因改造作物。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/6463375-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Windup Girl (2009)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL15000756W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "atwood-2003-oryx-crake",
+   "title": "Oryx and Crake",
+   "year": 2003,
+   "authors": "Margaret Atwood",
+   "field": "sfworks",
+   "sub": "climate",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL675722W",
+   "idea_en": "Corporate biotech ends humanity and leaves engineered 'Crakers'.",
+   "idea_zh": "企业生物技术终结人类，留下被设计出来的“秧鸡人”。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/12507658-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Oryx and Crake (2002)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL675722W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "vandermeer-2014-annihilation",
+   "title": "Annihilation",
+   "year": 2014,
+   "authors": "Jeff VanderMeer",
+   "field": "sfworks",
+   "sub": "climate",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL17268007W",
+   "idea_en": "Area X, a zone where nature rewrites everything that enters.",
+   "idea_zh": "X 区域：一片会改写一切进入者的自然。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8408974-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Annihilation (2014)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL17268007W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "chambers-2021-psalm-wild-built",
+   "title": "A Psalm for the Wild-Built",
+   "year": 2021,
+   "authors": "Becky Chambers",
+   "field": "sfworks",
+   "sub": "climate",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL22561871W",
+   "idea_en": "A tea monk and a robot in a world where robots walked away to live in the wild.",
+   "idea_zh": "一位茶僧与一个机器人，在机器人离开人类、去野外生活的世界里相遇。",
+   "also": [
+    "futurisms"
+   ],
+   "lenses": [
+    "ecology",
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/10476616-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of A Psalm for the Wild-Built (2021)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL22561871W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "leguin-1985-always-coming-home",
+   "title": "Always Coming Home",
+   "year": 1985,
+   "authors": "Ursula K. Le Guin",
+   "field": "sfworks",
+   "sub": "climate",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL59846W",
+   "idea_en": "An ethnography of the Kesh, a people who 'might be going to have lived' in a future California.",
+   "idea_zh": "对克什人的民族志：一个“可能将会曾经生活在”未来加州的民族。",
+   "lenses": [
+    "ecology",
+    "indigenous"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/6938605-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Always Coming Home (1985)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL59846W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "brunner-1972-sheep-look-up",
+   "title": "The Sheep Look Up",
+   "year": 1972,
+   "authors": "John Brunner",
+   "field": "sfworks",
+   "sub": "climate",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL3521965W",
+   "idea_en": "An America poisoned by pollution, a pioneering ecological dystopia.",
+   "idea_zh": "被污染毒害的美国：一部开创性的生态反乌托邦。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/958487-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Sheep Look Up (1972)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL3521965W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "liu-2008-three-body-problem",
+   "title": "三体 (The Three-Body Problem)",
+   "year": 2008,
+   "authors": "刘慈欣 (Liu Cixin)",
+   "field": "sfworks",
+   "sub": "global",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL16314245W",
+   "idea_en": "Contact with the Trisolarans begins during the Cultural Revolution; the first Asian novel to win the Hugo (2015).",
+   "idea_zh": "与三体文明的接触始于文化大革命；首部获得雨果奖（2015）的亚洲长篇小说。",
+   "lenses": [
+    "chinese"
+   ],
+   "concept": "dark forest",
+   "concept_zh": "黑暗森林",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/10526598-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of 三体 (The Three-Body Problem) (2008)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL16314245W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "liu-2000-wandering-earth",
+   "title": "流浪地球 (The Wandering Earth)",
+   "year": 2000,
+   "authors": "刘慈欣 (Liu Cixin)",
+   "field": "sfworks",
+   "sub": "global",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/The_Wandering_Earth_(novella)",
+   "idea_en": "Humanity moves the whole Earth out of the solar system with giant engines.",
+   "idea_zh": "人类用巨大的发动机推动整个地球离开太阳系。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "The Wandering Earth (novella)",
+     "year": 2001,
+     "description": "Novella by Cixin Liu"
+    }
+   }
+  },
+  {
+   "id": "hao-2014-folding-beijing",
+   "title": "北京折叠 (Folding Beijing)",
+   "year": 2014,
+   "authors": "郝景芳 (Hao Jingfang)",
+   "field": "sfworks",
+   "sub": "global",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Folding_Beijing",
+   "idea_en": "A city that folds into three spaces for three classes on a 48-hour cycle; Hugo Award 2016.",
+   "idea_zh": "一座城市按 48 小时周期折叠成三个空间，分给三个阶层；2016 年雨果奖。",
+   "lenses": [
+    "chinese",
+    "city"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Folding Beijing",
+     "year": 2014,
+     "description": "Novelette by Hao Jingfang"
+    }
+   }
+  },
+  {
+   "id": "chen-2013-waste-tide",
+   "title": "荒潮 (Waste Tide)",
+   "year": 2013,
+   "authors": "陈楸帆 (Chen Qiufan)",
+   "field": "sfworks",
+   "sub": "global",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL20159299W",
+   "idea_en": "E-waste workers on Silicon Isle and a 'waste girl' turned cyborg.",
+   "idea_zh": "硅屿上的电子垃圾工人，以及一个变成赛博格的“垃圾女孩”。",
+   "lenses": [
+    "chinese",
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8804529-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of 荒潮 (Waste Tide) (2019)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20159299W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "lee-2021-ai-2041-ten-visions",
+   "title": "AI 2041: Ten Visions for Our Future",
+   "year": 2021,
+   "authors": "Kai-Fu Lee, Chen Qiufan",
+   "field": "sfworks",
+   "sub": "global",
+   "kind": "book",
+   "venue": "Currency",
+   "source_url": "https://openlibrary.org/works/OL25089156W",
+   "idea_en": "Ten stories by Chen Qiufan paired with Kai-Fu Lee's analyses of AI technologies twenty years out.",
+   "idea_zh": "陈楸帆的十个故事，配以李开复对二十年后 AI 技术的分析。",
+   "also": [
+    "ai",
+    "practice"
+   ],
+   "lenses": [
+    "ai",
+    "chinese"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/11968134-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of AI 2041: Ten Visions for Our Future (2021)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL25089156W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "liu-2011-paper-menagerie",
+   "title": "The Paper Menagerie",
+   "year": 2011,
+   "authors": "Ken Liu",
+   "field": "sfworks",
+   "sub": "global",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/The_Paper_Menagerie",
+   "idea_en": "Origami animals folded by a Chinese mother come alive; the first work to win the Hugo, Nebula and World Fantasy awards.",
+   "idea_zh": "一位中国母亲折的纸动物活了起来；第一部同时获得雨果、星云与世界奇幻奖的作品。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Ken_Liu_2016.jpg",
+     "kind": "portrait",
+     "credit": "Ken Liu, photo: Larry D. Moore",
+     "licence": "CC BY 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Ken_Liu_2016.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "liu-2016-invisible-planets",
+   "title": "Invisible Planets: Contemporary Chinese Science Fiction in Translation",
+   "year": 2016,
+   "authors": "Ken Liu (ed. and tr.)",
+   "field": "sfworks",
+   "sub": "global",
+   "kind": "book",
+   "venue": "Tor Books",
+   "source_url": "https://openlibrary.org/works/OL19385981W",
+   "idea_en": "The anthology that introduced contemporary Chinese SF to English readers.",
+   "idea_zh": "向英语读者介绍中国当代科幻的选集。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8496280-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Invisible Planets: Contemporary Chinese Science Fiction in Translation (2016)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19385981W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "okorafor-2015-binti",
+   "title": "Binti",
+   "year": 2015,
+   "authors": "Nnedi Okorafor",
+   "field": "sfworks",
+   "sub": "global",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL19519421W",
+   "idea_en": "A Himba girl leaves Earth for a galactic university.",
+   "idea_zh": "一位辛巴族女孩离开地球，前往银河大学。",
+   "also": [
+    "futurisms"
+   ],
+   "lenses": [
+    "black"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8503955-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Binti (2017)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19519421W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "thompson-2016-rosewater",
+   "title": "Rosewater",
+   "year": 2016,
+   "authors": "Tade Thompson",
+   "field": "sfworks",
+   "sub": "global",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL19763347W",
+   "idea_en": "An alien biodome in Nigeria and the 'sensitives' who can read minds.",
+   "idea_zh": "尼日利亚的一座外星生物穹顶，以及能读心的“感知者”。",
+   "lenses": [
+    "black"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/14330969-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Rosewater (2017)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19763347W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "beukes-2010-zoo-city",
+   "title": "Zoo City",
+   "year": 2010,
+   "authors": "Lauren Beukes",
+   "field": "sfworks",
+   "sub": "global",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL14981524W",
+   "idea_en": "In Johannesburg, criminals are bonded to animal familiars.",
+   "idea_zh": "在约翰内斯堡，罪犯与动物“魔宠”绑定在一起。",
+   "lenses": [
+    "black",
+    "city"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Lauren_Beukes_and_Tytti_Viinikainen_02.jpg/1280px-Lauren_Beukes_and_Tytti_Viinikainen_02.jpg",
+     "kind": "photo",
+     "credit": "Johan Jönsson (Julle)",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Lauren_Beukes_and_Tytti_Viinikainen_02.jpg"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/6667498-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Zoo City (2010)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL14981524W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "itoh-2008-harmony",
+   "title": "ハーモニー (Harmony)",
+   "year": 2008,
+   "authors": "伊藤計劃 (Project Itoh)",
+   "field": "sfworks",
+   "sub": "global",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Project_Itoh",
+   "idea_en": "A medical utopia of total health surveillance and the end of consciousness.",
+   "idea_zh": "一个全面健康监控的医疗乌托邦，以及意识的终结。",
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Project Itoh",
+     "year": null,
+     "description": "Japanese fiction writer"
+    }
+   }
+  },
+  {
+   "id": "dimaline-2017-marrow-thieves",
+   "title": "The Marrow Thieves",
+   "year": 2017,
+   "authors": "Cherie Dimaline",
+   "field": "sfworks",
+   "sub": "global",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL19662791W",
+   "idea_en": "Indigenous people are hunted for their bone marrow, which holds the ability to dream.",
+   "idea_zh": "原住民因骨髓中保存着做梦的能力而遭到猎捕。",
+   "also": [
+    "futurisms"
+   ],
+   "lenses": [
+    "indigenous"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9384062-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Marrow Thieves (2017)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19662791W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "roanhorse-2018-trail-lightning",
+   "title": "Trail of Lightning",
+   "year": 2018,
+   "authors": "Rebecca Roanhorse",
+   "field": "sfworks",
+   "sub": "global",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL19747909W",
+   "idea_en": "A monster hunter in Dinétah after a climate apocalypse.",
+   "idea_zh": "气候末日之后，迪内塔（纳瓦霍）土地上的怪物猎人。",
+   "lenses": [
+    "indigenous"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9384029-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Trail of Lightning (2018)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19747909W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  }
+ ],
+ "leads": [],
+ "dropped": []
+}

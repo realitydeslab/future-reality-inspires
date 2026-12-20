@@ -1,0 +1,581 @@
+{
+ "flechtheim-1966-history-futurology": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "flechtheim-1970-futurologie-der-kampf-um": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bell-1973-coming-post-industrial-society": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Coming of Post-Industrial Society"
+  }
+ ],
+ "mchale-1976-futures-studies-international-survey": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "helmer-1959-epistemology-inexact-sciences": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "galtung-1967-future-international-system": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "mead-1957-towards-more-vivid-utopias": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "masse-1965-le-plan-ou-l": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "jantsch-1969-perspectives-planning": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "Perspectives of planning",
+     [
+      "Symposium on Long-Range Forecasting and Planning (1968 Bellagio)"
+     ],
+     1969
+    ],
+    [
+     "Perspectives of planning",
+     [
+      "OECD Working Symposium on Long-Range Forecasting and Planning Bellagio, Italy 1968."
+     ],
+     1969
+    ],
+    [
+     "Perspectives of planning",
+     [
+      "Organisation for Economic Co-operation and Development. Working Symposium on Long-Range Forecasting and Planning"
+     ],
+     1969
+    ]
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "richta-1966-civilizace-na-rozcesti-civilization": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "emery-1965-causal-texture-organizational-environments": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kauffman-1976-teaching-future-guide-future": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "The Devotional Bible for Dads",
+     [
+      "Bible"
+     ],
+     1200
+    ],
+    [
+     "Revelation X",
+     [
+      "J. R. Dobbs",
+      "Ivan Stang",
+      "The SubGenius Foundation",
+      "J.R. 'Bob' Dobbs",
+      "Paul Mavrides"
+     ],
+     1994
+    ],
+    [
+     "Touch the Future... Teach!",
+     [
+      "Carlos F. Diaz, Carol Marra Pelletier, Eugene F. Provenzo Jr."
+     ],
+     2006
+    ]
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "dror-1969-prediction-political-feasibility": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "jungk-1969-mankind-2000": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "dator-2009-alternative-futures-at-manoa": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "sardar-2010-namesake-futures-futures-studies": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "elsevier-1968-futures": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "elsevier-1969-technological-forecasting-social-change": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "tamkang-1996-journal-futures-studies": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "emerald-1999-foresight": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "sage-2009-world-futures-review": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "springer-2013-european-journal-futures-research": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "wiley-2019-futures-foresight-science": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "futuribles-1975-futuribles": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "glenn-2006-futures-research-methodology-version": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "person:fred-polak": [
+  {
+   "what": "person-wiki",
+   "title": "Fred Polak",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:bertrand-de-jouvenel": [
+  {
+   "what": "person-wiki",
+   "title": "Bertrand de Jouvenel",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:gaston-berger": [
+  {
+   "what": "person-wiki",
+   "title": "Gaston Berger",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:robert-jungk": [
+  {
+   "what": "person-wiki",
+   "title": "Robert Jungk",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:herman-kahn": [
+  {
+   "what": "person-wiki",
+   "title": "Herman Kahn",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:daniel-bell": [
+  {
+   "what": "person-wiki",
+   "title": "Daniel Bell",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:dennis-gabor": [
+  {
+   "what": "person-wiki",
+   "title": "Dennis Gabor",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:john-mchale": [
+  {
+   "what": "person-wiki",
+   "title": "John McHale (artist)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:magda-cordell-mchale": [
+  {
+   "what": "person-wiki",
+   "title": "Magda Cordell McHale",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:alvin-toffler": [
+  {
+   "what": "person-wiki",
+   "title": "Alvin Toffler",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:heidi-toffler": [
+  {
+   "what": "person-wiki",
+   "title": "es:Heidi Toffler",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:eleonora-barbieri-masini": [
+  {
+   "what": "person-wiki",
+   "title": "it:Eleonora Barbieri Masini",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:johan-galtung": [
+  {
+   "what": "person-wiki",
+   "title": "Johan Galtung",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:elise-boulding": [
+  {
+   "what": "person-wiki",
+   "title": "Elise M. Boulding",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:kenneth-e-boulding": [
+  {
+   "what": "person-wiki",
+   "title": "Kenneth E. Boulding",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:igor-bestuzhev-lada": [
+  {
+   "what": "person-wiki",
+   "title": "ru:Бестужев-Лада, Игорь Васильевич",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:yujiro-hayashi": [
+  {
+   "what": "person-wiki",
+   "title": "ja:林雄二郎",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:yoneji-masuda": [
+  {
+   "what": "person-wiki",
+   "title": "Yoneji Masuda",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:tadao-umesao": [
+  {
+   "what": "person-wiki",
+   "title": "Tadao Umesao",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:hidetoshi-kato": [
+  {
+   "what": "person-wiki",
+   "title": "ja:加藤秀俊",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:radovan-richta": [
+  {
+   "what": "person-wiki",
+   "title": "Radovan Richta",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:pierre-masse": [
+  {
+   "what": "person-wiki",
+   "title": "Pierre Massé",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:erich-jantsch": [
+  {
+   "what": "person-wiki",
+   "title": "Erich Jantsch",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:hasan-ozbekhan": [
+  {
+   "what": "person-wiki",
+   "title": "Hasan Özbekhan",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:willis-harman": [
+  {
+   "what": "person-wiki",
+   "title": "Willis Harman",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:roy-amara": [
+  {
+   "what": "person-wiki",
+   "title": "Roy Amara",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:edward-cornish": [
+  {
+   "what": "person-wiki",
+   "title": "Edward Cornish",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:harrison-brown": [
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:robert-heilbroner": [
+  {
+   "what": "person-wiki",
+   "title": "Robert Heilbroner",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:margaret-mead": [
+  {
+   "what": "person-wiki",
+   "title": "Margaret Mead",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:w-warren-wagar": [
+  {
+   "what": "person-wiki",
+   "title": "W. Warren Wagar",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:robert-theobald": [
+  {
+   "what": "person-wiki",
+   "title": "Robert Theobald",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:hazel-henderson": [
+  {
+   "what": "person-wiki",
+   "title": "Hazel Henderson",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:thorkil-kristensen": [
+  {
+   "what": "person-wiki",
+   "title": "Thorkil Kristensen",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:fred-emery": [
+  {
+   "what": "person-wiki",
+   "title": "Fred Emery (psychologist)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:eric-trist": [
+  {
+   "what": "person-wiki",
+   "title": "Eric Trist",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:yehezkel-dror": [
+  {
+   "what": "person-wiki",
+   "title": "Yehezkel Dror",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:harold-linstone": [
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:krishan-kumar": [
+  {
+   "what": "person-wiki",
+   "title": "Krishan Kumar (sociologist)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "org:houston-foresight": [
+  {
+   "what": "org-dead-link",
+   "url": "https://www.uh.edu/technology/departments/foresight/",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  }
+ ],
+ "org:tamkang-futures": [
+  {
+   "what": "org-dead-link",
+   "url": "https://future.tku.edu.tw/",
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  }
+ ]
+}

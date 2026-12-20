@@ -1,0 +1,1170 @@
+{
+ "futures": {
+  "flechtheim-1966-history-futurology": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "jungk-1969-mankind-2000": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "dator-2009-alternative-futures-at-manoa": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "oneill-2017-roads-ahead-narratives-shared": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "nakicenovic-2000-special-report-emissions-scenarios": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "dixsondecleve-2022-earth-all-survival-guide": [
+   {
+    "what": "openlibrary",
+    "error": "no Open Library match",
+    "candidates": [
+     [
+      "Summary of Sandrine Dixson-Decleve's Earth for All",
+      [
+       "Irb Media"
+      ],
+      2022
+     ]
+    ]
+   },
+   {
+    "what": "no-visual"
+   }
+  ],
+  "barney-1980-global-2000-report-president": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "elsevier-1968-futures": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "elsevier-1969-technological-forecasting-social-change": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "tamkang-1996-journal-futures-studies": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "emerald-1999-foresight": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "sage-2009-world-futures-review": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "springer-2013-european-journal-futures-research": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "wiley-2019-futures-foresight-science": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "futuribles-1975-futuribles": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "glenn-2006-futures-research-methodology-version": [
+   {
+    "what": "no-visual"
+   }
+  ]
+ },
+ "anticipation": {
+  "unesco-2012-futures-literacy-unesco": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "schacter-2007-remembering-past-imagine-future": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "suddendorf-2007-evolution-foresight-what-is": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "grunberg-1954-predictability-social-events": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "oomen-2022-techniques-futuring-how-imagined": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "brown-2003-sociology-expectations-retrospecting-prospects": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "borup-2006-sociology-expectations-science-technology": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "vanlente-1993-promising-technology-dynamics-expectations": [
+   {
+    "what": "openlibrary",
+    "error": "no Open Library match",
+    "candidates": [
+     [
+      "Practices of innovation and responsibility",
+      [
+       "Diana Bowman",
+       "Anne Dijkstra",
+       "Camilo Fautz",
+       "Julia S. Guivant",
+       "Kornelia Konrad",
+       "Harro van Lente",
+       "Silvia Woll"
+      ],
+      2015
+     ],
+     [
+      "The Conspirators Hierarchy",
+      [
+       "John Coleman"
+      ],
+      1992
+     ],
+     [
+      "A Heritage of Open Air Square Temple Discovered In Russia",
+      null,
+      2010
+     ]
+    ]
+   },
+   {
+    "what": "no-visual"
+   }
+  ],
+  "urry-2016-what-is-future": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "guston-2014-understanding-anticipatory-governance": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "stilgoe-2013-developing-framework-responsible-innovation": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "mager-2021-future-imaginaries-making-governing": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "sebeok-1984-communication-measures-bridge-ten": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "jonas-1979-imperative-responsibility-search-ethics": [
+   {
+    "what": "openlibrary",
+    "error": "no Open Library match",
+    "candidates": [
+     [
+      "Prinzip Verantwortung",
+      [
+       "Hans Jonas"
+      ],
+      1984
+     ],
+     [
+      "Prayer and action",
+      [
+       "Ernest Edward Holmes"
+      ],
+      1911
+     ]
+    ]
+   }
+  ]
+ },
+ "foresight": {
+  "wack-1985-scenarios-uncharted-waters-ahead": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "wack-1985-scenarios-shooting-rapids": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "ramirez-2016-strategic-reframing-oxford-scenario": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "bradfield-2005-origins-evolution-scenario-techniques": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "dalkey-1963-experimental-application-delphi-method": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "gordon-1968-initial-experiments-with-cross": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "long-now-2002-long-bets": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "metaculus-2015-metaculus": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "moore-1965-cramming-more-components-onto": [
+   {
+    "what": "page-unrelated",
+    "url": "https://doi.org/10.1109/N-SSC.2006.4785860",
+    "got": ""
+   }
+  ],
+  "fenn-1995-gartner-hype-cycle": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "hiltunen-2008-future-sign-its-three": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "glenn-futures-wheel": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "molitor-2003-power-change-world-art": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "voros-2003-generic-foresight-process-framework": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "hancock-1994-possible-futures-preferable-futures": [
+   {
+    "what": "page-title",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10132986/",
+    "got": "pubmed.ncbi.nlm.nih.gov",
+    "expect": "Possible futures"
+   },
+   {
+    "what": "no-visual"
+   }
+  ],
+  "curry-2008-seeing-multiple-horizons-connecting": [
+   {
+    "what": "page-unrelated",
+    "url": "https://jfsdigital.org/wp-content/uploads/2014/01/131-A01.pdf",
+    "got": ""
+   },
+   {
+    "what": "no-visual"
+   }
+  ],
+  "robinson-1982-energy-backcasting-proposed-method": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "dreborg-1996-essence-backcasting": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "government-2015-well-being-future-generations": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "eduskunta-1993-committee-future-parliament-finland": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "us-national-1997-global-trends": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "european-2020-strategic-foresight-report": [
+   {
+    "what": "no-visual"
+   }
+  ]
+ },
+ "speculative": {
+  "herron-1964-walking-city": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "superstudio-1969-continuous-monument-architectural-model": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "archizoom-1969-no-stop-city": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "price-1961-fun-palace": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "dunne-2001-placebo-project": [
+   {
+    "what": "archived",
+    "url": "http://dunneandraby.co.uk/content/projects/70/0",
+    "archive": "https://web.archive.org/web/20261004214335/https://dunneandraby.co.uk/content/projects/70/0"
+   }
+  ],
+  "dunne-2007-technological-dreams-series-no": [
+   {
+    "what": "archived",
+    "url": "http://dunneandraby.co.uk/content/projects/10/0",
+    "archive": "https://web.archive.org/web/20260927225930/https://dunneandraby.co.uk/content/projects/10/0"
+   }
+  ],
+  "dunne-2009-designs-overpopulated-planet-foragers": [
+   {
+    "what": "archived",
+    "url": "http://dunneandraby.co.uk/content/projects/510/0",
+    "archive": "https://web.archive.org/web/20261011163222/https://dunneandraby.co.uk/content/projects/510/0"
+   }
+  ],
+  "dunne-2013-united-micro-kingdoms-design": [
+   {
+    "what": "archived",
+    "url": "http://dunneandraby.co.uk/content/projects/666/0",
+    "archive": "https://web.archive.org/web/20261004214335/https://dunneandraby.co.uk/content/projects/666/0"
+   }
+  ],
+  "auger-2001-audio-tooth-implant": [
+   {
+    "what": "archived",
+    "url": "http://www.auger-loizeau.com/projects/toothimplant",
+    "archive": "https://web.archive.org/web/20220926052845/http://www.auger-loizeau.com/projects/toothimplant"
+   }
+  ],
+  "auger-2009-afterlife": [
+   {
+    "what": "archived",
+    "url": "http://www.auger-loizeau.com/projects/afterlife",
+    "archive": "https://web.archive.org/web/20220926064139/http://www.auger-loizeau.com/projects/afterlife"
+   }
+  ],
+  "auger-2013-speculative-design-crafting-speculation": [
+   {
+    "what": "person-wiki",
+    "title": "James Auger",
+    "error": "no such Wikipedia page"
+   },
+   {
+    "what": "no-visual"
+   }
+  ],
+  "bratton-2017-terraforming": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "bardzell-2013-what-is-critical-about": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "disalvo-2012-adversarial-design": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "gaver-2003-ambiguity-as-resource-design": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "gaver-1999-design-cultural-probes": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "wakkary-2015-material-speculation-actual-artifacts": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "pierce-2021-tension-with-progression-grasping": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "martins-2014-questioning-critical-speculative-critical": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "tonkinwise-2014-how-we-intend-future": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "schultz-2018-what-is-at-stake": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "irwin-2015-transition-design-proposal-new": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "martins-2014-privilege-oppression-towards-feminist": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "huang-2025-cybroc-cyborgizing-broccoli-longevity": [
+   {
+    "what": "no-visual"
+   }
+  ]
+ },
+ "ai": {
+  "cave-2020-ai-narratives-history-imaginative": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "cave-2020-whiteness-ai": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "cave-2023-imagining-ai-how-world": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "kulveit-2025-gradual-disempowerment-systemic-existential": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "grace-2018-when-will-ai-exceed": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "grace-2024-thousands-ai-authors-future": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "cotra-2020-draft-report-ai-timelines": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "halawi-2024-approaching-human-level-forecasting": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "karger-2024-forecastbench-dynamic-benchmark-ai": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "janus-2022-simulators": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "turner-2025-self-fulfilling-misalignment-data": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "tice-2026-alignment-pretraining-ai-discourse": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "betley-2025-emergent-misalignment-narrow-finetuning": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "cloud-2025-subliminal-learning-language-models": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "shumailov-2024-ai-models-collapse-when": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "herndon-2024-all-media-is-training": [
+   {
+    "what": "openlibrary",
+    "error": "no Open Library match",
+    "candidates": []
+   }
+  ],
+  "park-2023-generative-agents-interactive-simulacra": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "pataranutaporn-2024-future-you-conversation-with": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "hu-2025-protocol-futuring-speculating-second": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "hu-2026-afterlife-delegation-protocol-speculative": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "hu-2026-agent-inheritance-protocol-speculating": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "hu-2026-kami-commons-towards-designing": [
+   {
+    "what": "no-visual"
+   }
+  ]
+ },
+ "designfiction": {
+  "kirby-2010-future-is-now-diegetic": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "bosch-2013-patently-untrue-fleshy-defibrillators": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "hales-2013-design-fictions-introduction-provisional": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "markussen-2013-poetics-design-fiction": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "nova-2014-curious-rituals-gestures-interaction": [
+   {
+    "what": "openlibrary",
+    "error": "no Open Library match",
+    "candidates": []
+   }
+  ],
+  "lindley-2015-back-future-10-years": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "blythe-2014-research-through-design-fiction": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "lindley-2015-game-drones": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "coulton-2017-design-fiction-as-world": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "tanenbaum-2014-design-fictional-interactions-why": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "tanenbaum-2016-limits-our-imagination-design": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "wong-2017-eliciting-values-reflections-by": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "baumer-2018-what-would-you-do": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "wong-2016-when-product-is-still": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "liao-2019-enabling-value-sensitive-ai": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "seymour-2020-does-siri-have-soul": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "crabtree-2024-experiencing-future-mundane-configuring": [
+   {
+    "what": "no-visual"
+   }
+  ]
+ },
+ "experiential": {
+  "hayward-2017-polak-game-where-do": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "montgomery-2016-extrapolation-factory-operator-s": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "jungk-1987-future-workshops-how-create": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "bezold-1978-anticipatory-democracy-people-politics": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "ramos-2006-consciousness-culture-communication-foresight": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "speculative-futures-2014-speculative-futures-community": [
+   {
+    "what": "archived",
+    "url": "https://speculativefutures.org/",
+    "archive": "https://web.archive.org/web/20210416031503/http://speculativefutures.org/"
+   },
+   {
+    "what": "no-visual"
+   }
+  ],
+  "mcgonigal-2010-evoke": [
+   {
+    "what": "archived",
+    "url": "https://www.urgentevoke.com/",
+    "archive": "https://web.archive.org/web/20240423091454/http://www.urgentevoke.com/"
+   }
+  ],
+  "redemption-2011-fate-world": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "elsden-2017-speculative-enactments": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "simeone-2022-immersive-speculative-enactments-bringing": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "oulasvirta-2003-understanding-contexts-by-being": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "dindler-2007-fictional-inquirydesign-collaboration-shared": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "boer-2012-provotypes-participatory-innovation": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "segura-2016-embodied-sketching": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "sanchez-2023-experiential-futures-wild-inform": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "hu-2026-speculating-epiplexity-how-learn": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "hu-2025-composable-life-speculation-decentralized": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "nmaahc-2023-afrofuturism-history-black-futures": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "vonstackelberg-2015-what-world-storyworlds-science": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "zaidi-2019-worldbuilding-science-fiction-foresight": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "cheng-2015-emissaries": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "cheng-2018-emissaries-guide-worlding": [
+   {
+    "what": "openlibrary",
+    "error": "no Open Library match",
+    "candidates": [
+     [
+      "Ian Cheng",
+      [
+       "Raphael Gygax",
+       "Franziska Bigger",
+       "Ian Cheng",
+       "Ian Cheng"
+      ],
+      2015
+     ],
+     [
+      "Ἰλιάς",
+      [
+       "Ὅμηρος"
+      ],
+      1505
+     ],
+     [
+      "The Conspirators Hierarchy",
+      [
+       "John Coleman"
+      ],
+      1992
+     ]
+    ]
+   },
+   {
+    "what": "no-visual"
+   }
+  ],
+  "cheng-2021-life-after-bob": [
+   {
+    "what": "no-visual"
+   }
+  ]
+ },
+ "futurisms": {
+  "fedorov-1906-philosophy-common-task": [
+   {
+    "what": "openlibrary",
+    "error": "no Open Library match",
+    "candidates": [
+     [
+      "The Russian cosmists",
+      [
+       "George M. Young"
+      ],
+      2012
+     ]
+    ]
+   }
+  ],
+  "cote-1910-en-l-2000-france": [
+   {
+    "what": "year",
+    "mine": 1910,
+    "wikidata": 1900,
+    "wiki": "https://en.wikipedia.org/wiki/En_L%27An_2000"
+   }
+  ],
+  "eshun-2003-further-considerations-afrofuturism": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "skawennati-2008-timetravellertm": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "lewis-2018-making-kin-with-machines": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "lek-2016-sinofuturism-18392046-ad": [
+   {
+    "what": "archived",
+    "url": "https://lawrencelek.com/Sinofuturism-1839-2046-AD",
+    "archive": "https://web.archive.org/web/20240315061243/https://lawrencelek.com/Sinofuturism-1839-2046-AD"
+   },
+   {
+    "what": "youtube",
+    "spec": "Sinofuturism (1839 - 2046 AD) Lawrence Lek|Lawrence Lek",
+    "error": "no video from the expected channel",
+    "candidates": [
+     {
+      "id": "ipa5xG1wPl0",
+      "title": "Sinofuturism 中华未来主义 (1839 - 2046 AD) by Lawrence Lek 陆明龙",
+      "channel": "ruse mode"
+     },
+     {
+      "id": "67rfO1VQjH0",
+      "title": "Sinofuturism ​(1839–2046 AD) Artist Talk with Lawrence Lek",
+      "channel": "Visual Arts Centre of Clarington"
+     },
+     {
+      "id": "-Z_Ej9SHVws",
+      "title": "ATC Lecture: Lawrence Lek, \"The Sinofuturist Trilogy\"",
+      "channel": "Berkeley Center for New Media"
+     },
+     {
+      "id": "OIfBxleRbi4",
+      "title": "An edit of the Lawrence Lek Sinofuturism 1hr video essay",
+      "channel": "madxs"
+     }
+    ]
+   }
+  ],
+  "ramirez-2004-deus-ex-machina-tradition": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "ramirez-2008-afrofuturism-chicanafuturism-fictive-kin": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "sansour-2012-nation-estate": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "kelly-2011-protopia": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "bielskyte-2021-protopia-futures": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "cybernetic-culture-2017-ccru-writings-19972003": [
+   {
+    "what": "openlibrary",
+    "error": "no Open Library match",
+    "candidates": []
+   },
+   {
+    "what": "no-visual"
+   }
+  ],
+  "mackay-2014-accelerate-accelerationist-reader": [
+   {
+    "what": "no-visual"
+   }
+  ]
+ },
+ "orgs": {},
+ "practice": {
+  "johnson-2011-science-fiction-prototyping-designing": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "schmitz-2008-survey-human-computer-interaction": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "kohno-2011-science-fiction-prototyping-security": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "mubin-2015-science-fiction-reality-hci": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "jordan-2017-fiction-computer-science-qualitative": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "bonnefon-2016-social-dilemma-autonomous-vehicles": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "awad-2018-moral-machine-experiment": [
+   {
+    "what": "no-visual"
+   }
+  ]
+ },
+ "screen": {
+  "marker-1962-la-jetee": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "kon-2006-paprika": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "kogonada-2021-after-yang": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "james-2015-gravitational-lensing-by-spinning": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "coney-1974-space-is-place": [
+   {
+    "what": "no-visual"
+   }
+  ]
+ },
+ "sftheory": {
+  "suvin-1972-poetics-science-fiction-genre": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "ballard-1962-which-way-inner-space": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "mullen-1973-science-fiction-studies": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "wu-2015-kehuan-wenxue-lungang": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "tao-421-peach-blossom-spring": [
+   {
+    "what": "no-visual"
+   }
+  ]
+ },
+ "sfworks": {
+  "liang-1902-future-new-china": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "lao-1932-cat-country": [
+   {
+    "what": "openlibrary",
+    "error": "no Open Library match",
+    "candidates": []
+   },
+   {
+    "what": "no-visual"
+   }
+  ],
+  "abe-1959-inter-ice-age-4": [
+   {
+    "what": "openlibrary",
+    "error": "no Open Library match",
+    "candidates": [
+     [
+      "Daiyon kampyoki",
+      [
+       "Abe Kōbō"
+      ],
+      1970
+     ],
+     [
+      "Awareness Techniques by  William Swygard",
+      [
+       "William Swygard"
+      ],
+      1971
+     ],
+     [
+      "Tadhkirtal Awliyah (MUSLIM SAINTS AND MYSTICS )",
+      null,
+      2011
+     ]
+    ]
+   }
+  ],
+  "piercy-1976-woman-edge-time": [
+   {
+    "what": "openlibrary",
+    "error": "no Open Library match",
+    "candidates": [
+     [
+      "Marge Piercy",
+      [
+       "Marge Piercy",
+       "Tanya Eby"
+      ],
+      1976
+     ],
+     [
+      "Kvinne ved tidens rand",
+      [
+       "Marge Piercy",
+       "Tone Formo"
+      ],
+      1981
+     ],
+     [
+      "Kvinde ved tidens rand",
+      [
+       "Marge Piercy",
+       "Arne Herløv Petersen"
+      ],
+      1983
+     ]
+    ]
+   },
+   {
+    "what": "no-visual"
+   }
+  ],
+  "komatsu-1973-japan-sinks": [
+   {
+    "what": "openlibrary",
+    "error": "no Open Library match",
+    "candidates": []
+   },
+   {
+    "what": "no-visual"
+   }
+  ],
+  "liu-2000-wandering-earth": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "hao-2014-folding-beijing": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "itoh-2008-harmony": [
+   {
+    "what": "openlibrary",
+    "error": "no Open Library match",
+    "candidates": []
+   },
+   {
+    "what": "no-visual"
+   }
+  ]
+ },
+ "theory": {
+  "koselleck-1979-futures-past-semantics-historical": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "good-1965-speculations-concerning-first-ultraintelligent": [
+   {
+    "what": "no-visual"
+   }
+  ],
+  "frank-2022-intelligence-as-planetary-scale": [
+   {
+    "what": "no-visual"
+   }
+  ]
+ }
+}

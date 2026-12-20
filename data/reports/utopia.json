@@ -1,0 +1,752 @@
+{
+ "tao-421-peach-blossom-spring": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "plato-1871-republic": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Republic (Plato)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "campanella-1623-la-citta-del-sole": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The City of the Sun"
+  }
+ ],
+ "cavendish-1666-description-new-world-called": [
+  {
+   "what": "year",
+   "mine": 1666,
+   "openlibrary": 1992,
+   "ol": "https://openlibrary.org/works/OL1112440W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Blazing World"
+  }
+ ],
+ "depizan-1405-le-livre-de-la": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "The Book of the City of Ladies"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "mercier-1771-l-2440-reve-s": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Year 2440"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "fourier-1808-theorie-des-quatre-mouvements": [
+  {
+   "what": "year",
+   "mine": 1808,
+   "openlibrary": 1841,
+   "ol": "https://openlibrary.org/works/OL13119428W"
+  }
+ ],
+ "owen-1813-new-view-society": [
+  {
+   "what": "year",
+   "mine": 1813,
+   "openlibrary": 1816,
+   "ol": "https://openlibrary.org/works/OL1130192W"
+  }
+ ],
+ "cabet-1840-voyage-en-icarie": [
+  {
+   "what": "year",
+   "mine": 1840,
+   "openlibrary": 1848,
+   "ol": "https://openlibrary.org/works/OL5301219W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Voyage to Icaria"
+  }
+ ],
+ "butler-1872-erewhon": [
+  {
+   "what": "year",
+   "mine": 1872,
+   "openlibrary": 1708,
+   "ol": "https://openlibrary.org/works/OL22364W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Erewhon"
+  }
+ ],
+ "bulwerlytton-1871-coming-race": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "The Coming Race",
+     [
+      "Edward Bulwer Lytton, Baron Lytton"
+     ],
+     1871
+    ],
+    [
+     "Rienzi, the last of the Roman tribunes",
+     [
+      "Edward Bulwer Lytton, Baron Lytton"
+     ],
+     1800
+    ],
+    [
+     "The Parisians",
+     [
+      "Edward Bulwer Lytton, Baron Lytton"
+     ],
+     1850
+    ]
+   ]
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Vril"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "hertzka-1890-freiland-ein-sociales-zukunftsbild": [
+  {
+   "what": "year",
+   "mine": 1890,
+   "openlibrary": 2015,
+   "ol": "https://openlibrary.org/works/OL25071949W"
+  }
+ ],
+ "herzl-1902-altneuland-old-new-land": [
+  {
+   "what": "year",
+   "mine": 1902,
+   "openlibrary": 1900,
+   "ol": "https://openlibrary.org/works/OL1573588W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Old New Land"
+  }
+ ],
+ "chernyshevsky-1863-what-is-be-done": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "Chto delatʹ?",
+     [
+      "Nikolay Gavrilovich Chernyshevsky"
+     ],
+     1863
+    ],
+    [
+     "Автор в романе Н.Г. Чернышевского \"Что делать\"",
+     [
+      "E. A. Podshivalova"
+     ],
+     1983
+    ]
+   ]
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "What Is to Be Done? (novel)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "lane-1880-mizora-prophecy": [
+  {
+   "what": "year",
+   "mine": 1880,
+   "openlibrary": 1890,
+   "ol": "https://openlibrary.org/works/OL469079W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Mizora"
+  }
+ ],
+ "wells-1905-modern-utopia": [
+  {
+   "what": "year",
+   "mine": 1905,
+   "openlibrary": 1900,
+   "ol": "https://openlibrary.org/works/OL52256W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "A Modern Utopia"
+  }
+ ],
+ "wells-1923-men-like-gods": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Men Like Gods"
+  }
+ ],
+ "wells-1933-shape-things-come": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "The Shape of Things to Come"
+  }
+ ],
+ "kang-1935-datong-shu-book-great": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "zh:大同書"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "wu-1905-new-story-stone": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "zh:新石頭記"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "lu-1910-new-china": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "zh:陆士谔"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bihe-1908-new-era": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "zh:新紀元 (小說)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "li-1827-flowers-mirror": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Flowers in the Mirror"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "alfarabi-1985-mabadi-ara-ahl-al": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "Al- farabi on the perfect state",
+     [
+      "Fārābī"
+     ],
+     1985
+    ],
+    [
+     "Al-Farabi on the perfect state",
+     [
+      "Fārābī"
+     ],
+     1982
+    ],
+    [
+     "Al Farabi On the Perfect State",
+     [
+      "Fārābī"
+     ],
+     1985
+    ]
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "tufayl-1671-hayy-ibn-yaqzan-philosophus": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Hayy ibn Yaqdhan"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "griggs-1899-imperium-imperio": [
+  {
+   "what": "year",
+   "mine": 1899,
+   "openlibrary": 1999,
+   "ol": "https://openlibrary.org/works/OL8078406W"
+  }
+ ],
+ "hilton-1933-lost-horizon": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Lost Horizon"
+  }
+ ],
+ "wright-1942-islandia": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Islandia (novel)"
+  }
+ ],
+ "harrington-1656-commonwealth-oceana": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "The Commonwealth of Oceana"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "howells-1894-traveler-from-altruria": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "A Traveler from Altruria"
+  }
+ ],
+ "andreae-1619-reipublicae-christianopolitanae-descriptio-christianopolis": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Christianopolis"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "benson-1907-lord-world": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Lord of the World"
+  }
+ ],
+ "lao-1932-cat-country": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": []
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "donnelly-1890-caesar-s-column-story": [
+  {
+   "what": "year",
+   "mine": 1890,
+   "openlibrary": 1960,
+   "ol": "https://openlibrary.org/works/OL12033988W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Caesar's Column"
+  }
+ ],
+ "london-1908-iron-heel": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Iron Heel"
+  }
+ ],
+ "burdekin-1937-swastika-night": [
+  {
+   "what": "year",
+   "mine": 1937,
+   "openlibrary": 1940,
+   "ol": "https://openlibrary.org/works/OL3928956W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Swastika Night"
+  }
+ ],
+ "boye-1940-kallocain": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Kallocain"
+  }
+ ],
+ "lewis-1935-it-can-t-happen": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "It Can't Happen Here"
+  }
+ ],
+ "rand-1938-anthem": [
+  {
+   "what": "year",
+   "mine": 1938,
+   "openlibrary": 1936,
+   "ol": "https://openlibrary.org/works/OL731737W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Anthem (novella)"
+  }
+ ],
+ "vonnegut-1961-harrison-bergeron": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Harrison Bergeron"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "burgess-1962-clockwork-orange": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "A Clockwork Orange (novel)"
+  }
+ ],
+ "young-1958-rise-meritocracy-18702033": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "The Rise of the Meritocracy"
+  }
+ ],
+ "james-1992-children-men": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "The Children of Men"
+  }
+ ],
+ "ishiguro-2005-never-let-me-go": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Never Let Me Go (novel)"
+  }
+ ],
+ "lowry-1993-giver": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "The Giver"
+  }
+ ],
+ "collins-2008-hunger-games": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "The Hunger Games (novel)"
+  }
+ ],
+ "mccarthy-2006-road": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "The Road"
+  }
+ ],
+ "mandel-2014-station-eleven": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Station Eleven"
+  }
+ ],
+ "eggers-2013-circle": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "The Circle (Eggers novel)"
+  }
+ ],
+ "shteyngart-2010-super-sad-true-love": [
+  {
+   "what": "year",
+   "mine": 2010,
+   "openlibrary": 2001,
+   "ol": "https://openlibrary.org/works/OL15326463W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Super Sad True Love Story"
+  }
+ ],
+ "sorokin-2006-day-oprichnik": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": []
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Day of the Oprichnik"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "tolstaya-2000-slynx": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "The slynx",
+     [
+      "Tatʹi͡ana Tolstai͡a"
+     ],
+     2003
+    ],
+    [
+     "The slynx",
+     [
+      "Tatʹi͡ana Tolstai͡a"
+     ],
+     2007
+    ],
+    [
+     "The Slynx",
+     [
+      "Tatʹi͡ana Tolstai͡a"
+     ],
+     2003
+    ]
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "platonov-1930-foundation-pit": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "The Foundation Pit"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "platonov-1928-chevengur": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Chevengur"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "yoko-1994-memory-police": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": []
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Memory Police"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "yoko-2014-emissary": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "The Last Children of Tokyo"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "saramago-1995-ensaio-sobre-cegueira-blindness": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Blindness (novel)"
+  }
+ ],
+ "brandao-1981-nao-veras-pais-nenhum": [
+  {
+   "what": "year",
+   "mine": 1981,
+   "openlibrary": 1985,
+   "ol": "https://openlibrary.org/works/OL21498507W"
+  }
+ ],
+ "alderman-2016-power": [
+  {
+   "what": "year",
+   "mine": 2016,
+   "openlibrary": 1998,
+   "ol": "https://openlibrary.org/works/OL17607742W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "The Power (Alderman novel)"
+  }
+ ],
+ "towfik-2008-utopia": [
+  {
+   "what": "year",
+   "mine": 2008,
+   "openlibrary": 2010,
+   "ol": "https://openlibrary.org/works/OL20131278W"
+  }
+ ],
+ "aziz-2013-queue": [
+  {
+   "what": "year",
+   "mine": 2013,
+   "openlibrary": 2016,
+   "ol": "https://openlibrary.org/works/OL20032707W"
+  }
+ ],
+ "rabie-2014-otared": [
+  {
+   "what": "year",
+   "mine": 2014,
+   "openlibrary": 2016,
+   "ol": "https://openlibrary.org/works/OL21130968W"
+  }
+ ],
+ "chan-2009-fat-years": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": []
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "The Fat Years"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "akbar-2017-leila": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Leila (novel)"
+  }
+ ],
+ "padmanabhan-1997-harvest": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Harvest (play)"
+  }
+ ],
+ "moore-1982-v-vendetta": [
+  {
+   "what": "year",
+   "mine": 1982,
+   "openlibrary": 1988,
+   "ol": "https://openlibrary.org/works/OL2897797W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "V for Vendetta"
+  }
+ ],
+ "piercy-1976-woman-edge-time": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "Marge Piercy",
+     [
+      "Marge Piercy",
+      "Tanya Eby"
+     ],
+     1976
+    ],
+    [
+     "Kvinne ved tidens rand",
+     [
+      "Marge Piercy",
+      "Tone Formo"
+     ],
+     1981
+    ],
+    [
+     "Kvinde ved tidens rand",
+     [
+      "Marge Piercy",
+      "Arne Herløv Petersen"
+     ],
+     1983
+    ]
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ]
+}

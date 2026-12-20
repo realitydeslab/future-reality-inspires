@@ -1,0 +1,186 @@
+{
+ "batch": "methods",
+ "orgs": [
+  {
+   "id": "global-business-network",
+   "name": "Global Business Network",
+   "type": "company",
+   "fields": [
+    "methods"
+   ],
+   "based": "Emeryville, California (1987–2013)",
+   "based_zh": "加州埃默里维尔（1987–2013）",
+   "url": "",
+   "description": "Scenario consultancy founded by Peter Schwartz, Jay Ogilvy, Stewart Brand, Napier Collyns and Lawrence Wilkinson; it spread the 2×2 scenario matrix.",
+   "description_zh": "由 Peter Schwartz、Jay Ogilvy、Stewart Brand、Napier Collyns 与 Lawrence Wilkinson 创办的情景咨询公司，推广了 2×2 情景矩阵。",
+   "people": [
+    "Peter Schwartz",
+    "Jay Ogilvy",
+    "Stewart Brand",
+    "Napier Collyns"
+   ],
+   "founded": 1987
+  },
+  {
+   "id": "good-judgment",
+   "name": "Good Judgment Inc",
+   "type": "company",
+   "fields": [
+    "methods"
+   ],
+   "based": "New York",
+   "based_zh": "纽约",
+   "url": "https://goodjudgment.com/",
+   "description": "Company spun out of the Good Judgment Project that sells forecasts from its superforecasters and runs the public Good Judgment Open.",
+   "description_zh": "从良好判断项目衍生出的公司，出售超级预测者的预测，并运营公开的 Good Judgment Open。",
+   "people": [
+    "Philip E. Tetlock",
+    "Barbara Mellers"
+   ],
+   "known_for": [
+    "The Good Judgment Project"
+   ],
+   "image": {
+    "url": "https://goodjudgment.com/wp-content/uploads/2023/09/services-banner-img2.jpg",
+    "kind": "lab",
+    "credit": "© Good Judgment",
+    "licence": "© Good Judgment, from their site",
+    "source": "https://goodjudgment.com/"
+   }
+  },
+  {
+   "id": "metaculus",
+   "name": "Metaculus",
+   "type": "community",
+   "fields": [
+    "methods"
+   ],
+   "based": "Santa Cruz, California (online)",
+   "based_zh": "加州圣克鲁兹（线上）",
+   "url": "https://www.metaculus.com/",
+   "description": "Online forecasting community and aggregation engine, with long-running question series on AI, science and geopolitics.",
+   "description_zh": "在线预测社区与汇总引擎，长期就 AI、科学与地缘政治设题。",
+   "founded": 2015
+  },
+  {
+   "id": "forecasting-research-institute",
+   "name": "Forecasting Research Institute",
+   "type": "institute",
+   "fields": [
+    "methods"
+   ],
+   "based": "United States",
+   "based_zh": "美国",
+   "url": "https://forecastingresearch.org/",
+   "description": "Research institute, co-founded by Philip Tetlock, that tests how forecasting can inform high-stakes decisions such as existential risk.",
+   "description_zh": "由 Philip Tetlock 共同创办的研究机构，研究预测如何为存在性风险等高风险决策提供依据。",
+   "people": [
+    "Philip E. Tetlock",
+    "Ezra Karger"
+   ]
+  },
+  {
+   "id": "international-futures-forum",
+   "name": "International Futures Forum",
+   "type": "community",
+   "fields": [
+    "methods"
+   ],
+   "based": "Aberdour, Scotland (founded 2001)",
+   "based_zh": "苏格兰阿伯多尔（2001 年成立）",
+   "url": "https://www.internationalfuturesforum.com/",
+   "description": "Scottish charity that developed Three Horizons practice and other tools for 'transformative innovation'.",
+   "description_zh": "苏格兰慈善机构，发展了三地平线实践与其他“变革性创新”工具。",
+   "people": [
+    "Graham Leicester",
+    "Bill Sharpe",
+    "Anthony Hodgson"
+   ],
+   "founded": 2001
+  },
+  {
+   "id": "reos-partners",
+   "name": "Reos Partners",
+   "type": "company",
+   "fields": [
+    "methods"
+   ],
+   "based": "Cambridge MA, Geneva, Johannesburg and elsewhere",
+   "based_zh": "剑桥（麻省）、日内瓦、约翰内斯堡等地",
+   "url": "https://reospartners.com/",
+   "description": "Social enterprise co-founded by Adam Kahane that runs transformative scenario projects with divided stakeholders.",
+   "description_zh": "由 Adam Kahane 共同创办的社会企业，与分歧各方一起开展变革性情景项目。",
+   "people": [
+    "Adam Kahane"
+   ],
+   "image": {
+    "url": "https://reospartners.com/hubfs/Website%20Homepage%20Featured%20Image.png",
+    "kind": "lab",
+    "credit": "© Reos Partners",
+    "licence": "© Reos Partners, from their site",
+    "source": "https://reospartners.com/"
+   }
+  },
+  {
+   "id": "the-natural-step",
+   "name": "The Natural Step",
+   "type": "institute",
+   "fields": [
+    "methods"
+   ],
+   "based": "Stockholm (founded 1989)",
+   "based_zh": "斯德哥尔摩（1989 年成立）",
+   "url": "https://thenaturalstep.org/",
+   "description": "Swedish non-profit that teaches backcasting from sustainability principles to firms and municipalities.",
+   "description_zh": "瑞典非营利组织，向企业与市政当局传授从可持续原则出发的回溯法。",
+   "people": [
+    "Karl-Henrik Robèrt"
+   ],
+   "founded": 1989,
+   "image": {
+    "url": "https://s0.wp.com/i/blank.jpg",
+    "kind": "lab",
+    "credit": "© The Natural Step",
+    "licence": "© The Natural Step, from their site",
+    "source": "https://thenaturalstep.org/"
+   }
+  },
+  {
+   "id": "trend-union",
+   "name": "Trend Union",
+   "type": "studio",
+   "fields": [
+    "methods"
+   ],
+   "based": "Paris",
+   "based_zh": "巴黎",
+   "url": "https://www.trendunion.com/",
+   "description": "Li Edelkoort's trend-forecasting studio, known for its seasonal trend books for fashion, textiles and interiors.",
+   "description_zh": "Li Edelkoort 的趋势预测工作室，以面向时尚、纺织与室内的季节趋势书闻名。",
+   "people": [
+    "Lidewij Edelkoort"
+   ]
+  },
+  {
+   "id": "wgsn",
+   "name": "WGSN",
+   "type": "company",
+   "fields": [
+    "methods"
+   ],
+   "based": "London (founded 1998)",
+   "based_zh": "伦敦（1998 年成立）",
+   "url": "https://www.wgsn.com/",
+   "description": "Online trend-forecasting service for fashion and consumer goods, founded in London in 1998.",
+   "description_zh": "面向时尚与消费品的在线趋势预测服务，1998 年在伦敦创办。",
+   "founded": 1998,
+   "image": {
+    "url": "https://media.wgsn.com/publicsite/public/theme/wgsn-homepage-thumb.jpg",
+    "kind": "lab",
+    "credit": "© WGSN",
+    "licence": "© WGSN, from their site",
+    "source": "https://www.wgsn.com:443/en"
+   }
+  }
+ ]
+}

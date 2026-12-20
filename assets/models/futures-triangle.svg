@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">The futures triangle: pull of the future, push of the present and weight of history</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="f0" d="M400 90L630 400H170Z"/><path class="ln" d="M400 90L630 400H170Z"/>
+  <path class="sa" d="M400 284V122" marker-end="url(#arr)"/>
+  <path class="sb" d="M196 386L382 304" marker-end="url(#arr)"/>
+  <path class="sd" d="M416 305L600 388" marker-end="url(#arr)"/>
+  <circle class="fa" cx="400" cy="90" r="12"/><circle class="sa" cx="400" cy="90" r="12"/>
+  <circle class="fb" cx="170" cy="400" r="12"/><circle class="sb" cx="170" cy="400" r="12"/>
+  <circle class="fd" cx="630" cy="400" r="12"/><circle class="sd" cx="630" cy="400" r="12"/>
+  <circle class="dot" cx="400" cy="297" r="6"/>
+  <text x="400" y="50" text-anchor="middle" class="t-a" data-en="Pull of the future" data-zh="未来的拉力">Pull of the future</text>
+  <text x="400" y="68" text-anchor="middle" class="t-s" data-en="images of the future" data-zh="未来图像">images of the future</text>
+  <text x="170" y="436" text-anchor="middle" class="t-b" data-en="Push of the present" data-zh="当下的推力">Push of the present</text>
+  <text x="170" y="455" text-anchor="middle" class="t-s" data-en="drivers and trends" data-zh="驱动力与趋势">drivers and trends</text>
+  <text x="630" y="436" text-anchor="middle" class="t-d" data-en="Weight of history" data-zh="历史的重量">Weight of history</text>
+  <text x="630" y="455" text-anchor="middle" class="t-s" data-en="barriers to change" data-zh="变革的阻碍">barriers to change</text>
+  <path class="ln-soft" d="M400 306V352"/>
+  <text x="400" y="374" text-anchor="middle" class="t-h" data-en="Plausible future" data-zh="可信的未来">Plausible future</text>
+  <text x="28" y="476" text-anchor="start" class="t-s" data-en="after Inayatullah 2002, 2008" data-zh="据 Inayatullah（2002、2008）重绘">after Inayatullah 2002, 2008</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Knowns and unknowns: what we know or do not know, crossed with whether we are aware of it</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <rect class="fa" x="190" y="78" width="276" height="170" rx="6"/>
+  <rect class="fd" x="478" y="78" width="276" height="170" rx="6"/>
+  <rect class="fc" x="190" y="260" width="276" height="170" rx="6"/>
+  <rect class="fb" x="478" y="260" width="276" height="170" rx="6"/>
+  <text x="328" y="56" text-anchor="middle" class="t-h" data-en="aware of it" data-zh="意识到">aware of it</text>
+  <text x="616" y="56" text-anchor="middle" class="t-h" data-en="not aware of it" data-zh="没意识到">not aware of it</text>
+  <text x="178" y="168" text-anchor="end" class="t-h" data-en="we know" data-zh="我们知道">we know</text>
+  <text x="178" y="350" text-anchor="end" class="t-h" data-en="we don&#x27;t know" data-zh="我们不知道">we don't know</text>
+  <text x="328" y="160" text-anchor="middle" class="t-a" data-en="Known knowns" data-zh="已知的已知">Known knowns</text>
+  <text x="328" y="182" text-anchor="middle" class="t-s" data-en="facts we rely on" data-zh="我们依赖的事实">facts we rely on</text>
+  <text x="616" y="160" text-anchor="middle" class="t-d" data-en="Unknown knowns" data-zh="未知的已知">Unknown knowns</text>
+  <text x="616" y="182" text-anchor="middle" class="t-s" data-en="what we know but disavow" data-zh="知道却不肯承认的">what we know but disavow</text>
+  <text x="328" y="342" text-anchor="middle" class="t-c" data-en="Known unknowns" data-zh="已知的未知">Known unknowns</text>
+  <text x="328" y="364" text-anchor="middle" class="t-s" data-en="risks, open questions" data-zh="风险与悬而未决的问题">risks, open questions</text>
+  <text x="616" y="342" text-anchor="middle" class="t-b" data-en="Unknown unknowns" data-zh="未知的未知">Unknown unknowns</text>
+  <text x="616" y="364" text-anchor="middle" class="t-s" data-en="wild cards, black swans" data-zh="外卡、黑天鹅">wild cards, black swans</text>
+  <text x="28" y="476" text-anchor="start" class="t-s" data-en="after Luft &amp; Ingham 1955; Rumsfeld 2002; Žižek 2004" data-zh="据 Luft 与 Ingham（1955）、Rumsfeld（2002）、Žižek（2004）重绘">after Luft &amp; Ingham 1955; Rumsfeld 2002; Žižek 2004</text>
+</svg>

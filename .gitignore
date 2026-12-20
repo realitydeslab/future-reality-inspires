@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+# internal working notes
+task_plan.md
+notes.md
+temp/
+plan/
+.claude/logs/
+# local caches and generated previews
+data/cache/
+data/*.log
+data/shots/_sheet-*.png
+data/shots/models/

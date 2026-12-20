@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">The Limits to Growth standard run, 1900–2100, drawn as schematic shapes</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="ln" d="M80 420H740" marker-end="url(#arr)"/>
+  <path class="ln-soft" d="M80 414V426"/><path class="ln-soft" d="M400 414V426"/><path class="ln-soft" d="M720 414V426"/>
+  <text x="80" y="446" text-anchor="middle" class="t-s" data-en="1900" data-zh="1900">1900</text>
+  <text x="400" y="446" text-anchor="middle" class="t-s" data-en="2000" data-zh="2000">2000</text>
+  <text x="720" y="446" text-anchor="middle" class="t-s" data-en="2100" data-zh="2100">2100</text>
+  <path class="ln-dash" d="M310 318V412"/>
+  <text x="310" y="306" text-anchor="middle" class="t-s" data-en="1972" data-zh="1972">1972</text>
+  <path class="sc" d="M80 90C280 92 360 110 430 170C500 235 580 300 720 330"/>
+  <path class="ln" d="M80 395C250 388 380 340 460 250C510 195 540 180 570 185C620 195 680 230 720 250" stroke-width="2.25"/>
+  <path class="sb" d="M80 362C250 355 380 310 430 250C455 222 475 225 500 270C550 355 640 375 720 380"/>
+  <path class="sa" d="M80 404C260 400 370 360 420 250C440 205 460 200 480 250C530 370 640 398 720 402"/>
+  <path class="sd" d="M80 413C300 411 430 400 500 330C540 290 560 280 580 300C630 350 680 385 720 392"/>
+  <path class="sc" d="M110 140H140"/>
+  <text x="150" y="145" text-anchor="start" class="t-c" data-en="nonrenewable resources" data-zh="不可再生资源">nonrenewable resources</text>
+  <path class="ln" d="M110 165H140" stroke-width="2.25"/>
+  <text x="150" y="170" text-anchor="start" data-en="population" data-zh="人口">population</text>
+  <path class="sb" d="M110 190H140"/>
+  <text x="150" y="195" text-anchor="start" class="t-b" data-en="food per person" data-zh="人均粮食">food per person</text>
+  <path class="sa" d="M110 215H140"/>
+  <text x="150" y="220" text-anchor="start" class="t-a" data-en="industrial output per person" data-zh="人均工业产出">industrial output per person</text>
+  <path class="sd" d="M110 240H140"/>
+  <text x="150" y="245" text-anchor="start" class="t-d" data-en="pollution" data-zh="污染">pollution</text>
+  <text x="28" y="474" text-anchor="start" class="t-s" data-en="schematic, after Meadows et al. 1972, fig. 35; no scales, as in the original" data-zh="示意，据 Meadows 等（1972）图 35；与原图一样不标刻度">schematic, after Meadows et al. 1972, fig. 35; no scales, as in the original</text>
+</svg>

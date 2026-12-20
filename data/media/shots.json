@@ -1,0 +1,134 @@
+{
+ "unesco-2012-futures-literacy-unesco": {
+  "images": [
+   {
+    "url": "local:data/shots/unesco-2012-futures-literacy-unesco.png",
+    "kind": "screenshot",
+    "credit": "Screenshot of unesco.org",
+    "licence": "© unesco.org; screenshot of the work's own page",
+    "source": "https://www.unesco.org/en/futures-literacy"
+   }
+  ]
+ },
+ "cheng-2015-emissaries": {
+  "images": [
+   {
+    "url": "local:data/shots/cheng-2015-emissaries.png",
+    "kind": "screenshot",
+    "credit": "Screenshot of iancheng.com",
+    "licence": "© iancheng.com; screenshot of the work's own page",
+    "source": "http://iancheng.com/emissaries"
+   }
+  ]
+ },
+ "cheng-2021-life-after-bob": {
+  "images": [
+   {
+    "url": "local:data/shots/cheng-2021-life-after-bob.png",
+    "kind": "screenshot",
+    "credit": "Screenshot of iancheng.com",
+    "licence": "© iancheng.com; screenshot of the work's own page",
+    "source": "http://iancheng.com/"
+   }
+  ]
+ },
+ "long-now-2002-long-bets": {
+  "images": [
+   {
+    "url": "local:data/shots/long-now-2002-long-bets.png",
+    "kind": "screenshot",
+    "credit": "Screenshot of longbets.org",
+    "licence": "© longbets.org; screenshot of the work's own page",
+    "source": "https://longbets.org/"
+   }
+  ]
+ },
+ "glenn-futures-wheel": {
+  "images": [
+   {
+    "url": "local:data/shots/glenn-futures-wheel.png",
+    "kind": "screenshot",
+    "credit": "Screenshot of millennium-project.org",
+    "licence": "© millennium-project.org; screenshot of the work's own page",
+    "source": "https://www.millennium-project.org/publications-2/futures-research-methodology-version-3-0/"
+   }
+  ]
+ },
+ "european-2020-strategic-foresight-report": {
+  "images": [
+   {
+    "url": "local:data/shots/european-2020-strategic-foresight-report.png",
+    "kind": "screenshot",
+    "credit": "Screenshot of commission.europa.eu",
+    "licence": "© commission.europa.eu; screenshot of the work's own page",
+    "source": "https://commission.europa.eu/strategy-and-policy/strategic-planning/strategic-foresight_en"
+   }
+  ]
+ },
+ "tamkang-1996-journal-futures-studies": {
+  "images": [
+   {
+    "url": "local:data/shots/tamkang-1996-journal-futures-studies.png",
+    "kind": "screenshot",
+    "credit": "Screenshot of jfsdigital.org",
+    "licence": "© jfsdigital.org; screenshot of the work's own page",
+    "source": "https://jfsdigital.org/"
+   }
+  ]
+ },
+ "futuribles-1975-futuribles": {
+  "images": [
+   {
+    "url": "local:data/shots/futuribles-1975-futuribles.png",
+    "kind": "screenshot",
+    "credit": "Screenshot of futuribles.com",
+    "licence": "© futuribles.com; screenshot of the work's own page",
+    "source": "https://www.futuribles.com/"
+   }
+  ]
+ },
+ "glenn-2006-futures-research-methodology-version": {
+  "images": [
+   {
+    "url": "local:data/shots/glenn-2006-futures-research-methodology-version.png",
+    "kind": "screenshot",
+    "credit": "Screenshot of millennium-project.org",
+    "licence": "© millennium-project.org; screenshot of the work's own page",
+    "source": "https://www.millennium-project.org/publications-2/futures-research-methodology-version-3-0/"
+   }
+  ]
+ },
+ "skawennati-2008-timetravellertm": {
+  "images": [
+   {
+    "url": "local:data/shots/skawennati-2008-timetravellertm.png",
+    "kind": "screenshot",
+    "credit": "Screenshot of timetravellertm.com",
+    "licence": "© timetravellertm.com; screenshot of the work's own page",
+    "source": "https://www.timetravellertm.com/"
+   }
+  ]
+ },
+ "kelly-2011-protopia": {
+  "images": [
+   {
+    "url": "local:data/shots/kelly-2011-protopia.png",
+    "kind": "screenshot",
+    "credit": "Screenshot of kk.org",
+    "licence": "© kk.org; screenshot of the work's own page",
+    "source": "https://kk.org/thetechnium/protopia/"
+   }
+  ]
+ },
+ "dunne-2013-united-micro-kingdoms-design": {
+  "images": [
+   {
+    "url": "local:data/shots/dunne-2013-united-micro-kingdoms-design.png",
+    "kind": "screenshot",
+    "credit": "Screenshot of dunneandraby.co.uk",
+    "licence": "© dunneandraby.co.uk; screenshot of the work's own page (archived)",
+    "source": "https://web.archive.org/web/20261004214335/https://dunneandraby.co.uk/content/projects/666/0"
+   }
+  ]
+ }
+}

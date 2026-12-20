@@ -1,0 +1,1410 @@
+{
+ "version": 2,
+ "fields": [
+  {
+   "id": "history",
+   "en": "History of the Future",
+   "zh": "未来的历史",
+   "axis": "period",
+   "desc_en": "How the future became something people study and design: from prophecy and divination, through the idea of progress, to the first futurologists, and the historians who have told this story.",
+   "desc_zh": "未来如何变成可以研究、可以设计的对象：从预言与占卜，经由“进步”的观念，到最早的未来学者，以及讲述这段历史的史学家。",
+   "subs": [
+    {
+     "id": "premodern",
+     "en": "Prophecy, divination & eschatology (before 1750)",
+     "zh": "预言、占卜与末世论（1750 年以前）",
+     "desc_en": "Oracles, almanacs, apocalypses and cyclical histories: futures that were fated, revealed or repeated.",
+     "desc_zh": "神谕、历书、启示录与循环史观：被注定、被启示或周而复始的未来。"
+    },
+    {
+     "id": "progress",
+     "en": "Progress & the open future (1750–1900)",
+     "zh": "进步与开放的未来（1750–1900）",
+     "desc_en": "The Enlightenment turns the future into open time: progress, the first novels set in the future, statistics, Malthus, Marx and the scientific romance.",
+     "desc_zh": "启蒙运动把未来变成开放的时间：进步观、最早以未来为背景的小说、统计学、马尔萨斯、马克思与科学传奇。"
+    },
+    {
+     "id": "early",
+     "en": "Early futurology & planning (1900–1945)",
+     "zh": "早期未来学与规划（1900–1945）",
+     "desc_en": "Wells calls for a science of the future; five-year plans, technocracy, the To-day and To-morrow books, social trend reports and the word 'futurology'.",
+     "desc_zh": "Wells 呼吁建立关于未来的科学；五年计划、技术统治论、“今日与明日”丛书、社会趋势报告，以及 futurology 一词的诞生。"
+    },
+    {
+     "id": "historiography",
+     "en": "Histories of the future",
+     "zh": "关于未来的历史研究",
+     "desc_en": "Scholarship on how past societies imagined, predicted and governed the future, and histories of futures studies itself.",
+     "desc_zh": "研究过去的社会如何想象、预测与治理未来的学术著作，以及未来学自身的历史。"
+    }
+   ]
+  },
+  {
+   "id": "theory",
+   "en": "Theory of the Future",
+   "zh": "未来的理论",
+   "axis": "concept",
+   "desc_en": "How philosophy and the social sciences think about the future: time and modernity, anticipation, expectations and imaginaries, risk and pre-emption, and the sense that the future has been lost.",
+   "desc_zh": "哲学与社会科学如何思考未来：时间与现代性、预期、期望与想象、风险与先发制人，以及“未来已经失落”的感受。",
+   "subs": [
+    {
+     "id": "time",
+     "en": "Time, history & modernity",
+     "zh": "时间、历史与现代性",
+     "desc_en": "Koselleck's horizon of expectation, Bloch's not-yet, present futures and future presents, regimes of historicity and social acceleration.",
+     "desc_zh": "Koselleck 的期待视域、Bloch 的“尚未”、当下的未来与未来的当下、历史性的体制与社会加速。"
+    },
+    {
+     "id": "anticipation",
+     "en": "Anticipation & prospection",
+     "zh": "预期与前瞻心理",
+     "desc_en": "Anticipatory systems, anticipation studies and futures literacy, and the psychology of how minds simulate the future.",
+     "desc_zh": "预期系统、预期研究与未来素养，以及心智如何模拟未来的心理学。"
+    },
+    {
+     "id": "expectations",
+     "en": "Expectations, promises & hype",
+     "zh": "期望、承诺与炒作",
+     "desc_en": "The sociology of expectations, fictional expectations in the economy, promissory science and the hype cycle.",
+     "desc_zh": "期望社会学、经济中的虚构预期、承诺式科学与炒作周期。"
+    },
+    {
+     "id": "imaginaries",
+     "en": "Social & sociotechnical imaginaries",
+     "zh": "社会想象与社会技术想象",
+     "desc_en": "Collectively held visions of desirable futures, from Castoriadis and Taylor to Jasanoff and Kim, and the imaginaries of Silicon Valley.",
+     "desc_zh": "集体持有的可欲未来图景：从 Castoriadis、Taylor 到 Jasanoff 与 Kim，以及硅谷的想象。"
+    },
+    {
+     "id": "risk",
+     "en": "Risk, precaution & pre-emption",
+     "zh": "风险、预防与先发制人",
+     "desc_en": "Acting on futures before they arrive: risk society, the precautionary principle, preparedness, pre-emption, premediation and predictive governance.",
+     "desc_zh": "在未来到来之前对它采取行动：风险社会、预防原则、应急准备、先发制人、预媒介化与预测式治理。"
+    },
+    {
+     "id": "lost",
+     "en": "Lost futures & the end of the future",
+     "zh": "失落的未来与未来的终结",
+     "desc_en": "The end of history, the slow cancellation of the future, hauntology, presentism, apocalypse and 'no future'.",
+     "desc_zh": "历史的终结、未来的缓慢取消、幽灵学、当下主义、末日与“没有未来”。"
+    }
+   ]
+  },
+  {
+   "id": "hyperstition",
+   "en": "Self-fulfilling Futures & Hyperstition",
+   "zh": "自我实现的未来与超信",
+   "axis": "mechanism",
+   "desc_en": "Futures that help bring themselves about: self-fulfilling prophecies, performative models, hyperstition and accelerationism, fictions that became products, and stories about AI that end up inside AI.",
+   "desc_zh": "促成自身实现的未来：自我实现的预言、述行的模型、超信（hyperstition）与加速主义、变成产品的虚构，以及最终进入 AI 内部的关于 AI 的故事。",
+   "subs": [
+    {
+     "id": "prophecy",
+     "en": "Self-fulfilling & self-defeating prophecy",
+     "zh": "自我实现与自我否定的预言",
+     "desc_en": "The Thomas theorem, Merton, Popper's Oedipus effect, Pygmalion, bank runs and reflexivity: predictions that change what they predict.",
+     "desc_zh": "托马斯定理、Merton、Popper 的俄狄浦斯效应、皮格马利翁效应、挤兑与反身性：会改变预测对象的预测。"
+    },
+    {
+     "id": "performativity",
+     "en": "Performativity & techniques of futuring",
+     "zh": "述行性与造未来的技术",
+     "desc_en": "Models, roadmaps and expectations as engines rather than cameras: Austin, Callon, MacKenzie, Moore's law and the practices that make a future authoritative.",
+     "desc_zh": "模型、路线图与预期是引擎而非照相机：Austin、Callon、MacKenzie、摩尔定律，以及让某个未来变得权威的实践。"
+    },
+    {
+     "id": "ccru",
+     "en": "Hyperstition, accelerationism & theory-fiction",
+     "zh": "超信、加速主义与理论虚构",
+     "desc_en": "The CCRU's word for fictions that make themselves real, its sources and afterlives, and the accelerationisms. Described, not endorsed.",
+     "desc_zh": "CCRU 用来指“使自身成真的虚构”的词，它的来源与余波，以及各种加速主义。本站只作描述，不表认同。"
+    },
+    {
+     "id": "sfreal",
+     "en": "Fictions that became real",
+     "zh": "成真的虚构",
+     "desc_en": "Cyberspace, the metaverse, the communicator and the Torment Nexus: stories and films that became product roadmaps, policies or warnings ignored.",
+     "desc_zh": "赛博空间、元宇宙、通讯器与“折磨枢纽”：变成产品路线图、政策或被无视的警告的小说与电影。"
+    },
+    {
+     "id": "loop",
+     "en": "Hyperstition in the AI training loop",
+     "zh": "AI 训练回路中的超信",
+     "desc_en": "What is written about AI becomes training data for AI: simulators and personas, self-fulfilling misalignment, alignment pretraining and model collapse.",
+     "desc_zh": "关于 AI 的书写会成为 AI 的训练数据：模拟器与人格、自我实现的失准、对齐预训练与模型崩溃。"
+    }
+   ]
+  },
+  {
+   "id": "futures",
+   "en": "Futures Studies",
+   "zh": "未来学",
+   "axis": "school",
+   "desc_en": "The discipline itself: the founding books of 1945–1980, the schools and theories that followed, its decolonial and feminist critics, its handbooks and journals, and the best-selling futurists.",
+   "desc_zh": "学科本身：1945–1980 年的奠基著作、其后的学派与理论、去殖民与女性主义的批评者、手册与期刊，以及畅销的未来学家。",
+   "subs": [
+    {
+     "id": "founders",
+     "en": "The founding canon (1945–1980)",
+     "zh": "奠基经典（1945–1980）",
+     "desc_en": "Polak, de Jouvenel, Berger, Jungk, Kahn, Bell, Gabor, McHale, Toffler, Masini, Galtung and the first futures institutions.",
+     "desc_zh": "Polak、de Jouvenel、Berger、Jungk、Kahn、Bell、Gabor、McHale、Toffler、Masini、Galtung 与最早的未来研究机构。"
+    },
+    {
+     "id": "schools",
+     "en": "Schools & theories",
+     "zh": "学派与理论",
+     "desc_en": "Alternative futures and the Manoa school, critical and integral futures, causal layered analysis, la prospective, the Finnish school and postnormal times.",
+     "desc_zh": "替代未来与 Manoa 学派、批判与整合未来学、因果层次分析、法国 la prospective、芬兰学派与后常态时代。"
+    },
+    {
+     "id": "global",
+     "en": "Decolonial, feminist & non-Western futures studies",
+     "zh": "去殖民、女性主义与非西方的未来学",
+     "desc_en": "Who gets to define the future: Sardar, Nandy, Inayatullah, Masini, Boulding, Milojević, the Bariloche model, and futures work in Asia, Africa, Latin America and the Islamic world.",
+     "desc_zh": "谁有权定义未来：Sardar、Nandy、Inayatullah、Masini、Boulding、Milojević、巴里洛切模型，以及亚洲、非洲、拉丁美洲与伊斯兰世界的未来研究。"
+    },
+    {
+     "id": "handbooks",
+     "en": "Handbooks, journals & the knowledge base",
+     "zh": "手册、期刊与知识库",
+     "desc_en": "Where the field is collected and taught: the knowledge base, method handbooks, textbooks, journals and reviews of the field.",
+     "desc_zh": "这个领域被汇编与讲授的地方：知识库、方法手册、教科书、期刊与学科综述。"
+    },
+    {
+     "id": "popular",
+     "en": "Popular futurism",
+     "zh": "大众未来学",
+     "desc_en": "The books that told the public what was coming, from Future Shock and Megatrends to The Singularity Is Near and Homo Deus.",
+     "desc_zh": "告诉公众“将要发生什么”的书：从《未来的冲击》《大趋势》到《奇点临近》《未来简史》。"
+    }
+   ]
+  },
+  {
+   "id": "methods",
+   "en": "Foresight Methods",
+   "zh": "前瞻方法",
+   "axis": "method family",
+   "desc_en": "The working tools: scenarios, forecasting and Delphi, scanning for signals, the cones, horizons and layers used to map futures, and ways of envisioning futures together.",
+   "desc_zh": "工具箱：情景、预测与德尔菲、信号扫描、用来绘制未来的锥、地平线与层次，以及一起构想未来的方法。",
+   "subs": [
+    {
+     "id": "scenarios",
+     "en": "Scenarios",
+     "zh": "情景",
+     "desc_en": "From Kahn's scenarios and Shell's intuitive logics to la prospective, transformative scenario planning and scenario typologies.",
+     "desc_zh": "从 Kahn 的情景与壳牌的直觉逻辑法，到法国 la prospective、变革性情景规划与情景类型学。"
+    },
+    {
+     "id": "forecasting",
+     "en": "Forecasting, Delphi & prediction markets",
+     "zh": "预测、德尔菲与预测市场",
+     "desc_en": "Delphi and cross-impact, technology forecasting, the psychology of prediction, forecasting tournaments and prediction markets.",
+     "desc_zh": "德尔菲与交叉影响分析、技术预测、预测的心理学、预测锦标赛与预测市场。"
+    },
+    {
+     "id": "scanning",
+     "en": "Scanning, trends & weak signals",
+     "zh": "扫描、趋势与弱信号",
+     "desc_en": "Environmental and horizon scanning, weak signals, emerging issues, megatrends, wild cards and trend forecasting.",
+     "desc_zh": "环境扫描与地平线扫描、弱信号、新兴议题、大趋势、黑天鹅式的意外与趋势预测。"
+    },
+    {
+     "id": "frameworks",
+     "en": "Cones, horizons, layers & backcasting",
+     "zh": "未来锥、地平线、层次与回溯",
+     "desc_en": "The source texts of the best-known frameworks: the futures cone, Three Horizons, causal layered analysis, the futures triangle, the futures wheel and backcasting.",
+     "desc_zh": "最著名框架的原始文献：未来锥、三地平线、因果层次分析、未来三角、未来轮与回溯法。"
+    },
+    {
+     "id": "visioning",
+     "en": "Visioning & participatory foresight",
+     "zh": "愿景与参与式前瞻",
+     "desc_en": "Future workshops, future search, imaging workshops, anticipatory democracy, Futures Literacy Labs and Future Design.",
+     "desc_zh": "未来工作坊、未来探索会议、意象工作坊、预期民主、未来素养实验室与“未来设计”。"
+    }
+   ]
+  },
+  {
+   "id": "institutions",
+   "en": "Foresight in Institutions",
+   "zh": "机构中的前瞻",
+   "axis": "kind of institution",
+   "desc_en": "Where foresight is done for a living: governments and parliaments, international organisations, companies and consultancies, the military and intelligence services, and the long-range visions of states.",
+   "desc_zh": "以前瞻为职业的地方：政府与议会、国际组织、企业与咨询公司、军队与情报机构，以及国家的长期愿景。",
+   "subs": [
+    {
+     "id": "government",
+     "en": "Governments & parliaments",
+     "zh": "政府与议会",
+     "desc_en": "Foresight units, technology assessment offices, parliamentary committees for the future and anticipatory governance.",
+     "desc_zh": "前瞻机构、技术评估办公室、议会的未来委员会与预期治理。"
+    },
+    {
+     "id": "international",
+     "en": "International organisations",
+     "zh": "国际组织",
+     "desc_en": "The UN, UNESCO, the OECD and the EU: futures literacy, strategic foresight reports and the Summit of the Future.",
+     "desc_zh": "联合国、联合国教科文组织、经合组织与欧盟：未来素养、战略前瞻报告与未来峰会。"
+    },
+    {
+     "id": "corporate",
+     "en": "Corporate & consulting foresight",
+     "zh": "企业与咨询业的前瞻",
+     "desc_en": "Shell, the Global Business Network, the Institute for the Future, trend agencies and the research on corporate foresight.",
+     "desc_zh": "壳牌、Global Business Network、未来研究所（IFTF）、趋势机构，以及关于企业前瞻的研究。"
+    },
+    {
+     "id": "security",
+     "en": "Security, military & intelligence foresight",
+     "zh": "安全、军事与情报前瞻",
+     "desc_en": "RAND and nuclear strategy, wargames, Global Trends, NATO and defence futures: the oldest client of the scenario.",
+     "desc_zh": "RAND 与核战略、兵棋推演、《全球趋势》、北约与国防未来：情景方法最老的客户。"
+    },
+    {
+     "id": "national",
+     "en": "National visions & long-range plans",
+     "zh": "国家愿景与长期规划",
+     "desc_en": "Five-year plans, Vision 2030s, Society 5.0, Agenda 2063 and new cities announced as futures.",
+     "desc_zh": "五年计划、各种“2030 愿景”、Society 5.0、《2063 年议程》，以及被当作未来来宣布的新城。"
+    }
+   ]
+  },
+  {
+   "id": "planetary",
+   "en": "Planetary & Long-term Futures",
+   "zh": "行星与长期未来",
+   "axis": "scale",
+   "desc_en": "Futures at the scale of the planet and of centuries: world models and limits, climate scenarios, sustainability transitions, collapse and existential risk, obligations to future generations, and objects built for deep time.",
+   "desc_zh": "行星尺度与世纪尺度的未来：世界模型与增长的极限、气候情景、可持续转型、崩溃与生存风险、对子孙后代的义务，以及为深时而造的物件。",
+   "subs": [
+    {
+     "id": "worldmodels",
+     "en": "World models & limits",
+     "zh": "世界模型与极限",
+     "desc_en": "World Dynamics, The Limits to Growth and their rivals and critics: the first computer models of the whole world's future.",
+     "desc_zh": "《世界动力学》《增长的极限》及其对手与批评者：最早为整个世界的未来建立的计算机模型。"
+    },
+    {
+     "id": "climate",
+     "en": "Climate & Earth-system scenarios",
+     "zh": "气候与地球系统情景",
+     "desc_en": "IPCC emissions scenarios, shared socioeconomic pathways, planetary boundaries and tipping points.",
+     "desc_zh": "IPCC 排放情景、共享社会经济路径、行星边界与临界点。"
+    },
+    {
+     "id": "transitions",
+     "en": "Sustainability transitions & good Anthropocenes",
+     "zh": "可持续转型与“好的人类世”",
+     "desc_en": "Our Common Future, doughnut economics, transition movements, degrowth and efforts to imagine futures worth wanting on a hot planet.",
+     "desc_zh": "《我们共同的未来》、甜甜圈经济学、转型运动、去增长，以及在变热的星球上想象值得向往的未来的努力。"
+    },
+    {
+     "id": "xrisk",
+     "en": "Collapse & existential risk",
+     "zh": "崩溃与生存风险",
+     "desc_en": "Nuclear winter and the Doomsday Clock, the collapse of complex societies, global catastrophic risk and existential risk studies.",
+     "desc_zh": "核冬天与末日时钟、复杂社会的崩溃、全球灾难性风险与生存风险研究。"
+    },
+    {
+     "id": "ethics",
+     "en": "Long-termism & future generations",
+     "zh": "长期主义与子孙后代",
+     "desc_en": "What the present owes the future: Jonas, Parfit, discounting, longtermism and its critics, and laws and commissioners for future generations.",
+     "desc_zh": "当下对未来负有什么义务：Jonas、Parfit、贴现、长期主义及其批评者，以及为子孙后代设立的法律与专员。"
+    },
+    {
+     "id": "deeptime",
+     "en": "Deep-time artefacts & messages",
+     "zh": "深时物件与讯息",
+     "desc_en": "Clocks, libraries, records, seed vaults and warning markers designed to last thousands of years.",
+     "desc_zh": "为延续数千年而设计的时钟、图书馆、唱片、种子库与警示标记。"
+    }
+   ]
+  },
+  {
+   "id": "speculative",
+   "en": "Speculative & Critical Design",
+   "zh": "思辨与批判设计",
+   "axis": "period",
+   "desc_en": "Design that asks questions instead of solving problems: its precursors in visionary architecture and radical design, critical design at the Royal College of Art, the Design Interactions generation, practice since 2015, and the theory and critique around it.",
+   "desc_zh": "提出问题而非解决问题的设计：愿景建筑与激进设计中的先声、皇家艺术学院的批判设计、Design Interactions 一代、2015 年以来的实践，以及围绕它的理论与批评。",
+   "subs": [
+    {
+     "id": "precursors",
+     "en": "Visionary & radical design (before 1990)",
+     "zh": "愿景建筑与激进设计（1990 年以前）",
+     "desc_en": "Paper architecture, megastructures, Italian radical design and anti-design: Archigram, Superstudio, the Metabolists, Fuller, Constant and Papanek.",
+     "desc_zh": "纸上建筑、巨构、意大利激进设计与反设计：Archigram、Superstudio、新陈代谢派、Fuller、Constant 与 Papanek。"
+    },
+    {
+     "id": "critical",
+     "en": "Critical design (1990–2004)",
+     "zh": "批判设计（1990–2004）",
+     "desc_en": "Dunne and Raby name critical design at the RCA; ludic, reflective and interrogative design; early critical objects about electronic life.",
+     "desc_zh": "Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性与诘问式设计；最早关于电子生活的批判物件。"
+    },
+    {
+     "id": "rca",
+     "en": "The Design Interactions generation (2005–2015)",
+     "zh": "Design Interactions 一代（2005–2015）",
+     "desc_en": "The RCA programme and its graduates turn to biotechnology, bodies, robots and policy: the projects most people mean by 'speculative design'.",
+     "desc_zh": "皇家艺术学院的这个项目及其毕业生转向生物技术、身体、机器人与政策：人们说“思辨设计”时最常指的那批作品。"
+    },
+    {
+     "id": "after",
+     "en": "Speculative design since 2015",
+     "zh": "2015 年以来的思辨设计",
+     "desc_en": "Immersive installations, speculative architecture and film, climate futures, speculative design in government and industry, and practice beyond Europe.",
+     "desc_zh": "沉浸式装置、思辨建筑与影像、气候未来、政府与产业中的思辨设计，以及欧洲之外的实践。"
+    },
+    {
+     "id": "theory",
+     "en": "Theory & methods",
+     "zh": "理论与方法",
+     "desc_en": "The books and papers that define the practice: Hertzian Tales, Speculative Everything, Auger, Malpass, DiSalvo, discursive design and critical design in HCI.",
+     "desc_zh": "界定这一实践的著作与论文：Hertzian Tales、Speculative Everything、Auger、Malpass、DiSalvo、话语设计，以及人机交互中的批判设计。"
+    },
+    {
+     "id": "critique",
+     "en": "Critiques & decolonising design",
+     "zh": "批评与去殖民设计",
+     "desc_en": "Whose futures are being speculated: the 2014 critiques of privilege, defuturing, decolonising design, design justice and designs for the pluriverse.",
+     "desc_zh": "被思辨的是谁的未来：2014 年对特权的批评、去未来化、去殖民设计、设计正义与多元世界的设计。"
+    }
+   ]
+  },
+  {
+   "id": "designfiction",
+   "en": "Design Fiction",
+   "zh": "设计虚构",
+   "axis": "form",
+   "desc_en": "Objects and films that suspend disbelief about change: the definitions, the made-up catalogues and devices, corporate vision videos and concept products, and design fiction as a research method in HCI.",
+   "desc_zh": "让人暂时搁置对变化的怀疑的物件与影片：定义、虚构的目录与设备、企业愿景视频与概念产品，以及作为人机交互研究方法的设计虚构。",
+   "subs": [
+    {
+     "id": "origins",
+     "en": "Origins & definitions",
+     "zh": "起源与定义",
+     "desc_en": "Sterling, Bleecker, Kirby's diegetic prototypes, the future mundane and the first typologies of design fiction.",
+     "desc_zh": "Sterling、Bleecker、Kirby 的叙事原型、“未来的日常”与最早的设计虚构类型学。"
+    },
+    {
+     "id": "artefacts",
+     "en": "Design-fiction artefacts & films",
+     "zh": "设计虚构的物件与影片",
+     "desc_en": "Catalogues, newspapers, packaging and short films from futures that do not exist: TBD Catalog, HYPER-REALITY, Slaughterbots, EPIC 2014.",
+     "desc_zh": "来自并不存在的未来的目录、报纸、包装与短片：TBD Catalog、HYPER-REALITY、Slaughterbots、EPIC 2014。"
+    },
+    {
+     "id": "vision",
+     "en": "Vision videos & concept products",
+     "zh": "愿景视频与概念产品",
+     "desc_en": "How industry rehearses its futures in public: the Memex and Dynabook, Knowledge Navigator, concept cars and the corporate vision video.",
+     "desc_zh": "产业如何公开预演自己的未来：Memex 与 Dynabook、Knowledge Navigator、概念车与企业愿景视频。"
+    },
+    {
+     "id": "hci",
+     "en": "Design fiction & futuring in HCI",
+     "zh": "人机交互中的设计虚构与未来化",
+     "desc_en": "Fictional abstracts, design-fiction probes, participatory design fiction and the debate on who gets to future in computing research.",
+     "desc_zh": "虚构摘要、设计虚构探针、参与式设计虚构，以及计算研究中“谁有权未来化”的争论。"
+    }
+   ]
+  },
+  {
+   "id": "experiential",
+   "en": "Experiential & Immersive Futures",
+   "zh": "体验式与沉浸式未来",
+   "axis": "form",
+   "desc_en": "Futures you can walk into: experiential futures, speculative enactments and embodied methods, futures games and simulations, worldbuilding, and the world's fairs and museums that stage tomorrow.",
+   "desc_zh": "可以走进去的未来：体验式未来、思辨演绎与具身方法、未来游戏与模拟、世界构建，以及上演明天的世博会与博物馆。",
+   "subs": [
+    {
+     "id": "xf",
+     "en": "Experiential futures",
+     "zh": "体验式未来",
+     "desc_en": "Candy and Dunagan's practice of making futures tangible in the street, the gallery and the boardroom, and its relatives in guerrilla and immersive scenario work.",
+     "desc_zh": "Candy 与 Dunagan 把未来做成街头、展厅与会议室里可触之物的实践，以及游击式与沉浸式情景工作中的同类。"
+    },
+    {
+     "id": "enactment",
+     "en": "Speculative enactments & embodied futures",
+     "zh": "思辨演绎与具身未来",
+     "desc_en": "People act inside a speculation: informance, experience prototyping, user enactments, speculative enactments, immersive design fiction and larp.",
+     "desc_zh": "人在思辨之中行动：表演式设计、体验原型、用户演绎、思辨演绎、沉浸式设计虚构与实况角色扮演。"
+    },
+    {
+     "id": "games",
+     "en": "Futures games & simulations",
+     "zh": "未来游戏与模拟",
+     "desc_en": "Games made for thinking about futures: the World Game, foresight card decks, alternate-reality games, policy simulations and tabletop exercises.",
+     "desc_zh": "为思考未来而做的游戏：World Game、前瞻卡牌、侵入式现实游戏、政策模拟与桌面推演。"
+    },
+    {
+     "id": "worldbuilding",
+     "en": "Worldbuilding",
+     "zh": "世界构建",
+     "desc_en": "Building a coherent world first and the stories second: from Tolkien's sub-creation to McDowell's world building, live simulations and collaborative worlds.",
+     "desc_zh": "先造一个自洽的世界，再讲故事：从 Tolkien 的“次创造”到 McDowell 的世界构建、实时模拟与协作世界。"
+    },
+    {
+     "id": "exhibitions",
+     "en": "World's fairs, museums & exhibitions",
+     "zh": "世博会、博物馆与展览",
+     "desc_en": "Futurama and the world's fairs, museums of the future, and the design and art exhibitions that put futures on show.",
+     "desc_zh": "Futurama 与历届世博会、各地的未来博物馆，以及展示未来的设计与艺术展览。"
+    }
+   ]
+  },
+  {
+   "id": "utopia",
+   "en": "Utopia & Dystopia",
+   "zh": "乌托邦与反乌托邦",
+   "axis": "type",
+   "desc_en": "The oldest way of designing another world: utopian texts, dystopias, the critical utopias written since 1945, utopias that were actually built, and utopian studies.",
+   "desc_zh": "设计另一个世界的最古老方式：乌托邦文本、反乌托邦、1945 年以来的批判乌托邦、真的建成的乌托邦，以及乌托邦研究。",
+   "subs": [
+    {
+     "id": "utopias",
+     "en": "Utopian texts (to 1945)",
+     "zh": "乌托邦文本（至 1945）",
+     "desc_en": "From the Peach Blossom Spring and More's Utopia to Bellamy, Morris, Kang Youwei and Wells.",
+     "desc_zh": "从《桃花源记》与 More 的《乌托邦》到 Bellamy、Morris、康有为与 Wells。"
+    },
+    {
+     "id": "dystopias",
+     "en": "Dystopias",
+     "zh": "反乌托邦",
+     "desc_en": "We, Brave New World, Nineteen Eighty-Four and their heirs across languages.",
+     "desc_zh": "《我们》《美丽新世界》《一九八四》及其在各种语言中的后继者。"
+    },
+    {
+     "id": "critical",
+     "en": "Critical utopias (since 1945)",
+     "zh": "批判乌托邦（1945 年以来）",
+     "desc_en": "Utopias that know their own flaws: feminist, ecological, anarchist and post-scarcity worlds from Le Guin and Russ to Banks and Robinson.",
+     "desc_zh": "知道自身缺陷的乌托邦：从 Le Guin、Russ 到 Banks、Robinson 的女性主义、生态、无政府与后稀缺世界。"
+    },
+    {
+     "id": "built",
+     "en": "Built utopias & intentional communities",
+     "zh": "建成的乌托邦与意向社区",
+     "desc_en": "Phalansteries, garden cities, planned capitals, communes and closed ecologies: attempts to live in the future now.",
+     "desc_zh": "法伦斯泰尔、田园城市、规划出来的首都、公社与封闭生态：现在就住进未来的尝试。"
+    },
+    {
+     "id": "studies",
+     "en": "Utopian studies",
+     "zh": "乌托邦研究",
+     "desc_en": "Mannheim, Bloch, Sargent, Levitas, Moylan, Jameson and Wright: what utopia is, what it does and how to use it.",
+     "desc_zh": "Mannheim、Bloch、Sargent、Levitas、Moylan、Jameson 与 Wright：乌托邦是什么、做什么、怎么用。"
+    }
+   ]
+  },
+  {
+   "id": "sfstudies",
+   "en": "Science Fiction Studies",
+   "zh": "科幻研究",
+   "axis": "approach",
+   "desc_en": "How science fiction has been theorised: its poetics and definitions, histories and reference works, critical approaches, the study of Chinese and world SF, writers' own manifestos, and SF's relation to futures studies.",
+   "desc_zh": "科幻如何被理论化：诗学与定义、历史与工具书、批判路径、中国与世界科幻研究、作家自己的宣言，以及科幻与未来学的关系。",
+   "subs": [
+    {
+     "id": "poetics",
+     "en": "Poetics & definitions",
+     "zh": "诗学与定义",
+     "desc_en": "Cognitive estrangement and the novum, subjunctivity, the megatext and the long argument over what science fiction is.",
+     "desc_zh": "认知陌生化与新奇（novum）、虚拟语气性、巨文本，以及关于“什么是科幻”的漫长争论。"
+    },
+    {
+     "id": "histories",
+     "en": "Histories & reference works",
+     "zh": "历史与工具书",
+     "desc_en": "Histories of the genre, encyclopedias, companions and the journals of SF scholarship.",
+     "desc_zh": "类型史、百科全书、研究指南与科幻学术期刊。"
+    },
+    {
+     "id": "critical",
+     "en": "Critical approaches: gender, race, empire, ecology",
+     "zh": "批判路径：性别、种族、帝国、生态",
+     "desc_en": "Feminist, queer, postcolonial, critical-race and ecological readings of SF, from the cyborg manifesto to climate-fiction criticism.",
+     "desc_zh": "对科幻的女性主义、酷儿、后殖民、种族批判与生态解读：从赛博格宣言到气候小说批评。"
+    },
+    {
+     "id": "global",
+     "en": "Chinese & world SF studies",
+     "zh": "中国与世界科幻研究",
+     "desc_en": "Scholarship on science fiction in Chinese, Japanese, Russian and other traditions outside the Anglo-American centre.",
+     "desc_zh": "关于中文、日文、俄文等英美中心之外的科幻传统的研究。"
+    },
+    {
+     "id": "manifestos",
+     "en": "Manifestos & writers on SF",
+     "zh": "宣言与作家论科幻",
+     "desc_en": "Gernsback's editorials, Heinlein, Ballard's inner space, Le Guin's carrier bag, the cyberpunk preface and the mundane manifesto.",
+     "desc_zh": "Gernsback 的发刊词、Heinlein、Ballard 的“内太空”、Le Guin 的“背袋”、赛博朋克序言与 Mundane 宣言。"
+    },
+    {
+     "id": "futurology",
+     "en": "SF & futures studies",
+     "zh": "科幻与未来学",
+     "desc_en": "Writers as futurists, and research on how science fiction is used as foresight.",
+     "desc_zh": "作为未来学家的作家，以及关于科幻如何被用作前瞻的研究。"
+    }
+   ]
+  },
+  {
+   "id": "sflit",
+   "en": "Science Fiction Literature",
+   "zh": "科幻文学",
+   "axis": "tradition, then period",
+   "desc_en": "The fiction itself. Works in Chinese and works from outside the Anglo-American tradition have their own shelves; climate fiction has one too; everything else is shelved by period.",
+   "desc_zh": "小说本身。中文作品与英美传统之外的作品各有书架，气候小说另有一架，其余按时期排列。",
+   "subs": [
+    {
+     "id": "proto",
+     "en": "Proto-SF & scientific romance (to 1925)",
+     "zh": "原型科幻与科学传奇（至 1925）",
+     "desc_en": "From Lucian and Kepler to Shelley, Verne and Wells: journeys, inventions and the first futures.",
+     "desc_zh": "从 Lucian、Kepler 到 Shelley、Verne 与 Wells：旅行、发明与最早的未来。"
+    },
+    {
+     "id": "golden",
+     "en": "Pulp & Golden Age (1926–1959)",
+     "zh": "纸浆杂志与黄金时代（1926–1959）",
+     "desc_en": "Amazing Stories, Astounding and the post-war paperbacks: Asimov, Heinlein, Clarke, Bradbury, Stapledon.",
+     "desc_zh": "Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、Bradbury、Stapledon。"
+    },
+    {
+     "id": "newwave",
+     "en": "New Wave & the 1970s (1960–1983)",
+     "zh": "新浪潮与 1970 年代（1960–1983）",
+     "desc_en": "Inner space, the soft sciences and the feminist seventies: Ballard, Dick, Le Guin, Delany, Russ, Butler, Brunner.",
+     "desc_zh": "内太空、软科学与女性主义的七十年代：Ballard、Dick、Le Guin、Delany、Russ、Butler、Brunner。"
+    },
+    {
+     "id": "cyberpunk",
+     "en": "Cyberpunk & posthuman SF (1984–2005)",
+     "zh": "赛博朋克与后人类科幻（1984–2005）",
+     "desc_en": "Networks, bodies, minds and the singularity: Gibson, Sterling, Stephenson, Vinge, Egan, Banks, Chiang.",
+     "desc_zh": "网络、身体、心智与奇点：Gibson、Sterling、Stephenson、Vinge、Egan、Banks、Chiang。"
+    },
+    {
+     "id": "contemporary",
+     "en": "Contemporary SF (since 2006)",
+     "zh": "当代科幻（2006 年以来）",
+     "desc_en": "Near futures, platform life, artificial minds and wider casts of authors.",
+     "desc_zh": "近未来、平台生活、人工心智，以及更广的作者群。"
+    },
+    {
+     "id": "climate",
+     "en": "Climate fiction",
+     "zh": "气候小说",
+     "desc_en": "Novels of ecological crisis and repair, from The Drowned World to The Ministry for the Future and solarpunk.",
+     "desc_zh": "关于生态危机与修复的小说：从《淹没的世界》到《未来部》与太阳朋克。"
+    },
+    {
+     "id": "chinese",
+     "en": "Chinese-language SF",
+     "zh": "中文科幻",
+     "desc_en": "From late-Qing futures to Liu Cixin, Han Song, Hao Jingfang, Chen Qiufan and writers in Taiwan and Hong Kong.",
+     "desc_zh": "从晚清的未来想象到刘慈欣、韩松、郝景芳、陈楸帆，以及台湾与香港的作家。"
+    },
+    {
+     "id": "world",
+     "en": "World SF",
+     "zh": "世界科幻",
+     "desc_en": "Science fiction from Russia and Eastern Europe, Japan and Korea, South Asia, the Arab world, Africa and Latin America.",
+     "desc_zh": "来自俄罗斯与东欧、日本与韩国、南亚、阿拉伯世界、非洲与拉丁美洲的科幻。"
+    }
+   ]
+  },
+  {
+   "id": "screen",
+   "en": "Screen, Games & Sound",
+   "zh": "影像、游戏与声音",
+   "axis": "medium, then period",
+   "desc_en": "Futures seen, played and heard: cinema in three periods, television, anime and comics, video and tabletop games, music, and the craft of designing futures for the screen.",
+   "desc_zh": "被看见、被玩、被听见的未来：三个时期的电影、电视、动画与漫画、电子与桌面游戏、音乐，以及为银幕设计未来的手艺。",
+   "subs": [
+    {
+     "id": "film-early",
+     "en": "Cinema to 1976",
+     "zh": "电影（至 1976）",
+     "desc_en": "From A Trip to the Moon and Metropolis to 2001 and Solaris.",
+     "desc_zh": "从《月球旅行记》《大都会》到《2001 太空漫游》与《索拉里斯》。"
+    },
+    {
+     "id": "film-late",
+     "en": "Cinema 1977–1999",
+     "zh": "电影（1977–1999）",
+     "desc_en": "Used futures, cyberpunk and simulation: Alien, Blade Runner, Brazil, Gattaca, The Matrix.",
+     "desc_zh": "用旧了的未来、赛博朋克与仿真：《异形》《银翼杀手》《妙想天开》《千钧一发》《黑客帝国》。"
+    },
+    {
+     "id": "film-now",
+     "en": "Cinema since 2000",
+     "zh": "电影（2000 年以来）",
+     "desc_en": "Near futures, AI and world cinema: Minority Report, Children of Men, Her, Arrival, The Wandering Earth.",
+     "desc_zh": "近未来、AI 与世界电影：《少数派报告》《人类之子》《她》《降临》《流浪地球》。"
+    },
+    {
+     "id": "tv",
+     "en": "Television & series",
+     "zh": "电视与剧集",
+     "desc_en": "Star Trek, The Jetsons, Tomorrow's World, Black Mirror, Severance and the long-form future.",
+     "desc_zh": "《星际迷航》《杰森一家》、Tomorrow's World、《黑镜》《人生切割术》与长篇连续的未来。"
+    },
+    {
+     "id": "anime",
+     "en": "Anime, animation & comics",
+     "zh": "动画与漫画",
+     "desc_en": "Astro Boy, Akira, Ghost in the Shell, Dennō Coil, Métal Hurlant, The Eternaut.",
+     "desc_zh": "《铁臂阿童木》《阿基拉》《攻壳机动队》《电脑线圈》、Métal Hurlant、《永恒者》。"
+    },
+    {
+     "id": "games",
+     "en": "Video & tabletop games",
+     "zh": "电子与桌面游戏",
+     "desc_en": "Commercial games that build futures to play in, from Cyberpunk 2020 and Alpha Centauri to Disco Elysium and Citizen Sleeper.",
+     "desc_zh": "建造未来供人游玩的商业游戏：从 Cyberpunk 2020、Alpha Centauri 到 Disco Elysium 与 Citizen Sleeper。"
+    },
+    {
+     "id": "music",
+     "en": "Music & sonic futures",
+     "zh": "音乐与声音的未来",
+     "desc_en": "Sun Ra, Kraftwerk, Detroit techno, Drexciya, Björk, Janelle Monáe, Hatsune Miku and the theory of sonic fiction.",
+     "desc_zh": "Sun Ra、Kraftwerk、底特律 techno、Drexciya、Björk、Janelle Monáe、初音未来与“声音虚构”理论。"
+    },
+    {
+     "id": "design",
+     "en": "Designing screen futures",
+     "zh": "设计银幕上的未来",
+     "desc_en": "Concept artists, production designers, science advisers and the study of fictional interfaces.",
+     "desc_zh": "概念美术师、美术指导、科学顾问，以及对虚构界面的研究。"
+    }
+   ]
+  },
+  {
+   "id": "sfmethod",
+   "en": "Science Fiction as Method",
+   "zh": "作为方法的科幻",
+   "axis": "use",
+   "desc_en": "Science fiction put to work: prototyping and 'useful fiction', stories commissioned by journals, labs, companies and armies, and science fiction science, which runs experiments on futures that do not exist yet.",
+   "desc_zh": "被拿来用的科幻：原型与“有用的虚构”，期刊、实验室、企业与军队委托的小说，以及对尚不存在的未来做实验的“科幻科学”。",
+   "subs": [
+    {
+     "id": "prototyping",
+     "en": "SF prototyping, useful fiction & teaching",
+     "zh": "科幻原型、“有用的虚构”与教学",
+     "desc_en": "Science fiction prototyping, threatcasting, fictional intelligence, and science fiction in ethics and engineering teaching.",
+     "desc_zh": "科幻原型、威胁推演、虚构情报（FICINT），以及伦理与工程教学中的科幻。"
+    },
+    {
+     "id": "commissions",
+     "en": "Commissioned & institutional SF",
+     "zh": "委托与机构科幻",
+     "desc_en": "Nature Futures, Hieroglyph, Twelve Tomorrows, Future Tense, and fiction commissioned by companies, governments and prizes.",
+     "desc_zh": "Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、政府与奖项委托的小说。"
+    },
+    {
+     "id": "sfscience",
+     "en": "Science fiction science & experimental futures",
+     "zh": "科幻科学与实验性未来",
+     "desc_en": "Controlled experiments on the behavioural effects of future technologies: the Moral Machine, machine behaviour, future-self studies and simulated societies.",
+     "desc_zh": "对未来技术的行为效应做受控实验：Moral Machine、机器行为、未来自我研究与模拟社会。"
+    }
+   ]
+  },
+  {
+   "id": "futurisms",
+   "en": "Futurisms",
+   "zh": "诸未来主义",
+   "axis": "movement",
+   "desc_en": "Movements that claim the future for someone: the avant-gardes of 1909–1939, the Space Age and its retro afterlives, Afrofuturism, Indigenous futurisms, Sino-, Gulf and other futurisms, solarpunk and protopia, transhumanism and space.",
+   "desc_zh": "为某些人争夺未来的运动：1909–1939 年的先锋派、太空时代及其复古余生、非洲未来主义、原住民未来主义、中华未来主义与海湾未来主义等、太阳朋克与渐进乌托邦、超人类主义与太空。",
+   "subs": [
+    {
+     "id": "avant",
+     "en": "Avant-garde futurisms & cosmism (1909–1939)",
+     "zh": "先锋派未来主义与宇宙主义（1909–1939）",
+     "desc_en": "Italian and Russian Futurism, Constructivism, Russian cosmism and the modern movement's faith in the new.",
+     "desc_zh": "意大利与俄国未来主义、构成主义、俄国宇宙主义，以及现代运动对“新”的信仰。"
+    },
+    {
+     "id": "retro",
+     "en": "Space Age, retrofuturism & the -punks",
+     "zh": "太空时代、复古未来主义与各种“朋克”",
+     "desc_en": "Yesterday's tomorrows: Space Age design, paleofutures, steampunk and the aesthetics of futures that did not happen.",
+     "desc_zh": "昨天的明天：太空时代设计、古未来、蒸汽朋克，以及没有发生的未来的美学。"
+    },
+    {
+     "id": "afro",
+     "en": "Afrofuturism & Africanfuturism",
+     "zh": "非洲未来主义",
+     "desc_en": "From Sun Ra, Octavia Butler and the 1990s theorists to Black Quantum Futurism, Africanfuturism and Afrofuturist design.",
+     "desc_zh": "从 Sun Ra、Octavia Butler 与 1990 年代的理论家，到黑人量子未来主义、Africanfuturism 与非洲未来主义设计。"
+    },
+    {
+     "id": "indigenous",
+     "en": "Indigenous futurisms",
+     "zh": "原住民未来主义",
+     "desc_en": "Indigenous peoples as the authors of futures: fiction, art, games, protocols for AI and theories of futurity.",
+     "desc_zh": "原住民作为未来的作者：小说、艺术、游戏、AI 协议与关于“未来性”的理论。"
+    },
+    {
+     "id": "global",
+     "en": "Sino-, Gulf, Latinx & other futurisms",
+     "zh": "中华、海湾、拉美裔与其他未来主义",
+     "desc_en": "Sinofuturism and techno-orientalism, Gulf Futurism and Arabfuturism, Chicanafuturism, ethnofuturism and the pluriverse.",
+     "desc_zh": "中华未来主义与技术东方主义、海湾未来主义与阿拉伯未来主义、奇卡纳未来主义、民族未来主义与多元世界。"
+    },
+    {
+     "id": "hopeful",
+     "en": "Solarpunk, protopia & hopeful futures",
+     "zh": "太阳朋克、渐进乌托邦与希望的未来",
+     "desc_en": "Movements that set out to make desirable futures imaginable again: solarpunk, hopepunk, protopia and existential hope.",
+     "desc_zh": "要让可欲的未来重新变得可以想象的运动：太阳朋克、希望朋克、渐进乌托邦与“存在的希望”。"
+    },
+    {
+     "id": "transhuman",
+     "en": "Transhumanism & space futures",
+     "zh": "超人类主义与太空未来",
+     "desc_en": "Remaking the human and leaving the planet: transhumanism and extropy, space colonies, and their critics.",
+     "desc_zh": "改造人类与离开地球：超人类主义与 extropy、太空殖民地，以及它们的批评者。"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "en": "AI Futures",
+   "zh": "人工智能的未来",
+   "axis": "genre of claim",
+   "desc_en": "The future as told about, forecast for and now generated by artificial intelligence: narratives and imaginaries, the singularity and superintelligence, forecasting, scenarios and manifestos, and futuring with generative AI.",
+   "desc_zh": "关于人工智能被讲述、被预测、如今又由它生成的未来：叙事与想象、奇点与超级智能、预测、情景与宣言，以及用生成式 AI 做未来。",
+   "subs": [
+    {
+     "id": "narratives",
+     "en": "AI narratives & imaginaries",
+     "zh": "AI 叙事与想象",
+     "desc_en": "How intelligent machines have been imagined, promised and feared, and research on why those stories matter.",
+     "desc_zh": "智能机器如何被想象、被许诺、被恐惧，以及为何这些故事重要的研究。"
+    },
+    {
+     "id": "singularity",
+     "en": "Singularity & superintelligence",
+     "zh": "奇点与超级智能",
+     "desc_en": "The intelligence explosion from Good and Vinge to Bostrom, and the arguments about risk that follow from it.",
+     "desc_zh": "从 Good、Vinge 到 Bostrom 的智能爆炸，以及由此而来的风险论证。"
+    },
+    {
+     "id": "forecasting",
+     "en": "Forecasting AI & AI forecasters",
+     "zh": "预测 AI 与 AI 预测者",
+     "desc_en": "Expert surveys, timeline models and trend lines for AI, and language models that forecast.",
+     "desc_zh": "关于 AI 的专家调查、时间线模型与趋势线，以及会做预测的语言模型。"
+    },
+    {
+     "id": "scenarios",
+     "en": "AI scenarios & manifestos",
+     "zh": "AI 情景与宣言",
+     "desc_en": "Scenario forecasts, essays and declarations that try to steer what AI becomes, and the fiction written inside the AI-safety community.",
+     "desc_zh": "试图引导 AI 走向的情景预测、文章与宣言，以及 AI 安全社群内部写的小说。"
+    },
+    {
+     "id": "generative",
+     "en": "Generative futures: futuring with AI",
+     "zh": "生成式未来：用 AI 做未来",
+     "desc_en": "Language models, generative agents and world models used to write scenarios, simulate societies and prototype futures at scale.",
+     "desc_zh": "用语言模型、生成式智能体与世界模型来写情景、模拟社会、成规模地制作未来原型。"
+    }
+   ]
+  }
+ ],
+ "field_groups": [
+  {
+   "id": "ideas",
+   "en": "Ideas of the future",
+   "zh": "未来的观念",
+   "desc_en": "What the future is, where the idea came from, and how futures act on the present.",
+   "desc_zh": "未来是什么、这个观念从哪里来、未来如何作用于当下。",
+   "fields": [
+    "history",
+    "theory",
+    "hyperstition"
+   ]
+  },
+  {
+   "id": "discipline",
+   "en": "Futures studies & foresight",
+   "zh": "未来学与前瞻",
+   "desc_en": "The discipline, its methods and the institutions that use them.",
+   "desc_zh": "这门学科、它的方法，以及使用这些方法的机构。",
+   "fields": [
+    "futures",
+    "methods",
+    "institutions",
+    "planetary"
+   ]
+  },
+  {
+   "id": "design",
+   "en": "Designing futures",
+   "zh": "设计未来",
+   "desc_en": "Futures made as objects, films and experiences.",
+   "desc_zh": "做成物件、影片与体验的未来。",
+   "fields": [
+    "speculative",
+    "designfiction",
+    "experiential"
+   ]
+  },
+  {
+   "id": "fiction",
+   "en": "Fictions of the future",
+   "zh": "虚构未来",
+   "desc_en": "Utopia, science fiction and its theory, on the page, on screen and at work.",
+   "desc_zh": "乌托邦、科幻及其理论：纸上的、银幕上的、被拿来用的。",
+   "fields": [
+    "utopia",
+    "sfstudies",
+    "sflit",
+    "screen",
+    "sfmethod"
+   ]
+  },
+  {
+   "id": "frontier",
+   "en": "Movements & frontiers",
+   "zh": "运动与前沿",
+   "desc_en": "Who claims the future, and the futures now told about and by machines.",
+   "desc_zh": "谁在争夺未来，以及如今关于机器、由机器讲述的未来。",
+   "fields": [
+    "futurisms",
+    "ai"
+   ]
+  }
+ ],
+ "eras": [
+  {
+   "id": "prophecy",
+   "from": -3000,
+   "to": 1749,
+   "en": "Prophecy & providence",
+   "zh": "预言与天命",
+   "label": "before 1750"
+  },
+  {
+   "id": "progress",
+   "from": 1750,
+   "to": 1899,
+   "en": "The discovery of the future",
+   "zh": "发现未来",
+   "label": "1750–1899"
+  },
+  {
+   "id": "anticipations",
+   "from": 1900,
+   "to": 1944,
+   "en": "Prophets, planners & avant-gardes",
+   "zh": "先知、规划者与先锋派",
+   "label": "1900–1944"
+  },
+  {
+   "id": "coldwar",
+   "from": 1945,
+   "to": 1964,
+   "en": "Cold-War futurology",
+   "zh": "冷战未来学",
+   "label": "1945–1964"
+  },
+  {
+   "id": "movement",
+   "from": 1965,
+   "to": 1979,
+   "en": "The futures movement",
+   "zh": "未来运动",
+   "label": "1965–1979"
+  },
+  {
+   "id": "professional",
+   "from": 1980,
+   "to": 1999,
+   "en": "Professional foresight & cancelled futures",
+   "zh": "职业化的前瞻与被取消的未来",
+   "label": "1980–1999"
+  },
+  {
+   "id": "designturn",
+   "from": 2000,
+   "to": 2015,
+   "en": "The design turn",
+   "zh": "设计转向",
+   "label": "2000–2015"
+  },
+  {
+   "id": "generative",
+   "from": 2016,
+   "to": 2100,
+   "en": "Plural, planetary & generated futures",
+   "zh": "多元、行星与生成的未来",
+   "label": "2016–now"
+  }
+ ],
+ "families": [
+  [
+   "words",
+   "Names for the field",
+   "学科的名字",
+   "Futurology, futures studies, foresight, la prospective, anticipation, futurism: the same thing, or not?",
+   "未来学、未来研究、前瞻、la prospective、预期、未来主义：是不是一回事？"
+  ],
+  [
+   "statements",
+   "Statements about the future",
+   "关于未来的陈述",
+   "Prediction, forecast, projection, scenario, vision, prophecy: what each claims and how each can be wrong.",
+   "预言、预测、推演、情景、愿景、先知之言：各自主张什么，又各自怎样出错。"
+  ],
+  [
+   "spaces",
+   "The space of futures",
+   "未来的空间",
+   "Possible, plausible, probable, preferable; official, default, used and disowned futures.",
+   "可能的、可信的、很可能的、可欲的；官方的、默认的、用旧的与被弃的未来。"
+  ],
+  [
+   "signals",
+   "Signals & surprises",
+   "信号与意外",
+   "Trends, drivers, weak signals, wild cards, black swans and the other animals.",
+   "趋势、驱动力、弱信号、意外牌、黑天鹅与其他动物。"
+  ],
+  [
+   "time",
+   "Time & the future",
+   "时间与未来",
+   "Horizons of expectation, present futures, the long now, deep time and futurity.",
+   "期待视域、当下的未来、长远的现在、深时与未来性。"
+  ],
+  [
+   "anticipation",
+   "Anticipating",
+   "预期",
+   "Anticipation, expectation, prospection, imaginaries, hype and hope.",
+   "预期、期望、前瞻心理、想象、炒作与希望。"
+  ],
+  [
+   "acting",
+   "Acting on the future in advance",
+   "提前对未来行动",
+   "Risk and uncertainty, precaution, pre-emption, preparedness, premediation.",
+   "风险与不确定性、预防、先发制人、应急准备、预媒介化。"
+  ],
+  [
+   "selffulfilling",
+   "Futures that make themselves",
+   "使自身成真的未来",
+   "Self-fulfilling prophecy, performativity, hyperstition, accelerationism, diegetic prototypes.",
+   "自我实现的预言、述行性、超信、加速主义、叙事原型。"
+  ],
+  [
+   "utopia",
+   "Utopia words",
+   "乌托邦的词汇",
+   "Utopia, dystopia, heterotopia, protopia and their relatives.",
+   "乌托邦、反乌托邦、异托邦、渐进乌托邦及其亲属。"
+  ],
+  [
+   "lost",
+   "Lost futures",
+   "失落的未来",
+   "Hauntology, retrofuturism, capitalist realism, no future.",
+   "幽灵学、复古未来主义、资本主义现实主义、没有未来。"
+  ],
+  [
+   "design",
+   "Designing futures",
+   "设计未来的词汇",
+   "Critical design, speculative design, design fiction, experiential futures, speculative enactment and the qualities they trade in.",
+   "批判设计、思辨设计、设计虚构、体验式未来、思辨演绎，以及它们所讲究的品质。"
+  ],
+  [
+   "sf",
+   "Science fiction words",
+   "科幻的词汇",
+   "Estrangement, the novum, speculative fiction and fabulation, and the genre's many labels.",
+   "陌生化、新奇、思辨小说与思辨虚构，以及这个类型的众多标签。"
+  ],
+  [
+   "futurisms",
+   "Futurisms",
+   "诸未来主义",
+   "Futurism, Afrofuturism, Africanfuturism, Sinofuturism, transhumanism and the rest.",
+   "未来主义、非洲未来主义、Africanfuturism、中华未来主义、超人类主义等等。"
+  ],
+  [
+   "longterm",
+   "Long-term & planetary",
+   "长期与行星",
+   "Longtermism, existential risk, the Anthropocene, limits and future generations.",
+   "长期主义、生存风险、人类世、极限与子孙后代。"
+  ],
+  [
+   "ai",
+   "AI futures words",
+   "AI 未来的词汇",
+   "Singularity, superintelligence, AGI, timelines, takeoff, alignment and generated futures.",
+   "奇点、超级智能、AGI、时间线、起飞、对齐与生成的未来。"
+  ]
+ ],
+ "modes": [
+  [
+   "imagining",
+   "Imagining",
+   "想象",
+   "Futures written or drawn by an author for readers: fiction, design fiction, essays, images.",
+   "作者为读者写下或画出的未来：小说、设计虚构、文章、图像。"
+  ],
+  [
+   "sharing",
+   "Sharing",
+   "分享",
+   "Futures made together with participants: workshops, participatory foresight, games and surveys.",
+   "与参与者一起造出的未来：工作坊、参与式前瞻、游戏与调查。"
+  ],
+  [
+   "enacting",
+   "Enacting",
+   "演绎",
+   "Futures lived through in an experience: experiential futures, speculative enactments, immersive and VR futures.",
+   "在体验中亲历的未来：体验式未来、思辨演绎、沉浸式与 VR 未来。"
+  ],
+  [
+   "generating",
+   "Generating",
+   "生成",
+   "Futures generated with AI, at a scale no one reads in full, and read back by machines.",
+   "用 AI 生成的未来：量大到没有人能读完，又被机器读回。"
+  ]
+ ],
+ "lenses": [
+  [
+   "decolonial",
+   "Decolonial & non-Western",
+   "去殖民与非西方"
+  ],
+  [
+   "black",
+   "Black futures",
+   "黑人未来"
+  ],
+  [
+   "indigenous",
+   "Indigenous",
+   "原住民"
+  ],
+  [
+   "feminist",
+   "Feminist & queer",
+   "女性主义与酷儿"
+  ],
+  [
+   "ecology",
+   "Climate & ecology",
+   "气候与生态"
+  ],
+  [
+   "ai",
+   "AI",
+   "人工智能"
+  ],
+  [
+   "bio",
+   "Bodies & biotech",
+   "身体与生物技术"
+  ],
+  [
+   "space",
+   "Space",
+   "太空"
+  ],
+  [
+   "policy",
+   "Policy & government",
+   "政策与政府"
+  ],
+  [
+   "business",
+   "Business & corporate",
+   "商业与企业"
+  ],
+  [
+   "play",
+   "Games & play",
+   "游戏与玩"
+  ],
+  [
+   "city",
+   "Cities & architecture",
+   "城市与建筑"
+  ],
+  [
+   "chinese",
+   "Chinese futures",
+   "中文世界的未来"
+  ],
+  [
+   "hci",
+   "HCI research",
+   "人机交互研究"
+  ]
+ ],
+ "kinds": [
+  [
+   "book",
+   "Book",
+   "书"
+  ],
+  [
+   "fiction",
+   "Novel / story",
+   "小说"
+  ],
+  [
+   "paper",
+   "Paper",
+   "论文"
+  ],
+  [
+   "essay",
+   "Essay / report",
+   "文章与报告"
+  ],
+  [
+   "project",
+   "Project",
+   "项目"
+  ],
+  [
+   "artefact",
+   "Artefact / installation",
+   "物件与装置"
+  ],
+  [
+   "exhibition",
+   "Exhibition / museum / expo",
+   "展览、博物馆与博览会"
+  ],
+  [
+   "film",
+   "Film / TV",
+   "电影与剧集"
+  ],
+  [
+   "video",
+   "Video",
+   "视频"
+  ],
+  [
+   "game",
+   "Game",
+   "游戏"
+  ],
+  [
+   "method",
+   "Method / toolkit",
+   "方法与工具"
+  ],
+  [
+   "journal",
+   "Journal / series",
+   "期刊与系列"
+  ],
+  [
+   "policy",
+   "Law / policy",
+   "法律与政策"
+  ],
+  [
+   "music",
+   "Music",
+   "音乐"
+  ]
+ ],
+ "status": [
+  [
+   "peer-reviewed",
+   "Peer-reviewed",
+   "同行评审"
+  ],
+  [
+   "preprint",
+   "Preprint",
+   "预印本"
+  ],
+  [
+   "other",
+   "Not a paper",
+   "非论文"
+  ]
+ ],
+ "org_types": [
+  [
+   "studio",
+   "Studios & practices",
+   "工作室与实践",
+   "Design studios and practices that make futures.",
+   "制造未来的设计工作室与实践。"
+  ],
+  [
+   "lab",
+   "Labs, centres & programmes",
+   "实验室、中心与项目",
+   "University labs, research centres and degree programmes.",
+   "大学实验室、研究中心与学位项目。"
+  ],
+  [
+   "institute",
+   "Institutes & think tanks",
+   "研究所与智库",
+   "Futures institutes, foundations and think tanks.",
+   "未来研究所、基金会与智库。"
+  ],
+  [
+   "government",
+   "Government & international foresight",
+   "政府与国际前瞻",
+   "Foresight units in governments and international organisations.",
+   "政府与国际组织中的前瞻机构。"
+  ],
+  [
+   "company",
+   "Companies & consultancies",
+   "企业与咨询公司",
+   "Companies, consultancies and corporate foresight teams.",
+   "企业、咨询公司与企业内部的前瞻团队。"
+  ],
+  [
+   "museum",
+   "Museums, festivals & venues",
+   "博物馆、节展与场馆",
+   "Museums, festivals and places that exhibit futures.",
+   "展示未来的博物馆、节展与场所。"
+  ],
+  [
+   "journal",
+   "Journals & publishers",
+   "期刊与出版",
+   "Journals, magazines, book series and presses.",
+   "期刊、杂志、丛书与出版社。"
+  ],
+  [
+   "community",
+   "Societies & communities",
+   "学会与社群",
+   "Professional societies, networks, prizes and communities of practice.",
+   "专业学会、网络、奖项与实践社群。"
+  ]
+ ],
+ "roles": [
+  [
+   "futurist",
+   "Futurists",
+   "未来学家"
+  ],
+  [
+   "theorist",
+   "Theorists & scholars",
+   "理论家与学者"
+  ],
+  [
+   "designer",
+   "Designers",
+   "设计师"
+  ],
+  [
+   "artist",
+   "Artists",
+   "艺术家"
+  ],
+  [
+   "architect",
+   "Architects",
+   "建筑师"
+  ],
+  [
+   "writer",
+   "Writers",
+   "作家"
+  ],
+  [
+   "filmmaker",
+   "Film-makers",
+   "电影人"
+  ],
+  [
+   "musician",
+   "Musicians",
+   "音乐人"
+  ],
+  [
+   "scientist",
+   "Scientists",
+   "科学家"
+  ],
+  [
+   "technologist",
+   "Technologists",
+   "技术人"
+  ],
+  [
+   "forecaster",
+   "Forecasters",
+   "预测者"
+  ],
+  [
+   "organiser",
+   "Organisers & officials",
+   "组织者与官员"
+  ],
+  [
+   "critic",
+   "Critics",
+   "批评家"
+  ],
+  [
+   "curator",
+   "Curators",
+   "策展人"
+  ]
+ ],
+ "collections": [
+  {
+   "id": "start",
+   "type": "path",
+   "en": "Start here",
+   "zh": "从这里开始",
+   "desc_en": "A short reading path: one or two essential works per field.",
+   "desc_zh": "一条短阅读路径：每个领域一两项必读。"
+  },
+  {
+   "id": "classic",
+   "type": "canon",
+   "en": "Classics",
+   "zh": "经典",
+   "desc_en": "The canonical works that every field cites: the books, projects and films people mean when they name the field.",
+   "desc_zh": "每个领域都会引用的经典：人们提到这个领域时所指的那些书、项目与电影。"
+  },
+  {
+   "id": "amber",
+   "type": "survey",
+   "en": "Amber's research line",
+   "zh": "Amber 的研究线",
+   "desc_en": "Works by Botao Amber Hu and Reality Design Lab on speculative design, enactment and generative futures.",
+   "desc_zh": "Botao Amber Hu 与 Reality Design Lab 关于思辨设计、演绎与生成式未来的作品。"
+  }
+ ]
+}

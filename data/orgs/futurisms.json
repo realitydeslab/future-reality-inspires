@@ -1,0 +1,25 @@
+{
+ "batch": "futurisms",
+ "orgs": [
+  {
+   "id": "metagov",
+   "name": "Metagov",
+   "type": "community",
+   "fields": [
+    "futurisms"
+   ],
+   "based": "online",
+   "based_zh": "线上",
+   "url": "https://metagov.org/",
+   "description": "Research community on digital governance; a sponsor of the Protopian Prize.",
+   "description_zh": "研究数字治理的社群；进托邦奖的赞助方之一。",
+   "image": {
+    "url": "https://metagov.org/media/site/a4742924ef-1700846822/metagov-social-image-1200x630.jpg",
+    "kind": "lab",
+    "credit": "© Metagov",
+    "licence": "© Metagov, from their site",
+    "source": "https://metagov.org/"
+   }
+  }
+ ]
+}

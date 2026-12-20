@@ -1,0 +1,340 @@
+{
+ "liang-1902-future-new-china": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "huangjiang-1904-tale-moon-colonists": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "xu-1905-new-tales-mr-braggadocio": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "gu-1940-dream-peace": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "zheng-1954-from-earth-mars": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "chi-1958-elephants-with-their-trunks": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ye-1978-little-smarty-travels-future": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "zh:小灵通漫游未来"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "tong-1978-death-ray-coral-island": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "zh:珊瑚岛上的死光"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "zheng-1979-forward-sagittarius": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "zh:飞向人马座"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "wei-1982-conjugal-happiness-arms-morpheus": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "chengdu-1979-science-fiction-world": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "zh:科幻世界"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "liu-2008-dark-forest": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "The Dark Forest"
+  }
+ ],
+ "liu-2010-death-s-end": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Death's End"
+  }
+ ],
+ "liu-2000-wandering-earth": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "liu-1999-with-her-eyes": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "zh:带上她的眼睛"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "liu-2001-micro-age": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "liu-2002-sun-china": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "zh:中国太阳"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "liu-2003-poetry-cloud": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "liu-2003-supernova-era": [
+  {
+   "what": "year",
+   "mine": 2003,
+   "openlibrary": 2019,
+   "ol": "https://openlibrary.org/works/OL26502955W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Supernova Era"
+  }
+ ],
+ "liu-2004-ball-lightning": [
+  {
+   "what": "year",
+   "mine": 2004,
+   "openlibrary": 2018,
+   "ol": "https://openlibrary.org/works/OL38026317W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Ball Lightning (novel)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "wang-1993-adam-s-regression": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "wang-1997-seven-layers": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "wang-2005-reincarnated-giant": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "wang-2007-ant-life": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "han-1991-gravestone-universe": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "han-2001-mars-shines-america": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "han-2004-red-ocean": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "han-2007-my-fatherland-does-not": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "han-2010-subway": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "han-2016-hospital": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": []
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "zhao-1999-jocasta": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "chen-2006-fish-lijiang": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "chen-2009-year-rat": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "hao-2014-folding-beijing": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "hao-2012-vagabonds": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": []
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "xia-2004-demon-enslaving-flask": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "xia-2010-hundred-ghosts-parade-tonight": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "tang-2015-person-who-saw-cetus": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "zhang-2012-ether": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ni-1964-blue-blooded-people": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "chi-1996-membranes": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": []
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "wu-2011-man-with-compound-eyes": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": []
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Man with the Compound Eyes"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "abe-1959-inter-ice-age-4": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "Daiyon kampyoki",
+     [
+      "Abe Kōbō"
+     ],
+     1970
+    ],
+    [
+     "Awareness Techniques by  William Swygard",
+     [
+      "William Swygard"
+     ],
+     1971
+    ],
+    [
+     "Tadhkirtal Awliyah (MUSLIM SAINTS AND MYSTICS )",
+     null,
+     2011
+    ]
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "komatsu-1973-japan-sinks": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": []
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "itoh-2008-harmony": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": []
+  },
+  {
+   "what": "no-visual"
+  }
+ ]
+}

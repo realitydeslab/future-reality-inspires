@@ -1,0 +1,759 @@
+{
+ "cave-2020-whiteness-ai": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "cave-2023-imagining-ai-how-world": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "butler-1863-darwin-among-machines": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "turing-1950-computing-machinery-intelligence": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "turing-1951-intelligent-machinery-heretical-theory": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "mccarthy-1955-proposal-dartmouth-summer-research": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Dartmouth workshop"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "wiener-1950-human-use-human-beings": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "The Human Use of Human Beings"
+  }
+ ],
+ "wiener-1960-some-moral-technical-consequences": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "weizenbaum-1966-eliza-computer-program-study": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "ELIZA"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "weizenbaum-1976-computer-power-human-reason": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Computer Power and Human Reason"
+  }
+ ],
+ "dreyfus-1972-what-computers-can-t": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Hubert Dreyfus's views on artificial intelligence"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "searle-1980-minds-brains-programs": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Chinese room"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "lighthill-1973-artificial-intelligence-general-survey": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Lighthill report"
+  }
+ ],
+ "cave-2019-hopes-fears-intelligent-machines": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bareis-2022-talking-ai-into-being": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "romele-2022-images-artificial-intelligence-blind": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "suchman-2023-uncontroversial-thingness-ai": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "singler-2020-ai-creation-meme-case": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "singler-2024-cambridge-companion-religion-artificial": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "broussard-2018-artificial-unintelligence-how-computers": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Artificial Unintelligence"
+  }
+ ],
+ "crawford-2021-atlas-ai-power-politics": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Atlas of AI"
+  }
+ ],
+ "narayanan-2024-ai-snake-oil-what": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "AI Snake Oil"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "hao-2025-empire-ai-dreams-nightmares": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Empire of AI"
+  }
+ ],
+ "ding-2018-deciphering-china-s-ai": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "mori-1970-uncanny-valley": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "mohamed-2020-decolonial-ai-decolonial-theory": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "birhane-2020-algorithmic-colonization-africa": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "good-1965-speculations-concerning-first-ultraintelligent": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "vinge-1993-coming-technological-singularity-how": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ulam-1958-john-von-neumann-19031957": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kurzweil-1999-age-spiritual-machines-when": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Age of Spiritual Machines"
+  }
+ ],
+ "kurzweil-2024-singularity-is-nearer-when": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "The Singularity Is Nearer"
+  }
+ ],
+ "yudkowsky-2004-coherent-extrapolated-volition": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "yudkowsky-2008-artificial-intelligence-as-positive": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "hanson-2013-hanson-yudkowsky-ai-foom": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "omohundro-2008-basic-ai-drives": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bostrom-2012-superintelligent-will-motivation-instrumental": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "chalmers-2010-singularity-philosophical-analysis": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "christian-2020-alignment-problem-machine-learning": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "The Alignment Problem"
+  }
+ ],
+ "yudkowsky-2022-agi-ruin-list-lethalities": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "yudkowsky-2025-if-anyone-builds-it": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "If Anyone Builds It, Everyone Dies"
+  }
+ ],
+ "amodei-2016-concrete-problems-ai-safety": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "hubinger-2019-risks-from-learned-optimization": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "carlsmith-2022-is-power-seeking-ai": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "hendrycks-2023-overview-catastrophic-ai-risks": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bengio-2024-managing-extreme-ai-risks": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "future-life-2023-pause-giant-ai-experiments": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Pause Giant AI Experiments: An Open Letter"
+  }
+ ],
+ "bengio-2025-international-ai-safety-report": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "dialogues-ai-2024-idais-beijing-consensus-statement": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "chollet-2017-impossibility-intelligence-explosion": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "mitchell-2021-why-ai-is-harder": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "grace-2018-when-will-ai-exceed": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "grace-2024-thousands-ai-authors-future": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "cotra-2020-draft-report-ai-timelines": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "halawi-2024-approaching-human-level-forecasting": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "karger-2024-forecastbench-dynamic-benchmark-ai": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "simon-1958-heuristic-problem-solving-next": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kurzweil-2001-law-accelerating-returns": [
+  {
+   "what": "archived",
+   "url": "https://www.kurzweilai.net/the-law-of-accelerating-returns",
+   "archive": "https://web.archive.org/web/20230602231212/https://www.kurzweilai.net/the-law-of-accelerating-returns"
+  }
+ ],
+ "armstrong-2012-how-we-re-predicting": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "armstrong-2014-errors-insights-lessons-famous": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "muller-2016-future-progress-artificial-intelligence": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "chollet-2019-measure-intelligence": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "sutton-2019-bitter-lesson": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kaplan-2020-scaling-laws-neural-language": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "sevilla-2022-compute-trends-across-three": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kwa-2025-measuring-ai-ability-complete": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "becker-2025-measuring-impact-early-2025": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "morris-2023-levels-agi-operationalizing-progress": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "karger-2023-forecasting-existential-risk-evidence": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "zou-2022-forecasting-future-world-events": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "schoenegger-2024-wisdom-silicon-crowd-llm": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "schoenegger-2024-ai-augmented-predictions-llm": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "lam-2023-learning-skillful-medium-range": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "price-2024-probabilistic-weather-forecasting-with": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ansari-2024-chronos-learning-language-time": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "frey-2013-future-employment-how-susceptible": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "brynjolfsson-2022-turing-trap-promise-peril": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "eloundou-2023-gpts-are-gpts-early": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "acemoglu-2024-simple-macroeconomics-ai": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "korinek-2024-scenarios-transition-agi": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "handa-2025-which-economic-tasks-are": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kulveit-2025-gradual-disempowerment-systemic-existential": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kokotajlo-2021-what-2026-looks-like": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "titotal-2025-deep-critique-ai-2027": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "christiano-2019-what-failure-looks-like": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "critch-2021-what-multipolar-failure-looks": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "drexler-2019-reframing-superintelligence-comprehensive-ai": [
+  {
+   "what": "dead-link",
+   "url": "https://www.fhi.ox.ac.uk/reframing/",
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "shah-2025-approach-technical-agi-safety": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "zuckerberg-2025-personal-superintelligence": [
+  {
+   "what": "dead-link",
+   "url": "https://www.meta.com/superintelligence/",
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "altman-2025-three-observations": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "altman-2025-gentle-singularity": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "hendrycks-2025-superintelligence-strategy": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "oecd-2024-assessing-potential-future-artificial": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "house-2025-winning-race-america-s": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "parliament-2024-regulation-eu-2024-1689": [
+  {
+   "what": "page-unrelated",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+   "got": ""
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Artificial Intelligence Act"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "williams-1994-metamorphosis-prime-intellect": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Metamorphosis of Prime Intellect"
+  }
+ ],
+ "yudkowsky-2010-harry-potter-methods-rationality": [
+  {
+   "what": "year",
+   "mine": 2010,
+   "openlibrary": 2015,
+   "ol": "https://openlibrary.org/works/OL17351743W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Harry Potter and the Methods of Rationality"
+  }
+ ],
+ "iceman-2012-friendship-is-optimal": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": []
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "alexander-2015-goddess-everything-else": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": []
+  }
+ ],
+ "branwen-2022-it-looks-like-you": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": []
+  }
+ ],
+ "park-2023-generative-agents-interactive-simulacra": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "pataranutaporn-2024-future-you-conversation-with": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "hu-2025-protocol-futuring-speculating-second": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "hu-2026-afterlife-delegation-protocol-speculative": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "hu-2026-agent-inheritance-protocol-speculating": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "hu-2026-kami-commons-towards-designing": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "park-2022-social-simulacra-creating-populated": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "park-2024-generative-agent-simulations-1": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "zheng-2020-ai-economist-improving-equality": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "vezhnevets-2023-generative-agent-based-modeling": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "altera-2024-project-sid-many-agent": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "piao-2025-agentsociety-large-scale-simulation": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ha-2018-world-models": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "lecun-2022-path-towards-autonomous-machine": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bruce-2024-genie-generative-interactive-environments": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "valevski-2024-diffusion-models-are-real": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "brown-2020-language-models-are-few": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "walton-2019-ai-dungeon": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "AI Dungeon"
+  }
+ ],
+ "alladomcdowell-2020-pharmako-ai": [
+  {
+   "what": "archived",
+   "url": "https://ignota.org/products/pharmako-ai",
+   "archive": "https://web.archive.org/web/20240506132639/https://ignota.org/products/pharmako-ai"
+  },
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": []
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Pharmako-AI"
+  }
+ ],
+ "kudan-2024-tokyo-sympathy-tower": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": []
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Tokyo Sympathy Tower"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "rombach-2022-high-resolution-image-synthesis": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "spawning-2022-have-i-been-trained": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "spaniol-2023-ai-assisted-scenario-generation": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "lin-2023-generative-ai-futures-speculative": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "tao-2025-housing-diversity-means-diverse": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "lu-2024-ai-scientist-towards-fully": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "gottweis-2025-towards-ai-co-scientist": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "novikov-2025-alphaevolve-coding-agent-scientific": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "deepseekai-2025-deepseek-r1-incentivizing-reasoning": [
+  {
+   "what": "no-visual"
+  }
+ ]
+}

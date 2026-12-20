@@ -1,0 +1,406 @@
+{
+ "batch": "futures",
+ "orgs": [
+  {
+   "id": "wfsf",
+   "name": "World Futures Studies Federation",
+   "type": "community",
+   "fields": [
+    "futures"
+   ],
+   "based": "founded Paris 1973",
+   "based_zh": "1973 年创立于巴黎",
+   "url": "https://wfsf.org/",
+   "description": "The global network of futures scholars, founded in 1973 after the Oslo, Kyoto and Bucharest conferences; a UNESCO and UN consultative partner.",
+   "description_zh": "全球未来研究学者网络，继奥斯陆、京都与布加勒斯特会议之后于 1973 年成立；联合国教科文组织与联合国的咨询伙伴。",
+   "people": [
+    "Bertrand de Jouvenel",
+    "Johan Galtung",
+    "Eleonora Barbieri Masini",
+    "Jim Dator"
+   ],
+   "founded": 1973
+  },
+  {
+   "id": "wfs",
+   "name": "World Future Society",
+   "type": "community",
+   "fields": [
+    "futures"
+   ],
+   "based": "Washington, DC area (founded 1966)",
+   "based_zh": "华盛顿特区一带（1966 年成立）",
+   "url": "https://www.worldfuture.org/",
+   "description": "The popular association of futurists founded by Edward Cornish in 1966; publisher of The Futurist.",
+   "description_zh": "Edward Cornish 于 1966 年创立的大众未来学会，出版《未来学家》杂志。",
+   "people": [
+    "Edward Cornish"
+   ],
+   "founded": 1966,
+   "image": {
+    "url": "https://media1-production-mightynetworks.imgix.net/asset/f973bc01-b99c-4409-8bff-0cd261db9367/wfs_secondaryphoto.jpg?auto=compress&crop=faces&fit=crop&fm=jpg&h=630&impolicy=Avatar&ixlib=rails-4.3.1&q=100&w=1200",
+    "kind": "lab",
+    "credit": "© World Future Society",
+    "licence": "© World Future Society, from their site",
+    "source": "https://www.worldfuture.org/"
+   }
+  },
+  {
+   "id": "apf",
+   "name": "Association of Professional Futurists",
+   "type": "community",
+   "fields": [
+    "futures",
+    "methods"
+   ],
+   "based": "founded 2002",
+   "based_zh": "2002 年成立",
+   "url": "https://www.apf.org/",
+   "description": "Professional association of futurists and foresight practitioners, founded in 2002; publisher of the Foresight Competency Model.",
+   "description_zh": "未来学家与前瞻从业者的专业协会，2002 年成立；发布前瞻能力模型。",
+   "founded": 2002
+  },
+  {
+   "id": "millennium-project",
+   "name": "The Millennium Project",
+   "type": "institute",
+   "fields": [
+    "futures",
+    "methods"
+   ],
+   "based": "Washington, DC",
+   "based_zh": "华盛顿",
+   "url": "https://www.millennium-project.org/",
+   "description": "Global participatory futures think tank with nodes in many countries; publisher of the State of the Future and Futures Research Methodology.",
+   "description_zh": "由多国节点组成的全球参与式未来智库；出版《未来状况》与《未来研究方法论》。",
+   "people": [
+    "Jerome C. Glenn",
+    "Theodore J. Gordon"
+   ],
+   "founded": 1996,
+   "image": {
+    "url": "https://www.millennium-project.org/wp-content/uploads/2025/11/Governance.png",
+    "kind": "lab",
+    "credit": "© The Millennium Project",
+    "licence": "© The Millennium Project, from their site",
+    "source": "https://www.millennium-project.org/"
+   }
+  },
+  {
+   "id": "futuribles",
+   "name": "Futuribles International",
+   "type": "institute",
+   "fields": [
+    "futures",
+    "methods"
+   ],
+   "based": "Paris",
+   "based_zh": "巴黎",
+   "url": "https://www.futuribles.com/",
+   "description": "Bertrand de Jouvenel's centre for la prospective, which grew from the Futuribles project of 1960 and publishes the review Futuribles.",
+   "description_zh": "Bertrand de Jouvenel 创办的前瞻中心，源自 1960 年的 Futuribles 计划，出版《Futuribles》期刊。",
+   "people": [
+    "Bertrand de Jouvenel",
+    "Hugues de Jouvenel"
+   ],
+   "founded": 1960
+  },
+  {
+   "id": "hrcfs",
+   "name": "Hawaii Research Center for Futures Studies",
+   "type": "institute",
+   "fields": [
+    "futures",
+    "experiential"
+   ],
+   "based": "University of Hawaiʻi at Mānoa",
+   "based_zh": "夏威夷大学马诺阿分校",
+   "url": "https://manoa.hawaii.edu/futures-center/",
+   "description": "Created by the Hawaiʻi legislature in 1971; Jim Dator's 'Manoa school' of alternative futures and the training ground of experiential futures.",
+   "description_zh": "1971 年由夏威夷州议会设立；Jim Dator 的“马诺阿学派”与经验性未来的发源地。",
+   "people": [
+    "Jim Dator"
+   ],
+   "founded": 1971
+  },
+  {
+   "id": "houston-foresight",
+   "name": "Houston Foresight",
+   "type": "lab",
+   "fields": [
+    "futures",
+    "methods"
+   ],
+   "based": "University of Houston",
+   "based_zh": "休斯敦大学",
+   "url": "https://www.uh.edu/technology/departments/foresight/",
+   "description": "The oldest graduate programme in foresight in the US, started at Clear Lake in 1974 and home of the Framework Foresight method.",
+   "description_zh": "美国历史最久的前瞻研究生项目，1974 年创办于 Clear Lake，Framework Foresight 方法的发源地。",
+   "people": [
+    "Peter C. Bishop",
+    "Andy Hines"
+   ],
+   "founded": 1974
+  },
+  {
+   "id": "ffrc",
+   "name": "Finland Futures Research Centre",
+   "type": "institute",
+   "fields": [
+    "futures"
+   ],
+   "based": "University of Turku",
+   "based_zh": "图尔库大学",
+   "url": "https://www.utu.fi/en/university/turku-school-of-economics/finland-futures-research-centre",
+   "description": "Finland's main academic futures centre, founded in 1992, home of the Futures of a Complex World conference.",
+   "description_zh": "芬兰主要的学术未来研究中心，1992 年成立，举办 Futures of a Complex World 会议。",
+   "people": [
+    "Pentti Malaska",
+    "Sirkka Heinonen"
+   ],
+   "founded": 1992,
+   "image": {
+    "url": "https://www.utu.fi/sites/default/files/styles/open_graph_image/public/media/drupal/benjamin-davies-JrZ1yE1PjQ0-unsplash.jpg?itok=b0qjlvip",
+    "kind": "lab",
+    "credit": "© Finland Futures Research Centre",
+    "licence": "© Finland Futures Research Centre, from their site",
+    "source": "https://www.utu.fi/en/university/turku-school-of-economics/finland-futures-research-centre"
+   }
+  },
+  {
+   "id": "tutuseura",
+   "name": "Finnish Society for Futures Studies",
+   "type": "community",
+   "fields": [
+    "futures"
+   ],
+   "based": "Helsinki",
+   "based_zh": "赫尔辛基",
+   "url": "https://www.tutuseura.fi/",
+   "description": "Finland's learned society for futures research, founded in 1980; publisher of the journal Futura.",
+   "description_zh": "芬兰的未来研究学会，1980 年成立，出版期刊《Futura》。",
+   "people": [
+    "Pentti Malaska"
+   ],
+   "founded": 1980
+  },
+  {
+   "id": "cifs",
+   "name": "Copenhagen Institute for Futures Studies",
+   "type": "institute",
+   "fields": [
+    "futures"
+   ],
+   "based": "Copenhagen",
+   "based_zh": "哥本哈根",
+   "url": "https://cifs.dk/",
+   "description": "Independent futures institute founded in 1969 on the initiative of Thorkil Kristensen.",
+   "description_zh": "1969 年在 Thorkil Kristensen 倡议下成立的独立未来研究所。",
+   "people": [
+    "Thorkil Kristensen"
+   ],
+   "founded": 1969,
+   "image": {
+    "url": "https://cdn.prod.website-files.com/6632a4a102f9281cefbeeda3/67f8bde61043e931023d21ba_Logo_secondary_colour_DK.png",
+    "kind": "lab",
+    "credit": "© Copenhagen Institute for Futures Studies",
+    "licence": "© Copenhagen Institute for Futures Studies, from their site",
+    "source": "https://www.cifs.dk/"
+   }
+  },
+  {
+   "id": "izt",
+   "name": "IZT – Institut für Zukunftsstudien und Technologiebewertung",
+   "type": "institute",
+   "fields": [
+    "futures"
+   ],
+   "based": "Berlin",
+   "based_zh": "柏林",
+   "url": "https://www.izt.de/",
+   "description": "Berlin institute for futures studies and technology assessment, founded by Rolf Kreibich in 1981.",
+   "description_zh": "柏林的未来研究与技术评估研究所，1981 年由 Rolf Kreibich 创立。",
+   "people": [
+    "Rolf Kreibich"
+   ],
+   "founded": 1981
+  },
+  {
+   "id": "jungk-bibliothek",
+   "name": "Robert-Jungk-Bibliothek für Zukunftsfragen",
+   "type": "institute",
+   "fields": [
+    "futures"
+   ],
+   "based": "Salzburg",
+   "based_zh": "萨尔茨堡",
+   "url": "https://jungk-bibliothek.org/",
+   "description": "Robert Jungk's library and centre for futures questions in Salzburg, which keeps his archive and runs future workshops.",
+   "description_zh": "Robert Jungk 在萨尔茨堡创办的未来问题图书馆与中心，保存其档案并举办未来工作坊。",
+   "people": [
+    "Robert Jungk"
+   ],
+   "image": {
+    "url": "https://i0.wp.com/jungk-bibliothek.org/wp-content/uploads/2025/01/jbz_logo.png?fit=640%2C259&ssl=1",
+    "kind": "lab",
+    "credit": "© Robert Jungk Bibliothek JBZ",
+    "licence": "© Robert Jungk Bibliothek JBZ, from their site",
+    "source": "https://jungk-bibliothek.org/"
+   }
+  },
+  {
+   "id": "tamkang-futures",
+   "name": "Graduate Institute of Futures Studies, Tamkang University",
+   "type": "institute",
+   "fields": [
+    "futures"
+   ],
+   "based": "Tamsui, New Taipei",
+   "based_zh": "新北淡水",
+   "url": "https://future.tku.edu.tw/",
+   "description": "Taiwan's futures studies institute (2002), built on Tamkang's futures teaching since the 1970s; publisher of the Journal of Futures Studies.",
+   "description_zh": "台湾的未来学研究所（2002），建立在淡江大学自 1970 年代以来的未来学教学之上；出版《未来研究期刊》。",
+   "people": [
+    "Clement Chang",
+    "Kuo-Hua Chen"
+   ],
+   "founded": 2002
+  },
+  {
+   "id": "afi-swinburne",
+   "name": "Australian Foresight Institute",
+   "type": "institute",
+   "fields": [
+    "futures"
+   ],
+   "based": "Swinburne University of Technology, Melbourne (1999–2005)",
+   "based_zh": "墨尔本斯威本科技大学（1999–2005）",
+   "url": "",
+   "description": "Richard Slaughter's institute at Swinburne, which taught strategic foresight and critical and integral futures.",
+   "description_zh": "Richard Slaughter 在斯威本科技大学创办的研究所，讲授战略前瞻与批判、整合未来学。",
+   "people": [
+    "Richard A. Slaughter",
+    "Joseph Voros",
+    "Peter Hayward"
+   ],
+   "founded": 1999,
+   "closed": 2005
+  },
+  {
+   "id": "metafuture",
+   "name": "Metafuture",
+   "type": "institute",
+   "fields": [
+    "futures"
+   ],
+   "based": "Brisbane",
+   "based_zh": "布里斯班",
+   "url": "https://www.metafuture.org/",
+   "description": "Sohail Inayatullah and Ivana Milojević's futures research and training network, the home of causal layered analysis workshops.",
+   "description_zh": "Sohail Inayatullah 与 Ivana Milojević 的未来研究与培训网络，因果层次分析工作坊的大本营。",
+   "people": [
+    "Sohail Inayatullah",
+    "Ivana Milojević"
+   ]
+  },
+  {
+   "id": "cppfs",
+   "name": "Centre for Postnormal Policy and Futures Studies",
+   "type": "institute",
+   "fields": [
+    "futures"
+   ],
+   "based": "international network",
+   "based_zh": "国际网络",
+   "url": "https://postnormaltim.es/",
+   "description": "Ziauddin Sardar's centre for research on postnormal times and the futures of Muslim societies.",
+   "description_zh": "Ziauddin Sardar 的研究中心，研究后常态时代与穆斯林社会的未来。",
+   "people": [
+    "Ziauddin Sardar",
+    "John A. Sweeney"
+   ]
+  },
+  {
+   "id": "csfs-china",
+   "name": "China Society for Futures Studies",
+   "type": "community",
+   "fields": [
+    "futures"
+   ],
+   "based": "Beijing (founded 1979)",
+   "based_zh": "北京（1979 年成立）",
+   "url": "",
+   "description": "China's national society of futures research, founded in January 1979, publisher of the journal 未来与发展 (Future and Development).",
+   "description_zh": "中国的全国性未来研究学术团体，1979 年 1 月成立，主办《未来与发展》杂志。",
+   "founded": 1979
+  },
+  {
+   "id": "jsf-japan",
+   "name": "Japan Society of Futurology",
+   "type": "community",
+   "fields": [
+    "futures"
+   ],
+   "based": "Tokyo (founded 1968)",
+   "based_zh": "东京（1968 年成立）",
+   "url": "",
+   "description": "Founded in July 1968 from a 1967 roundtable of Hayashi Yujiro, Umesao Tadao, Komatsu Sakyo, Kato Hidetoshi and Kawazoe Noboru; host of the 1970 Kyoto futures conference.",
+   "description_zh": "1968 年 7 月成立，源自林雄二郎、梅棹忠夫、小松左京、加藤秀俊、川添登 1967 年的座谈；1970 年京都未来研究国际会议的主办方。",
+   "people": [
+    "Yujiro Hayashi",
+    "Tadao Umesao",
+    "Hidetoshi Kato"
+   ],
+   "founded": 1968
+  },
+  {
+   "id": "teach-the-future",
+   "name": "Teach the Future",
+   "type": "community",
+   "fields": [
+    "futures"
+   ],
+   "based": "United States, global network",
+   "based_zh": "美国，全球网络",
+   "url": "https://www.teachthefuture.org/",
+   "description": "Peter Bishop's non-profit, started in 2013, that brings futures thinking into schools.",
+   "description_zh": "Peter Bishop 于 2013 年发起的非营利组织，把未来思维带进中小学。",
+   "people": [
+    "Peter C. Bishop"
+   ],
+   "founded": 2013
+  },
+  {
+   "id": "engaged-foresight",
+   "name": "Center for Engaged Foresight",
+   "type": "institute",
+   "fields": [
+    "futures"
+   ],
+   "based": "Pasig City, Philippines",
+   "based_zh": "菲律宾帕西格",
+   "url": "https://engagedforesight.com/",
+   "description": "Philippine futures centre led by Shermon Cruz that trains governments and schools in Southeast Asia in foresight.",
+   "description_zh": "由 Shermon Cruz 领导的菲律宾未来研究中心，为东南亚的政府与学校提供前瞻培训。",
+   "people": [
+    "Shermon O. Cruz"
+   ]
+  },
+  {
+   "id": "barros-sierra",
+   "name": "Fundación Javier Barros Sierra",
+   "type": "institute",
+   "fields": [
+    "futures"
+   ],
+   "based": "Mexico City",
+   "based_zh": "墨西哥城",
+   "url": "https://www.fundacionbarrossierra.org.mx/",
+   "description": "Mexican foundation for futures studies, a pioneer of prospectiva in Latin America.",
+   "description_zh": "墨西哥的未来研究基金会，拉丁美洲前瞻研究的先驱。",
+   "people": [
+    "Antonio Alonso Concheiro"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Rosen&#x27;s anticipatory system: a system S, a faster-running model M, and effectors E</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="ln" d="M60 440H740" marker-end="url(#arr)"/>
+  <text x="740" y="466" text-anchor="end" class="t-s" data-en="time" data-zh="时间">time</text>
+  <path class="ln-dash" d="M200 382V432"/>
+  <path class="ln-dash" d="M600 178V432"/>
+  <circle class="dot" cx="200" cy="440" r="4"/>
+  <circle class="dot" cx="600" cy="440" r="4"/>
+  <text x="200" y="466" text-anchor="middle" data-en="now" data-zh="现在">now</text>
+  <text x="600" y="466" text-anchor="middle" data-en="later" data-zh="稍后">later</text>
+  <rect class="fa" x="110" y="300" width="180" height="76" rx="8"/><rect class="sa" x="110" y="300" width="180" height="76" rx="8"/>
+  <text x="200" y="335" text-anchor="middle" class="t-a" data-en="System S" data-zh="系统 S">System S</text>
+  <text x="200" y="357" text-anchor="middle" class="t-s" data-en="its present state" data-zh="它此刻的状态">its present state</text>
+  <rect class="fc" x="110" y="96" width="180" height="76" rx="8"/><rect class="sc" x="110" y="96" width="180" height="76" rx="8"/>
+  <text x="200" y="131" text-anchor="middle" class="t-c" data-en="Model M" data-zh="模型 M">Model M</text>
+  <text x="200" y="153" text-anchor="middle" class="t-s" data-en="of S and its environment" data-zh="关于 S 及其环境">of S and its environment</text>
+  <rect class="ln-dash" x="510" y="96" width="180" height="76" rx="8"/>
+  <text x="600" y="131" text-anchor="middle" data-en="predicted state of S" data-zh="S 的预测状态">predicted state of S</text>
+  <text x="600" y="153" text-anchor="middle" class="t-s" data-en="at a later instant" data-zh="在稍后的某一时刻">at a later instant</text>
+  <rect class="fb" x="340" y="300" width="160" height="76" rx="8"/><rect class="sb" x="340" y="300" width="160" height="76" rx="8"/>
+  <text x="420" y="335" text-anchor="middle" class="t-b" data-en="Effectors E" data-zh="效应器 E">Effectors E</text>
+  <text x="420" y="357" text-anchor="middle" class="t-s" data-en="act now" data-zh="此刻行动">act now</text>
+  <path class="ln" d="M200 296V178" marker-end="url(#arr)"/>
+  <text x="214" y="242" text-anchor="start" class="t-s" data-en="models" data-zh="建模">models</text>
+  <path class="sc" d="M296 134H502" marker-end="url(#arr)"/>
+  <text x="400" y="120" text-anchor="middle" class="t-c" data-en="runs faster than time" data-zh="比真实时间跑得快">runs faster than time</text>
+  <path class="ln" d="M566 178L462 294" marker-end="url(#arr)"/>
+  <text x="530" y="250" text-anchor="start" class="t-s" data-en="prediction" data-zh="预测">prediction</text>
+  <path class="sb" d="M334 338H298" marker-end="url(#arr)"/>
+  <text x="776" y="36" text-anchor="end" class="t-s" data-en="after Rosen 1985" data-zh="据 Rosen（1985）重绘">after Rosen 1985</text>
+</svg>

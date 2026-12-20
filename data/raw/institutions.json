@@ -1,0 +1,4132 @@
+{
+ "batch": "institutions",
+ "works": [
+  {
+   "id": "go-science-2017-futures-toolkit",
+   "title": "The Futures Toolkit: Tools for Futures Thinking and Foresight Across UK Government",
+   "year": 2017,
+   "authors": "Government Office for Science",
+   "field": "institutions",
+   "sub": "government",
+   "kind": "essay",
+   "venue": "UK Government Office for Science",
+   "source_url": "https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts",
+   "idea_en": "The UK civil service manual of horizon scanning, Delphi, scenarios, Three Horizons and visioning, written for policy teams with no foresight training.",
+   "idea_zh": "英国公务员体系的前瞻手册：地平线扫描、德尔菲、情景、三地平线与愿景构建，写给没有前瞻训练的政策团队。",
+   "also": [
+    "methods"
+   ],
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "start"
+   ],
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "Futures toolkit for policymakers and analysts - GOV.UK",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "government-2015-well-being-future-generations",
+   "title": "Well-being of Future Generations (Wales) Act 2015",
+   "year": 2015,
+   "authors": "Welsh Government",
+   "field": "institutions",
+   "sub": "government",
+   "kind": "policy",
+   "venue": "Senedd Cymru / Welsh Government",
+   "source_url": "https://www.legislation.gov.uk/anaw/2015/2/contents",
+   "idea_en": "A law that obliges Welsh public bodies to weigh the long term in their decisions and created a Future Generations Commissioner to hold them to it.",
+   "idea_zh": "要求威尔士公共机构在决策中考虑长远，并设立“未来世代专员”加以监督的法律。",
+   "also": [
+    "theory"
+   ],
+   "lenses": [
+    "policy"
+   ],
+   "description": "The Act sets seven well-being goals and a 'sustainable development principle' that public bodies must apply, including thinking about the long term. It created the Future Generations Commissioner for Wales (Sophie Howe was the first, 2016–2023) and is the model most often cited for legislating on behalf of people not yet born.",
+   "description_zh": "该法设定七项福祉目标与“可持续发展原则”，要求公共机构在决策中考虑长远。它设立了威尔士未来世代专员（首任 Sophie Howe，2016–2023），是“为尚未出生的人立法”最常被引用的范例。",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "Well-being of Future Generations (Wales) Act 2015",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "prime-ministers-1993-government-report-future-finland",
+   "title": "Government Report on the Future (Finland)",
+   "year": 1993,
+   "authors": "Prime Minister's Office, Finland",
+   "field": "institutions",
+   "sub": "government",
+   "kind": "essay",
+   "venue": "Finnish Government",
+   "source_url": "https://valtioneuvosto.fi/en/foresight-activities-and-work-on-the-future/government-report-on-the-future",
+   "idea_en": "Once in each parliamentary term since 1993, the Finnish government sets out a long-term outlook to which Parliament's Committee for the Future replies.",
+   "idea_zh": "自 1993 年起，芬兰政府每届任期向议会提交一份长期展望报告，由议会未来委员会作出回应。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "page(bot-wall) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "nesta-2019-our-futures",
+   "title": "Our futures: by the people, for the people",
+   "year": 2019,
+   "authors": "Nesta",
+   "field": "institutions",
+   "sub": "government",
+   "kind": "essay",
+   "venue": "Nesta",
+   "source_url": "https://www.nesta.org.uk/report/our-futures-people-people/",
+   "idea_en": "Nesta's case for participatory futures, with case studies ranging from citizens' assemblies to immersive experiences.",
+   "idea_zh": "Nesta 主张参与式未来，案例从公民大会到沉浸式体验。",
+   "also": [
+    "experiential"
+   ],
+   "modes": [
+    "sharing"
+   ],
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://media.nesta.org.uk/images/john-price-RAZQiZOX3mU-unsplash.max-1200x600.jpg",
+     "kind": "og",
+     "credit": "© nesta",
+     "licence": "© nesta, from the project page",
+     "source": "https://www.nesta.org.uk/report/our-futures-people-people/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "congress-1972-technology-assessment-act-1972",
+   "title": "Technology Assessment Act of 1972",
+   "year": 1972,
+   "authors": "United States Congress",
+   "field": "institutions",
+   "sub": "government",
+   "kind": "policy",
+   "venue": "Public Law 92-484",
+   "source_url": "https://ota.fas.org/",
+   "idea_en": "The US law that created the Office of Technology Assessment to advise Congress on the likely consequences of technologies before they arrived.",
+   "idea_zh": "美国设立技术评估办公室（OTA）的法律，让国会在技术到来之前就了解其可能后果。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "Office of Technology Assessment Archive",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "bimber-1996-politics-expertise-congress-rise",
+   "title": "The Politics of Expertise in Congress: The Rise and Fall of the Office of Technology Assessment",
+   "year": 1996,
+   "authors": "Bruce Bimber",
+   "field": "institutions",
+   "sub": "government",
+   "kind": "book",
+   "venue": "State University of New York Press",
+   "source_url": "https://openlibrary.org/works/OL3243946W",
+   "idea_en": "A political history of the OTA, showing how a foresight office survived by staying neutral and why Congress closed it in 1995.",
+   "idea_zh": "OTA 的政治史：一个前瞻机构如何靠保持中立生存，又为何在 1995 年被国会关闭。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/3845862-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Politics of Expertise in Congress: The Rise and Fall of the Office of Technology Assessment (1996)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL3243946W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "uk-government-1994-foresight-programme-uk",
+   "title": "Foresight Programme (UK)",
+   "year": 1994,
+   "authors": "UK Government Office for Science",
+   "field": "institutions",
+   "sub": "government",
+   "kind": "project",
+   "venue": "UK Government Office for Science",
+   "source_url": "https://www.gov.uk/government/collections/foresight-projects",
+   "idea_en": "The UK's national foresight programme, begun as technology foresight in 1994 and later run as single-issue projects on obesity, flooding, mental capital and the future of cities.",
+   "idea_zh": "英国国家前瞻计划，1994 年以技术前瞻起步，后来以专题项目展开：肥胖、洪水、心智资本、城市的未来等。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "Foresight projects - GOV.UK",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "fuerth-2012-anticipatory-governance-practical-upgrades",
+   "title": "Anticipatory Governance: Practical Upgrades",
+   "year": 2012,
+   "authors": "Leon Fuerth, Evan M. H. Faber",
+   "field": "institutions",
+   "sub": "government",
+   "kind": "essay",
+   "venue": "National Defense University Press",
+   "source_url": "https://ndupress.ndu.edu/Publications/Article/1216573/anticipatory-governance-practical-upgrades-equipping-the-executive-branch-to-co/",
+   "idea_en": "A plan to wire foresight into the US executive branch: foresight linked to policy, networked management and feedback, all within existing presidential powers.",
+   "idea_zh": "把前瞻接入美国行政部门的方案：前瞻与政策挂钩、网络化管理与反馈，全部在现有总统权限内完成。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page(bot-wall) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "school-futures-2021-features-effective-systemic-foresight",
+   "title": "Features of Effective Systemic Foresight in Governments Around the World",
+   "year": 2021,
+   "authors": "School of International Futures",
+   "field": "institutions",
+   "sub": "government",
+   "kind": "essay",
+   "venue": "UK Government Office for Science",
+   "source_url": "https://www.gov.uk/government/publications/features-of-effective-systemic-foresight-in-governments-globally",
+   "idea_en": "A comparison of foresight systems in eight governments, from Finland to the UAE, which finds no single recipe but a shared set of features.",
+   "idea_zh": "比较芬兰、阿联酋等八国政府的前瞻体系：没有统一配方，但有一组共同特征。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "Features of effective systemic foresight in governments globally - GOV.UK",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "tonurist-2020-anticipatory-innovation-governance-shaping",
+   "title": "Anticipatory Innovation Governance: Shaping the Future through Proactive Policy Making",
+   "year": 2020,
+   "authors": "Piret Tõnurist, Angela Hanson",
+   "field": "institutions",
+   "sub": "government",
+   "kind": "essay",
+   "venue": "OECD Working Papers on Public Governance 44",
+   "source_url": "https://www.oecd.org/en/publications/anticipatory-innovation-governance_cce14d80-en.html",
+   "idea_en": "The OECD's framework for governments that act under deep uncertainty by exploring futures and innovating before problems are settled.",
+   "idea_zh": "经合组织提出的框架：政府在深度不确定中先探索未来、先行创新，而不是等问题定型。",
+   "lenses": [
+    "policy"
+   ],
+   "concept": "anticipatory innovation governance",
+   "concept_zh": "预期性创新治理",
+   "paper": {
+    "doi": "10.1787/cce14d80-en",
+    "arxiv": "",
+    "venue": "OECD Working Papers on Public Governance 44",
+    "title": "Anticipatory Innovation Governance: Shaping the Future through Proactive Policy Making",
+    "url": "https://doi.org/10.1787/cce14d80-en"
+   },
+   "status": "other",
+   "images": [],
+   "verified": "page(bot-wall) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "habegger-2010-strategic-foresight-public-policy",
+   "title": "Strategic foresight in public policy: Reviewing the experiences of the UK, Singapore, and the Netherlands",
+   "year": 2010,
+   "authors": "Beat Habegger",
+   "field": "institutions",
+   "sub": "government",
+   "kind": "paper",
+   "venue": "Futures 42(1)",
+   "source_url": "",
+   "idea_en": "A comparison of how three governments built foresight into policymaking and what it took for the work to be used.",
+   "idea_zh": "比较英国、新加坡与荷兰三国政府如何把前瞻纳入决策，以及前瞻要被用上需要什么条件。",
+   "lenses": [
+    "policy"
+   ],
+   "paper": {
+    "doi": "10.1016/j.futures.2009.08.002",
+    "arxiv": "",
+    "venue": "Futures 42(1)",
+    "title": "Strategic foresight in public policy: Reviewing the experiences of the UK, Singapore, and the Netherlands",
+    "url": "https://doi.org/10.1016/j.futures.2009.08.002"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "georghiou-2008-handbook-technology-foresight-concepts",
+   "title": "The Handbook of Technology Foresight: Concepts and Practice",
+   "year": 2008,
+   "authors": "Luke Georghiou, Jennifer Cassingena Harper, Michael Keenan, Ian Miles, Rafael Popper (eds.)",
+   "field": "institutions",
+   "sub": "government",
+   "kind": "book",
+   "venue": "Edward Elgar",
+   "source_url": "",
+   "idea_en": "The reference book of national technology foresight programmes: their history, methods and country cases from Japan to Latin America.",
+   "idea_zh": "国家技术前瞻计划的参考书：历史、方法，以及从日本到拉美的国别案例。",
+   "lenses": [
+    "policy"
+   ],
+   "paper": {
+    "doi": "10.4337/9781781008768",
+    "arxiv": "",
+    "venue": "Edward Elgar",
+    "title": "The Handbook of Technology Foresight: Concepts and Practice",
+    "url": "https://doi.org/10.4337/9781781008768"
+   },
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "martin-1995-foresight-science-technology",
+   "title": "Foresight in science and technology",
+   "year": 1995,
+   "authors": "Ben R. Martin",
+   "field": "institutions",
+   "sub": "government",
+   "kind": "paper",
+   "venue": "Technology Analysis & Strategic Management 7(2)",
+   "source_url": "",
+   "idea_en": "Martin's definition of technology foresight as a systematic look at the longer-term future to find emerging technologies worth public support.",
+   "idea_zh": "Martin 对技术前瞻的定义：系统地审视长期未来，找出值得公共支持的新兴技术。",
+   "concept": "technology foresight",
+   "concept_zh": "技术前瞻",
+   "paper": {
+    "doi": "10.1080/09537329508524202",
+    "arxiv": "",
+    "venue": "Technology Analysis & Strategic Management 7(2)",
+    "title": "Foresight in science and technology",
+    "url": "https://doi.org/10.1080/09537329508524202"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "irvine-1984-foresight-science-picking-winners",
+   "title": "Foresight in Science: Picking the Winners",
+   "year": 1984,
+   "authors": "John Irvine, Ben R. Martin",
+   "field": "institutions",
+   "sub": "government",
+   "kind": "book",
+   "venue": "Frances Pinter",
+   "source_url": "https://openlibrary.org/works/OL4468811W",
+   "idea_en": "A study of how governments in several countries tried to choose promising fields of research, which helped bring the word foresight into science policy.",
+   "idea_zh": "研究多国政府如何挑选有前途的研究领域，把“前瞻”一词带进了科技政策。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8543352-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Foresight in Science: Picking the Winners (1984)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL4468811W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "miles-2010-development-technology-foresight-review",
+   "title": "The development of technology foresight: A review",
+   "year": 2010,
+   "authors": "Ian Miles",
+   "field": "institutions",
+   "sub": "government",
+   "kind": "paper",
+   "venue": "Technological Forecasting and Social Change 77(9)",
+   "source_url": "",
+   "idea_en": "A history of technology foresight from Japan's Delphi surveys to the national programmes of the 1990s and 2000s.",
+   "idea_zh": "技术前瞻的发展史：从日本的德尔菲调查到 1990–2000 年代的各国计划。",
+   "paper": {
+    "doi": "10.1016/j.techfore.2010.07.016",
+    "arxiv": "",
+    "venue": "Technological Forecasting and Social Change 77(9)",
+    "title": "The development of technology foresight: A review",
+    "url": "https://doi.org/10.1016/j.techfore.2010.07.016"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "guston-2002-real-time-technology-assessment",
+   "title": "Real-time technology assessment",
+   "year": 2002,
+   "authors": "David H. Guston, Daniel Sarewitz",
+   "field": "institutions",
+   "sub": "government",
+   "kind": "paper",
+   "venue": "Technology in Society 24(1–2)",
+   "source_url": "",
+   "idea_en": "A proposal to assess technologies while they are still being researched, by joining historical analysis, public engagement and research on values.",
+   "idea_zh": "主张在技术仍处于研究阶段时就进行评估，把历史分析、公众参与与价值研究结合起来。",
+   "paper": {
+    "doi": "10.1016/s0160-791x(01)00047-1",
+    "arxiv": "",
+    "venue": "Technology in Society 24(1–2)",
+    "title": "Real-time technology assessment",
+    "url": "https://doi.org/10.1016/s0160-791x(01)00047-1"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "cuhls-2003-from-forecasting-foresight-processes",
+   "title": "From forecasting to foresight processes: new participative foresight activities in Germany",
+   "year": 2003,
+   "authors": "Kerstin Cuhls",
+   "field": "institutions",
+   "sub": "government",
+   "kind": "paper",
+   "venue": "Journal of Forecasting 22(2–3)",
+   "source_url": "",
+   "idea_en": "Cuhls traces Germany's move from Delphi forecasting to participatory foresight processes such as the BMBF's Futur.",
+   "idea_zh": "Cuhls 梳理德国从德尔菲预测走向参与式前瞻（如联邦教研部的 Futur 进程）的转变。",
+   "paper": {
+    "doi": "10.1002/for.848",
+    "arxiv": "",
+    "venue": "Journal of Forecasting 22(2–3)",
+    "title": "From forecasting to foresight processes: new participative foresight activities in Germany",
+    "url": "https://doi.org/10.1002/for.848"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "boston-2016-governing-future-designing-democratic",
+   "title": "Governing for the Future: Designing Democratic Institutions for a Better Tomorrow",
+   "year": 2016,
+   "authors": "Jonathan Boston",
+   "field": "institutions",
+   "sub": "government",
+   "kind": "book",
+   "venue": "Emerald",
+   "source_url": "https://openlibrary.org/works/OL21135958W",
+   "idea_en": "Why democracies discount the future, and which institutions, from commissioners to long-term reporting duties, can correct the bias.",
+   "idea_zh": "民主为何轻视未来，以及哪些制度（从专员到长期报告义务）可以纠正这种偏向。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Governing for the Future",
+     "authors": [
+      "Evan Berman",
+      "Jonathan Boston"
+     ],
+     "year": 2016,
+     "url": "https://openlibrary.org/works/OL21135958W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "brodie-1946-absolute-weapon-atomic-power",
+   "title": "The Absolute Weapon: Atomic Power and World Order",
+   "year": 1946,
+   "authors": "Bernard Brodie (ed.)",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "book",
+   "venue": "Harcourt, Brace",
+   "source_url": "https://openlibrary.org/works/OL89433W",
+   "idea_en": "Written months after Hiroshima, it argued that the purpose of military forces would now be to avert wars rather than win them.",
+   "idea_zh": "成书于广岛原爆数月后，提出军队的目的从此是避免战争，而非赢得战争。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "The absolute weapon",
+     "authors": [
+      "Bernard Brodie"
+     ],
+     "year": 1946,
+     "url": "https://openlibrary.org/works/OL89433W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "wohlstetter-1959-delicate-balance-terror",
+   "title": "The Delicate Balance of Terror",
+   "year": 1959,
+   "authors": "Albert Wohlstetter",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "paper",
+   "venue": "Foreign Affairs 37(2)",
+   "source_url": "",
+   "idea_en": "Wohlstetter's RAND argument that nuclear deterrence is not automatic and depends on forces that can survive a surprise first strike.",
+   "idea_zh": "Wohlstetter 在 RAND 提出：核威慑并非自动成立，取决于能否在突然的第一次打击后保存力量。",
+   "lenses": [
+    "policy"
+   ],
+   "paper": {
+    "doi": "10.2307/20029345",
+    "arxiv": "",
+    "venue": "Foreign Affairs 37(2)",
+    "title": "The Delicate Balance of Terror",
+    "url": "https://doi.org/10.2307/20029345"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kahn-1960-thermonuclear-war",
+   "title": "On Thermonuclear War",
+   "year": 1960,
+   "authors": "Herman Kahn",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "book",
+   "venue": "Princeton University Press",
+   "source_url": "https://openlibrary.org/works/OL9984394W",
+   "idea_en": "Kahn's RAND lectures on how a nuclear war might be fought, survived and recovered from, which made the unthinkable a subject of calculation.",
+   "idea_zh": "Kahn 在 RAND 的讲稿：核战争如何进行、如何幸存与恢复，把“不可想象之事”变成计算对象。",
+   "lenses": [
+    "policy"
+   ],
+   "note": "Listed for its place in the history of scenario thinking, not as an endorsement of its arguments.",
+   "note_zh": "因其在情景思维史上的位置而收录，并不代表认同其观点。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "On thermonuclear war",
+     "authors": [
+      "H. Kahn"
+     ],
+     "year": 1960,
+     "url": "https://openlibrary.org/works/OL9984394W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "schelling-1960-strategy-conflict",
+   "title": "The Strategy of Conflict",
+   "year": 1960,
+   "authors": "Thomas C. Schelling",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "book",
+   "venue": "Harvard University Press",
+   "source_url": "https://openlibrary.org/works/OL2259845W",
+   "idea_en": "Game theory applied to bargaining, threats and deterrence; Schelling's focal points and credible commitments shaped how strategists imagine an adversary's next move.",
+   "idea_zh": "把博弈论用于谈判、威胁与威慑；谢林的“聚焦点”与“可信承诺”影响了战略家如何设想对手的下一步。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/414074-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Strategy of Conflict (1960)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL2259845W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "kahn-1962-thinking-about-unthinkable",
+   "title": "Thinking About the Unthinkable",
+   "year": 1962,
+   "authors": "Herman Kahn",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "book",
+   "venue": "Horizon Press",
+   "source_url": "https://openlibrary.org/works/OL5255273W",
+   "idea_en": "Kahn's case for writing scenarios of nuclear war, which made 'scenario' a strategic tool.",
+   "idea_zh": "Kahn 主张为核战争撰写情景，让“情景”成为战略工具。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/10986972-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Thinking About the Unthinkable (1962)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL5255273W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "schelling-1966-arms-influence",
+   "title": "Arms and Influence",
+   "year": 1966,
+   "authors": "Thomas C. Schelling",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "book",
+   "venue": "Yale University Press",
+   "source_url": "https://openlibrary.org/works/OL2259854W",
+   "idea_en": "How military power works as coercion through the threat of what it could do, rather than through its use.",
+   "idea_zh": "军事力量如何通过“可能做什么”的威胁来施加强制，而非通过实际使用。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/637122-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Arms and Influence (1966)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL2259854W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "vonreisswitz-1824-kriegsspiel",
+   "title": "Kriegsspiel",
+   "year": 1824,
+   "authors": "Georg Heinrich Rudolf Johann von Reisswitz",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "game",
+   "venue": "Prussian Army",
+   "source_url": "",
+   "idea_en": "The Prussian wargame played on maps with umpires and dice, adopted by the army in the 1820s; the ancestor of military and policy simulation.",
+   "idea_zh": "普鲁士兵棋：在地图上以裁判和骰子推演，1820 年代被军队采用，是军事与政策模拟的祖先。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "goldhamer-1959-some-observations-political-gaming",
+   "title": "Some Observations on Political Gaming",
+   "year": 1959,
+   "authors": "Herbert Goldhamer, Hans Speier",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "paper",
+   "venue": "World Politics 12(1)",
+   "source_url": "",
+   "idea_en": "RAND's report on its political-military games of the 1950s, in which teams played governments through imagined crises.",
+   "idea_zh": "RAND 对其 1950 年代政治—军事推演的报告：各小组扮演政府，走过设想中的危机。",
+   "also": [
+    "experiential"
+   ],
+   "paper": {
+    "doi": "10.2307/2009213",
+    "arxiv": "",
+    "venue": "World Politics 12(1)",
+    "title": "Some Observations on Political Gaming",
+    "url": "https://doi.org/10.2307/2009213"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "defense-1983-proud-prophet",
+   "title": "Proud Prophet",
+   "year": 1983,
+   "authors": "US Department of Defense",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "game",
+   "venue": "National War College",
+   "source_url": "https://en.wikipedia.org/wiki/Proud_Prophet",
+   "idea_en": "A classified global war game played by senior US officials, which showed that limited nuclear options escalated to catastrophe.",
+   "idea_zh": "美国高层官员参加的机密全球兵棋推演，结果显示“有限核选项”会升级为灾难。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Proud Prophet",
+     "year": null,
+     "description": "1983 U.S. war game"
+    }
+   }
+  },
+  {
+   "id": "perla-1990-art-wargaming-guide-professionals",
+   "title": "The Art of Wargaming: A Guide for Professionals and Hobbyists",
+   "year": 1990,
+   "authors": "Peter P. Perla",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "book",
+   "venue": "Naval Institute Press",
+   "source_url": "https://openlibrary.org/works/OL29233442W",
+   "idea_en": "The standard guide to what wargames can and cannot tell planners, with their history from Kriegsspiel to the computer age.",
+   "idea_zh": "兵棋推演的标准指南：它能告诉规划者什么、不能告诉什么，以及从 Kriegsspiel 到电脑时代的历史。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/13219899-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Art of Wargaming: A Guide for Professionals and Hobbyists (2011)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL29233442W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Peter Perla's The Art of Wargaming A Guide for Professionals and Hobbyists",
+     "authors": [
+      "John Curry",
+      "Peter Perla"
+     ],
+     "year": 2011,
+     "url": "https://openlibrary.org/works/OL29233442W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "command-2002-millennium-challenge-2002",
+   "title": "Millennium Challenge 2002",
+   "year": 2002,
+   "authors": "US Joint Forces Command",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "game",
+   "venue": "US Joint Forces Command",
+   "source_url": "https://en.wikipedia.org/wiki/Millennium_Challenge_2002",
+   "idea_en": "A large US military exercise in which the opposing force's unconventional tactics sank much of the blue fleet, a lesson cited in later debates on red teaming.",
+   "idea_zh": "美军大型演习：对抗方以非常规战术击沉了蓝军大部分舰队，后来常被红队辩论引用。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/US_Navy_020802-N-8894M-001_An_MH-60S_approaches_the.jpg/1280px-US_Navy_020802-N-8894M-001_An_MH-60S_approaches_the.jpg",
+     "kind": "photo",
+     "credit": "U.S. Navy photo by Photographer’s Mate 2nd Class Frederick McCahan.",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:US_Navy_020802-N-8894M-001_An_MH-60S_approaches_the.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-18"
+  },
+  {
+   "id": "bartels-2020-building-better-games-national",
+   "title": "Building Better Games for National Security Policy Analysis: Towards a Social Scientific Approach",
+   "year": 2020,
+   "authors": "Elizabeth M. Bartels",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "essay",
+   "venue": "Pardee RAND Graduate School",
+   "source_url": "https://www.rand.org/pubs/rgs_dissertations/RGSD437.html",
+   "idea_en": "A RAND dissertation that grounds wargame design in the logics of social science inquiry.",
+   "idea_zh": "一篇 RAND 博士论文，把兵棋设计建立在社会科学的研究逻辑之上。",
+   "also": [
+    "experiential"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.rand.org/content/rand/pubs/rgs_dissertations/RGSD437/jcr:content/par/product.crop.1200x900.cm.jpeg/1587123197223.jpeg",
+     "kind": "og",
+     "credit": "© rand.org",
+     "licence": "© rand.org, from the project page",
+     "source": "https://www.rand.org/pubs/rgs_dissertations/RGSD437.html"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "krepinevich-2015-last-warrior-andrew-marshall",
+   "title": "The Last Warrior: Andrew Marshall and the Shaping of Modern American Defense Strategy",
+   "year": 2015,
+   "authors": "Andrew F. Krepinevich, Barry D. Watts",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "book",
+   "venue": "Basic Books",
+   "source_url": "https://openlibrary.org/works/OL19994854W",
+   "idea_en": "A biography of Andrew Marshall and the Pentagon's Office of Net Assessment, which he ran from 1973 to 2015.",
+   "idea_zh": "Andrew Marshall 及其 1973 至 2015 年主持的五角大楼净评估办公室的传记。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/13161107-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Last Warrior: Andrew Marshall and the Shaping of Modern American Defense Strategy (2015)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19994854W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "us-national-1997-global-trends",
+   "title": "Global Trends",
+   "year": 1997,
+   "authors": "US National Intelligence Council",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "essay",
+   "venue": "Office of the Director of National Intelligence",
+   "source_url": "https://www.dni.gov/index.php/gt2040-home",
+   "idea_en": "The NIC's scenarios of the world fifteen to twenty years out, published for each new US administration since 1997; the latest is Global Trends 2040.",
+   "idea_zh": "美国国家情报委员会自 1997 年起为每届新政府发布的未来十五至二十年世界情景；最新一版为《Global Trends 2040》。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [],
+   "verified": "page(bot-wall) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "defence-2024-global-strategic-trends-out",
+   "title": "Global Strategic Trends: Out to 2055",
+   "year": 2024,
+   "authors": "UK Ministry of Defence, Development, Concepts and Doctrine Centre",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "essay",
+   "venue": "UK Ministry of Defence",
+   "source_url": "https://www.gov.uk/government/publications/global-strategic-trends-out-to-2055",
+   "idea_en": "The seventh edition of the MoD's long-range outlook: six drivers of change and five scenarios of the world to 2055.",
+   "idea_zh": "英国国防部长期展望的第七版：六大变化驱动力与通往 2055 年的五个情景。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "Global Strategic Trends: Out to 2055 - GOV.UK",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "transformation-2023-strategic-foresight-analysis-2023",
+   "title": "Strategic Foresight Analysis 2023",
+   "year": 2023,
+   "authors": "NATO Allied Command Transformation",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "essay",
+   "venue": "NATO",
+   "source_url": "https://www.act.nato.int/article/act-releases-sfa-2023/",
+   "idea_en": "NATO's assessment of the drivers of change in the Alliance's security environment out to 2043, part of a series begun in 2013.",
+   "idea_zh": "北约对 2043 年前联盟安全环境变化驱动力的评估，属于 2013 年开始的系列报告。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page(bot-wall) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "schwartz-2003-abrupt-climate-change-scenario",
+   "title": "An Abrupt Climate Change Scenario and Its Implications for United States National Security",
+   "year": 2003,
+   "authors": "Peter Schwartz, Doug Randall",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "essay",
+   "venue": "US Department of Defense, Office of Net Assessment",
+   "source_url": "https://www.govinfo.gov/app/details/GOVPUB-D-PURL-LPS69716",
+   "idea_en": "A scenario written for the Pentagon in which a sudden climate shift brings famine, migration and conflict, an early case of climate as a security risk.",
+   "idea_zh": "为五角大楼撰写的情景：气候突变带来饥荒、迁移与冲突，是把气候视作安全风险的早期案例。",
+   "also": [
+    "planetary"
+   ],
+   "lenses": [
+    "ecology",
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "An Abrupt Climate Change Scenario and Its Implications for United States National Security - GOVPUB-D-PURL-LPS69716 | Content Details | GovInfo",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "wohlstetter-1962-pearl-harbor-warning-decision",
+   "title": "Pearl Harbor: Warning and Decision",
+   "year": 1962,
+   "authors": "Roberta Wohlstetter",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "book",
+   "venue": "Stanford University Press",
+   "source_url": "https://openlibrary.org/works/OL192959W",
+   "idea_en": "The signals of the 1941 attack were there but lost in noise: the founding study of strategic surprise and intelligence failure.",
+   "idea_zh": "1941 年袭击的信号其实存在，却淹没在噪音之中：战略突袭与情报失误研究的奠基之作。",
+   "concept": "signals and noise",
+   "concept_zh": "信号与噪音",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Pearl Harbor; warning and decision",
+     "authors": [
+      "Roberta Wohlstetter"
+     ],
+     "year": 1962,
+     "url": "https://openlibrary.org/works/OL192959W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "betts-1982-surprise-attack-lessons-defense",
+   "title": "Surprise Attack: Lessons for Defense Planning",
+   "year": 1982,
+   "authors": "Richard K. Betts",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "book",
+   "venue": "Brookings Institution",
+   "source_url": "https://openlibrary.org/works/OL3522536W",
+   "idea_en": "Why surprise attacks succeed even when warnings exist: the political and organisational reasons states fail to act on what they know.",
+   "idea_zh": "为何在已有预警时突袭仍会得手：国家无法依所知行动的政治与组织原因。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/1548635-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Surprise Attack: Lessons for Defense Planning (1982)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL3522536W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "national-terrorist-2004-9-11-commission-report",
+   "title": "The 9/11 Commission Report",
+   "year": 2004,
+   "authors": "National Commission on Terrorist Attacks Upon the United States",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "essay",
+   "venue": "W. W. Norton / US Government",
+   "source_url": "https://www.9-11commission.gov/report/",
+   "idea_en": "The official account of the 2001 attacks, which named a 'failure of imagination' among the government's failures and asked for imagination to be routinised.",
+   "idea_zh": "关于 2001 年袭击的官方报告，把“想象力的失败”列为政府失误之一，并要求让想象成为常规程序。",
+   "lenses": [
+    "policy"
+   ],
+   "concept": "failure of imagination",
+   "concept_zh": "想象力的失败",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/911report_cover_HIGHRES.png/1280px-911report_cover_HIGHRES.png",
+     "kind": "photo",
+     "credit": "Cleanup by Andrew_pmk (talk · contribs); straightened and cropped by Holek (talk · contribs)",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:911report_cover_HIGHRES.png"
+    }
+   ],
+   "verified": "page, wikipedia 2026-12-18"
+  },
+  {
+   "id": "heuer-1999-psychology-intelligence-analysis",
+   "title": "Psychology of Intelligence Analysis",
+   "year": 1999,
+   "authors": "Richards J. Heuer Jr.",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "book",
+   "venue": "CIA Center for the Study of Intelligence",
+   "source_url": "https://www.cia.gov/resources/csi/books-monographs/psychology-of-intelligence-analysis-2/",
+   "idea_en": "How cognitive biases distort analysts' judgements about the future, and the Analysis of Competing Hypotheses as a remedy.",
+   "idea_zh": "认知偏差如何扭曲分析人员对未来的判断，以及“竞争性假设分析”这一对策。",
+   "concept": "analysis of competing hypotheses",
+   "concept_zh": "竞争性假设分析",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "Psychology of Intelligence Analysis - CSI",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "heuer-2010-structured-analytic-techniques-intelligence",
+   "title": "Structured Analytic Techniques for Intelligence Analysis",
+   "year": 2010,
+   "authors": "Richards J. Heuer Jr., Randolph H. Pherson",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "book",
+   "venue": "CQ Press",
+   "source_url": "https://openlibrary.org/works/OL21076070W",
+   "idea_en": "A handbook of techniques, from key-assumptions checks to alternative futures, that intelligence services use to make judgements explicit.",
+   "idea_zh": "情报机构使用的结构化分析技术手册，从关键假设检验到替代未来，让判断变得明确。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/12491362-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Structured Analytic Techniques for Intelligence Analysis (2010)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL21076070W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "zenko-2015-red-team-how-succeed",
+   "title": "Red Team: How to Succeed by Thinking Like the Enemy",
+   "year": 2015,
+   "authors": "Micah Zenko",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "book",
+   "venue": "Basic Books",
+   "source_url": "https://openlibrary.org/works/OL20019821W",
+   "idea_en": "A survey of red teaming in the military, intelligence and business, and of when playing the adversary helps an organisation see its blind spots.",
+   "idea_zh": "考察军队、情报与企业中的红队演练：扮演对手何时能帮组织看见盲点。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/10455533-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Red Team: How to Succeed by Thinking Like the Enemy (2015)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20019821W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "davis-2007-stages-emergency-cold-war",
+   "title": "Stages of Emergency: Cold War Nuclear Civil Defense",
+   "year": 2007,
+   "authors": "Tracy C. Davis",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "book",
+   "venue": "Duke University Press",
+   "source_url": "https://openlibrary.org/works/OL11600785W",
+   "idea_en": "American and British civil defence drills read as performance: rehearsals of a nuclear future staged for citizens.",
+   "idea_zh": "把英美民防演习当作表演来读：为公民排演的核未来。",
+   "also": [
+    "experiential"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/2654452-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Stages of Emergency: Cold War Nuclear Civil Defense (2007)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL11600785W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "uk-home-1980-protect-survive",
+   "title": "Protect and Survive",
+   "year": 1980,
+   "authors": "UK Home Office, Central Office of Information",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "project",
+   "venue": "HM Government",
+   "source_url": "https://en.wikipedia.org/wiki/Protect_and_Survive",
+   "idea_en": "The British government's booklet and public information films on how households should prepare for nuclear attack, released in 1980 amid public controversy.",
+   "idea_zh": "英国政府关于家庭如何为核攻击做准备的手册与宣传片，1980 年公开后引发争议。",
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Protect and Survive",
+     "year": null,
+     "description": "1974–1980 UK public information campaign"
+    }
+   }
+  },
+  {
+   "id": "strategies-2001-dark-winter",
+   "title": "Dark Winter",
+   "year": 2001,
+   "authors": "Johns Hopkins Center for Civilian Biodefense Strategies, CSIS, ANSER, MIPT",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "project",
+   "venue": "Andrews Air Force Base",
+   "source_url": "https://en.wikipedia.org/wiki/Operation_Dark_Winter",
+   "idea_en": "A tabletop exercise in which former officials played a smallpox attack on the US, exposing gaps in response planning months before 2001's anthrax letters.",
+   "idea_zh": "一次桌面推演：前官员模拟美国遭受天花袭击，在 2001 年炭疽信件事件前数月暴露了应对规划的缺口。",
+   "lenses": [
+    "bio",
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Operation Dark Winter",
+     "year": null,
+     "description": "2001 U.S. bio-terrorist attack simulation"
+    }
+   }
+  },
+  {
+   "id": "security-2018-clade-x",
+   "title": "Clade X",
+   "year": 2018,
+   "authors": "Johns Hopkins Center for Health Security",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "project",
+   "venue": "Johns Hopkins Center for Health Security",
+   "source_url": "https://en.wikipedia.org/wiki/Clade_X",
+   "idea_en": "A day-long pandemic exercise with former US officials, built around a novel engineered pathogen spreading worldwide.",
+   "idea_zh": "一场为期一天的大流行推演，由前美国官员参与，情景是一种人为改造的新病原体全球扩散。",
+   "lenses": [
+    "bio",
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Clade X",
+     "year": null,
+     "description": "2018 pandemic modelling exercise"
+    }
+   }
+  },
+  {
+   "id": "security-2019-event-201",
+   "title": "Event 201",
+   "year": 2019,
+   "authors": "Johns Hopkins Center for Health Security, World Economic Forum, Bill & Melinda Gates Foundation",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "project",
+   "venue": "New York",
+   "source_url": "https://centerforhealthsecurity.org/our-work/tabletop-exercises/event-201-pandemic-tabletop-exercise",
+   "idea_en": "A pandemic tabletop exercise held in October 2019 on a fictional coronavirus, weeks before COVID-19 was first reported.",
+   "idea_zh": "2019 年 10 月以虚构冠状病毒为题的大流行桌面推演，数周后 COVID-19 首次被报告。",
+   "lenses": [
+    "bio",
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page(bot-wall) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "hoffman-2009-dead-hand-untold-story",
+   "title": "The Dead Hand: The Untold Story of the Cold War Arms Race and Its Dangerous Legacy",
+   "year": 2009,
+   "authors": "David E. Hoffman",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "book",
+   "venue": "Doubleday",
+   "source_url": "https://openlibrary.org/works/OL8961404W",
+   "idea_en": "The Soviet side of the arms race, including the semi-automatic 'Perimeter' retaliation system; winner of the 2010 Pulitzer Prize for General Nonfiction.",
+   "idea_zh": "军备竞赛的苏联一面，包括半自动的“边界”报复系统；获 2010 年普利策奖。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/7930278-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Dead Hand: The Untold Story of the Cold War Arms Race and Its Dangerous Legacy (2009)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL8961404W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "qiao-1999-unrestricted-warfare",
+   "title": "超限战 (Unrestricted Warfare)",
+   "year": 1999,
+   "authors": "乔良 (Qiao Liang), 王湘穗 (Wang Xiangsui)",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "book",
+   "venue": "解放军文艺出版社 (PLA Literature and Arts Publishing House)",
+   "source_url": "https://en.wikipedia.org/wiki/Unrestricted_Warfare",
+   "idea_en": "Two PLA officers' study of future war beyond the battlefield, in finance, law, networks and media.",
+   "idea_zh": "两位解放军军官对未来战争的研究：战场之外的金融、法律、网络与媒体。",
+   "lenses": [
+    "chinese",
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "wikipedia 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Unrestricted Warfare",
+     "year": null,
+     "description": "1999 book on military strategy by Qiao Liang and Wang Xiangsui"
+    }
+   }
+  },
+  {
+   "id": "edwards-1996-closed-world-computers-politics",
+   "title": "The Closed World: Computers and the Politics of Discourse in Cold War America",
+   "year": 1996,
+   "authors": "Paul N. Edwards",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "book",
+   "venue": "MIT Press",
+   "source_url": "https://openlibrary.org/works/OL2937046W",
+   "idea_en": "How Cold War computing built a 'closed world' in which nuclear war could be simulated, planned and controlled.",
+   "idea_zh": "冷战计算机如何构建一个“封闭世界”，让核战争可以被模拟、规划与控制。",
+   "also": [
+    "history"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8226907-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Closed World: Computers and the Politics of Discourse in Cold War America (1996)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL2937046W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "galison-1994-ontology-enemy-norbert-wiener",
+   "title": "The Ontology of the Enemy: Norbert Wiener and the Cybernetic Vision",
+   "year": 1994,
+   "authors": "Peter Galison",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "paper",
+   "venue": "Critical Inquiry 21(1)",
+   "source_url": "",
+   "idea_en": "Wiener's wartime anti-aircraft predictor modelled the enemy pilot as a machine to be forecast, and cybernetics carried that picture of the opponent forward.",
+   "idea_zh": "Wiener 战时的防空预测器把敌方飞行员当作可预测的机器，控制论延续了这种对手图像。",
+   "also": [
+    "history"
+   ],
+   "paper": {
+    "doi": "10.1086/448747",
+    "arxiv": "",
+    "venue": "Critical Inquiry 21(1)",
+    "title": "The Ontology of the Enemy: Norbert Wiener and the Cybernetic Vision",
+    "url": "https://doi.org/10.1086/448747"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "ellsberg-2017-doomsday-machine-confessions-nuclear",
+   "title": "The Doomsday Machine: Confessions of a Nuclear War Planner",
+   "year": 2017,
+   "authors": "Daniel Ellsberg",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "book",
+   "venue": "Bloomsbury",
+   "source_url": "https://openlibrary.org/works/OL34647116W",
+   "idea_en": "A former RAND analyst's account of US nuclear war plans of the 1960s and the casualties they took for granted.",
+   "idea_zh": "前 RAND 分析员对 1960 年代美国核战争计划及其预设伤亡的亲历叙述。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/13850770-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Doomsday Machine: Confessions of a Nuclear War Planner (2017)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL34647116W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "freedman-2017-future-war-history",
+   "title": "The Future of War: A History",
+   "year": 2017,
+   "authors": "Lawrence Freedman",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "book",
+   "venue": "PublicAffairs",
+   "source_url": "https://openlibrary.org/works/OL19726214W",
+   "idea_en": "A history of how people predicted the next war since the 1870s, and of how often they were wrong.",
+   "idea_zh": "自 1870 年代以来人们如何预测下一场战争，以及他们错得有多频繁。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9338514-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Future of War: A History (2017)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19726214W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "scharre-2018-army-none-autonomous-weapons",
+   "title": "Army of None: Autonomous Weapons and the Future of War",
+   "year": 2018,
+   "authors": "Paul Scharre",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "book",
+   "venue": "W. W. Norton",
+   "source_url": "https://openlibrary.org/works/OL19746016W",
+   "idea_en": "A former Pentagon planner on autonomous weapons, from existing systems to possible futures of machine decisions in war.",
+   "idea_zh": "一位前五角大楼规划人员谈自主武器：从现有系统到战争中由机器决策的可能未来。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8808893-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Army of None: Autonomous Weapons and the Future of War (2018)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19746016W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "faure-1972-learning-be-world-education",
+   "title": "Learning to Be: The World of Education Today and Tomorrow",
+   "year": 1972,
+   "authors": "Edgar Faure et al.",
+   "field": "institutions",
+   "sub": "international",
+   "kind": "book",
+   "venue": "UNESCO",
+   "source_url": "https://openlibrary.org/works/OL1387494W",
+   "idea_en": "The Faure report: UNESCO's commission sets out lifelong education for a future 'learning society'.",
+   "idea_zh": "Faure 报告：联合国教科文组织委员会为未来的“学习型社会”提出终身教育。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Learning to Be",
+     "authors": [
+      "Edgar Faure"
+     ],
+     "year": 1979,
+     "url": "https://openlibrary.org/works/OL1387494W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "delors-1996-learning-treasure-within",
+   "title": "Learning: The Treasure Within",
+   "year": 1996,
+   "authors": "Jacques Delors et al.",
+   "field": "institutions",
+   "sub": "international",
+   "kind": "book",
+   "venue": "UNESCO",
+   "source_url": "https://openlibrary.org/works/OL2141836W",
+   "idea_en": "The Delors report on education for the twenty-first century, built on four pillars: learning to know, to do, to live together and to be.",
+   "idea_zh": "Delors 报告：面向二十一世纪的教育，立于四大支柱：学会认知、学会做事、学会共处、学会生存。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Learning",
+     "authors": [
+      "Jacques Delors"
+     ],
+     "year": 2003,
+     "url": "https://openlibrary.org/works/OL2141836W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "futures-education-2021-reimagining-our-futures-together",
+   "title": "Reimagining Our Futures Together: A New Social Contract for Education",
+   "year": 2021,
+   "authors": "International Commission on the Futures of Education",
+   "field": "institutions",
+   "sub": "international",
+   "kind": "essay",
+   "venue": "UNESCO",
+   "source_url": "https://www.unesco.org/en/futures-education",
+   "idea_en": "UNESCO's report from its Futures of Education initiative, proposing a new social contract for education towards 2050.",
+   "idea_zh": "联合国教科文组织“教育的未来”倡议的报告，为 2050 年提出新的教育社会契约。",
+   "also": [
+    "theory"
+   ],
+   "lenses": [
+    "policy"
+   ],
+   "paper": {
+    "doi": "10.54675/asrb4722",
+    "arxiv": "",
+    "venue": "UNESCO",
+    "title": "Reimagining Our Futures Together: A New Social Contract for Education",
+    "url": "https://doi.org/10.54675/asrb4722"
+   },
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "Futures of Education | UNESCO",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "guterres-2021-our-common-agenda",
+   "title": "Our Common Agenda",
+   "year": 2021,
+   "authors": "António Guterres, United Nations Secretary-General",
+   "field": "institutions",
+   "sub": "international",
+   "kind": "essay",
+   "venue": "United Nations",
+   "source_url": "https://www.un.org/en/common-agenda",
+   "idea_en": "The UN Secretary-General's report proposing a Summit of the Future, a Futures Lab and an envoy for future generations.",
+   "idea_zh": "联合国秘书长报告，提议召开未来峰会、设立未来实验室与子孙后代特使。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://www.un.org/sites/un2.un.org/files/2021/09/cover_common_agenda.jpg",
+     "kind": "og",
+     "credit": "© United Nations",
+     "licence": "© United Nations, from the project page",
+     "source": "https://www.un.org/en/common-agenda"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "united-nations-2024-pact-future-global-digital",
+   "title": "Pact for the Future, Global Digital Compact and Declaration on Future Generations",
+   "year": 2024,
+   "authors": "United Nations General Assembly",
+   "field": "institutions",
+   "sub": "international",
+   "kind": "policy",
+   "venue": "United Nations",
+   "source_url": "https://www.un.org/en/summit-of-the-future/pact-for-the-future",
+   "idea_en": "Adopted at the UN Summit of the Future in September 2024, committing states to use strategic foresight and weigh the interests of future generations.",
+   "idea_zh": "2024 年 9 月联合国未来峰会通过，要求各国运用战略前瞻并顾及子孙后代的利益。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://www.un.org/sites/un2.un.org/files/final-summit-promo-en.jpg",
+     "kind": "og",
+     "credit": "© United Nations",
+     "licence": "© United Nations, from the project page",
+     "source": "https://www.un.org/en/summit-of-the-future/pact-for-the-future"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "european-2020-strategic-foresight-report",
+   "title": "Strategic Foresight Report",
+   "year": 2020,
+   "authors": "European Commission",
+   "field": "institutions",
+   "sub": "international",
+   "kind": "essay",
+   "venue": "European Commission",
+   "source_url": "https://commission.europa.eu/strategy-and-policy/strategic-planning/strategic-foresight_en",
+   "idea_en": "Annual EU reports since 2020 that bring strategic foresight into Commission policymaking, beginning with resilience after COVID-19.",
+   "idea_zh": "欧盟自 2020 年起的年度报告，把战略前瞻引入欧盟委员会决策，首期主题为新冠疫情后的韧性。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "Strategic foresight",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "excellence-2018-foresight-manual-empowered-futures",
+   "title": "Foresight Manual: Empowered Futures for the 2030 Agenda",
+   "year": 2018,
+   "authors": "UNDP Global Centre for Public Service Excellence",
+   "field": "institutions",
+   "sub": "international",
+   "kind": "method",
+   "venue": "United Nations Development Programme",
+   "source_url": "https://www.undp.org/publications/foresight-manual-empowered-futures",
+   "idea_en": "UNDP's manual of foresight methods for national planners working on the Sustainable Development Goals.",
+   "idea_zh": "联合国开发计划署为推进可持续发展目标的各国规划者编写的前瞻方法手册。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page(bot-wall) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "interfutures-1979-facing-future-mastering-probable",
+   "title": "Facing the Future: Mastering the Probable and Managing the Unpredictable",
+   "year": 1979,
+   "authors": "OECD Interfutures",
+   "field": "institutions",
+   "sub": "international",
+   "kind": "book",
+   "venue": "OECD",
+   "source_url": "https://openlibrary.org/works/OL12077967W",
+   "idea_en": "The final report of Interfutures, the OECD's 1976–79 study of how the advanced economies and developing countries might evolve together.",
+   "idea_zh": "经合组织 Interfutures 项目（1976–79）的总报告，研究发达经济体与发展中国家可能的共同演变。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "FACING THE FUTURE - MASTERING THE PROBABLE AND MANUFACTURING THE UNPREDICTABLE",
+     "authors": [
+      "ORGANISATION FOR ECONOMIC CO-OPERATION AND DEVELOPMENT. INTERFUTURES"
+     ],
+     "year": null,
+     "url": "https://openlibrary.org/works/OL12077967W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "oecd-strategic-2025-strategic-foresight-toolkit-resilient",
+   "title": "Strategic Foresight Toolkit for Resilient Public Policy",
+   "year": 2025,
+   "authors": "OECD Strategic Foresight Unit",
+   "field": "institutions",
+   "sub": "international",
+   "kind": "method",
+   "venue": "OECD",
+   "source_url": "",
+   "idea_en": "The OECD's method for stress-testing policies against emerging threats and disruptions, from drivers of change to resilient options.",
+   "idea_zh": "经合组织用于检验政策能否经受新兴威胁与颠覆的方法：从变化驱动力到有韧性的选项。",
+   "lenses": [
+    "policy"
+   ],
+   "paper": {
+    "doi": "10.1787/bcdd9304-en",
+    "arxiv": "",
+    "venue": "OECD",
+    "title": "Strategic Foresight Toolkit for Resilient Public Policy",
+    "url": "https://doi.org/10.1787/bcdd9304-en"
+   },
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "leontief-1977-future-world-economy-united",
+   "title": "The Future of the World Economy: A United Nations Study",
+   "year": 1977,
+   "authors": "Wassily Leontief, Anne P. Carter, Peter A. Petri",
+   "field": "institutions",
+   "sub": "international",
+   "kind": "book",
+   "venue": "Oxford University Press",
+   "source_url": "https://openlibrary.org/works/OL10481246W",
+   "idea_en": "An input–output model of the world economy to 2000, commissioned by the UN to test the targets of a new international economic order.",
+   "idea_zh": "联合国委托的世界经济投入产出模型，推演至 2000 年，用以检验“国际经济新秩序”的目标。",
+   "also": [
+    "planetary"
+   ],
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9756179-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Future of the World Economy: A United Nations Study (1977)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL10481246W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "stormer-2020-foresight-using-science-evidence",
+   "title": "Foresight – Using Science and Evidence to Anticipate and Shape the Future",
+   "year": 2020,
+   "authors": "Eckhard Störmer, Laurent Bontoux, Maciej Krzysztofowicz, Elisabeta Florescu, Anne-Katrin Bock, Fabiana Scapolo",
+   "field": "institutions",
+   "sub": "international",
+   "kind": "paper",
+   "venue": "Science for Policy Handbook (Elsevier)",
+   "source_url": "",
+   "idea_en": "The EU Joint Research Centre's own account of how foresight feeds evidence into European Commission policy.",
+   "idea_zh": "欧盟联合研究中心讲述前瞻如何为欧盟委员会的政策提供证据。",
+   "lenses": [
+    "policy"
+   ],
+   "paper": {
+    "doi": "10.1016/b978-0-12-822596-7.00012-7",
+    "arxiv": "",
+    "venue": "Science for Policy Handbook (Elsevier)",
+    "title": "Foresight – Using Science and Evidence to Anticipate and Shape the Future",
+    "url": "https://doi.org/10.1016/b978-0-12-822596-7.00012-7"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "food-2018-future-food-agriculture-alternative",
+   "title": "The Future of Food and Agriculture: Alternative Pathways to 2050",
+   "year": 2018,
+   "authors": "Food and Agriculture Organization of the United Nations",
+   "field": "institutions",
+   "sub": "international",
+   "kind": "essay",
+   "venue": "FAO",
+   "source_url": "https://www.fao.org/global-perspectives-studies/fofa/en/",
+   "idea_en": "FAO's three scenarios for food systems to 2050: business as usual, towards sustainability and stratified societies.",
+   "idea_zh": "联合国粮农组织对 2050 年粮食系统的三个情景：照常发展、走向可持续、分层社会。",
+   "lenses": [
+    "ecology",
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "The future of food and agriculture | Publications | Agrifood Economics and Policy | FAO",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "forum-2006-global-risks-report",
+   "title": "Global Risks Report",
+   "year": 2006,
+   "authors": "World Economic Forum",
+   "field": "institutions",
+   "sub": "international",
+   "kind": "essay",
+   "venue": "World Economic Forum",
+   "source_url": "https://www.weforum.org/publications/series/global-risks-report/",
+   "idea_en": "An annual survey of business, government and academic leaders ranking the risks they expect over two and ten years.",
+   "idea_zh": "一年一度的调查，请企业、政府与学界领袖为未来两年与十年的风险排序。",
+   "lenses": [
+    "business",
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "page(bot-wall) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "greening-financial-2020-ngfs-climate-scenarios",
+   "title": "NGFS Climate Scenarios",
+   "year": 2020,
+   "authors": "Network for Greening the Financial System",
+   "field": "institutions",
+   "sub": "international",
+   "kind": "project",
+   "venue": "NGFS",
+   "source_url": "https://www.ngfs.net/ngfs-scenarios-portal/",
+   "idea_en": "Climate scenarios built by a network of central banks and supervisors, used to stress-test banks and insurers against transition and physical risks.",
+   "idea_zh": "由央行与监管机构网络编制的气候情景，用来对银行与保险公司进行转型与物理风险压力测试。",
+   "also": [
+    "planetary"
+   ],
+   "lenses": [
+    "ecology",
+    "business"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.ngfs.net/ngfs-scenarios-portal/preview-opengraph.png",
+     "kind": "og",
+     "credit": "© NGFS Scenarios Portal",
+     "licence": "© NGFS Scenarios Portal, from the project page",
+     "source": "https://www.ngfs.net/ngfs-scenarios-portal/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "shell-1972-shell-scenarios",
+   "title": "Shell Scenarios",
+   "year": 1972,
+   "authors": "Shell",
+   "field": "institutions",
+   "sub": "corporate",
+   "kind": "project",
+   "venue": "Shell",
+   "source_url": "https://www.shell.com/news-and-insights/scenarios.html",
+   "idea_en": "Royal Dutch Shell's scenario practice, which has run continuously since the early 1970s and is still published.",
+   "idea_zh": "荷兰皇家壳牌的情景实践，自 1970 年代初延续至今，并持续公开发布。",
+   "lenses": [
+    "business",
+    "ecology"
+   ],
+   "description": "Begun under Ted Newland and Pierre Wack, Shell's planners wrote scenarios that helped the company think through the 1973 oil shock before it came. The practice became the model for corporate scenario planning, and Shell still publishes energy scenarios such as Sky (2018).",
+   "description_zh": "在 Ted Newland 与 Pierre Wack 领导下，壳牌规划团队写出的情景帮助公司在 1973 年石油危机到来前就有所准备。这一做法成为企业情景规划的范本，壳牌至今仍发布如 Sky（2018）这样的能源情景。",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://www.shell.com/news-and-insights/scenarios/_jcr_content/root/metadata.shellimg.jpeg/1712830297916/shell-scenarios.jpeg?imwidth=1280&impolicy=amidala-image-191x100",
+     "kind": "og",
+     "credit": "© shell.com",
+     "licence": "© shell.com, from the project page",
+     "source": "https://www.shell.com/news-and-insights/scenarios.html"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "mitchell-1978-vals-values-lifestyles",
+   "title": "VALS (Values and Lifestyles)",
+   "year": 1978,
+   "authors": "Arnold Mitchell, SRI International",
+   "field": "institutions",
+   "sub": "corporate",
+   "kind": "method",
+   "venue": "SRI International",
+   "source_url": "",
+   "idea_en": "SRI's segmentation of consumers by values and lifestyles, which turned social forecasting into a marketing product.",
+   "idea_zh": "SRI 按价值观与生活方式划分消费者的体系，把社会预测变成了营销产品。",
+   "lenses": [
+    "business"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "rohrbeck-2010-corporate-foresight-towards-maturity",
+   "title": "Corporate Foresight: Towards a Maturity Model for the Future Orientation of a Firm",
+   "year": 2010,
+   "authors": "René Rohrbeck",
+   "field": "institutions",
+   "sub": "corporate",
+   "kind": "book",
+   "venue": "Physica-Verlag",
+   "source_url": "",
+   "idea_en": "A maturity model of how firms scan, interpret and act on the future, drawn from case studies of large European companies.",
+   "idea_zh": "基于欧洲大企业案例的成熟度模型：企业如何扫描、解读并依据未来行动。",
+   "lenses": [
+    "business"
+   ],
+   "paper": {
+    "doi": "10.1007/978-3-7908-2626-5",
+    "arxiv": "",
+    "venue": "Physica-Verlag",
+    "title": "Corporate Foresight: Towards a Maturity Model for the Future Orientation of a Firm",
+    "url": "https://doi.org/10.1007/978-3-7908-2626-5"
+   },
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "rohrbeck-2011-corporate-foresight-its-three",
+   "title": "Corporate foresight: Its three roles in enhancing the innovation capacity of a firm",
+   "year": 2011,
+   "authors": "René Rohrbeck, Hans Georg Gemünden",
+   "field": "institutions",
+   "sub": "corporate",
+   "kind": "paper",
+   "venue": "Technological Forecasting and Social Change 78(2)",
+   "source_url": "",
+   "idea_en": "Foresight helps a firm innovate as strategist, initiator and opponent, the last by challenging its own projects.",
+   "idea_zh": "前瞻以战略者、发起者与反对者三种角色帮助企业创新，最后一种通过质疑自身项目实现。",
+   "lenses": [
+    "business"
+   ],
+   "paper": {
+    "doi": "10.1016/j.techfore.2010.06.019",
+    "arxiv": "",
+    "venue": "Technological Forecasting and Social Change 78(2)",
+    "title": "Corporate foresight: Its three roles in enhancing the innovation capacity of a firm",
+    "url": "https://doi.org/10.1016/j.techfore.2010.06.019"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "rohrbeck-2015-corporate-foresight-emerging-field",
+   "title": "Corporate foresight: An emerging field with a rich tradition",
+   "year": 2015,
+   "authors": "René Rohrbeck, Cinzia Battistella, Eelko Huizingh",
+   "field": "institutions",
+   "sub": "corporate",
+   "kind": "paper",
+   "venue": "Technological Forecasting and Social Change 101",
+   "source_url": "",
+   "idea_en": "An introduction to corporate foresight research that traces it from Shell and the 1970s planners to current studies of value creation.",
+   "idea_zh": "企业前瞻研究的导论，从壳牌与 1970 年代的规划者追溯到当今关于价值创造的研究。",
+   "lenses": [
+    "business"
+   ],
+   "paper": {
+    "doi": "10.1016/j.techfore.2015.11.002",
+    "arxiv": "",
+    "venue": "Technological Forecasting and Social Change 101",
+    "title": "Corporate foresight: An emerging field with a rich tradition",
+    "url": "https://doi.org/10.1016/j.techfore.2015.11.002"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "rohrbeck-2018-corporate-foresight-its-impact",
+   "title": "Corporate foresight and its impact on firm performance: A longitudinal analysis",
+   "year": 2018,
+   "authors": "René Rohrbeck, Menes Etingue Kum",
+   "field": "institutions",
+   "sub": "corporate",
+   "kind": "paper",
+   "venue": "Technological Forecasting and Social Change 129",
+   "source_url": "",
+   "idea_en": "A longitudinal study of large firms which found that those with mature foresight later outperformed their peers in profit and market value.",
+   "idea_zh": "一项对大型企业的纵向研究：前瞻成熟度高的企业，后来在利润与市值上胜过同行。",
+   "lenses": [
+    "business"
+   ],
+   "paper": {
+    "doi": "10.1016/j.techfore.2017.12.013",
+    "arxiv": "",
+    "venue": "Technological Forecasting and Social Change 129",
+    "title": "Corporate foresight and its impact on firm performance: A longitudinal analysis",
+    "url": "https://doi.org/10.1016/j.techfore.2017.12.013"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "vecchiato-2010-strategic-foresight-corporate-organizations",
+   "title": "Strategic foresight in corporate organizations: Handling the effect and response uncertainty of technology and social drivers of change",
+   "year": 2010,
+   "authors": "Riccardo Vecchiato, Claudio Roveda",
+   "field": "institutions",
+   "sub": "corporate",
+   "kind": "paper",
+   "venue": "Technological Forecasting and Social Change 77(9)",
+   "source_url": "",
+   "idea_en": "How companies such as Nokia and Philips use foresight to cope with uncertainty about what change will do and how to respond.",
+   "idea_zh": "诺基亚、飞利浦等公司如何用前瞻应对“变化会带来什么”与“如何回应”两种不确定。",
+   "lenses": [
+    "business"
+   ],
+   "paper": {
+    "doi": "10.1016/j.techfore.2009.12.003",
+    "arxiv": "",
+    "venue": "Technological Forecasting and Social Change 77(9)",
+    "title": "Strategic foresight in corporate organizations: Handling the effect and response uncertainty of technology and social drivers of change",
+    "url": "https://doi.org/10.1016/j.techfore.2009.12.003"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "daheim-2008-corporate-foresight-europe-from",
+   "title": "Corporate foresight in Europe: from trend based logics to open foresight",
+   "year": 2008,
+   "authors": "Cornelia Daheim, Gereon Uerz",
+   "field": "institutions",
+   "sub": "corporate",
+   "kind": "paper",
+   "venue": "Technology Analysis & Strategic Management 20(3)",
+   "source_url": "",
+   "idea_en": "Two Z_punkt consultants describe European firms moving from trend reports to open, networked foresight.",
+   "idea_zh": "两位 Z_punkt 顾问描述欧洲企业从趋势报告走向开放、网络化的前瞻。",
+   "lenses": [
+    "business"
+   ],
+   "paper": {
+    "doi": "10.1080/09537320802000047",
+    "arxiv": "",
+    "venue": "Technology Analysis & Strategic Management 20(3)",
+    "title": "Corporate foresight in Europe: from trend based logics to open foresight",
+    "url": "https://doi.org/10.1080/09537320802000047"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "tutton-2017-wicked-futures-meaning-matter",
+   "title": "Wicked futures: Meaning, matter and the sociology of the future",
+   "year": 2017,
+   "authors": "Richard Tutton",
+   "field": "institutions",
+   "sub": "corporate",
+   "kind": "paper",
+   "venue": "The Sociological Review 65(3)",
+   "source_url": "",
+   "idea_en": "A sociologist's call to study how futures are made and sold, including by the foresight industry, rather than only forecast.",
+   "idea_zh": "社会学家呼吁研究未来如何被制造与出售（包括前瞻行业），而不仅是预测未来。",
+   "also": [
+    "theory"
+   ],
+   "paper": {
+    "doi": "10.1111/1467-954x.12443",
+    "arxiv": "",
+    "venue": "The Sociological Review 65(3)",
+    "title": "Wicked futures: Meaning, matter and the sociology of the future",
+    "url": "https://doi.org/10.1111/1467-954x.12443"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "hamel-1994-competing-future",
+   "title": "Competing for the Future",
+   "year": 1994,
+   "authors": "Gary Hamel, C. K. Prahalad",
+   "field": "institutions",
+   "sub": "corporate",
+   "kind": "book",
+   "venue": "Harvard Business School Press",
+   "source_url": "https://openlibrary.org/works/OL3482084W",
+   "idea_en": "Firms should build 'industry foresight' and core competences to shape tomorrow's markets instead of defending today's.",
+   "idea_zh": "企业应培养“产业前瞻”与核心竞争力，去塑造明天的市场，而非守住今天的市场。",
+   "lenses": [
+    "business"
+   ],
+   "concept": "industry foresight",
+   "concept_zh": "产业前瞻",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/668029-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Competing for the Future (1994)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL3482084W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "mintzberg-1994-rise-fall-strategic-planning",
+   "title": "The Rise and Fall of Strategic Planning",
+   "year": 1994,
+   "authors": "Henry Mintzberg",
+   "field": "institutions",
+   "sub": "corporate",
+   "kind": "book",
+   "venue": "Free Press",
+   "source_url": "https://openlibrary.org/works/OL1837476W",
+   "idea_en": "Mintzberg's critique of formal corporate planning: forecasts cannot predict discontinuities, and strategy emerges rather than being programmed.",
+   "idea_zh": "Mintzberg 对正式企业规划的批评：预测无法预见断裂，战略是涌现的而非编排出来的。",
+   "lenses": [
+    "business"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/5397548-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Rise and Fall of Strategic Planning (1994)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1837476W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "christensen-1997-innovator-s-dilemma-when",
+   "title": "The Innovator's Dilemma: When New Technologies Cause Great Firms to Fail",
+   "year": 1997,
+   "authors": "Clayton M. Christensen",
+   "field": "institutions",
+   "sub": "corporate",
+   "kind": "book",
+   "venue": "Harvard Business School Press",
+   "source_url": "https://openlibrary.org/works/OL1999873W",
+   "idea_en": "Why well-run firms miss disruptive technologies: they listen to current customers, so cheap new products that start at the margins catch them unprepared.",
+   "idea_zh": "为何管理良好的企业会错过颠覆性技术：它们倾听现有客户，于是从边缘起步的廉价新产品让它们措手不及。",
+   "lenses": [
+    "business"
+   ],
+   "concept": "disruptive innovation",
+   "concept_zh": "颠覆性创新",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9274687-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Innovator's Dilemma: When New Technologies Cause Great Firms to Fail (1997)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1999873W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "The Innovator's Dilemma",
+     "authors": [
+      "Clayton M. Christensen",
+      "L J Ganser",
+      "Don Leslie"
+     ],
+     "year": 1997,
+     "url": "https://openlibrary.org/works/OL1999873W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "popcorn-1991-popcorn-report",
+   "title": "The Popcorn Report",
+   "year": 1991,
+   "authors": "Faith Popcorn",
+   "field": "institutions",
+   "sub": "corporate",
+   "kind": "book",
+   "venue": "Doubleday",
+   "source_url": "https://openlibrary.org/works/OL2728405W",
+   "idea_en": "A trend forecaster's catalogue of consumer trends such as 'cocooning', and the template for the trend-agency report.",
+   "idea_zh": "趋势预测师的消费趋势清单（如“茧居”），也是趋势机构报告的范本。",
+   "lenses": [
+    "business"
+   ],
+   "concept": "cocooning",
+   "concept_zh": "茧居",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/684162-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Popcorn Report (1991)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL2728405W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "dobbs-2015-no-ordinary-disruption-four",
+   "title": "No Ordinary Disruption: The Four Global Forces Breaking All the Trends",
+   "year": 2015,
+   "authors": "Richard Dobbs, James Manyika, Jonathan Woetzel",
+   "field": "institutions",
+   "sub": "corporate",
+   "kind": "book",
+   "venue": "PublicAffairs",
+   "source_url": "https://openlibrary.org/works/OL20002589W",
+   "idea_en": "The McKinsey Global Institute's account of four forces, urbanisation, technology, ageing and global flows, that it expected to break past trends.",
+   "idea_zh": "麦肯锡全球研究院概括的四股力量：城市化、技术、老龄化与全球流动，认为它们将打破既往趋势。",
+   "lenses": [
+    "business"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8888235-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of No Ordinary Disruption: The Four Global Forces Breaking All the Trends (2015)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20002589W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "disclosures-2017-recommendations-task-force-climate",
+   "title": "Recommendations of the Task Force on Climate-related Financial Disclosures",
+   "year": 2017,
+   "authors": "Task Force on Climate-related Financial Disclosures",
+   "field": "institutions",
+   "sub": "corporate",
+   "kind": "policy",
+   "venue": "Financial Stability Board",
+   "source_url": "https://www.fsb-tcfd.org/recommendations/",
+   "idea_en": "Disclosure rules that ask companies to test their strategy against climate scenarios, including a 2 °C pathway, which spread scenario analysis to finance.",
+   "idea_zh": "要求企业用气候情景（包括 2 °C 路径）检验其战略的披露建议，让情景分析进入金融界。",
+   "lenses": [
+    "business",
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://assets.bbhub.io/company/sites/60/2020/10/TCFD-OG%401x.webp",
+     "kind": "og",
+     "credit": "© Task Force on Climate-Related Financial Disclosures",
+     "licence": "© Task Force on Climate-Related Financial Disclosures, from the project page",
+     "source": "https://www.fsb-tcfd.org/recommendations/"
+    }
+   ],
+   "verified": "page, wikipedia 2026-12-18",
+   "_check": {
+    "page_title": "Recommendations | Task Force on Climate-Related Financial Disclosures",
+    "ol": null,
+    "wiki": {
+     "title": "Task Force on Climate-related Financial Disclosures",
+     "year": 2015,
+     "description": "Climate risk disclosure framework"
+    }
+   }
+  },
+  {
+   "id": "swiss-re-2013-sonar-new-emerging-risk",
+   "title": "SONAR: New Emerging Risk Insights",
+   "year": 2013,
+   "authors": "Swiss Re Institute",
+   "field": "institutions",
+   "sub": "corporate",
+   "kind": "essay",
+   "venue": "Swiss Re",
+   "source_url": "https://www.swissre.com/institute/research/sonar.html",
+   "idea_en": "The reinsurer's yearly report on emerging risks spotted through its internal scanning network, for underwriters and clients.",
+   "idea_zh": "再保险公司每年发布的新兴风险报告，来自其内部扫描网络，面向承保人与客户。",
+   "lenses": [
+    "business"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.swissre.com/dam/jcr:a9e8e327-5135-4d3d-9804-c023f9edecde/SONAR2019_satellite_dish_main_branding_SR_64128.2020-09-28-04-19-57.jpg?18122026062925",
+     "kind": "og",
+     "credit": "© swissre.com",
+     "licence": "© swissre.com, from the project page",
+     "source": "https://www.swissre.com/institute/research/sonar.html"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "alibaba-2019-damo-academy-top-ten",
+   "title": "达摩院十大科技趋势 (DAMO Academy Top Ten Technology Trends)",
+   "year": 2019,
+   "authors": "阿里巴巴达摩院 (Alibaba DAMO Academy)",
+   "field": "institutions",
+   "sub": "corporate",
+   "kind": "essay",
+   "venue": "Alibaba DAMO Academy",
+   "source_url": "https://damo.alibaba.com/techtrend",
+   "idea_en": "Alibaba's research academy publishes ten technology trends for the coming year each January, a Chinese example of the corporate trend report.",
+   "idea_zh": "阿里巴巴达摩院每年一月发布来年十大科技趋势，是中国企业趋势报告的代表。",
+   "lenses": [
+    "chinese",
+    "business"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "达摩院",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "huawei-2021-intelligent-world-2030",
+   "title": "Intelligent World 2030",
+   "year": 2021,
+   "authors": "Huawei",
+   "field": "institutions",
+   "sub": "corporate",
+   "kind": "essay",
+   "venue": "Huawei",
+   "source_url": "https://www.huawei.com/en/giv",
+   "idea_en": "Huawei's forecast of how connectivity, computing and AI would change health, homes, travel and work by 2030, updated later as Intelligent World 2035.",
+   "idea_zh": "华为对 2030 年连接、计算与 AI 将如何改变健康、居家、出行与工作的预测，后更新为“智能世界 2035”。",
+   "lenses": [
+    "chinese",
+    "business"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www-file.huawei.com/dam/asset/view/86aa00f53c7141efa19574974dd2ffc1.jpg?dataMode=LATEST_RECORD",
+     "kind": "og",
+     "credit": "© Huawei",
+     "licence": "© Huawei, from the project page",
+     "source": "https://www.huawei.com/en/giv"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "china-1953-five-year-plans-china",
+   "title": "Five-year plans of China",
+   "year": 1953,
+   "authors": "Government of the People's Republic of China",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "policy",
+   "venue": "State Council / National People's Congress",
+   "source_url": "",
+   "idea_en": "China's planning cycle since 1953, now in its fifteenth plan, setting economic and social targets five years ahead.",
+   "idea_zh": "中国自 1953 年起的规划周期，如今已到第十五个，为未来五年设定经济与社会目标。",
+   "lenses": [
+    "chinese",
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "enlai-1964-four-modernizations",
+   "title": "Four Modernizations",
+   "year": 1964,
+   "authors": "Zhou Enlai, Deng Xiaoping",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "policy",
+   "venue": "Government of the People's Republic of China",
+   "source_url": "",
+   "idea_en": "The goal of modernising agriculture, industry, defence, and science and technology, announced in 1964 and relaunched by Deng Xiaoping in 1978.",
+   "idea_zh": "实现农业、工业、国防与科学技术现代化的目标，1964 年提出，1978 年由邓小平重新启动。",
+   "lenses": [
+    "chinese",
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "state-peoples-2015-made-china-2025",
+   "title": "中国制造2025 (Made in China 2025)",
+   "year": 2015,
+   "authors": "State Council of the People's Republic of China",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "policy",
+   "venue": "State Council",
+   "source_url": "",
+   "idea_en": "A ten-year industrial plan to upgrade Chinese manufacturing in ten priority sectors, from robotics to new energy vehicles.",
+   "idea_zh": "提升中国制造业的十年产业规划，涵盖机器人、新能源汽车等十大重点领域。",
+   "lenses": [
+    "chinese",
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "state-peoples-2017-new-generation-artificial-intelligence",
+   "title": "新一代人工智能发展规划 (New Generation Artificial Intelligence Development Plan)",
+   "year": 2017,
+   "authors": "State Council of the People's Republic of China",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "policy",
+   "venue": "State Council",
+   "source_url": "https://www.gov.cn/zhengce/content/2017-07/20/content_5211996.htm",
+   "idea_en": "China's plan to reach a leading position in AI theory, technology and applications in three steps, by 2020, 2025 and 2030.",
+   "idea_zh": "中国分三步（2020、2025、2030 年）在人工智能理论、技术与应用上达到领先水平的规划。",
+   "also": [
+    "ai"
+   ],
+   "lenses": [
+    "chinese",
+    "ai",
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "国务院关于印发新一代人工智能发展规划的通知_科技_中国政府网",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "cpc-2017-xiong-new-area",
+   "title": "Xiong'an New Area",
+   "year": 2017,
+   "authors": "Central Committee of the CPC, State Council",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "project",
+   "venue": "Hebei, China",
+   "source_url": "",
+   "idea_en": "A state-level new area south-west of Beijing, announced in 2017 as a planned city for the coming century.",
+   "idea_zh": "2017 年宣布设立的国家级新区，位于北京西南，作为面向未来的规划城市。",
+   "lenses": [
+    "chinese",
+    "city"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "greenhalgh-2008-just-one-child-science",
+   "title": "Just One Child: Science and Policy in Deng's China",
+   "year": 2008,
+   "authors": "Susan Greenhalgh",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "book",
+   "venue": "University of California Press",
+   "source_url": "https://openlibrary.org/works/OL3129389W",
+   "idea_en": "How Song Jian's cybernetic population projections of 1979–80 shaped the one-child policy: a forecast that became a plan.",
+   "idea_zh": "宋健在 1979–80 年用控制论做出的人口预测如何塑造了独生子女政策：一份变成规划的预测。",
+   "also": [
+    "hyperstition"
+   ],
+   "lenses": [
+    "chinese",
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/2469241-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Just One Child: Science and Policy in Deng's China (2008)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL3129389W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "ikeda-1960-income-doubling-plan",
+   "title": "Income Doubling Plan",
+   "year": 1960,
+   "authors": "Hayato Ikeda, Government of Japan",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "policy",
+   "venue": "Government of Japan",
+   "source_url": "",
+   "idea_en": "Japan's 1960 plan to double national income within ten years, which was reached ahead of schedule.",
+   "idea_zh": "日本 1960 年提出在十年内使国民收入翻番的计划，后提前实现。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "cabinet-2016-society-5-0",
+   "title": "Society 5.0",
+   "year": 2016,
+   "authors": "Cabinet Office, Government of Japan",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "policy",
+   "venue": "5th Science and Technology Basic Plan",
+   "source_url": "https://www8.cao.go.jp/cstp/english/society5_0/index.html",
+   "idea_en": "Japan's vision, set out in its 2016 science and technology plan, of a society that joins cyberspace and physical space to solve social problems.",
+   "idea_zh": "日本 2016 年科技基本计划提出的愿景：融合网络空间与物理空间，以解决社会问题。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "Society 5.0",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "cabinet-2020-moonshot-research-development-program",
+   "title": "Moonshot Research and Development Program",
+   "year": 2020,
+   "authors": "Cabinet Office, Government of Japan",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "project",
+   "venue": "Council for Science, Technology and Innovation",
+   "source_url": "https://www8.cao.go.jp/cstp/english/moonshot/top.html",
+   "idea_en": "Japanese research programme with goals set for 2050, such as freeing people from the limits of body, brain, space and time.",
+   "idea_zh": "日本的研发计划，目标定在 2050 年，例如让人摆脱身体、大脑、空间与时间的限制。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "Moonshot Reseach and Development Program - Science, Technology and Innovation- Cabinet Office Home Page",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "mohamad-1991-wawasan-2020-vision-2020",
+   "title": "Wawasan 2020 (Vision 2020)",
+   "year": 1991,
+   "authors": "Mahathir Mohamad",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "policy",
+   "venue": "Government of Malaysia",
+   "source_url": "",
+   "idea_en": "The Malaysian goal, set out in a 1991 speech, of becoming a fully developed nation by 2020.",
+   "idea_zh": "1991 年一篇演讲提出的马来西亚目标：在 2020 年成为完全发达国家。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "singapore-2014-smart-nation",
+   "title": "Smart Nation",
+   "year": 2014,
+   "authors": "Government of Singapore",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "project",
+   "venue": "Smart Nation and Digital Government Office",
+   "source_url": "https://www.smartnation.gov.sg/",
+   "idea_en": "Singapore's national programme to use digital technology across government, housing, transport and health.",
+   "idea_zh": "新加坡在政府、住房、交通与医疗中全面运用数字技术的国家计划。",
+   "lenses": [
+    "policy",
+    "city"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://isomer-user-content.by.gov.sg/39/ca76d5b5-3b71-4453-b555-b7339d3ec585/thriving-digital-future-for-all.jpg",
+     "kind": "og",
+     "credit": "© Smart Nation Singapore",
+     "licence": "© Smart Nation Singapore, from the project page",
+     "source": "https://www.smartnation.gov.sg/"
+    }
+   ],
+   "verified": "page, wikipedia 2026-12-18"
+  },
+  {
+   "id": "arabia-2016-saudi-vision-2030",
+   "title": "Saudi Vision 2030",
+   "year": 2016,
+   "authors": "Government of Saudi Arabia",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "policy",
+   "venue": "Council of Economic and Development Affairs",
+   "source_url": "https://www.vision2030.gov.sa/en",
+   "idea_en": "Saudi Arabia's plan to diversify its economy away from oil by 2030, with targets for investment, tourism and employment.",
+   "idea_zh": "沙特阿拉伯到 2030 年推动经济摆脱石油依赖的规划，设有投资、旅游与就业等目标。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "Saudi Vision 2030",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "neom-2021-line",
+   "title": "The Line",
+   "year": 2021,
+   "authors": "NEOM",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "project",
+   "venue": "NEOM, Tabuk Province, Saudi Arabia",
+   "source_url": "",
+   "idea_en": "A planned linear city announced in 2021 as part of NEOM: two mirrored walls 170 km long, without cars or streets.",
+   "idea_zh": "2021 年宣布的 NEOM 线性城市：两道长 170 公里的镜面墙，无汽车、无街道。",
+   "also": [
+    "utopia"
+   ],
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "emirates-2017-uae-centennial-2071",
+   "title": "UAE Centennial 2071",
+   "year": 2017,
+   "authors": "Government of the United Arab Emirates",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "policy",
+   "venue": "UAE Government",
+   "source_url": "https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/strategies-plans-and-visions/innovation-and-future-shaping/uae-centennial-2071",
+   "idea_en": "A long-range government plan aiming at the UAE's hundredth anniversary in 2071, with education, economy, government and society as its pillars.",
+   "idea_zh": "瞄准 2071 年建国百年的阿联酋长期规划，以教育、经济、政府与社会为支柱。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://assets.u.ae/api/public/content/b3efc357fe19446ca276b56ecc61d3a3?v=bb778a40",
+     "kind": "og",
+     "credit": "© u.ae",
+     "licence": "© u.ae, from the project page",
+     "source": "https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/strategies-plans-and-visions/innovation-and-future-shaping/uae-centennial-2071"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "planning-2008-qatar-national-vision-2030",
+   "title": "Qatar National Vision 2030",
+   "year": 2008,
+   "authors": "General Secretariat for Development Planning, Qatar",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "policy",
+   "venue": "Government of Qatar",
+   "source_url": "",
+   "idea_en": "Qatar's long-term framework, adopted in 2008, with human, social, economic and environmental development as its four pillars.",
+   "idea_zh": "卡塔尔 2008 年通过的长期框架，以人力、社会、经济与环境发展为四大支柱。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "union-2015-agenda-2063-africa-we",
+   "title": "Agenda 2063: The Africa We Want",
+   "year": 2015,
+   "authors": "African Union",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "policy",
+   "venue": "African Union",
+   "source_url": "https://au.int/en/agenda2063/overview",
+   "idea_en": "The African Union's fifty-year framework, adopted in 2015, for an integrated, prosperous and peaceful Africa by 2063.",
+   "idea_zh": "非洲联盟 2015 年通过的五十年框架，目标是在 2063 年实现一体化、繁荣与和平的非洲。",
+   "lenses": [
+    "policy",
+    "decolonial"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "Agenda 2063: The Africa We Want. | African Union",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "rwanda-2000-rwanda-vision-2020",
+   "title": "Rwanda Vision 2020",
+   "year": 2000,
+   "authors": "Government of Rwanda",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "policy",
+   "venue": "Ministry of Finance and Economic Planning, Rwanda",
+   "source_url": "",
+   "idea_en": "Rwanda's long-term plan to become a middle-income, knowledge-based economy by 2020.",
+   "idea_zh": "卢旺达到 2020 年成为中等收入、知识型经济体的长期规划。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kenya-2008-kenya-vision-2030",
+   "title": "Kenya Vision 2030",
+   "year": 2008,
+   "authors": "Government of Kenya",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "policy",
+   "venue": "Kenya Vision 2030 Delivery Board",
+   "source_url": "https://vision2030.go.ke/",
+   "idea_en": "Kenya's long-term development blueprint, launched in 2008, to become a newly industrialising middle-income country by 2030.",
+   "idea_zh": "肯尼亚 2008 年推出的长期发展蓝图，目标是 2030 年成为新兴工业化的中等收入国家。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://vision2030.go.ke/og-card.jpg",
+     "kind": "og",
+     "credit": "© Kenya Vision 2030",
+     "licence": "© Kenya Vision 2030, from the project page",
+     "source": "https://vision2030.go.ke/"
+    }
+   ],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "Kenya Vision 2030 | From Vision to Lasting Change",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "european-2000-lisbon-strategy",
+   "title": "Lisbon Strategy",
+   "year": 2000,
+   "authors": "European Council",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "policy",
+   "venue": "European Union",
+   "source_url": "",
+   "idea_en": "The EU's 2000 goal of becoming the most competitive knowledge-based economy in the world by 2010.",
+   "idea_zh": "欧盟 2000 年提出的目标：到 2010 年成为世界上最具竞争力的知识型经济体。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "european-2019-european-green-deal",
+   "title": "European Green Deal",
+   "year": 2019,
+   "authors": "European Commission",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "policy",
+   "venue": "European Union",
+   "source_url": "https://commission.europa.eu/strategy-and-policy/priorities-2019-2024/european-green-deal_en",
+   "idea_en": "The EU's plan, presented in December 2019, to reach net-zero greenhouse gas emissions by 2050.",
+   "idea_zh": "欧盟 2019 年 12 月提出的计划：到 2050 年实现温室气体净零排放。",
+   "also": [
+    "planetary"
+   ],
+   "lenses": [
+    "ecology",
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "The European Green Deal - European Commission",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "nasa-1961-apollo-program",
+   "title": "Apollo program",
+   "year": 1961,
+   "authors": "NASA, John F. Kennedy",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "project",
+   "venue": "United States",
+   "source_url": "",
+   "idea_en": "The US programme, announced by Kennedy in 1961, to land people on the Moon within the decade; achieved in 1969.",
+   "idea_zh": "肯尼迪 1961 年宣布、要在十年内把人送上月球的美国计划，于 1969 年实现。",
+   "lenses": [
+    "space",
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "eisenhower-1953-atoms-peace",
+   "title": "Atoms for Peace",
+   "year": 1953,
+   "authors": "Dwight D. Eisenhower",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "essay",
+   "venue": "United Nations General Assembly",
+   "source_url": "",
+   "idea_en": "Eisenhower's UN speech promising civilian nuclear power to the world, which led to the International Atomic Energy Agency.",
+   "idea_zh": "艾森豪威尔在联合国的演讲，向世界承诺民用核能，并促成国际原子能机构的建立。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "nixon-1973-project-independence",
+   "title": "Project Independence",
+   "year": 1973,
+   "authors": "Richard Nixon",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "policy",
+   "venue": "United States",
+   "source_url": "",
+   "idea_en": "Nixon's 1973 goal, set during the oil crisis, of US energy self-sufficiency by 1980.",
+   "idea_zh": "尼克松在 1973 年石油危机中提出的目标：到 1980 年实现美国能源自给。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "beer-1971-project-cybersyn",
+   "title": "Project Cybersyn",
+   "year": 1971,
+   "authors": "Stafford Beer, Fernando Flores, CORFO",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "project",
+   "venue": "Government of Chile",
+   "source_url": "",
+   "idea_en": "Allende's Chile wired factories by telex to a control room in Santiago to steer the economy in real time, until the 1973 coup.",
+   "idea_zh": "阿连德时期的智利用电传把工厂连到圣地亚哥的控制室，实时调控经济，直至 1973 年政变。",
+   "also": [
+    "history",
+    "ai"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "medina-2011-cybernetic-revolutionaries-technology-politics",
+   "title": "Cybernetic Revolutionaries: Technology and Politics in Allende's Chile",
+   "year": 2011,
+   "authors": "Eden Medina",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "book",
+   "venue": "MIT Press",
+   "source_url": "https://openlibrary.org/works/OL15936045W",
+   "idea_en": "The history of Project Cybersyn and of a socialist government's attempt to plan through cybernetics.",
+   "idea_zh": "Cybersyn 计划的历史，以及一个社会主义政府试图用控制论进行规划的尝试。",
+   "also": [
+    "history"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/10630735-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Cybernetic Revolutionaries: Technology and Politics in Allende's Chile (2011)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL15936045W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "peters-2016-how-not-network-nation",
+   "title": "How Not to Network a Nation: The Uneasy History of the Soviet Internet",
+   "year": 2016,
+   "authors": "Benjamin Peters",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "book",
+   "venue": "MIT Press",
+   "source_url": "https://openlibrary.org/works/OL21718253W",
+   "idea_en": "Why the Soviet plans for a national computer network, above all Glushkov's OGAS, were never built.",
+   "idea_zh": "为何苏联的全国计算机网络计划（尤其是 Glushkov 的 OGAS）始终未能建成。",
+   "also": [
+    "history"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/12379846-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of How Not to Network a Nation: The Uneasy History of the Soviet Internet (2016)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL21718253W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "scott-1998-seeing-like-state-how",
+   "title": "Seeing Like a State: How Certain Schemes to Improve the Human Condition Have Failed",
+   "year": 1998,
+   "authors": "James C. Scott",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "book",
+   "venue": "Yale University Press",
+   "source_url": "https://openlibrary.org/works/OL26241985W",
+   "idea_en": "Why grand state plans, from Soviet collective farms to Tanzanian villagisation and Brasília, fail when they erase local knowledge.",
+   "idea_zh": "从苏联集体农庄到坦桑尼亚村庄化与巴西利亚，宏大的国家规划为何在抹去地方知识时失败。",
+   "also": [
+    "utopia"
+   ],
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/12242192-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Seeing Like a State: How Certain Schemes to Improve the Human Condition Have Failed (1998)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL26241985W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Seeing Like a State",
+     "authors": [
+      "James C. Scott"
+     ],
+     "year": 1998,
+     "url": "https://openlibrary.org/works/OL26241985W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "mitchell-2002-rule-experts-egypt-techno",
+   "title": "Rule of Experts: Egypt, Techno-Politics, Modernity",
+   "year": 2002,
+   "authors": "Timothy Mitchell",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "book",
+   "venue": "University of California Press",
+   "source_url": "https://openlibrary.org/works/OL1862504W",
+   "idea_en": "How twentieth-century Egypt was governed through expert plans, models and the economy as an object of calculation.",
+   "idea_zh": "二十世纪的埃及如何通过专家规划、模型和作为计算对象的“经济”来治理。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/7253522-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Rule of Experts: Egypt, Techno-Politics, Modernity (2002)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1862504W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "company-2006-masdar-city",
+   "title": "Masdar City",
+   "year": 2006,
+   "authors": "Abu Dhabi Future Energy Company (Masdar)",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "project",
+   "venue": "Abu Dhabi, United Arab Emirates",
+   "source_url": "",
+   "idea_en": "A planned low-carbon city in Abu Dhabi launched in 2006 as a showcase of renewable energy, built more slowly and smaller than first announced.",
+   "idea_zh": "阿布扎比 2006 年启动的低碳规划城市，作为可再生能源样板，建设进度与规模都小于最初宣布。",
+   "also": [
+    "utopia"
+   ],
+   "lenses": [
+    "city",
+    "ecology"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "indonesia-2019-nusantara",
+   "title": "Nusantara",
+   "year": 2019,
+   "authors": "Government of Indonesia",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "project",
+   "venue": "East Kalimantan, Indonesia",
+   "source_url": "",
+   "idea_en": "Indonesia's new capital, announced in 2019 and set in law in 2022, planned as a forest city to replace Jakarta.",
+   "idea_zh": "印度尼西亚的新首都，2019 年宣布、2022 年立法，规划为取代雅加达的“森林城市”。",
+   "also": [
+    "utopia"
+   ],
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "commissioner-2010-delta-programme",
+   "title": "Delta Programme",
+   "year": 2010,
+   "authors": "Delta Commissioner, Government of the Netherlands",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "policy",
+   "venue": "Government of the Netherlands",
+   "source_url": "https://english.deltaprogramma.nl/",
+   "idea_en": "The Dutch national programme that plans flood protection and fresh water supply against sea-level rise up to 2100.",
+   "idea_zh": "荷兰的国家计划，针对海平面上升规划防洪与淡水供应，一直规划到 2100 年。",
+   "lenses": [
+    "ecology",
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "Home | Delta Programme",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "planning-india-1951-five-year-plans-india",
+   "title": "Five-Year Plans of India",
+   "year": 1951,
+   "authors": "Planning Commission of India",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "policy",
+   "venue": "Government of India",
+   "source_url": "",
+   "idea_en": "India's planning cycle from 1951 to 2017, run by the Planning Commission until NITI Aayog replaced it in 2015.",
+   "idea_zh": "印度 1951 至 2017 年的规划周期，由计划委员会主持，2015 年由 NITI Aayog 取代。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kalam-1998-india-2020-vision-new",
+   "title": "India 2020: A Vision for the New Millennium",
+   "year": 1998,
+   "authors": "A. P. J. Abdul Kalam, Y. S. Rajan",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "book",
+   "venue": "Viking",
+   "source_url": "https://openlibrary.org/works/OL26195717W",
+   "idea_en": "A plan for India to become a developed nation by 2020 through technology, drawn from the Technology Information, Forecasting and Assessment Council's studies.",
+   "idea_zh": "通过技术使印度在 2020 年成为发达国家的设想，源自技术信息、预测与评估委员会（TIFAC）的研究。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/12177453-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of India 2020: A Vision for the New Millennium (2003)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL26195717W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "India 2020",
+     "authors": [
+      "A. P. J. Abdul Kalam",
+      "Y.S. Rajan"
+     ],
+     "year": 2003,
+     "url": "https://openlibrary.org/works/OL26195717W"
+    },
+    "wiki": {
+     "title": "India 2020",
+     "year": 1998,
+     "description": "1998 book by A. P. J. Abdul Kalam and Y. S. Rajan"
+    }
+   }
+  },
+  {
+   "id": "wangchuck-1972-gross-national-happiness",
+   "title": "Gross National Happiness",
+   "year": 1972,
+   "authors": "Jigme Singye Wangchuck, Government of Bhutan",
+   "field": "institutions",
+   "sub": "national",
+   "kind": "policy",
+   "venue": "Government of Bhutan",
+   "source_url": "",
+   "idea_en": "Bhutan's guiding idea that development should be measured by well-being rather than output, later built into its planning and constitution.",
+   "idea_zh": "不丹的指导理念：发展应以福祉而非产出衡量，后写入其规划与宪法。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  }
+ ],
+ "people": [
+  {
+   "id": "bernard-brodie",
+   "name": "Bernard Brodie",
+   "born": 1910,
+   "died": 1978,
+   "country": "United States",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "institutions"
+   ],
+   "description": "Strategist whose The Absolute Weapon (1946) argued that nuclear arms made averting war the military's chief aim; later at RAND.",
+   "description_zh": "战略家，《绝对武器》（1946）主张核武器使避免战争成为军队的首要目标；后任职 RAND。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "albert-wohlstetter",
+   "name": "Albert Wohlstetter",
+   "born": 1913,
+   "died": 1997,
+   "country": "United States",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "institutions"
+   ],
+   "description": "RAND strategist whose basing studies and 'The Delicate Balance of Terror' (1959) shaped thinking on deterrence and surprise attack.",
+   "description_zh": "RAND 战略家，其基地研究与《恐怖的微妙平衡》（1959）塑造了关于威慑与突袭的思考。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "roberta-wohlstetter",
+   "name": "Roberta Wohlstetter",
+   "born": 1912,
+   "died": 2007,
+   "country": "United States",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "institutions"
+   ],
+   "description": "Historian at RAND whose Pearl Harbor: Warning and Decision (1962) founded the study of strategic surprise.",
+   "description_zh": "RAND 历史学家，《珍珠港：预警与决策》（1962）开创了战略突袭研究。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "thomas-schelling",
+   "name": "Thomas Schelling",
+   "born": 1921,
+   "died": 2016,
+   "country": "United States",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "institutions"
+   ],
+   "description": "Economist of bargaining and deterrence (The Strategy of Conflict, 1960) who also ran political-military crisis games; Nobel laureate 2005.",
+   "description_zh": "研究谈判与威慑的经济学家（《冲突的战略》，1960），也主持过政治—军事危机推演；2005 年诺贝尔奖得主。",
+   "zh": "托马斯·谢林",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "andrew-marshall",
+   "name": "Andrew Marshall",
+   "born": 1921,
+   "died": 2019,
+   "country": "United States",
+   "roles": [
+    "theorist",
+    "forecaster"
+   ],
+   "fields": [
+    "institutions"
+   ],
+   "description": "RAND analyst who directed the Pentagon's Office of Net Assessment from 1973 to 2015, assessing long-term military competition.",
+   "description_zh": "RAND 分析员，1973 至 2015 年主持五角大楼净评估办公室，评估长期军事竞争。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "richards-j-heuer-jr",
+   "name": "Richards J. Heuer Jr.",
+   "born": 1927,
+   "died": 2018,
+   "country": "United States",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "institutions"
+   ],
+   "description": "CIA veteran whose Psychology of Intelligence Analysis (1999) brought cognitive-bias research and structured techniques into intelligence work.",
+   "description_zh": "中情局资深人士，《情报分析心理学》（1999）把认知偏差研究与结构化技术带入情报工作。",
+   "wiki": "https://en.wikipedia.org/wiki/Richards_Heuer",
+   "qid": "Q7330291",
+   "verified": "wikipedia 2026-12-18"
+  },
+  {
+   "id": "mathew-j-burrows",
+   "name": "Mathew J. Burrows",
+   "born": 1953,
+   "died": 2026,
+   "country": "United States",
+   "roles": [
+    "forecaster"
+   ],
+   "fields": [
+    "institutions"
+   ],
+   "description": "Analyst who led the US National Intelligence Council's Global Trends reports 2008–2013 and later the Atlantic Council's foresight work.",
+   "description_zh": "分析师，2008–2013 年主持美国国家情报委员会的《全球趋势》报告，后在大西洋理事会从事前瞻工作。",
+   "wiki": "https://en.wikipedia.org/wiki/Mathew_J._Burrows",
+   "qid": "Q101003055",
+   "verified": "wikipedia 2026-12-18"
+  },
+  {
+   "id": "leon-fuerth",
+   "name": "Leon Fuerth",
+   "born": 1939,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "theorist",
+    "organiser"
+   ],
+   "fields": [
+    "institutions"
+   ],
+   "description": "Former US national security adviser to Vice President Al Gore who developed the idea of anticipatory governance for the US executive branch.",
+   "description_zh": "曾任美国副总统戈尔的国家安全顾问，为美国行政部门提出“预期治理”构想。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "peter-ho",
+   "name": "Peter Ho",
+   "born": 1956,
+   "died": null,
+   "country": "Singapore",
+   "roles": [
+    "organiser",
+    "futurist"
+   ],
+   "fields": [
+    "institutions"
+   ],
+   "description": "Former head of Singapore's civil service who championed scenario planning and the RAHS system, later senior adviser to the Centre for Strategic Futures.",
+   "description_zh": "新加坡前公共服务首长，推动情景规划与 RAHS 系统，后任战略未来中心高级顾问。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "sophie-howe",
+   "name": "Sophie Howe",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "organiser"
+   ],
+   "fields": [
+    "institutions"
+   ],
+   "description": "The first Future Generations Commissioner for Wales (2016–2023), charged with holding public bodies to the long term.",
+   "description_zh": "威尔士首任未来世代专员（2016–2023），负责督促公共机构着眼长远。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "alva-myrdal",
+   "name": "Alva Myrdal",
+   "born": 1902,
+   "died": 1986,
+   "country": "Sweden",
+   "roles": [
+    "organiser",
+    "theorist"
+   ],
+   "fields": [
+    "institutions"
+   ],
+   "description": "Swedish diplomat and sociologist who chaired the working group behind To Choose a Future (1972), which led to Sweden's Secretariat for Futures Studies; Nobel Peace Prize 1982.",
+   "description_zh": "瑞典外交家与社会学家，主持《选择未来》（1972）工作组，促成瑞典未来研究秘书处；1982 年诺贝尔和平奖得主。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "rene-rohrbeck",
+   "name": "René Rohrbeck",
+   "born": null,
+   "died": null,
+   "country": "Germany",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "institutions"
+   ],
+   "description": "Management scholar of corporate foresight whose maturity model and long-run studies link foresight to firm performance.",
+   "description_zh": "企业前瞻研究学者，其成熟度模型与长期研究把前瞻与企业绩效联系起来。",
+   "url": "https://www.rene-rohrbeck.de/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "kerstin-cuhls",
+   "name": "Kerstin Cuhls",
+   "born": null,
+   "died": null,
+   "country": "Germany",
+   "roles": [
+    "futurist",
+    "theorist"
+   ],
+   "fields": [
+    "institutions",
+    "methods"
+   ],
+   "description": "Foresight researcher at Fraunhofer ISI who worked on Japanese and German Delphi studies and the BMBF foresight processes.",
+   "description_zh": "Fraunhofer ISI 的前瞻研究者，参与日本与德国的德尔菲研究及德国联邦教研部的前瞻进程。",
+   "url": "https://www.isi.fraunhofer.de/en/competence-center/foresight/mitarbeiter/cuhls.html",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "luke-georghiou",
+   "name": "Luke Georghiou",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "institutions"
+   ],
+   "description": "Science policy scholar at Manchester who helped design the UK Technology Foresight Programme and co-edited The Handbook of Technology Foresight.",
+   "description_zh": "曼彻斯特大学科技政策学者，参与设计英国技术前瞻计划，并合编《技术前瞻手册》。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "ben-martin",
+   "name": "Ben Martin",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "institutions"
+   ],
+   "description": "Science policy researcher at SPRU, Sussex, who with John Irvine brought the term 'foresight' into research policy in the 1980s.",
+   "description_zh": "萨塞克斯大学 SPRU 科技政策研究者，与 John Irvine 在 1980 年代把“前瞻”一词带入科研政策。",
+   "url": "https://profiles.sussex.ac.uk/p1427-ben-martin",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "jonathan-boston",
+   "name": "Jonathan Boston",
+   "born": null,
+   "died": null,
+   "country": "New Zealand",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "institutions"
+   ],
+   "description": "New Zealand public policy scholar whose Governing for the Future (2016) studies how democracies can protect long-term interests.",
+   "description_zh": "新西兰公共政策学者，《为未来而治理》（2016）研究民主如何保护长期利益。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "cat-tully",
+   "name": "Cat Tully",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "futurist",
+    "organiser"
+   ],
+   "fields": [
+    "institutions"
+   ],
+   "description": "Founder of the School of International Futures, who works on government foresight systems and intergenerational fairness.",
+   "description_zh": "国际未来学院创始人，从事政府前瞻体系与代际公平工作。",
+   "url": "https://soif.org.uk/about/cat-tully/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "stafford-beer",
+   "name": "Stafford Beer",
+   "born": 1926,
+   "died": 2002,
+   "country": "United Kingdom",
+   "roles": [
+    "theorist",
+    "technologist"
+   ],
+   "fields": [
+    "institutions",
+    "history"
+   ],
+   "description": "Management cybernetician whose Viable System Model guided Chile's Project Cybersyn (1971–73).",
+   "description_zh": "管理控制论学者，其可行系统模型指导了智利的 Cybersyn 计划（1971–73）。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "song-jian",
+   "name": "宋健 (Song Jian)",
+   "born": 1931,
+   "died": null,
+   "country": "China",
+   "roles": [
+    "scientist"
+   ],
+   "fields": [
+    "institutions"
+   ],
+   "description": "Chinese missile control scientist whose cybernetic population projections of 1979–80 informed the one-child policy; later state councillor for science.",
+   "description_zh": "中国导弹控制科学家，1979–80 年以控制论方法所作的人口预测影响了独生子女政策；后任国务委员。",
+   "zh": "宋健",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "qian-xuesen",
+   "name": "钱学森 (Qian Xuesen)",
+   "born": 1911,
+   "died": 2009,
+   "country": "China",
+   "roles": [
+    "scientist"
+   ],
+   "fields": [
+    "institutions"
+   ],
+   "description": "Rocket scientist who led China's missile programme and promoted systems engineering as a method of state planning.",
+   "description_zh": "火箭科学家，领导中国导弹计划，并倡导以系统工程作为国家规划方法。",
+   "zh": "钱学森",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "mahathir-mohamad",
+   "name": "Mahathir Mohamad",
+   "born": 1925,
+   "died": null,
+   "country": "Malaysia",
+   "roles": [
+    "organiser"
+   ],
+   "fields": [
+    "institutions"
+   ],
+   "description": "Malaysian prime minister (1981–2003, 2018–2020) who set out the Wawasan 2020 goal in 1991.",
+   "description_zh": "马来西亚总理（1981–2003、2018–2020），1991 年提出“2020 宏愿”。",
+   "zh": "马哈蒂尔·穆罕默德",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "jacques-delors",
+   "name": "Jacques Delors",
+   "born": 1925,
+   "died": 2023,
+   "country": "France",
+   "roles": [
+    "organiser"
+   ],
+   "fields": [
+    "institutions"
+   ],
+   "description": "President of the European Commission (1985–1995) who chaired UNESCO's commission behind Learning: The Treasure Within (1996).",
+   "description_zh": "欧盟委员会主席（1985–1995），主持联合国教科文组织委员会，发表《学习：内在的财富》（1996）。",
+   "zh": "雅克·德洛尔",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "wassily-leontief",
+   "name": "Wassily Leontief",
+   "born": 1906,
+   "died": 1999,
+   "country": "United States",
+   "roles": [
+    "scientist"
+   ],
+   "fields": [
+    "institutions"
+   ],
+   "description": "Economist of input–output analysis who led the UN study The Future of the World Economy (1977); Nobel laureate 1973.",
+   "description_zh": "投入产出分析的经济学家，主持联合国研究《世界经济的未来》（1977）；1973 年诺贝尔奖得主。",
+   "zh": "瓦西里·里昂惕夫",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "clayton-christensen",
+   "name": "Clayton Christensen",
+   "born": 1952,
+   "died": 2020,
+   "country": "United States",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "institutions"
+   ],
+   "description": "Harvard business scholar whose The Innovator's Dilemma (1997) introduced disruptive innovation.",
+   "description_zh": "哈佛商学院学者，《创新者的窘境》（1997）提出颠覆性创新。",
+   "zh": "克莱顿·克里斯坦森",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "henry-mintzberg",
+   "name": "Henry Mintzberg",
+   "born": 1939,
+   "died": null,
+   "country": "Canada",
+   "roles": [
+    "theorist",
+    "critic"
+   ],
+   "fields": [
+    "institutions"
+   ],
+   "description": "Management scholar whose The Rise and Fall of Strategic Planning (1994) argued that formal planning cannot forecast discontinuities.",
+   "description_zh": "管理学者，《战略规划的兴衰》（1994）认为正式规划无法预见断裂。",
+   "zh": "亨利·明茨伯格",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "faith-popcorn",
+   "name": "Faith Popcorn",
+   "born": 1947,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "forecaster"
+   ],
+   "fields": [
+    "institutions"
+   ],
+   "description": "Trend forecaster who founded the consultancy BrainReserve in 1974 and coined 'cocooning'.",
+   "description_zh": "趋势预测师，1974 年创办咨询公司 BrainReserve，提出“茧居”一词。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "james-c-scott",
+   "name": "James C. Scott",
+   "born": 1936,
+   "died": 2024,
+   "country": "United States",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "institutions",
+    "utopia"
+   ],
+   "description": "Political scientist whose Seeing Like a State (1998) explained why high-modernist state plans fail.",
+   "description_zh": "政治学者，《国家的视角》（1998）解释了高度现代主义的国家规划为何失败。",
+   "zh": "詹姆斯·C·斯科特",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "klaus-schwab",
+   "name": "Klaus Schwab",
+   "born": 1938,
+   "died": null,
+   "country": "Germany",
+   "roles": [
+    "organiser"
+   ],
+   "fields": [
+    "institutions"
+   ],
+   "description": "Economist who founded the World Economic Forum in 1971 and led it until 2025.",
+   "description_zh": "经济学家，1971 年创办世界经济论坛并领导至 2025 年。",
+   "zh": "克劳斯·施瓦布",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "shlomo-shoham",
+   "name": "Shlomo Shoham",
+   "born": 1949,
+   "died": null,
+   "country": "Israel",
+   "roles": [
+    "organiser"
+   ],
+   "fields": [
+    "institutions"
+   ],
+   "description": "Retired Israeli judge who served as the Knesset's only Commissioner for Future Generations, 2002–2006.",
+   "description_zh": "以色列退休法官，2002–2006 年任以色列议会唯一一任未来世代专员。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "lawrence-freedman",
+   "name": "Lawrence Freedman",
+   "born": 1948,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "institutions"
+   ],
+   "description": "British historian of strategy and nuclear deterrence; author of The Future of War: A History (2017).",
+   "description_zh": "英国战略与核威慑史学者，著有《战争的未来：一部历史》（2017）。",
+   "wiki": "https://en.wikipedia.org/wiki/Lawrence_Freedman",
+   "qid": "Q6504067",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Professor_Sir_Lawrence_Freedman_at_Chatham_House.jpg/1280px-Professor_Sir_Lawrence_Freedman_at_Chatham_House.jpg",
+    "kind": "portrait",
+    "credit": "Lawrence Freedman, photo: Chatham House",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Professor_Sir_Lawrence_Freedman_at_Chatham_House.jpg"
+   },
+   "verified": "wikipedia 2026-12-18"
+  }
+ ],
+ "events": [
+  {
+   "id": "1946-commissariat-general-du-plan-founded",
+   "year": 1946,
+   "en": "Commissariat général du Plan founded in France",
+   "zh": "法国设立计划总署",
+   "text_en": "Jean Monnet's planning office begins France's post-war five-year plans; it later becomes a home of la prospective and, in 2013, France Stratégie.",
+   "text_zh": "Jean Monnet 主持的计划机构开启法国战后五年计划；后来成为“展望学”的重镇，2013 年改组为 France Stratégie。",
+   "kind": "founding",
+   "fields": [
+    "institutions"
+   ],
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "1948-rand-becomes-independent-non-profit",
+   "year": 1948,
+   "en": "RAND becomes an independent non-profit corporation",
+   "zh": "RAND 成为独立的非营利公司",
+   "text_en": "Project RAND, set up in 1946 for the US Air Force, is incorporated in Santa Monica; it becomes the main early home of systems analysis, Delphi and scenario thinking.",
+   "text_zh": "1946 年为美国空军设立的 RAND 计划在圣莫尼卡注册为公司，成为系统分析、德尔菲与情景思维的早期大本营。",
+   "kind": "founding",
+   "fields": [
+    "institutions",
+    "methods"
+   ],
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "1953-china-s-first-five-year",
+   "year": 1953,
+   "en": "China's First Five-Year Plan begins",
+   "zh": "中国第一个五年计划开始",
+   "text_en": "The People's Republic adopts Soviet-style five-year planning, a cycle that continues today.",
+   "text_zh": "中华人民共和国采用苏联式五年计划，这一周期延续至今。",
+   "kind": "policy",
+   "fields": [
+    "institutions"
+   ],
+   "work": "china-1953-five-year-plans-china",
+   "verified": "work 2026-12-18"
+  },
+  {
+   "id": "1972-us-congress-creates-office-technology",
+   "year": 1972,
+   "en": "US Congress creates the Office of Technology Assessment",
+   "zh": "美国国会设立技术评估办公室",
+   "text_en": "The Technology Assessment Act sets up the OTA to advise Congress on the consequences of technology; it is defunded in 1995.",
+   "text_zh": "《技术评估法》设立 OTA，为国会评估技术后果；1995 年被撤销经费。",
+   "kind": "founding",
+   "fields": [
+    "institutions"
+   ],
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "1973-office-net-assessment-set-up",
+   "year": 1973,
+   "en": "Office of Net Assessment set up in the Pentagon",
+   "zh": "五角大楼设立净评估办公室",
+   "text_en": "Andrew Marshall begins forty-two years of assessing long-term military competition for US defence secretaries.",
+   "text_zh": "Andrew Marshall 开始了长达四十二年的工作，为美国国防部长评估长期军事竞争。",
+   "kind": "founding",
+   "fields": [
+    "institutions"
+   ],
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "1993-finland-s-parliament-sets-up",
+   "year": 1993,
+   "en": "Finland's Parliament sets up a Committee for the Future",
+   "zh": "芬兰议会设立未来委员会",
+   "text_en": "The first parliamentary committee on the future is formed to reply to the government's first report on the future; it becomes permanent in 2000.",
+   "text_zh": "第一个议会未来委员会成立，以回应政府的第一份未来报告；2000 年成为常设委员会。",
+   "kind": "founding",
+   "fields": [
+    "institutions"
+   ],
+   "url": "https://www2.eduskunta.fi/EN/valiokunnat/tulevaisuusvaliokunta",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "1994-uk-technology-foresight-programme-launched",
+   "year": 1994,
+   "en": "UK Technology Foresight Programme launched",
+   "zh": "英国技术前瞻计划启动",
+   "text_en": "Following the 1993 white paper Realising Our Potential, the UK runs a national foresight exercise across fifteen sectors.",
+   "text_zh": "继 1993 年白皮书《实现我们的潜力》之后，英国在十五个领域开展全国性前瞻活动。",
+   "kind": "policy",
+   "fields": [
+    "institutions"
+   ],
+   "work": "uk-government-1994-foresight-programme-uk",
+   "verified": "work 2026-12-18"
+  },
+  {
+   "id": "2001-israel-s-knesset-creates-commissioner",
+   "year": 2001,
+   "en": "Israel's Knesset creates a Commissioner for Future Generations",
+   "zh": "以色列议会设立未来世代专员",
+   "text_en": "A parliamentary commissioner is appointed to speak for future generations in lawmaking; Shlomo Shoham holds the office from 2002 to 2006, after which no successor is named.",
+   "text_zh": "议会设立专员，在立法中为子孙后代发声；Shlomo Shoham 于 2002–2006 年任职，此后再无继任者。",
+   "kind": "founding",
+   "fields": [
+    "institutions"
+   ],
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "2015-wales-passes-well-being-future",
+   "year": 2015,
+   "en": "Wales passes the Well-being of Future Generations Act",
+   "zh": "威尔士通过《未来世代福祉法》",
+   "text_en": "The National Assembly for Wales obliges public bodies to consider the long term and creates a Future Generations Commissioner.",
+   "text_zh": "威尔士国民议会要求公共机构考虑长远，并设立未来世代专员。",
+   "kind": "policy",
+   "fields": [
+    "institutions"
+   ],
+   "work": "government-2015-well-being-future-generations",
+   "verified": "work 2026-12-18"
+  },
+  {
+   "id": "2024-un-summit-future-adopts-pact",
+   "year": 2024,
+   "en": "UN Summit of the Future adopts the Pact for the Future",
+   "zh": "联合国未来峰会通过《未来契约》",
+   "text_en": "Member states adopt the Pact for the Future with a Global Digital Compact and a Declaration on Future Generations.",
+   "text_zh": "会员国通过《未来契约》及其附件《全球数字契约》与《子孙后代问题宣言》。",
+   "kind": "policy",
+   "fields": [
+    "institutions"
+   ],
+   "work": "united-nations-2024-pact-future-global-digital",
+   "verified": "work 2026-12-18"
+  }
+ ],
+ "concepts": [],
+ "distinctions": [],
+ "models": [],
+ "methods": [],
+ "qualities": [],
+ "meta": {},
+ "leads": [
+  {
+   "title": "SIGMA war games (1962–67)",
+   "why": "No Wikipedia article or official page found to source dates and organisers; left out."
+  },
+  {
+   "title": "Singapore, Risk Assessment and Horizon Scanning (RAHS, 2004)",
+   "why": "Launch year and host office not confirmed against an official page (csf.gov.sg does not say); kept only as a mention in the CSF group."
+  },
+  {
+   "title": "Atlantic Storm (2005)",
+   "why": "Wikipedia page exists but has no description; organiser page could not be loaded. Left out for now."
+  }
+ ],
+ "dropped": [
+  {
+   "id": "eduskunta-1993-committee-future-parliament-finland",
+   "why": "an institution: moved to ORGS as eduskunta-futures; its work is the Government Report on the Future"
+  },
+  {
+   "id": "guston-2014-understanding-anticipatory-governance",
+   "why": "also migrated into theory.py (anticipation), which owns it; institutions should be listed in its also"
+  },
+  {
+   "id": "csf-2009-centre-strategic-futures-singapore",
+   "why": "an institution: moved to ORGS as csf-sg"
+  }
+ ]
+}

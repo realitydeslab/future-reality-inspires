@@ -1,0 +1,101 @@
+{
+ "grace-2024-thousands-ai-authors-future": {
+  "images": [
+   {
+    "url": "https://arxiv.org/html/2401.02843/2401.02843v3/images/milestoneshift.png",
+    "kind": "figure",
+    "credit": "Figure from Katja Grace et al., arXiv:2401.02843",
+    "licence": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2401.02843"
+   }
+  ]
+ },
+ "halawi-2024-approaching-human-level-forecasting": {
+  "images": [
+   {
+    "url": "https://arxiv.org/html/2402.18563/2402.18563v1/system.png",
+    "kind": "figure",
+    "credit": "Figure from Danny Halawi, Fred Zhang, Chen Yueh-Han, Jacob Steinhardt, arXiv:2402.18563",
+    "licence": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2402.18563"
+   }
+  ]
+ },
+ "karger-2024-forecastbench-dynamic-benchmark-ai": {
+  "images": [
+   {
+    "url": "https://arxiv.org/html/2409.19839/2409.19839v5/figures/arena_v_overall.png",
+    "kind": "figure",
+    "credit": "Figure from Ezra Karger et al., arXiv:2409.19839",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://arxiv.org/abs/2409.19839"
+   }
+  ]
+ },
+ "tice-2026-alignment-pretraining-ai-discourse": {
+  "images": [
+   {
+    "url": "https://arxiv.org/html/2601.10160/2601.10160v2/hero_figure.png",
+    "kind": "figure",
+    "credit": "Figure from Cameron Tice, Puria Radmard, Samuel Ratnam, Andy Kim, David Africa, Kyle O'Brien, arXiv:2601.10160",
+    "licence": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2601.10160"
+   }
+  ]
+ },
+ "pataranutaporn-2024-future-you-conversation-with": {
+  "images": [
+   {
+    "url": "https://arxiv.org/html/2405.12514/2405.12514v4/final-fig-1.png",
+    "kind": "figure",
+    "credit": "Figure from Pat Pataranutaporn et al., arXiv:2405.12514",
+    "licence": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2405.12514"
+   }
+  ]
+ },
+ "hu-2025-protocol-futuring-speculating-second": {
+  "images": [
+   {
+    "url": "https://arxiv.org/html/2512.06108/2512.06108v2/image.png",
+    "kind": "figure",
+    "credit": "Figure from Botao Amber Hu, Samuel Chua, Helena Rong, arXiv:2512.06108",
+    "licence": "CC BY-NC-ND 4.0",
+    "source": "https://arxiv.org/abs/2512.06108"
+   }
+  ]
+ },
+ "hu-2026-speculating-epiplexity-how-learn": {
+  "images": [
+   {
+    "url": "https://arxiv.org/html/2602.22132/2602.22132v1/figures/image2f.png",
+    "kind": "figure",
+    "credit": "Figure from Botao Amber Hu, arXiv:2602.22132",
+    "licence": "CC BY-NC-ND 4.0",
+    "source": "https://arxiv.org/abs/2602.22132"
+   }
+  ]
+ },
+ "hu-2025-composable-life-speculation-decentralized": {
+  "images": [
+   {
+    "url": "https://arxiv.org/html/2508.20668/2508.20668v1/images/f03.jpeg",
+    "kind": "figure",
+    "credit": "Figure from Botao Amber Hu, Fangting, arXiv:2508.20668",
+    "licence": "CC BY-NC-ND 4.0",
+    "source": "https://arxiv.org/abs/2508.20668"
+   }
+  ]
+ },
+ "huang-2025-cybroc-cyborgizing-broccoli-longevity": {
+  "images": [
+   {
+    "url": "https://arxiv.org/html/2507.21064/2507.21064v1/pics/cybroc.jpg",
+    "kind": "figure",
+    "credit": "Figure from Ke Huang, Yue Zhou, Xi He, Weibo Chen, Botao Amber Hu, arXiv:2507.21064",
+    "licence": "CC BY-NC-ND 4.0",
+    "source": "https://arxiv.org/abs/2507.21064"
+   }
+  ]
+ }
+}

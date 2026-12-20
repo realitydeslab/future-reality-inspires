@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">The generic foresight process: inputs, analysis, interpretation, prospection, outputs, strategy, and the question each asks</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <rect class="f0" x="28" y="196" width="114" height="56" rx="6"/><rect class="ln" x="28" y="196" width="114" height="56" rx="6" stroke-width="1.25"/>
+  <text x="85" y="229" text-anchor="middle" font-size="14" data-en="Inputs" data-zh="输入">Inputs</text>
+  <text x="85" y="286" text-anchor="middle" class="t-s" data-en="look and see" data-zh="看一看">look and see</text>
+  <text x="85" y="304" text-anchor="middle" class="t-s" data-en="what&#x27;s happening" data-zh="正在发生什么">what's happening</text>
+  <path class="ln" d="M143 224H153" marker-end="url(#arr)" stroke-width="1.25"/>
+  <rect class="fa" x="154" y="196" width="114" height="56" rx="6"/><rect class="ln" x="154" y="196" width="114" height="56" rx="6" stroke-width="1.25"/>
+  <text x="211" y="229" text-anchor="middle" class="t-a" font-size="14" data-en="Analysis" data-zh="分析">Analysis</text>
+  <text x="211" y="286" text-anchor="middle" class="t-s" data-en="what seems to be" data-zh="似乎正在">what seems to be</text>
+  <text x="211" y="304" text-anchor="middle" class="t-s" data-en="happening?" data-zh="发生什么？">happening?</text>
+  <path class="ln" d="M269 224H279" marker-end="url(#arr)" stroke-width="1.25"/>
+  <rect class="fa" x="280" y="196" width="114" height="56" rx="6"/><rect class="ln" x="280" y="196" width="114" height="56" rx="6" stroke-width="1.25"/>
+  <text x="337" y="229" text-anchor="middle" class="t-a" font-size="14" data-en="Interpretation" data-zh="诠释">Interpretation</text>
+  <text x="337" y="286" text-anchor="middle" class="t-s" data-en="what&#x27;s really" data-zh="真正在">what's really</text>
+  <text x="337" y="304" text-anchor="middle" class="t-s" data-en="happening?" data-zh="发生什么？">happening?</text>
+  <path class="ln" d="M395 224H405" marker-end="url(#arr)" stroke-width="1.25"/>
+  <rect class="fa" x="406" y="196" width="114" height="56" rx="6"/><rect class="ln" x="406" y="196" width="114" height="56" rx="6" stroke-width="1.25"/>
+  <text x="463" y="229" text-anchor="middle" class="t-a" font-size="14" data-en="Prospection" data-zh="展望">Prospection</text>
+  <text x="463" y="286" text-anchor="middle" class="t-s" data-en="what might" data-zh="可能会">what might</text>
+  <text x="463" y="304" text-anchor="middle" class="t-s" data-en="happen?" data-zh="发生什么？">happen?</text>
+  <path class="ln" d="M521 224H531" marker-end="url(#arr)" stroke-width="1.25"/>
+  <rect class="f0" x="532" y="196" width="114" height="56" rx="6"/><rect class="ln" x="532" y="196" width="114" height="56" rx="6" stroke-width="1.25"/>
+  <text x="589" y="229" text-anchor="middle" font-size="14" data-en="Outputs" data-zh="输出">Outputs</text>
+  <text x="589" y="286" text-anchor="middle" class="t-s" data-en="what might we" data-zh="我们可能">what might we</text>
+  <text x="589" y="304" text-anchor="middle" class="t-s" data-en="need to do?" data-zh="需要做什么？">need to do?</text>
+  <path class="ln" d="M647 224H657" marker-end="url(#arr)" stroke-width="1.25"/>
+  <rect class="f0" x="658" y="196" width="114" height="56" rx="6"/><rect class="ln" x="658" y="196" width="114" height="56" rx="6" stroke-width="1.25"/>
+  <text x="715" y="229" text-anchor="middle" font-size="14" data-en="Strategy" data-zh="战略">Strategy</text>
+  <text x="715" y="286" text-anchor="middle" class="t-s" data-en="what will we do?" data-zh="我们要做什么？">what will we do?</text>
+  <text x="715" y="304" text-anchor="middle" class="t-s" data-en="how will we do it?" data-zh="怎么做？">how will we do it?</text>
+  <path class="ln-soft" d="M154 176V166H520V176" stroke-width="1.5"/>
+  <text x="337" y="154" text-anchor="middle" class="t-a" data-en="foresight work" data-zh="前瞻工作">foresight work</text>
+  <path class="ln-dash" d="M28 360H646"/>
+  <text x="337" y="384" text-anchor="middle" class="t-s" data-en="strategic thinking: exploring options" data-zh="战略思考：探索选项">strategic thinking: exploring options</text>
+  <text x="715" y="384" text-anchor="middle" class="t-s" data-en="deciding, planning" data-zh="决策与规划">deciding, planning</text>
+  <text x="28" y="476" text-anchor="start" class="t-s" data-en="after Voros 2003, after Horton 1999" data-zh="据 Voros（2003）重绘，其底本为 Horton（1999）">after Voros 2003, after Horton 1999</text>
+</svg>

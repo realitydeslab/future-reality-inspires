@@ -1,0 +1,1012 @@
+{
+ "batch": "designfiction",
+ "works": [
+  {
+   "id": "sterling-2005-shaping-things",
+   "title": "Shaping Things",
+   "year": 2005,
+   "authors": "Bruce Sterling",
+   "field": "designfiction",
+   "sub": "origins",
+   "kind": "book",
+   "venue": "MIT Press",
+   "source_url": "https://mitpress.mit.edu/9780262693264/shaping-things/",
+   "idea_en": "Sterling's book on 'spimes' and the future of objects, where he first used the phrase design fiction.",
+   "idea_zh": "Sterling 关于“spime”与物的未来的书，他在书中首次使用“设计虚构”一词。",
+   "concept": "spime",
+   "concept_zh": "spime（可追踪之物）",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/152554-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Shaping Things (2005)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1888034W"
+    }
+   ],
+   "verified": "page(bot-wall), openlibrary 2026-12-17"
+  },
+  {
+   "id": "bleecker-2009-design-fiction-short-essay",
+   "title": "Design Fiction: A short essay on design, science, fact and fiction",
+   "year": 2009,
+   "authors": "Julian Bleecker",
+   "field": "designfiction",
+   "sub": "origins",
+   "kind": "essay",
+   "venue": "Near Future Laboratory",
+   "source_url": "https://blog.nearfuturelaboratory.com/2009/03/17/design-fiction-a-short-essay-on-design-science-fact-and-fiction/",
+   "idea_en": "Bleecker's founding essay: design fiction as a conflation of design, science fact and science fiction.",
+   "idea_zh": "Bleecker 的奠基性文章：设计虚构是设计、科学事实与科幻的交汇。",
+   "concept": "design fiction",
+   "concept_zh": "设计虚构",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://imagedelivery.net/gaLGizR3kCgx5yRLtiRIOw/466bfcc6-c7d3-4f36-f033-3b757f773400/w=1200?format=webp",
+     "kind": "og",
+     "credit": "© Near Future Laboratory",
+     "licence": "© Near Future Laboratory, from the project page",
+     "source": "https://nearfuturelaboratory.com/blog/2009/03/design-fiction-a-short-essay-on-design-science-fact-and-fiction/"
+    }
+   ],
+   "verified": "page 2026-12-17"
+  },
+  {
+   "id": "kirby-2010-future-is-now-diegetic",
+   "title": "The Future is Now: Diegetic Prototypes and the Role of Popular Films in Generating Real-world Technological Development",
+   "year": 2010,
+   "authors": "David Kirby",
+   "field": "designfiction",
+   "sub": "origins",
+   "kind": "paper",
+   "venue": "Social Studies of Science 40(1)",
+   "source_url": "",
+   "idea_en": "Kirby shows how film props work as 'diegetic prototypes' that make audiences want a technology before it exists.",
+   "idea_zh": "Kirby 说明电影道具如何作为“叙事内原型”，让观众在技术出现之前就渴望它。",
+   "also": [
+    "screen"
+   ],
+   "concept": "diegetic prototype",
+   "concept_zh": "叙事内原型",
+   "paper": {
+    "doi": "10.1177/0306312709338325",
+    "arxiv": "",
+    "venue": "Social Studies of Science 40(1)",
+    "title": "The Future is Now: Diegetic Prototypes and the Role of Popular Films in Generating Real-world Technological Development",
+    "url": "https://doi.org/10.1177/0306312709338325"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "sterling-2009-design-fiction",
+   "title": "Design fiction",
+   "year": 2009,
+   "authors": "Bruce Sterling",
+   "field": "designfiction",
+   "sub": "origins",
+   "kind": "paper",
+   "venue": "interactions 16(3)",
+   "source_url": "",
+   "idea_en": "Sterling's short column on design fiction and its relation to science fiction.",
+   "idea_zh": "Sterling 关于设计虚构及其与科幻关系的短专栏。",
+   "paper": {
+    "doi": "10.1145/1516016.1516021",
+    "arxiv": "",
+    "venue": "interactions 16(3)",
+    "title": "Design fiction",
+    "url": "https://doi.org/10.1145/1516016.1516021"
+   },
+   "status": "peer-reviewed",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Bruce_Sterling_%288458186147%29_%28cropped%29.jpg",
+     "kind": "portrait",
+     "credit": "Bruce Sterling, photo: liftconferencephotos from Geneva, Switzerland",
+     "licence": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Bruce_Sterling_(8458186147)_(cropped).jpg"
+    }
+   ],
+   "verified": "curator 2026-12-17"
+  },
+  {
+   "id": "bosch-2013-patently-untrue-fleshy-defibrillators",
+   "title": "Patently untrue: fleshy defibrillators and synchronised baseball are changing the future",
+   "year": 2013,
+   "authors": "Torie Bosch (interview with Bruce Sterling)",
+   "field": "designfiction",
+   "sub": "origins",
+   "kind": "essay",
+   "venue": "Wired UK",
+   "source_url": "https://www.wired.co.uk/article/patently-untrue",
+   "idea_en": "The interview in which Sterling gave the definition: 'the deliberate use of diegetic prototypes to suspend disbelief about change'.",
+   "idea_zh": "Sterling 在这次访谈中给出定义：“有意使用叙事内原型，来悬置人们对变化的怀疑”。",
+   "status": "other",
+   "images": [],
+   "verified": "page(bot-wall) 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "bleecker-2022-manual-design-fiction",
+   "title": "The Manual of Design Fiction",
+   "year": 2022,
+   "authors": "Julian Bleecker, Nick Foster, Fabien Girardin, Nicolas Nova",
+   "field": "designfiction",
+   "sub": "origins",
+   "kind": "book",
+   "venue": "Near Future Laboratory",
+   "source_url": "https://shop.nearfuturelaboratory.com/products/the-manual-of-design-fiction",
+   "idea_en": "The Near Future Laboratory's practical guide to doing design fiction, from the 'Future Mundane' to the 'Design Fiction Work Kit'.",
+   "idea_zh": "近未来实验室做设计虚构的实用指南，从“未来的日常”到“设计虚构工具包”。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Julian_Bleecker.jpg/1280px-Julian_Bleecker.jpg",
+     "kind": "portrait",
+     "credit": "Julian Bleecker, photo: Robert Scoble from Half Moon Bay, USA",
+     "licence": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Julian_Bleecker.jpg"
+    }
+   ],
+   "verified": "page(bot-wall), openlibrary 2026-12-17"
+  },
+  {
+   "id": "hales-2013-design-fictions-introduction-provisional",
+   "title": "Design fictions: An introduction and provisional taxonomy",
+   "year": 2013,
+   "authors": "Derek Hales",
+   "field": "designfiction",
+   "sub": "origins",
+   "kind": "paper",
+   "venue": "Digital Creativity 24(1)",
+   "source_url": "",
+   "idea_en": "A taxonomy of design fictions, from the special issue that helped establish the topic.",
+   "idea_zh": "一份设计虚构的分类，出自帮助确立这一主题的专刊。",
+   "paper": {
+    "doi": "10.1080/14626268.2013.769453",
+    "arxiv": "",
+    "venue": "Digital Creativity 24(1)",
+    "title": "Design fictions: An introduction and provisional taxonomy",
+    "url": "https://doi.org/10.1080/14626268.2013.769453"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "markussen-2013-poetics-design-fiction",
+   "title": "The poetics of design fiction",
+   "year": 2013,
+   "authors": "Thomas Markussen, Eva Knutz",
+   "field": "designfiction",
+   "sub": "origins",
+   "kind": "paper",
+   "venue": "DPPI 2013",
+   "source_url": "",
+   "idea_en": "A poetics of how design fiction works on its audience, drawing on literary theory.",
+   "idea_zh": "借用文学理论，讨论设计虚构如何作用于观众的“诗学”。",
+   "paper": {
+    "doi": "10.1145/2513506.2513531",
+    "arxiv": "",
+    "venue": "DPPI 2013",
+    "title": "The poetics of design fiction",
+    "url": "https://doi.org/10.1145/2513506.2513531"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "grand-2010-design-fiction-method-toolbox",
+   "title": "Design fiction: a method toolbox for design research in a complex world",
+   "year": 2010,
+   "authors": "Simon Grand, Martin Wiedmer",
+   "field": "designfiction",
+   "sub": "origins",
+   "kind": "essay",
+   "venue": "DRS 2010",
+   "source_url": "https://dl.designresearchsociety.org/drs-conference-papers/drs2010/researchpapers/47/",
+   "idea_en": "An early method toolbox for design fiction as a research approach.",
+   "idea_zh": "把设计虚构作为研究方法的早期工具箱。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://dl.designresearchsociety.org/assets/md5images/538cbe8d11a286c7d24c4d53a420a326.png",
+     "kind": "og",
+     "credit": "© DRS Digital Library",
+     "licence": "© DRS Digital Library, from the project page",
+     "source": "https://dl.designresearchsociety.org/drs-conference-papers/drs2010/researchpapers/47/"
+    }
+   ],
+   "verified": "page 2026-12-17"
+  },
+  {
+   "id": "near-future-2014-tbd-catalog",
+   "title": "TBD Catalog",
+   "year": 2014,
+   "authors": "Near Future Laboratory",
+   "field": "designfiction",
+   "sub": "nfl",
+   "kind": "artefact",
+   "venue": "Near Future Laboratory",
+   "source_url": "https://nearfuturelaboratory.com/projects/2012/tbd-catalog/",
+   "idea_en": "A mail-order catalogue of ordinary products from a near future: design fiction as the future mundane.",
+   "idea_zh": "一本来自近未来的普通商品邮购目录：作为“未来的日常”的设计虚构。",
+   "concept": "future mundane",
+   "concept_zh": "未来的日常",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://imagedelivery.net/gaLGizR3kCgx5yRLtiRIOw/77b9c432-7d20-4d14-507d-0069480f4200/public",
+     "kind": "og",
+     "credit": "© Near Future Laboratory",
+     "licence": "© Near Future Laboratory, from the project page",
+     "source": "https://nearfuturelaboratory.com/projects/2012/tbd-catalog/"
+    }
+   ],
+   "verified": "page 2026-12-17"
+  },
+  {
+   "id": "nova-2014-curious-rituals-gestures-interaction",
+   "title": "Curious Rituals: Gestures and Interaction in the Digital Age",
+   "year": 2014,
+   "authors": "Nicolas Nova, Katherine Miyake, Walton Chiu, Nancy Kwon",
+   "field": "designfiction",
+   "sub": "nfl",
+   "kind": "book",
+   "venue": "Near Future Laboratory",
+   "source_url": "https://nearfuturelaboratory.com/projects/2012/curious-rituals/",
+   "idea_en": "A catalogue of the odd gestures digital devices produce, followed by a design fiction film of future rituals.",
+   "idea_zh": "一本记录数字设备催生的奇特手势的目录，并配有一部关于未来仪式的设计虚构影片。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://imagedelivery.net/gaLGizR3kCgx5yRLtiRIOw/bfe14462-c6e0-48d3-50d2-87984444e200/public",
+     "kind": "cover",
+     "credit": "© Near Future Laboratory",
+     "licence": "© Near Future Laboratory, from the publisher page",
+     "source": "https://nearfuturelaboratory.com/projects/2012/curious-rituals/"
+    }
+   ],
+   "verified": "page 2026-12-17",
+   "_check": {
+    "page_title": "Curious Rituals",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "near-future-2014-winning-formula",
+   "title": "Winning Formula",
+   "year": 2014,
+   "authors": "Near Future Laboratory",
+   "field": "designfiction",
+   "sub": "nfl",
+   "kind": "artefact",
+   "venue": "Near Future Laboratory",
+   "source_url": "https://nearfuturelaboratory.com/projects/2014/winning-formula/",
+   "idea_en": "A fictional newspaper sports supplement about football transformed by data and sensors.",
+   "idea_zh": "一份虚构的报纸体育副刊，讲述被数据与传感器改变的足球。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://imagedelivery.net/gaLGizR3kCgx5yRLtiRIOw/edb91a98-e291-4b97-357e-1f899fe01500/public",
+     "kind": "og",
+     "credit": "© Near Future Laboratory",
+     "licence": "© Near Future Laboratory, from the project page",
+     "source": "https://nearfuturelaboratory.com/projects/2014/winning-formula/"
+    }
+   ],
+   "verified": "page 2026-12-17"
+  },
+  {
+   "id": "lindley-2015-back-future-10-years",
+   "title": "Back to the Future: 10 Years of Design Fiction",
+   "year": 2015,
+   "authors": "Joseph Lindley, Paul Coulton",
+   "field": "designfiction",
+   "sub": "origins",
+   "kind": "paper",
+   "venue": "British HCI 2015",
+   "source_url": "",
+   "idea_en": "A review of the first decade of design fiction and its uses in research.",
+   "idea_zh": "回顾设计虚构的第一个十年及其在研究中的用途。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1145/2783446.2783592",
+    "arxiv": "",
+    "venue": "British HCI 2015",
+    "title": "Back to the Future: 10 Years of Design Fiction",
+    "url": "https://doi.org/10.1145/2783446.2783592"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "blythe-2014-research-through-design-fiction",
+   "title": "Research through design fiction: narrative in real and imaginary abstracts",
+   "year": 2014,
+   "authors": "Mark Blythe",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "CHI 2014",
+   "source_url": "",
+   "idea_en": "Blythe's imaginary abstracts: writing the abstract of a research paper that does not exist yet.",
+   "idea_zh": "Blythe 的“虚构摘要”：为一篇尚不存在的论文写摘要。",
+   "lenses": [
+    "hci"
+   ],
+   "concept": "imaginary abstracts",
+   "concept_zh": "虚构摘要",
+   "paper": {
+    "doi": "10.1145/2556288.2557098",
+    "arxiv": "",
+    "venue": "CHI 2014",
+    "title": "Research through design fiction: narrative in real and imaginary abstracts",
+    "url": "https://doi.org/10.1145/2556288.2557098"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "lindley-2015-game-drones",
+   "title": "Game of Drones",
+   "year": 2015,
+   "authors": "Joseph Lindley, Paul Coulton",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "CHI PLAY 2015",
+   "source_url": "",
+   "idea_en": "A design fiction of drone regulations, with signs and a fake government consultation, presented as real.",
+   "idea_zh": "一个关于无人机管理法规的设计虚构，配有标志牌和假的政府咨询，被当作真的发布。",
+   "lenses": [
+    "hci",
+    "policy",
+    "play"
+   ],
+   "paper": {
+    "doi": "10.1145/2793107.2810300",
+    "arxiv": "",
+    "venue": "CHI PLAY 2015",
+    "title": "Game of Drones",
+    "url": "https://doi.org/10.1145/2793107.2810300"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "coulton-2017-design-fiction-as-world",
+   "title": "Design Fiction as World Building",
+   "year": 2017,
+   "authors": "Paul Coulton, Joseph Lindley, Miriam Sturdee, Michael Stead",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "Research Through Design 2017",
+   "source_url": "",
+   "idea_en": "Design fiction builds a world through a constellation of artefacts, not a single prototype.",
+   "idea_zh": "设计虚构通过一组物件的“星座”而非单个原型来构建世界。",
+   "also": [
+    "experiential"
+   ],
+   "lenses": [
+    "hci"
+   ],
+   "concept": "world building",
+   "concept_zh": "世界构建",
+   "paper": {
+    "doi": "10.6084/m9.figshare.4746964",
+    "arxiv": "",
+    "venue": "Research Through Design 2017",
+    "title": "Design Fiction as World Building",
+    "url": "https://doi.org/10.6084/m9.figshare.4746964"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "tanenbaum-2014-design-fictional-interactions-why",
+   "title": "Design fictional interactions: why HCI should care about stories",
+   "year": 2014,
+   "authors": "Joshua Tanenbaum",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "interactions 21(5)",
+   "source_url": "",
+   "idea_en": "Tanenbaum argues that HCI needs stories to imagine and evaluate interactions not yet possible.",
+   "idea_zh": "Tanenbaum 主张人机交互需要故事来想象和评估尚不可能的交互。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1145/2648414",
+    "arxiv": "",
+    "venue": "interactions 21(5)",
+    "title": "Design fictional interactions: why HCI should care about stories",
+    "url": "https://doi.org/10.1145/2648414"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "tanenbaum-2016-limits-our-imagination-design",
+   "title": "The limits of our imagination: design fiction as a strategy for engaging with dystopian futures",
+   "year": 2016,
+   "authors": "Joshua Tanenbaum, Marcel Pufal, Karen Tanenbaum",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "LIMITS 2016",
+   "source_url": "",
+   "idea_en": "Design fiction for resilience: imagining collapse in order to design for it.",
+   "idea_zh": "为韧性而做的设计虚构：想象崩溃，以便为之设计。",
+   "lenses": [
+    "hci",
+    "ecology"
+   ],
+   "paper": {
+    "doi": "10.1145/2926676.2926687",
+    "arxiv": "",
+    "venue": "LIMITS 2016",
+    "title": "The limits of our imagination: design fiction as a strategy for engaging with dystopian futures",
+    "url": "https://doi.org/10.1145/2926676.2926687"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "wong-2017-eliciting-values-reflections-by",
+   "title": "Eliciting Values Reflections by Engaging Privacy Futures Using Design Workbooks",
+   "year": 2017,
+   "authors": "Richmond Y. Wong, Deirdre K. Mulligan, Ellen Van Wyk, James Pierce, John Chuang",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "CSCW 2017",
+   "source_url": "",
+   "idea_en": "Design workbooks of speculative sensing devices used to elicit privacy values from technologists.",
+   "idea_zh": "用思辨感知设备的“设计工作簿”引出技术人员的隐私价值观。",
+   "modes": [
+    "sharing"
+   ],
+   "lenses": [
+    "hci",
+    "policy"
+   ],
+   "paper": {
+    "doi": "10.1145/3134746",
+    "arxiv": "",
+    "venue": "CSCW 2017",
+    "title": "Eliciting Values Reflections by Engaging Privacy Futures Using Design Workbooks",
+    "url": "https://doi.org/10.1145/3134746"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "baumer-2018-what-would-you-do",
+   "title": "What Would You Do? Design Fiction and Ethics",
+   "year": 2018,
+   "authors": "Eric P. S. Baumer et al.",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "GROUP 2018",
+   "source_url": "",
+   "idea_en": "Design fictions as an approach to ethical reflection about technology.",
+   "idea_zh": "把设计虚构作为对技术进行伦理反思的方式。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1145/3148330.3149405",
+    "arxiv": "",
+    "venue": "GROUP 2018",
+    "title": "What Would You Do? Design Fiction and Ethics",
+    "url": "https://doi.org/10.1145/3148330.3149405"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "wong-2016-when-product-is-still",
+   "title": "When a Product Is Still Fictional: Anticipating and Speculating Futures through Concept Videos",
+   "year": 2016,
+   "authors": "Richmond Y. Wong, Deirdre K. Mulligan",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "DIS 2016",
+   "source_url": "",
+   "idea_en": "Reading corporate concept videos (such as Google Glass) as design fictions with politics.",
+   "idea_zh": "把企业概念视频（如 Google Glass）当作带有政治性的设计虚构来阅读。",
+   "lenses": [
+    "hci",
+    "business"
+   ],
+   "paper": {
+    "doi": "10.1145/2901790.2901801",
+    "arxiv": "",
+    "venue": "DIS 2016",
+    "title": "When a Product Is Still Fictional: Anticipating and Speculating Futures through Concept Videos",
+    "url": "https://doi.org/10.1145/2901790.2901801"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "dourish-2014-resistance-is-futile-reading",
+   "title": "Resistance is futile: reading science fiction alongside ubiquitous computing",
+   "year": 2014,
+   "authors": "Paul Dourish, Genevieve Bell",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "Personal and Ubiquitous Computing 18(4)",
+   "source_url": "",
+   "idea_en": "Reading Star Trek, Doctor Who and other SF alongside ubicomp research, as visions with politics.",
+   "idea_zh": "把《星际迷航》《神秘博士》等科幻与普适计算研究并读，视为带有政治性的愿景。",
+   "also": [
+    "practice"
+   ],
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1007/s00779-013-0678-7",
+    "arxiv": "",
+    "venue": "Personal and Ubiquitous Computing 18(4)",
+    "title": "Resistance is futile: reading science fiction alongside ubiquitous computing",
+    "url": "https://doi.org/10.1007/s00779-013-0678-7"
+   },
+   "status": "peer-reviewed",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Paul_Dourish_in_Pasadena%2C_2010.jpg/1280px-Paul_Dourish_in_Pasadena%2C_2010.jpg",
+     "kind": "portrait",
+     "credit": "Paul Dourish, photo: Garnet Hertz",
+     "licence": "CC BY 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Paul_Dourish_in_Pasadena,_2010.jpg"
+    }
+   ],
+   "verified": "curator 2026-12-17"
+  },
+  {
+   "id": "liao-2019-enabling-value-sensitive-ai",
+   "title": "Enabling Value Sensitive AI Systems through Participatory Design Fictions",
+   "year": 2019,
+   "authors": "Q. Vera Liao, Michael Muller",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "arXiv",
+   "source_url": "",
+   "idea_en": "Participatory design fictions as a way to involve stakeholders in shaping the values of AI systems.",
+   "idea_zh": "用参与式设计虚构，让利益相关者参与塑造 AI 系统的价值。",
+   "modes": [
+    "sharing"
+   ],
+   "lenses": [
+    "hci",
+    "ai"
+   ],
+   "paper": {
+    "doi": "",
+    "arxiv": "1912.07381",
+    "venue": "arXiv",
+    "title": "Enabling Value Sensitive AI Systems through Participatory Design Fictions",
+    "url": "https://arxiv.org/abs/1912.07381"
+   },
+   "status": "preprint",
+   "images": [],
+   "verified": "curator 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "seymour-2020-does-siri-have-soul",
+   "title": "Does Siri Have a Soul? Exploring Voice Assistants Through Shinto Design Fictions",
+   "year": 2020,
+   "authors": "William Seymour, Max Van Kleek",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "CHI EA 2020",
+   "source_url": "",
+   "idea_en": "Design fictions that imagine voice assistants through Shinto ideas of spirits in things.",
+   "idea_zh": "以神道教“物中有灵”的观念想象语音助手的设计虚构。",
+   "lenses": [
+    "hci",
+    "ai",
+    "decolonial"
+   ],
+   "paper": {
+    "doi": "",
+    "arxiv": "2003.03207",
+    "venue": "CHI EA 2020",
+    "title": "Does Siri Have a Soul? Exploring Voice Assistants Through Shinto Design Fictions",
+    "url": "https://arxiv.org/abs/2003.03207"
+   },
+   "status": "preprint",
+   "images": [],
+   "verified": "curator 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "crabtree-2024-experiencing-future-mundane-configuring",
+   "title": "Experiencing the Future Mundane: Configuring Design Fiction as Breaching Experiment",
+   "year": 2024,
+   "authors": "Andy Crabtree, Tom Lodge, Alan Chamberlain, Neelima Sailaja, Paul Coulton",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "arXiv",
+   "source_url": "",
+   "idea_en": "Design fiction staged as a breaching experiment to surface everyday expectations of future technology.",
+   "idea_zh": "把设计虚构布置成“破坏性实验”，揭示人们对未来技术的日常预期。",
+   "modes": [
+    "enacting"
+   ],
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "",
+    "arxiv": "2405.02337",
+    "venue": "arXiv",
+    "title": "Experiencing the Future Mundane: Configuring Design Fiction as Breaching Experiment",
+    "url": "https://arxiv.org/abs/2405.02337"
+   },
+   "status": "preprint",
+   "images": [],
+   "verified": "curator 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "computer-1987-knowledge-navigator",
+   "title": "Knowledge Navigator",
+   "year": 1987,
+   "authors": "Apple Computer",
+   "field": "designfiction",
+   "sub": "vision",
+   "kind": "video",
+   "venue": "Apple",
+   "source_url": "https://en.wikipedia.org/wiki/Knowledge_Navigator",
+   "idea_en": "Apple's concept video of a talking software agent on a tablet, often cited as an early vision of the AI assistant.",
+   "idea_zh": "苹果的概念视频：平板电脑上会说话的软件代理，常被视为 AI 助手的早期愿景。",
+   "lenses": [
+    "business",
+    "ai"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=umJsITGzXd0",
+    "credit": "Mac History"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "tognazzini-1994-starfire",
+   "title": "Starfire",
+   "year": 1994,
+   "authors": "Bruce Tognazzini (Sun Microsystems)",
+   "field": "designfiction",
+   "sub": "vision",
+   "kind": "video",
+   "venue": "Sun Microsystems",
+   "source_url": "https://en.wikipedia.org/wiki/Starfire_(film)",
+   "idea_en": "Sun's 'film-making as design' vision of 2004 office computing, with a published book on its making.",
+   "idea_zh": "Sun 公司的“以拍电影作为设计”，描绘 2004 年的办公计算，并出版了关于制作过程的书。",
+   "lenses": [
+    "business"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=kSU3DT9Sp0k",
+    "credit": "Thomas J Ackermann"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "corning-2011-day-made-glass",
+   "title": "A Day Made of Glass",
+   "year": 2011,
+   "authors": "Corning Incorporated",
+   "field": "designfiction",
+   "sub": "vision",
+   "kind": "video",
+   "venue": "Corning",
+   "source_url": "",
+   "idea_en": "Corning's viral vision of a day in a home and city where every glass surface is a display.",
+   "idea_zh": "康宁的病毒式愿景视频：家中与城市里每一块玻璃都是屏幕的一天。",
+   "lenses": [
+    "business"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=6Cf7IL_eZ38",
+    "credit": "Corning Incorporated"
+   },
+   "images": [],
+   "verified": "curator 2026-12-17"
+  },
+  {
+   "id": "microsoft-2015-productivity-future-vision",
+   "title": "Productivity Future Vision",
+   "year": 2015,
+   "authors": "Microsoft",
+   "field": "designfiction",
+   "sub": "vision",
+   "kind": "video",
+   "venue": "Microsoft",
+   "source_url": "",
+   "idea_en": "Microsoft's polished vision of seamless future work, a frequently critiqued example of the frictionless corporate future.",
+   "idea_zh": "微软对未来无缝工作的精致愿景，常被当作“无摩擦的企业未来”的批评对象。",
+   "lenses": [
+    "business"
+   ],
+   "note": "Included as a counter-example: design fiction literature often contrasts such frictionless visions with critical design fiction.",
+   "note_zh": "作为反例收录：设计虚构文献常把这种无摩擦的愿景与批判性的设计虚构相对照。",
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=w-tFdreZB94",
+    "credit": "Microsoft in Business"
+   },
+   "images": [],
+   "verified": "curator 2026-12-17"
+  },
+  {
+   "id": "google-2012-project-glass-one-day",
+   "title": "Project Glass: One day...",
+   "year": 2012,
+   "authors": "Google",
+   "field": "designfiction",
+   "sub": "vision",
+   "kind": "video",
+   "venue": "Google",
+   "source_url": "",
+   "idea_en": "Google's concept video for Glass, read by researchers as a design fiction that shaped public expectations.",
+   "idea_zh": "Google Glass 的概念视频，被研究者视为塑造公众期待的设计虚构。",
+   "lenses": [
+    "business"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=9c6W4CCU9M4",
+    "credit": "Google"
+   },
+   "images": [],
+   "verified": "curator 2026-12-17"
+  },
+  {
+   "id": "att-1993-you-will-at-t",
+   "title": "You Will (AT&T)",
+   "year": 1993,
+   "authors": "AT&T, directed by David Fincher",
+   "field": "designfiction",
+   "sub": "vision",
+   "kind": "video",
+   "venue": "AT&T",
+   "source_url": "",
+   "idea_en": "AT&T's ad campaign predicting e-books, video calls and toll-free paying: a near-perfect forecast of the internet age.",
+   "idea_zh": "AT&T 的广告系列，预言了电子书、视频通话与无接触付款：几乎完美地预言了互联网时代。",
+   "lenses": [
+    "business"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=a2EgfkhC1eo",
+    "credit": "RobotPorter"
+   },
+   "images": [],
+   "verified": "curator 2026-12-17"
+  },
+  {
+   "id": "matsuda-2010-augmented-hyper-reality-domestic",
+   "title": "Augmented (hyper)Reality: Domestic Robocop",
+   "year": 2010,
+   "authors": "Keiichi Matsuda",
+   "field": "designfiction",
+   "sub": "vision",
+   "kind": "video",
+   "venue": "Keiichi Matsuda",
+   "source_url": "http://km.cx/",
+   "idea_en": "A kitchen saturated with augmented-reality ads and interfaces, made as an architecture thesis film.",
+   "idea_zh": "一个充斥着增强现实广告与界面的厨房，作为建筑毕业设计影片完成。",
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=fSfKlCmYcLc",
+    "credit": "Keiichi Matsuda"
+   },
+   "images": [
+    {
+     "url": "http://km.cx/cms/images/home-carousel/merger_hero_169_1200.jpg",
+     "kind": "og",
+     "credit": "© Keiichi Matsuda",
+     "licence": "© Keiichi Matsuda, from the project page",
+     "source": "http://km.cx/"
+    }
+   ],
+   "verified": "page 2026-12-17"
+  },
+  {
+   "id": "matsuda-2016-hyper-reality",
+   "title": "HYPER-REALITY",
+   "year": 2016,
+   "authors": "Keiichi Matsuda",
+   "field": "designfiction",
+   "sub": "vision",
+   "kind": "video",
+   "venue": "Keiichi Matsuda",
+   "source_url": "http://hyper-reality.co/",
+   "idea_en": "A first-person walk through a Medellín overloaded with augmented reality: the critical answer to the corporate AR vision.",
+   "idea_zh": "以第一人称穿行在被增强现实淹没的麦德林：对企业 AR 愿景的批判性回应。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=YJg02ivYzSs",
+    "credit": "Keiichi Matsuda"
+   },
+   "images": [
+    {
+     "url": "http://hyper-reality.co/assets/images/og-image.jpg",
+     "kind": "og",
+     "credit": "© Hyper-Reality",
+     "licence": "© Hyper-Reality, from the project page",
+     "source": "http://hyper-reality.co/"
+    }
+   ],
+   "verified": "page 2026-12-17"
+  },
+  {
+   "id": "mayraz-2012-sight",
+   "title": "Sight",
+   "year": 2012,
+   "authors": "Eran May-raz, Daniel Lazo",
+   "field": "designfiction",
+   "sub": "vision",
+   "kind": "video",
+   "venue": "Bezalel Academy of Arts and Design",
+   "source_url": "",
+   "idea_en": "A graduation short about gamified AR contact lenses and the manipulation they allow.",
+   "idea_zh": "一部毕业短片，关于游戏化的 AR 隐形眼镜以及它所允许的操纵。",
+   "lenses": [
+    "play"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=lK_cdkpazjI",
+    "credit": "TheCGBros"
+   },
+   "images": [],
+   "verified": "curator 2026-12-17"
+  }
+ ],
+ "leads": [],
+ "dropped": []
+}

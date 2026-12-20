@@ -1,0 +1,1735 @@
+{
+ "batch": "history",
+ "works": [
+  {
+   "id": "anonymous-1882-i-ching-book-changes",
+   "title": "易经 (I Ching / The Book of Changes)",
+   "year": 1882,
+   "authors": "Anonymous (tr. James Legge)",
+   "field": "history",
+   "sub": "premodern",
+   "kind": "book",
+   "venue": "The Sacred Books of the East, vol. 16, Clarendon Press, Oxford",
+   "source_url": "",
+   "idea_en": "A Zhou-dynasty divination manual (core text c. 9th century BCE) whose 64 hexagrams read the present as a moment of change; dated here by Legge's 1882 translation.",
+   "idea_zh": "周代的占卜之书（核心文本约成于公元前九世纪），以六十四卦把当下读作变化中的一刻；此处年份取 Legge 1882 年英译本。",
+   "lenses": [
+    "chinese"
+   ],
+   "description": "The oldest of the Chinese classics treats the future as the unfolding of a pattern already present in the moment of consultation. Its hexagrams were used for divination for three thousand years and later read by Leibniz, Jung and Philip K. Dick.",
+   "description_zh": "中国最古老的经典之一，把未来看作在问卜那一刻已然潜藏的格局之展开。六十四卦被用于占卜三千年，后来又为 Leibniz、荣格与 Philip K. Dick 所读。",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "cicero-1923-de-divinatione-divination",
+   "title": "De Divinatione (On Divination)",
+   "year": 1923,
+   "authors": "Marcus Tullius Cicero (tr. W. A. Falconer)",
+   "field": "history",
+   "sub": "premodern",
+   "kind": "book",
+   "venue": "Loeb Classical Library 154, Harvard University Press",
+   "source_url": "",
+   "idea_en": "Cicero's dialogue of 44 BCE weighs the Stoic case for omens and oracles against a sceptic's demolition of it; dated here by the Loeb translation.",
+   "idea_zh": "西塞罗作于公元前 44 年的对话，让斯多葛派为征兆与神谕辩护，再由怀疑论者逐条驳倒；年份取 Loeb 英译本。",
+   "description": "Written in 44 BCE, the two books set out every known technique of Roman and Greek divination and then argue that none of it can work. It is the first sustained critique of claims to know the future.",
+   "description_zh": "作于公元前 44 年。上卷罗列希腊罗马所有的占卜术，下卷论证它们都不可能有效，是对“预知未来”最早的系统批判。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "hesiod-1914-works-days",
+   "title": "Works and Days",
+   "year": 1914,
+   "authors": "Hesiod (tr. Hugh G. Evelyn-White)",
+   "field": "history",
+   "sub": "premodern",
+   "kind": "book",
+   "venue": "Loeb Classical Library 57, Harvard University Press",
+   "source_url": "https://en.wikipedia.org/wiki/Works_and_Days",
+   "idea_en": "Hesiod's poem of c. 700 BCE tells of five ages of humankind, from gold down to iron: history as decline; dated here by the Loeb translation.",
+   "idea_zh": "赫西俄德约作于公元前 700 年的诗，讲人类从黄金到黑铁的五个时代：历史即衰落；年份取 Loeb 英译本。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Manuscrit_des_%C5%92uvres_Opportunes_d%E2%80%99H%C3%A9siode.jpg/1280px-Manuscrit_des_%C5%92uvres_Opportunes_d%E2%80%99H%C3%A9siode.jpg",
+     "kind": "photo",
+     "credit": "Monsieursven",
+     "licence": "CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Manuscrit_des_%C5%92uvres_Opportunes_d%E2%80%99H%C3%A9siode.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-18"
+  },
+  {
+   "id": "anonymous-1611-book-daniel",
+   "title": "The Book of Daniel",
+   "year": 1611,
+   "authors": "Anonymous",
+   "field": "history",
+   "sub": "premodern",
+   "kind": "book",
+   "venue": "The Holy Bible, King James Version, London",
+   "source_url": "https://en.wikipedia.org/wiki/Book_of_Daniel",
+   "idea_en": "An apocalypse of c. 164 BCE whose visions of four beasts and four kingdoms gave the West its template of history as a sequence of empires ending in judgement.",
+   "idea_zh": "约成书于公元前 164 年的启示文学，四兽与四国的异象为西方提供了“帝国更替、终归审判”的历史模板。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Daniel_scroll.png",
+     "kind": "photo",
+     "credit": "Pete unseth",
+     "licence": "CC BY 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Daniel_scroll.png"
+    }
+   ],
+   "verified": "wikipedia 2026-12-18"
+  },
+  {
+   "id": "patmos-95-book-revelation",
+   "title": "The Book of Revelation",
+   "year": 95,
+   "authors": "John of Patmos",
+   "field": "history",
+   "sub": "premodern",
+   "kind": "book",
+   "venue": "New Testament",
+   "source_url": "https://en.wikipedia.org/wiki/Book_of_Revelation",
+   "idea_en": "The last book of the Christian Bible, commonly dated to about 95 CE: the end of the world as a vision of catastrophe followed by a new heaven and earth.",
+   "idea_zh": "《新约》最后一卷，通常定于公元 95 年前后：世界的终结被写成浩劫之后的新天新地。",
+   "description": "Revelation fixed apocalypse as a form: a hidden plan, signs to be decoded, a final battle and a renewed world. Millenarian movements, Cold-War nuclear rhetoric and much science fiction still borrow its structure.",
+   "description_zh": "《启示录》把“天启”定型为一种叙事：隐藏的计划、待解的征兆、最后的决战与更新的世界。千禧年运动、冷战核话语和大量科幻至今沿用这一结构。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Dublin%2C_Chester_Beatty_Ms_Chester_Beatty_III_Papyrus_47_fol._7r_Rev_13%2C16-14.jpg/1280px-Dublin%2C_Chester_Beatty_Ms_Chester_Beatty_III_Papyrus_47_fol._7r_Rev_13%2C16-14.jpg",
+     "kind": "photo",
+     "credit": "Unknown authorUnknown author",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Dublin,_Chester_Beatty_Ms_Chester_Beatty_III_Papyrus_47_fol._7r_Rev_13,16-14.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-18"
+  },
+  {
+   "id": "hippo-426-de-civitate-dei-city",
+   "title": "De civitate Dei (The City of God)",
+   "year": 426,
+   "authors": "Augustine of Hippo",
+   "field": "history",
+   "sub": "premodern",
+   "kind": "book",
+   "venue": "",
+   "source_url": "",
+   "idea_en": "Augustine, writing after the sack of Rome (413–426), replaces cyclical time with a single linear history running from Creation to the Last Judgement.",
+   "idea_zh": "奥古斯丁在罗马陷落后写成此书（413–426），以从创世到末日审判的单线历史取代了循环时间。",
+   "description": "Against pagan cyclical time, Augustine argues that history happens once and moves towards an end set by God. That linear, directed time is the ancestor of the modern idea of progress.",
+   "description_zh": "奥古斯丁反对异教的循环时间，主张历史只发生一次，朝着上帝设定的终点前进。这种线性、有方向的时间是现代“进步”观的祖先。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "anonymous-1885-li-ki-li-yun",
+   "title": "礼记·礼运 (The Li Ki: Li Yun, 'The Conveyance of Rites')",
+   "year": 1885,
+   "authors": "Anonymous (tr. James Legge)",
+   "field": "history",
+   "sub": "premodern",
+   "kind": "book",
+   "venue": "The Sacred Books of the East, vols. 27–28, Clarendon Press, Oxford",
+   "source_url": "",
+   "idea_en": "The Li Yun chapter of the Book of Rites (compiled in the Han dynasty) describes a lost age of 大同, Great Unity, that later reformers turned into a future to build.",
+   "idea_zh": "《礼记·礼运》（汉代编定）描绘了已逝的“大同”之世；后来的改革者把它变成了要去建设的未来。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "anonymous-1840-vishnu-purana",
+   "title": "Vishnu Purana",
+   "year": 1840,
+   "authors": "Anonymous (tr. H. H. Wilson)",
+   "field": "history",
+   "sub": "premodern",
+   "kind": "book",
+   "venue": "John Murray, London",
+   "source_url": "",
+   "idea_en": "A Sanskrit Purana (dated variously from the 1st millennium CE) setting out the cycle of four yugas and the decline into the Kali Yuga; dated by Wilson's 1840 translation.",
+   "idea_zh": "梵文往世书（成书年代众说不一，约在公元一千纪），讲述四个“由迦”的循环与堕入“迦利由迦”；年份取 Wilson 1840 年英译本。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "li-650-tui-bei-tu",
+   "title": "推背图 (Tui Bei Tu)",
+   "year": 650,
+   "authors": "李淳风 (Li Chunfeng), 袁天罡 (Yuan Tiangang) (attributed)",
+   "field": "history",
+   "sub": "premodern",
+   "kind": "book",
+   "venue": "Tang dynasty, 7th century (attributed)",
+   "source_url": "",
+   "idea_en": "Sixty enigmatic pictures and poems attributed to two Tang astrologers, read for centuries as coded prophecies of China's dynasties; often called China's Nostradamus.",
+   "idea_zh": "托名唐代李淳风、袁天罡的六十幅图谶与诗，千百年来被当作中国朝代兴替的隐语预言，常被比作中国的诺查丹玛斯。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "scribes-1100-dresden-codex",
+   "title": "Dresden Codex",
+   "year": 1100,
+   "authors": "Maya scribes",
+   "field": "history",
+   "sub": "premodern",
+   "kind": "artefact",
+   "venue": "Sächsische Landesbibliothek, Dresden",
+   "source_url": "",
+   "idea_en": "A Maya screenfold book of the 11th or 12th century whose astronomical and almanac tables forecast eclipses and Venus cycles for divination.",
+   "idea_zh": "十一或十二世纪的玛雅折页书，其天文与历法表用于推算日食与金星周期，以供占卜。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "fiore-1200-liber-figurarum",
+   "title": "Liber Figurarum",
+   "year": 1200,
+   "authors": "Joachim of Fiore",
+   "field": "history",
+   "sub": "premodern",
+   "kind": "book",
+   "venue": "Calabria, c. 1200",
+   "source_url": "",
+   "idea_en": "Joachim's figures (c. 1200) divide history into three ages, of the Father, the Son and the Spirit, with the third still to come: a history with a future in it.",
+   "idea_zh": "约 1200 年，约阿希姆以图像把历史分为圣父、圣子、圣灵三个时代，而第三个时代尚未到来：一部包含未来的历史。",
+   "description": "Joachim of Fiore turned Christian history into a sequence of ages whose last stage lay ahead. Historians from Karl Löwith to Norman Cohn trace utopian and revolutionary 'third age' thinking back to him.",
+   "description_zh": "约阿希姆把基督教历史改写为一系列时代，最后阶段尚在前方。从 Löwith 到 Norman Cohn，史家都把乌托邦与革命式的“第三时代”思想追溯到他。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "khaldun-1377-muqaddimah",
+   "title": "Muqaddimah",
+   "year": 1377,
+   "authors": "Ibn Khaldun",
+   "field": "history",
+   "sub": "premodern",
+   "kind": "book",
+   "venue": "",
+   "source_url": "",
+   "idea_en": "Ibn Khaldun's introduction to history (1377) explains the rise and fall of dynasties through group solidarity, asabiyyah: an early theory of historical cycles.",
+   "idea_zh": "伊本·赫勒敦 1377 年的历史绪论，以群体凝聚力（asabiyyah）解释王朝兴衰，是早期的历史周期理论。",
+   "description": "Ibn Khaldun sought regular causes behind the rise and decline of states, giving each dynasty a lifespan of about three generations. It is often read as a founding text of sociology and of long-range historical forecasting.",
+   "description_zh": "伊本·赫勒敦为国家兴衰寻找规律性的原因，认为一个王朝大约延续三代。此书常被视为社会学与长时段历史推演的奠基文本。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "nostradamus-1555-les-propheties",
+   "title": "Les Prophéties",
+   "year": 1555,
+   "authors": "Nostradamus",
+   "field": "history",
+   "sub": "premodern",
+   "kind": "book",
+   "venue": "Macé Bonhomme, Lyon",
+   "source_url": "",
+   "idea_en": "Rhymed quatrains of 1555 so vague they can be fitted to almost any later event, which is why they are still reprinted.",
+   "idea_zh": "1555 年出版的四行诗集，含混到几乎可以套在任何后来的事件上，这也是它至今不断再版的原因。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "shipton-1641-prophesie-mother-shipton",
+   "title": "The Prophesie of Mother Shipton",
+   "year": 1641,
+   "authors": "Mother Shipton (attributed)",
+   "field": "history",
+   "sub": "premodern",
+   "kind": "book",
+   "venue": "London",
+   "source_url": "",
+   "idea_en": "Prophecies attributed to a Yorkshire soothsayer, first printed in 1641 and expanded in later editions with 'predictions' written after the fact.",
+   "idea_zh": "托名约克郡女预言者的预言集，1641 年首次刊印，后来的版本不断加入事后编写的“预言”。",
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia(Mother Shipton): first known edition printed 1641 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "graunt-1662-natural-political-observations-made",
+   "title": "Natural and Political Observations Made upon the Bills of Mortality",
+   "year": 1662,
+   "authors": "John Graunt",
+   "field": "history",
+   "sub": "premodern",
+   "kind": "book",
+   "venue": "London",
+   "source_url": "https://openlibrary.org/works/OL7013552W",
+   "idea_en": "Graunt counted London's weekly burials and christenings to estimate population and risk: the start of statistics, and of the future read from numbers.",
+   "idea_zh": "Graunt 统计伦敦每周的葬礼与洗礼来估算人口与风险：统计学由此开端，未来开始从数字中读出。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8178827-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Natural and Political Observations Made upon the Bills of Mortality (1662)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL7013552W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "halley-1693-estimate-degrees-mortality-mankind",
+   "title": "An Estimate of the Degrees of the Mortality of Mankind",
+   "year": 1693,
+   "authors": "Edmond Halley",
+   "field": "history",
+   "sub": "premodern",
+   "kind": "paper",
+   "venue": "Philosophical Transactions of the Royal Society 17",
+   "source_url": "",
+   "idea_en": "Halley's life table, built from Breslau's records, priced annuities by the odds of living each further year: the future as calculable risk.",
+   "idea_zh": "Halley 根据布雷斯劳的记录编制生命表，按每多活一年的概率为年金定价：未来成为可计算的风险。",
+   "status": "peer-reviewed",
+   "paper": {
+    "doi": "10.1098/rstl.1693.0007",
+    "arxiv": "",
+    "venue": "Philosophical Transactions of the Royal Society 17",
+    "title": "VI. An estimate of the degrees of the mortality of mankind; drawn from curious tables of the births and funerals at the city of Breslaw; with an attempt to ascertain the price of annuities upon lives",
+    "url": "https://doi.org/10.1098/rstl.1693.0007"
+   },
+   "images": [],
+   "verified": "crossref 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "moore-1697-old-moore-s-almanack",
+   "title": "Old Moore's Almanack",
+   "year": 1697,
+   "authors": "Francis Moore",
+   "field": "history",
+   "sub": "premodern",
+   "kind": "book",
+   "venue": "London",
+   "source_url": "",
+   "idea_en": "An astrological almanac first issued in 1697 with weather and political forecasts for the coming year; it is still published.",
+   "idea_zh": "1697 年首次刊行的占星历书，预报来年的天气与时局，至今仍在出版。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "bernoulli-1713-ars-conjectandi",
+   "title": "Ars Conjectandi",
+   "year": 1713,
+   "authors": "Jacob Bernoulli",
+   "field": "history",
+   "sub": "premodern",
+   "kind": "book",
+   "venue": "Thurneysen, Basel",
+   "source_url": "",
+   "idea_en": "Bernoulli's 'art of conjecturing' (1713) proves the law of large numbers and turns probability into a tool for judging uncertain futures.",
+   "idea_zh": "伯努利的《猜度术》（1713）证明了大数定律，把概率变成判断不确定未来的工具。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "madden-1733-memoirs-twentieth-century",
+   "title": "Memoirs of the Twentieth Century",
+   "year": 1733,
+   "authors": "Samuel Madden",
+   "field": "history",
+   "sub": "premodern",
+   "kind": "fiction",
+   "venue": "London",
+   "source_url": "",
+   "idea_en": "Letters sent back from 1997–98 to 1728: an early English fiction set in the future, used by Madden for political satire.",
+   "idea_zh": "从 1997–98 年寄回 1728 年的书信：早期以未来为背景的英语小说，Madden 借它讽刺时政。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "turgot-1750-tableau-philosophique-des-progres",
+   "title": "Tableau philosophique des progrès successifs de l'esprit humain",
+   "year": 1750,
+   "authors": "Anne Robert Jacques Turgot",
+   "field": "history",
+   "sub": "progress",
+   "kind": "essay",
+   "venue": "Discourse at the Sorbonne, 11 December 1750",
+   "source_url": "",
+   "idea_en": "Turgot's Sorbonne discourse (1750) describes humanity advancing through stages, through errors and setbacks, towards greater perfection: progress as a law of history.",
+   "idea_zh": "杜尔哥 1750 年在索邦的演说，描述人类历经错误与挫折、逐阶段走向更完善：进步成为历史的法则。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "wikipedia(Anne Robert Jacques Turgot): Sorbonne discourse of 1750 on the successive advances of the human mind 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kant-1784-idee-zu-einer-allgemeinen",
+   "title": "Idee zu einer allgemeinen Geschichte in weltbürgerlicher Absicht (Idea for a Universal History with a Cosmopolitan Purpose)",
+   "year": 1784,
+   "authors": "Immanuel Kant",
+   "field": "history",
+   "sub": "progress",
+   "kind": "essay",
+   "venue": "Berlinische Monatsschrift",
+   "source_url": "https://en.wikipedia.org/wiki/Idea_for_a_Universal_History_with_a_Cosmopolitan_Purpose",
+   "idea_en": "Kant asks whether history has a plan and answers with a guiding thread: human antagonism drives the species towards a lawful cosmopolitan order.",
+   "idea_zh": "康德追问历史是否有计划，并给出一条线索：人与人的对抗推动人类走向合法的世界公民秩序。",
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Idea for a Universal History with a Cosmopolitan Purpose",
+     "year": 1784,
+     "description": "Essay by Immanuel Kant"
+    }
+   }
+  },
+  {
+   "id": "kant-1795-zum-ewigen-frieden-perpetual",
+   "title": "Zum ewigen Frieden (Perpetual Peace: A Philosophical Sketch)",
+   "year": 1795,
+   "authors": "Immanuel Kant",
+   "field": "history",
+   "sub": "progress",
+   "kind": "essay",
+   "venue": "Friedrich Nicolovius, Königsberg",
+   "source_url": "https://en.wikipedia.org/wiki/Perpetual_Peace:_A_Philosophical_Sketch",
+   "idea_en": "A draft treaty for ending war among states, with a federation of republics as its means: a political future argued from reason.",
+   "idea_zh": "一份结束国家间战争的条约草案，以共和国联盟为手段：从理性推出的政治未来。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Kant_titlepage_1795.jpg",
+     "kind": "photo",
+     "credit": "Kant",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Kant_titlepage_1795.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-18"
+  },
+  {
+   "id": "decondorcet-1795-esquisse-d-un-tableau",
+   "title": "Esquisse d'un tableau historique des progrès de l'esprit humain",
+   "year": 1795,
+   "authors": "Nicolas de Condorcet",
+   "field": "history",
+   "sub": "progress",
+   "kind": "book",
+   "venue": "Agasse, Paris",
+   "source_url": "https://en.wikipedia.org/wiki/Sketch_for_a_Historical_Picture_of_the_Progress_of_the_Human_Mind",
+   "idea_en": "Written in hiding under the Terror, Condorcet's sketch ends with a tenth epoch still to come: the indefinite perfectibility of humankind.",
+   "idea_zh": "孔多塞在恐怖统治下藏身时写成此书，结尾是尚未到来的第十个时代：人类无限的可完善性。",
+   "description": "Condorcet divides history into ten epochs and devotes the last to the future, predicting the end of inequality between nations, classes and the sexes. It is the classic statement of Enlightenment progress, published the year after its author died in prison.",
+   "description_zh": "孔多塞把历史分为十个时代，最后一个留给未来，预言国家、阶级与两性之间的不平等终将消失。这是启蒙进步观的经典表述，出版时作者已在狱中去世一年。",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Condorcet_-_Esquisse_d%27un_tableau_historique_des_progres_de_l%27esprit_humain%2C_1795_-_1260508.jpeg",
+     "kind": "photo",
+     "credit": "Condorcet, Jean-Antoine-Nicolas : de Caritat, marquis de",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Condorcet_-_Esquisse_d%27un_tableau_historique_des_progres_de_l%27esprit_humain,_1795_-_1260508.jpeg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-18"
+  },
+  {
+   "id": "malthus-1798-essay-principle-population",
+   "title": "An Essay on the Principle of Population",
+   "year": 1798,
+   "authors": "Thomas Robert Malthus",
+   "field": "history",
+   "sub": "progress",
+   "kind": "book",
+   "venue": "J. Johnson, London",
+   "source_url": "https://en.wikipedia.org/wiki/An_Essay_on_the_Principle_of_Population",
+   "idea_en": "Population grows geometrically, food only arithmetically: Malthus's answer to Condorcet made scarcity the counter-argument to every future of plenty.",
+   "idea_zh": "人口按几何级数增长，粮食只按算术级数增长：马尔萨斯对孔多塞的回答，使“稀缺”成为一切丰裕未来的反驳。",
+   "description": "Malthus wrote against Godwin and Condorcet: any gain in welfare would be eaten by population growth until checked by misery or vice. The argument returns in every later debate on limits, from Jevons's coal to The Limits to Growth.",
+   "description_zh": "马尔萨斯针对 Godwin 与孔多塞立论：福利的任何改善都会被人口增长吞噬，直到被苦难或恶习遏止。这一论证在后来每一次关于“极限”的争论中重现，从 Jevons 的煤到《增长的极限》。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Malthus_-_Essay_on_the_principle_of_population%2C_1826_-_5884843.tif/lossy-page1-1280px-Malthus_-_Essay_on_the_principle_of_population%2C_1826_-_5884843.tif.jpg",
+     "kind": "photo",
+     "credit": "Malthus, Thomas Robert",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Malthus_-_Essay_on_the_principle_of_population,_1826_-_5884843.tif"
+    }
+   ],
+   "verified": "wikipedia 2026-12-18"
+  },
+  {
+   "id": "degrainville-1805-le-dernier-homme-last",
+   "title": "Le Dernier Homme (The Last Man)",
+   "year": 1805,
+   "authors": "Jean-Baptiste Cousin de Grainville",
+   "field": "history",
+   "sub": "progress",
+   "kind": "fiction",
+   "venue": "Deterville, Paris",
+   "source_url": "",
+   "idea_en": "A prose poem of the last human couple on a dying Earth (1805): the first modern story of the end of the world.",
+   "idea_zh": "一首散文诗，写垂死地球上最后一对人类（1805）：第一部描写世界末日的现代小说。",
+   "also": [
+    "sflit"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "laplace-1814-essai-philosophique-sur-les",
+   "title": "Essai philosophique sur les probabilités",
+   "year": 1814,
+   "authors": "Pierre-Simon Laplace",
+   "field": "history",
+   "sub": "progress",
+   "kind": "book",
+   "venue": "Courcier, Paris",
+   "source_url": "",
+   "idea_en": "Laplace imagines an intellect that knew every force and position and so would see the future as plainly as the past: the demon of perfect prediction.",
+   "idea_zh": "拉普拉斯设想一种知晓一切力与位置的智能，它看未来就像看过去一样清楚：完美预测的“拉普拉斯妖”。",
+   "concept": "Laplace's demon",
+   "concept_zh": "拉普拉斯妖",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "comte-1830-cours-de-philosophie-positive",
+   "title": "Cours de philosophie positive",
+   "year": 1830,
+   "authors": "Auguste Comte",
+   "field": "history",
+   "sub": "progress",
+   "kind": "book",
+   "venue": "Bachelier, Paris",
+   "source_url": "",
+   "idea_en": "Comte's six volumes (1830–42) found sociology on a law of three stages and promise a science that would foresee in order to provide: 'savoir pour prévoir'.",
+   "idea_zh": "孔德的六卷本（1830–42）以“三阶段法则”奠定社会学，许诺一门为了预见而认识的科学：savoir pour prévoir。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "bodin-1834-le-roman-de-l",
+   "title": "Le Roman de l'avenir",
+   "year": 1834,
+   "authors": "Félix Bodin",
+   "field": "history",
+   "sub": "progress",
+   "kind": "fiction",
+   "venue": "Lecointe et Pougin, Paris",
+   "source_url": "https://openlibrary.org/works/OL11681446W",
+   "idea_en": "Bodin's 'novel of the future' (1834) comes with a preface arguing for a new literary genre set in times to come; historians call it the first theory of futuristic fiction.",
+   "idea_zh": "Bodin 的《未来小说》（1834）附有一篇序言，主张一种以未来为背景的新文学体裁；史家称之为未来小说的第一份理论。",
+   "status": "other",
+   "images": [],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Le roman de l'avenir",
+     "authors": [
+      "Félix Bodin"
+     ],
+     "year": 1834,
+     "url": "https://openlibrary.org/works/OL11681446W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "quetelet-1835-sur-l-homme-et",
+   "title": "Sur l'homme et le développement de ses facultés, ou Essai de physique sociale",
+   "year": 1835,
+   "authors": "Adolphe Quetelet",
+   "field": "history",
+   "sub": "progress",
+   "kind": "book",
+   "venue": "Bachelier, Paris",
+   "source_url": "https://openlibrary.org/works/OL1547154W",
+   "idea_en": "Quetelet's 'social physics' introduces the average man and shows that crimes, marriages and suicides recur year by year with regularity: society becomes predictable in aggregate.",
+   "idea_zh": "Quetelet 的“社会物理学”提出“平均人”，表明犯罪、婚姻与自杀年年规律地重现：社会在总体上变得可以预测。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/6100107-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Sur l'homme et le développement de ses facultés, ou Essai de physique sociale (1835)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1547154W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "detocqueville-1835-de-la-democratie-en",
+   "title": "De la démocratie en Amérique (Democracy in America)",
+   "year": 1835,
+   "authors": "Alexis de Tocqueville",
+   "field": "history",
+   "sub": "progress",
+   "kind": "book",
+   "venue": "Gosselin, Paris",
+   "source_url": "",
+   "idea_en": "Tocqueville (1835–40) reads American democracy as Europe's future and forecasts, among much else, the rise of the United States and Russia as world powers.",
+   "idea_zh": "托克维尔（1835–40）把美国民主当作欧洲的未来来解读，并预言美俄两国将崛起为世界强国。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "souvestre-1846-le-monde-tel-qu",
+   "title": "Le Monde tel qu'il sera",
+   "year": 1846,
+   "authors": "Émile Souvestre",
+   "field": "history",
+   "sub": "progress",
+   "kind": "fiction",
+   "venue": "W. Coquebert, Paris",
+   "source_url": "https://openlibrary.org/works/OL2342575W",
+   "idea_en": "A couple sleeps into the year 3000 and wakes in a world run by commerce and machines: an early dystopia of industrial progress (1846).",
+   "idea_zh": "一对夫妇一觉睡到公元三千年，醒来发现世界由商业与机器统治：早期的工业进步反乌托邦（1846）。",
+   "also": [
+    "utopia"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9627444-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Le Monde tel qu'il sera (1846)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL2342575W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "marx-1848-manifest-der-kommunistischen-partei",
+   "title": "Manifest der Kommunistischen Partei (The Communist Manifesto)",
+   "year": 1848,
+   "authors": "Karl Marx, Friedrich Engels",
+   "field": "history",
+   "sub": "progress",
+   "kind": "essay",
+   "venue": "London",
+   "source_url": "",
+   "idea_en": "History as class struggle with a known outcome: the Manifesto makes a predicted future the motive of political action.",
+   "idea_zh": "历史是有既定结局的阶级斗争：《共产党宣言》使一个被预言的未来成为政治行动的动力。",
+   "description": "Marx and Engels present capitalism as a stage that produces its own gravediggers. The Manifesto turned a forecast into a programme, and its claim to scientific foresight shaped Soviet planning and its critics for a century.",
+   "description_zh": "马克思与恩格斯把资本主义描述为一个会产生自身掘墓人的阶段。《宣言》把预测变成纲领，它对“科学预见”的宣称在一个世纪里塑造了苏联计划体制及其批评者。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "spencer-1857-progress-its-law-cause",
+   "title": "Progress: Its Law and Cause",
+   "year": 1857,
+   "authors": "Herbert Spencer",
+   "field": "history",
+   "sub": "progress",
+   "kind": "essay",
+   "venue": "Westminster Review 67",
+   "source_url": "https://en.wikisource.org/wiki/Progress:_Its_Law_and_Cause",
+   "idea_en": "Spencer generalises evolution into a cosmic law of progress from the simple to the complex, which Victorian readers applied to societies.",
+   "idea_zh": "Spencer 把进化推广为从简单到复杂的宇宙进步法则，维多利亚时代的读者把它套用到社会上。",
+   "status": "other",
+   "images": [],
+   "verified": "page(bot-wall) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "jevons-1865-coal-question",
+   "title": "The Coal Question",
+   "year": 1865,
+   "authors": "William Stanley Jevons",
+   "field": "history",
+   "sub": "progress",
+   "kind": "book",
+   "venue": "Macmillan, London",
+   "source_url": "",
+   "idea_en": "Jevons forecast that Britain's coal would run out and that efficiency would raise, not cut, its use: the first resource-depletion forecast and the Jevons paradox.",
+   "idea_zh": "Jevons 预测英国的煤终将耗尽，并指出效率提高反而会增加用量：第一份资源枯竭预测，也是“杰文斯悖论”的出处。",
+   "lenses": [
+    "ecology"
+   ],
+   "concept": "Jevons paradox",
+   "concept_zh": "杰文斯悖论",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "chesney-1871-battle-dorking",
+   "title": "The Battle of Dorking",
+   "year": 1871,
+   "authors": "George Tomkyns Chesney",
+   "field": "history",
+   "sub": "progress",
+   "kind": "fiction",
+   "venue": "Blackwood's Magazine",
+   "source_url": "https://en.wikipedia.org/wiki/The_Battle_of_Dorking",
+   "idea_en": "A veteran recalls Germany's successful invasion of England: the 1871 story that launched the future-war genre and a public scare.",
+   "idea_zh": "一位老兵回忆德国成功入侵英格兰：这篇 1871 年的小说开创了“未来战争”文类，并在社会上引起恐慌。",
+   "also": [
+    "sflit"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/The_Battle_of_Dorking_%281871%29.jpg",
+     "kind": "photo",
+     "credit": "Sir George Tomkyns Chesney",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:The_Battle_of_Dorking_(1871).jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-18"
+  },
+  {
+   "id": "engels-1880-socialism-utopian-scientific",
+   "title": "Socialism: Utopian and Scientific",
+   "year": 1880,
+   "authors": "Friedrich Engels",
+   "field": "history",
+   "sub": "progress",
+   "kind": "essay",
+   "venue": "Revue socialiste, Paris",
+   "source_url": "https://en.wikipedia.org/wiki/Socialism:_Utopian_and_Scientific",
+   "idea_en": "Engels separates the 'utopian' socialists who invented ideal societies from a 'scientific' socialism that claims to know where history is going.",
+   "idea_zh": "恩格斯把虚构理想社会的“空想”社会主义者，与声称知道历史走向的“科学”社会主义区分开来。",
+   "also": [
+    "utopia"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Socialisme_utopique_et_socialisme_scientifique_%28Engels_1880%29_cover.png/1280px-Socialisme_utopique_et_socialisme_scientifique_%28Engels_1880%29_cover.png",
+     "kind": "photo",
+     "credit": "Friedrich Engels",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Socialisme_utopique_et_socialisme_scientifique_(Engels_1880)_cover.png"
+    }
+   ],
+   "verified": "wikipedia 2026-12-18"
+  },
+  {
+   "id": "robida-1883-le-vingtieme-siecle",
+   "title": "Le Vingtième Siècle",
+   "year": 1883,
+   "authors": "Albert Robida",
+   "field": "history",
+   "sub": "progress",
+   "kind": "fiction",
+   "venue": "Georges Decaux, Paris",
+   "source_url": "https://openlibrary.org/works/OL42782867W",
+   "idea_en": "Robida's illustrated novel of Paris in 1952, with videophones, flying taxis and televised news, drawn by the author himself.",
+   "idea_zh": "Robida 自绘插图的小说，描绘 1952 年的巴黎：可视电话、飞行出租车与电视新闻。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/15249154-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Le Vingtième Siècle (1883)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL42782867W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "suehiro-1886-setchubai-plum-blossoms-snow",
+   "title": "雪中梅 (Setchūbai, Plum Blossoms in Snow)",
+   "year": 1886,
+   "authors": "末広鉄腸 (Suehiro Tetchō)",
+   "field": "history",
+   "sub": "progress",
+   "kind": "fiction",
+   "venue": "Hakubunsha, Tokyo",
+   "source_url": "https://en.wikipedia.org/wiki/Setch%C5%ABbai",
+   "idea_en": "A Meiji political novel that opens in a future Japan celebrating its constitutional parliament, then tells how that future was won.",
+   "idea_zh": "明治政治小说，开篇设在一个庆祝立宪议会的未来日本，再回头讲这个未来如何得来。",
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Setchūbai",
+     "year": 1886,
+     "description": "1886 novel by Tetchō Suehiro"
+    }
+   }
+  },
+  {
+   "id": "richet-1892-dans-cent-ans",
+   "title": "Dans cent ans",
+   "year": 1892,
+   "authors": "Charles Richet",
+   "field": "history",
+   "sub": "progress",
+   "kind": "book",
+   "venue": "Paul Ollendorff, Paris",
+   "source_url": "https://openlibrary.org/works/OL36962919W",
+   "idea_en": "The physiologist (later a Nobel laureate) projects population, energy and the balance of nations a century ahead, as a scientist's forecast rather than a romance.",
+   "idea_zh": "这位生理学家（后获诺贝尔奖）推算一百年后的人口、能源与列强格局，是科学家的预测而非传奇小说。",
+   "status": "other",
+   "images": [],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Dans cent ans",
+     "authors": [
+      "Charles Richet"
+     ],
+     "year": 1892,
+     "url": "https://openlibrary.org/works/OL36962919W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "bloch-1898-future-war-its-technical",
+   "title": "The Future of War in Its Technical, Economic and Political Relations",
+   "year": 1898,
+   "authors": "Jan Gotlib Bloch",
+   "field": "history",
+   "sub": "progress",
+   "kind": "book",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL13144887W",
+   "idea_en": "Bloch's six volumes (Russian 1898) argued that modern firepower would make war a stalemate of trenches and economic ruin; the English abridgement appeared as Is War Now Impossible?",
+   "idea_zh": "Bloch 的六卷本（1898 年俄文版）论证现代火力会使战争陷入堑壕僵局与经济崩溃；英文节本名为 Is War Now Impossible?",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/6084314-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Future of War in Its Technical, Economic and Political Relations (1899)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL13144887W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "watkins-1900-what-may-happen-next",
+   "title": "What May Happen in the Next Hundred Years",
+   "year": 1900,
+   "authors": "John Elfreth Watkins Jr.",
+   "field": "history",
+   "sub": "progress",
+   "kind": "essay",
+   "venue": "Ladies' Home Journal, December 1900",
+   "source_url": "https://web.archive.org/web/20260720033029/http://yorktownhistory.org/wp-content/archives/homepages/1900_predictions.htm",
+   "idea_en": "An engineer polls experts for a magazine and forecasts mobile phones, colour photographs from afar and ready-made meals; many came true.",
+   "idea_zh": "一位工程师为杂志访问专家，预言了移动电话、远程彩色照片与成品餐等，其中不少后来成真。",
+   "status": "other",
+   "images": [],
+   "verified": "wayback, page 2026-12-18",
+   "_check": {
+    "page_title": "1900 Predictions",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "wells-1901-anticipations-reaction-mechanical-scientific",
+   "title": "Anticipations of the Reaction of Mechanical and Scientific Progress upon Human Life and Thought",
+   "year": 1901,
+   "authors": "H. G. Wells",
+   "field": "history",
+   "sub": "early",
+   "kind": "book",
+   "venue": "Chapman & Hall, London",
+   "source_url": "https://en.wikipedia.org/wiki/Anticipations",
+   "idea_en": "Wells's first non-fiction forecast extrapolates transport, cities and war to 2000 and predicts suburban sprawl and air power.",
+   "idea_zh": "Wells 的第一部非虚构预测，把交通、城市与战争外推至 2000 年，预言了郊区蔓延与空中力量。",
+   "description": "Anticipations made Wells famous as a forecaster rather than a novelist. Its method, extrapolating the social effects of transport technology, is the template of twentieth-century technological forecasting.",
+   "description_zh": "《预期》让 Wells 以预测者而非小说家的身份成名。书中从交通技术外推社会后果的方法，成为二十世纪技术预测的范本。",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [],
+   "verified": "wikipedia 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Anticipations",
+     "year": 1901,
+     "description": "Book by Herbert George Wells"
+    }
+   }
+  },
+  {
+   "id": "wells-1902-discovery-future",
+   "title": "The Discovery of the Future",
+   "year": 1902,
+   "authors": "H. G. Wells",
+   "field": "history",
+   "sub": "early",
+   "kind": "paper",
+   "venue": "Nature 65",
+   "source_url": "https://doi.org/10.1038/065326a0",
+   "idea_en": "Wells's Royal Institution lecture of January 1902 argues that the future can be known inductively, as geology knows the past, and calls for its systematic study.",
+   "idea_zh": "Wells 1902 年 1 月在英国皇家研究院的演讲：未来可以像地质学认识过去那样被归纳地认识，应当系统研究。",
+   "modes": [
+    "imagining"
+   ],
+   "description": "Wells contrasts the 'legal' mind that looks to the past with a 'creative' mind that looks to the future, and claims scientific foresight is possible. Futurists cite the lecture as the founding call for their field.",
+   "description_zh": "Wells 把着眼过去的“法律型”头脑与面向未来的“创造型”头脑对照，主张科学的预见是可能的。未来学者把这次演讲当作本领域的奠基呼吁。",
+   "paper": {
+    "doi": "10.1038/065326a0",
+    "arxiv": "",
+    "venue": "Nature 65",
+    "title": "The Discovery of the Future",
+    "url": "https://doi.org/10.1038/065326a0"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "The Discovery of the Future 1 | Nature",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "haldane-1923-daedalus-science-future",
+   "title": "Daedalus; or, Science and the Future",
+   "year": 1923,
+   "authors": "J. B. S. Haldane",
+   "field": "history",
+   "sub": "early",
+   "kind": "essay",
+   "venue": "Kegan Paul, Trench, Trubner, London",
+   "source_url": "https://en.wikipedia.org/wiki/Daedalus;_or,_Science_and_the_Future",
+   "idea_en": "Haldane's Cambridge lecture forecasts wind power, synthetic food and babies grown outside the body, 'ectogenesis', and opens the To-day and To-morrow series.",
+   "idea_zh": "Haldane 在剑桥的演讲，预言风能、人工食品与体外培育婴儿（ectogenesis），并开启了“今日与明日”丛书。",
+   "lenses": [
+    "bio"
+   ],
+   "concept": "ectogenesis",
+   "concept_zh": "体外生殖",
+   "description": "Haldane's short book argues that the biological inventions will be the most disruptive and imagines a future student essay on ectogenesis. It inspired Huxley's Brave New World and set off a public debate on science and the future.",
+   "description_zh": "Haldane 的小书主张生物学发明最具颠覆性，并虚构了一篇未来学生关于体外生殖的论文。它启发了赫胥黎的《美丽新世界》，也引发了关于科学与未来的公共辩论。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "wikipedia 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Daedalus; or, Science and the Future",
+     "year": 1924,
+     "description": "1924 book by British scientist J. B. S. Haldane"
+    }
+   }
+  },
+  {
+   "id": "russell-1924-icarus-future-science",
+   "title": "Icarus; or, The Future of Science",
+   "year": 1924,
+   "authors": "Bertrand Russell",
+   "field": "history",
+   "sub": "early",
+   "kind": "essay",
+   "venue": "Kegan Paul, Trench, Trubner, London",
+   "source_url": "",
+   "idea_en": "Russell's reply to Daedalus: science will serve the power of ruling groups rather than human happiness unless politics changes.",
+   "idea_zh": "罗素对《代达罗斯》的回应：除非政治改变，科学将为统治集团的权力而非人类幸福服务。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "ogden-1923-day-morrow",
+   "title": "To-day and To-morrow",
+   "year": 1923,
+   "authors": "C. K. Ogden (series editor)",
+   "field": "history",
+   "sub": "early",
+   "kind": "journal",
+   "venue": "Kegan Paul, Trench, Trubner, London (1923–1931)",
+   "source_url": "https://en.wikipedia.org/wiki/To-day_and_To-morrow",
+   "idea_en": "A series of over a hundred short books in which scientists, writers and critics forecast the future of everything from marriage to music.",
+   "idea_zh": "一套百余本的小书丛书，科学家、作家与批评家在其中预测从婚姻到音乐的各种事物的未来。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "wikipedia 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "To-day and To-morrow",
+     "year": null,
+     "description": "Essay series published 1923 to 1931"
+    }
+   }
+  },
+  {
+   "id": "low-1925-future",
+   "title": "The Future",
+   "year": 1925,
+   "authors": "Archibald Montgomery Low",
+   "field": "history",
+   "sub": "early",
+   "kind": "book",
+   "venue": "International Press, New York",
+   "source_url": "https://openlibrary.org/works/OL1156715W",
+   "idea_en": "The engineer and inventor 'Professor' Low forecasts television, a channel tunnel and push-button homes in a popular book of predictions.",
+   "idea_zh": "工程师兼发明家 Low“教授”的通俗预测书，预言了电视、英吉利海峡隧道与按钮式住宅。",
+   "status": "other",
+   "images": [],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "The future",
+     "authors": [
+      "Archibald Montgomery Low"
+     ],
+     "year": 1925,
+     "url": "https://openlibrary.org/works/OL1156715W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "kondratiev-1925-long-waves-economic-life",
+   "title": "Большие циклы конъюнктуры (The Long Waves in Economic Life)",
+   "year": 1925,
+   "authors": "Nikolai Kondratiev",
+   "field": "history",
+   "sub": "early",
+   "kind": "paper",
+   "venue": "Voprosy kon'iunktury 1",
+   "source_url": "https://en.wikipedia.org/wiki/Kondratiev_wave",
+   "idea_en": "Kondratiev finds half-century cycles of boom and depression in capitalist economies; the theory cost him his life under Stalin and returned in 1970s forecasting.",
+   "idea_zh": "康德拉季耶夫发现资本主义经济中约半个世纪的繁荣与萧条周期；这一理论让他在斯大林时期丧命，又在 1970 年代的预测中复活。",
+   "concept": "Kondratiev wave",
+   "concept_zh": "康德拉季耶夫长波",
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Kondratiev wave",
+     "year": null,
+     "description": "Hypothesized cycle-like phenomena in the modern world economy"
+    }
+   }
+  },
+  {
+   "id": "spengler-1918-der-untergang-des-abendlandes",
+   "title": "Der Untergang des Abendlandes (The Decline of the West)",
+   "year": 1918,
+   "authors": "Oswald Spengler",
+   "field": "history",
+   "sub": "early",
+   "kind": "book",
+   "venue": "Braumüller, Vienna",
+   "source_url": "",
+   "idea_en": "Spengler (1918–22) gives each civilisation a life cycle like an organism and forecasts the West's late, Caesarist winter.",
+   "idea_zh": "斯宾格勒（1918–22）把每一种文明都看作有生命周期的有机体，预言西方已进入晚期、走向凯撒主义的冬天。",
+   "description": "Written before and published after the First World War, Spengler's morphology of cultures was a best-seller of pessimism. Its cyclical scheme was answered by Toynbee and Sorokin and haunts later talk of civilisational decline.",
+   "description_zh": "斯宾格勒的文化形态学写于一战前、出版于一战后，是一部悲观主义的畅销书。其循环图式得到 Toynbee 与 Sorokin 的回应，也一直萦绕在后来关于文明衰落的言谈中。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "adams-1918-education-henry-adams",
+   "title": "The Education of Henry Adams",
+   "year": 1918,
+   "authors": "Henry Adams",
+   "field": "history",
+   "sub": "early",
+   "kind": "book",
+   "venue": "Houghton Mifflin, Boston",
+   "source_url": "",
+   "idea_en": "Adams's autobiography contains 'A Law of Acceleration': knowledge and power grow exponentially, so the future will outrun the mind that tries to grasp it.",
+   "idea_zh": "亚当斯自传中的《加速法则》：知识与力量呈指数增长，未来终将甩开试图把握它的头脑。",
+   "concept": "law of acceleration",
+   "concept_zh": "加速法则",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "bogdanov-1912-tektology",
+   "title": "Тектология (Tektology)",
+   "year": 1912,
+   "authors": "Alexander Bogdanov",
+   "field": "history",
+   "sub": "early",
+   "kind": "book",
+   "venue": "",
+   "source_url": "",
+   "idea_en": "Bogdanov's 'universal organisational science' (1912–17) anticipates systems theory and cybernetics; he also wrote the Martian utopia Red Star.",
+   "idea_zh": "波格丹诺夫的“普遍组织科学”（1912–17）预示了系统论与控制论；他还写过火星乌托邦小说《红星》。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "state-electrification-1920-goelro-plan",
+   "title": "GOELRO Plan",
+   "year": 1920,
+   "authors": "State Commission for the Electrification of Russia (Gleb Krzhizhanovsky, chair)",
+   "field": "history",
+   "sub": "early",
+   "kind": "policy",
+   "venue": "Soviet Russia",
+   "source_url": "",
+   "idea_en": "The plan to electrify Soviet Russia over ten to fifteen years, approved in 1920: the first state plan for a national future and the model for the Five-Year Plans.",
+   "idea_zh": "1920 年批准的苏俄电气化计划，期限十至十五年：第一份为整个国家规划未来的国家计划，也是五年计划的原型。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "yatsen-1922-international-development-china",
+   "title": "The International Development of China",
+   "year": 1922,
+   "authors": "Sun Yat-sen (孙中山)",
+   "field": "history",
+   "sub": "early",
+   "kind": "book",
+   "venue": "G. P. Putnam's Sons, New York",
+   "source_url": "https://openlibrary.org/works/OL1231596W",
+   "idea_en": "Sun Yat-sen's plan for China's industrial future: 100,000 miles of railway, great northern, eastern and southern ports, and a dam in the Yangtze gorges.",
+   "idea_zh": "孙中山为中国工业未来所拟的《实业计划》：十万英里铁路、北方、东方与南方大港，以及长江三峡的水坝。",
+   "lenses": [
+    "chinese",
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/5813585-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The International Development of China (1920)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1231596W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "The international development of China",
+     "authors": [
+      "Sun, Yat-sen"
+     ],
+     "year": 1920,
+     "url": "https://openlibrary.org/works/OL1231596W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "bernal-1929-world-flesh-devil-enquiry",
+   "title": "The World, the Flesh and the Devil: An Enquiry into the Future of the Three Enemies of the Rational Soul",
+   "year": 1929,
+   "authors": "J. D. Bernal",
+   "field": "history",
+   "sub": "early",
+   "kind": "essay",
+   "venue": "Kegan Paul, Trench, Trubner, London",
+   "source_url": "",
+   "idea_en": "Bernal imagines space habitats (the Bernal sphere), minds wired together and bodies left behind: a far-future agenda for science.",
+   "idea_zh": "Bernal 设想太空栖居地（伯纳尔球）、彼此相连的心智与被抛下的身体：一份面向遥远未来的科学议程。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "keynes-1930-economic-possibilities-our-grandchildren",
+   "title": "Economic Possibilities for our Grandchildren",
+   "year": 1930,
+   "authors": "John Maynard Keynes",
+   "field": "history",
+   "sub": "early",
+   "kind": "essay",
+   "venue": "The Nation and Athenaeum; Essays in Persuasion (1931)",
+   "source_url": "http://www.econ.yale.edu/smith/econ116a/keynes1.pdf",
+   "idea_en": "In the Depression, Keynes forecasts that a century of compound growth will solve 'the economic problem' and leave his grandchildren a fifteen-hour week.",
+   "idea_zh": "大萧条中，凯恩斯预言一百年的复利增长将解决“经济问题”，让孙辈每周只需工作十五小时。",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "smith-1930-world-2030-d",
+   "title": "The World in 2030 A.D.",
+   "year": 1930,
+   "authors": "Frederick Edwin Smith, 1st Earl of Birkenhead",
+   "field": "history",
+   "sub": "early",
+   "kind": "book",
+   "venue": "Hodder & Stoughton, London",
+   "source_url": "https://openlibrary.org/works/OL3367972W",
+   "idea_en": "A Conservative politician's forecast of a century ahead: synthetic food, ectogenesis, and wars fought from the air.",
+   "idea_zh": "一位保守党政治家对百年之后的预测：人造食品、体外生殖与空中战争。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8782255-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The World in 2030 A.D. (1930)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL3367972W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "churchill-1931-fifty-years-hence",
+   "title": "Fifty Years Hence",
+   "year": 1931,
+   "authors": "Winston Churchill",
+   "field": "history",
+   "sub": "early",
+   "kind": "essay",
+   "venue": "Strand Magazine; Maclean's",
+   "source_url": "https://www.nationalchurchillmuseum.org/fifty-years-hence.html",
+   "idea_en": "Churchill forecasts nuclear energy, grown meat and television, and warns that moral progress lags behind technical progress.",
+   "idea_zh": "丘吉尔预言了核能、培育肉与电视，并警告道德进步落后于技术进步。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.nationalchurchillmuseum.org/cmss_files/imagelibrary/Header_Images/header-wsc-truman.jpg",
+     "kind": "og",
+     "credit": "© nationalchurchillmuseum.org",
+     "licence": "© nationalchurchillmuseum.org, from the project page",
+     "source": "https://www.nationalchurchillmuseum.org/fifty-years-hence.html"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "presidents-committee-1933-recent-social-trends-united",
+   "title": "Recent Social Trends in the United States",
+   "year": 1933,
+   "authors": "President's Research Committee on Social Trends (William F. Ogburn, director of research)",
+   "field": "history",
+   "sub": "early",
+   "kind": "book",
+   "venue": "McGraw-Hill, New York",
+   "source_url": "https://openlibrary.org/works/OL7546625W",
+   "idea_en": "Commissioned by Hoover, the first national survey of social change measured trends in everything from cars to the family to inform planning.",
+   "idea_zh": "由胡佛总统委托，第一份全国性的社会变迁调查，测量从汽车到家庭的各种趋势，为规划提供依据。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/5629234-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Recent Social Trends in the United States (1933)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL7546625W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "mumford-1934-technics-civilization",
+   "title": "Technics and Civilization",
+   "year": 1934,
+   "authors": "Lewis Mumford",
+   "field": "history",
+   "sub": "early",
+   "kind": "book",
+   "venue": "Harcourt, Brace, New York",
+   "source_url": "",
+   "idea_en": "Mumford's history of the machine in three phases ends by asking what a 'neotechnic' civilisation could choose to become.",
+   "idea_zh": "芒福德把机器的历史分为三个阶段，结尾追问一个“新技术”文明可以选择成为什么。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "toynbee-1934-study-history",
+   "title": "A Study of History",
+   "year": 1934,
+   "authors": "Arnold J. Toynbee",
+   "field": "history",
+   "sub": "early",
+   "kind": "book",
+   "venue": "Oxford University Press",
+   "source_url": "",
+   "idea_en": "Toynbee's twelve volumes (1934–61) compare civilisations through challenge and response, against Spengler's fatalism.",
+   "idea_zh": "汤因比的十二卷本（1934–61）以“挑战与应战”比较各个文明，反驳斯宾格勒的宿命论。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "gilfillan-1935-sociology-invention",
+   "title": "The Sociology of Invention",
+   "year": 1935,
+   "authors": "S. Colum Gilfillan",
+   "field": "history",
+   "sub": "early",
+   "kind": "book",
+   "venue": "Follett, Chicago",
+   "source_url": "https://openlibrary.org/works/OL123368W",
+   "idea_en": "Gilfillan argues that inventions arise from many small steps and can therefore be predicted; his 1937 list of 'inventions to come' was largely right.",
+   "idea_zh": "Gilfillan 认为发明来自许多小步积累，因此可以预测；他 1937 年列出的“将来的发明”大多应验。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/10808010-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Sociology of Invention (1935)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL123368W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "committee-1937-technological-trends-national-policy",
+   "title": "Technological Trends and National Policy",
+   "year": 1937,
+   "authors": "National Resources Committee (William F. Ogburn, chair of subcommittee)",
+   "field": "history",
+   "sub": "early",
+   "kind": "book",
+   "venue": "US Government Printing Office, Washington",
+   "source_url": "https://openlibrary.org/works/OL6556913W",
+   "idea_en": "The first government study of technology forecasting, with Gilfillan's chapter on predicting inventions; it missed jet engines, nuclear power and radar.",
+   "idea_zh": "第一份政府技术预测研究，收有 Gilfillan 关于预测发明的章节；它漏掉了喷气发动机、核能与雷达。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/6102158-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Technological Trends and National Policy (1937)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL6556913W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "sorokin-1937-social-cultural-dynamics",
+   "title": "Social and Cultural Dynamics",
+   "year": 1937,
+   "authors": "Pitirim A. Sorokin",
+   "field": "history",
+   "sub": "early",
+   "kind": "book",
+   "venue": "American Book Company, New York",
+   "source_url": "https://openlibrary.org/works/OL1319981W",
+   "idea_en": "Sorokin (1937–41) measures art, law and war over 2,500 years and finds oscillations between 'ideational' and 'sensate' cultures, the latter now in crisis.",
+   "idea_zh": "索罗金（1937–41）测量 2500 年间的艺术、法律与战争，发现文化在“观念型”与“感性型”之间摆荡，而后者正陷于危机。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/1632268-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Social and Cultural Dynamics (1937)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1319981W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "lasswell-1941-garrison-state",
+   "title": "The Garrison State",
+   "year": 1941,
+   "authors": "Harold D. Lasswell",
+   "field": "history",
+   "sub": "early",
+   "kind": "paper",
+   "venue": "American Journal of Sociology 46(4)",
+   "source_url": "",
+   "idea_en": "A 'developmental construct' of a world run by specialists in violence: Lasswell's forecast method and warning about the national security state.",
+   "idea_zh": "一种描述“由暴力专家统治的世界”的“发展构想”：Lasswell 的预测方法，也是对国家安全体制的警告。",
+   "concept": "developmental construct",
+   "concept_zh": "发展构想",
+   "status": "peer-reviewed",
+   "paper": {
+    "doi": "10.1086/218693",
+    "arxiv": "",
+    "venue": "American Journal of Sociology 46(4)",
+    "title": "The Garrison State",
+    "url": "https://doi.org/10.1086/218693"
+   },
+   "images": [],
+   "verified": "crossref 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "flechtheim-1945-teaching-future-contribution-intellectual",
+   "title": "Teaching the Future: A Contribution to the Intellectual Renaissance of Our Time",
+   "year": 1945,
+   "authors": "Ossip K. Flechtheim",
+   "field": "history",
+   "sub": "early",
+   "kind": "paper",
+   "venue": "Journal of Higher Education 16(9)",
+   "source_url": "",
+   "idea_en": "Flechtheim proposes that universities teach the future as a subject, under the name he had coined in 1943: futurology.",
+   "idea_zh": "Flechtheim 提议大学把未来作为一门课程来教，并使用他 1943 年创造的名称：未来学（futurology）。",
+   "concept": "futurology",
+   "concept_zh": "未来学",
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "paper": {
+    "doi": "10.1080/00221546.1945.11774322",
+    "arxiv": "",
+    "venue": "Journal of Higher Education 16(9)",
+    "title": "Teaching the Future",
+    "url": "https://doi.org/10.1080/00221546.1945.11774322"
+   },
+   "images": [],
+   "verified": "crossref 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "vernadsky-1945-biosphere-noosphere",
+   "title": "The Biosphere and the Noösphere",
+   "year": 1945,
+   "authors": "Vladimir I. Vernadsky",
+   "field": "history",
+   "sub": "early",
+   "kind": "paper",
+   "venue": "American Scientist 33(1)",
+   "source_url": "",
+   "idea_en": "Vernadsky's last essay argues that human thought has become a geological force, turning the biosphere into a 'noösphere'.",
+   "idea_zh": "维尔纳茨基最后的文章：人类思想已成为一种地质力量，正把生物圈转变为“智慧圈”。",
+   "also": [
+    "planetary"
+   ],
+   "lenses": [
+    "ecology"
+   ],
+   "concept": "noösphere",
+   "concept_zh": "智慧圈",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  }
+ ],
+ "people": [],
+ "events": [],
+ "concepts": [],
+ "distinctions": [],
+ "models": [],
+ "methods": [],
+ "qualities": [],
+ "meta": {},
+ "leads": [],
+ "dropped": []
+}

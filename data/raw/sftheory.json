@@ -1,0 +1,1423 @@
+{
+ "batch": "sftheory",
+ "works": [
+  {
+   "id": "suvin-1972-poetics-science-fiction-genre",
+   "title": "On the Poetics of the Science Fiction Genre",
+   "year": 1972,
+   "authors": "Darko Suvin",
+   "field": "sftheory",
+   "sub": "poetics",
+   "kind": "paper",
+   "venue": "College English 34(3)",
+   "source_url": "",
+   "idea_en": "Suvin defines SF as the literature of cognitive estrangement: a strange world made plausible by reason.",
+   "idea_zh": "Suvin 把科幻定义为“认知陌生化”的文学：一个陌生的世界借助理性变得可信。",
+   "concept": "cognitive estrangement",
+   "concept_zh": "认知陌生化",
+   "paper": {
+    "doi": "10.2307/375141",
+    "arxiv": "",
+    "venue": "College English 34(3)",
+    "title": "On the Poetics of the Science Fiction Genre",
+    "url": "https://doi.org/10.2307/375141"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "suvin-1979-metamorphoses-science-fiction-poetics",
+   "title": "Metamorphoses of Science Fiction: On the Poetics and History of a Literary Genre",
+   "year": 1979,
+   "authors": "Darko Suvin",
+   "field": "sftheory",
+   "sub": "poetics",
+   "kind": "book",
+   "venue": "Yale University Press",
+   "source_url": "https://openlibrary.org/works/OL4239435W",
+   "idea_en": "Suvin's book-length theory of SF, organised around the 'novum', the new thing a story turns on.",
+   "idea_zh": "Suvin 的科幻理论专著，围绕“新奇”（novum）展开：故事所依赖的那个新事物。",
+   "concept": "novum",
+   "concept_zh": "新奇（novum）",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9979936-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Metamorphoses of Science Fiction: On the Poetics and History of a Literary Genre (1979)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL4239435W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "jameson-2005-archaeologies-future-desire-called",
+   "title": "Archaeologies of the Future: The Desire Called Utopia and Other Science Fictions",
+   "year": 2005,
+   "authors": "Fredric Jameson",
+   "field": "sftheory",
+   "sub": "poetics",
+   "kind": "book",
+   "venue": "Verso",
+   "source_url": "https://openlibrary.org/works/OL71495W",
+   "idea_en": "Jameson reads utopias and SF as ways of registering the limits of what the present can imagine.",
+   "idea_zh": "Jameson 把乌托邦与科幻读作记录“当下能想象什么”之极限的方式。",
+   "also": [
+    "theory"
+   ],
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/895609-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Archaeologies of the Future: The Desire Called Utopia and Other Science Fictions (2005)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL71495W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "jameson-1982-progress-versus-utopia-can",
+   "title": "Progress Versus Utopia; or, Can We Imagine the Future?",
+   "year": 1982,
+   "authors": "Fredric Jameson",
+   "field": "sftheory",
+   "sub": "poetics",
+   "kind": "paper",
+   "venue": "Science Fiction Studies 9(2)",
+   "source_url": "",
+   "idea_en": "SF's deepest function is to show our incapacity to imagine the future, defamiliarising the present instead.",
+   "idea_zh": "科幻最深的功能，是暴露我们无力想象未来，从而让当下变得陌生。",
+   "paper": {
+    "doi": "10.1525/sfs.9.2.0147",
+    "arxiv": "",
+    "venue": "Science Fiction Studies 9(2)",
+    "title": "Progress Versus Utopia; or, Can We Imagine the Future?",
+    "url": "https://doi.org/10.1525/sfs.9.2.0147"
+   },
+   "status": "peer-reviewed",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Fredric_Jameson_no_Fronteiras_Porto_Alegre_%285765587378%29_%28cropped%29.jpg/1280px-Fredric_Jameson_no_Fronteiras_Porto_Alegre_%285765587378%29_%28cropped%29.jpg",
+     "kind": "portrait",
+     "credit": "Fredric Jameson, photo: Fronteiras do Pensamento",
+     "licence": "CC BY-SA 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Fredric_Jameson_no_Fronteiras_Porto_Alegre_(5765587378)_(cropped).jpg"
+    }
+   ],
+   "verified": "curator 2026-12-17"
+  },
+  {
+   "id": "delany-1977-jewel-hinged-jaw-notes",
+   "title": "The Jewel-Hinged Jaw: Notes on the Language of Science Fiction",
+   "year": 1977,
+   "authors": "Samuel R. Delany",
+   "field": "sftheory",
+   "sub": "poetics",
+   "kind": "book",
+   "venue": "Dragon Press",
+   "source_url": "https://openlibrary.org/works/OL56827W",
+   "idea_en": "Delany's essays on how SF sentences mean differently, including 'About 5,750 Words'.",
+   "idea_zh": "Delany 关于科幻句子如何以不同方式产生意义的文集，包括《About 5,750 Words》。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9277556-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Jewel-Hinged Jaw: Notes on the Language of Science Fiction (1977)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL56827W"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Loz_delany_2015.png",
+     "kind": "portrait",
+     "credit": "Samuel R. Delany, photo: Alex Lozupone",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Loz_delany_2015.png"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "freedman-2000-critical-theory-science-fiction",
+   "title": "Critical Theory and Science Fiction",
+   "year": 2000,
+   "authors": "Carl Freedman",
+   "field": "sftheory",
+   "sub": "poetics",
+   "kind": "book",
+   "venue": "Wesleyan University Press",
+   "source_url": "https://openlibrary.org/works/OL493924W",
+   "idea_en": "SF as the genre closest to critical theory, through its cognitive and estranging form.",
+   "idea_zh": "科幻凭借认知与陌生化的形式，成为最接近批判理论的类型。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/1554959-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Critical Theory and Science Fiction (2000)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL493924W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "csicseryronay-2008-seven-beauties-science-fiction",
+   "title": "The Seven Beauties of Science Fiction",
+   "year": 2008,
+   "authors": "Istvan Csicsery-Ronay Jr.",
+   "field": "sftheory",
+   "sub": "poetics",
+   "kind": "book",
+   "venue": "Wesleyan University Press",
+   "source_url": "https://openlibrary.org/works/OL11984304W",
+   "idea_en": "Seven 'beauties' of SF thinking: fictive neology, novums, future history, imaginary science, the sublime, the grotesque and the Technologiade.",
+   "idea_zh": "科幻思维的七种“美”：虚构新词、新奇、未来史、想象的科学、崇高、怪诞与技术史诗。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/14388454-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Seven Beauties of Science Fiction (2008)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL11984304W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "sontag-1965-imagination-disaster",
+   "title": "The Imagination of Disaster",
+   "year": 1965,
+   "authors": "Susan Sontag",
+   "field": "sftheory",
+   "sub": "poetics",
+   "kind": "essay",
+   "venue": "Commentary",
+   "source_url": "https://www.commentary.org/articles/susan-sontag/the-imagination-of-disaster/",
+   "idea_en": "Sontag on 1950s SF films as an aesthetics of destruction and an inadequate response to the bomb.",
+   "idea_zh": "Sontag 论 1950 年代科幻电影：一种毁灭的美学，以及对原子弹的不充分回应。",
+   "also": [
+    "screen"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Susan_Sontag_1979_%C2%A9Lynn_Gilbert_%28headshot%29.jpg",
+     "kind": "portrait",
+     "credit": "Susan Sontag, photo: Lynn Gilbert",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Susan_Sontag_1979_%C2%A9Lynn_Gilbert_(headshot).jpg"
+    }
+   ],
+   "verified": "page 2026-12-17"
+  },
+  {
+   "id": "ballard-1962-which-way-inner-space",
+   "title": "Which Way to Inner Space?",
+   "year": 1962,
+   "authors": "J. G. Ballard",
+   "field": "sftheory",
+   "sub": "poetics",
+   "kind": "essay",
+   "venue": "New Worlds 118",
+   "source_url": "https://en.wikipedia.org/wiki/Inner_space_(science_fiction)",
+   "idea_en": "Ballard's manifesto for the New Wave: SF should explore inner space, not outer space.",
+   "idea_zh": "Ballard 的新浪潮宣言：科幻应当探索内在空间，而非外太空。",
+   "concept": "inner space",
+   "concept_zh": "内在空间",
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Inner space (science fiction)",
+     "year": null,
+     "description": "Antonym to \"outer space\""
+    }
+   }
+  },
+  {
+   "id": "atwood-2011-other-worlds-sf-human",
+   "title": "In Other Worlds: SF and the Human Imagination",
+   "year": 2011,
+   "authors": "Margaret Atwood",
+   "field": "sftheory",
+   "sub": "poetics",
+   "kind": "book",
+   "venue": "Nan A. Talese / Doubleday",
+   "source_url": "https://openlibrary.org/works/OL15933282W",
+   "idea_en": "Atwood on 'speculative fiction' versus science fiction, and her own relation to both.",
+   "idea_zh": "Atwood 谈“思辨小说”与科幻小说之别，以及她与两者的关系。",
+   "concept": "speculative fiction",
+   "concept_zh": "思辨小说",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/12507544-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of In Other Worlds: SF and the Human Imagination (2011)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL15933282W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "mullen-1973-science-fiction-studies",
+   "title": "Science Fiction Studies",
+   "year": 1973,
+   "authors": "R. D. Mullen, Darko Suvin (founders)",
+   "field": "sftheory",
+   "sub": "poetics",
+   "kind": "journal",
+   "venue": "DePauw University",
+   "source_url": "https://www.depauw.edu/sfs/",
+   "idea_en": "The leading academic journal of SF criticism, founded by R. D. Mullen and Darko Suvin.",
+   "idea_zh": "由 R. D. Mullen 与 Darko Suvin 创办的科幻批评主要学术期刊。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "page(bot-wall), crossref(ISSN 0091-7729) 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "clute-2011-encyclopedia-science-fiction-third",
+   "title": "The Encyclopedia of Science Fiction (third edition, online)",
+   "year": 2011,
+   "authors": "John Clute, David Langford, Graham Sleight (eds.)",
+   "field": "sftheory",
+   "sub": "poetics",
+   "kind": "project",
+   "venue": "SFE Ltd / Gollancz",
+   "source_url": "https://sf-encyclopedia.com/",
+   "idea_en": "The standard reference work on SF, free online with over 19,000 entries.",
+   "idea_zh": "科幻的标准参考书，免费在线，条目超过一万九千条。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://sf-encyclopedia.com/static/img/sfe.png",
+     "kind": "og",
+     "credit": "© sf-encyclopedia.com",
+     "licence": "© sf-encyclopedia.com, from the project page",
+     "source": "https://sf-encyclopedia.com/"
+    }
+   ],
+   "verified": "page 2026-12-17"
+  },
+  {
+   "id": "roberts-2005-history-science-fiction",
+   "title": "The History of Science Fiction",
+   "year": 2005,
+   "authors": "Adam Roberts",
+   "field": "sftheory",
+   "sub": "poetics",
+   "kind": "book",
+   "venue": "Palgrave Macmillan",
+   "source_url": "https://openlibrary.org/works/OL7989084W",
+   "idea_en": "A history of SF from ancient voyages to the present, arguing it arose from a Protestant scientific imagination.",
+   "idea_zh": "一部从古代游记到当代的科幻史，认为科幻源于新教的科学想象。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/200518-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The History of Science Fiction (2005)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL7989084W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "rieder-2008-colonialism-emergence-science-fiction",
+   "title": "Colonialism and the Emergence of Science Fiction",
+   "year": 2008,
+   "authors": "John Rieder",
+   "field": "sftheory",
+   "sub": "poetics",
+   "kind": "book",
+   "venue": "Wesleyan University Press",
+   "source_url": "https://openlibrary.org/works/OL3357987W",
+   "idea_en": "How early SF grew out of the colonial gaze, with lost races and alien invasions.",
+   "idea_zh": "早期科幻如何从殖民者的目光中生长出来：失落的种族与外星入侵。",
+   "lenses": [
+    "decolonial"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/5356515-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Colonialism and the Emergence of Science Fiction (2008)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL3357987W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "kilgore-2003-astrofuturism-science-race-visions",
+   "title": "Astrofuturism: Science, Race, and Visions of Utopia in Space",
+   "year": 2003,
+   "authors": "De Witt Douglas Kilgore",
+   "field": "sftheory",
+   "sub": "poetics",
+   "kind": "book",
+   "venue": "University of Pennsylvania Press",
+   "source_url": "https://openlibrary.org/works/OL5960722W",
+   "idea_en": "The space-age future as a racial and political imaginary in American SF and science.",
+   "idea_zh": "美国科幻与科学中，太空时代的未来作为一种种族与政治的想象。",
+   "lenses": [
+    "black"
+   ],
+   "concept": "astrofuturism",
+   "concept_zh": "太空未来主义",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/4290549-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Astrofuturism: Science, Race, and Visions of Utopia in Space (2003)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL5960722W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "wu-2015-kehuan-wenxue-lungang",
+   "title": "科幻文学论纲",
+   "year": 2015,
+   "authors": "吴岩 (Wu Yan)",
+   "field": "sftheory",
+   "sub": "poetics",
+   "kind": "book",
+   "venue": "重庆大学出版社",
+   "source_url": "",
+   "idea_en": "Wu Yan's outline of SF theory, a key text of Chinese SF criticism.",
+   "idea_zh": "吴岩的科幻文学理论纲要，中国科幻批评的重要文本。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "more-1516-utopia",
+   "title": "Utopia",
+   "year": 1516,
+   "authors": "Thomas More",
+   "field": "sftheory",
+   "sub": "utopia",
+   "kind": "book",
+   "venue": "Thierry Martens, Leuven",
+   "source_url": "https://openlibrary.org/works/OL15366912W",
+   "idea_en": "The book that named the genre: an island 'no-place' with common property and religious tolerance.",
+   "idea_zh": "为这一类型命名的书：一座财产公有、宗教宽容的“乌有之乡”岛屿。",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Utopia.jpg",
+     "kind": "photo",
+     "credit": "Ambrosius Holbein",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Utopia.jpg"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/7222976-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Utopia (1518)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL15366912W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "tao-421-peach-blossom-spring",
+   "title": "桃花源记 (The Peach Blossom Spring)",
+   "year": 421,
+   "authors": "陶渊明 (Tao Yuanming)",
+   "field": "sftheory",
+   "sub": "utopia",
+   "kind": "fiction",
+   "venue": "Eastern Jin dynasty",
+   "source_url": "https://en.wikipedia.org/wiki/The_Peach_Blossom_Spring",
+   "idea_en": "A fisherman finds a hidden valley at peace for centuries: China's archetype of a utopia outside history.",
+   "idea_zh": "渔人误入一处与世隔绝数百年的山谷：中国式“历史之外的乌托邦”原型。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "wikipedia 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "The Peach Blossom Spring",
+     "year": null,
+     "description": "Old Chinese fable"
+    }
+   }
+  },
+  {
+   "id": "bacon-1627-new-atlantis",
+   "title": "New Atlantis",
+   "year": 1627,
+   "authors": "Francis Bacon",
+   "field": "sftheory",
+   "sub": "utopia",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL69415W",
+   "idea_en": "Bacon's island of Bensalem, ruled by a research institution: the utopia of organised science.",
+   "idea_zh": "Bacon 笔下由研究机构治理的本萨勒姆岛：有组织的科学的乌托邦。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Bacon_1628_New_Atlantis_title_page_wpreview.png/1280px-Bacon_1628_New_Atlantis_title_page_wpreview.png",
+     "kind": "photo",
+     "credit": "Francis Bacon",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Bacon_1628_New_Atlantis_title_page_wpreview.png"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/5685646-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of New Atlantis (1906)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL69415W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "bellamy-1888-looking-backward-20001887",
+   "title": "Looking Backward: 2000–1887",
+   "year": 1888,
+   "authors": "Edward Bellamy",
+   "field": "sftheory",
+   "sub": "utopia",
+   "kind": "fiction",
+   "venue": "Ticknor & Co.",
+   "source_url": "https://openlibrary.org/works/OL2981506W",
+   "idea_en": "A man wakes in a cooperative Boston of 2000; the bestseller spawned real political clubs.",
+   "idea_zh": "一个人在 2000 年的合作制波士顿醒来；这本畅销书催生了真实的政治俱乐部。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Looking_Backward.jpg",
+     "kind": "photo",
+     "credit": "Edward Bellamy",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Looking_Backward.jpg"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/8246102-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Looking Backward: 2000–1887 (1888)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL2981506W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "morris-1890-news-from-nowhere",
+   "title": "News from Nowhere",
+   "year": 1890,
+   "authors": "William Morris",
+   "field": "sftheory",
+   "sub": "utopia",
+   "kind": "fiction",
+   "venue": "Commonweal",
+   "source_url": "https://openlibrary.org/works/OL47721W",
+   "idea_en": "Morris's socialist, craft-based reply to Bellamy: a pastoral England after the revolution.",
+   "idea_zh": "Morris 对 Bellamy 的社会主义、手工艺式回应：革命之后田园般的英格兰。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Kelmscott_Manor_News_from_Nowhere.jpg",
+     "kind": "photo",
+     "credit": "William Morris",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Kelmscott_Manor_News_from_Nowhere.jpg"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/338173-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of News from Nowhere (1890)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL47721W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "hossain-1905-sultana-s-dream",
+   "title": "Sultana's Dream",
+   "year": 1905,
+   "authors": "Rokeya Sakhawat Hossain",
+   "field": "sftheory",
+   "sub": "utopia",
+   "kind": "fiction",
+   "venue": "The Indian Ladies' Magazine",
+   "source_url": "https://openlibrary.org/works/OL10247572W",
+   "idea_en": "A feminist utopia from Bengal: Ladyland, where women run science and men stay in seclusion.",
+   "idea_zh": "来自孟加拉的女性主义乌托邦“女人国”：女性掌管科学，男性被隔离在家。",
+   "lenses": [
+    "feminist",
+    "decolonial"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/3324028-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Sultana's Dream (2005)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL10247572W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "gilman-1915-herland",
+   "title": "Herland",
+   "year": 1915,
+   "authors": "Charlotte Perkins Gilman",
+   "field": "sftheory",
+   "sub": "utopia",
+   "kind": "fiction",
+   "venue": "The Forerunner",
+   "source_url": "https://openlibrary.org/works/OL2771987W",
+   "idea_en": "An isolated society of women that has lived without men for two thousand years.",
+   "idea_zh": "一个与世隔绝、两千年来没有男性的女性社会。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/448130-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Herland (1915)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL2771987W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "bloch-1954-principle-hope",
+   "title": "The Principle of Hope",
+   "year": 1954,
+   "authors": "Ernst Bloch",
+   "field": "sftheory",
+   "sub": "utopia",
+   "kind": "book",
+   "venue": "Aufbau-Verlag",
+   "source_url": "https://openlibrary.org/works/OL8443962W",
+   "idea_en": "Bloch's encyclopaedia of hope: daydreams, the 'not-yet' and anticipatory consciousness.",
+   "idea_zh": "Bloch 的希望百科全书：白日梦、“尚未”与预期意识。",
+   "also": [
+    "theory"
+   ],
+   "concept": "the Not-Yet",
+   "concept_zh": "尚未（Noch-Nicht）",
+   "note": "Das Prinzip Hoffnung, 3 vols (1954–59); English translation 1986.",
+   "note_zh": "《希望原理》三卷（1954–59）；英译本 1986 年。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/151078-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Principle of Hope (1982)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL8443962W"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Bundesarchiv_Bild_183-35545-0009%2C_Berlin%2C_Ernst_Bloch_auf_15._Schriftstellerkongress.jpg",
+     "kind": "portrait",
+     "credit": "Ernst Bloch, photo: Krueger",
+     "licence": "CC BY-SA 3.0 de",
+     "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-35545-0009,_Berlin,_Ernst_Bloch_auf_15._Schriftstellerkongress.jpg"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "mannheim-1929-ideology-utopia",
+   "title": "Ideology and Utopia",
+   "year": 1929,
+   "authors": "Karl Mannheim",
+   "field": "sftheory",
+   "sub": "utopia",
+   "kind": "book",
+   "venue": "Friedrich Cohen",
+   "source_url": "https://openlibrary.org/works/OL24390325W",
+   "idea_en": "Mannheim's distinction: ideologies stabilise the present, utopias transcend and explode it.",
+   "idea_zh": "Mannheim 的区分：意识形态稳定当下，乌托邦超越并炸开当下。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/10926186-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Ideology and Utopia (1936)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL24390325W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "moylan-1986-demand-impossible-science-fiction",
+   "title": "Demand the Impossible: Science Fiction and the Utopian Imagination",
+   "year": 1986,
+   "authors": "Tom Moylan",
+   "field": "sftheory",
+   "sub": "utopia",
+   "kind": "book",
+   "venue": "Methuen",
+   "source_url": "https://openlibrary.org/works/OL5264295W",
+   "idea_en": "Moylan's 'critical utopia': the 1970s utopias of Russ, Le Guin, Piercy and Delany that admit their own flaws.",
+   "idea_zh": "Moylan 的“批判乌托邦”：Russ、Le Guin、Piercy 与 Delany 在 1970 年代写下的、承认自身缺陷的乌托邦。",
+   "concept": "critical utopia",
+   "concept_zh": "批判乌托邦",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/13004867-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Demand the Impossible: Science Fiction and the Utopian Imagination (1986)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL5264295W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "levitas-2013-utopia-as-method-imaginary",
+   "title": "Utopia as Method: The Imaginary Reconstitution of Society",
+   "year": 2013,
+   "authors": "Ruth Levitas",
+   "field": "sftheory",
+   "sub": "utopia",
+   "kind": "book",
+   "venue": "Palgrave Macmillan",
+   "source_url": "https://openlibrary.org/works/OL20676945W",
+   "idea_en": "Utopia as a sociological method: archaeology, ontology and architecture of possible societies.",
+   "idea_zh": "作为社会学方法的乌托邦：可能社会的考古学、本体论与建筑学。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9347330-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Utopia as Method: The Imaginary Reconstitution of Society (2013)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20676945W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "wright-2010-envisioning-real-utopias",
+   "title": "Envisioning Real Utopias",
+   "year": 2010,
+   "authors": "Erik Olin Wright",
+   "field": "sftheory",
+   "sub": "utopia",
+   "kind": "book",
+   "venue": "Verso",
+   "source_url": "https://www.versobooks.com/products/1838-envisioning-real-utopias",
+   "idea_en": "Real utopias: institutions that embody emancipatory ideals and exist now, from participatory budgeting to Wikipedia.",
+   "idea_zh": "真实乌托邦：体现解放理想、当下就存在的制度，从参与式预算到维基百科。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9308245-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Envisioning Real Utopias (2010)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL15464473W"
+    }
+   ],
+   "verified": "page(bot-wall), openlibrary 2026-12-17"
+  },
+  {
+   "id": "zamyatin-1924-we",
+   "title": "We",
+   "year": 1924,
+   "authors": "Yevgeny Zamyatin",
+   "field": "sftheory",
+   "sub": "utopia",
+   "kind": "fiction",
+   "venue": "E. P. Dutton",
+   "source_url": "https://openlibrary.org/works/OL46877482W",
+   "idea_en": "The first modern dystopia: a glass city of numbered citizens under the One State.",
+   "idea_zh": "第一部现代反乌托邦：在“大一统王国”下，编号公民生活的玻璃城市。",
+   "note": "Written 1920–21; first published in English translation (1924).",
+   "note_zh": "写于 1920–21 年；首先以英译本出版（1924）。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Weyevgenyzamyatin.png",
+     "kind": "photo",
+     "credit": "Yevgeny Zamyatin (1884-1937)",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Weyevgenyzamyatin.png"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/15476498-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of We (2020)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL46877482W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "huxley-1932-brave-new-world",
+   "title": "Brave New World",
+   "year": 1932,
+   "authors": "Aldous Huxley",
+   "field": "sftheory",
+   "sub": "utopia",
+   "kind": "fiction",
+   "venue": "Chatto & Windus",
+   "source_url": "https://openlibrary.org/works/OL64365W",
+   "idea_en": "A future of engineered contentment, caste-by-design and pleasure as control.",
+   "idea_zh": "一个被设计出来的满足、按设计分层、以快乐为控制手段的未来。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Giveaway_von_Pinguin_Books_f%C3%BCr_Brave_New_World_%28cropped%29.jpg/1280px-Giveaway_von_Pinguin_Books_f%C3%BCr_Brave_New_World_%28cropped%29.jpg",
+     "kind": "photo",
+     "credit": "Wöcki",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Giveaway_von_Pinguin_Books_f%C3%BCr_Brave_New_World_(cropped).jpg"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/8231823-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Brave New World (1932)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL64365W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "orwell-1949-nineteen-eighty-four",
+   "title": "Nineteen Eighty-Four",
+   "year": 1949,
+   "authors": "George Orwell",
+   "field": "sftheory",
+   "sub": "utopia",
+   "kind": "fiction",
+   "venue": "Secker & Warburg",
+   "source_url": "https://openlibrary.org/works/OL1167981W",
+   "idea_en": "Total surveillance, Newspeak and the rewriting of the past: the dystopia that named Big Brother.",
+   "idea_zh": "全面监控、新话与改写过去：为“老大哥”命名的反乌托邦。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/1984_first_edition_cover.jpg",
+     "kind": "photo",
+     "credit": "Michael Kennard",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:1984_first_edition_cover.jpg"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/10524365-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Nineteen Eighty-Four (1949)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1167981W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "atwood-1985-handmaid-s-tale",
+   "title": "The Handmaid's Tale",
+   "year": 1985,
+   "authors": "Margaret Atwood",
+   "field": "sftheory",
+   "sub": "utopia",
+   "kind": "fiction",
+   "venue": "McClelland and Stewart",
+   "source_url": "https://openlibrary.org/works/OL675783W",
+   "idea_en": "A theocratic America that strips women of rights, built only from things that had already happened.",
+   "idea_zh": "一个剥夺女性权利的神权美国，全部取材于历史上已经发生过的事情。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8231851-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Handmaid's Tale (1985)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL675783W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "baccolini-2003-dark-horizons-science-fiction",
+   "title": "Dark Horizons: Science Fiction and the Dystopian Imagination",
+   "year": 2003,
+   "authors": "Raffaella Baccolini, Tom Moylan (eds.)",
+   "field": "sftheory",
+   "sub": "utopia",
+   "kind": "book",
+   "venue": "Routledge",
+   "source_url": "https://openlibrary.org/works/OL19270048W",
+   "idea_en": "Critical dystopias: dystopian fiction that keeps a horizon of hope.",
+   "idea_zh": "批判反乌托邦：保留着希望地平线的反乌托邦小说。",
+   "concept": "critical dystopia",
+   "concept_zh": "批判反乌托邦",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/4626459-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Dark Horizons: Science Fiction and the Dystopian Imagination (2003)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19270048W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "callenbach-1975-ecotopia",
+   "title": "Ecotopia",
+   "year": 1975,
+   "authors": "Ernest Callenbach",
+   "field": "sftheory",
+   "sub": "utopia",
+   "kind": "fiction",
+   "venue": "Banyan Tree Books",
+   "source_url": "https://openlibrary.org/works/OL1811933W",
+   "idea_en": "The Pacific Northwest secedes to build a steady-state ecological society.",
+   "idea_zh": "太平洋西北地区脱离美国，建立一个稳态的生态社会。",
+   "also": [
+    "sfworks"
+   ],
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8261185-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Ecotopia (1975)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1811933W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "leguin-1986-carrier-bag-theory-fiction",
+   "title": "The Carrier Bag Theory of Fiction",
+   "year": 1986,
+   "authors": "Ursula K. Le Guin",
+   "field": "sftheory",
+   "sub": "fabulation",
+   "kind": "essay",
+   "venue": "Women of Vision (ed. Denise Du Pont); Dancing at the Edge of the World (1989)",
+   "source_url": "",
+   "idea_en": "Le Guin replaces the hero's spear with the gatherer's bag: fiction as a container, not a weapon.",
+   "idea_zh": "Le Guin 用采集者的袋子取代英雄的长矛：小说是容器，而非武器。",
+   "lenses": [
+    "feminist"
+   ],
+   "concept": "carrier bag theory",
+   "concept_zh": "布袋理论",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Ursula_Le_Guin_%283551195631%29_-_Restoration.jpg/1280px-Ursula_Le_Guin_%283551195631%29_-_Restoration.jpg",
+     "kind": "portrait",
+     "credit": "Ursula K. Le Guin, photo: Marian Wood Kolisch, Oregon State University  \n\nRestored by Adam Cuerden",
+     "licence": "CC BY-SA 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Ursula_Le_Guin_(3551195631)_-_Restoration.jpg"
+    }
+   ],
+   "verified": "openlibrary(OL21665029W) 2026-12-17"
+  },
+  {
+   "id": "haraway-1985-cyborg-manifesto-science-technology",
+   "title": "A Cyborg Manifesto: Science, Technology, and Socialist-Feminism in the Late Twentieth Century",
+   "year": 1985,
+   "authors": "Donna Haraway",
+   "field": "sftheory",
+   "sub": "fabulation",
+   "kind": "essay",
+   "venue": "Socialist Review 80",
+   "source_url": "https://en.wikipedia.org/wiki/A_Cyborg_Manifesto",
+   "idea_en": "The cyborg as a figure for breaking the boundaries of human, animal and machine, and of gender.",
+   "idea_zh": "赛博格作为打破人、动物与机器之界限，以及性别界限的形象。",
+   "lenses": [
+    "feminist"
+   ],
+   "concept": "cyborg",
+   "concept_zh": "赛博格",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Donna_Haraway_2006_%28cropped%29.jpg",
+     "kind": "portrait",
+     "credit": "Donna Haraway, photo: Rusten Hogness",
+     "licence": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Donna_Haraway_2006_(cropped).jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "haraway-2013-sf-science-fiction-speculative",
+   "title": "SF: Science Fiction, Speculative Fabulation, String Figures, So Far",
+   "year": 2013,
+   "authors": "Donna Haraway",
+   "field": "sftheory",
+   "sub": "fabulation",
+   "kind": "paper",
+   "venue": "Ada: A Journal of Gender, New Media, and Technology 3",
+   "source_url": "",
+   "idea_en": "Haraway's Pilgrim Award speech: SF as a practice of string figures and speculative fabulation.",
+   "idea_zh": "Haraway 的朝圣者奖演讲：把 SF 当作翻花绳与思辨寓言的实践。",
+   "lenses": [
+    "feminist"
+   ],
+   "concept": "speculative fabulation",
+   "concept_zh": "思辨寓言",
+   "paper": {
+    "doi": "10.7264/N3KH0K81",
+    "arxiv": "",
+    "venue": "Ada: A Journal of Gender, New Media, and Technology 3",
+    "title": "SF: Science Fiction, Speculative Fabulation, String Figures, So Far",
+    "url": "https://doi.org/10.7264/N3KH0K81"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Donna_Haraway_2006_%28cropped%29.jpg",
+     "kind": "portrait",
+     "credit": "Donna Haraway, photo: Rusten Hogness",
+     "licence": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Donna_Haraway_2006_(cropped).jpg"
+    }
+   ],
+   "verified": "curator 2026-12-17"
+  },
+  {
+   "id": "haraway-2016-staying-with-trouble-making",
+   "title": "Staying with the Trouble: Making Kin in the Chthulucene",
+   "year": 2016,
+   "authors": "Donna J. Haraway",
+   "field": "sftheory",
+   "sub": "fabulation",
+   "kind": "book",
+   "venue": "Duke University Press",
+   "source_url": "https://openlibrary.org/works/OL19914015W",
+   "idea_en": "Making kin across species in damaged worlds, told through SF stories including the Camille Stories.",
+   "idea_zh": "在受损的世界中跨物种“结亲”，通过包括 Camille 故事在内的 SF 讲述。",
+   "also": [
+    "theory"
+   ],
+   "lenses": [
+    "ecology",
+    "feminist"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/13025794-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Staying with the Trouble: Making Kin in the Chthulucene (2016)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19914015W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "russ-1995-write-like-woman-essays",
+   "title": "To Write Like a Woman: Essays in Feminism and Science Fiction",
+   "year": 1995,
+   "authors": "Joanna Russ",
+   "field": "sftheory",
+   "sub": "fabulation",
+   "kind": "book",
+   "venue": "Indiana University Press",
+   "source_url": "https://openlibrary.org/works/OL3332547W",
+   "idea_en": "Russ's essays on feminist SF and the aesthetics of the genre.",
+   "idea_zh": "Russ 关于女性主义科幻与该类型美学的文集。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/3910954-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of To Write Like a Woman: Essays in Feminism and Science Fiction (1995)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL3332547W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "munoz-2009-cruising-utopia-then-there",
+   "title": "Cruising Utopia: The Then and There of Queer Futurity",
+   "year": 2009,
+   "authors": "José Esteban Muñoz",
+   "field": "sftheory",
+   "sub": "fabulation",
+   "kind": "book",
+   "venue": "NYU Press",
+   "source_url": "https://openlibrary.org/works/OL13786323W",
+   "idea_en": "Queerness as a horizon of futurity: 'not yet here', to be found in the then and there.",
+   "idea_zh": "酷儿性作为未来性的地平线：“尚未到来”，存在于“那时那地”。",
+   "lenses": [
+    "feminist"
+   ],
+   "concept": "queer futurity",
+   "concept_zh": "酷儿未来性",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/12182383-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Cruising Utopia: The Then and There of Queer Futurity (2009)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL13786323W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "edelman-2004-no-future-queer-theory",
+   "title": "No Future: Queer Theory and the Death Drive",
+   "year": 2004,
+   "authors": "Lee Edelman",
+   "field": "sftheory",
+   "sub": "fabulation",
+   "kind": "book",
+   "venue": "Duke University Press",
+   "source_url": "https://openlibrary.org/works/OL3907216W",
+   "idea_en": "Edelman's polemic against 'reproductive futurism', the politics organised around the image of the Child.",
+   "idea_zh": "Edelman 抨击“生殖未来主义”：围绕“孩子”形象组织起来的政治。",
+   "lenses": [
+    "feminist"
+   ],
+   "concept": "reproductive futurism",
+   "concept_zh": "生殖未来主义",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/4998405-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of No Future: Queer Theory and the Death Drive (2004)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL3907216W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "lothian-2018-old-futures-speculative-fiction",
+   "title": "Old Futures: Speculative Fiction and Queer Possibility",
+   "year": 2018,
+   "authors": "Alexis Lothian",
+   "field": "sftheory",
+   "sub": "fabulation",
+   "kind": "book",
+   "venue": "NYU Press",
+   "source_url": "https://openlibrary.org/works/OL20164062W",
+   "idea_en": "Queer speculative fiction that recovers forgotten futures to imagine otherwise.",
+   "idea_zh": "酷儿思辨小说重拾被遗忘的未来，以想象别样的可能。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8809978-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Old Futures: Speculative Fiction and Queer Possibility (2018)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20164062W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "hopkinson-2004-so-long-been-dreaming",
+   "title": "So Long Been Dreaming: Postcolonial Science Fiction & Fantasy",
+   "year": 2004,
+   "authors": "Nalo Hopkinson, Uppinder Mehan (eds.)",
+   "field": "sftheory",
+   "sub": "fabulation",
+   "kind": "book",
+   "venue": "Arsenal Pulp Press",
+   "source_url": "https://openlibrary.org/works/OL19733844W",
+   "idea_en": "An anthology of postcolonial SF that rewrites the colonial story of first contact.",
+   "idea_zh": "一部改写“第一次接触”殖民叙事的后殖民科幻选集。",
+   "lenses": [
+    "decolonial"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/770926-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of So Long Been Dreaming: Postcolonial Science Fiction & Fantasy (2004)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19733844W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "yaszek-2008-galactic-suburbia-recovering-women",
+   "title": "Galactic Suburbia: Recovering Women's Science Fiction",
+   "year": 2008,
+   "authors": "Lisa Yaszek",
+   "field": "sftheory",
+   "sub": "fabulation",
+   "kind": "book",
+   "venue": "Ohio State University Press",
+   "source_url": "https://openlibrary.org/works/OL5951835W",
+   "idea_en": "The forgotten women writers of 1950s SF and their domestic futures.",
+   "idea_zh": "1950 年代被遗忘的女性科幻作家及其家庭未来。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/2649085-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Galactic Suburbia: Recovering Women's Science Fiction (2008)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL5951835W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "clarke-1962-profiles-future-inquiry-into",
+   "title": "Profiles of the Future: An Inquiry into the Limits of the Possible",
+   "year": 1962,
+   "authors": "Arthur C. Clarke",
+   "field": "sftheory",
+   "sub": "futurology",
+   "kind": "book",
+   "venue": "Victor Gollancz",
+   "source_url": "https://openlibrary.org/works/OL17414W",
+   "idea_en": "Clarke's futurology, home of his laws: any sufficiently advanced technology is indistinguishable from magic.",
+   "idea_zh": "Clarke 的未来学著作，“克拉克定律”的出处：任何足够先进的技术都与魔法无异。",
+   "also": [
+    "futures"
+   ],
+   "concept": "Clarke's three laws",
+   "concept_zh": "克拉克三定律",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/380579-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Profiles of the Future: An Inquiry into the Limits of the Possible (1962)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL17414W"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Arthur_C._Clarke_1965.jpg",
+     "kind": "portrait",
+     "credit": "Arthur C. Clarke, photo: ITU Pictures",
+     "licence": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Arthur_C._Clarke_1965.jpg"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "lem-1964-summa-technologiae",
+   "title": "Summa Technologiae",
+   "year": 1964,
+   "authors": "Stanisław Lem",
+   "field": "sftheory",
+   "sub": "futurology",
+   "kind": "book",
+   "venue": "Wydawnictwo Literackie",
+   "source_url": "https://mitpress.mit.edu/9780816675760/summa-technologiae/",
+   "idea_en": "Lem's treatise on the future of technology: virtual reality ('phantomatics'), artificial evolution and intelligence.",
+   "idea_zh": "Lem 关于技术未来的论著：虚拟现实（“幻象术”）、人工演化与人工智能。",
+   "also": [
+    "theory"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8542872-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Summa Technologiae (1964)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL109505W"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/St_Lem_resize.jpg",
+     "kind": "portrait",
+     "credit": "Stanisław Lem, photo: Courtesy of Lem's secretary, Wojciech Zemek. Resize and digital processing by Masur.",
+     "licence": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:St_Lem_resize.jpg"
+    }
+   ],
+   "verified": "page(bot-wall), openlibrary 2026-12-17"
+  },
+  {
+   "id": "ryman-2004-mundane-manifesto",
+   "title": "The Mundane Manifesto",
+   "year": 2004,
+   "authors": "Geoff Ryman et al.",
+   "field": "sftheory",
+   "sub": "futurology",
+   "kind": "essay",
+   "venue": "Clarion workshop (2002); SFGenics",
+   "source_url": "https://en.wikipedia.org/wiki/Mundane_science_fiction",
+   "idea_en": "A call for SF set on a believable near-future Earth, without faster-than-light travel or aliens.",
+   "idea_zh": "呼吁科幻把故事放在可信的近未来地球上：没有超光速旅行，也没有外星人。",
+   "concept": "mundane SF",
+   "concept_zh": "日常科幻",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/MarsGroundHabitat.jpg/1280px-MarsGroundHabitat.jpg",
+     "kind": "photo",
+     "credit": "NASA",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:MarsGroundHabitat.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Geoff_Ryman_at_%C3%85con_4_2010.jpg/1280px-Geoff_Ryman_at_%C3%85con_4_2010.jpg",
+     "kind": "portrait",
+     "credit": "Geoff Ryman, photo: Johan A",
+     "licence": "CC BY-SA 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Geoff_Ryman_at_%C3%85con_4_2010.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "asimov-1953-social-science-fiction",
+   "title": "Social Science Fiction",
+   "year": 1953,
+   "authors": "Isaac Asimov",
+   "field": "sftheory",
+   "sub": "futurology",
+   "kind": "essay",
+   "venue": "Modern Science Fiction: Its Meaning and Its Future (ed. Reginald Bretnor)",
+   "source_url": "https://en.wikipedia.org/wiki/Social_science_fiction",
+   "idea_en": "Asimov's essay on SF that extrapolates society, alongside his fictional science of psychohistory.",
+   "idea_zh": "Asimov 关于推演社会的科幻的文章，与他虚构的“心理史学”相呼应。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Isaac.Asimov01.jpg/1280px-Isaac.Asimov01.jpg",
+     "kind": "portrait",
+     "credit": "Isaac Asimov, photo: Phillip Leonian [1] from New York World-Telegram & Sun.[2]",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Isaac.Asimov01.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  }
+ ],
+ "leads": [],
+ "dropped": []
+}

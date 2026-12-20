@@ -1,0 +1,277 @@
+[
+ {
+  "title": "Sadie Plant & Nick Land, 'Cyberpositive' (1994)",
+  "why": "Said to appear in Matthew Fuller (ed.), Unnatural: Techno-theory for a Contaminated Culture (Underground, 1994); no publisher or catalogue record found.",
+  "batch": "hyperstition"
+ },
+ {
+  "title": "Nick Land, 'Meltdown' (1994)",
+  "why": "Circulated as a CCRU text and reprinted in Fanged Noumena (2011); no stable first-publication record found, so covered by the Fanged Noumena entry.",
+  "batch": "hyperstition"
+ },
+ {
+  "title": "Vincent Garton, 'Unconditional accelerationism as antipraxis' (2017)",
+  "why": "Founding text of u/acc, published on a personal blog that is no longer stable; only secondary citations (e.g. a Polish academic article) found.",
+  "batch": "hyperstition"
+ },
+ {
+  "title": "Robin Mackay, 'Nick Land: An Experiment in Inhumanism' (2012)",
+  "why": "Cited by Wikipedia from Divus (27 Feb 2013, archived); the Umělec 2012 appearance could not be confirmed.",
+  "batch": "hyperstition"
+ },
+ {
+  "title": "Delphi Carstens, 'Hyperstition' (2010)",
+  "why": "An essay on Xenopraxis cited by Wikipedia without a date; the 2009 Land interview is entered instead.",
+  "batch": "hyperstition"
+ },
+ {
+  "title": "Miskatonic Virtual University",
+  "why": "A semi-fictional CCRU institution; only CCRU archive pages describe it, so not entered as a group.",
+  "batch": "hyperstition"
+ },
+ {
+  "title": "Liu Cixin, The Wandering Earth and Chinese space-programme discourse",
+  "why": "No source found that documents influence on policy, only resemblance; left out.",
+  "batch": "hyperstition"
+ },
+ {
+  "title": "OpenAI 'Sky' voice and Her (2024)",
+  "why": "Well reported in news (Altman's 'her' post, Scarlett Johansson's statement, May 2024) but no stable non-paywalled source chosen yet; candidate milestone.",
+  "batch": "hyperstition"
+ },
+ {
+  "title": "Palmer Luckey / Ready Player One at Oculus; Magic Leap hiring Neal Stephenson (2014)",
+  "why": "Not verified against a primary source in this pass.",
+  "batch": "hyperstition"
+ },
+ {
+  "title": "SIGMA war games (1962–67)",
+  "why": "No Wikipedia article or official page found to source dates and organisers; left out.",
+  "batch": "institutions"
+ },
+ {
+  "title": "Atlantic Storm (2005)",
+  "why": "Wikipedia page exists but has no description; organiser page could not be loaded. Left out for now.",
+  "batch": "institutions"
+ },
+ {
+  "title": "George Chaplin, Glenn D. Paige (eds.), Hawaii 2000: Continuing Experiment in Anticipatory Democracy (University Press of Hawaii)",
+  "why": "Open Library has only the 2021 University of Hawaii Press reissue; the first-publication year (1973 from memory) could not be confirmed. Anticipatory democracy is entered through Bezold (1978).",
+  "batch": "methods"
+ },
+ {
+  "title": "Sohail Inayatullah (ed.), The Causal Layered Analysis (CLA) Reader (Tamkang University Press, 2004)",
+  "why": "No Open Library record, and the publisher/author pages (metafuture.org) refuse automated requests (406). CLA is entered through Inayatullah (1998).",
+  "batch": "methods"
+ },
+ {
+  "title": "Norman Henchey, 'Making sense of future studies', Alternatives 7(2): 24–28 (1978)",
+  "why": "Cited by Voros (2017) as the source of the possible/plausible/probable/preferable typology behind the futures cone; no online copy, catalogue record or DOI found to check it against.",
+  "batch": "methods"
+ },
+ {
+  "title": "Jerome C. Glenn, 'Futurizing teaching vs futures course', Social Science Record 9(3) (1972)",
+  "why": "Usually given as the first printed account of the futures wheel; not found in Crossref or any library catalogue I could reach. The wheel is entered through Glenn's FRM 3.0 chapter instead.",
+  "batch": "methods"
+ },
+ {
+  "title": "Ralph C. Lenz, Technological Forecasting (ASD-TDR-62-414, Wright-Patterson AFB, 1962)",
+  "why": "On the seed list as the first text on trend extrapolation and growth curves; the DTIC record could not be opened (403) and no other catalogue entry confirmed title and year.",
+  "batch": "methods"
+ },
+ {
+  "title": "Rockfellow, 'Wild cards: preparing for \"the big one\"', The Futurist (1994)",
+  "why": "No DOI or online copy found; wild cards are entered through Petersen (1997) and Hiltunen (2006).",
+  "batch": "methods"
+ },
+ {
+  "title": "Jay Forrester, 'Industrial dynamics: a major breakthrough for decision makers', Harvard Business Review 36(4) (1958)",
+  "why": "Earliest statement of system dynamics; Crossref only has a 2012 reprint chapter, and the HBR page was not checked. Mentioned in the description of Industrial Dynamics (1961).",
+  "batch": "methods"
+ },
+ {
+  "title": "Richard Slaughter's T-cycle (transformative cycle)",
+  "why": "Could not identify the original 1987 publication; left out.",
+  "batch": "methods"
+ },
+ {
+  "title": "Ged Davis, 'Scenarios as a tool for the 21st century' (Shell, 2002) and Shell, Scenarios: An Explorer's Guide (2003/2008)",
+  "why": "Shell has removed both from its site and no archived copy was located; Shell's practice is entered through Wack (1985) and Wilkinson & Kupers (2013, 2014).",
+  "batch": "methods"
+ },
+ {
+  "title": "Community visioning: Chattanooga Vision 2000 (1984), Oregon Shines (1989), Ames, A Guide to Community Visioning (1993)",
+  "why": "No primary source page found in the time available.",
+  "batch": "methods"
+ },
+ {
+  "title": "Warren Ziegler, imaging workshops 'A Mindbook for Imaging/Inventing a World Without Weapons' (1982)",
+  "why": "Could not confirm title and year in a catalogue; the imaging workshop is entered through Boulding (1988).",
+  "batch": "methods"
+ },
+ {
+  "title": "吴岩《科幻文学论纲》 (An Outline of Science Fiction Literature)",
+  "why": "Migrated from v1 as 重庆大学出版社 2015; the seed says 2011. Neither year nor publisher could be confirmed (Open Library has no record; Wikipedia and catalogue APIs were rate-limited). Re-add once a library record is found.",
+  "batch": "sfstudies"
+ },
+ {
+  "title": "吴岩《中国科幻文学沉思录》",
+  "why": "No catalogue record found; year and publisher unverified.",
+  "batch": "sfstudies"
+ },
+ {
+  "title": "刘慈欣谈科幻 (Liu Cixin on SF, essays)",
+  "why": "Collection not found in Open Library; Liu's essay is represented by its SFS translation, 'Beyond Narcissism' (2013).",
+  "batch": "sfstudies"
+ },
+ {
+  "title": "陈楸帆, 对“科幻现实主义”的再思考 (Rethinking science-fiction realism)",
+  "why": "Could not find the original venue or date; no Wikipedia access for 科幻现实主义. The term should get a concept record once the source is pinned down.",
+  "batch": "sfstudies"
+ },
+ {
+  "title": "飞氘《寂寞的伏兵》",
+  "why": "Could not identify the publication (essay or anthology title) or its date. Fei Dao's criticism is represented by 'Gloomy China' (SFS 2013).",
+  "batch": "sfstudies"
+ },
+ {
+  "title": "贾立元《现代与未知：晚清科幻小说研究》 (The Modern and the Unknown)",
+  "why": "Book confirmed by an SFS review (doi 10.1353/sfs.2022.0039) but year and publisher not confirmed.",
+  "batch": "sfstudies"
+ },
+ {
+  "title": "Ray Bradbury, 'People ask me to predict the future, when all I want to do is prevent it'",
+  "why": "Wikiquote cites the essay 'Beyond 1984: The People Machines' (1979); the original printing was not checked, so it is left out.",
+  "batch": "sfstudies"
+ },
+ {
+  "title": "Frederik Pohl, 'predict not the automobile but the traffic jam'",
+  "why": "No citable original source found (not on Pohl's Wikiquote page); left out.",
+  "batch": "sfstudies"
+ },
+ {
+  "title": "Octavia E. Butler, 'Positive Obsession' and 'A Few Rules for Predicting the Future' (Essence, 2000)",
+  "why": "First-publication details (Essence 1989 as 'Birth of a Writer'?; Essence May 2000) not confirmed in this pass.",
+  "batch": "sfstudies"
+ },
+ {
+  "title": "Bruce Sterling, 'Slipstream' (Science Fiction Eye 5, July 1989)",
+  "why": "SFE names the essay 'The Slipstream List'; exact title unresolved.",
+  "batch": "sfstudies"
+ },
+ {
+  "title": "Michael Moorcock's first New Worlds editorial (No. 142, May/June 1964)",
+  "why": "Issue confirmed by SFE; editorial title not confirmed.",
+  "batch": "sfstudies"
+ },
+ {
+  "title": "N. K. Jemisin, 2018 Hugo acceptance speech",
+  "why": "Transcript page (reactormag.com) is behind a bot wall; add with a checked URL.",
+  "batch": "sfstudies"
+ },
+ {
+  "title": "Samuel R. Delany, 'Racism and Science Fiction' (NYRSF, August 1998)",
+  "why": "nyrsf.com refuses automated requests; add once a stable URL is checked.",
+  "batch": "sfstudies"
+ },
+ {
+  "title": "Takayuki Tatsumi, 'Generations and Controversies: An Overview of Japanese Science Fiction, 1957–1997' (SFS 27(1), 2000)",
+  "why": "The Crossref record (10.1525/sfs.27.1.0105) has a malformed title; check on JSTOR before adding.",
+  "batch": "sfstudies"
+ },
+ {
+  "title": "Mingwei Song (ed.), Renditions 77/78 (2012), Chinese Science Fiction: Late Qing and the Contemporary",
+  "why": "Listed by SFE; add as a journal issue with a checked Renditions URL.",
+  "batch": "sfstudies"
+ },
+ {
+  "title": "Feral Robotic Dogs (Natalie Jeremijenko)",
+  "why": "Start year inconsistent: SIGGRAPH archive 2001–05, seed 2002; archived xdesign.ucsd.edu/feralrobots page gives no project date. Needs Jeremijenko's own dating.",
+  "batch": "speculative"
+ },
+ {
+  "title": "GraffitiWriter (Institute for Applied Autonomy)",
+  "why": "Only dated source is Ars Electronica 2000 (Award of Distinction); first showing/making year (1998?) not confirmed on the IAA's archived gw.html.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Utility Pets (Elio Caccavale)",
+  "why": "Caccavale's RADAR record says it began as his RCA Design Products MA thesis but gives no year; first dated show is Israel Museum 2005 (WMMNA post Jan 2005). 2003 unconfirmed.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Accessories for Lonely Men (Noam Toran)",
+  "why": "2001 per archived noamtoran.com, MoMA acquisition 2008 per Core77; no live project page or image found. Drafted the companion film Object for Lonely Men instead.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Edge Town (Ben Hooker, Shona Kitchen)",
+  "why": "No source found for the title, year or authors.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Human Beans (Mickael Charbonnel, Chris Vanstone)",
+  "why": "Not searched to a source in time; unverified.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Stelarc, Ping Body (1996) or Third Hand (1980)",
+  "why": "stelarc.org returned HTTP 500; Third Hand (1980) would be precursors anyway. Not drafted.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Heath Bunting (work)",
+  "why": "No single work chosen and verified; Heath Bunting has a Wikipedia page if a person/work record is wanted.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Hella Jongerius / Martí Guixé Droog pieces",
+  "why": "Kept Droog to two entries (Do Create, Tree-Trunk Bench) per the brief's cap.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Krzysztof Wodiczko, Homeless Vehicle Project (1988–89)",
+  "why": "Dated in Critical Vehicles contents; belongs to precursors (before 1990), not this sub.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Under Tomorrow's Sky (Liam Young, 2012, MU Eindhoven)",
+  "why": "liamyoung.org timed out; only a Blend Bureaux blog post confirms MU Eindhoven, Sept-Oct 2012. Needs the project page (liamyoung.org/projects/under-tomorrows-sky) or MU's page. Also check speculative2.py, which already has two Liam Young works.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Blood Lamp (Mike Thompson, 2007)",
+  "why": "Only 2009 press (LiveScience, Gizmodo) says 'built in 2007' at Design Academy Eindhoven. mike-thompson.com now belongs to a different Mike Thompson (a UI designer). No primary source found.",
+  "batch": "speculative"
+ },
+ {
+  "title": "HUMAN+: The Future of Our Species (Science Gallery Dublin, 15 Apr - 24 Jun 2011)",
+  "why": "Dates confirmed by a search summary of the Science Gallery listing and the Nature review (doi 10.1038/473451a), but sciencegallery.com/human now 404s and Wayback has no snapshot. Needs a working source page (CCCB 2015 page is the later tour).",
+  "batch": "speculative"
+ },
+ {
+  "title": "Biennale Internationale Design Saint-Étienne 2010",
+  "why": "The theme was 'Téléportation' (curator Constance Rubini), not 'Prediction'. 'Prédiction' was the largest exhibition inside it (we-make-money-not-art, 18 Dec 2010). Only blog and press sources; needs the biennale's own archive page.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Wellcome Collection shows of 2005–2015",
+  "why": "Not researched: the web search budget ran out.",
+  "batch": "speculative"
+ },
+ {
+  "title": "The Yes Men, SurvivaBall (2006)",
+  "why": "Skipped as instructed (the 'critical' worker drafts it).",
+  "batch": "speculative"
+ },
+ {
+  "title": "Asian speculative design 2005–2015 (Chinese exhibitions/teaching, Japanese/Korean/Taiwanese works)",
+  "why": "Only What If... (Beijing 2011), Takram's Shenu and BCL could be sourced. The web search budget ran out before others could be found.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Biopresence: image",
+  "why": "Drafted with sub 'critical', 2002 (BCL's own 'Since 2002'; the seed said 2004), but no image was found.",
+  "batch": "speculative"
+ }
+]

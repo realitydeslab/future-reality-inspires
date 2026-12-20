@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Three Horizons: the prevailing system declines, a transition rises and falls, an emerging pattern grows</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="ln" d="M80 430H740" marker-end="url(#arr)"/>
+  <path class="ln" d="M80 430V60" marker-end="url(#arr)"/>
+  <path class="ln-dash" d="M150 430V60"/>
+  <path class="sa" d="M90 110C300 110 420 300 720 390"/>
+  <path class="sb" d="M150 405C300 385 330 200 420 200C520 200 560 380 720 405"/>
+  <path class="sc" d="M90 405C380 395 480 130 720 100"/>
+  <circle class="fc" cx="185" cy="392" r="7"/><circle class="sc" cx="185" cy="392" r="7" stroke-width="1.5"/>
+  <circle class="fc" cx="235" cy="386" r="7"/><circle class="sc" cx="235" cy="386" r="7" stroke-width="1.5"/>
+  <circle class="fc" cx="285" cy="378" r="7"/><circle class="sc" cx="285" cy="378" r="7" stroke-width="1.5"/>
+  <text x="170" y="80" text-anchor="start" class="t-a" data-en="Horizon 1" data-zh="第一地平线">Horizon 1</text>
+  <text x="170" y="98" text-anchor="start" class="t-s" data-en="the prevailing system" data-zh="现行体系">the prevailing system</text>
+  <text x="420" y="166" text-anchor="middle" class="t-b" data-en="Horizon 2" data-zh="第二地平线">Horizon 2</text>
+  <text x="420" y="184" text-anchor="middle" class="t-s" data-en="transition" data-zh="过渡">transition</text>
+  <text x="720" y="64" text-anchor="end" class="t-c" data-en="Horizon 3" data-zh="第三地平线">Horizon 3</text>
+  <text x="720" y="82" text-anchor="end" class="t-s" data-en="the emerging pattern" data-zh="新兴模式">the emerging pattern</text>
+  <text x="300" y="414" text-anchor="start" class="t-s" data-en="pockets of the future in the present" data-zh="当下之中的未来口袋">pockets of the future in the present</text>
+  <text x="150" y="452" text-anchor="middle" data-en="now" data-zh="现在">now</text>
+  <text x="740" y="452" text-anchor="end" class="t-s" data-en="time" data-zh="时间">time</text>
+  <text x="92" y="52" text-anchor="start" class="t-s" data-en="prevalence" data-zh="主导程度">prevalence</text>
+  <text x="28" y="476" text-anchor="start" class="t-s" data-en="after Sharpe 2013; Curry &amp; Hodgson 2008" data-zh="据 Sharpe（2013）、Curry 与 Hodgson（2008）重绘">after Sharpe 2013; Curry &amp; Hodgson 2008</text>
+</svg>

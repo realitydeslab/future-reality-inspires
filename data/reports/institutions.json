@@ -1,0 +1,260 @@
+{
+ "guston-2014-understanding-anticipatory-governance": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "go-science-2017-futures-toolkit": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "government-2015-well-being-future-generations": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "prime-ministers-1993-government-report-future-finland": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "congress-1972-technology-assessment-act-1972": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Office of Technology Assessment"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "uk-government-1994-foresight-programme-uk": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "fuerth-2012-anticipatory-governance-practical-upgrades": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "school-futures-2021-features-effective-systemic-foresight": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "tonurist-2020-anticipatory-innovation-governance-shaping": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "habegger-2010-strategic-foresight-public-policy": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "georghiou-2008-handbook-technology-foresight-concepts": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "martin-1995-foresight-science-technology": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "miles-2010-development-technology-foresight-review": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "guston-2002-real-time-technology-assessment": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "cuhls-2003-from-forecasting-foresight-processes": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "boston-2016-governing-future-designing-democratic": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "brodie-1946-absolute-weapon-atomic-power": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "wohlstetter-1959-delicate-balance-terror": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kahn-1960-thermonuclear-war": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "On Thermonuclear War"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "vonreisswitz-1824-kriegsspiel": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Kriegsspiel"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "goldhamer-1959-some-observations-political-gaming": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "defense-1983-proud-prophet": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "perla-1990-art-wargaming-guide-professionals": [
+  {
+   "what": "year",
+   "mine": 1990,
+   "openlibrary": 2011,
+   "ol": "https://openlibrary.org/works/OL29233442W"
+  }
+ ],
+ "us-national-1997-global-trends": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "defence-2024-global-strategic-trends-out": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "transformation-2023-strategic-foresight-analysis-2023": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "schwartz-2003-abrupt-climate-change-scenario": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "wohlstetter-1962-pearl-harbor-warning-decision": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "heuer-1999-psychology-intelligence-analysis": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "uk-home-1980-protect-survive": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "strategies-2001-dark-winter": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "security-2018-clade-x": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "security-2019-event-201": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "qiao-1999-unrestricted-warfare": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "galison-1994-ontology-enemy-norbert-wiener": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "person:bernard-brodie": [
+  {
+   "what": "person-wiki",
+   "title": "Bernard Brodie (military strategist)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:albert-wohlstetter": [
+  {
+   "what": "person-wiki",
+   "title": "Albert Wohlstetter",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:roberta-wohlstetter": [
+  {
+   "what": "person-wiki",
+   "title": "Roberta Wohlstetter",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:thomas-schelling": [
+  {
+   "what": "person-wiki",
+   "title": "Thomas Schelling",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:andrew-marshall": [
+  {
+   "what": "person-wiki",
+   "title": "Andrew Marshall (foreign policy strategist)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:richards-j-heuer-jr": [
+  {
+   "what": "person-wiki",
+   "title": "Richards Heuer",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:mathew-j-burrows": [
+  {
+   "what": "no-portrait"
+  }
+ ]
+}

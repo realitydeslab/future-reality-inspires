@@ -1,0 +1,1459 @@
+{
+ "batch": "screen",
+ "works": [
+  {
+   "id": "melies-1902-trip-moon-le-voyage",
+   "title": "A Trip to the Moon (Le Voyage dans la Lune)",
+   "year": 1902,
+   "authors": "Georges Méliès",
+   "field": "screen",
+   "sub": "classic",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/A_Trip_to_the_Moon",
+   "idea_en": "The first science fiction film: a shell fired at the Moon's eye.",
+   "idea_zh": "第一部科幻电影：一枚炮弹击中月亮的眼睛。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Le_Voyage_dans_la_lune.jpg",
+     "kind": "photo",
+     "credit": "Georges Méliès",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Le_Voyage_dans_la_lune.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "lang-1927-metropolis",
+   "title": "Metropolis",
+   "year": 1927,
+   "authors": "Fritz Lang",
+   "field": "screen",
+   "sub": "classic",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Metropolis_(1927_film)",
+   "idea_en": "A vertical city of masters and workers and the robot Maria: the century's template of the future city.",
+   "idea_zh": "主人与工人分居上下的垂直城市，以及机器人玛丽亚：二十世纪“未来城市”的模板。",
+   "lenses": [
+    "city",
+    "ai"
+   ],
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Horst_von_Harbou_-_Metropolis_set_photograph_05.jpg",
+     "kind": "photo",
+     "credit": "Horst von Harbou",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Horst_von_Harbou_-_Metropolis_set_photograph_05.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "menzies-1936-things-come",
+   "title": "Things to Come",
+   "year": 1936,
+   "authors": "William Cameron Menzies (written by H. G. Wells)",
+   "field": "screen",
+   "sub": "classic",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Things_to_Come",
+   "idea_en": "Wells's future history on film: war, plague and a technocratic utopia launching to the Moon.",
+   "idea_zh": "Wells 的未来史被拍成电影：战争、瘟疫，以及向月球发射的技术官僚乌托邦。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/William_Cameron_Menzies_-_Mar_1925_EH.jpg",
+     "kind": "portrait",
+     "credit": "William Cameron Menzies, photo: Ritz-Carlton Pictures",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:William_Cameron_Menzies_-_Mar_1925_EH.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "wise-1951-day-earth-stood-still",
+   "title": "The Day the Earth Stood Still",
+   "year": 1951,
+   "authors": "Robert Wise",
+   "field": "screen",
+   "sub": "classic",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/The_Day_the_Earth_Stood_Still",
+   "idea_en": "An alien envoy and his robot warn Earth about nuclear weapons.",
+   "idea_zh": "一位外星使者和他的机器人警告地球人不要使用核武器。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/KlaatuandGortdepart.jpg",
+     "kind": "photo",
+     "credit": "20th Century Fox",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:KlaatuandGortdepart.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "marker-1962-la-jetee",
+   "title": "La Jetée",
+   "year": 1962,
+   "authors": "Chris Marker",
+   "field": "screen",
+   "sub": "classic",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/La_Jet%C3%A9e",
+   "idea_en": "A time-travel story told almost entirely in still photographs.",
+   "idea_zh": "一个几乎完全用静止照片讲述的时间旅行故事。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "wikipedia 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "La Jetée",
+     "year": 1962,
+     "description": "1962 French featurette"
+    }
+   }
+  },
+  {
+   "id": "godard-1965-alphaville",
+   "title": "Alphaville",
+   "year": 1965,
+   "authors": "Jean-Luc Godard",
+   "field": "screen",
+   "sub": "classic",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Alphaville_(film)",
+   "idea_en": "A city ruled by the computer Alpha 60, shot in 1960s Paris without sets.",
+   "idea_zh": "一座由电脑 Alpha 60 统治的城市，在 1960 年代的巴黎实景拍摄，没有布景。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Alphaville_%281965%29_-_US_movie_poster.jpg",
+     "kind": "photo",
+     "credit": "Pathe Contemporary Films",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Alphaville_(1965)_-_US_movie_poster.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "kubrick-1968-2001-space-odyssey",
+   "title": "2001: A Space Odyssey",
+   "year": 1968,
+   "authors": "Stanley Kubrick",
+   "field": "screen",
+   "sub": "classic",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey",
+   "idea_en": "From bone tool to HAL 9000 and the Star Child: a future designed with NASA advisers and real companies.",
+   "idea_zh": "从骨头工具到 HAL 9000 与星童：一个与 NASA 顾问和真实企业共同设计的未来。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=oR_e9y-bka0",
+    "credit": "Warner Bros."
+   },
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Photo_A_scene_from_2001._A_Space_Odyssey%2C_a_1968_film_directed_by_Stanley_Kubrick_1968_-_Touring_Club_Italiano_04_0826.jpg/1280px-Photo_A_scene_from_2001._A_Space_Odyssey%2C_a_1968_film_directed_by_Stanley_Kubrick_1968_-_Touring_Club_Italiano_04_0826.jpg",
+     "kind": "photo",
+     "credit": "Unknown authorUnknown author",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Photo_A_scene_from_2001._A_Space_Odyssey,_a_1968_film_directed_by_Stanley_Kubrick_1968_-_Touring_Club_Italiano_04_0826.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "tarkovsky-1972-solaris",
+   "title": "Solaris",
+   "year": 1972,
+   "authors": "Andrei Tarkovsky",
+   "field": "screen",
+   "sub": "classic",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Solaris_(1972_film)",
+   "idea_en": "Tarkovsky's adaptation of Lem: the ocean returns the dead to the scientists who orbit it.",
+   "idea_zh": "Tarkovsky 改编自 Lem：海洋把死者送回绕它运行的科学家身边。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Solaris_crew_February_1972.jpg/1280px-Solaris_crew_February_1972.jpg",
+     "kind": "photo",
+     "credit": "Главархив Москвы",
+     "licence": "CC BY 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Solaris_crew_February_1972.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "tarkovsky-1979-stalker",
+   "title": "Stalker",
+   "year": 1979,
+   "authors": "Andrei Tarkovsky",
+   "field": "screen",
+   "sub": "classic",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Stalker_(1979_film)",
+   "idea_en": "Three men cross the Zone to reach a room that grants wishes.",
+   "idea_zh": "三个人穿越“禁区”，去寻找一间能实现愿望的房间。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/%D0%A1%D1%82%D0%B0%D0%BB%D0%BA%D0%B5%D1%80_logo.png",
+     "kind": "photo",
+     "credit": "Andrei Tarkovsky",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%82%D0%B0%D0%BB%D0%BA%D0%B5%D1%80_logo.png"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "scott-1979-alien",
+   "title": "Alien",
+   "year": 1979,
+   "authors": "Ridley Scott",
+   "field": "screen",
+   "sub": "classic",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Alien_(film)",
+   "idea_en": "The 'used future' of a working-class spaceship and H. R. Giger's creature.",
+   "idea_zh": "工人阶级飞船的“用旧了的未来”，以及 H. R. Giger 设计的异形。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Alien_logo.jpeg",
+     "kind": "photo",
+     "credit": "Pierpao",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Alien_logo.jpeg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "scott-1982-blade-runner",
+   "title": "Blade Runner",
+   "year": 1982,
+   "authors": "Ridley Scott",
+   "field": "screen",
+   "sub": "classic",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Blade_Runner",
+   "idea_en": "Rain-soaked Los Angeles 2019 and replicants who want more life: the look of cyberpunk.",
+   "idea_zh": "雨中的 2019 年洛杉矶，以及想要更多生命的复制人：赛博朋克的样貌。",
+   "lenses": [
+    "city",
+    "ai"
+   ],
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=qoEyZoOTtss",
+    "credit": "Warner Bros. Entertainment"
+   },
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Blade_Runner_box.svg/1280px-Blade_Runner_box.svg.png",
+     "kind": "photo",
+     "credit": "Jialxv",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Blade_Runner_box.svg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "gilliam-1985-brazil",
+   "title": "Brazil",
+   "year": 1985,
+   "authors": "Terry Gilliam",
+   "field": "screen",
+   "sub": "classic",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Brazil_(1985_film)",
+   "idea_en": "A retro-futurist bureaucracy of ducts and forms.",
+   "idea_zh": "一个由管道与表格构成的复古未来官僚体制。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Terry_Gilliam_%2832703418337%29_CROPPED.jpg",
+     "kind": "portrait",
+     "credit": "Terry Gilliam, photo: Greg2600",
+     "licence": "CC BY-SA 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Terry_Gilliam_(32703418337)_CROPPED.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "cameron-1984-terminator",
+   "title": "The Terminator",
+   "year": 1984,
+   "authors": "James Cameron",
+   "field": "screen",
+   "sub": "classic",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/The_Terminator",
+   "idea_en": "Skynet's killer robot sent back in time: the popular image of hostile AI.",
+   "idea_zh": "天网派回过去的杀手机器人：大众心目中敌对 AI 的形象。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/The_Terminator_%28logo%29.svg/1280px-The_Terminator_%28logo%29.svg.png",
+     "kind": "photo",
+     "credit": "Vectorized by Amberrock",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:The_Terminator_(logo).svg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "fassbinder-1973-world-wire-welt-am",
+   "title": "World on a Wire (Welt am Draht)",
+   "year": 1973,
+   "authors": "Rainer Werner Fassbinder",
+   "field": "screen",
+   "sub": "classic",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/World_on_a_Wire",
+   "idea_en": "A two-part TV film about a simulated world inside a computer, decades before The Matrix.",
+   "idea_zh": "一部两集电视电影：讲述电脑中的模拟世界，比《黑客帝国》早了几十年。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/PER51895_061.jpg/1280px-PER51895_061.jpg",
+     "kind": "portrait",
+     "credit": "Rainer Werner Fassbinder, photo: Gorup de Besanez",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:PER51895_061.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "otomo-1988-akira",
+   "title": "Akira",
+   "year": 1988,
+   "authors": "Katsuhiro Otomo",
+   "field": "screen",
+   "sub": "cyber",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Akira_(1988_film)",
+   "idea_en": "Neo-Tokyo 2019, psychic power and the city's collapse; an anime milestone.",
+   "idea_zh": "2019 年的新东京、超能力与城市的崩塌：动画的里程碑。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Akira_film_logo.svg/1280px-Akira_film_logo.svg.png",
+     "kind": "photo",
+     "credit": "™/®Katsuhiro Otomo/KODANSHA/Akira Committee",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Akira_film_logo.svg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "oshii-1995-ghost-shell",
+   "title": "Ghost in the Shell",
+   "year": 1995,
+   "authors": "Mamoru Oshii",
+   "field": "screen",
+   "sub": "cyber",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Ghost_in_the_Shell_(1995_film)",
+   "idea_en": "A cyborg agent hunts the Puppet Master, an AI born in the net.",
+   "idea_zh": "一位赛博格特工追捕诞生于网络的 AI“傀儡师”。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Ghost_in_the_Shell_logo_%281995_film%29.svg/1280px-Ghost_in_the_Shell_logo_%281995_film%29.svg.png",
+     "kind": "photo",
+     "credit": "™/®Production I.G/Masamune Shirow",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Ghost_in_the_Shell_logo_(1995_film).svg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "lisberger-1982-tron",
+   "title": "Tron",
+   "year": 1982,
+   "authors": "Steven Lisberger",
+   "field": "screen",
+   "sub": "cyber",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Tron",
+   "idea_en": "A programmer is digitised into the computer: an early image of cyberspace.",
+   "idea_zh": "一位程序员被数字化进入电脑：赛博空间的早期图像。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/TRON_%2817182966611%29.jpg/1280px-TRON_%2817182966611%29.jpg",
+     "kind": "photo",
+     "credit": "Tony Webster from Portland, Oregon, United States",
+     "licence": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:TRON_(17182966611).jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "wachowskis-1999-matrix",
+   "title": "The Matrix",
+   "year": 1999,
+   "authors": "The Wachowskis",
+   "field": "screen",
+   "sub": "cyber",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/The_Matrix",
+   "idea_en": "Reality as a simulation run by machines; 'red pill' entered the language.",
+   "idea_zh": "现实是机器运行的模拟；“红色药丸”进入了日常语言。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=tGgCqGm_6Hs",
+    "credit": "Warner Bros. Rewind"
+   },
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/The.Matrix.glmatrix.1.png",
+     "kind": "photo",
+     "credit": "Jamie Zawinski (program); Church of emacs (screenshot)",
+     "licence": "Attribution",
+     "source": "https://commons.wikimedia.org/wiki/File:The.Matrix.glmatrix.1.png"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "nakamura-1998-serial-experiments-lain",
+   "title": "Serial Experiments Lain",
+   "year": 1998,
+   "authors": "Ryūtarō Nakamura (director), Chiaki J. Konaka (writer)",
+   "field": "screen",
+   "sub": "cyber",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Serial_Experiments_Lain",
+   "idea_en": "A girl dissolves into the Wired: an anime about networked identity.",
+   "idea_zh": "一个女孩消融进“Wired”网络：一部关于网络身份的动画。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Serial_Experiments_Lain_official_logo.svg/1280px-Serial_Experiments_Lain_official_logo.svg.png",
+     "kind": "photo",
+     "credit": "™/®Triangle Staff/Pioneer LDC/NBCUniversal Entertainment Japan",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Serial_Experiments_Lain_official_logo.svg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "weir-1998-truman-show",
+   "title": "The Truman Show",
+   "year": 1998,
+   "authors": "Peter Weir",
+   "field": "screen",
+   "sub": "cyber",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/The_Truman_Show",
+   "idea_en": "A man discovers his whole life is a staged TV world.",
+   "idea_zh": "一个人发现自己的一生都是被布置好的电视世界。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/The_Truman_Show.png",
+     "kind": "photo",
+     "credit": "Unknown authorUnknown author",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:The_Truman_Show.png"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "kon-2006-paprika",
+   "title": "Paprika",
+   "year": 2006,
+   "authors": "Satoshi Kon",
+   "field": "screen",
+   "sub": "cyber",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Paprika_(2006_film)",
+   "idea_en": "A device lets therapists enter dreams, until dreams leak into reality.",
+   "idea_zh": "一台设备让治疗师进入梦境，直到梦境渗入现实。",
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Paprika (2006 film)",
+     "year": 2006,
+     "description": "2006 Japanese anime film"
+    }
+   }
+  },
+  {
+   "id": "niccol-1997-gattaca",
+   "title": "Gattaca",
+   "year": 1997,
+   "authors": "Andrew Niccol",
+   "field": "screen",
+   "sub": "near",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Gattaca",
+   "idea_en": "A genetically ranked society and a man who fakes his genome.",
+   "idea_zh": "一个按基因分级的社会，以及一个伪造自己基因组的人。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Gattaca.jpg",
+     "kind": "photo",
+     "credit": "Unknown authorUnknown author",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Gattaca.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "spielberg-2002-minority-report",
+   "title": "Minority Report",
+   "year": 2002,
+   "authors": "Steven Spielberg",
+   "field": "screen",
+   "sub": "near",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Minority_Report",
+   "idea_en": "Precrime, gestural interfaces and personalised ads, designed with a futurist think tank.",
+   "idea_zh": "犯罪预防、手势界面与个性化广告，与未来学者智库共同设计。",
+   "also": [
+    "designfiction"
+   ],
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Steven_Spielberg_2025.jpg/1280px-Steven_Spielberg_2025.jpg",
+     "kind": "portrait",
+     "credit": "Steven Spielberg, photo: Raph_PH",
+     "licence": "CC BY 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Steven_Spielberg_2025.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "cuaron-2006-children-men",
+   "title": "Children of Men",
+   "year": 2006,
+   "authors": "Alfonso Cuarón",
+   "field": "screen",
+   "sub": "near",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Children_of_Men",
+   "idea_en": "Britain in 2027, after two decades of human infertility; a near future built from the present.",
+   "idea_zh": "人类不育二十年后的 2027 年英国：一个由当下构建出来的近未来。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Children_of_Men_Baby.JPG/1280px-Children_of_Men_Baby.JPG",
+     "kind": "photo",
+     "credit": "FR",
+     "licence": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Children_of_Men_Baby.JPG"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "stanton-2008-wall-e",
+   "title": "WALL-E",
+   "year": 2008,
+   "authors": "Andrew Stanton (Pixar)",
+   "field": "screen",
+   "sub": "near",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/WALL-E",
+   "idea_en": "A trash-compacting robot on an abandoned Earth; humans live as passengers of a cruise ship.",
+   "idea_zh": "被遗弃的地球上一台压缩垃圾的机器人；人类成了一艘游轮上的乘客。",
+   "lenses": [
+    "ecology",
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/WALL%C2%B7E_Logo.svg/1280px-WALL%C2%B7E_Logo.svg.png",
+     "kind": "photo",
+     "credit": "Pixar Animation Studios, Walt Disney Pictures",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:WALL%C2%B7E_Logo.svg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "rivera-2008-sleep-dealer",
+   "title": "Sleep Dealer",
+   "year": 2008,
+   "authors": "Alex Rivera",
+   "field": "screen",
+   "sub": "near",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Sleep_Dealer",
+   "idea_en": "Mexican workers plug into the US via remote-labour 'nodes': a Latinx future of globalised work.",
+   "idea_zh": "墨西哥工人通过远程劳动“节点”接入美国：全球化劳动的拉丁裔未来。",
+   "also": [
+    "futurisms"
+   ],
+   "lenses": [
+    "decolonial"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Alex_Rivera.jpg",
+     "kind": "portrait",
+     "credit": "Alex Rivera, photo: Rixia1",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Alex_Rivera.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "kahiu-2009-pumzi",
+   "title": "Pumzi",
+   "year": 2009,
+   "authors": "Wanuri Kahiu",
+   "field": "screen",
+   "sub": "near",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Pumzi",
+   "idea_en": "A Kenyan short film about a seed and a scientist in a post-water-war Africa.",
+   "idea_zh": "一部肯尼亚短片：水战争之后的非洲，一颗种子和一位科学家。",
+   "also": [
+    "futurisms"
+   ],
+   "lenses": [
+    "black",
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Wanuri_Kahiu.png/1280px-Wanuri_Kahiu.png",
+     "kind": "portrait",
+     "credit": "Wanuri Kahiu, photo: World Economic Forum",
+     "licence": "CC BY 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Wanuri_Kahiu.png"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "brooker-2011-black-mirror",
+   "title": "Black Mirror",
+   "year": 2011,
+   "authors": "Charlie Brooker",
+   "field": "screen",
+   "sub": "near",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Black_Mirror",
+   "idea_en": "An anthology series of near-future technologies turned against their users.",
+   "idea_zh": "一部选集剧：近未来技术反过来对付它们的使用者。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Black_Mirror_%28British_TV_series%29_logo.svg/1280px-Black_Mirror_%28British_TV_series%29_logo.svg.png",
+     "kind": "photo",
+     "credit": "Zeppotron (2011–2013)\nHouse of Tomorrow (2014–2019)\nBroke & Bones (2023–present)",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Black_Mirror_(British_TV_series)_logo.svg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "jonze-2013-her",
+   "title": "Her",
+   "year": 2013,
+   "authors": "Spike Jonze",
+   "field": "screen",
+   "sub": "near",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Her_(2013_film)",
+   "idea_en": "A man falls in love with his operating system: a soft, warm near future without screens.",
+   "idea_zh": "一个男人爱上他的操作系统：一个柔和、温暖、几乎没有屏幕的近未来。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Her_Premiere_NYFF_2013.jpg/1280px-Her_Premiere_NYFF_2013.jpg",
+     "kind": "photo",
+     "credit": "aphrodite-in-nyc from new york city",
+     "licence": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Her_Premiere_NYFF_2013.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "garland-2014-ex-machina",
+   "title": "Ex Machina",
+   "year": 2014,
+   "authors": "Alex Garland",
+   "field": "screen",
+   "sub": "near",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Ex_Machina_(film)",
+   "idea_en": "A Turing test that becomes a test of the tester.",
+   "idea_zh": "一场图灵测试变成了对测试者的测试。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Logo_ex_machina.png",
+     "kind": "photo",
+     "credit": "Lemilio775",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Logo_ex_machina.png"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "villeneuve-2016-arrival",
+   "title": "Arrival",
+   "year": 2016,
+   "authors": "Denis Villeneuve",
+   "field": "screen",
+   "sub": "near",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Arrival_(film)",
+   "idea_en": "Learning an alien language changes how the linguist experiences time.",
+   "idea_zh": "学习一种外星语言，改变了语言学家对时间的体验。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Arrival_2016_Film.png",
+     "kind": "photo",
+     "credit": "Paramount Pictures",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Arrival_2016_Film.png"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "villeneuve-2017-blade-runner-2049",
+   "title": "Blade Runner 2049",
+   "year": 2017,
+   "authors": "Denis Villeneuve",
+   "field": "screen",
+   "sub": "near",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Blade_Runner_2049",
+   "idea_en": "Thirty years later: a replicant blade runner and his holographic companion.",
+   "idea_zh": "三十年后：一个复制人银翼杀手和他的全息伴侣。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Blade-runner-2049-logo_2.png",
+     "kind": "photo",
+     "credit": "Warner Bros. / Sony Pictures",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Blade-runner-2049-logo_2.png"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "coogler-2018-black-panther",
+   "title": "Black Panther",
+   "year": 2018,
+   "authors": "Ryan Coogler",
+   "field": "screen",
+   "sub": "near",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Black_Panther_(film)",
+   "idea_en": "Wakanda, an African nation never colonised: Afrofuturism in a blockbuster.",
+   "idea_zh": "从未被殖民的非洲国家瓦坎达：大片中的非洲未来主义。",
+   "also": [
+    "futurisms"
+   ],
+   "lenses": [
+    "black"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Black_Panther_Logo_Black.svg/1280px-Black_Panther_Logo_Black.svg.png",
+     "kind": "photo",
+     "credit": "Walt Disney Studios Motion Pictures",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Black_Panther_Logo_Black.svg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "gwo-2019-wandering-earth",
+   "title": "The Wandering Earth",
+   "year": 2019,
+   "authors": "Frant Gwo",
+   "field": "screen",
+   "sub": "near",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/The_Wandering_Earth",
+   "idea_en": "China's first big-budget SF film, from Liu Cixin's novella.",
+   "idea_zh": "中国第一部大制作科幻电影，改编自刘慈欣的中篇小说。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Frant_Gwo_2023.jpg",
+     "kind": "portrait",
+     "credit": "Frant Gwo, photo: 中国新闻社",
+     "licence": "CC BY 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Frant_Gwo_2023.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "williams-2021-neptune-frost",
+   "title": "Neptune Frost",
+   "year": 2021,
+   "authors": "Saul Williams, Anisia Uzeyman",
+   "field": "screen",
+   "sub": "near",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Neptune_Frost",
+   "idea_en": "An Afrofuturist musical about coltan miners and a hacker collective in Burundi.",
+   "idea_zh": "一部非洲未来主义音乐片：布隆迪的钶钽铁矿工人与黑客集体。",
+   "lenses": [
+    "black"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/SaulWilliams.jpg/1280px-SaulWilliams.jpg",
+     "kind": "portrait",
+     "credit": "Saul Williams, photo: Wikimedia Commons",
+     "licence": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:SaulWilliams.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "kogonada-2021-after-yang",
+   "title": "After Yang",
+   "year": 2021,
+   "authors": "Kogonada",
+   "field": "screen",
+   "sub": "near",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/After_Yang",
+   "idea_en": "A family mourns their broken android son and finds his memories.",
+   "idea_zh": "一家人哀悼坏掉的仿生人儿子，并发现了他的记忆。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "After Yang",
+     "year": 2021,
+     "description": "2021 American film by Kogonada"
+    }
+   }
+  },
+  {
+   "id": "davies-2019-years-years",
+   "title": "Years and Years",
+   "year": 2019,
+   "authors": "Russell T Davies",
+   "field": "screen",
+   "sub": "near",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Years_and_Years_(TV_series)",
+   "idea_en": "A Manchester family through fifteen years of near-future British politics.",
+   "idea_zh": "一个曼彻斯特家庭穿越十五年的近未来英国政治。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Years_and_Years_logo.png/1280px-Years_and_Years_logo.png",
+     "kind": "photo",
+     "credit": "AytoEru",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Years_and_Years_logo.png"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "shedroff-2012-make-it-so-interaction",
+   "title": "Make It So: Interaction Design Lessons from Science Fiction",
+   "year": 2012,
+   "authors": "Nathan Shedroff, Christopher Noessel",
+   "field": "screen",
+   "sub": "design",
+   "kind": "book",
+   "venue": "Rosenfeld Media",
+   "source_url": "https://rosenfeldmedia.com/books/make-it-so/",
+   "idea_en": "What interaction designers can learn from the interfaces of SF films and TV.",
+   "idea_zh": "交互设计师能从科幻影视的界面中学到什么。",
+   "also": [
+    "designfiction"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://rm-media.nyc3.digitaloceanspaces.com/wp-content/uploads/2023/04/11-make-it-so-scaled.jpg",
+     "kind": "cover",
+     "credit": "© Rosenfeld Media",
+     "licence": "© Rosenfeld Media, from the publisher page",
+     "source": "https://rosenfeldmedia.com/books/make-it-so/"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/8690262-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Make It So: Interaction Design Lessons from Science Fiction (2012)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19885223W"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-17"
+  },
+  {
+   "id": "kirby-2011-lab-coats-hollywood-science",
+   "title": "Lab Coats in Hollywood: Science, Scientists, and Cinema",
+   "year": 2011,
+   "authors": "David A. Kirby",
+   "field": "screen",
+   "sub": "design",
+   "kind": "book",
+   "venue": "MIT Press",
+   "source_url": "https://openlibrary.org/works/OL15632392W",
+   "idea_en": "How science consultants shape films and how films shape science.",
+   "idea_zh": "科学顾问如何塑造电影，电影又如何塑造科学。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9502664-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Lab Coats in Hollywood: Science, Scientists, and Cinema (2011)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL15632392W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "mcdowell-1999-minority-report-think-tank",
+   "title": "Minority Report think tank",
+   "year": 1999,
+   "authors": "Alex McDowell, Steven Spielberg, with Peter Schwartz, Stewart Brand, Jaron Lanier et al.",
+   "field": "screen",
+   "sub": "design",
+   "kind": "artefact",
+   "venue": "DreamWorks / 20th Century Fox",
+   "source_url": "https://en.wikipedia.org/wiki/Minority_Report",
+   "idea_en": "A three-day summit of futurists convened to design the world of 2054 before the film was shot.",
+   "idea_zh": "开拍之前召集未来学者开了三天会，设计 2054 年的世界。",
+   "also": [
+    "designfiction",
+    "experiential"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Alex_McDowell_FMX_2012.jpg/1280px-Alex_McDowell_FMX_2012.jpg",
+     "kind": "portrait",
+     "credit": "Alex McDowell, photo: Julian Herzog (Website)",
+     "licence": "CC BY 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Alex_McDowell_FMX_2012.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "underkoffler-2010-john-underkoffler-pointing-future",
+   "title": "John Underkoffler: Pointing to the future of UI",
+   "year": 2010,
+   "authors": "John Underkoffler",
+   "field": "screen",
+   "sub": "design",
+   "kind": "video",
+   "venue": "TED",
+   "source_url": "https://www.ted.com/talks/john_underkoffler_pointing_to_the_future_of_ui",
+   "idea_en": "The scientific adviser of Minority Report demonstrates g-speak, the real interface built from the film's.",
+   "idea_zh": "《少数派报告》的科学顾问演示 g-speak：根据电影界面做出来的真实界面。",
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=b6YTQJVzwlI",
+    "credit": "TED"
+   },
+   "images": [
+    {
+     "url": "https://pi.tedcdn.com/r/pe.tedcdn.com/images/ted/174124_800x600.jpg?u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&c=1050%2C550&w=1050",
+     "kind": "og",
+     "credit": "© ted.com",
+     "licence": "© ted.com, from the project page",
+     "source": "https://www.ted.com/talks/john_underkoffler_pointing_to_the_future_of_ui"
+    }
+   ],
+   "verified": "page 2026-12-17"
+  },
+  {
+   "id": "james-2015-gravitational-lensing-by-spinning",
+   "title": "Gravitational lensing by spinning black holes in astrophysics, and in the movie Interstellar",
+   "year": 2015,
+   "authors": "Oliver James, Eugénie von Tunzelmann, Paul Franklin, Kip S. Thorne",
+   "field": "screen",
+   "sub": "design",
+   "kind": "paper",
+   "venue": "Classical and Quantum Gravity 32",
+   "source_url": "",
+   "idea_en": "The visual-effects code built for Interstellar's black hole produced a peer-reviewed physics paper.",
+   "idea_zh": "为《星际穿越》黑洞制作的视觉特效代码，产出了一篇同行评审的物理论文。",
+   "paper": {
+    "doi": "10.1088/0264-9381/32/6/065001",
+    "arxiv": "",
+    "venue": "Classical and Quantum Gravity 32",
+    "title": "Gravitational lensing by spinning black holes in astrophysics, and in the movie Interstellar",
+    "url": "https://doi.org/10.1088/0264-9381/32/6/065001"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "mead-1979-sentinel",
+   "title": "Sentinel",
+   "year": 1979,
+   "authors": "Syd Mead",
+   "field": "screen",
+   "sub": "design",
+   "kind": "book",
+   "venue": "Dragon's Dream",
+   "source_url": "https://openlibrary.org/works/OL4821223W",
+   "idea_en": "The 'visual futurist' of Blade Runner and Tron, whose industrial-design renderings defined how futures look.",
+   "idea_zh": "《银翼杀手》与《电子世界争霸战》的“视觉未来主义者”，他的工业设计效果图定义了未来的样子。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/13262971-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Sentinel (1987)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL4821223W"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Syd_Mead_LF.JPG",
+     "kind": "portrait",
+     "credit": "Syd Mead, photo: lukeford.net",
+     "licence": "CC BY-SA 2.5",
+     "source": "https://commons.wikimedia.org/wiki/File:Syd_Mead_LF.JPG"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "noessel-2001-sci-fi-interfaces",
+   "title": "Sci-fi interfaces",
+   "year": 2001,
+   "authors": "Christopher Noessel",
+   "field": "screen",
+   "sub": "design",
+   "kind": "project",
+   "venue": "scifiinterfaces.com",
+   "source_url": "https://scifiinterfaces.com/",
+   "idea_en": "A long-running blog that reviews the interfaces of SF films as if they were real products.",
+   "idea_zh": "一个长期运营的博客，把科幻电影中的界面当作真实产品来评测。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvaTAud3AuY29tXC9zY2lmaWludGVyZmFjZXMuY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDIyXC8xMlwvY2hyaXNub19zY2ktZmlfaW50ZXJmYWNlc181NWVjYjc4Ni00ZGJmLTRhYmEtYmM3OS0yNzJlZGVmMmQ0NWEucG5nP2ZpdD0xMDI0JTJDMTAyNCZzc2w9MSIsInR4dCI6IlNjaS1maSBpbnRlcmZhY2VzIiwidGVtcGxhdGUiOiJlZGdlIiwiZm9udCI6IiIsImJsb2dfaWQiOjM4MDE1NzE2fQ.KG0QDpmBRwOCWTzuPE5do5gkToDK26QX8RCYHYYxl_QMQ",
+     "kind": "og",
+     "credit": "© Sci-fi interfaces",
+     "licence": "© Sci-fi interfaces, from the project page",
+     "source": "https://scifiinterfaces.com/"
+    }
+   ],
+   "verified": "page 2026-12-17"
+  },
+  {
+   "id": "studio-2010-territory-studio",
+   "title": "Territory Studio",
+   "year": 2010,
+   "authors": "Territory Studio",
+   "field": "screen",
+   "sub": "design",
+   "kind": "project",
+   "venue": "Territory Studio",
+   "source_url": "https://territorystudio.com/",
+   "idea_en": "Studio behind the screen graphics of Blade Runner 2049, The Martian and Ex Machina.",
+   "idea_zh": "为《银翼杀手 2049》《火星救援》《机械姬》制作屏幕图形的工作室。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://territorystudio.com/wp-content/uploads/2018/09/TerritoryStudio_BR_WSp_00064.jpg",
+     "kind": "og",
+     "credit": "© Territory Studio",
+     "licence": "© Territory Studio, from the project page",
+     "source": "https://territorystudio.com/"
+    }
+   ],
+   "verified": "page 2026-12-17"
+  },
+  {
+   "id": "spector-2000-deus-ex",
+   "title": "Deus Ex",
+   "year": 2000,
+   "authors": "Warren Spector (Ion Storm)",
+   "field": "screen",
+   "sub": "media",
+   "kind": "game",
+   "venue": "Eidos Interactive",
+   "source_url": "https://en.wikipedia.org/wiki/Deus_Ex_(video_game)",
+   "idea_en": "A cyberpunk conspiracy game of augmentation, surveillance and AI governance.",
+   "idea_zh": "一款关于人体增强、监控与 AI 治理的赛博朋克阴谋游戏。",
+   "lenses": [
+    "play",
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Warren_Spector_GDC_2023_%28cropped%29.jpg",
+     "kind": "portrait",
+     "credit": "Warren Spector, photo: Official GDC",
+     "licence": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Warren_Spector_GDC_2023_(cropped).jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "cage-2018-detroit-become-human",
+   "title": "Detroit: Become Human",
+   "year": 2018,
+   "authors": "David Cage (Quantic Dream)",
+   "field": "screen",
+   "sub": "media",
+   "kind": "game",
+   "venue": "Sony Interactive Entertainment",
+   "source_url": "https://en.wikipedia.org/wiki/Detroit:_Become_Human",
+   "idea_en": "Androids in 2038 Detroit gain awareness; players choose their path to rights.",
+   "idea_zh": "2038 年底特律的仿生人觉醒；玩家为它们选择通往权利的道路。",
+   "lenses": [
+    "play",
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Detroit-become-human-logo.png",
+     "kind": "photo",
+     "credit": "Quantic Dream",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Detroit-become-human-logo.png"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "cdprojekt-2020-cyberpunk-2077",
+   "title": "Cyberpunk 2077",
+   "year": 2020,
+   "authors": "CD Projekt Red",
+   "field": "screen",
+   "sub": "media",
+   "kind": "game",
+   "venue": "CD Projekt",
+   "source_url": "https://en.wikipedia.org/wiki/Cyberpunk_2077",
+   "idea_en": "An open-world Night City adapted from Mike Pondsmith's tabletop game.",
+   "idea_zh": "改编自 Mike Pondsmith 桌游的开放世界“夜之城”。",
+   "lenses": [
+    "play",
+    "city"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Cyberpunk_2077_logo.svg/1280px-Cyberpunk_2077_logo.svg.png",
+     "kind": "photo",
+     "credit": "CD Projekt RED",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Cyberpunk_2077_logo.svg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "kraftwerk-1978-man-machine",
+   "title": "The Man-Machine",
+   "year": 1978,
+   "authors": "Kraftwerk",
+   "field": "screen",
+   "sub": "media",
+   "kind": "music",
+   "venue": "Kling Klang / EMI",
+   "source_url": "https://en.wikipedia.org/wiki/The_Man-Machine",
+   "idea_en": "Kraftwerk's album of robots, metropolis and the human as machine.",
+   "idea_zh": "Kraftwerk 关于机器人、大都市与“人即机器”的专辑。",
+   "also": [
+    "futurisms"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Die_Mensch-Maschine_cover_2009.jpg/1280px-Die_Mensch-Maschine_cover_2009.jpg",
+     "kind": "photo",
+     "credit": "Kraftwerk, Parlophone",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Die_Mensch-Maschine_cover_2009.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "coney-1974-space-is-place",
+   "title": "Space Is the Place",
+   "year": 1974,
+   "authors": "John Coney, starring Sun Ra",
+   "field": "screen",
+   "sub": "media",
+   "kind": "film",
+   "venue": "North American Star System",
+   "source_url": "https://en.wikipedia.org/wiki/Space_Is_the_Place",
+   "idea_en": "Sun Ra proposes to transport Black Americans to a new planet through music.",
+   "idea_zh": "Sun Ra 提议用音乐把美国黑人运往一颗新的星球。",
+   "also": [
+    "futurisms"
+   ],
+   "lenses": [
+    "black"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "wikipedia 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Space Is the Place",
+     "year": 1974,
+     "description": "1974 American film"
+    }
+   }
+  },
+  {
+   "id": "bjork-1999-all-is-full-love",
+   "title": "All Is Full of Love",
+   "year": 1999,
+   "authors": "Björk, directed by Chris Cunningham",
+   "field": "screen",
+   "sub": "media",
+   "kind": "music",
+   "venue": "One Little Indian",
+   "source_url": "https://en.wikipedia.org/wiki/All_Is_Full_of_Love",
+   "idea_en": "Two robots in love, assembled by machines: the music video as tender machine future.",
+   "idea_zh": "两个相爱的机器人被机器组装：音乐录影带里温柔的机器未来。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=9JE6rUwfckI",
+    "credit": "Björk: Music Video 4K"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "monae-2018-dirty-computer",
+   "title": "Dirty Computer",
+   "year": 2018,
+   "authors": "Janelle Monáe",
+   "field": "screen",
+   "sub": "media",
+   "kind": "music",
+   "venue": "Wondaland / Bad Boy / Atlantic",
+   "source_url": "https://en.wikipedia.org/wiki/Dirty_Computer",
+   "idea_en": "An 'emotion picture' and album about memory-erasing authorities and queer Black freedom.",
+   "idea_zh": "一部“情感电影”与专辑：关于抹除记忆的当局与酷儿黑人的自由。",
+   "also": [
+    "futurisms"
+   ],
+   "lenses": [
+    "black",
+    "feminist"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Janelle_Monae_Paris_Fashion_Week_Autumn_Winter_2019_%28cropped%29.jpg/1280px-Janelle_Monae_Paris_Fashion_Week_Autumn_Winter_2019_%28cropped%29.jpg",
+     "kind": "portrait",
+     "credit": "Janelle Monáe, photo: Myles Kalus Anak Jihem",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Janelle_Monae_Paris_Fashion_Week_Autumn_Winter_2019_(cropped).jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  }
+ ],
+ "leads": [],
+ "dropped": []
+}

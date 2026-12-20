@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Pace layers: fashion, commerce, infrastructure, governance, culture and nature, from fast to slow</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="fc" fill-opacity="0.06" d="M90 70Q400 36 650 70V132Q400 98 90 132Z"/>
+  <path class="ln-soft" d="M90 70Q400 36 650 70"/>
+  <text x="370" y="89" text-anchor="middle" data-en="Fashion" data-zh="时尚">Fashion</text>
+  <path class="fc" fill-opacity="0.13" d="M90 132Q400 98 650 132V194Q400 160 90 194Z"/>
+  <path class="ln-soft" d="M90 132Q400 98 650 132"/>
+  <text x="370" y="151" text-anchor="middle" data-en="Commerce" data-zh="商业">Commerce</text>
+  <path class="fc" fill-opacity="0.20" d="M90 194Q400 160 650 194V256Q400 222 90 256Z"/>
+  <path class="ln-soft" d="M90 194Q400 160 650 194"/>
+  <text x="370" y="213" text-anchor="middle" data-en="Infrastructure" data-zh="基础设施">Infrastructure</text>
+  <path class="fc" fill-opacity="0.27" d="M90 256Q400 222 650 256V318Q400 284 90 318Z"/>
+  <path class="ln-soft" d="M90 256Q400 222 650 256"/>
+  <text x="370" y="275" text-anchor="middle" data-en="Governance" data-zh="治理">Governance</text>
+  <path class="fc" fill-opacity="0.34" d="M90 318Q400 284 650 318V380Q400 346 90 380Z"/>
+  <path class="ln-soft" d="M90 318Q400 284 650 318"/>
+  <text x="370" y="337" text-anchor="middle" data-en="Culture" data-zh="文化">Culture</text>
+  <path class="fc" fill-opacity="0.41" d="M90 380Q400 346 650 380V442Q400 408 90 442Z"/>
+  <path class="ln-soft" d="M90 380Q400 346 650 380"/>
+  <text x="370" y="399" text-anchor="middle" data-en="Nature" data-zh="自然">Nature</text>
+  <path class="ln-soft" d="M90 442Q400 408 650 442"/>
+  <path class="ln" d="M700 80V430" marker-end="url(#arr)"/>
+  <text x="700" y="62" text-anchor="middle" class="t-h" data-en="fast" data-zh="快">fast</text>
+  <text x="700" y="456" text-anchor="middle" class="t-h" data-en="slow" data-zh="慢">slow</text>
+  <text x="716" y="130" text-anchor="start" class="t-s" data-en="proposes" data-zh="提议">proposes</text>
+  <text x="716" y="148" text-anchor="start" class="t-s" data-en="learns" data-zh="学习">learns</text>
+  <text x="716" y="380" text-anchor="start" class="t-s" data-en="disposes" data-zh="裁决">disposes</text>
+  <text x="716" y="398" text-anchor="start" class="t-s" data-en="remembers" data-zh="记忆">remembers</text>
+  <text x="28" y="476" text-anchor="start" class="t-s" data-en="after Brand 1999" data-zh="据 Brand（1999）重绘">after Brand 1999</text>
+</svg>

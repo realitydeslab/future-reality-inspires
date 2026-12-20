@@ -1,0 +1,5476 @@
+{
+ "batch": "sfstudies",
+ "works": [
+  {
+   "id": "suvin-1972-poetics-science-fiction-genre",
+   "title": "On the Poetics of the Science Fiction Genre",
+   "year": 1972,
+   "authors": "Darko Suvin",
+   "field": "sfstudies",
+   "sub": "poetics",
+   "kind": "paper",
+   "venue": "College English 34(3)",
+   "source_url": "",
+   "idea_en": "Defines SF as the literature of cognitive estrangement: a strange world made plausible by reason.",
+   "idea_zh": "把科幻定义为“认知陌生化”的文学：一个陌生的世界借理性变得可信。",
+   "concept": "cognitive estrangement",
+   "concept_zh": "认知陌生化",
+   "description": "Suvin's essay gave academic SF criticism its founding definition: SF is distinguished by the interaction of estrangement and cognition. Almost every later theory of the genre starts by agreeing or arguing with it.",
+   "description_zh": "Suvin 这篇文章为学院派科幻批评提供了奠基性的定义：科幻的特征在于陌生化与认知的相互作用。此后几乎所有的类型理论都从赞同或反驳它开始。",
+   "paper": {
+    "doi": "10.2307/375141",
+    "arxiv": "",
+    "venue": "College English 34(3)",
+    "title": "On the Poetics of the Science Fiction Genre",
+    "url": "https://doi.org/10.2307/375141"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "suvin-1979-metamorphoses-science-fiction-poetics",
+   "title": "Metamorphoses of Science Fiction: On the Poetics and History of a Literary Genre",
+   "year": 1979,
+   "authors": "Darko Suvin",
+   "field": "sfstudies",
+   "sub": "poetics",
+   "kind": "book",
+   "venue": "Yale University Press",
+   "source_url": "https://openlibrary.org/works/OL4239435W",
+   "idea_en": "Suvin's book-length theory of SF, built around the novum, the new thing a story turns on, and a history from More to Čapek.",
+   "idea_zh": "Suvin 的科幻理论专著，围绕“新奇”（novum）这一故事赖以成立的新事物展开，并梳理从 More 到 Čapek 的历史。",
+   "concept": "novum",
+   "concept_zh": "新奇（novum）",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9979936-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Metamorphoses of Science Fiction: On the Poetics and History of a Literary Genre (1979)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL4239435W"
+    }
+   ],
+   "verified": "openlibrary, sfe(novum) 2026-12-18"
+  },
+  {
+   "id": "jameson-2005-archaeologies-future-desire-called",
+   "title": "Archaeologies of the Future: The Desire Called Utopia and Other Science Fictions",
+   "year": 2005,
+   "authors": "Fredric Jameson",
+   "field": "sfstudies",
+   "sub": "poetics",
+   "kind": "book",
+   "venue": "Verso",
+   "source_url": "https://openlibrary.org/works/OL71495W",
+   "idea_en": "Utopias and SF read as ways of registering the limits of what the present can imagine.",
+   "idea_zh": "把乌托邦与科幻读作记录“当下能想象什么”之极限的方式。",
+   "also": [
+    "utopia",
+    "theory"
+   ],
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/895609-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Archaeologies of the Future: The Desire Called Utopia and Other Science Fictions (2005)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL71495W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "jameson-1982-progress-versus-utopia-can",
+   "title": "Progress Versus Utopia; or, Can We Imagine the Future?",
+   "year": 1982,
+   "authors": "Fredric Jameson",
+   "field": "sfstudies",
+   "sub": "poetics",
+   "kind": "paper",
+   "venue": "Science Fiction Studies 9(2)",
+   "source_url": "",
+   "idea_en": "SF's deepest function is to show our incapacity to imagine the future, and so to defamiliarise the present.",
+   "idea_zh": "科幻最深的功能，是暴露我们无力想象未来，从而让当下变得陌生。",
+   "also": [
+    "theory"
+   ],
+   "paper": {
+    "doi": "10.1525/sfs.9.2.0147",
+    "arxiv": "",
+    "venue": "Science Fiction Studies 9(2)",
+    "title": "Progress Versus Utopia; or, Can We Imagine the Future?",
+    "url": "https://doi.org/10.1525/sfs.9.2.0147"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "delany-1977-jewel-hinged-jaw-notes",
+   "title": "The Jewel-Hinged Jaw: Notes on the Language of Science Fiction",
+   "year": 1977,
+   "authors": "Samuel R. Delany",
+   "field": "sfstudies",
+   "sub": "poetics",
+   "kind": "book",
+   "venue": "Dragon Press",
+   "source_url": "https://openlibrary.org/works/OL56827W",
+   "idea_en": "Delany's essays on how SF sentences mean differently; 'About 5,750 Words' calls this the genre's subjunctivity.",
+   "idea_zh": "Delany 论科幻句子如何以不同方式产生意义；《About 5,750 Words》称之为科幻的“虚拟语气性”。",
+   "concept": "subjunctivity",
+   "concept_zh": "虚拟语气性",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9277556-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Jewel-Hinged Jaw: Notes on the Language of Science Fiction (1977)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL56827W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "delany-1984-starboard-wine-more-notes",
+   "title": "Starboard Wine: More Notes on the Language of Science Fiction",
+   "year": 1984,
+   "authors": "Samuel R. Delany",
+   "field": "sfstudies",
+   "sub": "poetics",
+   "kind": "book",
+   "venue": "Dragon Press",
+   "source_url": "https://openlibrary.org/works/OL56814W",
+   "idea_en": "Delany's second book of criticism, on reading protocols that set SF apart from literary fiction.",
+   "idea_zh": "Delany 的第二部批评文集，讨论使科幻有别于纯文学的阅读规约。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/14776196-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Starboard Wine: More Notes on the Language of Science Fiction (1984)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL56814W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "freedman-2000-critical-theory-science-fiction",
+   "title": "Critical Theory and Science Fiction",
+   "year": 2000,
+   "authors": "Carl Freedman",
+   "field": "sfstudies",
+   "sub": "poetics",
+   "kind": "book",
+   "venue": "Wesleyan University Press",
+   "source_url": "https://openlibrary.org/works/OL493924W",
+   "idea_en": "SF as the genre closest to critical theory, through its cognitive and estranging form.",
+   "idea_zh": "科幻凭借认知与陌生化的形式，成为最接近批判理论的类型。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/1554959-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Critical Theory and Science Fiction (2000)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL493924W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "csicseryronay-2008-seven-beauties-science-fiction",
+   "title": "The Seven Beauties of Science Fiction",
+   "year": 2008,
+   "authors": "Istvan Csicsery-Ronay Jr.",
+   "field": "sfstudies",
+   "sub": "poetics",
+   "kind": "book",
+   "venue": "Wesleyan University Press",
+   "source_url": "https://openlibrary.org/works/OL11984304W",
+   "idea_en": "Seven 'beauties' of SF thinking: fictive neology, fictive novums, future history, imaginary science, the sublime, the grotesque and the Technologiade.",
+   "idea_zh": "科幻思维的七种“美”：虚构新词、虚构新奇、未来史、想象的科学、崇高、怪诞与技术史诗。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/14388454-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Seven Beauties of Science Fiction (2008)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL11984304W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "sontag-1965-imagination-disaster",
+   "title": "The Imagination of Disaster",
+   "year": 1965,
+   "authors": "Susan Sontag",
+   "field": "sfstudies",
+   "sub": "poetics",
+   "kind": "essay",
+   "venue": "Commentary",
+   "source_url": "https://www.commentary.org/articles/susan-sontag/the-imagination-of-disaster/",
+   "idea_en": "Sontag on 1950s SF films as an aesthetics of destruction and an inadequate response to the bomb.",
+   "idea_zh": "Sontag 论 1950 年代科幻电影：一种毁灭的美学，以及对原子弹的不充分回应。",
+   "also": [
+    "screen"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "The Imagination of Disaster – Commentary Magazine",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "scholes-1975-structural-fabulation-essay-fiction",
+   "title": "Structural Fabulation: An Essay on Fiction of the Future",
+   "year": 1975,
+   "authors": "Robert Scholes",
+   "field": "sfstudies",
+   "sub": "poetics",
+   "kind": "book",
+   "venue": "University of Notre Dame Press",
+   "source_url": "https://openlibrary.org/works/OL2680066W",
+   "idea_en": "Names a fiction that offers 'a world clearly and radically discontinuous' from ours, yet confronts that world in cognitive terms.",
+   "idea_zh": "提出“结构性寓言”：呈现一个与我们的世界明显断裂的世界，却以认知的方式与之对质。",
+   "concept": "structural fabulation",
+   "concept_zh": "结构性寓言",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/4472177-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Structural Fabulation: An Essay on Fiction of the Future (1975)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL2680066W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "scholes-1977-science-fiction-history-science",
+   "title": "Science Fiction: History, Science, Vision",
+   "year": 1977,
+   "authors": "Robert Scholes, Eric S. Rabkin",
+   "field": "sfstudies",
+   "sub": "poetics",
+   "kind": "book",
+   "venue": "Oxford University Press",
+   "source_url": "https://openlibrary.org/works/OL17420127W",
+   "idea_en": "An early university textbook that gave SF a history, a guide to its science and readings of ten novels.",
+   "idea_zh": "早期的大学科幻教材：一段类型史、一份科学指南与十部小说的细读。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8567038-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Science Fiction: History, Science, Vision (2009)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL17420127W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "todorov-1970-introduction-la-litterature-fantastique",
+   "title": "Introduction à la littérature fantastique (The Fantastic: A Structural Approach to a Literary Genre)",
+   "year": 1970,
+   "authors": "Tzvetan Todorov",
+   "field": "sfstudies",
+   "sub": "poetics",
+   "kind": "book",
+   "venue": "Éditions du Seuil",
+   "source_url": "https://openlibrary.org/works/OL466654W",
+   "idea_en": "Defines the fantastic as the reader's hesitation between natural and supernatural explanations; SF scholars took up and argued with the model.",
+   "idea_zh": "把“奇幻”定义为读者在自然与超自然解释之间的犹疑；科幻研究者沿用并争论这一模型。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8373848-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Introduction à la littérature fantastique (The Fantastic: A Structural Approach to a Literary Genre) (1970)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL466654W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "hume-1984-fantasy-mimesis-responses-reality",
+   "title": "Fantasy and Mimesis: Responses to Reality in Western Literature",
+   "year": 1984,
+   "authors": "Kathryn Hume",
+   "field": "sfstudies",
+   "sub": "poetics",
+   "kind": "book",
+   "venue": "Methuen",
+   "source_url": "https://openlibrary.org/works/OL21266430W",
+   "idea_en": "Treats fantasy and mimesis as two impulses present in all literature, not as separate genres.",
+   "idea_zh": "把幻想与摹仿看作一切文学中并存的两种冲动，而非两个类型。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/14154603-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Fantasy and Mimesis: Responses to Reality in Western Literature (2014)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL21266430W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "broderick-1995-reading-by-starlight-postmodern",
+   "title": "Reading by Starlight: Postmodern Science Fiction",
+   "year": 1995,
+   "authors": "Damien Broderick",
+   "field": "sfstudies",
+   "sub": "poetics",
+   "kind": "book",
+   "venue": "Routledge",
+   "source_url": "https://openlibrary.org/works/OL85815W",
+   "idea_en": "SF read through the 'megatext', the shared stock of icons and ideas that every new story draws on and alters.",
+   "idea_zh": "通过“巨文本”阅读科幻：每个新故事都借用并改写的共享意象与观念库。",
+   "concept": "megatext",
+   "concept_zh": "巨文本",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/263202-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Reading by Starlight: Postmodern Science Fiction (1994)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL85815W"
+    }
+   ],
+   "verified": "openlibrary, sfe(sf_megatext) 2026-12-18"
+  },
+  {
+   "id": "rieder-2010-defining-sf-not-genre",
+   "title": "On Defining SF, or Not: Genre Theory, SF, and History",
+   "year": 2010,
+   "authors": "John Rieder",
+   "field": "sfstudies",
+   "sub": "poetics",
+   "kind": "paper",
+   "venue": "Science Fiction Studies 37(2)",
+   "source_url": "",
+   "idea_en": "Argues that SF is not a fixed essence but a historical process, made by the communities that name and use it.",
+   "idea_zh": "主张科幻不是固定的本质，而是一个历史过程，由命名并使用它的群体共同造就。",
+   "paper": {
+    "doi": "10.1525/sfs.37.2.0191",
+    "arxiv": "",
+    "venue": "Science Fiction Studies 37(2)",
+    "title": "On Defining SF, or Not: Genre Theory, SF, and History",
+    "url": "https://doi.org/10.1525/sfs.37.2.0191"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "rieder-2017-science-fiction-mass-cultural",
+   "title": "Science Fiction and the Mass Cultural Genre System",
+   "year": 2017,
+   "authors": "John Rieder",
+   "field": "sfstudies",
+   "sub": "poetics",
+   "kind": "book",
+   "venue": "Wesleyan University Press",
+   "source_url": "https://openlibrary.org/works/OL19916555W",
+   "idea_en": "Places SF inside the mass-market genre system of the early twentieth century rather than in a lineage of literary ancestors.",
+   "idea_zh": "把科幻放回二十世纪初大众市场的类型体系中，而不是一条文学祖先的谱系里。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8740000-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Science Fiction and the Mass Cultural Genre System (2017)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19916555W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "chu-2011-do-metaphors-dream-literal",
+   "title": "Do Metaphors Dream of Literal Sleep? A Science-Fictional Theory of Representation",
+   "year": 2011,
+   "authors": "Seo-Young Chu",
+   "field": "sfstudies",
+   "sub": "poetics",
+   "kind": "book",
+   "venue": "Harvard University Press",
+   "source_url": "https://openlibrary.org/works/OL17375106W",
+   "idea_en": "SF as a high-intensity realism that literalises what ordinary language can only say in metaphor.",
+   "idea_zh": "把科幻看作一种高强度的现实主义：把日常语言只能隐喻说出的东西字面化。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/7453163-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Do Metaphors Dream of Literal Sleep? A Science-Fictional Theory of Representation (2011)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL17375106W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "mendlesohn-2008-rhetorics-fantasy",
+   "title": "Rhetorics of Fantasy",
+   "year": 2008,
+   "authors": "Farah Mendlesohn",
+   "field": "sfstudies",
+   "sub": "poetics",
+   "kind": "book",
+   "venue": "Wesleyan University Press",
+   "source_url": "https://openlibrary.org/works/OL19650306W",
+   "idea_en": "Sorts fantasy by how the reader enters the fantastic world: portal-quest, immersive, intrusion and liminal.",
+   "idea_zh": "按读者进入奇幻世界的方式为奇幻分类：门户—探险、沉浸、入侵与阈限。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8566077-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Rhetorics of Fantasy (2013)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19650306W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "lem-1984-microworlds-writings-science-fiction",
+   "title": "Microworlds: Writings on Science Fiction and Fantasy",
+   "year": 1984,
+   "authors": "Stanisław Lem",
+   "field": "sfstudies",
+   "sub": "poetics",
+   "kind": "book",
+   "venue": "Harcourt Brace Jovanovich",
+   "source_url": "https://openlibrary.org/works/OL17744403W",
+   "idea_en": "Lem's essays, edited by Franz Rottensteiner, attacking the poverty of most Western SF and praising its exceptions.",
+   "idea_zh": "Lem 的评论集（Franz Rottensteiner 编），痛批多数西方科幻的贫乏，也赞赏少数例外。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8024932-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Microworlds: Writings on Science Fiction and Fantasy (1984)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL17744403W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "amis-1960-new-maps-hell-survey",
+   "title": "New Maps of Hell: A Survey of Science Fiction",
+   "year": 1960,
+   "authors": "Kingsley Amis",
+   "field": "sfstudies",
+   "sub": "poetics",
+   "kind": "book",
+   "venue": "Harcourt, Brace",
+   "source_url": "https://openlibrary.org/works/OL1863569W",
+   "idea_en": "Princeton lectures by a mainstream novelist that took SF seriously as social satire and warning.",
+   "idea_zh": "一位主流小说家在普林斯顿的讲座，把科幻当作社会讽刺与警示认真对待。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8428635-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of New Maps of Hell: A Survey of Science Fiction (1960)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1863569W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "russ-1971-wearing-out-genre-materials",
+   "title": "The Wearing Out of Genre Materials",
+   "year": 1971,
+   "authors": "Joanna Russ",
+   "field": "sfstudies",
+   "sub": "poetics",
+   "kind": "paper",
+   "venue": "College English 33(1)",
+   "source_url": "",
+   "idea_en": "Genre tropes age from innocence through plausibility to decadence; Russ asks what SF does once its ideas are worn out.",
+   "idea_zh": "类型素材会从天真经由可信走向颓废；Russ 追问科幻的点子被用旧之后该怎么办。",
+   "lenses": [
+    "feminist"
+   ],
+   "paper": {
+    "doi": "10.58680/ce197118810",
+    "arxiv": "",
+    "venue": "College English 33(1)",
+    "title": "The Wearing Out of Genre Materials",
+    "url": "https://doi.org/10.58680/ce197118810"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "sfe(russ_joanna) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "russ-1975-towards-aesthetic-science-fiction",
+   "title": "Towards an Aesthetic of Science Fiction",
+   "year": 1975,
+   "authors": "Joanna Russ",
+   "field": "sfstudies",
+   "sub": "poetics",
+   "kind": "paper",
+   "venue": "Science Fiction Studies 2(2)",
+   "source_url": "",
+   "idea_en": "SF is didactic and quasi-medieval in form, so it needs criticism different from that of realist fiction.",
+   "idea_zh": "科幻在形式上是说教的、近乎中世纪的，因此需要不同于现实主义小说的批评。",
+   "lenses": [
+    "feminist"
+   ],
+   "paper": {
+    "doi": "10.1525/sfs.2.2.0112",
+    "arxiv": "",
+    "venue": "Science Fiction Studies 2(2)",
+    "title": "Towards an Aesthetic of Science Fiction",
+    "url": "https://doi.org/10.1525/sfs.2.2.0112"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "angenot-1979-absent-paradigm-introduction-semiotics",
+   "title": "The Absent Paradigm: An Introduction to the Semiotics of Science Fiction",
+   "year": 1979,
+   "authors": "Marc Angenot",
+   "field": "sfstudies",
+   "sub": "poetics",
+   "kind": "paper",
+   "venue": "Science Fiction Studies 6(1)",
+   "source_url": "",
+   "idea_en": "Reading SF means inferring an absent world from the signs in the text; Angenot calls it the absent paradigm.",
+   "idea_zh": "读科幻就是从文本中的符号推断一个缺席的世界；Angenot 称之为“缺席的范式”。",
+   "concept": "absent paradigm",
+   "concept_zh": "缺席的范式",
+   "paper": {
+    "doi": "10.1525/sfs.6.1.0009",
+    "arxiv": "",
+    "venue": "Science Fiction Studies 6(1)",
+    "title": "The Absent Paradigm: An Introduction to the Semiotics of Science Fiction",
+    "url": "https://doi.org/10.1525/sfs.6.1.0009"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "wolfe-1979-known-unknown-iconography-science",
+   "title": "The Known and the Unknown: The Iconography of Science Fiction",
+   "year": 1979,
+   "authors": "Gary K. Wolfe",
+   "field": "sfstudies",
+   "sub": "poetics",
+   "kind": "book",
+   "venue": "Kent State University Press",
+   "source_url": "https://openlibrary.org/works/OL5257155W",
+   "idea_en": "SF's icons (the spaceship, the city, the wasteland, the robot, the monster) as images that mediate the known and the unknown.",
+   "idea_zh": "科幻的图像学：飞船、城市、荒原、机器人与怪物，作为连接已知与未知的意象。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/4798261-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Known and the Unknown: The Iconography of Science Fiction (1979)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL5257155W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "wolfe-2011-evaporating-genres-essays-fantastic",
+   "title": "Evaporating Genres: Essays on Fantastic Literature",
+   "year": 2011,
+   "authors": "Gary K. Wolfe",
+   "field": "sfstudies",
+   "sub": "poetics",
+   "kind": "book",
+   "venue": "Wesleyan University Press",
+   "source_url": "https://openlibrary.org/works/OL5257154W",
+   "idea_en": "Argues that SF, fantasy and horror are dissolving into one another and into the mainstream.",
+   "idea_zh": "认为科幻、奇幻与恐怖正在相互溶解，也溶入主流文学。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/14263371-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Evaporating Genres: Essays on Fantastic Literature (2011)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL5257154W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "luckhurst-1994-many-deaths-science-fiction",
+   "title": "The Many Deaths of Science Fiction: A Polemic",
+   "year": 1994,
+   "authors": "Roger Luckhurst",
+   "field": "sfstudies",
+   "sub": "poetics",
+   "kind": "paper",
+   "venue": "Science Fiction Studies 21(1)",
+   "source_url": "",
+   "idea_en": "A polemic against the recurring announcements that SF is dead, and what they reveal about the genre's insecurity.",
+   "idea_zh": "一篇檄文，反驳一再出现的“科幻已死”宣告，并揭示其背后的类型焦虑。",
+   "paper": {
+    "doi": "10.1525/sfs.21.1.0035",
+    "arxiv": "",
+    "venue": "Science Fiction Studies 21(1)",
+    "title": "The Many Deaths of Science Fiction: A Polemic",
+    "url": "https://doi.org/10.1525/sfs.21.1.0035"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kincaid-2003-origins-genre",
+   "title": "On the Origins of Genre",
+   "year": 2003,
+   "authors": "Paul Kincaid",
+   "field": "sfstudies",
+   "sub": "poetics",
+   "kind": "paper",
+   "venue": "Extrapolation 44(4)",
+   "source_url": "",
+   "idea_en": "Genre as a web of family resemblances: SF is 'what we point to when we say it'.",
+   "idea_zh": "把类型看作家族相似的网络：科幻就是“我们指着说它是科幻的东西”。",
+   "paper": {
+    "doi": "10.3828/extr.2003.44.4.04",
+    "arxiv": "",
+    "venue": "Extrapolation 44(4)",
+    "title": "On the Origins of Genre",
+    "url": "https://doi.org/10.3828/extr.2003.44.4.04"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "shaviro-2016-discognition",
+   "title": "Discognition",
+   "year": 2016,
+   "authors": "Steven Shaviro",
+   "field": "sfstudies",
+   "sub": "poetics",
+   "kind": "book",
+   "venue": "Repeater Books",
+   "source_url": "https://openlibrary.org/works/OL21120881W",
+   "idea_en": "Reads SF stories as thought experiments about sentience, from alien minds to artificial intelligence.",
+   "idea_zh": "把科幻故事读作关于感知与意识的思想实验，从外星心智到人工智能。",
+   "also": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Discognition",
+     "authors": [
+      "Steven Shaviro"
+     ],
+     "year": 2016,
+     "url": "https://openlibrary.org/works/OL21120881W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "vint-2014-science-fiction-guide-perplexed",
+   "title": "Science Fiction: A Guide for the Perplexed",
+   "year": 2014,
+   "authors": "Sherryl Vint",
+   "field": "sfstudies",
+   "sub": "poetics",
+   "kind": "book",
+   "venue": "Bloomsbury",
+   "source_url": "https://www.bloomsburycollections.com/monograph?docid=b-9781472593894",
+   "idea_en": "A short introduction to how SF has been defined, read and theorised, organised by critical approach.",
+   "idea_zh": "按批评路径组织的简明导论：科幻如何被定义、阅读与理论化。",
+   "status": "other",
+   "collections": [
+    "start"
+   ],
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "Bloomsbury Collections - A Guide for the Perplexed",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "vint-2021-science-fiction-mit-press",
+   "title": "Science Fiction (MIT Press Essential Knowledge)",
+   "year": 2021,
+   "authors": "Sherryl Vint",
+   "field": "sfstudies",
+   "sub": "poetics",
+   "kind": "book",
+   "venue": "MIT Press",
+   "source_url": "https://doi.org/10.7551/mitpress/11841.001.0001",
+   "idea_en": "A pocket introduction that treats SF as a way of thinking about science, technology and social change.",
+   "idea_zh": "一本口袋书导论，把科幻当作思考科学、技术与社会变迁的方式。",
+   "status": "other",
+   "images": [],
+   "verified": "page(bot-wall) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "roberts-2000-science-fiction-new-critical",
+   "title": "Science Fiction (The New Critical Idiom)",
+   "year": 2000,
+   "authors": "Adam Roberts",
+   "field": "sfstudies",
+   "sub": "poetics",
+   "kind": "book",
+   "venue": "Routledge",
+   "source_url": "https://openlibrary.org/works/OL13251814W",
+   "idea_en": "A student guide to SF's definitions and its key tropes: the novum, the alien, the machine, gender.",
+   "idea_zh": "面向学生的科幻导读：定义与核心母题，包括新奇、外星人、机器与性别。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/1218868-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Science Fiction (The New Critical Idiom) (2000)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL13251814W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "mullen-1973-science-fiction-studies",
+   "title": "Science Fiction Studies",
+   "year": 1973,
+   "authors": "R. D. Mullen, Darko Suvin (founders)",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "journal",
+   "venue": "DePauw University",
+   "source_url": "https://www.depauw.edu/sfs/",
+   "idea_en": "The leading academic journal of SF criticism, founded in 1973 by R. D. Mullen and Darko Suvin.",
+   "idea_zh": "由 R. D. Mullen 与 Darko Suvin 于 1973 年创办的科幻批评主要学术期刊。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "page(bot-wall), sfe(science_fiction_studies) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "clute-2011-encyclopedia-science-fiction-third",
+   "title": "The Encyclopedia of Science Fiction (third edition, online)",
+   "year": 2011,
+   "authors": "John Clute, David Langford, Graham Sleight (eds.)",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "project",
+   "venue": "SFE Ltd / Gollancz",
+   "source_url": "https://sf-encyclopedia.com/",
+   "idea_en": "The standard reference work on SF, first printed in 1979 and free online since 2011.",
+   "idea_zh": "科幻的标准参考书，1979 年初版，2011 年起免费在线。",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://sf-encyclopedia.com/static/img/sfe.png",
+     "kind": "og",
+     "credit": "© sf-encyclopedia.com",
+     "licence": "© sf-encyclopedia.com, from the project page",
+     "source": "https://sf-encyclopedia.com/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "roberts-2005-history-science-fiction",
+   "title": "The History of Science Fiction",
+   "year": 2005,
+   "authors": "Adam Roberts",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "book",
+   "venue": "Palgrave Macmillan",
+   "source_url": "https://openlibrary.org/works/OL7989084W",
+   "idea_en": "A history of SF from ancient voyages to the present, arguing it arose from a Protestant scientific imagination.",
+   "idea_zh": "一部从古代游记到当代的科幻史，认为科幻源于新教的科学想象。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/200518-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The History of Science Fiction (2005)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL7989084W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "aldiss-1973-billion-year-spree-true",
+   "title": "Billion Year Spree: The True History of Science Fiction",
+   "year": 1973,
+   "authors": "Brian W. Aldiss",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "book",
+   "venue": "Doubleday / Weidenfeld & Nicolson",
+   "source_url": "https://openlibrary.org/works/OL892502W",
+   "idea_en": "Traces SF to Mary Shelley's Frankenstein and defines it as the search for humanity's status in the universe.",
+   "idea_zh": "把科幻追溯到 Mary Shelley 的《弗兰肯斯坦》，并定义为探寻人类在宇宙中地位的写作。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/7950511-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Billion Year Spree: The True History of Science Fiction (1973)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL892502W"
+    }
+   ],
+   "verified": "openlibrary, sfe(definitions_of_sf) 2026-12-18"
+  },
+  {
+   "id": "luckhurst-2005-science-fiction-cultural-history",
+   "title": "Science Fiction (Cultural History of Literature)",
+   "year": 2005,
+   "authors": "Roger Luckhurst",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "book",
+   "venue": "Polity Press",
+   "source_url": "https://openlibrary.org/works/OL2634780W",
+   "idea_en": "A cultural history that ties SF from the 1880s on to mass literacy and the spread of technology.",
+   "idea_zh": "一部文化史，把 1880 年代以来的科幻与大众识字和技术普及联系起来。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/483233-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Science Fiction (Cultural History of Literature) (2005)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL2634780W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "luckhurst-2017-science-fiction-literary-history",
+   "title": "Science Fiction: A Literary History",
+   "year": 2017,
+   "authors": "Roger Luckhurst (ed.)",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "book",
+   "venue": "British Library Publishing",
+   "source_url": "https://openlibrary.org/works/OL2634780W",
+   "idea_en": "Eight scholars tell the history of SF from its nineteenth-century roots to the present.",
+   "idea_zh": "八位学者讲述从十九世纪源头至今的科幻史。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/483233-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Science Fiction: A Literary History (2005)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL2634780W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "james-1994-science-fiction-twentieth-century",
+   "title": "Science Fiction in the Twentieth Century",
+   "year": 1994,
+   "authors": "Edward James",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "book",
+   "venue": "Oxford University Press",
+   "source_url": "https://openlibrary.org/works/OL13411758W",
+   "idea_en": "A compact history of the genre in the century it was named, from the pulps to cyberpunk.",
+   "idea_zh": "一部简明的二十世纪科幻史，从廉价杂志写到赛博朋克。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8106623-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Science Fiction in the Twentieth Century",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL13411758W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "james-2003-cambridge-companion-science-fiction",
+   "title": "The Cambridge Companion to Science Fiction",
+   "year": 2003,
+   "authors": "Edward James, Farah Mendlesohn (eds.)",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "book",
+   "venue": "Cambridge University Press",
+   "source_url": "https://openlibrary.org/works/OL16920306W",
+   "idea_en": "The standard academic companion: the genre's history, critical approaches and subgenres in one volume.",
+   "idea_zh": "标准的学术指南：一卷之内涵盖类型史、批评路径与子类型。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/357192-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Cambridge Companion to Science Fiction (2003)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL16920306W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "bould-2009-routledge-companion-science-fiction",
+   "title": "The Routledge Companion to Science Fiction",
+   "year": 2009,
+   "authors": "Mark Bould, Andrew M. Butler, Adam Roberts, Sherryl Vint (eds.)",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "book",
+   "venue": "Routledge",
+   "source_url": "https://openlibrary.org/works/OL9353315W",
+   "idea_en": "A reference volume of short essays on SF's history, theories, subgenres and concepts.",
+   "idea_zh": "参考性文集，以短文梳理科幻的历史、理论、子类型与概念。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8716390-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Routledge Companion to Science Fiction (2009)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL9353315W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "latham-2014-oxford-handbook-science-fiction",
+   "title": "The Oxford Handbook of Science Fiction",
+   "year": 2014,
+   "authors": "Rob Latham (ed.)",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "book",
+   "venue": "Oxford University Press",
+   "source_url": "https://openlibrary.org/works/OL20346776W",
+   "idea_en": "Treats SF as literature, as media and as a culture, including fandom, art and design.",
+   "idea_zh": "把科幻同时当作文学、媒介与文化来研究，包括粉丝圈、艺术与设计。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9012164-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Oxford Handbook of Science Fiction (2014)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20346776W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "canavan-2019-cambridge-history-science-fiction",
+   "title": "The Cambridge History of Science Fiction",
+   "year": 2019,
+   "authors": "Gerry Canavan, Eric Carl Link (eds.)",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "book",
+   "venue": "Cambridge University Press",
+   "source_url": "https://openlibrary.org/works/OL20520490W",
+   "idea_en": "A large collaborative history of SF, with chapters on world SF, media and the field of SF studies itself.",
+   "idea_zh": "大型合著科幻史，包括世界科幻、媒介以及科幻研究本身的章节。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9170807-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Cambridge History of Science Fiction (2018)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20520490W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "latham-2017-science-fiction-criticism-anthology",
+   "title": "Science Fiction Criticism: An Anthology of Essential Writings",
+   "year": 2017,
+   "authors": "Rob Latham (ed.)",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "book",
+   "venue": "Bloomsbury Academic",
+   "source_url": "https://openlibrary.org/works/OL20216873W",
+   "idea_en": "Reprints the key essays of SF criticism, from Merril and Suvin to Luckhurst and Rieder, in one volume.",
+   "idea_zh": "一卷收录科幻批评的关键文章，从 Merril、Suvin 到 Luckhurst 与 Rieder。",
+   "status": "other",
+   "collections": [
+    "start"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8868575-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Science Fiction Criticism: An Anthology of Essential Writings (2017)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20216873W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "bould-2009-red-planets-marxism-science",
+   "title": "Red Planets: Marxism and Science Fiction",
+   "year": 2009,
+   "authors": "Mark Bould, China Miéville (eds.)",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "book",
+   "venue": "Pluto Press / Wesleyan University Press",
+   "source_url": "https://openlibrary.org/works/OL28981239W",
+   "idea_en": "Essays on what Marxist theory and SF have to say to each other, after Suvin and Jameson.",
+   "idea_zh": "继 Suvin 与 Jameson 之后，讨论马克思主义理论与科幻之间可以互相言说什么。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/13813470-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Red Planets: Marxism and Science Fiction (2009)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL28981239W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "bailey-1947-pilgrims-through-space-time",
+   "title": "Pilgrims through Space and Time: Trends and Patterns in Scientific and Utopian Fiction",
+   "year": 1947,
+   "authors": "J. O. Bailey",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "book",
+   "venue": "Argus Books",
+   "source_url": "https://openlibrary.org/works/OL17820235W",
+   "idea_en": "The first academic book-length study of SF, a survey of scientific and utopian fiction to 1914.",
+   "idea_zh": "第一部学术性的科幻专著，综述 1914 年前的科学小说与乌托邦小说。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8110359-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Pilgrims through Space and Time: Trends and Patterns in Scientific and Utopian Fiction (1947)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL17820235W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "franklin-1966-future-perfect-american-science",
+   "title": "Future Perfect: American Science Fiction of the Nineteenth Century",
+   "year": 1966,
+   "authors": "H. Bruce Franklin",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "book",
+   "venue": "Oxford University Press",
+   "source_url": "https://openlibrary.org/works/OL3931584W",
+   "idea_en": "Shows that Hawthorne, Poe, Melville and Twain wrote SF, recovering a nineteenth-century American tradition.",
+   "idea_zh": "揭示 Hawthorne、Poe、Melville 与 Twain 都写过科幻，重建十九世纪美国的科幻传统。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/12714976-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Future Perfect: American Science Fiction of the Nineteenth Century (1955)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL3931584W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "franklin-1988-war-stars-superweapon-american",
+   "title": "War Stars: The Superweapon and the American Imagination",
+   "year": 1988,
+   "authors": "H. Bruce Franklin",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "book",
+   "venue": "Oxford University Press",
+   "source_url": "https://openlibrary.org/works/OL3931590W",
+   "idea_en": "How American fiction's dream of a superweapon that would end all wars fed real weapons policy.",
+   "idea_zh": "美国小说对“终结一切战争的超级武器”的幻想，如何影响了真实的武器政策。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/121709-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of War Stars: The Superweapon and the American Imagination (1988)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL3931590W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "moskowitz-1963-explorers-infinite-shapers-science",
+   "title": "Explorers of the Infinite: Shapers of Science Fiction",
+   "year": 1963,
+   "authors": "Sam Moskowitz",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "book",
+   "venue": "World Publishing",
+   "source_url": "https://openlibrary.org/works/OL5154082W",
+   "idea_en": "A fan historian's portraits of SF's makers, from Cyrano de Bergerac to Gernsback.",
+   "idea_zh": "一位粉丝史家为科幻的缔造者立传，从 Cyrano de Bergerac 到 Gernsback。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8363570-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Explorers of the Infinite: Shapers of Science Fiction (1963)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL5154082W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "bleiler-1990-science-fiction-early-years",
+   "title": "Science-Fiction: The Early Years",
+   "year": 1990,
+   "authors": "Everett F. Bleiler",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "book",
+   "venue": "Kent State University Press",
+   "source_url": "https://openlibrary.org/works/OL1855171W",
+   "idea_en": "A reference guide summarising some 3,000 SF stories published before 1930.",
+   "idea_zh": "一部参考书，为 1930 年前出版的约三千篇科幻作品撰写提要。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/663549-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Science-Fiction: The Early Years (1990)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1855171W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "westfahl-1998-mechanics-wonder-creation-idea",
+   "title": "The Mechanics of Wonder: The Creation of the Idea of Science Fiction",
+   "year": 1998,
+   "authors": "Gary Westfahl",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "book",
+   "venue": "Liverpool University Press",
+   "source_url": "https://openlibrary.org/works/OL488596W",
+   "idea_en": "Argues that Hugo Gernsback's editorials created the idea of SF as a genre.",
+   "idea_zh": "主张是 Hugo Gernsback 的编者按创造了“科幻”这一类型观念。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/4775642-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Mechanics of Wonder: The Creation of the Idea of Science Fiction (1998)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL488596W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "ashley-2000-time-machines-story-science",
+   "title": "The Time Machines: The Story of the Science-Fiction Pulp Magazines from the Beginning to 1950",
+   "year": 2000,
+   "authors": "Mike Ashley",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "book",
+   "venue": "Liverpool University Press",
+   "source_url": "https://openlibrary.org/works/OL3744921W",
+   "idea_en": "The history of the pulp magazines where American genre SF was born.",
+   "idea_zh": "美国类型科幻诞生地：科幻廉价杂志的历史。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/1604003-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Time Machines: The Story of the Science-Fiction Pulp Magazines from the Beginning to 1950 (2000)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL3744921W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "cheng-2012-astounding-wonder-imagining-science",
+   "title": "Astounding Wonder: Imagining Science and Science Fiction in Interwar America",
+   "year": 2012,
+   "authors": "John Cheng",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "book",
+   "venue": "University of Pennsylvania Press",
+   "source_url": "https://openlibrary.org/works/OL16299283W",
+   "idea_en": "How interwar readers, writers and fans used the pulps to imagine what science was.",
+   "idea_zh": "两次大战之间的读者、作者与粉丝如何借廉价杂志想象“科学”是什么。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/12184276-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Astounding Wonder: Imagining Science and Science Fiction in Interwar America (2011)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL16299283W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "nevalalee-2018-astounding-john-w-campbell",
+   "title": "Astounding: John W. Campbell, Isaac Asimov, Robert A. Heinlein, L. Ron Hubbard, and the Golden Age of Science Fiction",
+   "year": 2018,
+   "authors": "Alec Nevala-Lee",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "book",
+   "venue": "Dey Street Books",
+   "source_url": "https://openlibrary.org/works/OL19761335W",
+   "idea_en": "A group biography of the Golden Age editor and three writers, frank about Campbell's racism and Hubbard's Dianetics.",
+   "idea_zh": "黄金时代编辑与三位作家的群像传记，坦率写出 Campbell 的种族主义与 Hubbard 的戴尼提。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8786049-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Astounding: John W. Campbell, Isaac Asimov, Robert A. Heinlein, L. Ron Hubbard, and the Golden Age of Science Fiction (2018)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19761335W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "greenland-1983-entropy-exhibition-michael-moorcock",
+   "title": "The Entropy Exhibition: Michael Moorcock and the British 'New Wave' in Science Fiction",
+   "year": 1983,
+   "authors": "Colin Greenland",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "book",
+   "venue": "Routledge & Kegan Paul",
+   "source_url": "https://openlibrary.org/works/OL2434987W",
+   "idea_en": "The history of New Worlds under Moorcock and the British New Wave it published.",
+   "idea_zh": "Moorcock 主编下的《新世界》杂志与它所推出的英国新浪潮科幻。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/4276389-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Entropy Exhibition: Michael Moorcock and the British 'New Wave' in Science Fiction (1983)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL2434987W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "larbalestier-2002-battle-sexes-science-fiction",
+   "title": "The Battle of the Sexes in Science Fiction",
+   "year": 2002,
+   "authors": "Justine Larbalestier",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "book",
+   "venue": "Wesleyan University Press",
+   "source_url": "https://openlibrary.org/works/OL5715694W",
+   "idea_en": "How SF stories, letters columns and fandom argued about women, from the pulps to the Tiptree Award.",
+   "idea_zh": "从廉价杂志到 Tiptree 奖，科幻小说、读者来信栏与粉丝圈如何争论女性问题。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/618236-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Battle of the Sexes in Science Fiction (2002)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL5715694W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "yaszek-2008-galactic-suburbia-recovering-women",
+   "title": "Galactic Suburbia: Recovering Women's Science Fiction",
+   "year": 2008,
+   "authors": "Lisa Yaszek",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "book",
+   "venue": "Ohio State University Press",
+   "source_url": "https://openlibrary.org/works/OL5951835W",
+   "idea_en": "The forgotten women writers of 1950s SF and their stories of domestic futures.",
+   "idea_zh": "1950 年代被遗忘的女性科幻作家及其家庭未来故事。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/2649085-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Galactic Suburbia: Recovering Women's Science Fiction (2008)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL5951835W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "yaszek-2016-sisters-tomorrow-first-women",
+   "title": "Sisters of Tomorrow: The First Women of Science Fiction",
+   "year": 2016,
+   "authors": "Lisa Yaszek, Patrick B. Sharp (eds.)",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "book",
+   "venue": "Wesleyan University Press",
+   "source_url": "https://openlibrary.org/works/OL20871645W",
+   "idea_en": "An anthology of the women who wrote, edited and illustrated for the SF pulps, 1926 to 1945.",
+   "idea_zh": "选集，收录 1926 至 1945 年为科幻廉价杂志写作、编辑与绘画的女性。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/10191617-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Sisters of Tomorrow: The First Women of Science Fiction (2016)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20871645W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "landon-1997-science-fiction-after-1900",
+   "title": "Science Fiction After 1900: From the Steam Man to the Stars",
+   "year": 1997,
+   "authors": "Brooks Landon",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "book",
+   "venue": "Twayne",
+   "source_url": "https://openlibrary.org/works/OL3345225W",
+   "idea_en": "A short history of twentieth-century SF as a way of thinking about technological change.",
+   "idea_zh": "一部简短的二十世纪科幻史，把科幻看作思考技术变迁的方式。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/3859048-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Science Fiction After 1900: From the Steam Man to the Stars (1997)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL3345225W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "seed-2011-science-fiction-very-short",
+   "title": "Science Fiction: A Very Short Introduction",
+   "year": 2011,
+   "authors": "David Seed",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "book",
+   "venue": "Oxford University Press",
+   "source_url": "https://openlibrary.org/works/OL19804952W",
+   "idea_en": "A pocket introduction organised by theme: voyages, aliens, technology, utopia and time.",
+   "idea_zh": "按主题组织的口袋书导论：远航、外星人、技术、乌托邦与时间。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8603289-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Science Fiction: A Very Short Introduction (2007)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19804952W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "leguin-1993-norton-book-science-fiction",
+   "title": "The Norton Book of Science Fiction: North American Science Fiction, 1960–1990",
+   "year": 1993,
+   "authors": "Ursula K. Le Guin, Brian Attebery (eds.)",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "book",
+   "venue": "W. W. Norton",
+   "source_url": "https://openlibrary.org/works/OL15056583W",
+   "idea_en": "Le Guin's canon of North American SF since 1960, weighted towards women and literary writers.",
+   "idea_zh": "Le Guin 编选的 1960 年以来北美科幻正典，偏重女性与文学性作者。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/14616772-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Norton Book of Science Fiction: North American Science Fiction, 1960–1990 (1993)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL15056583W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "evans-2010-wesleyan-anthology-science-fiction",
+   "title": "The Wesleyan Anthology of Science Fiction",
+   "year": 2010,
+   "authors": "Arthur B. Evans, Istvan Csicsery-Ronay Jr., Joan Gordon, Veronica Hollinger, Rob Latham, Carol McGuirk (eds.)",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "book",
+   "venue": "Wesleyan University Press",
+   "source_url": "https://openlibrary.org/works/OL16357893W",
+   "idea_en": "A teaching anthology by the editors of Science Fiction Studies, from Hawthorne to the twenty-first century.",
+   "idea_zh": "《科幻研究》编辑们编的教学选集，从 Hawthorne 到二十一世纪。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9260446-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Wesleyan Anthology of Science Fiction (2010)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL16357893W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "vandermeer-2016-big-book-science-fiction",
+   "title": "The Big Book of Science Fiction",
+   "year": 2016,
+   "authors": "Ann VanderMeer, Jeff VanderMeer (eds.)",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "book",
+   "venue": "Vintage",
+   "source_url": "https://openlibrary.org/works/OL19657398W",
+   "idea_en": "A century of SF short fiction chosen to show the genre as international, with many stories translated for the first time.",
+   "idea_zh": "一个世纪的科幻短篇，选编意在展示科幻的国际性，许多作品首次译成英文。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8570950-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Big Book of Science Fiction (2016)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19657398W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "jenkins-1992-textual-poachers-television-fans",
+   "title": "Textual Poachers: Television Fans and Participatory Culture",
+   "year": 1992,
+   "authors": "Henry Jenkins",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "book",
+   "venue": "Routledge",
+   "source_url": "https://openlibrary.org/works/OL4292065W",
+   "idea_en": "Fans of Star Trek and other series as active 'poachers' who rewrite what they watch.",
+   "idea_zh": "把《星际迷航》等剧集的粉丝看作主动的“盗猎者”，改写他们所看的东西。",
+   "also": [
+    "screen"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/3999009-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Textual Poachers: Television Fans and Participatory Culture (1992)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL4292065W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "baconsmith-2000-science-fiction-culture",
+   "title": "Science Fiction Culture",
+   "year": 2000,
+   "authors": "Camille Bacon-Smith",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "book",
+   "venue": "University of Pennsylvania Press",
+   "source_url": "https://openlibrary.org/works/OL485176W",
+   "idea_en": "An ethnography of SF fandom, its conventions and its relations with writers and publishers.",
+   "idea_zh": "科幻粉丝圈的民族志：大会、粉丝与作者和出版商的关系。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/3699140-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Science Fiction Culture (2000)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL485176W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "clareson-1959-extrapolation",
+   "title": "Extrapolation",
+   "year": 1959,
+   "authors": "Thomas D. Clareson (founder)",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "journal",
+   "venue": "Liverpool University Press",
+   "source_url": "https://www.jstor.org/journal/extrapolation",
+   "idea_en": "The first academic journal devoted to SF, edited by Thomas D. Clareson from its first issue in December 1959.",
+   "idea_zh": "第一份专门研究科幻的学术期刊，1959 年 12 月创刊起由 Thomas D. Clareson 主编。",
+   "status": "other",
+   "images": [],
+   "verified": "sfe(extrapolation_magazine) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "sff-1972-foundation-international-review",
+   "title": "Foundation: The International Review of Science Fiction",
+   "year": 1972,
+   "authors": "Science Fiction Foundation",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "journal",
+   "venue": "Science Fiction Foundation",
+   "source_url": "https://www.sf-foundation.org/",
+   "idea_en": "The British journal of SF criticism published by the Science Fiction Foundation since 1972.",
+   "idea_zh": "英国科幻基金会自 1972 年起出版的科幻批评期刊。",
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "SF Foundation Net About Science Fiction Journal",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "iafa-1988-journal-fantastic-arts",
+   "title": "Journal of the Fantastic in the Arts",
+   "year": 1988,
+   "authors": "International Association for the Fantastic in the Arts",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "journal",
+   "venue": "IAFA",
+   "source_url": "https://www.fantastic-arts.org/jfa/",
+   "idea_en": "The academic journal of the International Association for the Fantastic in the Arts, covering SF, fantasy and horror.",
+   "idea_zh": "国际奇幻艺术协会的学术期刊，涵盖科幻、奇幻与恐怖。",
+   "status": "other",
+   "images": [],
+   "verified": "page, sfe(journal_of_the_fantastic_in_the_arts) 2026-12-18",
+   "_check": {
+    "page_title": "Journal of the Fantastic in the Arts | An interdisciplinary journal devoted to the study of the fantastic in Literature, Art, Drama, Film, and Popular Media",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "brown-1968-locus-magazine-science-fiction",
+   "title": "Locus: The Magazine of the Science Fiction and Fantasy Field",
+   "year": 1968,
+   "authors": "Charles N. Brown (founder)",
+   "field": "sfstudies",
+   "sub": "histories",
+   "kind": "journal",
+   "venue": "Locus Publications",
+   "source_url": "https://locusmag.com/",
+   "idea_en": "The trade magazine of SF publishing, founded by Charles N. Brown in 1968; its reviews and lists are a record of the field.",
+   "idea_zh": "科幻出版业的行业杂志，1968 年由 Charles N. Brown 创办，其书评与书单是该领域的档案。",
+   "status": "other",
+   "images": [],
+   "verified": "page, sfe(locus) 2026-12-18",
+   "_check": {
+    "page_title": "Locus – The Magazine of the Science Fiction and Fantasy Field",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "haraway-1985-cyborg-manifesto-science-technology",
+   "title": "A Cyborg Manifesto: Science, Technology, and Socialist-Feminism in the Late Twentieth Century",
+   "year": 1985,
+   "authors": "Donna Haraway",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "essay",
+   "venue": "Socialist Review 80",
+   "source_url": "https://en.wikipedia.org/wiki/A_Cyborg_Manifesto",
+   "idea_en": "The cyborg as a figure for breaking the boundaries between human, animal and machine, and of gender.",
+   "idea_zh": "赛博格作为打破人、动物与机器之界限，以及性别界限的形象。",
+   "lenses": [
+    "feminist"
+   ],
+   "concept": "cyborg",
+   "concept_zh": "赛博格",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [],
+   "verified": "wikipedia 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "A Cyborg Manifesto",
+     "year": 1984,
+     "description": "1985 essay by Donna Haraway"
+    }
+   }
+  },
+  {
+   "id": "haraway-2013-sf-science-fiction-speculative",
+   "title": "SF: Science Fiction, Speculative Fabulation, String Figures, So Far",
+   "year": 2013,
+   "authors": "Donna Haraway",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "paper",
+   "venue": "Ada: A Journal of Gender, New Media, and Technology 3",
+   "source_url": "",
+   "idea_en": "Haraway's Pilgrim Award speech: SF as a practice of string figures and speculative fabulation.",
+   "idea_zh": "Haraway 的朝圣者奖演讲：把 SF 当作翻花绳与思辨寓言的实践。",
+   "lenses": [
+    "feminist"
+   ],
+   "concept": "speculative fabulation",
+   "concept_zh": "思辨寓言",
+   "paper": {
+    "doi": "10.7264/N3KH0K81",
+    "arxiv": "",
+    "venue": "Ada: A Journal of Gender, New Media, and Technology 3",
+    "title": "SF: Science Fiction, Speculative Fabulation, String Figures, So Far",
+    "url": "https://doi.org/10.7264/N3KH0K81"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "haraway-2016-staying-with-trouble-making",
+   "title": "Staying with the Trouble: Making Kin in the Chthulucene",
+   "year": 2016,
+   "authors": "Donna J. Haraway",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "Duke University Press",
+   "source_url": "https://openlibrary.org/works/OL19914015W",
+   "idea_en": "Making kin across species in damaged worlds, told partly through SF, including the Camille Stories.",
+   "idea_zh": "在受损的世界中跨物种“结亲”，部分借助 SF 讲述，包括 Camille 故事。",
+   "also": [
+    "planetary",
+    "theory"
+   ],
+   "lenses": [
+    "ecology",
+    "feminist"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/13025794-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Staying with the Trouble: Making Kin in the Chthulucene (2016)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19914015W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "russ-1995-write-like-woman-essays",
+   "title": "To Write Like a Woman: Essays in Feminism and Science Fiction",
+   "year": 1995,
+   "authors": "Joanna Russ",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "Indiana University Press",
+   "source_url": "https://openlibrary.org/works/OL3332547W",
+   "idea_en": "Russ's essays on feminist SF, women's writing and the aesthetics of the genre.",
+   "idea_zh": "Russ 关于女性主义科幻、女性写作与类型美学的文集。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/3910954-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of To Write Like a Woman: Essays in Feminism and Science Fiction (1995)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL3332547W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "barr-1987-alien-femininity-speculative-fiction",
+   "title": "Alien to Femininity: Speculative Fiction and Feminist Theory",
+   "year": 1987,
+   "authors": "Marleen S. Barr",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "Greenwood Press",
+   "source_url": "https://openlibrary.org/works/OL15904948W",
+   "idea_en": "Reads feminist SF of the 1970s and 1980s alongside feminist theory.",
+   "idea_zh": "把 1970 与 1980 年代的女性主义科幻与女性主义理论对照阅读。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/2373113-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Alien to Femininity: Speculative Fiction and Feminist Theory (1987)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL15904948W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "barr-1992-feminist-fabulation-space-postmodern",
+   "title": "Feminist Fabulation: Space/Postmodern Fiction",
+   "year": 1992,
+   "authors": "Marleen S. Barr",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "University of Iowa Press",
+   "source_url": "https://openlibrary.org/works/OL37253W",
+   "idea_en": "Proposes 'feminist fabulation' to bring feminist SF and women's postmodern fiction into one canon.",
+   "idea_zh": "提出“女性主义寓言”，把女性主义科幻与女性后现代小说纳入同一正典。",
+   "lenses": [
+    "feminist"
+   ],
+   "concept": "feminist fabulation",
+   "concept_zh": "女性主义寓言",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/3999731-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Feminist Fabulation: Space/Postmodern Fiction (1992)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL37253W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "lefanu-1988-chinks-world-machine-feminism",
+   "title": "In the Chinks of the World Machine: Feminism and Science Fiction",
+   "year": 1988,
+   "authors": "Sarah Lefanu",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "The Women's Press",
+   "source_url": "https://openlibrary.org/works/OL4620557W",
+   "idea_en": "An early British study of how women writers used SF, from Le Guin and Russ to Tiptree.",
+   "idea_zh": "英国早期研究：女性作家如何使用科幻，从 Le Guin、Russ 到 Tiptree。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/4075368-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of In the Chinks of the World Machine: Feminism and Science Fiction (1988)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL4620557W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "hollinger-1999-re-reading-queerly-science",
+   "title": "(Re)reading Queerly: Science Fiction, Feminism, and the Defamiliarization of Gender",
+   "year": 1999,
+   "authors": "Veronica Hollinger",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "paper",
+   "venue": "Science Fiction Studies 26(1)",
+   "source_url": "",
+   "idea_en": "Brings queer theory into feminist SF criticism: SF can estrange heterosexuality and binary gender themselves.",
+   "idea_zh": "把酷儿理论引入女性主义科幻批评：科幻可以让异性恋与二元性别本身变得陌生。",
+   "lenses": [
+    "feminist"
+   ],
+   "paper": {
+    "doi": "10.1525/sfs.26.1.0023",
+    "arxiv": "",
+    "venue": "Science Fiction Studies 26(1)",
+    "title": "(Re)reading Queerly: Science Fiction, Feminism, and the Defamiliarization of Gender",
+    "url": "https://doi.org/10.1525/sfs.26.1.0023"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "pearson-2008-queer-universes-sexualities-science",
+   "title": "Queer Universes: Sexualities in Science Fiction",
+   "year": 2008,
+   "authors": "Wendy Gay Pearson, Veronica Hollinger, Joan Gordon (eds.)",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "Liverpool University Press",
+   "source_url": "https://openlibrary.org/works/OL16641832W",
+   "idea_en": "The first essay collection on queer theory and SF.",
+   "idea_zh": "第一部讨论酷儿理论与科幻的论文集。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/7124607-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Queer Universes: Sexualities in Science Fiction (2008)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL16641832W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "lothian-2018-old-futures-speculative-fiction",
+   "title": "Old Futures: Speculative Fiction and Queer Possibility",
+   "year": 2018,
+   "authors": "Alexis Lothian",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "NYU Press",
+   "source_url": "https://openlibrary.org/works/OL20164062W",
+   "idea_en": "Queer speculative fiction that recovers forgotten futures to imagine otherwise.",
+   "idea_zh": "酷儿思辨小说重拾被遗忘的未来，以想象别样的可能。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8809978-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Old Futures: Speculative Fiction and Queer Possibility (2018)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20164062W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "rieder-2008-colonialism-emergence-science-fiction",
+   "title": "Colonialism and the Emergence of Science Fiction",
+   "year": 2008,
+   "authors": "John Rieder",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "Wesleyan University Press",
+   "source_url": "https://openlibrary.org/works/OL3357987W",
+   "idea_en": "Early SF grew out of the colonial gaze: lost races, invasions and the 'discovery' of other peoples.",
+   "idea_zh": "早期科幻从殖民者的目光中生长出来：失落的种族、入侵与对他者的“发现”。",
+   "lenses": [
+    "decolonial"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/5356515-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Colonialism and the Emergence of Science Fiction (2008)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL3357987W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "csicseryronay-2003-science-fiction-empire",
+   "title": "Science Fiction and Empire",
+   "year": 2003,
+   "authors": "Istvan Csicsery-Ronay Jr.",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "paper",
+   "venue": "Science Fiction Studies 30(2)",
+   "source_url": "",
+   "idea_en": "SF as the genre of empire: its imagination of a single technoscientific world follows the logic of global power.",
+   "idea_zh": "科幻作为帝国的类型：它对单一技术科学世界的想象，遵循全球权力的逻辑。",
+   "lenses": [
+    "decolonial"
+   ],
+   "paper": {
+    "doi": "10.1525/sfs.30.2.0231",
+    "arxiv": "",
+    "venue": "Science Fiction Studies 30(2)",
+    "title": "Science Fiction and Empire",
+    "url": "https://doi.org/10.1525/sfs.30.2.0231"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "langer-2011-postcolonialism-science-fiction",
+   "title": "Postcolonialism and Science Fiction",
+   "year": 2011,
+   "authors": "Jessica Langer",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "Palgrave Macmillan",
+   "source_url": "https://link.springer.com/book/10.1057/9780230356054",
+   "idea_en": "How postcolonial writers take over SF's colonial tropes of the stranger and the strange land.",
+   "idea_zh": "后殖民作家如何接管科幻中“陌生人”与“陌生土地”的殖民母题。",
+   "lenses": [
+    "decolonial"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://media.springernature.com/w153/springer-static/cover/book/9780230356054.jpg",
+     "kind": "cover",
+     "credit": "© SpringerLink",
+     "licence": "© SpringerLink, from the publisher page",
+     "source": "https://link.springer.com/book/10.1057/9780230356054"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-18"
+  },
+  {
+   "id": "hoagland-2010-science-fiction-imperialism-third",
+   "title": "Science Fiction, Imperialism and the Third World: Essays on Postcolonial Literature and Film",
+   "year": 2010,
+   "authors": "Ericka Hoagland, Reema Sarwal (eds.)",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "McFarland",
+   "source_url": "https://mcfarlandbooks.com/product/science-fiction-imperialism-and-the-third-world/",
+   "idea_en": "Essays on SF from and about the global South, read against imperialism.",
+   "idea_zh": "以反帝国主义视角阅读来自并关于全球南方的科幻的论文集。",
+   "lenses": [
+    "decolonial"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://mcfarlandbooks.com/wp-content/uploads/978-0-7864-4789-3.jpg",
+     "kind": "cover",
+     "credit": "© McFarland",
+     "licence": "© McFarland, from the publisher page",
+     "source": "https://mcfarlandbooks.com/product/science-fiction-imperialism-and-the-third-world/"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-18"
+  },
+  {
+   "id": "smith-2012-globalization-utopia-postcolonial-science",
+   "title": "Globalization, Utopia and Postcolonial Science Fiction: New Maps of Hope",
+   "year": 2012,
+   "authors": "Eric D. Smith",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "Palgrave Macmillan",
+   "source_url": "https://openlibrary.org/works/OL20699077W",
+   "idea_en": "Postcolonial SF read as a utopian answer to neoliberal globalisation.",
+   "idea_zh": "把后殖民科幻读作对新自由主义全球化的乌托邦回应。",
+   "lenses": [
+    "decolonial"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9375367-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Globalization, Utopia and Postcolonial Science Fiction: New Maps of Hope (2012)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20699077W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "hopkinson-2004-so-long-been-dreaming",
+   "title": "So Long Been Dreaming: Postcolonial Science Fiction & Fantasy",
+   "year": 2004,
+   "authors": "Nalo Hopkinson, Uppinder Mehan (eds.)",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "Arsenal Pulp Press",
+   "source_url": "https://openlibrary.org/works/OL19733844W",
+   "idea_en": "An anthology of postcolonial SF that rewrites the colonial story of first contact.",
+   "idea_zh": "一部改写“第一次接触”殖民叙事的后殖民科幻选集。",
+   "lenses": [
+    "decolonial"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/770926-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of So Long Been Dreaming: Postcolonial Science Fiction & Fantasy (2004)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19733844W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "kilgore-2003-astrofuturism-science-race-visions",
+   "title": "Astrofuturism: Science, Race, and Visions of Utopia in Space",
+   "year": 2003,
+   "authors": "De Witt Douglas Kilgore",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "University of Pennsylvania Press",
+   "source_url": "https://openlibrary.org/works/OL5960722W",
+   "idea_en": "The space-age future as a racial and political imaginary in American SF and science writing.",
+   "idea_zh": "美国科幻与科普写作中，太空时代的未来作为一种种族与政治想象。",
+   "lenses": [
+    "black",
+    "space"
+   ],
+   "concept": "astrofuturism",
+   "concept_zh": "太空未来主义",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/4290549-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Astrofuturism: Science, Race, and Visions of Utopia in Space (2003)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL5960722W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "lavender-2011-race-american-science-fiction",
+   "title": "Race in American Science Fiction",
+   "year": 2011,
+   "authors": "Isiah Lavender III",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "Indiana University Press",
+   "source_url": "https://iupress.org/9780253222596/race-in-american-science-fiction/",
+   "idea_en": "Reads race in SF through 'blackground' and 'meta-slavery': stories about aliens and robots that are also about Black people.",
+   "idea_zh": "以“黑色背景”与“元奴隶制”读科幻中的种族：写外星人与机器人的故事，也在写黑人。",
+   "lenses": [
+    "black"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://ingram-indiana.imgix.net/covers/9780253222596.jpg?auto=format&w=298",
+     "kind": "cover",
+     "credit": "© Indiana University Press",
+     "licence": "© Indiana University Press, from the publisher page",
+     "source": "https://iupress.org/9780253222596/race-in-american-science-fiction/"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-18"
+  },
+  {
+   "id": "carrington-2016-speculative-blackness-future-race",
+   "title": "Speculative Blackness: The Future of Race in Science Fiction",
+   "year": 2016,
+   "authors": "André M. Carrington",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "University of Minnesota Press",
+   "source_url": "https://openlibrary.org/works/OL20241007W",
+   "idea_en": "Black fans, writers and characters in SF media, and the 'whiteness of science fiction' they confront.",
+   "idea_zh": "科幻媒介中的黑人粉丝、作者与角色，以及他们面对的“科幻的白人性”。",
+   "lenses": [
+    "black"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8895773-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Speculative Blackness: The Future of Race in Science Fiction (2016)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20241007W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "bukatman-1993-terminal-identity-virtual-subject",
+   "title": "Terminal Identity: The Virtual Subject in Postmodern Science Fiction",
+   "year": 1993,
+   "authors": "Scott Bukatman",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "Duke University Press",
+   "source_url": "https://openlibrary.org/works/OL2109575W",
+   "idea_en": "Cyberpunk and SF film as a culture working out what a body and a self become in electronic space.",
+   "idea_zh": "把赛博朋克与科幻电影看作一种文化，在电子空间中重新思考身体与自我。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/622010-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Terminal Identity: The Virtual Subject in Postmodern Science Fiction (1993)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL2109575W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "mccaffery-1991-storming-reality-studio-casebook",
+   "title": "Storming the Reality Studio: A Casebook of Cyberpunk and Postmodern Fiction",
+   "year": 1991,
+   "authors": "Larry McCaffery (ed.)",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "Duke University Press",
+   "source_url": "https://openlibrary.org/works/OL3269407W",
+   "idea_en": "A casebook that set cyberpunk beside postmodern fiction and theory, from Gibson to Baudrillard.",
+   "idea_zh": "把赛博朋克与后现代小说和理论并置的资料集，从 Gibson 到 Baudrillard。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/621970-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Storming the Reality Studio: A Casebook of Cyberpunk and Postmodern Fiction (1991)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL3269407W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "foster-2005-souls-cyberfolk-posthumanism-as",
+   "title": "The Souls of Cyberfolk: Posthumanism as Vernacular Theory",
+   "year": 2005,
+   "authors": "Thomas Foster",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "University of Minnesota Press",
+   "source_url": "https://openlibrary.org/works/OL5718382W",
+   "idea_en": "Cyberpunk read as a popular, 'vernacular' theory of the posthuman, including its politics of race and gender.",
+   "idea_zh": "把赛博朋克读作一种通俗的“后人类”理论，包括其中的种族与性别政治。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/615489-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Souls of Cyberfolk: Posthumanism as Vernacular Theory (2005)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL5718382W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "vint-2007-bodies-tomorrow-technology-subjectivity",
+   "title": "Bodies of Tomorrow: Technology, Subjectivity, Science Fiction",
+   "year": 2007,
+   "authors": "Sherryl Vint",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "University of Toronto Press",
+   "source_url": "https://openlibrary.org/works/OL8398552W",
+   "idea_en": "Argues against posthuman dreams of leaving the body, using SF to insist on embodied ethics.",
+   "idea_zh": "反对抛弃身体的后人类梦想，借科幻坚持一种具身的伦理。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/1511363-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Bodies of Tomorrow: Technology, Subjectivity, Science Fiction (2007)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL8398552W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "vint-2021-biopolitical-futures-twenty-first",
+   "title": "Biopolitical Futures in Twenty-First-Century Speculative Fiction",
+   "year": 2021,
+   "authors": "Sherryl Vint",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "Cambridge University Press",
+   "source_url": "https://www.cambridge.org/core/books/biopolitical-futures-in-twentyfirstcentury-speculative-fiction/E53F932CB181E5021F8460B342A0585E",
+   "idea_en": "How recent SF imagines life under biopolitics: bioeconomy, migration, clones and organ markets.",
+   "idea_zh": "近年的科幻如何想象生命政治下的生活：生物经济、移民、克隆与器官市场。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://assets.cambridge.org/97811089/69239/large_cover/9781108969239i.jpg",
+     "kind": "cover",
+     "credit": "© Cambridge Core",
+     "licence": "© Cambridge Core, from the publisher page",
+     "source": "https://www.cambridge.org/core/books/biopolitical-futures-in-twentyfirstcentury-speculative-fiction/E53F932CB181E5021F8460B342A0585E"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-18"
+  },
+  {
+   "id": "canavan-2014-green-planets-ecology-science",
+   "title": "Green Planets: Ecology and Science Fiction",
+   "year": 2014,
+   "authors": "Gerry Canavan, Kim Stanley Robinson (eds.)",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "Wesleyan University Press",
+   "source_url": "https://openlibrary.org/works/OL20678444W",
+   "idea_en": "Essays on SF as the literature of ecology, from Herbert and Le Guin to climate fiction.",
+   "idea_zh": "论科幻作为生态文学的文集，从 Herbert、Le Guin 到气候小说。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9349249-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Green Planets: Ecology and Science Fiction (2014)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20678444W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "heise-2008-sense-place-sense-planet",
+   "title": "Sense of Place and Sense of Planet: The Environmental Imagination of the Global",
+   "year": 2008,
+   "authors": "Ursula K. Heise",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "Oxford University Press",
+   "source_url": "https://openlibrary.org/works/OL3299498W",
+   "idea_en": "Argues for an 'eco-cosmopolitanism' that imagines belonging to the planet, not just to a place.",
+   "idea_zh": "主张一种“生态世界主义”：想象对整个星球而非仅对一地的归属。",
+   "also": [
+    "planetary"
+   ],
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9890444-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Sense of Place and Sense of Planet: The Environmental Imagination of the Global (2008)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL3299498W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "heise-2016-imagining-extinction-cultural-meanings",
+   "title": "Imagining Extinction: The Cultural Meanings of Endangered Species",
+   "year": 2016,
+   "authors": "Ursula K. Heise",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "University of Chicago Press",
+   "source_url": "https://openlibrary.org/works/OL20044224W",
+   "idea_en": "How stories, databases and laws give meaning to the loss of species.",
+   "idea_zh": "故事、数据库与法律如何赋予物种消失以意义。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/13827238-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Imagining Extinction: The Cultural Meanings of Endangered Species (2016)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20044224W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "trexler-2011-climate-change-literature-literary",
+   "title": "Climate change in literature and literary criticism",
+   "year": 2011,
+   "authors": "Adam Trexler, Adeline Johns-Putra",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "paper",
+   "venue": "WIREs Climate Change 2(2)",
+   "source_url": "",
+   "idea_en": "The first survey of climate-change fiction and its criticism, mapping a field before it was called cli-fi.",
+   "idea_zh": "第一份关于气候变化小说及其批评的综述，在“气候小说”得名之前绘出了这一领域。",
+   "lenses": [
+    "ecology"
+   ],
+   "paper": {
+    "doi": "10.1002/wcc.105",
+    "arxiv": "",
+    "venue": "WIREs Climate Change 2(2)",
+    "title": "Climate change in literature and literary criticism",
+    "url": "https://doi.org/10.1002/wcc.105"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "trexler-2015-anthropocene-fictions-novel-time",
+   "title": "Anthropocene Fictions: The Novel in a Time of Climate Change",
+   "year": 2015,
+   "authors": "Adam Trexler",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "University of Virginia Press",
+   "source_url": "https://openlibrary.org/works/OL20303443W",
+   "idea_en": "Reads some 150 climate-change novels to ask how fiction can represent a planetary process.",
+   "idea_zh": "阅读约 150 部气候变化小说，追问小说如何再现一个行星尺度的过程。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8963068-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Anthropocene Fictions: The Novel in a Time of Climate Change (2015)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20303443W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "schneidermayerson-2020-environmental-literature-as-persuasion",
+   "title": "Environmental Literature as Persuasion: An Experimental Test of the Effects of Reading Climate Fiction",
+   "year": 2020,
+   "authors": "Matthew Schneider-Mayerson, Abel Gustafson, Anthony Leiserowitz, Matthew H. Goldberg, Seth A. Rosenthal, Matthew Ballew",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "paper",
+   "venue": "Environmental Communication",
+   "source_url": "",
+   "idea_en": "A reading experiment: climate fiction nudged readers' beliefs a little, and the effect faded within a month.",
+   "idea_zh": "一项阅读实验：气候小说略微改变了读者的看法，效果在一个月内消退。",
+   "also": [
+    "sfmethod"
+   ],
+   "lenses": [
+    "ecology"
+   ],
+   "paper": {
+    "doi": "10.1080/17524032.2020.1814377",
+    "arxiv": "",
+    "venue": "Environmental Communication",
+    "title": "Environmental Literature as Persuasion: An Experimental Test of the Effects of Reading Climate Fiction",
+    "url": "https://doi.org/10.1080/17524032.2020.1814377"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "streeby-2018-imagining-future-climate-change",
+   "title": "Imagining the Future of Climate Change: World-Making through Science Fiction and Activism",
+   "year": 2018,
+   "authors": "Shelley Streeby",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "University of California Press",
+   "source_url": "https://openlibrary.org/works/OL20176457W",
+   "idea_en": "How Indigenous, Black and Latinx activists and writers use SF to imagine climate futures.",
+   "idea_zh": "原住民、黑人与拉丁裔行动者和作家如何用科幻想象气候未来。",
+   "lenses": [
+    "ecology",
+    "indigenous"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8823350-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Imagining the Future of Climate Change: World-Making through Science Fiction and Activism (2018)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20176457W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "bould-2021-anthropocene-unconscious-climate-catastrophe",
+   "title": "The Anthropocene Unconscious: Climate Catastrophe Culture",
+   "year": 2021,
+   "authors": "Mark Bould",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "Verso",
+   "source_url": "",
+   "idea_en": "Finds the climate crisis in films and novels that seem to be about something else.",
+   "idea_zh": "在看似与气候无关的电影与小说中，读出气候危机。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "allan-2013-disability-science-fiction-representations",
+   "title": "Disability in Science Fiction: Representations of Technology as Cure",
+   "year": 2013,
+   "authors": "Kathryn Allan (ed.)",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "Palgrave Macmillan",
+   "source_url": "https://openlibrary.org/works/OL17579944W",
+   "idea_en": "Essays on how SF imagines technology curing disability, and what that fantasy leaves out.",
+   "idea_zh": "论科幻如何想象用技术“治愈”残障，以及这种幻想遗漏了什么。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/7860858-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Disability in Science Fiction: Representations of Technology as Cure (2013)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL17579944W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "schalk-2018-bodyminds-reimagined-dis-ability",
+   "title": "Bodyminds Reimagined: (Dis)ability, Race, and Gender in Black Women's Speculative Fiction",
+   "year": 2018,
+   "authors": "Sami Schalk",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "Duke University Press",
+   "source_url": "https://openlibrary.org/works/OL17889544W",
+   "idea_en": "Reads Butler and other Black women writers to show how speculative fiction rethinks disability.",
+   "idea_zh": "通过 Butler 等黑人女性作家，展示思辨小说如何重新思考残障。",
+   "lenses": [
+    "black",
+    "feminist"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/10118794-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Bodyminds Reimagined: (Dis)ability, Race, and Gender in Black Women's Speculative Fiction (2018)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL17889544W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "bahng-2018-migrant-futures-decolonizing-speculation",
+   "title": "Migrant Futures: Decolonizing Speculation in Financial Times",
+   "year": 2018,
+   "authors": "Aimee Bahng",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "Duke University Press",
+   "source_url": "https://www.dukeupress.edu/migrant-futures",
+   "idea_en": "Sets migrant speculative fiction against the speculation of finance and its claim on the future.",
+   "idea_zh": "把移民的思辨小说与金融的“投机”及其对未来的占有对照起来。",
+   "lenses": [
+    "decolonial"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://assets-us-01.kc-usercontent.com/f7ca9afb-82c2-002a-a423-84e111d5b498/165c6752-828e-43e0-a67f-9ce51a48e05e/978-0-8223-6379-8_pr.jpg",
+     "kind": "cover",
+     "credit": "© dukeupress.edu",
+     "licence": "© dukeupress.edu, from the publisher page",
+     "source": "https://www.dukeupress.edu/migrant-futures"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-18"
+  },
+  {
+   "id": "wang-1997-fin-de-siecle-splendor",
+   "title": "Fin-de-siècle Splendor: Repressed Modernities of Late Qing Fiction, 1849–1911",
+   "year": 1997,
+   "authors": "王德威 (David Der-wei Wang)",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "book",
+   "venue": "Stanford University Press",
+   "source_url": "https://openlibrary.org/works/OL3348947W",
+   "idea_en": "Recovers late Qing fiction, including its science fantasy, as a modernity the May Fourth canon repressed.",
+   "idea_zh": "重新打捞晚清小说（包括其中的科幻奇谭），视之为被五四正典压抑的现代性。",
+   "lenses": [
+    "chinese"
+   ],
+   "description": "Wang's study argues that late Qing popular genres, from courtesan novels to science fantasy, were already modern before the May Fourth movement declared modern literature. Its chapter on science fantasy made late Qing SF a field of study, and its question 'without the late Qing, whence May Fourth?' still frames Chinese SF history.",
+   "description_zh": "王德威指出，从狭邪小说到科幻奇谭，晚清的通俗类型早在五四宣告“新文学”之前就已经是现代的。其科幻奇谭一章使晚清科幻成为研究领域，“没有晚清，何来五四”一问至今仍是中国科幻史的框架。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/577536-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Fin-de-siècle Splendor: Repressed Modernities of Late Qing Fiction, 1849–1911 (1997)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL3348947W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "wu-2013-great-wall-planet-introducing",
+   "title": "“Great Wall Planet”: Introducing Chinese Science Fiction",
+   "year": 2013,
+   "authors": "吴岩 (Wu Yan)",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "paper",
+   "venue": "Science Fiction Studies 40(1) (tr. Wang Pengfei, Ryan Nichols)",
+   "source_url": "",
+   "idea_en": "Wu Yan's introduction to the 2013 SFS special issue on Chinese SF, which he co-edited with Veronica Hollinger.",
+   "idea_zh": "吴岩为 2013 年《科幻研究》中国科幻专号撰写的导言，专号由他与 Veronica Hollinger 合编。",
+   "lenses": [
+    "chinese"
+   ],
+   "paper": {
+    "doi": "10.5621/sciefictstud.40.1.0001",
+    "arxiv": "",
+    "venue": "Science Fiction Studies 40(1) (tr. Wang Pengfei, Ryan Nichols)",
+    "title": "“Great Wall Planet”: Introducing Chinese Science Fiction",
+    "url": "https://doi.org/10.5621/sciefictstud.40.1.0001"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "sfe(china) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "liu-2013-beyond-narcissism-what-science",
+   "title": "超越自恋：科幻给文学的机会 (Beyond Narcissism: What Science Fiction Can Offer Literature)",
+   "year": 2013,
+   "authors": "刘慈欣 (Liu Cixin)",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "paper",
+   "venue": "Science Fiction Studies 40(1) (tr. Holger Nahm, Gabriel Ascher)",
+   "source_url": "",
+   "idea_en": "Liu Cixin argues that SF lets literature look beyond humanity's self-regard to the universe; translated in the 2013 SFS special issue.",
+   "idea_zh": "刘慈欣主张科幻让文学越过人类的自恋，望向宇宙；英译载于 2013 年《科幻研究》中国专号。",
+   "lenses": [
+    "chinese"
+   ],
+   "paper": {
+    "doi": "10.5621/sciefictstud.40.1.0022",
+    "arxiv": "",
+    "venue": "Science Fiction Studies 40(1) (tr. Holger Nahm, Gabriel Ascher)",
+    "title": "Beyond Narcissism: What Science Fiction Can Offer Literature",
+    "url": "https://doi.org/10.5621/sciefictstud.40.1.0022"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "start"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "han-2013-chinese-science-fiction-response",
+   "title": "Chinese Science Fiction: A Response to Modernization",
+   "year": 2013,
+   "authors": "韩松 (Han Song)",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "paper",
+   "venue": "Science Fiction Studies 40(1)",
+   "source_url": "",
+   "idea_en": "Han Song reads Chinese SF as a record of the anxieties of a country modernising in a hurry.",
+   "idea_zh": "韩松把中国科幻读作一个急速现代化的国家的焦虑记录。",
+   "lenses": [
+    "chinese"
+   ],
+   "paper": {
+    "doi": "10.5621/sciefictstud.40.1.0015",
+    "arxiv": "",
+    "venue": "Science Fiction Studies 40(1)",
+    "title": "Chinese Science Fiction: A Response to Modernization",
+    "url": "https://doi.org/10.5621/sciefictstud.40.1.0015"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "jia-2013-gloomy-china-china-s",
+   "title": "Gloomy China: China's Image in Han Song's Science Fiction",
+   "year": 2013,
+   "authors": "飞氘 (Jia Liyuan)",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "paper",
+   "venue": "Science Fiction Studies 40(1) (tr. Joel Martinsen)",
+   "source_url": "",
+   "idea_en": "Fei Dao, writing as the critic Jia Liyuan, on the dark, absurd China of Han Song's stories.",
+   "idea_zh": "飞氘以本名贾立元撰文，论韩松小说中阴郁而荒诞的中国形象。",
+   "lenses": [
+    "chinese"
+   ],
+   "paper": {
+    "doi": "10.5621/sciefictstud.40.1.0103",
+    "arxiv": "",
+    "venue": "Science Fiction Studies 40(1) (tr. Joel Martinsen)",
+    "title": "Gloomy China: China's Image in Han Song's Science Fiction",
+    "url": "https://doi.org/10.5621/sciefictstud.40.1.0103"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "sfe(fei_dao) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "song-2013-variations-utopia-contemporary-chinese",
+   "title": "Variations on Utopia in Contemporary Chinese Science Fiction",
+   "year": 2013,
+   "authors": "宋明炜 (Mingwei Song)",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "paper",
+   "venue": "Science Fiction Studies 40(1)",
+   "source_url": "",
+   "idea_en": "Traces how Chinese SF since 1989 turned the national utopia into dystopia and ambiguity.",
+   "idea_zh": "追踪 1989 年以来的中国科幻如何把国族乌托邦翻转为反乌托邦与暧昧。",
+   "also": [
+    "utopia"
+   ],
+   "lenses": [
+    "chinese"
+   ],
+   "paper": {
+    "doi": "10.5621/sciefictstud.40.1.0086",
+    "arxiv": "",
+    "venue": "Science Fiction Studies 40(1)",
+    "title": "Variations on Utopia in Contemporary Chinese Science Fiction",
+    "url": "https://doi.org/10.5621/sciefictstud.40.1.0086"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "song-2015-after-1989-new-wave",
+   "title": "After 1989: The New Wave of Chinese Science Fiction",
+   "year": 2015,
+   "authors": "宋明炜 (Mingwei Song)",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "paper",
+   "venue": "China Perspectives 2015(1)",
+   "source_url": "",
+   "idea_en": "Names a Chinese SF 'new wave' since 1989, from Liu Cixin and Han Song to younger writers.",
+   "idea_zh": "命名 1989 年以来的中国科幻“新浪潮”，从刘慈欣、韩松到更年轻的作家。",
+   "lenses": [
+    "chinese"
+   ],
+   "concept": "Chinese SF new wave",
+   "concept_zh": "中国科幻新浪潮",
+   "paper": {
+    "doi": "10.4000/chinaperspectives.6618",
+    "arxiv": "",
+    "venue": "China Perspectives 2015(1)",
+    "title": "After 1989: The New Wave of Chinese Science Fiction",
+    "url": "https://doi.org/10.4000/chinaperspectives.6618"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "song-2023-fear-seeing-poetics-chinese",
+   "title": "Fear of Seeing: A Poetics of Chinese Science Fiction",
+   "year": 2023,
+   "authors": "宋明炜 (Mingwei Song)",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "book",
+   "venue": "Columbia University Press",
+   "source_url": "https://cup.columbia.edu/book/fear-of-seeing/9780231204422/",
+   "idea_en": "A poetics of Chinese SF built on the invisible: what the genre shows of a reality official discourse cannot see.",
+   "idea_zh": "以“不可见”为核心的中国科幻诗学：这一类型呈现了官方话语看不见的现实。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://columbiaunipress-new-us.imgix.net/covers/9780231204422.jpg?auto=format&w=298",
+     "kind": "cover",
+     "credit": "© Columbia University Press",
+     "licence": "© Columbia University Press, from the publisher page",
+     "source": "https://cup.columbia.edu/book/fear-of-seeing/9780231204422/"
+    }
+   ],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "Fear of Seeing | Columbia University Press",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "song-2018-reincarnated-giant-anthology",
+   "title": "The Reincarnated Giant: An Anthology of Twenty-First-Century Chinese Science Fiction",
+   "year": 2018,
+   "authors": "宋明炜 (Mingwei Song), Theodore Huters (eds.)",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "book",
+   "venue": "Columbia University Press",
+   "source_url": "https://cup.columbia.edu/book/the-reincarnated-giant/9780231180221/",
+   "idea_en": "An anthology that presents the new wave of Chinese SF as literature, with stories by Liu Cixin, Han Song and others.",
+   "idea_zh": "一部把中国科幻新浪潮作为文学呈现的选集，收录刘慈欣、韩松等人的作品。",
+   "also": [
+    "sflit"
+   ],
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8573492-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Reincarnated Giant (2018)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19662068W"
+    },
+    {
+     "url": "https://columbiaunipress-new-us.imgix.net/covers/9780231180221.jpg?auto=format&w=298",
+     "kind": "cover",
+     "credit": "© Columbia University Press",
+     "licence": "© Columbia University Press, from the publisher page",
+     "source": "https://cup.columbia.edu/book/the-reincarnated-giant/9780231180221/"
+    }
+   ],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "The Reincarnated Giant | Columbia University Press",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "isaacson-2017-celestial-empire-emergence-chinese",
+   "title": "Celestial Empire: The Emergence of Chinese Science Fiction",
+   "year": 2017,
+   "authors": "Nathaniel Isaacson",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "book",
+   "venue": "Wesleyan University Press",
+   "source_url": "https://openlibrary.org/works/OL21320195W",
+   "idea_en": "Late Qing SF as a product of colonial modernity, in which China imagined itself through Western science.",
+   "idea_zh": "把晚清科幻看作殖民现代性的产物：中国借西方科学来想象自身。",
+   "lenses": [
+    "chinese",
+    "decolonial"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/13343720-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Celestial Empire: The Emergence of Chinese Science Fiction (2017)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL21320195W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "li-2021-chinese-science-fiction-during",
+   "title": "Chinese Science Fiction during the Post-Mao Cultural Thaw",
+   "year": 2021,
+   "authors": "Hua Li",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "book",
+   "venue": "University of Toronto Press",
+   "source_url": "",
+   "idea_en": "The boom of Chinese SF from 1976 to 1983, cut short by the campaign against 'spiritual pollution'.",
+   "idea_zh": "1976 至 1983 年间中国科幻的繁荣，以及它如何被“清除精神污染”运动打断。",
+   "lenses": [
+    "chinese"
+   ],
+   "paper": {
+    "doi": "10.3138/9781487537807",
+    "arxiv": "",
+    "venue": "University of Toronto Press",
+    "title": "Chinese Science Fiction during the Post-Mao Cultural Thaw",
+    "url": "https://doi.org/10.3138/9781487537807"
+   },
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "wagner-1985-lobby-literature-archaeology-present",
+   "title": "Lobby Literature: The Archaeology and Present Functions of Science Fiction in China",
+   "year": 1985,
+   "authors": "Rudolf G. Wagner",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "essay",
+   "venue": "After Mao: Chinese Literature and Society, 1978–1981 (ed. Jeffrey C. Kinkley), Harvard",
+   "source_url": "",
+   "idea_en": "Chinese SF of the early 1980s as 'lobby literature' for scientists, arguing for their place in modernisation.",
+   "idea_zh": "把 1980 年代初的中国科幻看作科学家的“游说文学”，为其在现代化中的地位发声。",
+   "lenses": [
+    "chinese"
+   ],
+   "paper": {
+    "doi": "10.1163/9781684172498_003",
+    "arxiv": "",
+    "venue": "After Mao: Chinese Literature and Society, 1978–1981 (ed. Jeffrey C. Kinkley), Harvard",
+    "title": "Lobby Literature: The Archaeology and Present Functions of Science Fiction in China",
+    "url": "https://doi.org/10.1163/9781684172498_003"
+   },
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "jiang-2021-found-translation-new-people",
+   "title": "Found in Translation: “New People” in Twentieth-Century Chinese Science Fiction",
+   "year": 2021,
+   "authors": "Jing Jiang",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "book",
+   "venue": "Association for Asian Studies / Columbia University Press",
+   "source_url": "https://openlibrary.org/works/OL25250633W",
+   "idea_en": "Follows the figure of the 'new people' through a century of Chinese SF and its translations.",
+   "idea_zh": "沿着一个世纪的中国科幻及其翻译，追踪“新人”这一形象。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Found in Translation",
+     "authors": [
+      "Jing Jiang"
+     ],
+     "year": 2021,
+     "url": "https://openlibrary.org/works/OL25250633W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "andolfatto-2019-hundred-days-literature-chinese",
+   "title": "Hundred Days' Literature: Chinese Utopian Fiction at the End of Empire, 1902–1910",
+   "year": 2019,
+   "authors": "Lorenzo Andolfatto",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "book",
+   "venue": "Brill",
+   "source_url": "https://openlibrary.org/works/OL27835625W",
+   "idea_en": "Reads the utopian and science fiction of the last Qing decade as a literature of reform.",
+   "idea_zh": "把晚清最后十年的乌托邦小说与科学小说读作一种改良文学。",
+   "also": [
+    "utopia"
+   ],
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Hundred Days' Literature",
+     "authors": [
+      "Lorenzo Andolfatto"
+     ],
+     "year": 2019,
+     "url": "https://openlibrary.org/works/OL27835625W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "wu-2022-history-twentieth-century-chinese",
+   "title": "20世纪中国科幻小说史 (A History of Twentieth-Century Chinese Science Fiction)",
+   "year": 2022,
+   "authors": "吴岩 (Wu Yan) (ed.)",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "book",
+   "venue": "",
+   "source_url": "",
+   "idea_en": "A collective history of Chinese SF across the twentieth century, led by Wu Yan.",
+   "idea_zh": "吴岩主持编写的二十世纪中国科幻小说集体史。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "crossref(10.1353/sfs.2023.a910339, SFS review) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "tatsumi-2006-full-metal-apache",
+   "title": "Full Metal Apache: Transactions between Cyberpunk Japan and Avant-Pop America",
+   "year": 2006,
+   "authors": "巽孝之 (Takayuki Tatsumi)",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "book",
+   "venue": "Duke University Press",
+   "source_url": "https://www.dukeupress.edu/full-metal-apache",
+   "idea_en": "Cyberpunk as a transpacific exchange in which Japan and America each imagine the other.",
+   "idea_zh": "把赛博朋克看作跨太平洋的交流：日本与美国彼此想象对方。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://assets-us-01.kc-usercontent.com/f7ca9afb-82c2-002a-a423-84e111d5b498/4f9389af-4fe3-4acd-bf9d-02e17576c3dc/978-0-8223-3774-4_pr.jpg",
+     "kind": "cover",
+     "credit": "© dukeupress.edu",
+     "licence": "© dukeupress.edu, from the publisher page",
+     "source": "https://www.dukeupress.edu/full-metal-apache"
+    }
+   ],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "Full Metal Apache: Transactions Between Cyberpunk Japan and Avant-Pop America",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "bolton-2007-robot-ghosts-wired-dreams",
+   "title": "Robot Ghosts and Wired Dreams: Japanese Science Fiction from Origins to Anime",
+   "year": 2007,
+   "authors": "Christopher Bolton, Istvan Csicsery-Ronay Jr., Takayuki Tatsumi (eds.)",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "book",
+   "venue": "University of Minnesota Press",
+   "source_url": "https://openlibrary.org/works/OL19602834W",
+   "idea_en": "Essays on Japanese SF from Abe Kōbō and Komatsu Sakyō to anime.",
+   "idea_zh": "论日本科幻的文集，从安部公房、小松左京到动画。",
+   "also": [
+    "screen"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8532589-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Robot Ghosts and Wired Dreams: Japanese Science Fiction from Origins to Anime (2007)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19602834W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "banerjee-2012-we-modern-people-science",
+   "title": "We Modern People: Science Fiction and the Making of Russian Modernity, 1860–1930",
+   "year": 2012,
+   "authors": "Anindita Banerjee",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "book",
+   "venue": "Wesleyan University Press",
+   "source_url": "https://openlibrary.org/works/OL17384264W",
+   "idea_en": "Russian SF before and after 1917 as a laboratory for the modern self and nation.",
+   "idea_zh": "1917 年前后的俄国科幻，作为塑造现代自我与民族的实验室。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/7471443-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of We Modern People: Science Fiction and the Making of Russian Modernity, 1860–1930 (2013)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL17384264W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "howell-1994-apocalyptic-realism-science-fiction",
+   "title": "Apocalyptic Realism: The Science Fiction of Arkady and Boris Strugatsky",
+   "year": 1994,
+   "authors": "Yvonne Howell",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "book",
+   "venue": "Peter Lang",
+   "source_url": "https://openlibrary.org/works/OL4309836W",
+   "idea_en": "Reads the Strugatsky brothers through Russian religious thought and the Soviet censor.",
+   "idea_zh": "从俄罗斯宗教思想与苏联审查的角度解读斯特鲁伽茨基兄弟。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/5130691-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Apocalyptic Realism: The Science Fiction of Arkady and Boris Strugatsky (1994)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL4309836W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "schwartz-2013-how-nauchnaia-fantastika-was",
+   "title": "How Nauchnaia Fantastika Was Made: The Debates about the Genre of Science Fiction from NEP to High Stalinism",
+   "year": 2013,
+   "authors": "Matthias Schwartz",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "paper",
+   "venue": "Slavic Review 72(2)",
+   "source_url": "",
+   "idea_en": "How Soviet critics defined 'scientific fantasy' as a genre of useful prediction between the 1920s and 1950s.",
+   "idea_zh": "苏联批评家如何在 1920 至 1950 年代把“科学幻想”定义为有用预言的类型。",
+   "paper": {
+    "doi": "10.5612/slavicreview.72.2.0224",
+    "arxiv": "",
+    "venue": "Slavic Review 72(2)",
+    "title": "How Nauchnaia Fantastika Was Made: The Debates about the Genre of Science Fiction from NEP to High Stalinism",
+    "url": "https://doi.org/10.5612/slavicreview.72.2.0224"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "ferreira-2011-emergence-latin-american-science",
+   "title": "The Emergence of Latin American Science Fiction",
+   "year": 2011,
+   "authors": "Rachel Haywood Ferreira",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "book",
+   "venue": "Wesleyan University Press",
+   "source_url": "https://openlibrary.org/works/OL15445070W",
+   "idea_en": "Recovers Latin American SF from 1775 to 1916, read as part of each nation's modernity.",
+   "idea_zh": "重建 1775 至 1916 年的拉美科幻，视之为各国现代性的一部分。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/14578026-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Emergence of Latin American Science Fiction (2011)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL15445070W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "ginway-2004-brazilian-science-fiction-cultural",
+   "title": "Brazilian Science Fiction: Cultural Myths and Nationhood in the Land of the Future",
+   "year": 2004,
+   "authors": "M. Elizabeth Ginway",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "book",
+   "venue": "Bucknell University Press",
+   "source_url": "https://openlibrary.org/works/OL6030732W",
+   "idea_en": "Brazilian SF as a record of the country's myths about itself as 'the land of the future'.",
+   "idea_zh": "把巴西科幻看作这个“未来之国”关于自身之神话的记录。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/4306941-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Brazilian Science Fiction: Cultural Myths and Nationhood in the Land of the Future (2004)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL6030732W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "bell-2003-cosmos-latinos-anthology-science",
+   "title": "Cosmos Latinos: An Anthology of Science Fiction from Latin America and Spain",
+   "year": 2003,
+   "authors": "Andrea L. Bell, Yolanda Molina-Gavilán (eds.)",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "book",
+   "venue": "Wesleyan University Press",
+   "source_url": "https://openlibrary.org/works/OL12630703W",
+   "idea_en": "The first English anthology of Spanish- and Portuguese-language SF, from 1862 to 2002.",
+   "idea_zh": "第一部西班牙语与葡萄牙语科幻的英文选集，从 1862 年到 2002 年。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/5441298-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Cosmos Latinos: An Anthology of Science Fiction from Latin America and Spain (2003)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL12630703W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "barbaro-2013-la-fantascienza-nella-letteratura",
+   "title": "La fantascienza nella letteratura araba (Science Fiction in Arabic Literature)",
+   "year": 2013,
+   "authors": "Ada Barbaro",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "book",
+   "venue": "Carocci",
+   "source_url": "https://www.carocci.it/prodotto/la-fantascienza-nella-letteratura-araba",
+   "idea_en": "The first monograph on Arabic SF, from early twentieth-century Egypt to the present.",
+   "idea_zh": "第一部阿拉伯科幻专著，从二十世纪初的埃及写到当代。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.carocci.it/wp-content/uploads/2018/10/9788843069743.jpg",
+     "kind": "cover",
+     "credit": "© Carocci editore",
+     "licence": "© Carocci editore, from the publisher page",
+     "source": "https://www.carocci.it/prodotto/la-fantascienza-nella-letteratura-araba"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-18"
+  },
+  {
+   "id": "campbell-2018-arabic-science-fiction",
+   "title": "Arabic Science Fiction",
+   "year": 2018,
+   "authors": "Ian Campbell",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "book",
+   "venue": "Palgrave Macmillan",
+   "source_url": "https://openlibrary.org/works/OL20508912W",
+   "idea_en": "Arabic SF read as social criticism, through the 'double estrangement' of writing about the present by way of the future.",
+   "idea_zh": "把阿拉伯科幻读作社会批评：借未来写当下的“双重陌生化”。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9161160-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Arabic Science Fiction (2018)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20508912W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "adejunmobi-2016-introduction-african-science-fiction",
+   "title": "Introduction: African Science Fiction",
+   "year": 2016,
+   "authors": "Moradewun Adejunmobi",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "paper",
+   "venue": "Cambridge Journal of Postcolonial Literary Inquiry 3(3)",
+   "source_url": "",
+   "idea_en": "Introduces a special issue on African SF and asks what the genre does in African literatures.",
+   "idea_zh": "为非洲科幻专号撰写的导言，追问这一类型在非洲文学中的作用。",
+   "lenses": [
+    "decolonial"
+   ],
+   "paper": {
+    "doi": "10.1017/pli.2016.28",
+    "arxiv": "",
+    "venue": "Cambridge Journal of Postcolonial Literary Inquiry 3(3)",
+    "title": "Introduction: African Science Fiction",
+    "url": "https://doi.org/10.1017/pli.2016.28"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "banerjee-2020-indian-science-fiction-patterns",
+   "title": "Indian Science Fiction: Patterns, History and Hybridity",
+   "year": 2020,
+   "authors": "Suparno Banerjee",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "book",
+   "venue": "University of Wales Press",
+   "source_url": "https://openlibrary.org/works/OL21704693W",
+   "idea_en": "A history of SF in Indian languages and English, read as a hybrid of colonial science and local myth.",
+   "idea_zh": "印度诸语言与英语科幻的历史，读作殖民科学与本土神话的混合。",
+   "lenses": [
+    "decolonial"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Indian Science Fiction",
+     "authors": [
+      "BANERJEE"
+     ],
+     "year": 2020,
+     "url": "https://openlibrary.org/works/OL21704693W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "chattopadhyay-2016-mythologerm-kalpavigyan-question-imperial",
+   "title": "On the Mythologerm: Kalpavigyan and the Question of Imperial Science",
+   "year": 2016,
+   "authors": "Bodhisattva Chattopadhyay",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "paper",
+   "venue": "Science Fiction Studies 43(3)",
+   "source_url": "",
+   "idea_en": "Bengali kalpavigyan answers imperial science with the 'mythologerm', a mythic seed in place of the novum.",
+   "idea_zh": "孟加拉语的 kalpavigyan 以“神话胚芽”取代新奇，回应帝国科学。",
+   "lenses": [
+    "decolonial"
+   ],
+   "concept": "kalpavigyan",
+   "concept_zh": "想象科学（kalpavigyan）",
+   "paper": {
+    "doi": "10.5621/sciefictstud.43.3.0435",
+    "arxiv": "",
+    "venue": "Science Fiction Studies 43(3)",
+    "title": "On the Mythologerm: Kalpavigyan and the Question of Imperial Science",
+    "url": "https://doi.org/10.5621/sciefictstud.43.3.0435"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "park-2019-readymade-bodhisattva-kaya-anthology",
+   "title": "Readymade Bodhisattva: The Kaya Anthology of South Korean Science Fiction",
+   "year": 2019,
+   "authors": "Sunyoung Park, Sang Joon Park (eds.)",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "book",
+   "venue": "Kaya Press",
+   "source_url": "https://openlibrary.org/works/OL19627595W",
+   "idea_en": "The first English anthology of South Korean SF, with an essay on its history.",
+   "idea_zh": "第一部韩国科幻英文选集，附有关于韩国科幻历史的论文。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8539192-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Readymade Bodhisattva: The Kaya Anthology of South Korean Science Fiction (2019)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19627595W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "csicseryronay-2012-what-do-we-mean",
+   "title": "What Do We Mean When We Say “Global Science Fiction”? Reflections on a New Nexus",
+   "year": 2012,
+   "authors": "Istvan Csicsery-Ronay Jr.",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "paper",
+   "venue": "Science Fiction Studies 39(3)",
+   "source_url": "",
+   "idea_en": "Asks whether 'global SF' names a shared world genre or the export of an Anglo-American one.",
+   "idea_zh": "追问“全球科幻”指的是共享的世界类型，还是英美类型的输出。",
+   "lenses": [
+    "decolonial"
+   ],
+   "paper": {
+    "doi": "10.5621/sciefictstud.39.3.0478",
+    "arxiv": "",
+    "venue": "Science Fiction Studies 39(3)",
+    "title": "What Do We Mean When We Say “Global Science Fiction”? Reflections on a New Nexus",
+    "url": "https://doi.org/10.5621/sciefictstud.39.3.0478"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "knickerbocker-2018-lingua-cosmica-science-fiction",
+   "title": "Lingua Cosmica: Science Fiction from around the World",
+   "year": 2018,
+   "authors": "Dale Knickerbocker (ed.)",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "book",
+   "venue": "University of Illinois Press",
+   "source_url": "https://openlibrary.org/works/OL20185768W",
+   "idea_en": "Essays on ten SF writers from outside the English-speaking world, from Lem to Liu Cixin.",
+   "idea_zh": "论非英语世界十位科幻作家的文集，从 Lem 到刘慈欣。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8834253-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Lingua Cosmica: Science Fiction from around the World (2018)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20185768W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "gernsback-1926-new-sort-magazine",
+   "title": "A New Sort of Magazine",
+   "year": 1926,
+   "authors": "Hugo Gernsback",
+   "field": "sfstudies",
+   "sub": "manifestos",
+   "kind": "essay",
+   "venue": "Amazing Stories 1(1), April 1926",
+   "source_url": "",
+   "idea_en": "Gernsback's editorial for the first SF magazine defines 'scientifiction' as 'charming romance intermingled with scientific fact and prophetic vision'.",
+   "idea_zh": "Gernsback 为第一本科幻杂志写的发刊词，把“科学小说”定义为融合科学事实与预言愿景的浪漫故事。",
+   "concept": "scientifiction",
+   "concept_zh": "科学小说（scientifiction）",
+   "description": "The editorial that launched Amazing Stories in April 1926 set out the formula of 'scientifiction': stories in the manner of Verne, Wells and Poe that teach science and predict inventions. Three years later Gernsback coined 'science fiction' in Wonder Stories; the genre's American idea of itself starts here.",
+   "description_zh": "1926 年 4 月《惊奇故事》创刊号的发刊词，提出“科学小说”的配方：仿 Verne、Wells 与 Poe 的写法，既普及科学又预言发明。三年后 Gernsback 在《奇异故事》中造出“science fiction”一词；美国人对这一类型的自我认识由此开始。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "sfe(gernsback_hugo) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "heinlein-1947-writing-speculative-fiction",
+   "title": "On the Writing of Speculative Fiction",
+   "year": 1947,
+   "authors": "Robert A. Heinlein",
+   "field": "sfstudies",
+   "sub": "manifestos",
+   "kind": "essay",
+   "venue": "Of Worlds Beyond (ed. Lloyd Arthur Eshbach), Fantasy Press",
+   "source_url": "",
+   "idea_en": "Heinlein proposes 'speculative fiction' for stories that extrapolate from known science to 'a new framework for human action'.",
+   "idea_zh": "Heinlein 提出“思辨小说”，指从已知科学外推出“人类行动之新框架”的故事。",
+   "concept": "speculative fiction",
+   "concept_zh": "思辨小说",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "sfe(speculative_fiction) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "asimov-1953-social-science-fiction",
+   "title": "Social Science Fiction",
+   "year": 1953,
+   "authors": "Isaac Asimov",
+   "field": "sfstudies",
+   "sub": "manifestos",
+   "kind": "essay",
+   "venue": "Modern Science Fiction: Its Meaning and Its Future (ed. Reginald Bretnor), Coward-McCann",
+   "source_url": "https://en.wikipedia.org/wiki/Social_science_fiction",
+   "idea_en": "Asimov's case for SF that extrapolates society, not just gadgets, written by the inventor of psychohistory.",
+   "idea_zh": "Asimov 主张科幻应推演社会而不只是器物；作者正是“心理史学”的发明者。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "wikipedia 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Social science fiction",
+     "year": null,
+     "description": "Subgenre of science fiction which explores society and human interactions"
+    }
+   }
+  },
+  {
+   "id": "knight-1956-search-wonder-essays-modern",
+   "title": "In Search of Wonder: Essays on Modern Science Fiction",
+   "year": 1956,
+   "authors": "Damon Knight",
+   "field": "sfstudies",
+   "sub": "manifestos",
+   "kind": "book",
+   "venue": "Advent Publishers",
+   "source_url": "https://openlibrary.org/works/OL2791020W",
+   "idea_en": "Knight's collected reviews, which held magazine SF to the standards of literary fiction.",
+   "idea_zh": "Knight 的书评以文学标准要求科幻。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/6630497-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of In Search of Wonder: Essays on Modern Science Fiction (1956)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL2791020W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "heinlein-1959-science-fiction-its-nature",
+   "title": "Science Fiction: Its Nature, Faults and Virtues",
+   "year": 1959,
+   "authors": "Robert A. Heinlein",
+   "field": "sfstudies",
+   "sub": "manifestos",
+   "kind": "essay",
+   "venue": "The Science Fiction Novel: Imagination and Social Criticism (ed. Basil Davenport), Advent",
+   "source_url": "",
+   "idea_en": "Heinlein's University of Chicago lecture defends SF as 'realistic speculation about possible future events'.",
+   "idea_zh": "Heinlein 在芝加哥大学的演讲，为科幻辩护：它是“对可能未来事件的现实主义推测”。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "ballard-1962-which-way-inner-space",
+   "title": "Which Way to Inner Space?",
+   "year": 1962,
+   "authors": "J. G. Ballard",
+   "field": "sfstudies",
+   "sub": "manifestos",
+   "kind": "essay",
+   "venue": "New Worlds 118",
+   "source_url": "https://en.wikipedia.org/wiki/Inner_space_(science_fiction)",
+   "idea_en": "Ballard's manifesto for the New Wave: SF should turn from outer space to inner space, the landscape of the mind.",
+   "idea_zh": "Ballard 的新浪潮宣言：科幻应当探索内在空间，而非外太空。",
+   "concept": "inner space",
+   "concept_zh": "内在空间",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "wikipedia 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Inner space (science fiction)",
+     "year": null,
+     "description": "Antonym to \"outer space\""
+    }
+   }
+  },
+  {
+   "id": "blish-1964-issue-at-hand-studies",
+   "title": "The Issue at Hand: Studies in Contemporary Magazine Science Fiction",
+   "year": 1964,
+   "authors": "James Blish (as William Atheling Jr.)",
+   "field": "sfstudies",
+   "sub": "manifestos",
+   "kind": "book",
+   "venue": "Advent Publishers",
+   "source_url": "https://openlibrary.org/works/OL53372W",
+   "idea_en": "Blish's pseudonymous fanzine criticism, among the first to judge magazine SF by its prose.",
+   "idea_zh": "Blish 以笔名在同人志发表的批评，最早以文笔来评判杂志科幻的尝试之一。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8107748-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Issue at Hand: Studies in Contemporary Magazine Science Fiction (1964)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL53372W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "merril-1966-what-do-you-mean",
+   "title": "What Do You Mean: Science? Fiction?",
+   "year": 1966,
+   "authors": "Judith Merril",
+   "field": "sfstudies",
+   "sub": "manifestos",
+   "kind": "essay",
+   "venue": "Extrapolation 7–8 (1966)",
+   "source_url": "",
+   "idea_en": "Merril's definition of 'speculative fiction' as stories that learn by projecting from reality, shifting SF's weight from science to society.",
+   "idea_zh": "Merril 把“思辨小说”定义为借投射来探索的故事，把科幻的重心从科学移向社会。",
+   "paper": {
+    "doi": "10.5040/9781474248655.0009",
+    "arxiv": "",
+    "venue": "Extrapolation 7–8 (1966)",
+    "title": "What do you mean: Science? Fiction?",
+    "url": "https://doi.org/10.5040/9781474248655.0009"
+   },
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "sfe(definitions_of_sf) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "merril-1968-england-swings-sf-stories",
+   "title": "England Swings SF: Stories of Speculative Fiction",
+   "year": 1968,
+   "authors": "Judith Merril (ed.)",
+   "field": "sfstudies",
+   "sub": "manifestos",
+   "kind": "book",
+   "venue": "Doubleday",
+   "source_url": "https://openlibrary.org/works/OL5211038W",
+   "idea_en": "Merril's anthology brought the British New Wave of New Worlds to American readers.",
+   "idea_zh": "Merril 编的选集，把《新世界》的英国新浪潮带给美国读者。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/6616783-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of England Swings SF: Stories of Speculative Fiction (1968)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL5211038W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "nicholls-1976-science-fiction-at-large",
+   "title": "Science Fiction at Large",
+   "year": 1976,
+   "authors": "Peter Nicholls (ed.)",
+   "field": "sfstudies",
+   "sub": "manifestos",
+   "kind": "book",
+   "venue": "Gollancz",
+   "source_url": "https://openlibrary.org/works/OL15163866W",
+   "idea_en": "Lectures given at the ICA in London in 1975, including Le Guin's 'Science Fiction and Mrs Brown' and Philip K. Dick's 'Man, Android and Machine'.",
+   "idea_zh": "1975 年伦敦当代艺术学院的系列讲座，包括 Le Guin 的《科幻与布朗太太》与 Philip K. Dick 的《人、仿生人与机器》。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/6694667-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Science Fiction at Large (1976)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL15163866W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "leguin-1979-language-night-essays-fantasy",
+   "title": "The Language of the Night: Essays on Fantasy and Science Fiction",
+   "year": 1979,
+   "authors": "Ursula K. Le Guin",
+   "field": "sfstudies",
+   "sub": "manifestos",
+   "kind": "book",
+   "venue": "G. P. Putnam's Sons",
+   "source_url": "https://openlibrary.org/works/OL59849W",
+   "idea_en": "Le Guin's early essays, including 'Is Gender Necessary?' on The Left Hand of Darkness.",
+   "idea_zh": "Le Guin 早期文集，收入讨论《黑暗的左手》的《性别是必要的吗？》。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/4437200-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Language of the Night: Essays on Fantasy and Science Fiction (1979)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL59849W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "leguin-1986-carrier-bag-theory-fiction",
+   "title": "The Carrier Bag Theory of Fiction",
+   "year": 1986,
+   "authors": "Ursula K. Le Guin",
+   "field": "sfstudies",
+   "sub": "manifestos",
+   "kind": "essay",
+   "venue": "Women of Vision (ed. Denise Du Pont); Dancing at the Edge of the World (1989)",
+   "source_url": "",
+   "idea_en": "Le Guin replaces the hero's spear with the gatherer's bag: fiction as a container, not a weapon.",
+   "idea_zh": "Le Guin 用采集者的袋子取代英雄的长矛：小说是容器，而非武器。",
+   "lenses": [
+    "feminist"
+   ],
+   "concept": "carrier bag theory",
+   "concept_zh": "布袋理论",
+   "description": "A short essay that turns from the story of the hunter and his spear to the gatherer's container, and asks for fiction shaped like a bag rather than an arrow. It has become a touchstone for feminist, ecological and speculative-design writing about other ways to tell the future.",
+   "description_zh": "一篇短文：从猎人与长矛的故事，转向采集者的容器，呼唤一种形如袋子而非箭矢的小说。它已成为女性主义、生态与思辨设计写作中讨论“讲述未来之别种方式”的试金石。",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [],
+   "verified": "openlibrary(OL21665029W) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "ryman-2004-mundane-manifesto",
+   "title": "The Mundane Manifesto",
+   "year": 2004,
+   "authors": "Geoff Ryman et al.",
+   "field": "sfstudies",
+   "sub": "manifestos",
+   "kind": "essay",
+   "venue": "Clarion workshop (2002); SFGenics",
+   "source_url": "https://en.wikipedia.org/wiki/Mundane_science_fiction",
+   "idea_en": "A call for SF set on a believable near-future Earth, without faster-than-light travel or aliens.",
+   "idea_zh": "呼吁科幻把故事放在可信的近未来地球上：没有超光速旅行，也没有外星人。",
+   "concept": "mundane SF",
+   "concept_zh": "日常科幻",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "wikipedia 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Mundane science fiction",
+     "year": null,
+     "description": "Science fiction genre depicting near-future technology and set in the solar system"
+    }
+   }
+  },
+  {
+   "id": "stephenson-2011-innovation-starvation",
+   "title": "Innovation Starvation",
+   "year": 2011,
+   "authors": "Neal Stephenson",
+   "field": "sfstudies",
+   "sub": "manifestos",
+   "kind": "essay",
+   "venue": "World Policy Journal 28(3)",
+   "source_url": "",
+   "idea_en": "SF writers should supply 'big ideas' again so engineers can 'get big stuff done'; it led to Project Hieroglyph.",
+   "idea_zh": "科幻作家应重新提供“大想法”，让工程师“把大事做成”；由此催生了 Hieroglyph 计划。",
+   "also": [
+    "sfmethod"
+   ],
+   "paper": {
+    "doi": "10.1177/0740277511425349",
+    "arxiv": "",
+    "venue": "World Policy Journal 28(3)",
+    "title": "Innovation Starvation",
+    "url": "https://doi.org/10.1177/0740277511425349"
+   },
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "atwood-2011-other-worlds-sf-human",
+   "title": "In Other Worlds: SF and the Human Imagination",
+   "year": 2011,
+   "authors": "Margaret Atwood",
+   "field": "sfstudies",
+   "sub": "manifestos",
+   "kind": "book",
+   "venue": "Nan A. Talese / Doubleday",
+   "source_url": "https://openlibrary.org/works/OL15933282W",
+   "idea_en": "Atwood on why she calls her novels speculative fiction rather than science fiction, and her exchange with Le Guin on it.",
+   "idea_zh": "Atwood 谈她为何称自己的小说为思辨小说而非科幻，以及她与 Le Guin 的相关争论。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/12507544-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of In Other Worlds: SF and the Human Imagination (2011)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL15933282W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "leguin-2014-speech-acceptance-national-book",
+   "title": "Speech in Acceptance of the National Book Foundation Medal for Distinguished Contribution to American Letters",
+   "year": 2014,
+   "authors": "Ursula K. Le Guin",
+   "field": "sfstudies",
+   "sub": "manifestos",
+   "kind": "essay",
+   "venue": "National Book Awards, New York, 19 November 2014",
+   "source_url": "https://www.ursulakleguin.com/nbf-medal",
+   "idea_en": "Le Guin calls for 'realists of a larger reality' who can imagine alternatives to capitalism, as hard times are coming.",
+   "idea_zh": "Le Guin 呼唤“更大现实的现实主义者”，在艰难时代到来之际想象资本主义之外的选择。",
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "Ursula K. Le Guin — National Book Foundation Medal: Ursula's Acceptance Speech",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "chiang-2017-silicon-valley-is-turning",
+   "title": "Silicon Valley Is Turning Into Its Own Worst Fear",
+   "year": 2017,
+   "authors": "Ted Chiang",
+   "field": "sfstudies",
+   "sub": "manifestos",
+   "kind": "essay",
+   "venue": "BuzzFeed News",
+   "source_url": "https://www.buzzfeednews.com/article/tedchiang/the-real-danger-to-civilization-isnt-ai-its-runaway",
+   "idea_en": "Chiang argues that fears of runaway superintelligence describe runaway capitalism, the tech industry's own logic.",
+   "idea_zh": "Chiang 认为对失控超级智能的恐惧，其实描述的是失控的资本主义，也就是科技业自身的逻辑。",
+   "also": [
+    "ai"
+   ],
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://img.buzzfeed.com/buzzfeed-static/static/2017-12/14/13/enhanced/buzzfeed-prod-fastlane-02/original-8340-1513276678-10.jpg?crop=1350:707;83,107%26downsize=1250:*",
+     "kind": "og",
+     "credit": "© BuzzFeed News",
+     "licence": "© BuzzFeed News, from the project page",
+     "source": "https://www.buzzfeednews.com/article/tedchiang/the-real-danger-to-civilization-isnt-ai-its-runaway"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "robinson-2018-dystopias-now",
+   "title": "Dystopias Now",
+   "year": 2018,
+   "authors": "Kim Stanley Robinson",
+   "field": "sfstudies",
+   "sub": "manifestos",
+   "kind": "essay",
+   "venue": "Commune",
+   "source_url": "https://communemag.com/dystopias-now/",
+   "idea_en": "Robinson asks writers to move from dystopia, now a symptom, to utopias that show how we might get through.",
+   "idea_zh": "Robinson 呼吁写作者从已成症候的反乌托邦，转向展示“我们如何渡过”的乌托邦。",
+   "also": [
+    "utopia"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://communemag.com/wp-content/uploads/2018/11/ksr-banner.jpg",
+     "kind": "og",
+     "credit": "© Commune",
+     "licence": "© Commune, from the project page",
+     "source": "https://communemag.com/dystopias-now/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "anders-2021-never-say-you-can",
+   "title": "Never Say You Can't Survive: How to Get Through Hard Times by Making Up Stories",
+   "year": 2021,
+   "authors": "Charlie Jane Anders",
+   "field": "sfstudies",
+   "sub": "manifestos",
+   "kind": "book",
+   "venue": "Tordotcom",
+   "source_url": "https://openlibrary.org/works/OL24140795W",
+   "idea_en": "A writing guide that treats making up speculative stories as a way to survive hard times.",
+   "idea_zh": "一本写作指南，把编织思辨故事当作度过艰难时代的方法。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/10538212-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Never Say You Can't Survive: How to Get Through Hard Times by Making Up Stories (2021)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL24140795W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "liang-1902-relationship-between-fiction-government",
+   "title": "论小说与群治之关系 (On the Relationship between Fiction and the Government of the People)",
+   "year": 1902,
+   "authors": "梁启超 (Liang Qichao)",
+   "field": "sfstudies",
+   "sub": "manifestos",
+   "kind": "essay",
+   "venue": "新小说 (New Fiction) 1",
+   "source_url": "",
+   "idea_en": "Liang declares fiction the strongest tool for renewing a people, in the first issue of a magazine that also printed 'science fiction' (kexue xiaoshuo).",
+   "idea_zh": "梁启超宣称“欲新一国之民，不可不先新一国之小说”，文载《新小说》创刊号，该刊亦设“科学小说”栏目。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "lu-1903-preface-from-earth-moon",
+   "title": "《月界旅行》辨言 (Preface to From the Earth to the Moon)",
+   "year": 1903,
+   "authors": "鲁迅 (Lu Xun)",
+   "field": "sfstudies",
+   "sub": "manifestos",
+   "kind": "essay",
+   "venue": "月界旅行 (Lu Xun's translation of Verne from a Japanese version)",
+   "source_url": "",
+   "idea_en": "The young Lu Xun calls for 'science fiction' to spread science among Chinese readers, prefacing his translation of Verne.",
+   "idea_zh": "青年鲁迅在所译 Verne《月界旅行》的序言中，倡导以“科学小说”向国人普及科学。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "sfe(china) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "han-1999-declaration-power-imagination",
+   "title": "想象力宣言 (A Declaration of the Power of the Imagination)",
+   "year": 1999,
+   "authors": "韩松 (Han Song)",
+   "field": "sfstudies",
+   "sub": "manifestos",
+   "kind": "book",
+   "venue": "四川人民出版社 (Sichuan People's Publishing House)",
+   "source_url": "",
+   "idea_en": "Han Song's essays argue that China needs imagination, and SF in particular, to face its future.",
+   "idea_zh": "韩松的随笔集，主张中国需要想象力，尤其需要科幻，来面对自己的未来。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "sfe(han_song) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "clarke-1962-profiles-future-inquiry-into",
+   "title": "Profiles of the Future: An Inquiry into the Limits of the Possible",
+   "year": 1962,
+   "authors": "Arthur C. Clarke",
+   "field": "sfstudies",
+   "sub": "futurology",
+   "kind": "book",
+   "venue": "Victor Gollancz",
+   "source_url": "https://openlibrary.org/works/OL17414W",
+   "idea_en": "Clarke's futurology, home of his laws, including: any sufficiently advanced technology is indistinguishable from magic.",
+   "idea_zh": "Clarke 的未来学著作，“克拉克定律”的出处：任何足够先进的技术都与魔法无异。",
+   "also": [
+    "futures"
+   ],
+   "concept": "Clarke's three laws",
+   "concept_zh": "克拉克三定律",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/380579-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Profiles of the Future: An Inquiry into the Limits of the Possible (1962)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL17414W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "lem-1964-summa-technologiae",
+   "title": "Summa Technologiae",
+   "year": 1964,
+   "authors": "Stanisław Lem",
+   "field": "sfstudies",
+   "sub": "futurology",
+   "kind": "book",
+   "venue": "Wydawnictwo Literackie",
+   "source_url": "https://openlibrary.org/works/OL109505W",
+   "idea_en": "Lem's treatise on the future of technology: virtual reality ('phantomatics'), artificial evolution and machine intelligence.",
+   "idea_zh": "Lem 关于技术未来的论著：虚拟现实（“幻象术”）、人工演化与机器智能。",
+   "also": [
+    "theory"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8542872-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Summa Technologiae (1964)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL109505W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "livingston-1969-science-fiction-as-source",
+   "title": "Science fiction as a source of forecast material",
+   "year": 1969,
+   "authors": "Dennis Livingston",
+   "field": "sfstudies",
+   "sub": "futurology",
+   "kind": "paper",
+   "venue": "Futures 1(3)",
+   "source_url": "",
+   "idea_en": "An early case, in the first volume of Futures, for reading SF as a store of forecasts; Livingston then ran the journal's SF survey column for a decade.",
+   "idea_zh": "在《Futures》创刊卷中较早主张把科幻当作预测素材库；此后 Livingston 为该刊主持科幻评述专栏十年。",
+   "paper": {
+    "doi": "10.1016/0016-3287(69)90026-3",
+    "arxiv": "",
+    "venue": "Futures 1(3)",
+    "title": "Science fiction as a source of forecast material",
+    "url": "https://doi.org/10.1016/0016-3287(69)90026-3"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "livingston-1971-science-fiction-models-future",
+   "title": "Science Fiction Models of Future World Order Systems",
+   "year": 1971,
+   "authors": "Dennis Livingston",
+   "field": "sfstudies",
+   "sub": "futurology",
+   "kind": "paper",
+   "venue": "International Organization 25(2)",
+   "source_url": "",
+   "idea_en": "Classifies the world governments imagined in SF as models for students of international relations.",
+   "idea_zh": "把科幻中想象的世界政府分类，作为国际关系研究者可用的模型。",
+   "lenses": [
+    "policy"
+   ],
+   "paper": {
+    "doi": "10.1017/s002081830001763x",
+    "arxiv": "",
+    "venue": "International Organization 25(2)",
+    "title": "Science Fiction Models of Future World Order Systems",
+    "url": "https://doi.org/10.1017/s002081830001763x"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "stableford-1985-third-millennium-history-world",
+   "title": "The Third Millennium: A History of the World, AD 2000–3000",
+   "year": 1985,
+   "authors": "Brian Stableford, David Langford",
+   "field": "sfstudies",
+   "sub": "futurology",
+   "kind": "book",
+   "venue": "Sidgwick & Jackson",
+   "source_url": "https://openlibrary.org/works/OL17937W",
+   "idea_en": "Two SF writers write a future history in the form of a sober history book.",
+   "idea_zh": "两位科幻作家以严肃史书的形式写成的一部未来史。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9703613-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Third Millennium: A History of the World, AD 2000–3000 (1985)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL17937W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "miles-1993-stranger-than-fiction-how",
+   "title": "Stranger than fiction: How important is science fiction for futures studies?",
+   "year": 1993,
+   "authors": "Ian Miles",
+   "field": "sfstudies",
+   "sub": "futurology",
+   "kind": "paper",
+   "venue": "Futures 25(3)",
+   "source_url": "",
+   "idea_en": "A futurist weighs what SF offers foresight, and where its stories mislead.",
+   "idea_zh": "一位未来学家衡量科幻能给前瞻研究什么，又在哪里会误导。",
+   "paper": {
+    "doi": "10.1016/0016-3287(93)90139-k",
+    "arxiv": "",
+    "venue": "Futures 25(3)",
+    "title": "Stranger than fiction",
+    "url": "https://doi.org/10.1016/0016-3287(93)90139-k"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "milojevic-2003-futures-dreaming-outside-margins",
+   "title": "Futures dreaming outside and on the margins of the western world",
+   "year": 2003,
+   "authors": "Ivana Milojević, Sohail Inayatullah",
+   "field": "sfstudies",
+   "sub": "futurology",
+   "kind": "paper",
+   "venue": "Futures 35(5)",
+   "source_url": "",
+   "idea_en": "Surveys non-Western SF and utopias as alternatives to the West's official images of the future.",
+   "idea_zh": "综述非西方的科幻与乌托邦，作为西方官方未来图景之外的选择。",
+   "lenses": [
+    "decolonial"
+   ],
+   "paper": {
+    "doi": "10.1016/s0016-3287(02)00095-2",
+    "arxiv": "",
+    "venue": "Futures 35(5)",
+    "title": "Futures dreaming outside and on the margins of the western world",
+    "url": "https://doi.org/10.1016/s0016-3287(02)00095-2"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "westfahl-2011-science-fiction-prediction-future",
+   "title": "Science Fiction and the Prediction of the Future: Essays on Foresight and Fallacy",
+   "year": 2011,
+   "authors": "Gary Westfahl, Wong Kin Yuen, Amy Kit-sze Chan (eds.)",
+   "field": "sfstudies",
+   "sub": "futurology",
+   "kind": "book",
+   "venue": "McFarland",
+   "source_url": "https://mcfarlandbooks.com/product/science-fiction-and-the-prediction-of-the-future/",
+   "idea_en": "Essays on what SF got right and wrong about the future, and whether prediction is its job.",
+   "idea_zh": "论文集：科幻对未来说对了什么、说错了什么，以及预言是否是它的任务。",
+   "status": "other",
+   "collections": [
+    "start"
+   ],
+   "images": [
+    {
+     "url": "https://mcfarlandbooks.com/wp-content/uploads/978-0-7864-5841-7-1.jpg",
+     "kind": "cover",
+     "credit": "© McFarland",
+     "licence": "© McFarland, from the publisher page",
+     "source": "https://mcfarlandbooks.com/product/science-fiction-and-the-prediction-of-the-future/"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-18"
+  },
+  {
+   "id": "schwarz-2013-cultural-products-their-implications",
+   "title": "Cultural products and their implications for business models: Why science fiction needs socio-cultural fiction",
+   "year": 2013,
+   "authors": "Jan Oliver Schwarz, Franz Liebl",
+   "field": "sfstudies",
+   "sub": "futurology",
+   "kind": "paper",
+   "venue": "Futures 50",
+   "source_url": "",
+   "idea_en": "Argues that corporate foresight needs fiction about social and cultural change, not only technology.",
+   "idea_zh": "主张企业前瞻需要关于社会与文化变迁的虚构，而不仅是技术虚构。",
+   "lenses": [
+    "business"
+   ],
+   "paper": {
+    "doi": "10.1016/j.futures.2013.03.006",
+    "arxiv": "",
+    "venue": "Futures 50",
+    "title": "Cultural products and their implications for business models: Why science fiction needs socio-cultural fiction",
+    "url": "https://doi.org/10.1016/j.futures.2013.03.006"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "bina-2017-future-imagined-exploring-fiction",
+   "title": "The future imagined: Exploring fiction as a means of reflecting on today's Grand Societal Challenges and tomorrow's options",
+   "year": 2017,
+   "authors": "Olivia Bina, Sandra Mateus, Lavinia Pereira, Annalisa Caffa",
+   "field": "sfstudies",
+   "sub": "futurology",
+   "kind": "paper",
+   "venue": "Futures 86",
+   "source_url": "",
+   "idea_en": "Reads SF novels as reflections on grand societal challenges, for European research policy.",
+   "idea_zh": "为欧洲科研政策，把科幻小说读作对重大社会挑战的反思。",
+   "lenses": [
+    "policy"
+   ],
+   "paper": {
+    "doi": "10.1016/j.futures.2016.05.009",
+    "arxiv": "",
+    "venue": "Futures 86",
+    "title": "The future imagined: Exploring fiction as a means of reflecting on today's Grand Societal Challenges and tomorrow's options",
+    "url": "https://doi.org/10.1016/j.futures.2016.05.009"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "fergnani-2020-six-scenario-archetypes-framework",
+   "title": "The six scenario archetypes framework: A systematic investigation of science fiction films set in the future",
+   "year": 2020,
+   "authors": "Alex Fergnani, Zhaoli Song",
+   "field": "sfstudies",
+   "sub": "futurology",
+   "kind": "paper",
+   "venue": "Futures 124",
+   "source_url": "",
+   "idea_en": "Codes 140 SF films set in the future into six scenario archetypes for foresight practice.",
+   "idea_zh": "把 140 部设定于未来的科幻电影归纳为六种情景原型，供前瞻实践使用。",
+   "also": [
+    "methods",
+    "screen"
+   ],
+   "paper": {
+    "doi": "10.1016/j.futures.2020.102645",
+    "arxiv": "",
+    "venue": "Futures 124",
+    "title": "The six scenario archetypes framework: A systematic investigation of science fiction films set in the future",
+    "url": "https://doi.org/10.1016/j.futures.2020.102645"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "lombardo-2018-science-fiction-evolutionary-mythology",
+   "title": "Science Fiction: The Evolutionary Mythology of the Future. Volume One: Prometheus to the Martians",
+   "year": 2018,
+   "authors": "Thomas Lombardo",
+   "field": "sfstudies",
+   "sub": "futurology",
+   "kind": "book",
+   "venue": "Changemakers Books",
+   "source_url": "https://openlibrary.org/works/OL25517750W",
+   "idea_en": "A futurist's history of SF as humanity's evolving mythology of the future.",
+   "idea_zh": "一位未来学家撰写的科幻史，把科幻看作人类不断演化的未来神话。",
+   "also": [
+    "futures"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Science Fiction : the Evolutionary Mythology of the Future : Volume Three",
+     "authors": [
+      "Thomas Lombardo"
+     ],
+     "year": 2021,
+     "url": "https://openlibrary.org/works/OL25517750W"
+    },
+    "wiki": null
+   }
+  }
+ ],
+ "people": [
+  {
+   "id": "darko-suvin",
+   "name": "Darko Suvin",
+   "born": 1934,
+   "died": null,
+   "country": "Croatia / Canada",
+   "roles": [
+    "theorist",
+    "critic"
+   ],
+   "fields": [
+    "sfstudies",
+    "utopia"
+   ],
+   "description": "Croatian-Canadian scholar whose definition of SF as the literature of cognitive estrangement founded academic SF theory; co-editor of Science Fiction Studies.",
+   "description_zh": "克罗地亚裔加拿大学者，把科幻定义为“认知陌生化”的文学，奠定了学院派科幻理论；《科幻研究》合编者。",
+   "zh": "达科·苏恩文",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "r-d-mullen",
+   "name": "R. D. Mullen",
+   "born": 1915,
+   "died": 1998,
+   "country": "United States",
+   "roles": [
+    "critic",
+    "organiser"
+   ],
+   "fields": [
+    "sfstudies"
+   ],
+   "description": "Founding member of the Science Fiction Research Association who established Science Fiction Studies in 1973 and published it with Darko Suvin.",
+   "description_zh": "科幻研究协会创始成员，1973 年创办《科幻研究》，与 Darko Suvin 合作出版。",
+   "url": "https://sf-encyclopedia.com/entry/mullen_r_d",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "istvan-csicsery-ronay-jr",
+   "name": "Istvan Csicsery-Ronay Jr.",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "theorist",
+    "critic"
+   ],
+   "fields": [
+    "sfstudies"
+   ],
+   "description": "Scholar of SF and longtime editor of Science Fiction Studies, author of The Seven Beauties of Science Fiction.",
+   "description_zh": "科幻学者，长期担任《科幻研究》编辑，著有《科幻的七种美》。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "carl-freedman",
+   "name": "Carl Freedman",
+   "born": 1951,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "theorist",
+    "critic"
+   ],
+   "fields": [
+    "sfstudies"
+   ],
+   "description": "Literary theorist at Louisiana State University who argued in Critical Theory and Science Fiction that SF is the genre closest to critical theory.",
+   "description_zh": "路易斯安那州立大学文学理论家，在《批判理论与科幻》中主张科幻是最接近批判理论的类型。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "john-rieder",
+   "name": "John Rieder",
+   "born": 1952,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "theorist",
+    "critic"
+   ],
+   "fields": [
+    "sfstudies"
+   ],
+   "description": "University of Hawaii scholar who traced SF to colonialism and recast the genre as a historical process.",
+   "description_zh": "夏威夷大学学者，把科幻的起源追溯到殖民主义，并把类型重述为一个历史过程。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "robert-scholes",
+   "name": "Robert Scholes",
+   "born": 1929,
+   "died": 2016,
+   "country": "United States",
+   "roles": [
+    "theorist",
+    "critic"
+   ],
+   "fields": [
+    "sfstudies"
+   ],
+   "description": "Structuralist critic at Brown University whose Structural Fabulation gave SF a place in literary theory.",
+   "description_zh": "布朗大学的结构主义批评家，《结构性寓言》让科幻在文学理论中有了一席之地。",
+   "wiki": "https://en.wikipedia.org/wiki/Robert_Scholes",
+   "qid": "Q1184725",
+   "verified": "wikipedia 2026-12-18"
+  },
+  {
+   "id": "joanna-russ",
+   "name": "Joanna Russ",
+   "born": 1937,
+   "died": 2011,
+   "country": "United States",
+   "roles": [
+    "writer",
+    "critic"
+   ],
+   "fields": [
+    "sfstudies",
+    "sflit"
+   ],
+   "description": "Novelist and critic whose essays on SF's aesthetics and on women's writing shaped feminist SF criticism.",
+   "description_zh": "小说家与批评家，她关于科幻美学与女性写作的文章塑造了女性主义科幻批评。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "judith-merril",
+   "name": "Judith Merril",
+   "born": 1923,
+   "died": 1997,
+   "country": "United States / Canada",
+   "roles": [
+    "writer",
+    "critic",
+    "curator"
+   ],
+   "fields": [
+    "sfstudies",
+    "sflit"
+   ],
+   "description": "Anthologist and critic who championed 'speculative fiction' and brought the British New Wave to North America.",
+   "description_zh": "选集编者与批评家，倡导“思辨小说”，把英国新浪潮引入北美。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "hugo-gernsback",
+   "name": "Hugo Gernsback",
+   "born": 1884,
+   "died": 1967,
+   "country": "Luxembourg / United States",
+   "roles": [
+    "organiser",
+    "writer"
+   ],
+   "fields": [
+    "sfstudies",
+    "sflit"
+   ],
+   "description": "Editor and publisher who founded Amazing Stories in 1926 and coined 'science fiction' in 1929; the Hugo Awards are named after him.",
+   "description_zh": "编辑与出版人，1926 年创办《惊奇故事》，1929 年造出“science fiction”一词；雨果奖以他命名。",
+   "zh": "雨果·根斯巴克",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "john-w-campbell",
+   "name": "John W. Campbell",
+   "born": 1910,
+   "died": 1971,
+   "country": "United States",
+   "roles": [
+    "organiser",
+    "writer"
+   ],
+   "fields": [
+    "sfstudies",
+    "sflit"
+   ],
+   "description": "Editor of Astounding from 1937 who shaped SF's Golden Age; his racism and pseudoscience are now part of how that age is read.",
+   "description_zh": "1937 年起主编《惊奇》杂志，塑造了科幻黄金时代；他的种族主义与伪科学如今也是理解那个时代的一部分。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "john-clute",
+   "name": "John Clute",
+   "born": 1940,
+   "died": null,
+   "country": "Canada / United Kingdom",
+   "roles": [
+    "critic"
+   ],
+   "fields": [
+    "sfstudies"
+   ],
+   "description": "Critic and co-editor of The Encyclopedia of Science Fiction, the standard reference work of the field.",
+   "description_zh": "批评家，《科幻百科全书》合编者，该书是这一领域的标准参考书。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "peter-nicholls",
+   "name": "Peter Nicholls",
+   "born": 1939,
+   "died": 2018,
+   "country": "Australia",
+   "roles": [
+    "critic",
+    "organiser"
+   ],
+   "fields": [
+    "sfstudies"
+   ],
+   "description": "Australian critic who created The Encyclopedia of Science Fiction (1979) and was the first administrator of the Science Fiction Foundation.",
+   "description_zh": "澳大利亚批评家，创编《科幻百科全书》（1979），并任科幻基金会首任主管。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "adam-roberts",
+   "name": "Adam Roberts",
+   "born": 1965,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "writer",
+    "critic"
+   ],
+   "fields": [
+    "sfstudies",
+    "sflit"
+   ],
+   "description": "Novelist and Royal Holloway professor, author of The History of Science Fiction.",
+   "description_zh": "小说家，伦敦大学皇家霍洛威学院教授，著有《科幻史》。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "roger-luckhurst",
+   "name": "Roger Luckhurst",
+   "born": 1967,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "critic",
+    "theorist"
+   ],
+   "fields": [
+    "sfstudies"
+   ],
+   "description": "Birkbeck scholar who wrote a cultural history of SF and edited Science Fiction: A Literary History.",
+   "description_zh": "伦敦大学伯贝克学院学者，著有科幻文化史，并主编《科幻文学史》。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "farah-mendlesohn",
+   "name": "Farah Mendlesohn",
+   "born": 1968,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "critic",
+    "theorist"
+   ],
+   "fields": [
+    "sfstudies"
+   ],
+   "description": "Historian and critic of SF and fantasy, co-editor of The Cambridge Companion to Science Fiction and author of Rhetorics of Fantasy.",
+   "description_zh": "科幻与奇幻史家及批评家，《剑桥科幻指南》合编者，著有《奇幻的修辞》。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "edward-james",
+   "name": "Edward James",
+   "born": 1947,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "critic"
+   ],
+   "fields": [
+    "sfstudies"
+   ],
+   "description": "Medievalist and SF historian, author of Science Fiction in the Twentieth Century and co-editor of The Cambridge Companion.",
+   "description_zh": "中世纪史学者与科幻史家，著有《二十世纪科幻》，并合编《剑桥科幻指南》。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "sherryl-vint",
+   "name": "Sherryl Vint",
+   "born": 1969,
+   "died": null,
+   "country": "Canada / United States",
+   "roles": [
+    "critic",
+    "theorist"
+   ],
+   "fields": [
+    "sfstudies"
+   ],
+   "description": "Professor at UC Riverside and editor of Science Fiction Studies, writing on bodies, biopolitics and SF media.",
+   "description_zh": "加州大学河滨分校教授，《科幻研究》编辑，研究身体、生命政治与科幻媒介。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "veronica-hollinger",
+   "name": "Veronica Hollinger",
+   "born": 1947,
+   "died": null,
+   "country": "Canada",
+   "roles": [
+    "critic",
+    "theorist"
+   ],
+   "fields": [
+    "sfstudies"
+   ],
+   "description": "Trent University scholar and editor of Science Fiction Studies since 1991; brought queer theory into SF criticism and co-edited its Chinese SF issue.",
+   "description_zh": "特伦特大学学者，1991 年起任《科幻研究》编辑；把酷儿理论引入科幻批评，并合编其中国科幻专号。",
+   "wiki": "https://en.wikipedia.org/wiki/Veronica_Hollinger",
+   "qid": "Q56560495",
+   "verified": "wikipedia 2026-12-18"
+  },
+  {
+   "id": "mark-bould",
+   "name": "Mark Bould",
+   "born": 1968,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "critic",
+    "theorist"
+   ],
+   "fields": [
+    "sfstudies",
+    "screen"
+   ],
+   "description": "Critic at the University of the West of England, co-editor of Red Planets and author of The Anthropocene Unconscious.",
+   "description_zh": "西英格兰大学批评家，合编《红色行星》，著有《人类世无意识》。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "lisa-yaszek",
+   "name": "Lisa Yaszek",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "critic"
+   ],
+   "fields": [
+    "sfstudies"
+   ],
+   "description": "Professor of SF studies at Georgia Tech who recovers the history of women in SF.",
+   "description_zh": "佐治亚理工学院科幻研究教授，致力于重建科幻中的女性史。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "gerry-canavan",
+   "name": "Gerry Canavan",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "critic"
+   ],
+   "fields": [
+    "sfstudies"
+   ],
+   "description": "Marquette University scholar of SF and Octavia Butler, co-editor of Green Planets and The Cambridge History of Science Fiction.",
+   "description_zh": "马凯特大学的科幻与 Octavia Butler 研究者，合编《绿色行星》与《剑桥科幻史》。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "gary-westfahl",
+   "name": "Gary Westfahl",
+   "born": 1951,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "critic"
+   ],
+   "fields": [
+    "sfstudies"
+   ],
+   "description": "Critic who argued that Gernsback created the idea of SF, and co-edited Science Fiction and the Prediction of the Future.",
+   "description_zh": "批评家，主张是 Gernsback 创造了“科幻”的观念，并合编《科幻与未来预言》。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "rob-latham",
+   "name": "Rob Latham",
+   "born": 1959,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "critic"
+   ],
+   "fields": [
+    "sfstudies"
+   ],
+   "description": "Critic of the New Wave and editor of The Oxford Handbook of Science Fiction and Science Fiction Criticism.",
+   "description_zh": "新浪潮研究者，主编《牛津科幻手册》与《科幻批评》选集。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "damien-broderick",
+   "name": "Damien Broderick",
+   "born": 1944,
+   "died": 2025,
+   "country": "Australia",
+   "roles": [
+    "writer",
+    "critic"
+   ],
+   "fields": [
+    "sfstudies",
+    "sflit"
+   ],
+   "description": "Australian writer and critic who developed the idea of the SF 'megatext' and wrote The Spike.",
+   "description_zh": "澳大利亚作家与批评家，发展了科幻“巨文本”概念，著有《奇点》。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "donna-haraway",
+   "name": "Donna Haraway",
+   "born": 1944,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "sfstudies",
+    "planetary"
+   ],
+   "description": "Historian of science at UC Santa Cruz whose Cyborg Manifesto and 'SF' as speculative fabulation made SF a method of feminist theory.",
+   "description_zh": "加州大学圣克鲁兹分校科学史家，《赛博格宣言》与作为“思辨寓言”的 SF，使科幻成为女性主义理论的方法。",
+   "zh": "唐娜·哈拉维",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "david-der-wei-wang",
+   "name": "王德威 (David Der-wei Wang)",
+   "born": null,
+   "died": null,
+   "country": "Taiwan / United States",
+   "roles": [
+    "critic"
+   ],
+   "fields": [
+    "sfstudies"
+   ],
+   "description": "Harvard scholar of modern Chinese literature whose Fin-de-siècle Splendor recovered late Qing science fantasy.",
+   "description_zh": "哈佛大学现代中国文学学者，《被压抑的现代性》重新发现了晚清科幻奇谭。",
+   "zh": "王德威",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "mingwei-song",
+   "name": "宋明炜 (Mingwei Song)",
+   "born": null,
+   "died": null,
+   "country": "China / United States",
+   "roles": [
+    "critic"
+   ],
+   "fields": [
+    "sfstudies"
+   ],
+   "description": "Wellesley College scholar who named the new wave of Chinese SF and wrote Fear of Seeing.",
+   "description_zh": "韦尔斯利学院学者，命名了中国科幻“新浪潮”，著有《不可见的诗学》。",
+   "zh": "宋明炜",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "wu-yan",
+   "name": "吴岩 (Wu Yan)",
+   "born": 1962,
+   "died": null,
+   "country": "China",
+   "roles": [
+    "writer",
+    "critic",
+    "organiser"
+   ],
+   "fields": [
+    "sfstudies",
+    "sflit"
+   ],
+   "description": "Writer and scholar who began teaching SF at Beijing Normal University and leads Chinese SF studies; co-edited the 2013 SFS Chinese SF issue.",
+   "description_zh": "作家与学者，在北京师范大学开设科幻课程，引领中国科幻研究；合编 2013 年《科幻研究》中国专号。",
+   "zh": "吴岩",
+   "url": "https://sf-encyclopedia.com/entry/wu_yan",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "nathaniel-isaacson",
+   "name": "Nathaniel Isaacson",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "critic"
+   ],
+   "fields": [
+    "sfstudies"
+   ],
+   "description": "North Carolina State University scholar of Chinese SF, author of Celestial Empire.",
+   "description_zh": "北卡罗来纳州立大学的中国科幻研究者，著有《天朝》。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "takayuki-tatsumi",
+   "name": "巽孝之 (Takayuki Tatsumi)",
+   "born": null,
+   "died": null,
+   "country": "Japan",
+   "roles": [
+    "critic"
+   ],
+   "fields": [
+    "sfstudies"
+   ],
+   "description": "Keio University scholar of American literature and Japanese SF, author of Full Metal Apache.",
+   "description_zh": "庆应义塾大学的美国文学与日本科幻学者，著有《Full Metal Apache》。",
+   "zh": "巽孝之",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "bodhisattva-chattopadhyay",
+   "name": "Bodhisattva Chattopadhyay",
+   "born": null,
+   "died": null,
+   "country": "India / Norway",
+   "roles": [
+    "critic",
+    "organiser"
+   ],
+   "fields": [
+    "sfstudies"
+   ],
+   "description": "University of Oslo scholar of Bengali SF (kalpavigyan) and founder of the CoFutures research group.",
+   "description_zh": "奥斯陆大学的孟加拉语科幻（kalpavigyan）研究者，CoFutures 研究组的创办人。",
+   "verified": "curator 2026-12-18"
+  }
+ ],
+ "events": [
+  {
+   "id": "1926-amazing-stories-first-sf-magazine",
+   "year": 1926,
+   "en": "Amazing Stories, the first SF magazine, is launched",
+   "zh": "第一本科幻杂志《惊奇故事》创刊",
+   "text_en": "Hugo Gernsback's Amazing Stories appears in April 1926 and gives 'scientifiction' a home and a readership.",
+   "text_zh": "1926 年 4 月，Hugo Gernsback 创办《惊奇故事》，为“科学小说”提供了阵地与读者。",
+   "kind": "founding",
+   "fields": [
+    "sfstudies",
+    "sflit"
+   ],
+   "work": "gernsback-1926-new-sort-magazine",
+   "verified": "work 2026-12-18"
+  },
+  {
+   "id": "1929-gernsback-coins-science-fiction",
+   "year": 1929,
+   "en": "Gernsback coins 'science fiction'",
+   "zh": "Gernsback 造出“science fiction”一词",
+   "text_en": "In the editorial to the first issue of Wonder Stories (June 1929) Gernsback replaces 'scientifiction' with 'science fiction'.",
+   "text_zh": "在《奇异故事》创刊号（1929 年 6 月）的编者按中，Gernsback 用“science fiction”取代了“scientifiction”。",
+   "kind": "coinage",
+   "fields": [
+    "sfstudies"
+   ],
+   "url": "https://sf-encyclopedia.com/entry/definitions_of_sf",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "1939-first-world-science-fiction-convention",
+   "year": 1939,
+   "en": "First World Science Fiction Convention",
+   "zh": "第一届世界科幻大会",
+   "text_en": "The first Worldcon is held in New York in 1939; it becomes the annual centre of SF fandom.",
+   "text_zh": "1939 年首届世界科幻大会在纽约举行，此后成为科幻粉丝圈每年的中心。",
+   "kind": "event",
+   "fields": [
+    "sfstudies"
+   ],
+   "url": "https://sf-encyclopedia.com/entry/worldcon",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "1953-first-hugo-awards",
+   "year": 1953,
+   "en": "First Hugo Awards",
+   "zh": "首届雨果奖",
+   "text_en": "The Science Fiction Achievement Awards, soon called the Hugos after Gernsback, are first given at the 1953 Worldcon.",
+   "text_zh": "“科幻成就奖”在 1953 年世界科幻大会上首次颁发，很快以 Gernsback 之名被称为雨果奖。",
+   "kind": "founding",
+   "fields": [
+    "sfstudies",
+    "sflit"
+   ],
+   "url": "https://sf-encyclopedia.com/entry/hugo",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "1959-extrapolation-first-academic-sf-journal",
+   "year": 1959,
+   "en": "Extrapolation, the first academic SF journal",
+   "zh": "第一份学术科幻期刊《Extrapolation》创刊",
+   "text_en": "Extrapolation, edited by Thomas D. Clareson, begins in December 1959 as the first critical journal devoted to SF.",
+   "text_zh": "1959 年 12 月，由 Thomas D. Clareson 主编的《Extrapolation》创刊，是第一份专门的科幻批评期刊。",
+   "kind": "founding",
+   "fields": [
+    "sfstudies"
+   ],
+   "work": "clareson-1959-extrapolation",
+   "verified": "work 2026-12-18"
+  },
+  {
+   "id": "1966-first-nebula-awards",
+   "year": 1966,
+   "en": "First Nebula Awards",
+   "zh": "首届星云奖",
+   "text_en": "The Science Fiction Writers of America begin giving the Nebula Awards, voted by writers rather than fans.",
+   "text_zh": "美国科幻作家协会开始颁发星云奖，由作家而非粉丝投票。",
+   "kind": "founding",
+   "fields": [
+    "sfstudies",
+    "sflit"
+   ],
+   "url": "https://sf-encyclopedia.com/entry/nebula",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "1970-science-fiction-research-association-founded",
+   "year": 1970,
+   "en": "Science Fiction Research Association founded; first Pilgrim Award",
+   "zh": "科幻研究协会成立，首届朝圣者奖颁发",
+   "text_en": "Scholars found the SFRA in October 1970; its Pilgrim Award honours lifetime work in SF criticism.",
+   "text_zh": "1970 年 10 月学者们成立科幻研究协会，其朝圣者奖表彰科幻批评的终身成就。",
+   "kind": "founding",
+   "fields": [
+    "sfstudies"
+   ],
+   "url": "https://sf-encyclopedia.com/entry/science_fiction_research_association",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "1970-first-seiun-awards-japan",
+   "year": 1970,
+   "en": "First Seiun Awards in Japan",
+   "zh": "日本首届星云赏",
+   "text_en": "Japan's SF convention begins voting the Seiun ('Nebula') Awards, named after the country's first SF magazine.",
+   "text_zh": "日本科幻大会开始投票评选星云赏，奖名取自日本第一本科幻杂志。",
+   "kind": "founding",
+   "fields": [
+    "sfstudies"
+   ],
+   "url": "https://sf-encyclopedia.com/entry/seiun_award",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "1973-science-fiction-studies-founded",
+   "year": 1973,
+   "en": "Science Fiction Studies founded",
+   "zh": "《科幻研究》创刊",
+   "text_en": "R. D. Mullen and Darko Suvin launch Science Fiction Studies, the journal that made SF theory an academic field.",
+   "text_zh": "R. D. Mullen 与 Darko Suvin 创办《科幻研究》，使科幻理论成为一个学术领域。",
+   "kind": "founding",
+   "fields": [
+    "sfstudies"
+   ],
+   "work": "mullen-1973-science-fiction-studies",
+   "verified": "work 2026-12-18"
+  },
+  {
+   "id": "1979-encyclopedia-science-fiction-first-edition",
+   "year": 1979,
+   "en": "The Encyclopedia of Science Fiction, first edition",
+   "zh": "《科幻百科全书》初版问世",
+   "text_en": "Peter Nicholls and John Clute publish the first edition of the encyclopedia that became the field's standard reference.",
+   "text_zh": "Peter Nicholls 与 John Clute 出版《科幻百科全书》初版，它后来成为该领域的标准参考书。",
+   "kind": "publication",
+   "fields": [
+    "sfstudies"
+   ],
+   "url": "https://sf-encyclopedia.com/entry/nicholls_peter",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "1983-china-s-campaign-against-spiritual",
+   "year": 1983,
+   "en": "China's campaign against 'spiritual pollution' halts the SF boom",
+   "zh": "“清除精神污染”运动终结中国科幻热潮",
+   "text_en": "After five years of revival, Chinese SF is attacked in the 1983 campaign; magazines close and writers fall silent for years.",
+   "text_zh": "经过五年复兴，中国科幻在 1983 年的运动中受到批判；杂志停刊，作家多年沉寂。",
+   "kind": "event",
+   "fields": [
+    "sfstudies",
+    "sflit"
+   ],
+   "url": "https://sf-encyclopedia.com/entry/china",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "1987-first-arthur-c-clarke-award",
+   "year": 1987,
+   "en": "First Arthur C. Clarke Award",
+   "zh": "首届亚瑟·克拉克奖",
+   "text_en": "A British jury prize for the best SF novel, funded by a grant from Arthur C. Clarke, is first given in 1987.",
+   "text_zh": "由 Arthur C. Clarke 出资设立的英国科幻小说评审奖于 1987 年首次颁发。",
+   "kind": "founding",
+   "fields": [
+    "sfstudies",
+    "sflit"
+   ],
+   "url": "https://sf-encyclopedia.com/entry/arthur_c_clarke_award",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "1992-first-james-tiptree-jr-award",
+   "year": 1992,
+   "en": "First James Tiptree Jr. Award (now Otherwise Award)",
+   "zh": "首届 Tiptree 奖（今 Otherwise 奖）",
+   "text_en": "A juried award for SF and fantasy that 'explores or expands gender roles' is first presented in March 1992.",
+   "text_zh": "表彰“探索或拓展性别角色”的科幻与奇幻作品的评审奖，于 1992 年 3 月首次颁发。",
+   "kind": "founding",
+   "fields": [
+    "sfstudies"
+   ],
+   "url": "https://sf-encyclopedia.com/entry/james_tiptree_jr_award",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "1992-future-has-arrived-it-s",
+   "year": 1992,
+   "en": "'The future has arrived — it's just not evenly distributed yet' first appears in print",
+   "zh": "“未来已来，只是分布不均”首次见诸印刷",
+   "text_en": "The earliest printed version of William Gibson's maxim is a 1992 San Francisco Examiner article; Gibson says he said it but never wrote it.",
+   "text_zh": "William Gibson 这句格言最早的印刷版本见于 1992 年《旧金山考察家报》的一篇文章；Gibson 说他说过，但从未写下。",
+   "kind": "coinage",
+   "fields": [
+    "sfstudies",
+    "futures"
+   ],
+   "url": "https://quoteinvestigator.com/2012/01/24/future-has-arrived/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "2013-science-fiction-studies-publishes-special",
+   "year": 2013,
+   "en": "Science Fiction Studies publishes a special issue on Chinese SF",
+   "zh": "《科幻研究》推出中国科幻专号",
+   "text_en": "Edited by Wu Yan and Veronica Hollinger (March 2013), the issue translates Chinese critics and writers on their own SF.",
+   "text_zh": "由吴岩与 Veronica Hollinger 主编（2013 年 3 月），专号翻译了中国批评家与作家对本国科幻的论述。",
+   "kind": "publication",
+   "fields": [
+    "sfstudies"
+   ],
+   "work": "wu-2013-great-wall-planet-introducing",
+   "verified": "work 2026-12-18"
+  }
+ ],
+ "concepts": [],
+ "distinctions": [],
+ "models": [],
+ "methods": [],
+ "qualities": [],
+ "meta": {},
+ "leads": [
+  {
+   "title": "吴岩《科幻文学论纲》 (An Outline of Science Fiction Literature)",
+   "why": "Migrated from v1 as 重庆大学出版社 2015; the seed says 2011. Neither year nor publisher could be confirmed (Open Library has no record; Wikipedia and catalogue APIs were rate-limited). Re-add once a library record is found."
+  },
+  {
+   "title": "吴岩《中国科幻文学沉思录》",
+   "why": "No catalogue record found; year and publisher unverified."
+  },
+  {
+   "title": "刘慈欣谈科幻 (Liu Cixin on SF, essays)",
+   "why": "Collection not found in Open Library; Liu's essay is represented by its SFS translation, 'Beyond Narcissism' (2013)."
+  },
+  {
+   "title": "陈楸帆, 对“科幻现实主义”的再思考 (Rethinking science-fiction realism)",
+   "why": "Could not find the original venue or date; no Wikipedia access for 科幻现实主义. The term should get a concept record once the source is pinned down."
+  },
+  {
+   "title": "飞氘《寂寞的伏兵》",
+   "why": "Could not identify the publication (essay or anthology title) or its date. Fei Dao's criticism is represented by 'Gloomy China' (SFS 2013)."
+  },
+  {
+   "title": "贾立元《现代与未知：晚清科幻小说研究》 (The Modern and the Unknown)",
+   "why": "Book confirmed by an SFS review (doi 10.1353/sfs.2022.0039) but year and publisher not confirmed."
+  },
+  {
+   "title": "Ray Bradbury, 'People ask me to predict the future, when all I want to do is prevent it'",
+   "why": "Wikiquote cites the essay 'Beyond 1984: The People Machines' (1979); the original printing was not checked, so it is left out."
+  },
+  {
+   "title": "Frederik Pohl, 'predict not the automobile but the traffic jam'",
+   "why": "No citable original source found (not on Pohl's Wikiquote page); left out."
+  },
+  {
+   "title": "Octavia E. Butler, 'Positive Obsession' and 'A Few Rules for Predicting the Future' (Essence, 2000)",
+   "why": "First-publication details (Essence 1989 as 'Birth of a Writer'?; Essence May 2000) not confirmed in this pass."
+  },
+  {
+   "title": "Bruce Sterling, 'Slipstream' (Science Fiction Eye 5, July 1989)",
+   "why": "SFE names the essay 'The Slipstream List'; exact title unresolved."
+  },
+  {
+   "title": "Michael Moorcock's first New Worlds editorial (No. 142, May/June 1964)",
+   "why": "Issue confirmed by SFE; editorial title not confirmed."
+  },
+  {
+   "title": "N. K. Jemisin, 2018 Hugo acceptance speech",
+   "why": "Transcript page (reactormag.com) is behind a bot wall; add with a checked URL."
+  },
+  {
+   "title": "Samuel R. Delany, 'Racism and Science Fiction' (NYRSF, August 1998)",
+   "why": "nyrsf.com refuses automated requests; add once a stable URL is checked."
+  },
+  {
+   "title": "Takayuki Tatsumi, 'Generations and Controversies: An Overview of Japanese Science Fiction, 1957–1997' (SFS 27(1), 2000)",
+   "why": "The Crossref record (10.1525/sfs.27.1.0105) has a malformed title; check on JSTOR before adding."
+  },
+  {
+   "title": "Mingwei Song (ed.), Renditions 77/78 (2012), Chinese Science Fiction: Late Qing and the Contemporary",
+   "why": "Listed by SFE; add as a journal issue with a checked Renditions URL."
+  }
+ ],
+ "dropped": []
+}

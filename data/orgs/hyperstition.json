@@ -1,0 +1,161 @@
+{
+ "batch": "hyperstition",
+ "orgs": [
+  {
+   "id": "ccru",
+   "name": "Cybernetic Culture Research Unit (CCRU)",
+   "type": "lab",
+   "fields": [
+    "hyperstition"
+   ],
+   "based": "University of Warwick, then Leamington Spa (c. 1995–early 2000s)",
+   "based_zh": "华威大学，后在利明顿温泉（约 1995 年至 2000 年代初）",
+   "url": "https://www.urbanomic.com/book/ccru-writings-1997-2003/",
+   "description": "Para-academic collective formed at Warwick around Sadie Plant and Nick Land; coined 'hyperstition' and mixed theory, rave culture and occult fiction.",
+   "description_zh": "围绕 Sadie Plant 与 Nick Land 在华威大学形成的准学术团体；提出“超信”，把理论、锐舞文化与神秘虚构混在一起。",
+   "note": "Described, not endorsed; Land's later writing fed the far-right neoreaction.",
+   "note_zh": "仅作描述，不作背书；Land 后期的写作滋养了极右“新反动主义”。",
+   "people": [
+    "Sadie Plant",
+    "Nick Land",
+    "Mark Fisher",
+    "Kodwo Eshun",
+    "Steve Goodman",
+    "Anna Greenspan",
+    "Robin Mackay",
+    "Iain Hamilton Grant",
+    "Ray Brassier"
+   ],
+   "founded": 1995
+  },
+  {
+   "id": "urbanomic",
+   "name": "Urbanomic",
+   "type": "company",
+   "fields": [
+    "hyperstition"
+   ],
+   "based": "Falmouth, UK",
+   "based_zh": "英国法尔茅斯",
+   "url": "https://www.urbanomic.com/",
+   "description": "Publisher and arts organisation founded by Robin Mackay (now Maya B. Kronic); publishes the CCRU, Land, Negarestani and much speculative philosophy.",
+   "description_zh": "由 Robin Mackay（现名 Maya B. Kronic）创办的出版社与艺术机构；出版 CCRU、Land、Negarestani 及大量思辨哲学。",
+   "people": [
+    "Maya B. Kronic",
+    "Amy Ireland"
+   ]
+  },
+  {
+   "id": "laboria-cuboniks",
+   "name": "Laboria Cuboniks",
+   "type": "community",
+   "fields": [
+    "hyperstition"
+   ],
+   "based": "International, online (founded 2014)",
+   "based_zh": "国际、线上（2014 年成立）",
+   "url": "https://laboriacuboniks.net/",
+   "description": "A six-member feminist collective that wrote the Xenofeminism manifesto.",
+   "description_zh": "一个由六位成员组成的女性主义集体，写作了《异种女性主义》宣言。",
+   "people": [
+    "Diann Bauer",
+    "Katrina Burch",
+    "Lucca Fraser",
+    "Helen Hester",
+    "Amy Ireland",
+    "Patricia Reed"
+   ],
+   "founded": 2014,
+   "image": {
+    "url": "https://laboriacuboniks.net/wp-content/themes/lc2019/images/xfogpink.jpg",
+    "kind": "lab",
+    "credit": "© Laboria Cuboniks",
+    "licence": "© Laboria Cuboniks, from their site",
+    "source": "https://laboriacuboniks.net/"
+   }
+  },
+  {
+   "id": "hyperdub",
+   "name": "Hyperdub",
+   "type": "company",
+   "fields": [
+    "hyperstition",
+    "screen"
+   ],
+   "based": "London",
+   "based_zh": "伦敦",
+   "url": "https://hyperdub.net/",
+   "description": "Record label founded by Kode9 (Steve Goodman) that carried the CCRU's sonic fiction into dubstep and beyond.",
+   "description_zh": "由 Kode9（Steve Goodman）创办的唱片公司，把 CCRU 的“声音虚构”带进 dubstep 及更远处。",
+   "people": [
+    "Kode9",
+    "Burial"
+   ],
+   "founded": 2004,
+   "image": {
+    "url": "http://hyperdub.net/cdn/shop/t/8/assets/logo.png?v=80699831569793249911524060259",
+    "kind": "lab",
+    "credit": "© Hyperdub",
+    "licence": "© Hyperdub, from their site",
+    "source": "https://hyperdub.net/en-us"
+   }
+  },
+  {
+   "id": "orphan-drift",
+   "name": "0[rphan]d[rift>]",
+   "type": "studio",
+   "fields": [
+    "hyperstition"
+   ],
+   "based": "London",
+   "based_zh": "伦敦",
+   "url": "https://www.orphandriftarchive.com/",
+   "description": "Artist collective that worked with the CCRU and keeps an archive of hyperstition texts and images.",
+   "description_zh": "与 CCRU 合作的艺术家集体，保存了一个关于超信的文本与图像档案。",
+   "people": [
+    "Maggie Roberts",
+    "Ranu Mukherjee"
+   ],
+   "founded": 1994
+  },
+  {
+   "id": "urban-futures-studio",
+   "name": "Urban Futures Studio",
+   "type": "lab",
+   "fields": [
+    "hyperstition",
+    "planetary"
+   ],
+   "based": "Utrecht University, Netherlands",
+   "based_zh": "荷兰乌得勒支大学",
+   "url": "https://www.uu.nl/en/research/urban-futures-studio",
+   "description": "Research studio that studies and stages 'techniques of futuring' for sustainable cities.",
+   "description_zh": "研究并实践“未来化技术”、面向可持续城市的研究工作室。",
+   "people": [
+    "Maarten Hajer"
+   ],
+   "image": {
+    "url": "https://www.uu.nl/sites/default/files/ogp/cm_hs_avatar_corporate_200px.jpg?mt=1589482451",
+    "kind": "lab",
+    "credit": "© Utrecht University",
+    "licence": "© Utrecht University, from their site",
+    "source": "https://www.uu.nl/en/research/urban-futures-studio"
+   }
+  },
+  {
+   "id": "lesswrong",
+   "name": "LessWrong",
+   "type": "community",
+   "fields": [
+    "hyperstition",
+    "ai"
+   ],
+   "based": "Online (founded 2009)",
+   "based_zh": "线上（2009 年创立）",
+   "url": "https://www.lesswrong.com/",
+   "description": "Rationalist forum where Roko's basilisk, 'Simulators' and the Waluigi effect were first posted; a main venue for AI-safety writing.",
+   "description_zh": "理性主义论坛，“Roko 的蛇怪”、《模拟器》与瓦路易吉效应都首发于此；AI 安全写作的主要场所之一。",
+   "founded": 2009
+  }
+ ]
+}

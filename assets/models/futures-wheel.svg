@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">The futures wheel: a change at the centre, with first-, second- and third-order consequences around it</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <ellipse class="ln-dash" cx="400" cy="250" rx="150" ry="105" opacity=".6"/>
+  <ellipse class="ln-dash" cx="400" cy="250" rx="268" ry="182" opacity=".6"/>
+  <ellipse class="ln-dash" cx="400" cy="250" rx="345" ry="218" opacity=".6"/>
+  <path class="ln" d="M400 250L506 176"/>
+  <path class="ln" d="M506 176L643 173" stroke-width="1.2"/>
+  <path class="ln-soft" d="M643 173L728 183"/>
+  <path class="ln-soft" d="M643 173L693 134"/>
+  <path class="ln" d="M506 176L513 85" stroke-width="1.2"/>
+  <path class="ln-soft" d="M513 85L583 65"/>
+  <path class="ln-soft" d="M513 85L507 43"/>
+  <path class="ln" d="M400 250L294 176"/>
+  <path class="ln" d="M294 176L287 85" stroke-width="1.2"/>
+  <path class="ln-soft" d="M287 85L293 43"/>
+  <path class="ln-soft" d="M287 85L217 65"/>
+  <path class="ln" d="M294 176L157 173" stroke-width="1.2"/>
+  <path class="ln-soft" d="M157 173L107 134"/>
+  <path class="ln-soft" d="M157 173L72 183"/>
+  <path class="ln" d="M400 250L294 324"/>
+  <path class="ln" d="M294 324L157 327" stroke-width="1.2"/>
+  <path class="ln-soft" d="M157 327L72 317"/>
+  <path class="ln-soft" d="M157 327L107 366"/>
+  <path class="ln" d="M294 324L287 415" stroke-width="1.2"/>
+  <path class="ln-soft" d="M287 415L217 435"/>
+  <path class="ln-soft" d="M287 415L293 457"/>
+  <path class="ln" d="M400 250L506 324"/>
+  <path class="ln" d="M506 324L513 415" stroke-width="1.2"/>
+  <path class="ln-soft" d="M513 415L507 457"/>
+  <path class="ln-soft" d="M513 415L583 435"/>
+  <path class="ln" d="M506 324L643 327" stroke-width="1.2"/>
+  <path class="ln-soft" d="M643 327L693 366"/>
+  <path class="ln-soft" d="M643 327L728 317"/>
+  <circle class="dot" cx="728" cy="183" r="4.5" opacity=".55"/>
+  <circle class="dot" cx="693" cy="134" r="4.5" opacity=".55"/>
+  <circle class="f0" cx="643" cy="173" r="17"/><circle class="fc" cx="643" cy="173" r="17"/><circle class="sc" cx="643" cy="173" r="17" stroke-width="1.75"/>
+  <circle class="dot" cx="583" cy="65" r="4.5" opacity=".55"/>
+  <circle class="dot" cx="507" cy="43" r="4.5" opacity=".55"/>
+  <circle class="f0" cx="513" cy="85" r="17"/><circle class="fc" cx="513" cy="85" r="17"/><circle class="sc" cx="513" cy="85" r="17" stroke-width="1.75"/>
+  <circle class="f0" cx="506" cy="176" r="25"/><circle class="fa" cx="506" cy="176" r="25"/><circle class="sa" cx="506" cy="176" r="25" stroke-width="1.75"/>
+  <circle class="dot" cx="293" cy="43" r="4.5" opacity=".55"/>
+  <circle class="dot" cx="217" cy="65" r="4.5" opacity=".55"/>
+  <circle class="f0" cx="287" cy="85" r="17"/><circle class="fc" cx="287" cy="85" r="17"/><circle class="sc" cx="287" cy="85" r="17" stroke-width="1.75"/>
+  <circle class="dot" cx="107" cy="134" r="4.5" opacity=".55"/>
+  <circle class="dot" cx="72" cy="183" r="4.5" opacity=".55"/>
+  <circle class="f0" cx="157" cy="173" r="17"/><circle class="fc" cx="157" cy="173" r="17"/><circle class="sc" cx="157" cy="173" r="17" stroke-width="1.75"/>
+  <circle class="f0" cx="294" cy="176" r="25"/><circle class="fa" cx="294" cy="176" r="25"/><circle class="sa" cx="294" cy="176" r="25" stroke-width="1.75"/>
+  <circle class="dot" cx="72" cy="317" r="4.5" opacity=".55"/>
+  <circle class="dot" cx="107" cy="366" r="4.5" opacity=".55"/>
+  <circle class="f0" cx="157" cy="327" r="17"/><circle class="fc" cx="157" cy="327" r="17"/><circle class="sc" cx="157" cy="327" r="17" stroke-width="1.75"/>
+  <circle class="dot" cx="217" cy="435" r="4.5" opacity=".55"/>
+  <circle class="dot" cx="293" cy="457" r="4.5" opacity=".55"/>
+  <circle class="f0" cx="287" cy="415" r="17"/><circle class="fc" cx="287" cy="415" r="17"/><circle class="sc" cx="287" cy="415" r="17" stroke-width="1.75"/>
+  <circle class="f0" cx="294" cy="324" r="25"/><circle class="fa" cx="294" cy="324" r="25"/><circle class="sa" cx="294" cy="324" r="25" stroke-width="1.75"/>
+  <circle class="dot" cx="507" cy="457" r="4.5" opacity=".55"/>
+  <circle class="dot" cx="583" cy="435" r="4.5" opacity=".55"/>
+  <circle class="f0" cx="513" cy="415" r="17"/><circle class="fc" cx="513" cy="415" r="17"/><circle class="sc" cx="513" cy="415" r="17" stroke-width="1.75"/>
+  <circle class="dot" cx="693" cy="366" r="4.5" opacity=".55"/>
+  <circle class="dot" cx="728" cy="317" r="4.5" opacity=".55"/>
+  <circle class="f0" cx="643" cy="327" r="17"/><circle class="fc" cx="643" cy="327" r="17"/><circle class="sc" cx="643" cy="327" r="17" stroke-width="1.75"/>
+  <circle class="f0" cx="506" cy="324" r="25"/><circle class="fa" cx="506" cy="324" r="25"/><circle class="sa" cx="506" cy="324" r="25" stroke-width="1.75"/>
+  <circle class="f0" cx="400" cy="250" r="50"/><circle class="fb" cx="400" cy="250" r="50"/><circle class="sb" cx="400" cy="250" r="50"/>
+  <text x="400" y="248" text-anchor="middle" class="t-b" data-en="A change" data-zh="一个变化">A change</text>
+  <text x="400" y="266" text-anchor="middle" class="t-s" data-en="trend or event" data-zh="趋势或事件">trend or event</text>
+  <text x="505" y="255" text-anchor="middle" class="t-a" data-en="1st order" data-zh="一阶">1st order</text>
+  <text x="612" y="255" text-anchor="middle" class="t-c" data-en="2nd order" data-zh="二阶">2nd order</text>
+  <text x="708" y="255" text-anchor="middle" class="t-s" data-en="3rd order" data-zh="三阶">3rd order</text>
+  <text x="28" y="476" text-anchor="start" class="t-s" data-en="after Glenn 1972" data-zh="据 Glenn（1972）重绘">after Glenn 1972</text>
+</svg>

@@ -1,0 +1,508 @@
+{
+ "batch": "latest_2026_12",
+ "works": [
+  {
+   "id": "amodei-2026-we-must-pace-frontier-part-2",
+   "title": "We Must Pace the Frontier, Part 2",
+   "year": 2026,
+   "authors": "Dario Amodei",
+   "field": "ai",
+   "sub": "scenarios",
+   "kind": "essay",
+   "venue": "darioamodei.com",
+   "source_url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+   "idea_en": "Turns the call to pace frontier AI into principles for law: risk assessments, audits, embedded evaluators, and a waiting period before a model may help build its successor.",
+   "idea_zh": "把“为前沿 AI 定步调”写成立法原则：风险评估、测试与审计、嵌入式评估员，以及新模型参与研发下一代之前的等待期。",
+   "lenses": [
+    "ai",
+    "policy"
+   ],
+   "status": "other",
+   "date": "2026-11",
+   "images": [
+    {
+     "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2/opengraph-image?31ae5ca1f2759cab",
+     "kind": "og",
+     "credit": "© darioamodei.com",
+     "licence": "© darioamodei.com, from the project page",
+     "source": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    }
+   ],
+   "verified": "page 2026-12-20"
+  },
+  {
+   "id": "larsen-2026-pacing-ai-via-compute",
+   "title": "Pacing AI via Compute Reallocation",
+   "year": 2026,
+   "authors": "Thomas Larsen, Romeo Dean",
+   "field": "ai",
+   "sub": "scenarios",
+   "kind": "essay",
+   "venue": "AI Futures Project",
+   "source_url": "https://pacing-ai.com/",
+   "idea_en": "Proposes audited disclosure of how AI companies use compute and a cap on the share spent on capabilities research, estimated to delay the intelligence explosion a year.",
+   "idea_zh": "提议 AI 公司披露算力用途并接受审计，同时限制用于能力研发的份额；作者估计这能把智能爆炸推迟一年。",
+   "lenses": [
+    "ai",
+    "policy"
+   ],
+   "status": "other",
+   "date": "2026-11",
+   "images": [
+    {
+     "url": "https://pacing-ai.com/og-image.png",
+     "kind": "og",
+     "credit": "© pacing-ai.com",
+     "licence": "© pacing-ai.com, from the project page",
+     "source": "https://pacing-ai.com/"
+    }
+   ],
+   "verified": "page 2026-12-20"
+  },
+  {
+   "id": "pachocki-2026-perplexity-intelligence",
+   "title": "Perplexity and Intelligence",
+   "year": 2026,
+   "authors": "Jakub Pachocki",
+   "field": "ai",
+   "sub": "scenarios",
+   "kind": "essay",
+   "venue": "OpenAI",
+   "source_url": "https://openai.com/index/perplexity-and-intelligence/",
+   "idea_en": "OpenAI's chief scientist proposes pretraining perplexity as a metric labs could share, and common limits on it that developers would not cross until monitoring of AI behaviour improves.",
+   "idea_zh": "OpenAI 首席科学家提议以预训练困惑度作为各实验室共用的指标，并设共同上限：监测 AI 行为的能力达标之前不得越过。",
+   "lenses": [
+    "ai",
+    "policy"
+   ],
+   "status": "other",
+   "date": "2026-11",
+   "images": [
+    {
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/6rIIhCRSKrhIfe385Onmcz/aca2d190553c62fd5d49efb5d5ce1eb6/perplexity-and-intelligence-social.png?w=1600&h=900&fit=fill",
+     "kind": "og",
+     "credit": "© OpenAI",
+     "licence": "© OpenAI, from the project page",
+     "source": "https://openai.com/index/perplexity-and-intelligence/"
+    }
+   ],
+   "verified": "page 2026-12-20"
+  },
+  {
+   "id": "patel-2026-anthropic-openai-should-release",
+   "title": "Anthropic & OpenAI should release their secret internal models",
+   "year": 2026,
+   "authors": "Dwarkesh Patel",
+   "field": "ai",
+   "sub": "scenarios",
+   "kind": "essay",
+   "venue": "dwarkesh.com",
+   "source_url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "idea_en": "Amends Amodei's waiting period: no model may help build its successor until it has been publicly deployed for ninety days, closing the gap between internal and released AI.",
+   "idea_zh": "给 Amodei 的等待期加一条修正：模型须先向公众开放至少九十天，才可用于研发下一代，以消除内部与公开模型的差距。",
+   "lenses": [
+    "ai",
+    "policy"
+   ],
+   "status": "other",
+   "date": "2026-12",
+   "images": [],
+   "verified": "page 2026-12-20",
+   "_check": {
+    "page_title": "Anthropic & OpenAI should release their secret internal models",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "aitchison-2026-diversity-is-strength-ai",
+   "title": "Diversity is the Strength of the AI Crowd",
+   "year": 2026,
+   "authors": "Matthew Aitchison, Scott Jeen, Toby Shevlane, Ben Day",
+   "field": "ai",
+   "sub": "forecasting",
+   "kind": "paper",
+   "venue": "arXiv (ICML 2026 Workshop on Forecasting as a New Frontier of Intelligence)",
+   "source_url": "",
+   "idea_en": "With AI forecasters nearing superforecaster accuracy, shows that ensembles improve most by combining accurate models that err differently, since frontier models' forecasts are highly correlated.",
+   "idea_zh": "AI 预测系统已接近超级预测者水平；研究表明，集成的收益主要来自组合准确而彼此不同的模型，因为前沿模型的预测高度相关。",
+   "lenses": [
+    "ai"
+   ],
+   "paper": {
+    "doi": "",
+    "arxiv": "2606.29661",
+    "venue": "arXiv (ICML 2026 Workshop on Forecasting as a New Frontier of Intelligence)",
+    "title": "Diversity is the Strength of the AI Crowd",
+    "url": "https://arxiv.org/abs/2606.29661"
+   },
+   "status": "preprint",
+   "date": "2026-06",
+   "images": [],
+   "verified": "curator 2026-12-20",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "villeneuve-2026-dune-part-three",
+   "title": "Dune: Part Three",
+   "year": 2026,
+   "authors": "Denis Villeneuve",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "Warner Bros. / Legendary",
+   "source_url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+   "idea_en": "The trilogy's last film: nineteen years on, Emperor Paul Atreides has conquered the known universe and is haunted by the sixty-one billion lives it cost.",
+   "idea_zh": "三部曲终章：十九年后，皇帝保罗·厄崔迪已征服已知宇宙，却被这场征服夺去的六百一十亿条生命所困扰。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "date": "2026-12",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=NdvqHc56lE0",
+    "credit": "Warner Bros. and 2 more"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-20"
+  },
+  {
+   "id": "lord-2026-project-hail-mary",
+   "title": "Project Hail Mary",
+   "year": 2026,
+   "authors": "Phil Lord, Christopher Miller (from Andy Weir)",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "Amazon MGM Studios",
+   "source_url": "https://en.wikipedia.org/wiki/Project_Hail_Mary_(film)",
+   "idea_en": "A schoolteacher wakes alone on a starship with no memory of his mission; Andy Weir's novel of science as problem-solving, filmed largely on practical sets.",
+   "idea_zh": "一位中学教师在星际飞船上独自醒来，不记得自己的任务；改编自 Andy Weir 以科学解题推进的小说，飞船场景以实景搭建拍摄。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "date": "2026-03",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=m08TxIsFTRI",
+    "credit": "Amazon MGM Studios"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-20"
+  },
+  {
+   "id": "luisa-2026-blade-runner-2099",
+   "title": "Blade Runner 2099",
+   "year": 2026,
+   "authors": "Silka Luisa (creator)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Amazon Prime Video",
+   "source_url": "https://en.wikipedia.org/wiki/Blade_Runner_2099",
+   "idea_en": "An eight-part sequel set in the Los Angeles of 2099, where replicants, once exploited, have become the ruling class of Earth and the off-world colonies.",
+   "idea_zh": "八集续作，设定在 2099 年的洛杉矶：曾受人类奴役的复制人已成为地球与外星殖民地的统治阶层。",
+   "lenses": [
+    "ai",
+    "city"
+   ],
+   "status": "other",
+   "date": "2026-11",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=1d4x_eSdqNc",
+    "credit": "Prime Video"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-20"
+  },
+  {
+   "id": "gilligan-2025-pluribus",
+   "title": "Pluribus",
+   "year": 2025,
+   "authors": "Vince Gilligan (creator)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Apple TV",
+   "source_url": "https://en.wikipedia.org/wiki/Pluribus_(TV_series)",
+   "idea_en": "An alien virus joins nearly all of humanity into one peaceful, contented hive mind; a novelist who is immune resists being absorbed.",
+   "idea_zh": "一种外星病毒把几乎全人类连成一个平和而满足的集体心智；一位免疫的小说家拒绝被同化。",
+   "status": "other",
+   "date": "2025-11",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=a6lzvWby9UE",
+    "credit": "Apple TV and Sony Pictures Television"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-20"
+  },
+  {
+   "id": "swift-2025-when-there-are-wolves",
+   "title": "When There Are Wolves Again",
+   "year": 2025,
+   "authors": "E. J. Swift",
+   "field": "sflit",
+   "sub": "climate",
+   "kind": "fiction",
+   "venue": "Arcadia",
+   "source_url": "https://openlibrary.org/works/OL45180993W",
+   "idea_en": "Two women's lives across fifty years of a warming Britain in which the royal estates are handed over for rewilding; winner of the 2026 Arthur C. Clarke Award.",
+   "idea_zh": "两位女性在气候恶化的英国度过五十年，王室地产被交给国家用于再野化；获 2026 年阿瑟·克拉克奖。",
+   "also": [
+    "planetary"
+   ],
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/15212957-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of When There Are Wolves Again (2025)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL45180993W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-20"
+  },
+  {
+   "id": "lalami-2025-dream-hotel",
+   "title": "The Dream Hotel",
+   "year": 2025,
+   "authors": "Laila Lalami",
+   "field": "sflit",
+   "sub": "contemporary",
+   "kind": "fiction",
+   "venue": "Pantheon",
+   "source_url": "https://openlibrary.org/works/OL45985964W",
+   "idea_en": "A woman returning home is detained by an agency that scores citizens' likelihood of committing crimes, drawing on data from their dreams.",
+   "idea_zh": "一名女子回国入境时被拘留：一个政府机构依据包括梦境在内的数据，给公民的犯罪倾向打分。",
+   "also": [
+    "theory"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/15271241-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Dream Hotel (2025)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL45985964W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-20"
+  },
+  {
+   "id": "park-2025-luminous",
+   "title": "Luminous",
+   "year": 2025,
+   "authors": "Silvia Park",
+   "field": "sflit",
+   "sub": "contemporary",
+   "kind": "fiction",
+   "venue": "Simon & Schuster",
+   "source_url": "https://openlibrary.org/works/OL42398925W",
+   "idea_en": "Three siblings, two human and one robotic, in a near-future reunified Korea where robots are common and legally property, yet treated by some as family.",
+   "idea_zh": "近未来统一后的朝鲜半岛，机器人随处可见，法律上是财产，却被一些人当作家人；故事围绕两人一机三位手足展开。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/14852968-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Luminous (2025)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL42398925W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-20"
+  },
+  {
+   "id": "gsi-2025-global-tipping-points-report",
+   "title": "Global Tipping Points Report 2025",
+   "year": 2025,
+   "authors": "Global Systems Institute, University of Exeter, with 160 authors",
+   "field": "planetary",
+   "sub": "climate",
+   "kind": "essay",
+   "venue": "University of Exeter",
+   "source_url": "https://global-tipping-points.org/",
+   "idea_en": "160 authors assess Earth-system tipping points and how to govern them; finds warm-water coral reefs already crossing theirs at 1.4 °C, and maps positive tipping points.",
+   "idea_zh": "160 位作者评估地球系统的临界点及其治理；指出升温 1.4 °C 时暖水珊瑚礁已在越过临界点，并梳理了正向临界点。",
+   "lenses": [
+    "ecology",
+    "policy"
+   ],
+   "status": "other",
+   "date": "2025-10",
+   "images": [
+    {
+     "url": "https://global-tipping-points.org/wp-content/uploads/2025/10/GTP_report_2025_summary-V7.jpg",
+     "kind": "og",
+     "credit": "© Global Tipping Points",
+     "licence": "© Global Tipping Points, from the project page",
+     "source": "https://global-tipping-points.org/"
+    }
+   ],
+   "verified": "page 2026-12-20"
+  },
+  {
+   "id": "virmajoki-2026-intellectual-unity-futures-studies",
+   "title": "On the intellectual unity of futures studies",
+   "year": 2026,
+   "authors": "Veli Virmajoki",
+   "field": "futures",
+   "sub": "schools",
+   "kind": "paper",
+   "venue": "Futures 185",
+   "source_url": "",
+   "idea_en": "Asks what unifies futures studies: its plural methods are a rational response to its subject, held together by shared commitments such as the reality of future possibilities.",
+   "idea_zh": "追问未来研究凭什么成为一个整体：方法的多元是对研究对象的合理回应，而统一来自几项共同承诺，如未来可能性的真实性。",
+   "paper": {
+    "doi": "10.1016/j.futures.2026.103971",
+    "arxiv": "",
+    "venue": "Futures 185",
+    "title": "On the intellectual unity of futures studies",
+    "url": "https://doi.org/10.1016/j.futures.2026.103971"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-11",
+   "images": [],
+   "verified": "curator 2026-12-20",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "liotzis-2026-plural-futures-binary-sex",
+   "title": "Plural futures, binary sex system: Gender assumptions in core futures studies monographs",
+   "year": 2026,
+   "authors": "Vangelis Liotzis",
+   "field": "futures",
+   "sub": "global",
+   "kind": "paper",
+   "venue": "Futures 185",
+   "source_url": "",
+   "idea_en": "Examines the gender assumptions written into the core monographs of futures studies: futures in the plural, resting on a binary sex system.",
+   "idea_zh": "检视未来研究核心专著中的性别预设：未来是复数的，性别却仍是二元的。",
+   "lenses": [
+    "feminist"
+   ],
+   "paper": {
+    "doi": "10.1016/j.futures.2026.103949",
+    "arxiv": "",
+    "venue": "Futures 185",
+    "title": "Plural futures, binary sex system: Gender assumptions in core futures studies monographs",
+    "url": "https://doi.org/10.1016/j.futures.2026.103949"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-10",
+   "images": [],
+   "verified": "curator 2026-12-20",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "gorissen-2026-socio-techno-ecological-imaginaries",
+   "title": "Socio-techno-ecological imaginaries: A framework for understanding future-making for and with ecology",
+   "year": 2026,
+   "authors": "Lenn Gorissen, Kornelia Konrad, Esther Turnhout",
+   "field": "theory",
+   "sub": "imaginaries",
+   "kind": "paper",
+   "venue": "Futures 185",
+   "source_url": "",
+   "idea_en": "Extends sociotechnical imaginaries to socio-techno-ecological ones, making explicit the visions of nature, its value and our relation to it that futures carry.",
+   "idea_zh": "把“社会技术想象”扩展为“社会—技术—生态想象”，让未来愿景中关于自然是什么、价值何在、人应如何相处的设定显现出来。",
+   "lenses": [
+    "ecology"
+   ],
+   "concept": "socio-techno-ecological imaginaries",
+   "concept_zh": "社会—技术—生态想象",
+   "paper": {
+    "doi": "10.1016/j.futures.2026.103966",
+    "arxiv": "",
+    "venue": "Futures 185",
+    "title": "Socio-techno-ecological imaginaries: A framework for understanding future-making for and with ecology",
+    "url": "https://doi.org/10.1016/j.futures.2026.103966"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-10",
+   "images": [],
+   "verified": "curator 2026-12-20",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "newmuseum-2026-new-humans-memories-future",
+   "title": "New Humans: Memories of the Future",
+   "year": 2026,
+   "authors": "New Museum",
+   "field": "experiential",
+   "sub": "exhibitions",
+   "kind": "exhibition",
+   "venue": "New Museum, New York",
+   "source_url": "https://www.newmuseum.org/exhibition/new-humans-memories-of-the-future/",
+   "idea_en": "The first exhibition to fill the New Museum's expanded building: how technological developments have kept changing definitions of the human.",
+   "idea_zh": "新美术馆扩建后首个贯通全馆的展览：技术的发展如何不断改写“人”的定义。",
+   "status": "other",
+   "date": "2026-03",
+   "images": [
+    {
+     "url": "https://admin.newmuseum.org/wp-content/uploads/2025/02/RESIZED-BFA_53717_7801545.jpg",
+     "kind": "photo",
+     "credit": "© New Museum",
+     "licence": "© New Museum, from the exhibition page",
+     "source": "https://www.newmuseum.org/exhibition/new-humans-memories-of-the-future/"
+    }
+   ],
+   "verified": "page 2026-12-20"
+  }
+ ],
+ "people": [],
+ "events": [],
+ "concepts": [],
+ "distinctions": [],
+ "models": [],
+ "methods": [],
+ "qualities": [],
+ "meta": {},
+ "leads": [
+  {
+   "title": "Taejun (David) Lee, 'Rethinking anticipation in the age of generative AI: Toward a theory of hybrid anticipation', Futures 185 (doi 10.1016/j.futures.2026.103958)",
+   "why": "DOI and title confirmed on Crossref, but no abstract could be read (publisher page refuses automated requests), so no one-line idea was written."
+  },
+  {
+   "title": "Atlantic Council, Global Foresight 2036 (April 2026)",
+   "why": "The report page did not load for an automated request; add to institutions/security once the page is checked by hand."
+  },
+  {
+   "title": "Disclosure Day (Steven Spielberg, 2026) and Good Luck, Have Fun, Don't Die (Gore Verbinski, 2025)",
+   "why": "Both confirmed on Wikipedia; left out of this batch as less central to futures than the four screen works entered."
+  },
+  {
+   "title": "UNEP, Emissions Gap Report 2026: The Point of Return (21 Oct 2026); EU Strategic Foresight Report 2026; International AI Safety Report 2026",
+   "why": "Yearly editions of series that already have one entry each (planetary/climate, institutions/international, ai/singularity); not entered again."
+  },
+  {
+   "title": "Neuromancer (Apple TV series)",
+   "why": "Wikipedia gives the premiere as 22 January 2027; add after release."
+  }
+ ],
+ "dropped": []
+}

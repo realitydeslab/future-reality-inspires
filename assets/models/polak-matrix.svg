@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Polak&#x27;s two attitudes to the future, crossed: essence optimism or pessimism and influence optimism or pessimism</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <rect class="fa" x="170" y="60" width="222" height="178" rx="6"/>
+  <rect class="fc" x="408" y="60" width="222" height="178" rx="6"/>
+  <rect class="fd" x="170" y="262" width="222" height="178" rx="6"/>
+  <rect class="fb" x="408" y="262" width="222" height="178" rx="6"/>
+  <path class="ln" d="M160 250H640" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <path class="ln" d="M400 452V48" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text x="281" y="140" text-anchor="middle" class="t-a" data-en="It will turn out well," data-zh="结局会好，">It will turn out well,</text>
+  <text x="281" y="160" text-anchor="middle" class="t-a" data-en="whatever we do" data-zh="无论我们做什么">whatever we do</text>
+  <text x="519" y="140" text-anchor="middle" class="t-c" data-en="It will turn out well," data-zh="结局会好，">It will turn out well,</text>
+  <text x="519" y="160" text-anchor="middle" class="t-c" data-en="and we can help" data-zh="我们也能出力">and we can help</text>
+  <text x="281" y="342" text-anchor="middle" class="t-d" data-en="It will turn out badly," data-zh="结局会坏，">It will turn out badly,</text>
+  <text x="281" y="362" text-anchor="middle" class="t-d" data-en="whatever we do" data-zh="无论我们做什么">whatever we do</text>
+  <text x="519" y="342" text-anchor="middle" class="t-b" data-en="It looks bad," data-zh="看起来会坏，">It looks bad,</text>
+  <text x="519" y="362" text-anchor="middle" class="t-b" data-en="but we can change it" data-zh="但我们能改变">but we can change it</text>
+  <text x="400" y="32" text-anchor="middle" class="t-h" data-en="Essence: how will things go?" data-zh="本质：事情会怎样发展？">Essence: how will things go?</text>
+  <text x="410" y="54" text-anchor="start" class="t-s" data-en="optimism" data-zh="乐观">optimism</text>
+  <text x="410" y="468" text-anchor="start" class="t-s" data-en="pessimism" data-zh="悲观">pessimism</text>
+  <text x="650" y="300" text-anchor="start" class="t-h" data-en="Influence:" data-zh="影响：">Influence:</text>
+  <text x="650" y="320" text-anchor="start" class="t-s" data-en="can we change it?" data-zh="我们改变得了吗？">can we change it?</text>
+  <text x="150" y="255" text-anchor="end" class="t-s" data-en="pessimism" data-zh="悲观">pessimism</text>
+  <text x="650" y="255" text-anchor="start" class="t-s" data-en="optimism" data-zh="乐观">optimism</text>
+  <text x="28" y="476" text-anchor="start" class="t-s" data-en="after Polak 1961; Hayward &amp; Candy 2017" data-zh="据 Polak（1961）、Hayward 与 Candy（2017）重绘">after Polak 1961; Hayward &amp; Candy 2017</text>
+</svg>

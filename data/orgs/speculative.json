@@ -1,0 +1,330 @@
+{
+ "batch": "speculative",
+ "orgs": [
+  {
+   "id": "dunne-raby",
+   "name": "Dunne & Raby",
+   "type": "studio",
+   "fields": [
+    "speculative"
+   ],
+   "based": "London, then New York",
+   "based_zh": "伦敦，后迁纽约",
+   "url": "https://dunneandraby.co.uk/",
+   "description": "Anthony Dunne and Fiona Raby's studio, which named critical design and shaped speculative design through projects, teaching at the RCA and The New School, and books.",
+   "description_zh": "Anthony Dunne 与 Fiona Raby 的工作室，提出“批判设计”，并通过作品、在皇家艺术学院与新学院的教学及著作塑造了思辨设计。",
+   "people": [
+    "Anthony Dunne",
+    "Fiona Raby"
+   ]
+  },
+  {
+   "id": "rca-crd",
+   "name": "Computer Related Design, Royal College of Art",
+   "type": "lab",
+   "fields": [
+    "speculative"
+   ],
+   "based": "London (from 1989)",
+   "based_zh": "伦敦（1989 年起）",
+   "url": "http://web.archive.org/web/20011129200104/http://www.crd.rca.ac.uk:80/",
+   "description": "The RCA department and research studio where interaction design, Cultural Probes and Dunne's critical design took shape in the 1990s.",
+   "description_zh": "皇家艺术学院的系与研究工作室，1990 年代交互设计、文化探针与 Dunne 的批判性设计在此成形。",
+   "people": [
+    "Gillian Crampton Smith",
+    "Anthony Dunne",
+    "Fiona Raby",
+    "Bill Gaver",
+    "Durrell Bishop"
+   ],
+   "founded": 1989
+  },
+  {
+   "id": "interaction-research-studio",
+   "name": "Interaction Research Studio",
+   "type": "studio",
+   "fields": [
+    "speculative"
+   ],
+   "based": "Goldsmiths, London; later Northumbria University",
+   "based_zh": "伦敦金史密斯学院，后迁至诺森比亚大学",
+   "url": "https://research.northumbria.ac.uk/irs/",
+   "description": "Bill Gaver's studio, which makes finished, curious devices such as the Drift Table and lives with them in people's homes to study design.",
+   "description_zh": "Bill Gaver 的工作室，制作“漂移桌”等成品级的奇特设备，放进人们家中长期使用，以此研究设计。",
+   "people": [
+    "Bill Gaver",
+    "Andy Boucher",
+    "John Bowers",
+    "Sarah Pennington",
+    "Brendan Walker"
+   ]
+  },
+  {
+   "id": "droog",
+   "name": "Droog",
+   "type": "studio",
+   "fields": [
+    "speculative"
+   ],
+   "based": "Amsterdam (founded 1993)",
+   "based_zh": "阿姆斯特丹（1993 年成立）",
+   "url": "https://www.droog.com/",
+   "description": "The Dutch design label whose witty conceptual objects, from its 1993 Milan debut, made ideas the content of products.",
+   "description_zh": "荷兰设计品牌，自 1993 年米兰首展起以机智的观念物件让“想法”成为产品的内容。",
+   "people": [
+    "Gijs Bakker",
+    "Renny Ramakers",
+    "Jurgen Bey",
+    "Hella Jongerius",
+    "Martí Guixé"
+   ],
+   "founded": 1993,
+   "image": {
+    "url": "https://www.droog.com/wp-content/uploads/2026/12/hero-01.jpg",
+    "kind": "lab",
+    "credit": "© droog",
+    "licence": "© droog, from their site",
+    "source": "https://www.droog.com/"
+   }
+  },
+  {
+   "id": "critical-art-ensemble",
+   "name": "Critical Art Ensemble",
+   "type": "community",
+   "fields": [
+    "speculative"
+   ],
+   "based": "United States (formed 1986, Tallahassee)",
+   "based_zh": "美国（1986 年成立于塔拉哈西）",
+   "url": "http://critical-art.net/",
+   "description": "Tactical-media collective whose performances and fake labs put biotechnology and surveillance before public judgement.",
+   "description_zh": "战术媒体团体，以表演和假实验室把生物技术与监控交给公众评判。",
+   "people": [
+    "Steve Kurtz",
+    "Hope Kurtz",
+    "Beatriz da Costa"
+   ],
+   "founded": 1986
+  },
+  {
+   "id": "symbiotica",
+   "name": "SymbioticA",
+   "type": "lab",
+   "fields": [
+    "speculative"
+   ],
+   "based": "University of Western Australia, Perth (2000)",
+   "based_zh": "西澳大学，珀斯（2000 年）",
+   "url": "https://www.symbiotica.uwa.edu.au/",
+   "description": "An artistic research lab inside a biology school, where artists use the tools of life science hands-on.",
+   "description_zh": "设在生物学院中的艺术研究实验室，艺术家在此亲手使用生命科学的工具。",
+   "people": [
+    "Oron Catts",
+    "Ionat Zurr",
+    "Miranda Grounds",
+    "Stuart Bunt"
+   ],
+   "founded": 2000
+  },
+  {
+   "id": "yes-men",
+   "name": "The Yes Men",
+   "type": "community",
+   "fields": [
+    "speculative"
+   ],
+   "based": "United States (1996)",
+   "based_zh": "美国（1996 年）",
+   "url": "https://theyesmen.org/",
+   "description": "Culture-jamming duo who impersonate corporations and agencies to stage the futures those bodies should, but will not, announce.",
+   "description_zh": "文化干扰二人组，冒充企业与机构，替它们宣布那些本该宣布却不肯宣布的未来。",
+   "people": [
+    "Andy Bichlbaum",
+    "Mike Bonanno"
+   ],
+   "founded": 1996,
+   "image": {
+    "url": "https://theyesmen.org/themes/custom/revolting/images/bigger-logo.png",
+    "kind": "lab",
+    "credit": "© The Yes Men",
+    "licence": "© The Yes Men, from their site",
+    "source": "https://theyesmen.org/"
+   }
+  },
+  {
+   "id": "bureau-inverse-technology",
+   "name": "Bureau of Inverse Technology",
+   "type": "studio",
+   "fields": [
+    "speculative"
+   ],
+   "based": "San Francisco / London",
+   "based_zh": "旧金山 / 伦敦",
+   "url": "https://www.bureauit.org/",
+   "description": "An anonymous 'information agency' that built sensing devices, such as the Suicide Box, to produce data institutions would not collect.",
+   "description_zh": "一个匿名的“情报机构”，制作“自杀盒”等感测装置，生产机构不愿收集的数据。",
+   "people": [
+    "Natalie Jeremijenko"
+   ]
+  },
+  {
+   "id": "institute-applied-autonomy",
+   "name": "Institute for Applied Autonomy",
+   "type": "community",
+   "fields": [
+    "speculative"
+   ],
+   "based": "United States (1998)",
+   "based_zh": "美国（1998 年）",
+   "url": "http://web.archive.org/web/20020124091728/http://www.appliedautonomy.com:80/",
+   "description": "Anonymous collective of 'contestational robotics' that built tools such as iSee and TXTmob for activists.",
+   "description_zh": "从事“抗争式机器人”的匿名团体，为行动者制作 iSee、TXTmob 等工具。",
+   "founded": 1998
+  },
+  {
+   "id": "idii",
+   "name": "Interaction Design Institute Ivrea",
+   "type": "institute",
+   "fields": [
+    "speculative"
+   ],
+   "based": "Ivrea, Italy (2001–2006)",
+   "based_zh": "意大利伊夫雷亚（2001–2006）",
+   "url": "https://interactionivrea.org/en/index.asp",
+   "description": "Telecom Italia's graduate school of interaction design, where Arduino began and critical interaction design was taught.",
+   "description_zh": "Telecom Italia 创办的交互设计研究生院，Arduino 在此诞生，批判性交互设计也在此教授。",
+   "people": [
+    "Gillian Crampton Smith"
+   ],
+   "founded": 2001
+  },
+  {
+   "id": "srl",
+   "name": "Survival Research Laboratories",
+   "type": "studio",
+   "fields": [
+    "speculative"
+   ],
+   "based": "San Francisco (1978)",
+   "based_zh": "旧金山（1978 年）",
+   "url": "https://srl.org/",
+   "description": "Mark Pauline's machine-performance group, whose violent robot spectacles staged technology's destructive side.",
+   "description_zh": "Mark Pauline 的机器表演团体，以暴烈的机器人奇观演出技术的破坏面。",
+   "people": [
+    "Mark Pauline"
+   ],
+   "founded": 1978
+  },
+  {
+   "id": "nextnature",
+   "name": "Next Nature Network",
+   "type": "community",
+   "fields": [
+    "speculative"
+   ],
+   "based": "Eindhoven",
+   "based_zh": "埃因霍温",
+   "url": "https://nextnature.org/en/about",
+   "description": "Dutch network and museum founded by Koert van Mensvoort that stages speculative products such as the NANO Supermarket to debate technology as nature.",
+   "description_zh": "Koert van Mensvoort 创办的荷兰网络与博物馆，以思辨产品讨论“技术即自然”。",
+   "people": [
+    "Koert van Mensvoort",
+    "Hendrik-Jan Grievink"
+   ],
+   "image": {
+    "url": "https://cms.nextnature.net/media/pages/mission/about/91842138dd-1742376347/2.-jphb20220709138-mediumres.jpg",
+    "kind": "lab",
+    "credit": "© Next Nature Museum",
+    "licence": "© Next Nature Museum, from their site",
+    "source": "https://nextnature.org/en/about"
+   }
+  },
+  {
+   "id": "unknownfields",
+   "name": "Unknown Fields Division",
+   "type": "studio",
+   "fields": [
+    "speculative"
+   ],
+   "based": "London (Architectural Association)",
+   "based_zh": "伦敦（建筑联盟学院）",
+   "url": "https://www.unknownfieldsdivision.com/",
+   "description": "Nomadic design studio at the Architectural Association that travels to mines, dumps and factories at the ends of global supply chains.",
+   "description_zh": "建筑联盟学院的游牧式设计工作室，前往全球供应链末端的矿山、垃圾场与工厂考察。",
+   "people": [
+    "Liam Young",
+    "Kate Davies"
+   ]
+  },
+  {
+   "id": "metahaven",
+   "name": "Metahaven",
+   "type": "studio",
+   "fields": [
+    "speculative"
+   ],
+   "based": "Amsterdam",
+   "based_zh": "阿姆斯特丹",
+   "url": "https://metahaven.net/",
+   "description": "Amsterdam design and research studio whose identities, books and films for imagined states probe the politics of networks and transparency.",
+   "description_zh": "阿姆斯特丹的设计与研究工作室，以为想象中的国家所做的视觉识别、书籍和影像探讨网络与透明的政治。",
+   "people": [
+    "Vinca Kruk",
+    "Daniel van der Velden"
+   ]
+  },
+  {
+   "id": "z33",
+   "name": "Z33",
+   "type": "museum",
+   "fields": [
+    "speculative"
+   ],
+   "based": "Hasselt, Belgium",
+   "based_zh": "比利时哈瑟尔特",
+   "url": "https://www.z33.be/",
+   "description": "Hasselt house for contemporary art, design and architecture whose 2007 Designing Critical Design gave critical design its first institutional show.",
+   "description_zh": "哈瑟尔特的艺术、设计与建筑中心，2007 年办了批判性设计的首个机构展。"
+  },
+  {
+   "id": "bcl",
+   "name": "BCL",
+   "type": "studio",
+   "fields": [
+    "speculative"
+   ],
+   "based": "Japan / Europe",
+   "based_zh": "日本 / 欧洲",
+   "url": "https://bcl.io/",
+   "description": "Artistic research group of Shiho Fukuhara and Georg Tremmel working with biotechnology, from DNA memorial trees to cloned GM carnations.",
+   "description_zh": "福原志保与 Georg Tremmel 的艺术研究小组，以生物技术创作，从 DNA 纪念树到克隆转基因康乃馨。",
+   "people": [
+    "Shiho Fukuhara",
+    "Georg Tremmel"
+   ]
+  },
+  {
+   "id": "takram",
+   "name": "Takram",
+   "type": "studio",
+   "fields": [
+    "speculative"
+   ],
+   "based": "Tokyo",
+   "based_zh": "东京",
+   "url": "https://www.takram.com/",
+   "description": "Tokyo design-engineering firm whose speculative pieces, such as the Shenu artificial organs, sit beside its commercial product and service work.",
+   "description_zh": "东京的设计工程公司，Shenu 人工器官等思辨作品与其商业产品和服务设计并行。",
+   "people": [
+    "Kinya Tagawa"
+   ],
+   "image": {
+    "url": "https://www.takram.com/images/open-graph.png",
+    "kind": "lab",
+    "credit": "© Takram",
+    "licence": "© Takram, from their site",
+    "source": "https://www.takram.com/"
+   }
+  }
+ ]
+}

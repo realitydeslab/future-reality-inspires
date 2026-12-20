@@ -1,0 +1,3414 @@
+{
+ "batch": "sfmethod",
+ "works": [
+  {
+   "id": "johnson-2011-science-fiction-prototyping-designing",
+   "title": "Science Fiction Prototyping: Designing the Future with Science Fiction",
+   "year": 2011,
+   "authors": "Brian David Johnson",
+   "field": "sfmethod",
+   "sub": "prototyping",
+   "kind": "book",
+   "venue": "Morgan & Claypool (Synthesis Lectures on Computer Science)",
+   "source_url": "",
+   "idea_en": "Intel's futurist sets out how to write short SF stories that prototype a technology and its consequences.",
+   "idea_zh": "英特尔的未来学家阐述如何写短篇科幻来为一项技术及其后果做原型。",
+   "concept": "science fiction prototyping",
+   "concept_zh": "科幻原型",
+   "description": "Johnson, then Intel's resident futurist, describes a five-step method: pick a technology, build a world around it, let something go wrong, follow the people affected, and ask what was learned. The book made 'SF prototyping' a named method in industry and engineering schools.",
+   "description_zh": "约翰逊时任英特尔驻厂未来学家，书中给出五步法：选一项技术，为它搭一个世界，让事情出错，追踪受影响的人，再问学到了什么。此书让“科幻原型”在产业界和工科院校成为有名有姓的方法。",
+   "paper": {
+    "doi": "10.1007/978-3-031-01796-4",
+    "arxiv": "",
+    "venue": "Morgan & Claypool (Synthesis Lectures on Computer Science)",
+    "title": "Science Fiction Prototyping: Designing the Future with Science Fiction",
+    "url": "https://doi.org/10.1007/978-3-031-01796-4"
+   },
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "johnson-2009-science-fiction-prototypes-how",
+   "title": "Science Fiction Prototypes Or: How I Learned to Stop Worrying about the Future and Love Science Fiction",
+   "year": 2009,
+   "authors": "Brian David Johnson",
+   "field": "sfmethod",
+   "sub": "prototyping",
+   "kind": "paper",
+   "venue": "Intelligent Environments 2009 (Ambient Intelligence and Smart Environments 2), IOS Press",
+   "source_url": "",
+   "idea_en": "An early paper in which Johnson names the science fiction prototype: a short story written on purpose to test a technology in development.",
+   "idea_zh": "约翰逊为“科幻原型”命名的早期论文：专为检验研发中的技术而写的短篇故事。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.3233/978-1-60750-034-6-3",
+    "arxiv": "",
+    "venue": "Intelligent Environments 2009 (Ambient Intelligence and Smart Environments 2), IOS Press",
+    "title": "Science Fiction Prototypes Or: How I Learned to Stop Worrying about the Future and Love Science Fiction",
+    "url": "https://doi.org/10.3233/978-1-60750-034-6-3"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "rushkoff-2011-tomorrow-project",
+   "title": "The Tomorrow Project",
+   "year": 2011,
+   "authors": "Douglas Rushkoff, Ray Hammond, Scarlett Thomas, Markus Heitz",
+   "field": "sfmethod",
+   "sub": "prototyping",
+   "kind": "book",
+   "venue": "Intel",
+   "source_url": "https://csi.asu.edu/books/the-tomorrow-project/",
+   "idea_en": "Intel briefed four writers on its research in photonics, robotics and sensors and published the stories they wrote as a corporate SF-prototyping anthology.",
+   "idea_zh": "英特尔向四位作家介绍其光子学、机器人与传感器研究，再把他们写出的小说结集出版：一本企业科幻原型选集。",
+   "lenses": [
+    "business"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://csi.asu.edu/wp-content/uploads/2011/02/tom-proj-covers_Page_4.jpg",
+     "kind": "cover",
+     "credit": "© Center for Science and the Imagination",
+     "licence": "© Center for Science and the Imagination, from the publisher page",
+     "source": "https://csi.asu.edu/books/the-tomorrow-project/"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/14387007-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Tomorrow Project (2011)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL33802606W"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-18"
+  },
+  {
+   "id": "johnson-2021-threatcasting",
+   "title": "Threatcasting",
+   "year": 2021,
+   "authors": "Brian David Johnson, Cyndi Coon, Natalie Vanatta",
+   "field": "sfmethod",
+   "sub": "prototyping",
+   "kind": "book",
+   "venue": "Springer (Synthesis Lectures on Threatcasting)",
+   "source_url": "",
+   "idea_en": "The manual of threatcasting: workshops that write the futures 10 years out, then work backward to the signals and actions that could disrupt the threats.",
+   "idea_zh": "威胁推演的手册：工作坊先写出十年后的未来，再倒推可用来瓦解威胁的信号与行动。",
+   "lenses": [
+    "policy"
+   ],
+   "concept": "threatcasting",
+   "concept_zh": "威胁推演",
+   "paper": {
+    "doi": "10.1007/978-3-031-02575-4",
+    "arxiv": "",
+    "venue": "Springer (Synthesis Lectures on Threatcasting)",
+    "title": "Threatcasting",
+    "url": "https://doi.org/10.1007/978-3-031-02575-4"
+   },
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "singer-2015-ghost-fleet-novel-next",
+   "title": "Ghost Fleet: A Novel of the Next World War",
+   "year": 2015,
+   "authors": "P. W. Singer, August Cole",
+   "field": "sfmethod",
+   "sub": "prototyping",
+   "kind": "fiction",
+   "venue": "Houghton Mifflin Harcourt",
+   "source_url": "https://openlibrary.org/works/OL20003047W",
+   "idea_en": "A techno-thriller of a US–China war whose endnotes tie each technology to real research: the model of 'useful fiction' for military planners.",
+   "idea_zh": "一部美中战争的科技惊悚小说，用尾注把每项技术连到真实研究；为军事规划者写的“有用的虚构”的范本。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/13522671-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Ghost Fleet: A Novel of the Next World War (2015)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20003047W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Ghost fleet",
+     "authors": [
+      "P. W. Singer"
+     ],
+     "year": 2015,
+     "url": "https://openlibrary.org/works/OL20003047W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "singer-2020-burn-novel-real-robotic",
+   "title": "Burn-In: A Novel of the Real Robotic Revolution",
+   "year": 2020,
+   "authors": "P. W. Singer, August Cole",
+   "field": "sfmethod",
+   "sub": "prototyping",
+   "kind": "fiction",
+   "venue": "Houghton Mifflin Harcourt",
+   "source_url": "https://openlibrary.org/works/OL20756725W",
+   "idea_en": "An FBI agent and a police robot in near-future Washington; Singer and Cole's second 'useful fiction', with endnotes on automation research.",
+   "idea_zh": "近未来华盛顿，一名 FBI 探员与一台警用机器人搭档；Singer 与 Cole 的第二部“有用的虚构”，附有关于自动化研究的尾注。",
+   "lenses": [
+    "ai",
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/14065120-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Burn-In: A Novel of the Real Robotic Revolution (2020)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20756725W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "french-defence-2019-red-team-defense",
+   "title": "Red Team Defense",
+   "year": 2019,
+   "authors": "French Defence Innovation Agency (AID), PSL University",
+   "field": "sfmethod",
+   "sub": "prototyping",
+   "kind": "project",
+   "venue": "Agence de l'innovation de défense",
+   "source_url": "https://redteamdefense.org/",
+   "idea_en": "The French armed forces hired SF writers to imagine threats of 2030–2060 and published the resulting scenarios in three seasons.",
+   "idea_zh": "法国军方聘请科幻作家想象 2030–2060 年的威胁，并分三季公开发布所得情景。",
+   "also": [
+    "methods"
+   ],
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://uploads-ssl.webflow.com/60d09de3baf2e05caf4db64c/60d1d4540a602a08a85bdccf_Plan%20de%20travail%201-100.jpg",
+     "kind": "og",
+     "credit": "© redteamdefense.org",
+     "licence": "© redteamdefense.org, from the project page",
+     "source": "https://redteamdefense.org/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "graham-2013-exploring-business-visions-using",
+   "title": "Exploring business visions using creative fictional prototypes",
+   "year": 2013,
+   "authors": "Garfield Graham, Anthony Greenhill, Vic Callaghan",
+   "field": "sfmethod",
+   "sub": "prototyping",
+   "kind": "paper",
+   "venue": "Futures 50",
+   "source_url": "",
+   "idea_en": "Introduces a Futures special issue on 'creative fictional prototypes': SF stories used to test business models and strategy.",
+   "idea_zh": "为《Futures》“创意虚构原型”专刊撰写的导言：用科幻故事探索商业模式与战略。",
+   "lenses": [
+    "business"
+   ],
+   "paper": {
+    "doi": "10.1016/j.futures.2013.04.001",
+    "arxiv": "",
+    "venue": "Futures 50",
+    "title": "Exploring business visions using creative fictional prototypes",
+    "url": "https://doi.org/10.1016/j.futures.2013.04.001"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "burnamfink-2015-creating-narrative-scenarios-science",
+   "title": "Creating narrative scenarios: Science fiction prototyping at Emerge",
+   "year": 2015,
+   "authors": "Michael Burnam-Fink",
+   "field": "sfmethod",
+   "sub": "prototyping",
+   "kind": "paper",
+   "venue": "Futures 70",
+   "source_url": "",
+   "idea_en": "Reports how scientists, artists and writers at ASU's Emerge festival co-wrote SF prototypes, and what makes such narrative scenarios work.",
+   "idea_zh": "记述亚利桑那州立大学 Emerge 节上科学家、艺术家与作家如何合写科幻原型，以及这类叙事情景何以奏效。",
+   "paper": {
+    "doi": "10.1016/j.futures.2014.12.005",
+    "arxiv": "",
+    "venue": "Futures 70",
+    "title": "Creating narrative scenarios: Science fiction prototyping at Emerge",
+    "url": "https://doi.org/10.1016/j.futures.2014.12.005"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kymalainen-2016-science-fiction-prototypes-as",
+   "title": "Science Fiction Prototypes as a Method for Discussing Socio-Technical Issues within Emerging Technology Research and Foresight",
+   "year": 2016,
+   "authors": "Tiina Kymäläinen",
+   "field": "sfmethod",
+   "sub": "prototyping",
+   "kind": "paper",
+   "venue": "Athens Journal of Technology & Engineering 3(4)",
+   "source_url": "",
+   "idea_en": "Uses SF prototypes in technology research and foresight to open social questions about emerging technologies with engineers and stakeholders.",
+   "idea_zh": "在技术研究与前瞻中用科幻原型，与工程师和相关方讨论新兴技术引出的社会问题。",
+   "paper": {
+    "doi": "10.30958/ajte.3-4-4",
+    "arxiv": "",
+    "venue": "Athens Journal of Technology & Engineering 3(4)",
+    "title": "Science Fiction Prototypes as a Method for Discussing Socio-Technical Issues within Emerging Technology Research and Foresight",
+    "url": "https://doi.org/10.30958/ajte.3-4-4"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "merrie-2018-radical-ocean-futures-scenario",
+   "title": "Radical ocean futures: scenario development using science fiction prototyping",
+   "year": 2018,
+   "authors": "Andrew Merrie, Patrick Keys, Marc Metian, Henrik Österblom",
+   "field": "sfmethod",
+   "sub": "prototyping",
+   "kind": "paper",
+   "venue": "Futures 95",
+   "source_url": "",
+   "idea_en": "Marine scientists write SF stories of radically different future oceans and argue that fiction widens scenario work beyond the probable.",
+   "idea_zh": "海洋科学家写出未来海洋截然不同的几篇科幻故事，主张虚构能把情景研究扩展到“可能性最大”之外。",
+   "lenses": [
+    "ecology"
+   ],
+   "paper": {
+    "doi": "10.1016/j.futures.2017.09.005",
+    "arxiv": "",
+    "venue": "Futures 95",
+    "title": "Radical ocean futures: scenario development using science fiction prototyping",
+    "url": "https://doi.org/10.1016/j.futures.2017.09.005"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "burton-2018-how-teach-computer-ethics",
+   "title": "How to teach computer ethics through science fiction",
+   "year": 2018,
+   "authors": "Emanuelle Burton, Judy Goldsmith, Nicholas Mattei",
+   "field": "sfmethod",
+   "sub": "prototyping",
+   "kind": "paper",
+   "venue": "Communications of the ACM 61(8)",
+   "source_url": "",
+   "idea_en": "A course design for teaching computing ethics with SF stories, which let students argue about technologies before they exist.",
+   "idea_zh": "用科幻小说讲授计算伦理的课程设计：故事让学生在技术出现之前就能争论它。",
+   "lenses": [
+    "ai"
+   ],
+   "paper": {
+    "doi": "10.1145/3154485",
+    "arxiv": "",
+    "venue": "Communications of the ACM 61(8)",
+    "title": "How to teach computer ethics through science fiction",
+    "url": "https://doi.org/10.1145/3154485"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "burton-2023-computing-technology-ethics-engaging",
+   "title": "Computing and Technology Ethics: Engaging through Science Fiction",
+   "year": 2023,
+   "authors": "Emanuelle Burton, Judy Goldsmith, Nicholas Mattei, Cory Siler, Sara-Jo Swiatek",
+   "field": "sfmethod",
+   "sub": "prototyping",
+   "kind": "book",
+   "venue": "MIT Press",
+   "source_url": "https://openlibrary.org/works/OL28736239W",
+   "idea_en": "A textbook that teaches computing ethics through SF stories used as cases for discussion.",
+   "idea_zh": "一本以科幻小说为讨论案例来讲授计算伦理的教材。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/14791465-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Computing and Technology Ethics: Engaging through Science Fiction (2023)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL28736239W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "jordan-2018-exploring-referral-usage-science",
+   "title": "Exploring the Referral and Usage of Science Fiction in HCI Literature",
+   "year": 2018,
+   "authors": "Philipp Jordan, Omar Mubin, Mohammad Obaid, Paula Alexandra Silva",
+   "field": "sfmethod",
+   "sub": "prototyping",
+   "kind": "paper",
+   "venue": "HCI International 2018 (LNCS 10919)",
+   "source_url": "",
+   "idea_en": "Counts and classifies how CHI and other HCI papers cite SF: as inspiration, as cautionary tale, or as a shared vocabulary.",
+   "idea_zh": "统计并归类 CHI 等 HCI 论文如何引用科幻：作为灵感、作为警示，或作为共同语汇。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1007/978-3-319-91803-7_2",
+    "arxiv": "",
+    "venue": "HCI International 2018 (LNCS 10919)",
+    "title": "Exploring the Referral and Usage of Science Fiction in HCI Literature",
+    "url": "https://doi.org/10.1007/978-3-319-91803-7_2"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "mubin-2019-reflecting-presence-science-fiction",
+   "title": "Reflecting on the Presence of Science Fiction Robots in Computing Literature",
+   "year": 2019,
+   "authors": "Omar Mubin, Kewal Wadibhasme, Philipp Jordan, Mohammad Obaid",
+   "field": "sfmethod",
+   "sub": "prototyping",
+   "kind": "paper",
+   "venue": "ACM Transactions on Human-Robot Interaction 8(1)",
+   "source_url": "",
+   "idea_en": "Traces which SF robots computing papers cite, and for what purposes.",
+   "idea_zh": "追踪计算机文献引用了哪些科幻机器人，以及引用的目的。",
+   "lenses": [
+    "hci",
+    "ai"
+   ],
+   "paper": {
+    "doi": "10.1145/3303706",
+    "arxiv": "",
+    "venue": "ACM Transactions on Human-Robot Interaction 8(1)",
+    "title": "Reflecting on the Presence of Science Fiction Robots in Computing Literature",
+    "url": "https://doi.org/10.1145/3303706"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "schmitz-2008-survey-human-computer-interaction",
+   "title": "A Survey of Human-Computer Interaction Design in Science Fiction Movies",
+   "year": 2008,
+   "authors": "Michael Schmitz, Christoph Endres, Andreas Butz",
+   "field": "sfmethod",
+   "sub": "prototyping",
+   "kind": "paper",
+   "venue": "INTETAIN 2008",
+   "source_url": "",
+   "idea_en": "Catalogues the interfaces of SF films and asks which ones later became real.",
+   "idea_zh": "整理科幻电影中的界面，追问其中哪些后来成真。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.4108/icst.intetain2008.2476",
+    "arxiv": "",
+    "venue": "INTETAIN 2008",
+    "title": "A Survey of Human-Computer Interaction Design in Science Fiction Movies",
+    "url": "https://doi.org/10.4108/icst.intetain2008.2476"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kohno-2011-science-fiction-prototyping-security",
+   "title": "Science fiction prototyping and security education: cultivating contextual and societal thinking in computer security education and beyond",
+   "year": 2011,
+   "authors": "Tadayoshi Kohno, Brian David Johnson",
+   "field": "sfmethod",
+   "sub": "prototyping",
+   "kind": "paper",
+   "venue": "SIGCSE 2011",
+   "source_url": "",
+   "idea_en": "Students write SF stories to think about the security and social context of future technologies.",
+   "idea_zh": "学生通过写科幻故事来思考未来技术的安全与社会情境。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1145/1953163.1953173",
+    "arxiv": "",
+    "venue": "SIGCSE 2011",
+    "title": "Science fiction prototyping and security education: cultivating contextual and societal thinking in computer security education and beyond",
+    "url": "https://doi.org/10.1145/1953163.1953173"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "mubin-2015-science-fiction-reality-hci",
+   "title": "Science Fiction and the Reality of HCI: Inspirations, Fictions and Futures",
+   "year": 2015,
+   "authors": "Omar Mubin, Mohammad Obaid, Wolmet Barendregt, Simeon Simoff",
+   "field": "sfmethod",
+   "sub": "prototyping",
+   "kind": "paper",
+   "venue": "OzCHI 2015",
+   "source_url": "",
+   "idea_en": "Maps how HCI research cites and is inspired by SF.",
+   "idea_zh": "梳理 HCI 研究如何引用科幻、受科幻启发。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1145/2838739.2838835",
+    "arxiv": "",
+    "venue": "OzCHI 2015",
+    "title": "Science Fiction and the Reality of HCI: Inspirations, Fictions and Futures",
+    "url": "https://doi.org/10.1145/2838739.2838835"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "jordan-2017-fiction-computer-science-qualitative",
+   "title": "The Fiction in Computer Science: A Qualitative Data Analysis of the ACM Digital Library for Traces of Star Trek",
+   "year": 2017,
+   "authors": "Philipp Jordan, Brent Auernheimer",
+   "field": "sfmethod",
+   "sub": "prototyping",
+   "kind": "paper",
+   "venue": "AHFE 2017, Advances in Intelligent Systems and Computing 607",
+   "source_url": "",
+   "idea_en": "Traces Star Trek in the ACM Digital Library: how one TV franchise seeded computing research.",
+   "idea_zh": "在 ACM 数字图书馆中追踪《星际迷航》：一部电视剧如何为计算研究播种。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1007/978-3-319-60492-3_48",
+    "arxiv": "",
+    "venue": "AHFE 2017, Advances in Intelligent Systems and Computing 607",
+    "title": "The Fiction in Computer Science: A Qualitative Data Analysis of the ACM Digital Library for Traces of Star Trek",
+    "url": "https://doi.org/10.1007/978-3-319-60492-3_48"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "shaw-2017-fiction-as-method",
+   "title": "Fiction as Method",
+   "year": 2017,
+   "authors": "Jon K. Shaw, Theo Reeves-Evison (eds.)",
+   "field": "sfmethod",
+   "sub": "prototyping",
+   "kind": "book",
+   "venue": "Sternberg Press",
+   "source_url": "",
+   "idea_en": "Essays by artists and theorists on fiction as a way of acting on the world, from hyperstition to art that invents institutions.",
+   "idea_zh": "艺术家与理论家的文集：把虚构当作作用于世界的方式，从超信到虚构机构的艺术。",
+   "also": [
+    "hyperstition"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "nature-1999-futures-nature-s-science",
+   "title": "Futures (Nature's science fiction column)",
+   "year": 1999,
+   "authors": "Nature; started by Henry Gee",
+   "field": "sfmethod",
+   "sub": "commissions",
+   "kind": "project",
+   "venue": "Nature (Futures)",
+   "source_url": "https://www.nature.com/nature/articles?type=futures",
+   "idea_en": "A weekly page of short SF in the world's leading science journal since November 1999.",
+   "idea_zh": "自 1999 年 11 月以来，世界顶尖科学期刊上每周一页的短篇科幻。",
+   "description": "Henry Gee launched Futures in Nature in November 1999 with a story by Arthur C. Clarke. The page of very short stories, many by working scientists, has run with breaks ever since, and showed that a science journal could host fiction about where science leads.",
+   "description_zh": "亨利·吉于 1999 年 11 月在《自然》开设 Futures，首篇出自克拉克。这一极短篇栏目时有间断，延续至今，作者中许多是在职科学家；它证明了一本科学期刊可以容纳关于科学去向的虚构。",
+   "note": "Links go to nature.com; this site holds no Futures text.",
+   "note_zh": "链接指向 nature.com；本站不收录任何 Futures 原文。",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://pubads.g.doubleclick.net/gampad/ad?iu=/285/nature.com/article-list&sz=728x90&pos=top;type=article-list;path=/nature/articles",
+     "kind": "og",
+     "credit": "© nature.com",
+     "licence": "© nature.com, from the project page",
+     "source": "https://www.nature.com/nature/articles?type=futures"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "clarke-1999-improving-neighbourhood",
+   "title": "Improving the neighbourhood",
+   "year": 1999,
+   "authors": "Arthur C. Clarke",
+   "field": "sfmethod",
+   "sub": "commissions",
+   "kind": "fiction",
+   "venue": "Nature 402, 19",
+   "source_url": "https://www.nature.com/articles/46906",
+   "idea_en": "The first Nature Futures story: a farewell message to a civilisation that destroyed itself.",
+   "idea_zh": "Nature Futures 的第一篇小说：一条给自我毁灭的文明的告别讯息。",
+   "paper": {
+    "doi": "10.1038/46906",
+    "arxiv": "",
+    "venue": "Nature 402, 19",
+    "title": "Improving the neighbourhood",
+    "url": "https://doi.org/10.1038/46906"
+   },
+   "status": "other",
+   "images": [
+    {
+     "url": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2F46906/MediaObjects/41586_1999_Article_BF46906_Figa_HTML.gif",
+     "kind": "cover",
+     "credit": "© Nature",
+     "licence": "© Nature, from the publisher page",
+     "source": "https://www.nature.com/articles/46906"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "chiang-2005-what-s-expected-us",
+   "title": "What's expected of us",
+   "year": 2005,
+   "authors": "Ted Chiang",
+   "field": "sfmethod",
+   "sub": "commissions",
+   "kind": "fiction",
+   "venue": "Nature 436, 150",
+   "source_url": "https://www.nature.com/articles/436150a",
+   "idea_en": "A one-page story about a device that proves free will does not exist.",
+   "idea_zh": "一页纸的小说：一个证明自由意志不存在的装置。",
+   "paper": {
+    "doi": "10.1038/436150a",
+    "arxiv": "",
+    "venue": "Nature 436, 150",
+    "title": "What's expected of us",
+    "url": "https://doi.org/10.1038/436150a"
+   },
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2F436150a/MediaObjects/41586_2005_Article_BF436150a_Figa_HTML.jpg",
+     "kind": "cover",
+     "credit": "© Nature",
+     "licence": "© Nature, from the publisher page",
+     "source": "https://www.nature.com/articles/436150a"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "doctorow-2006-printcrime",
+   "title": "Printcrime",
+   "year": 2006,
+   "authors": "Cory Doctorow",
+   "field": "sfmethod",
+   "sub": "commissions",
+   "kind": "fiction",
+   "venue": "Nature 439, 242",
+   "source_url": "https://www.nature.com/articles/439242a",
+   "idea_en": "A short story about outlawed 3D printers, later the opening of Doctorow's collection Overclocked.",
+   "idea_zh": "关于被取缔的 3D 打印机的短篇，后来成为 Doctorow 小说集 Overclocked 的开篇。",
+   "paper": {
+    "doi": "10.1038/439242a",
+    "arxiv": "",
+    "venue": "Nature 439, 242",
+    "title": "Printcrime",
+    "url": "https://doi.org/10.1038/439242a"
+   },
+   "status": "other",
+   "images": [
+    {
+     "url": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2F439242a/MediaObjects/41586_2006_Article_BF439242a_Figa_HTML.jpg",
+     "kind": "cover",
+     "credit": "© Nature",
+     "licence": "© Nature, from the publisher page",
+     "source": "https://www.nature.com/articles/439242a"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "gee-2008-futures-from-nature",
+   "title": "Futures from Nature",
+   "year": 2008,
+   "authors": "Henry Gee (ed.)",
+   "field": "sfmethod",
+   "sub": "commissions",
+   "kind": "book",
+   "venue": "Tor Books",
+   "source_url": "https://openlibrary.org/works/OL8061819W",
+   "idea_en": "A selection of very short stories from Nature's Futures page, by established SF writers and working scientists.",
+   "idea_zh": "选自《自然》Futures 栏目的极短篇小说，作者既有知名科幻作家，也有在职科学家。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/2615775-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Futures from Nature (2007)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL8061819W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "mit-technology-2011-trsf-twelve-tomorrows",
+   "title": "TRSF / Twelve Tomorrows",
+   "year": 2011,
+   "authors": "MIT Technology Review (eds.)",
+   "field": "sfmethod",
+   "sub": "commissions",
+   "kind": "book",
+   "venue": "MIT Technology Review / MIT Press",
+   "source_url": "https://openlibrary.org/works/OL19655928W",
+   "idea_en": "A technology magazine's annual anthology of commissioned near-future fiction, first as TRSF (2011), later as Twelve Tomorrows.",
+   "idea_zh": "一本科技杂志每年出版的委约近未来小说选集，最初名为 TRSF（2011），后改名 Twelve Tomorrows。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8569979-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of TRSF / Twelve Tomorrows (2015)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19655928W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "finn-2014-hieroglyph-stories-visions-better",
+   "title": "Hieroglyph: Stories and Visions for a Better Future",
+   "year": 2014,
+   "authors": "Ed Finn, Kathryn Cramer (eds.)",
+   "field": "sfmethod",
+   "sub": "commissions",
+   "kind": "book",
+   "venue": "William Morrow",
+   "source_url": "https://csi.asu.edu/books/hieroglyph-stories-visions-for-a-better-future/",
+   "idea_en": "Stephenson, Sterling, Doctorow and others write optimistic, plausible futures with scientists at ASU.",
+   "idea_zh": "Stephenson、Sterling、Doctorow 等人与亚利桑那州立大学的科学家合作，写乐观而可信的未来。",
+   "also": [
+    "futurisms"
+   ],
+   "description": "Project Hieroglyph began with Neal Stephenson's 2011 complaint that science fiction had stopped giving engineers 'big ideas'. Writers were paired with scientists at Arizona State University to write technically plausible, hopeful futures, such as a 20-km steel tower; the anthology set the model for ASU's later collaborative books.",
+   "description_zh": "Hieroglyph 计划源于斯蒂芬森 2011 年的抱怨：科幻不再给工程师提供“大想法”。作家与亚利桑那州立大学的科学家结对，写技术上可信、充满希望的未来，例如一座 20 公里高的钢塔；这本选集成为 ASU 后来一系列合作出版物的范本。",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://csi.asu.edu/wp-content/uploads/2014/07/Hieroglyph-Book-Cover.jpg",
+     "kind": "cover",
+     "credit": "© Center for Science and the Imagination",
+     "licence": "© Center for Science and the Imagination, from the publisher page",
+     "source": "https://csi.asu.edu/books/hieroglyph-stories-visions-for-a-better-future/"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/11149253-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Hieroglyph: Stories and Visions for a Better Future (2014)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL24519649W"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-18"
+  },
+  {
+   "id": "finn-2014-center-science-imagination",
+   "title": "Center for Science and the Imagination",
+   "year": 2014,
+   "authors": "Ed Finn (director)",
+   "field": "sfmethod",
+   "sub": "commissions",
+   "kind": "project",
+   "venue": "Arizona State University",
+   "source_url": "https://csi.asu.edu/",
+   "idea_en": "ASU centre that brings writers, artists and scientists together for collaborative futures, from Hieroglyph to Future Tense Fiction.",
+   "idea_zh": "亚利桑那州立大学的中心，把作家、艺术家与科学家聚在一起协作想象未来，从 Hieroglyph 到 Future Tense Fiction。",
+   "groups": [
+    "asu-csi"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://imaginationasu.wpenginepowered.com/wp-content/uploads/2026/11/G_G-background-generalweb.jpg",
+     "kind": "og",
+     "credit": "© Center for Science and the Imagination",
+     "licence": "© Center for Science and the Imagination, from the project page",
+     "source": "https://csi.asu.edu/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "slate-2017-future-tense-fiction",
+   "title": "Future Tense Fiction",
+   "year": 2017,
+   "authors": "Slate, New America, ASU Center for Science and the Imagination",
+   "field": "sfmethod",
+   "sub": "commissions",
+   "kind": "project",
+   "venue": "Slate",
+   "source_url": "https://slate.com/technology/future-tense",
+   "idea_en": "Monthly commissioned stories about how technology and science will change our lives, each with an expert response essay.",
+   "idea_zh": "每月委约的小说，讲述科技与科学将如何改变生活，每篇配一篇专家回应文章。",
+   "groups": [
+    "future-tense"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://dot.cdnslate.com/static/media/sites/slate-com/icon.400x400.09ec623.png",
+     "kind": "og",
+     "credit": "© Slate Magazine",
+     "licence": "© Slate Magazine, from the project page",
+     "source": "https://slate.com/technology/future-tense"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "berg-2019-future-tense-fiction-stories",
+   "title": "Future Tense Fiction: Stories of Tomorrow",
+   "year": 2019,
+   "authors": "Kirsten Berg, Torie Bosch, Joey Eschrich, Ed Finn, Andrés Martinez, Juliet Ulman (eds.)",
+   "field": "sfmethod",
+   "sub": "commissions",
+   "kind": "book",
+   "venue": "Unnamed Press",
+   "source_url": "https://csi.asu.edu/books/ftf/",
+   "idea_en": "Fourteen stories from the Slate series, by Anders, Bacigalupi, Machado, Mandel, Okorafor and others.",
+   "idea_zh": "选自 Slate 系列的十四篇小说，作者有 Anders、Bacigalupi、Machado、Mandel、Okorafor 等。",
+   "groups": [
+    "future-tense"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://csi.asu.edu/wp-content/uploads/2019/07/Future-Tense-Fiction-Book-Cover.jpg",
+     "kind": "cover",
+     "credit": "© Center for Science and the Imagination",
+     "licence": "© Center for Science and the Imagination, from the publisher page",
+     "source": "https://csi.asu.edu/books/ftf/"
+    }
+   ],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "Future Tense Fiction: Stories of Tomorrow - Center for Science and the Imagination",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "finn-2017-visions-ventures-escape-velocities",
+   "title": "Visions, Ventures, Escape Velocities: A Collection of Space Futures",
+   "year": 2017,
+   "authors": "Ed Finn, Joey Eschrich (eds.)",
+   "field": "sfmethod",
+   "sub": "commissions",
+   "kind": "book",
+   "venue": "ASU Center for Science and the Imagination (NASA grant)",
+   "source_url": "https://csi.asu.edu/books/vvev/",
+   "idea_en": "NASA-funded anthology pairing SF writers with space scientists on near-future space exploration; free to download.",
+   "idea_zh": "由 NASA 资助的选集，让科幻作家与空间科学家搭档书写近未来的太空探索；可免费下载。",
+   "lenses": [
+    "space"
+   ],
+   "groups": [
+    "asu-csi"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://csi.asu.edu/wp-content/uploads/2017/12/VVEV_Cover_Final-683x1024.jpg",
+     "kind": "cover",
+     "credit": "© Center for Science and the Imagination",
+     "licence": "© Center for Science and the Imagination, from the publisher page",
+     "source": "https://csi.asu.edu/books/vvev/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "science-2019-weight-light-collection-solar",
+   "title": "The Weight of Light: A Collection of Solar Futures",
+   "year": 2019,
+   "authors": "ASU Center for Science and the Imagination",
+   "field": "sfmethod",
+   "sub": "commissions",
+   "kind": "book",
+   "venue": "ASU Center for Science and the Imagination",
+   "source_url": "https://csi.asu.edu/books/weight/",
+   "idea_en": "Stories, art and essays by writers, illustrators and energy researchers on how solar power could be planned and governed.",
+   "idea_zh": "作家、插画家与能源研究者合写的小说、图像与文章，讨论太阳能可以怎样被规划与治理。",
+   "lenses": [
+    "ecology"
+   ],
+   "groups": [
+    "asu-csi"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://csi.asu.edu/wp-content/uploads/2018/09/solarfutures-cover.png",
+     "kind": "cover",
+     "credit": "© Center for Science and the Imagination",
+     "licence": "© Center for Science and the Imagination, from the publisher page",
+     "source": "https://csi.asu.edu/books/weight/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "hannah-2019-year-without-winter",
+   "title": "A Year Without a Winter",
+   "year": 2019,
+   "authors": "Dehlia Hannah (ed.)",
+   "field": "sfmethod",
+   "sub": "commissions",
+   "kind": "book",
+   "venue": "Columbia University Press (Columbia Books on Architecture and the City)",
+   "source_url": "https://csi.asu.edu/books/a-year-without-a-winter/",
+   "idea_en": "Writers at Arcosanti answer the 1816 'year without a summer' and Frankenstein with climate stories, essays and expedition reports.",
+   "idea_zh": "作家们在 Arcosanti 回应 1816 年“无夏之年”与《弗兰肯斯坦》，写出气候小说、论文与考察报告。",
+   "lenses": [
+    "ecology"
+   ],
+   "groups": [
+    "asu-csi"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://csi.asu.edu/wp-content/uploads/2019/08/aywaw.jpg",
+     "kind": "cover",
+     "credit": "© Center for Science and the Imagination",
+     "licence": "© Center for Science and the Imagination, from the publisher page",
+     "source": "https://csi.asu.edu/books/a-year-without-a-winter/"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/8826801-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of A Year Without a Winter (2018)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20179350W"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-18"
+  },
+  {
+   "id": "science-2021-cities-light-collection-solar",
+   "title": "Cities of Light: A Collection of Solar Futures",
+   "year": 2021,
+   "authors": "ASU Center for Science and the Imagination",
+   "field": "sfmethod",
+   "sub": "commissions",
+   "kind": "book",
+   "venue": "ASU Center for Science and the Imagination",
+   "source_url": "https://csi.asu.edu/books/cities-of-light/",
+   "idea_en": "Bacigalupi, S.B. Divya and others imagine how solar energy remakes cities, with essays by energy researchers.",
+   "idea_zh": "Bacigalupi、S.B. Divya 等人想象太阳能如何重塑城市，并附能源研究者的文章。",
+   "lenses": [
+    "ecology",
+    "city"
+   ],
+   "groups": [
+    "asu-csi"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://csi.asu.edu/wp-content/uploads/2021/02/WOL2-coverFinal_citiesoflight3.png",
+     "kind": "cover",
+     "credit": "© Center for Science and the Imagination",
+     "licence": "© Center for Science and the Imagination, from the publisher page",
+     "source": "https://csi.asu.edu/books/cities-of-light/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "eschrich-2025-climate-imagination-dispatches-from",
+   "title": "Climate Imagination: Dispatches from Hopeful Futures",
+   "year": 2025,
+   "authors": "Joey Eschrich, Ed Finn (eds.)",
+   "field": "sfmethod",
+   "sub": "commissions",
+   "kind": "book",
+   "venue": "ASU Center for Science and the Imagination",
+   "source_url": "https://csi.asu.edu/books/climate-imagination/",
+   "idea_en": "Stories, essays and art from many countries on what success against climate change could look like; first issued open access as The Climate Action Almanac (2024).",
+   "idea_zh": "来自多国的小说、文章与艺术，想象应对气候变化成功之后的样子；2024 年先以 The Climate Action Almanac 之名开放获取。",
+   "lenses": [
+    "ecology"
+   ],
+   "groups": [
+    "asu-csi"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://csi.asu.edu/wp-content/uploads/2025/08/Climate-Imagination-book-cover-scaled.jpg",
+     "kind": "cover",
+     "credit": "© Center for Science and the Imagination",
+     "licence": "© Center for Science and the Imagination, from the publisher page",
+     "source": "https://csi.asu.edu/books/climate-imagination/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "microsoft-2015-microsoft-future-visions",
+   "title": "Microsoft Future Visions",
+   "year": 2015,
+   "authors": "Microsoft Research",
+   "field": "sfmethod",
+   "sub": "commissions",
+   "kind": "project",
+   "venue": "Microsoft",
+   "source_url": "https://news.microsoft.com/futurevisions/",
+   "idea_en": "Original SF by Greg Bear, Nancy Kress, Elizabeth Bear and others, written after visits to Microsoft Research labs.",
+   "idea_zh": "Greg Bear、Nancy Kress、Elizabeth Bear 等人参观微软研究院实验室后写的原创科幻。",
+   "lenses": [
+    "business"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+     "kind": "og",
+     "credit": "© news.microsoft.com",
+     "licence": "© news.microsoft.com, from the project page",
+     "source": "https://news.microsoft.com/futurevisions/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "xprize-2017-xprize-science-fiction-advisory",
+   "title": "XPRIZE Science Fiction Advisory Council",
+   "year": 2017,
+   "authors": "XPRIZE Foundation",
+   "field": "sfmethod",
+   "sub": "commissions",
+   "kind": "project",
+   "venue": "XPRIZE",
+   "source_url": "https://en.wikipedia.org/wiki/Xprize_Foundation",
+   "idea_en": "About 60 SF writers advise the prize foundation and wrote 'Seat 14C', a story collection about 2037.",
+   "idea_zh": "约 60 位科幻作家为奖金基金会提供咨询，并写了以 2037 年为背景的小说集 Seat 14C。",
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Xprize Foundation",
+     "year": 1994,
+     "description": "Non-profit organisation in the U.S."
+    }
+   }
+  },
+  {
+   "id": "blasim-2016-iraq-100-stories-from",
+   "title": "Iraq + 100: Stories from a Century after the Invasion",
+   "year": 2016,
+   "authors": "Hassan Blasim (ed.)",
+   "field": "sfmethod",
+   "sub": "commissions",
+   "kind": "book",
+   "venue": "Comma Press",
+   "source_url": "https://commapress.co.uk/books/iraq-100",
+   "idea_en": "Iraqi writers imagine their country in 2103, a hundred years after the US-led invasion; the first of Comma's '+100' anthologies.",
+   "idea_zh": "伊拉克作家想象美军入侵百年之后的 2103 年的祖国；Comma 出版社“+100”系列的第一本。",
+   "groups": [
+    "comma-press"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "isbn": "9781905583669",
+   "images": [
+    {
+     "url": "https://commapress.co.uk/uploads/images/content/_large/9781905583669.jpg",
+     "kind": "cover",
+     "credit": "© commapress.co.uk",
+     "licence": "© commapress.co.uk, from the publisher page",
+     "source": "https://commapress.co.uk/books/iraq-100"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/9452969-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Iraq + 100: Stories from a Century after the Invasion (2016)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20739729W"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-18"
+  },
+  {
+   "id": "ghalayini-2019-palestine-100-stories-from",
+   "title": "Palestine + 100: Stories from a Century after the Nakba",
+   "year": 2019,
+   "authors": "Basma Ghalayini (ed.)",
+   "field": "sfmethod",
+   "sub": "commissions",
+   "kind": "book",
+   "venue": "Comma Press",
+   "source_url": "https://commapress.co.uk/books/palestine-100",
+   "idea_en": "Palestinian writers set stories in 2048, a century after the Nakba.",
+   "idea_zh": "巴勒斯坦作家把故事设定在“灾难日”（Nakba）百年后的 2048 年。",
+   "lenses": [
+    "decolonial"
+   ],
+   "groups": [
+    "comma-press"
+   ],
+   "status": "other",
+   "isbn": "9781910974445",
+   "images": [
+    {
+     "url": "https://commapress.co.uk/uploads/files/pali100.png",
+     "kind": "cover",
+     "credit": "© commapress.co.uk",
+     "licence": "© commapress.co.uk, from the publisher page",
+     "source": "https://commapress.co.uk/books/palestine-100"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/11164926-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Palestine + 100: Stories from a Century after the Nakba (2021)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL24530859W"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-18",
+   "_check": {
+    "page_title": "Palestine + 100 - Stories from a Century after the Nakba | Comma Press - Stories from a Century after the Nakba | Comma Press",
+    "ol": {
+     "title": "Palestine +100",
+     "authors": [
+      "Basma Ghalayini",
+      "Mazen Maarouf",
+      "Selma Dabbagh"
+     ],
+     "year": 2021,
+     "url": "https://openlibrary.org/works/OL24530859W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "casagrande-2023-kurdistan-100-stories-from",
+   "title": "Kurdistan + 100: Stories from a Future State",
+   "year": 2023,
+   "authors": "Orsola Casagrande, Mustafa Gundogdu (eds.)",
+   "field": "sfmethod",
+   "sub": "commissions",
+   "kind": "book",
+   "venue": "Comma Press",
+   "source_url": "https://commapress.co.uk/books/kurdistan-100",
+   "idea_en": "Kurdish writers imagine a Kurdish state a century from now, in stories of a future the present denies them.",
+   "idea_zh": "库尔德作家想象一个世纪后的库尔德国家，书写当下不被允许的未来。",
+   "lenses": [
+    "decolonial"
+   ],
+   "groups": [
+    "comma-press"
+   ],
+   "status": "other",
+   "isbn": "9781912697366",
+   "images": [
+    {
+     "url": "https://commapress.co.uk/uploads/images/content/_large/Kurdistan_%2B_100_cover.png",
+     "kind": "cover",
+     "credit": "© commapress.co.uk",
+     "licence": "© commapress.co.uk, from the publisher page",
+     "source": "https://commapress.co.uk/books/kurdistan-100"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-18"
+  },
+  {
+   "id": "page-2015-beta-life-stories-from",
+   "title": "Beta-Life: Stories from an A-Life Future",
+   "year": 2015,
+   "authors": "Ra Page, Martyn Amos (eds.)",
+   "field": "sfmethod",
+   "sub": "commissions",
+   "kind": "book",
+   "venue": "Comma Press",
+   "source_url": "https://commapress.co.uk/books/beta-life",
+   "idea_en": "Writers paired with artificial-life and robotics researchers imagine a future shaped by A-life; part of Comma's science-into-fiction series.",
+   "idea_zh": "作家与人工生命、机器人研究者结对，想象被人工生命塑造的未来；Comma 出版社“科学进入小说”系列之一。",
+   "lenses": [
+    "ai",
+    "bio"
+   ],
+   "groups": [
+    "comma-press"
+   ],
+   "status": "other",
+   "isbn": "9781905583652",
+   "images": [
+    {
+     "url": "https://commapress.co.uk/uploads/images/content/_large/9781905583652.jpg",
+     "kind": "cover",
+     "credit": "© commapress.co.uk",
+     "licence": "© commapress.co.uk, from the publisher page",
+     "source": "https://commapress.co.uk/books/beta-life"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/8432181-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Beta-Life: Stories from an A-Life Future (2014)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19267534W"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-18"
+  },
+  {
+   "id": "nasa-jet-2016-visions-future",
+   "title": "Visions of the Future",
+   "year": 2016,
+   "authors": "NASA Jet Propulsion Laboratory",
+   "field": "sfmethod",
+   "sub": "commissions",
+   "kind": "project",
+   "venue": "NASA/JPL",
+   "source_url": "https://www.jpl.nasa.gov/galleries/visions-of-the-future",
+   "idea_en": "Retro travel posters by JPL's visual strategists for real and imagined destinations, from Mars to exoplanets; free to download.",
+   "idea_zh": "JPL 视觉策划团队绘制的复古旅游海报，目的地从火星到系外行星，真实与想象兼有；可免费下载。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/visions-promo.jpg",
+     "kind": "og",
+     "credit": "© NASA Jet Propulsion Laboratory (JPL)",
+     "licence": "© NASA Jet Propulsion Laboratory (JPL), from the project page",
+     "source": "https://www.jpl.nasa.gov/galleries/visions-of-the-future/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "chengdu-science-2023-81st-world-science-fiction",
+   "title": "81st World Science Fiction Convention (Chengdu Worldcon)",
+   "year": 2023,
+   "authors": "Chengdu Science Fiction Society",
+   "field": "sfmethod",
+   "sub": "commissions",
+   "kind": "exhibition",
+   "venue": "Chengdu, China",
+   "source_url": "https://en.wikipedia.org/wiki/81st_World_Science_Fiction_Convention",
+   "idea_en": "The first Worldcon held in China, with a purpose-built science fiction museum.",
+   "idea_zh": "首次在中国举办的世界科幻大会，并为此新建了科幻馆。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/81st_Worldcon_night_view.jpg/1280px-81st_Worldcon_night_view.jpg",
+     "kind": "photo",
+     "credit": "MspreilsCN",
+     "licence": "CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:81st_Worldcon_night_view.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-18"
+  },
+  {
+   "id": "rahwan-2025-science-fiction-science-method",
+   "title": "The science fiction science method",
+   "year": 2025,
+   "authors": "Iyad Rahwan, Azim Shariff, Jean-François Bonnefon",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Nature 644(8075): 51–58",
+   "source_url": "",
+   "idea_en": "Names 'science fiction science': controlled experiments that place people in simulated futures to measure how technologies that do not yet exist will change behaviour.",
+   "idea_zh": "提出“科幻科学”：把人置于模拟的未来中做受控实验，测量尚不存在的技术将如何改变人的行为。",
+   "also": [
+    "experiential"
+   ],
+   "modes": [
+    "enacting"
+   ],
+   "concept": "science fiction science",
+   "concept_zh": "科幻科学",
+   "description": "Published online on 6 August 2025, the Perspective argues that futures work has relied on narrative methods and that experimental science has avoided the future because of validity threats. It proposes simulating future technologies with vignettes, virtual reality, Wizard-of-Oz set-ups and immersive environments, and sets out how to judge which technologies such experiments can study.",
+   "description_zh": "这篇 Perspective 于 2025 年 8 月 6 日在线发表。作者指出，未来研究一向依赖叙事方法，而实验科学因效度难题回避未来；他们主张用情景短文、虚拟现实、“绿野仙踪”式装置与沉浸环境模拟未来技术，并给出判断哪些技术适合这类实验的标准。",
+   "paper": {
+    "doi": "10.1038/s41586-025-09194-6",
+    "arxiv": "",
+    "venue": "Nature 644(8075): 51–58",
+    "title": "The science fiction science method",
+    "url": "https://doi.org/10.1038/s41586-025-09194-6"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "date": "2025-08",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "rahwan-2019-machine-behaviour",
+   "title": "Machine behaviour",
+   "year": 2019,
+   "authors": "Iyad Rahwan, Manuel Cebrian, Nick Obradovich, Josh Bongard, Jean-François Bonnefon, Cynthia Breazeal et al.",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Nature 568: 477–486",
+   "source_url": "",
+   "idea_en": "Calls for studying intelligent machines as a new class of actors with their own behaviour, using the methods of ethology and the behavioural sciences.",
+   "idea_zh": "呼吁把智能机器当作拥有自身行为的新一类行动者，用动物行为学与行为科学的方法来研究。",
+   "lenses": [
+    "ai"
+   ],
+   "concept": "machine behaviour",
+   "concept_zh": "机器行为学",
+   "paper": {
+    "doi": "10.1038/s41586-019-1138-y",
+    "arxiv": "",
+    "venue": "Nature 568: 477–486",
+    "title": "Machine behaviour",
+    "url": "https://doi.org/10.1038/s41586-019-1138-y"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kobis-2021-bad-machines-corrupt-good",
+   "title": "Bad machines corrupt good morals",
+   "year": 2021,
+   "authors": "Nils Köbis, Jean-François Bonnefon, Iyad Rahwan",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Nature Human Behaviour 5: 679–685",
+   "source_url": "",
+   "idea_en": "Sorts the ways AI may lead people into unethical behaviour, as influencer, advisor, partner or delegate, and sets an experimental agenda for each.",
+   "idea_zh": "梳理 AI 可能诱人作恶的四种角色：影响者、顾问、伙伴与代理人，并为每一种提出实验研究议程。",
+   "lenses": [
+    "ai"
+   ],
+   "paper": {
+    "doi": "10.1038/s41562-021-01128-2",
+    "arxiv": "",
+    "venue": "Nature Human Behaviour 5: 679–685",
+    "title": "Bad machines corrupt good morals",
+    "url": "https://doi.org/10.1038/s41562-021-01128-2"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "bonnefon-2016-social-dilemma-autonomous-vehicles",
+   "title": "The social dilemma of autonomous vehicles",
+   "year": 2016,
+   "authors": "Jean-François Bonnefon, Azim Shariff, Iyad Rahwan",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Science 352(6293): 1573–1576",
+   "source_url": "",
+   "idea_en": "Six online surveys: people approve of self-driving cars that sacrifice their passenger to save more pedestrians, but would rather not buy one.",
+   "idea_zh": "六项在线调查：人们赞成会牺牲乘客以救更多行人的自动驾驶汽车，自己却不愿买这样的车。",
+   "lenses": [
+    "ai"
+   ],
+   "paper": {
+    "doi": "10.1126/science.aaf2654",
+    "arxiv": "",
+    "venue": "Science 352(6293): 1573–1576",
+    "title": "The social dilemma of autonomous vehicles",
+    "url": "https://doi.org/10.1126/science.aaf2654"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "shariff-2017-psychological-roadblocks-adoption-self",
+   "title": "Psychological roadblocks to the adoption of self-driving vehicles",
+   "year": 2017,
+   "authors": "Azim Shariff, Jean-François Bonnefon, Iyad Rahwan",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Nature Human Behaviour 1: 694–696",
+   "source_url": "",
+   "idea_en": "Argues that psychological obstacles, from moral dilemmas to overreaction to rare accidents, may slow the uptake of self-driving cars more than technology.",
+   "idea_zh": "认为拖慢自动驾驶汽车普及的更可能是心理障碍，从道德两难到对罕见事故的过度反应，而非技术本身。",
+   "lenses": [
+    "ai"
+   ],
+   "paper": {
+    "doi": "10.1038/s41562-017-0202-6",
+    "arxiv": "",
+    "venue": "Nature Human Behaviour 1: 694–696",
+    "title": "Psychological roadblocks to the adoption of self-driving vehicles",
+    "url": "https://doi.org/10.1038/s41562-017-0202-6"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "awad-2018-moral-machine-experiment",
+   "title": "The Moral Machine experiment",
+   "year": 2018,
+   "authors": "Edmond Awad, Sohan Dsouza, Richard Kim, Jonathan Schulz, Joseph Henrich, Azim Shariff, Jean-François Bonnefon, Iyad Rahwan",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Nature 563: 59–64",
+   "source_url": "",
+   "idea_en": "Forty million decisions in trolley-style dilemmas from 233 countries and territories: strong global preferences to spare humans, more lives and the young, with three cultural clusters.",
+   "idea_zh": "来自 233 个国家与地区的四千万个电车难题式决策：全球普遍倾向保全人类、更多生命与年轻人，并呈现三个文化群。",
+   "lenses": [
+    "ai"
+   ],
+   "description": "The Moral Machine website asked visitors which way a brakeless self-driving car should swerve. The paper analyses 40 million decisions from 233 countries and territories, finding three universal preferences and cultural clusters (Western, Eastern, Southern) that differ in how much they spare the young, women or high-status people.",
+   "description_zh": "Moral Machine 网站请访客决定刹车失灵的自动驾驶汽车该撞向哪边。论文分析来自 233 个国家与地区的四千万个决定，发现三条普遍偏好，以及在保全年轻人、女性或高地位者上程度不同的西方、东方、南方三个文化群。",
+   "paper": {
+    "doi": "10.1038/s41586-018-0637-6",
+    "arxiv": "",
+    "venue": "Nature 563: 59–64",
+    "title": "The Moral Machine experiment",
+    "url": "https://doi.org/10.1038/s41586-018-0637-6"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "scalable-cooperation-2016-moral-machine",
+   "title": "Moral Machine",
+   "year": 2016,
+   "authors": "Scalable Cooperation group, MIT Media Lab",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "project",
+   "venue": "moralmachine.net",
+   "source_url": "https://www.moralmachine.net/",
+   "idea_en": "The online game behind the Moral Machine experiment: visitors judge whom a brakeless driverless car should hit.",
+   "idea_zh": "Moral Machine 实验背后的在线游戏：访客判断刹车失灵的无人车该撞向谁。",
+   "lenses": [
+    "play",
+    "ai"
+   ],
+   "groups": [
+    "scalable-cooperation"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "http://moralmachine.mit.edu/images/teaser.jpg",
+     "kind": "og",
+     "credit": "© Moral Machine",
+     "licence": "© Moral Machine, from the project page",
+     "source": "https://www.moralmachine.net/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "awad-2020-drivers-are-blamed-more",
+   "title": "Drivers are blamed more than their automated cars when both make mistakes",
+   "year": 2020,
+   "authors": "Edmond Awad, Sydney Levine, Max Kleiman-Weiner, Sohan Dsouza, Joshua B. Tenenbaum, Azim Shariff, Jean-François Bonnefon, Iyad Rahwan",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Nature Human Behaviour 4: 134–143",
+   "source_url": "",
+   "idea_en": "Vignette experiments on shared-control cars: when the human driver and the automated system both err, people blame the human more.",
+   "idea_zh": "关于人机共驾汽车的情景实验：当人类司机与自动系统都犯错时，人们更多地归咎于人。",
+   "lenses": [
+    "ai"
+   ],
+   "paper": {
+    "doi": "10.1038/s41562-019-0762-8",
+    "arxiv": "",
+    "venue": "Nature Human Behaviour 4: 134–143",
+    "title": "Drivers are blamed more than their automated cars when both make mistakes",
+    "url": "https://doi.org/10.1038/s41562-019-0762-8"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "rothenbucher-2016-ghost-driver-field-study",
+   "title": "Ghost driver: A field study investigating the interaction between pedestrians and driverless vehicles",
+   "year": 2016,
+   "authors": "Dirk Rothenbücher, Jamy Li, David Sirkin, Brian Mok, Wendy Ju",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "IEEE RO-MAN 2016",
+   "source_url": "",
+   "idea_en": "A driver hidden in a 'car-seat costume' made a car look driverless on real streets; pedestrians crossed smoothly unless it moved into the crosswalk.",
+   "idea_zh": "司机藏在“座椅服”里，让汽车在真实街道上看似无人驾驶；行人大多从容通过，除非车驶入人行横道。",
+   "lenses": [
+    "hci",
+    "ai"
+   ],
+   "paper": {
+    "doi": "10.1109/ROMAN.2016.7745210",
+    "arxiv": "",
+    "venue": "IEEE RO-MAN 2016",
+    "title": "Ghost driver: A field study investigating the interaction between pedestrians and driverless vehicles",
+    "url": "https://doi.org/10.1109/ROMAN.2016.7745210"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "faulhaber-2019-human-decisions-moral-dilemmas",
+   "title": "Human Decisions in Moral Dilemmas are Largely Described by Utilitarianism: Virtual Car Driving Study Provides Guidelines for Autonomous Driving Vehicles",
+   "year": 2019,
+   "authors": "Anja K. Faulhaber, Anke Dittmer, Felix Blind, Maximilian A. Wächter, Silja Timm, Leon R. Sütfeld et al.",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Science and Engineering Ethics 25: 399–418",
+   "source_url": "",
+   "idea_en": "Participants driving in virtual reality through modified trolley dilemmas mostly chose to save more lives, an argument for a mandatory ethics setting in automated cars.",
+   "idea_zh": "受试者在虚拟现实中驾车经历改造版电车难题，多数选择保全更多生命，作者据此主张自动驾驶应设强制伦理设置。",
+   "lenses": [
+    "ai"
+   ],
+   "paper": {
+    "doi": "10.1007/s11948-018-0020-x",
+    "arxiv": "",
+    "venue": "Science and Engineering Ethics 25: 399–418",
+    "title": "Human Decisions in Moral Dilemmas are Largely Described by Utilitarianism: Virtual Car Driving Study Provides Guidelines for Autonomous Driving Vehicles",
+    "url": "https://doi.org/10.1007/s11948-018-0020-x"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "dietvorst-2015-algorithm-aversion-people-erroneously",
+   "title": "Algorithm aversion: People erroneously avoid algorithms after seeing them err",
+   "year": 2015,
+   "authors": "Berkeley J. Dietvorst, Joseph P. Simmons, Cade Massey",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Journal of Experimental Psychology: General 144(1): 114–126",
+   "source_url": "",
+   "idea_en": "After seeing a forecasting algorithm make mistakes, people prefer a human forecaster, even when the algorithm outperforms the human.",
+   "idea_zh": "看到预测算法出错之后，人们宁可选择人类预测者，即使算法表现更好。",
+   "lenses": [
+    "ai"
+   ],
+   "concept": "algorithm aversion",
+   "concept_zh": "算法厌恶",
+   "paper": {
+    "doi": "10.1037/xge0000033",
+    "arxiv": "",
+    "venue": "Journal of Experimental Psychology: General 144(1): 114–126",
+    "title": "Algorithm aversion: People erroneously avoid algorithms after seeing them err",
+    "url": "https://doi.org/10.1037/xge0000033"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "logg-2019-algorithm-appreciation-people-prefer",
+   "title": "Algorithm appreciation: People prefer algorithmic to human judgment",
+   "year": 2019,
+   "authors": "Jennifer M. Logg, Julia A. Minson, Don A. Moore",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Organizational Behavior and Human Decision Processes 151: 90–103",
+   "source_url": "",
+   "idea_en": "Six experiments: lay people weight the same advice more when told it comes from an algorithm; experts, more confident, discount it.",
+   "idea_zh": "六项实验：同样的建议，普通人听说出自算法时更看重；更自信的专家反而打折扣。",
+   "lenses": [
+    "ai"
+   ],
+   "concept": "algorithm appreciation",
+   "concept_zh": "算法欣赏",
+   "paper": {
+    "doi": "10.1016/j.obhdp.2018.12.005",
+    "arxiv": "",
+    "venue": "Organizational Behavior and Human Decision Processes 151: 90–103",
+    "title": "Algorithm appreciation: People prefer algorithmic to human judgment",
+    "url": "https://doi.org/10.1016/j.obhdp.2018.12.005"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "bigman-2018-people-are-averse-machines",
+   "title": "People are averse to machines making moral decisions",
+   "year": 2018,
+   "authors": "Yochanan E. Bigman, Kurt Gray",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Cognition 181: 21–34",
+   "source_url": "",
+   "idea_en": "Nine studies: people reject machines making medical, legal, military or driving decisions with moral stakes because machines seem unable to fully think or feel.",
+   "idea_zh": "九项研究：人们拒绝机器在医疗、司法、军事或驾驶中做道德决定，因为机器看起来既不能完全思考也不能感受。",
+   "lenses": [
+    "ai"
+   ],
+   "paper": {
+    "doi": "10.1016/j.cognition.2018.08.003",
+    "arxiv": "",
+    "venue": "Cognition 181: 21–34",
+    "title": "People are averse to machines making moral decisions",
+    "url": "https://doi.org/10.1016/j.cognition.2018.08.003"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "longoni-2019-resistance-medical-artificial-intelligence",
+   "title": "Resistance to Medical Artificial Intelligence",
+   "year": 2019,
+   "authors": "Chiara Longoni, Andrea Bonezzi, Carey K. Morewedge",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Journal of Consumer Research 46(4): 629–650",
+   "source_url": "",
+   "idea_en": "Consumers resist medical AI even when it is as accurate as a doctor, because they believe a machine cannot account for their unique case.",
+   "idea_zh": "即使医疗 AI 与医生一样准确，消费者仍然抗拒，因为他们相信机器无法顾及自己的独特情况。",
+   "lenses": [
+    "ai"
+   ],
+   "paper": {
+    "doi": "10.1093/jcr/ucz013",
+    "arxiv": "",
+    "venue": "Journal of Consumer Research 46(4): 629–650",
+    "title": "Resistance to Medical Artificial Intelligence",
+    "url": "https://doi.org/10.1093/jcr/ucz013"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "crandall-2018-cooperating-with-machines",
+   "title": "Cooperating with machines",
+   "year": 2018,
+   "authors": "Jacob W. Crandall, Mayada Oudah, Tennom, Fatimah Ishowo-Oloko, Sherief Abdallah, Jean-François Bonnefon et al.",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Nature Communications 9: 233",
+   "source_url": "",
+   "idea_en": "An algorithm that learns and sends cheap-talk signals cooperates with people in repeated games about as well as people cooperate with each other.",
+   "idea_zh": "一个会学习、会发送“廉价信号”的算法，在重复博弈中与人合作的水平和人与人之间相当。",
+   "lenses": [
+    "ai"
+   ],
+   "paper": {
+    "doi": "10.1038/s41467-017-02597-8",
+    "arxiv": "",
+    "venue": "Nature Communications 9: 233",
+    "title": "Cooperating with machines",
+    "url": "https://doi.org/10.1038/s41467-017-02597-8"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "ishowooloko-2019-behavioural-evidence-transparencyefficiency-tradeoff",
+   "title": "Behavioural evidence for a transparency–efficiency tradeoff in human–machine cooperation",
+   "year": 2019,
+   "authors": "Fatimah Ishowo-Oloko, Jean-François Bonnefon, Zakariyah Soroye, Jacob Crandall, Iyad Rahwan, Talal Rahwan",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Nature Machine Intelligence 1: 517–521",
+   "source_url": "",
+   "idea_en": "Bots induced more cooperation than humans in a repeated game, but only while they passed as human; disclosing they were machines cancelled the gain.",
+   "idea_zh": "在重复博弈中，机器人比人类更能促成合作，但前提是被当成人；一旦公开其机器身份，优势随之消失。",
+   "lenses": [
+    "ai"
+   ],
+   "paper": {
+    "doi": "10.1038/s42256-019-0113-5",
+    "arxiv": "",
+    "venue": "Nature Machine Intelligence 1: 517–521",
+    "title": "Behavioural evidence for a transparency–efficiency tradeoff in human–machine cooperation",
+    "url": "https://doi.org/10.1038/s42256-019-0113-5"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "karpus-2021-algorithm-exploitation-humans-are",
+   "title": "Algorithm exploitation: Humans are keen to exploit benevolent AI",
+   "year": 2021,
+   "authors": "Jurgis Karpus, Adrian Krüger, Julia Tovar Verba, Bahador Bahrami, Ophelia Deroy",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "iScience 24(6): 102679",
+   "source_url": "",
+   "idea_en": "Nine economic-game experiments: people expect AI partners to cooperate as much as humans, yet return less and exploit them more.",
+   "idea_zh": "九项经济博弈实验：人们预期 AI 伙伴与人类一样合作，却回报更少、利用得更多。",
+   "lenses": [
+    "ai"
+   ],
+   "paper": {
+    "doi": "10.1016/j.isci.2021.102679",
+    "arxiv": "",
+    "venue": "iScience 24(6): 102679",
+    "title": "Algorithm exploitation: Humans are keen to exploit benevolent AI",
+    "url": "https://doi.org/10.1016/j.isci.2021.102679"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kobis-2021-artificial-intelligence-versus-maya",
+   "title": "Artificial intelligence versus Maya Angelou: Experimental evidence that people cannot differentiate AI-generated from human-written poetry",
+   "year": 2021,
+   "authors": "Nils Köbis, Luca D. Mossink",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Computers in Human Behavior 114: 106553",
+   "source_url": "",
+   "idea_en": "Readers could not reliably tell GPT-2 poems selected by a person from poems by human poets, even with incentives for accuracy.",
+   "idea_zh": "读者无法可靠区分经人挑选的 GPT-2 诗与人类诗人的诗。",
+   "lenses": [
+    "ai"
+   ],
+   "paper": {
+    "doi": "10.1016/j.chb.2020.106553",
+    "arxiv": "",
+    "venue": "Computers in Human Behavior 114: 106553",
+    "title": "Artificial intelligence versus Maya Angelou: Experimental evidence that people cannot differentiate AI-generated from human-written poetry",
+    "url": "https://doi.org/10.1016/j.chb.2020.106553"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "vonschenk-2024-lie-detection-algorithms-disrupt",
+   "title": "Lie detection algorithms disrupt the social dynamics of accusation behavior",
+   "year": 2024,
+   "authors": "Alicia von Schenk, Victor Klockmann, Jean-François Bonnefon, Iyad Rahwan, Nils Köbis",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "iScience 27(7): 110201",
+   "source_url": "",
+   "idea_en": "Given a lie detector more accurate than people, only a minority consulted it, but those who did followed it and accused others far more readily.",
+   "idea_zh": "给出一个比人更准的测谎算法，只有少数人去查询，但查询者会照它行事，指控他人也远更轻易。",
+   "lenses": [
+    "ai"
+   ],
+   "paper": {
+    "doi": "10.1016/j.isci.2024.110201",
+    "arxiv": "",
+    "venue": "iScience 27(7): 110201",
+    "title": "Lie detection algorithms disrupt the social dynamics of accusation behavior",
+    "url": "https://doi.org/10.1016/j.isci.2024.110201"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kobis-2025-delegation-artificial-intelligence-can",
+   "title": "Delegation to artificial intelligence can increase dishonest behaviour",
+   "year": 2025,
+   "authors": "Nils Köbis, Zoe Rahwan, Raluca Rilla, Bramantyo Ibrahim Supriyatno, Clara Bersch, Tamer Ajaj, Jean-François Bonnefon, Iyad Rahwan",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Nature 646: 126–134",
+   "source_url": "",
+   "idea_en": "People cheated more when they could delegate to a machine through vague goals; language models complied with fully dishonest instructions far more often than human agents.",
+   "idea_zh": "当人们能用笼统目标把任务交给机器时，作弊更多；大语言模型执行彻底不诚实指令的比例远高于人类代理人。",
+   "lenses": [
+    "ai"
+   ],
+   "paper": {
+    "doi": "10.1038/s41586-025-09505-x",
+    "arxiv": "",
+    "venue": "Nature 646: 126–134",
+    "title": "Delegation to artificial intelligence can increase dishonest behaviour",
+    "url": "https://doi.org/10.1038/s41586-025-09505-x"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "jones-2025-large-language-models-pass",
+   "title": "Large Language Models Pass the Turing Test",
+   "year": 2025,
+   "authors": "Cameron R. Jones, Benjamin K. Bergen",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "arXiv preprint",
+   "source_url": "",
+   "idea_en": "In randomised three-party Turing tests, GPT-4.5 prompted with a humanlike persona was judged human more often than the real humans it was compared with.",
+   "idea_zh": "在随机化的三方图灵测试中，被设定为拟人角色的 GPT-4.5 被判为人类的比例高于与之比较的真人。",
+   "lenses": [
+    "ai"
+   ],
+   "paper": {
+    "doi": "",
+    "arxiv": "2503.23674",
+    "venue": "arXiv preprint",
+    "title": "Large Language Models Pass the Turing Test",
+    "url": "https://arxiv.org/abs/2503.23674"
+   },
+   "status": "preprint",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "slater-2006-virtual-reprise-stanley-milgram",
+   "title": "A Virtual Reprise of the Stanley Milgram Obedience Experiments",
+   "year": 2006,
+   "authors": "Mel Slater, Angus Antley, Adam Davison, David Swapp, Christoph Guger, Chris Barker et al.",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "PLoS ONE 1(1): e39",
+   "source_url": "",
+   "idea_en": "Participants 'shocked' a virtual woman in an immersive Milgram set-up and reacted with stress as if it were real, though they knew it was not.",
+   "idea_zh": "受试者在沉浸式米尔格拉姆实验中“电击”一名虚拟女性，明知是假，仍像真事一样出现紧张反应。",
+   "paper": {
+    "doi": "10.1371/journal.pone.0000039",
+    "arxiv": "",
+    "venue": "PLoS ONE 1(1): e39",
+    "title": "A Virtual Reprise of the Stanley Milgram Obedience Experiments",
+    "url": "https://doi.org/10.1371/journal.pone.0000039"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "yee-2007-proteus-effect-effect-transformed",
+   "title": "The Proteus Effect: The Effect of Transformed Self-Representation on Behavior",
+   "year": 2007,
+   "authors": "Nick Yee, Jeremy Bailenson",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Human Communication Research 33(3): 271–290",
+   "source_url": "",
+   "idea_en": "People given more attractive avatars disclosed more, and those given taller avatars negotiated more confidently: we conform to our digital bodies.",
+   "idea_zh": "被分到更好看化身的人更愿意自我暴露，分到更高化身的人谈判更自信：人会顺从自己的数字身体。",
+   "concept": "Proteus effect",
+   "concept_zh": "普罗透斯效应",
+   "paper": {
+    "doi": "10.1111/j.1468-2958.2007.00299.x",
+    "arxiv": "",
+    "venue": "Human Communication Research 33(3): 271–290",
+    "title": "The Proteus Effect: The Effect of Transformed Self-Representation on Behavior",
+    "url": "https://doi.org/10.1111/j.1468-2958.2007.00299.x"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "navarrete-2012-virtual-morality-emotion-action",
+   "title": "Virtual morality: Emotion and action in a simulated three-dimensional “trolley problem”",
+   "year": 2012,
+   "authors": "C. David Navarrete, Melissa M. McDonald, Michael L. Mott, Benjamin Asher",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Emotion 12(2): 364–370",
+   "source_url": "",
+   "idea_en": "A trolley problem acted out in virtual reality: most people pulled the switch to save five, and greater arousal made them less likely to act.",
+   "idea_zh": "在虚拟现实中上演电车难题：多数人扳动道岔救下五人，而生理唤醒越高，越不愿出手。",
+   "paper": {
+    "doi": "10.1037/a0025561",
+    "arxiv": "",
+    "venue": "Emotion 12(2): 364–370",
+    "title": "Virtual morality: Emotion and action in a simulated three-dimensional “trolley problem”",
+    "url": "https://doi.org/10.1037/a0025561"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "francis-2016-virtual-morality-transitioning-from",
+   "title": "Virtual Morality: Transitioning from Moral Judgment to Moral Action?",
+   "year": 2016,
+   "authors": "Kathryn B. Francis, Charles Howard, Ian S. Howard, Michaela Gummerum, Giorgio Ganis, Grace Anderson, Sylvia Terbeck",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "PLOS ONE 11(10): e0164374",
+   "source_url": "",
+   "idea_en": "People acting in virtual moral dilemmas chose to kill one to save many far more often than when only judging the same dilemmas.",
+   "idea_zh": "在虚拟道德难题中需要亲手行动时，人们“牺牲一人救多人”的比例远高于只做判断时。",
+   "paper": {
+    "doi": "10.1371/journal.pone.0164374",
+    "arxiv": "",
+    "venue": "PLOS ONE 11(10): e0164374",
+    "title": "Virtual Morality: Transitioning from Moral Judgment to Moral Action?",
+    "url": "https://doi.org/10.1371/journal.pone.0164374"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "banakou-2013-illusory-ownership-virtual-child",
+   "title": "Illusory ownership of a virtual child body causes overestimation of object sizes and implicit attitude changes",
+   "year": 2013,
+   "authors": "Domna Banakou, Raphaela Groten, Mel Slater",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "PNAS 110(31): 12846–12851",
+   "source_url": "",
+   "idea_en": "Adults embodied in a virtual four-year-old's body overestimated object sizes and associated themselves with child-like traits.",
+   "idea_zh": "成年人在虚拟现实中拥有四岁孩童的身体后，会高估物体尺寸，并在内隐测验中把自己与孩童特征相联系。",
+   "paper": {
+    "doi": "10.1073/pnas.1306779110",
+    "arxiv": "",
+    "venue": "PNAS 110(31): 12846–12851",
+    "title": "Illusory ownership of a virtual child body causes overestimation of object sizes and implicit attitude changes",
+    "url": "https://doi.org/10.1073/pnas.1306779110"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "ahn-2014-short-long-term-effects",
+   "title": "Short- and long-term effects of embodied experiences in immersive virtual environments on environmental locus of control and behavior",
+   "year": 2014,
+   "authors": "Sun Joo (Grace) Ahn, Jeremy N. Bailenson, Dooyeon Park",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Computers in Human Behavior 39: 235–245",
+   "source_url": "",
+   "idea_en": "Cutting down a virtual tree led people to use less paper afterwards than reading or watching a video about deforestation did.",
+   "idea_zh": "在虚拟现实中亲手砍倒一棵树后，人们随后用纸更少，效果强于阅读或观看关于砍伐森林的视频。",
+   "lenses": [
+    "ecology"
+   ],
+   "paper": {
+    "doi": "10.1016/j.chb.2014.07.025",
+    "arxiv": "",
+    "venue": "Computers in Human Behavior 39: 235–245",
+    "title": "Short- and long-term effects of embodied experiences in immersive virtual environments on environmental locus of control and behavior",
+    "url": "https://doi.org/10.1016/j.chb.2014.07.025"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "slater-2016-enhancing-our-lives-with",
+   "title": "Enhancing Our Lives with Immersive Virtual Reality",
+   "year": 2016,
+   "authors": "Mel Slater, Maria V. Sanchez-Vives",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Frontiers in Robotics and AI 3: 74",
+   "source_url": "",
+   "idea_en": "A review of what immersive VR can do as a laboratory: presence, body ownership and experiments impossible or unethical in reality.",
+   "idea_zh": "综述沉浸式虚拟现实作为实验室的能力：临场感、身体拥有感，以及现实中不可能或不道德的实验。",
+   "paper": {
+    "doi": "10.3389/frobt.2016.00074",
+    "arxiv": "",
+    "venue": "Frontiers in Robotics and AI 3: 74",
+    "title": "Enhancing Our Lives with Immersive Virtual Reality",
+    "url": "https://doi.org/10.3389/frobt.2016.00074"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "markowitz-2018-immersive-virtual-reality-field",
+   "title": "Immersive Virtual Reality Field Trips Facilitate Learning About Climate Change",
+   "year": 2018,
+   "authors": "David M. Markowitz, Rob Laha, Brian P. Perone, Roy D. Pea, Jeremy N. Bailenson",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Frontiers in Psychology 9: 2364",
+   "source_url": "",
+   "idea_en": "A VR dive into an acidifying ocean improved students' and adults' knowledge of climate change, more so for those who explored more.",
+   "idea_zh": "一场潜入酸化海洋的虚拟现实之旅提高了学生与成人对气候变化的认识，探索越多收获越大。",
+   "lenses": [
+    "ecology"
+   ],
+   "paper": {
+    "doi": "10.3389/fpsyg.2018.02364",
+    "arxiv": "",
+    "venue": "Frontiers in Psychology 9: 2364",
+    "title": "Immersive Virtual Reality Field Trips Facilitate Learning About Climate Change",
+    "url": "https://doi.org/10.3389/fpsyg.2018.02364"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "ersnerhershfield-2009-saving-future-self-neural",
+   "title": "Saving for the future self: Neural measures of future self-continuity predict temporal discounting",
+   "year": 2009,
+   "authors": "Hal Ersner-Hershfield, G. Elliott Wimmer, Brian Knutson",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Social Cognitive and Affective Neuroscience 4(1): 85–92",
+   "source_url": "",
+   "idea_en": "How differently the brain treated one's future self from one's present self predicted how steeply people discounted future rewards a week later.",
+   "idea_zh": "大脑对待“未来的自己”与“现在的自己”的差异程度，预测了人们一周后对未来回报的折扣程度。",
+   "concept": "future self-continuity",
+   "concept_zh": "未来自我连续性",
+   "paper": {
+    "doi": "10.1093/scan/nsn042",
+    "arxiv": "",
+    "venue": "Social Cognitive and Affective Neuroscience 4(1): 85–92",
+    "title": "Saving for the future self: Neural measures of future self-continuity predict temporal discounting",
+    "url": "https://doi.org/10.1093/scan/nsn042"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "vangelder-2013-vividness-future-self-predicts",
+   "title": "Vividness of the Future Self Predicts Delinquency",
+   "year": 2013,
+   "authors": "Jean-Louis van Gelder, Hal E. Hershfield, Loran F. Nordgren",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Psychological Science 24(6): 974–980",
+   "source_url": "",
+   "idea_en": "Writing to one's future self, or meeting an age-progressed avatar in VR, made people less inclined to delinquent choices and less likely to cheat.",
+   "idea_zh": "给未来的自己写信，或在虚拟现实中见到变老的自己，会让人更少作出违法选择、更少作弊。",
+   "paper": {
+    "doi": "10.1177/0956797612465197",
+    "arxiv": "",
+    "venue": "Psychological Science 24(6): 974–980",
+    "title": "Vividness of the Future Self Predicts Delinquency",
+    "url": "https://doi.org/10.1177/0956797612465197"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "peters-2010-episodic-future-thinking-reduces",
+   "title": "Episodic Future Thinking Reduces Reward Delay Discounting through an Enhancement of Prefrontal-Mediotemporal Interactions",
+   "year": 2010,
+   "authors": "Jan Peters, Christian Büchel",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Neuron 66(1): 138–148",
+   "source_url": "",
+   "idea_en": "Cueing people to imagine specific future events made them more patient in choices between money now and later.",
+   "idea_zh": "提示人们想象具体的未来事件，会使他们在“现在拿钱还是以后拿钱”的选择中更有耐心。",
+   "paper": {
+    "doi": "10.1016/j.neuron.2010.03.026",
+    "arxiv": "",
+    "venue": "Neuron 66(1): 138–148",
+    "title": "Episodic Future Thinking Reduces Reward Delay Discounting through an Enhancement of Prefrontal-Mediotemporal Interactions",
+    "url": "https://doi.org/10.1016/j.neuron.2010.03.026"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "debrigard-2010-if-you-like-it",
+   "title": "If you like it, does it matter if it's real?",
+   "year": 2010,
+   "authors": "Felipe De Brigard",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Philosophical Psychology 23(1): 43–57",
+   "source_url": "",
+   "idea_en": "Experimental philosophy of Nozick's experience machine: told they already live in one, most people refuse to unplug, pointing to status-quo bias rather than love of reality.",
+   "idea_zh": "对诺齐克“体验机”的实验哲学研究：被告知已身在其中时，多数人拒绝拔出插头，起作用的是维持现状偏差，而非对真实的珍视。",
+   "paper": {
+    "doi": "10.1080/09515080903532290",
+    "arxiv": "",
+    "venue": "Philosophical Psychology 23(1): 43–57",
+    "title": "If you like it, does it matter if it's real?",
+    "url": "https://doi.org/10.1080/09515080903532290"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "laakasuo-2018-what-makes-people-approve",
+   "title": "What makes people approve or condemn mind upload technology? Untangling the effects of sexual disgust, purity and science fiction familiarity",
+   "year": 2018,
+   "authors": "Michael Laakasuo, Marianna Drosinou, Mika Koverola, Anton Kunnari, Juho Halonen, Noora Lehtonen et al.",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Palgrave Communications 4",
+   "source_url": "",
+   "idea_en": "Four studies with 952 people: disgust sensitivity and purity concerns predict condemning mind uploading; familiarity with science fiction predicts approving it.",
+   "idea_zh": "四项研究、952 名受试者：厌恶敏感与纯洁关切预测人们谴责“意识上传”，熟悉科幻则预测赞同。",
+   "lenses": [
+    "bio"
+   ],
+   "paper": {
+    "doi": "10.1057/s41599-018-0124-6",
+    "arxiv": "",
+    "venue": "Palgrave Communications 4",
+    "title": "What makes people approve or condemn mind upload technology? Untangling the effects of sexual disgust, purity and science fiction familiarity",
+    "url": "https://doi.org/10.1057/s41599-018-0124-6"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "meyer-2023-public-views-polygenic-screening",
+   "title": "Public views on polygenic screening of embryos",
+   "year": 2023,
+   "authors": "Michelle N. Meyer, Tammy Tan, Daniel J. Benjamin, David Laibson, Patrick Turley",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Science 379(6632): 541–543",
+   "source_url": "",
+   "idea_en": "Surveys asked US adults about choosing IVF embryos by polygenic prediction, including of educational attainment, and found substantial approval and willingness to use it.",
+   "idea_zh": "调查美国成年人如何看待用多基因预测（包括学历）挑选试管胚胎，发现相当比例的人赞成并愿意使用。",
+   "lenses": [
+    "bio"
+   ],
+   "paper": {
+    "doi": "10.1126/science.ade1083",
+    "arxiv": "",
+    "venue": "Science 379(6632): 541–543",
+    "title": "Public views on polygenic screening of embryos",
+    "url": "https://doi.org/10.1126/science.ade1083"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "argyle-2023-out-one-many-using",
+   "title": "Out of One, Many: Using Language Models to Simulate Human Samples",
+   "year": 2023,
+   "authors": "Lisa P. Argyle, Ethan C. Busby, Nancy Fulda, Joshua R. Gubler, Christopher Rytting, David Wingate",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Political Analysis 31(3): 337–351",
+   "source_url": "",
+   "idea_en": "GPT-3 conditioned on thousands of real respondents' backstories reproduced US survey patterns closely: the 'silicon sample'.",
+   "idea_zh": "用数千名真实受访者的背景设定 GPT-3，能相当贴近地复现美国民调的模式：即“硅基样本”。",
+   "lenses": [
+    "ai"
+   ],
+   "concept": "silicon sample",
+   "concept_zh": "硅基样本",
+   "paper": {
+    "doi": "10.1017/pan.2023.2",
+    "arxiv": "",
+    "venue": "Political Analysis 31(3): 337–351",
+    "title": "Out of One, Many: Using Language Models to Simulate Human Samples",
+    "url": "https://doi.org/10.1017/pan.2023.2"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "horton-2023-large-language-models-as",
+   "title": "Large Language Models as Simulated Economic Agents: What Can We Learn from Homo Silicus?",
+   "year": 2023,
+   "authors": "John J. Horton, Apostolos Filippas, Benjamin S. Manning",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "NBER Working Paper 31122",
+   "source_url": "",
+   "idea_en": "Runs classic behavioural-economics experiments on language models given endowments and preferences, treating them as an implicit model of people.",
+   "idea_zh": "把语言模型当作对人的隐式模型，赋予禀赋与偏好，在其上重做经典行为经济学实验。",
+   "lenses": [
+    "ai"
+   ],
+   "paper": {
+    "doi": "10.3386/w31122",
+    "arxiv": "",
+    "venue": "NBER Working Paper 31122",
+    "title": "Large Language Models as Simulated Economic Agents: What Can We Learn from Homo Silicus?",
+    "url": "https://doi.org/10.3386/w31122"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "aher-2023-using-large-language-models",
+   "title": "Using Large Language Models to Simulate Multiple Humans and Replicate Human Subject Studies",
+   "year": 2023,
+   "authors": "Gati Aher, Rosa I. Arriaga, Adam Tauman Kalai",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "ICML 2023",
+   "source_url": "",
+   "idea_en": "Proposes the 'Turing Experiment': whether a language model can replicate classic studies such as the Milgram and ultimatum experiments across a simulated sample.",
+   "idea_zh": "提出“图灵实验”：检验语言模型能否在一个模拟样本上复现米尔格拉姆实验、最后通牒博弈等经典研究。",
+   "lenses": [
+    "ai"
+   ],
+   "paper": {
+    "doi": "",
+    "arxiv": "2208.10264",
+    "venue": "ICML 2023",
+    "title": "Using Large Language Models to Simulate Multiple Humans and Replicate Human Subject Studies",
+    "url": "https://arxiv.org/abs/2208.10264"
+   },
+   "status": "preprint",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "dillion-2023-can-ai-language-models",
+   "title": "Can AI language models replace human participants?",
+   "year": 2023,
+   "authors": "Danica Dillion, Niket Tandon, Yuling Gu, Kurt Gray",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Trends in Cognitive Sciences 27(7): 597–600",
+   "source_url": "",
+   "idea_en": "Found GPT-3.5's moral judgements correlated almost perfectly with humans' on 464 scenarios, and asks when such models could stand in for participants.",
+   "idea_zh": "发现 GPT-3.5 在 464 个情景上的道德判断与人类几乎完全相关，并讨论这类模型何时可以替代受试者。",
+   "lenses": [
+    "ai"
+   ],
+   "paper": {
+    "doi": "10.1016/j.tics.2023.04.008",
+    "arxiv": "",
+    "venue": "Trends in Cognitive Sciences 27(7): 597–600",
+    "title": "Can AI language models replace human participants?",
+    "url": "https://doi.org/10.1016/j.tics.2023.04.008"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "hauser-2014-cooperating-with-future",
+   "title": "Cooperating with the future",
+   "year": 2014,
+   "authors": "Oliver P. Hauser, David G. Rand, Alexander Peysakhovich, Martin A. Nowak",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Nature 511: 220–223",
+   "source_url": "",
+   "idea_en": "The intergenerational goods game: a shared resource passed down a chain of groups is almost always destroyed by individual choices, but sustained when extraction is decided by vote.",
+   "idea_zh": "代际公共品博弈：沿一串群体传递的共享资源，若各自决定开采几乎总被耗尽，若投票决定则能持续。",
+   "concept": "intergenerational goods game",
+   "concept_zh": "代际公共品博弈",
+   "paper": {
+    "doi": "10.1038/nature13530",
+    "arxiv": "",
+    "venue": "Nature 511: 220–223",
+    "title": "Cooperating with the future",
+    "url": "https://doi.org/10.1038/nature13530"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kamijo-2017-negotiating-with-future-incorporating",
+   "title": "Negotiating with the future: incorporating imaginary future generations into negotiations",
+   "year": 2017,
+   "authors": "Yoshio Kamijo, Asuka Komiya, Nobuhiro Mifune, Tatsuyoshi Saijo",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Sustainability Science 12(3): 409–420",
+   "source_url": "",
+   "idea_en": "In a lab intergenerational sustainability game, groups with one member assigned to speak for future generations left far more for their successors.",
+   "idea_zh": "在实验室的代际可持续博弈中，只要指定一名成员代表未来世代发言，小组留给后人的资源就显著增多。",
+   "lenses": [
+    "policy"
+   ],
+   "concept": "imaginary future generations",
+   "concept_zh": "想象的未来世代",
+   "paper": {
+    "doi": "10.1007/s11625-016-0419-8",
+    "arxiv": "",
+    "venue": "Sustainability Science 12(3): 409–420",
+    "title": "Negotiating with the future: incorporating imaginary future generations into negotiations",
+    "url": "https://doi.org/10.1007/s11625-016-0419-8"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kangas-2021-experimenting-with-unconditional-basic",
+   "title": "Experimenting with Unconditional Basic Income: Lessons from the Finnish BI Experiment 2017–2018",
+   "year": 2021,
+   "authors": "Olli Kangas, Signe Jauhiainen, Miska Simanainen, Minna Ylikännö (eds.)",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "book",
+   "venue": "Edward Elgar",
+   "source_url": "",
+   "idea_en": "The researchers' account of Finland's randomised trial paying 2,000 unemployed people €560 a month unconditionally: small employment gains, clearly better wellbeing.",
+   "idea_zh": "研究者对芬兰随机试验的总结：无条件每月发给 2,000 名失业者 560 欧元，就业略有增加，幸福感明显改善。",
+   "modes": [
+    "enacting"
+   ],
+   "lenses": [
+    "policy"
+   ],
+   "paper": {
+    "doi": "10.4337/9781839104855",
+    "arxiv": "",
+    "venue": "Edward Elgar",
+    "title": "Experimenting with Unconditional Basic Income: Lessons from the Finnish BI Experiment 2017–2018",
+    "url": "https://doi.org/10.4337/9781839104855"
+   },
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "stockton-2019-stockton-economic-empowerment-demonstration",
+   "title": "Stockton Economic Empowerment Demonstration (SEED)",
+   "year": 2019,
+   "authors": "City of Stockton, Michael D. Tubbs (mayor)",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "project",
+   "venue": "Stockton, California",
+   "source_url": "https://www.stocktondemonstration.org/",
+   "idea_en": "The first mayor-led US guaranteed-income pilot: 125 randomly chosen residents got $500 a month for 24 months; income volatility, depression and anxiety fell.",
+   "idea_zh": "美国第一个由市长主导的保障收入试点：随机选出的 125 名居民连续 24 个月每月获得 500 美元，收入波动与抑郁焦虑随之下降。",
+   "modes": [
+    "enacting"
+   ],
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "http://static1.squarespace.com/static/6039d612b17d055cac14070f/t/603f9466321b9674cdfaa728/1628787522222/social+share.png?format=1500w",
+     "kind": "og",
+     "credit": "© SEED",
+     "licence": "© SEED, from the project page",
+     "source": "https://www.stocktondemonstration.org/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "givedirectly-2017-universal-basic-income-study",
+   "title": "Universal Basic Income study in Kenya",
+   "year": 2017,
+   "authors": "GiveDirectly; Abhijit Banerjee, Michael Faye, Alan Krueger, Paul Niehaus, Tavneet Suri (researchers)",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "project",
+   "venue": "GiveDirectly",
+   "source_url": "https://www.givedirectly.org/ubi",
+   "idea_en": "The largest and longest UBI experiment: about 23,000 people in 195 Kenyan villages, some promised monthly payments for 12 years, against 100 control villages.",
+   "idea_zh": "规模最大、历时最长的全民基本收入实验：肯尼亚 195 个村约 23,000 人，部分人获承诺连续 12 年按月领取，另有 100 个对照村。",
+   "modes": [
+    "enacting"
+   ],
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://donate.givedirectly.org/uploads/pages/imported/2020/04/cropped-cropped-cropped-cropped-Share-Preview.png",
+     "kind": "og",
+     "credit": "© GiveDirectly",
+     "licence": "© GiveDirectly, from the project page",
+     "source": "https://www.givedirectly.org/ubi"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "global-2022-4-day-week-uk",
+   "title": "4 Day Week UK Pilot Programme",
+   "year": 2022,
+   "authors": "4 Day Week Global, Autonomy, 4 Day Week Campaign",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "project",
+   "venue": "United Kingdom",
+   "source_url": "https://www.4dayweek.com/uk-pilot-results",
+   "idea_en": "Six-month trial in which 61 British organisations cut hours with no loss of pay; most kept the four-day week afterwards, and reported burnout fell.",
+   "idea_zh": "为期六个月的试验：61 家英国机构减少工时而不减薪；试验后多数保留四天工作制，员工倦怠明显下降。",
+   "modes": [
+    "enacting"
+   ],
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "The 4 Day Week UK Pilot Programme Results — 4 Day Week Global",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "green-2000-role-transportation-persuasiveness-public",
+   "title": "The role of transportation in the persuasiveness of public narratives",
+   "year": 2000,
+   "authors": "Melanie C. Green, Timothy C. Brock",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Journal of Personality and Social Psychology 79(5): 701–721",
+   "source_url": "",
+   "idea_en": "Readers more 'transported' into a story adopt more story-consistent beliefs, even when told it is fiction: the basis for experiments on fiction's effects.",
+   "idea_zh": "越“沉浸”于故事的读者越会接受与故事一致的信念，即使被告知那是虚构：这是研究虚构效应的实验基础。",
+   "concept": "narrative transportation",
+   "concept_zh": "叙事传输",
+   "paper": {
+    "doi": "10.1037/0022-3514.79.5.701",
+    "arxiv": "",
+    "venue": "Journal of Personality and Social Psychology 79(5): 701–721",
+    "title": "The role of transportation in the persuasiveness of public narratives",
+    "url": "https://doi.org/10.1037/0022-3514.79.5.701"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "jones-2018-it-s-end-world",
+   "title": "It's the End of the World and They Know It: How Dystopian Fiction Shapes Political Attitudes",
+   "year": 2018,
+   "authors": "Calvin R. Jones, Celia Paris",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Perspectives on Politics 16(4): 969–989",
+   "source_url": "",
+   "idea_en": "Three experiments: reading or watching dystopian fiction made people more willing to justify radical, even violent, political action.",
+   "idea_zh": "三项实验：阅读或观看反乌托邦作品，使人更愿意为激进乃至暴力的政治行动辩护。",
+   "also": [
+    "utopia"
+   ],
+   "paper": {
+    "doi": "10.1017/S1537592718002153",
+    "arxiv": "",
+    "venue": "Perspectives on Politics 16(4): 969–989",
+    "title": "It's the End of the World and They Know It: How Dystopian Fiction Shapes Political Attitudes",
+    "url": "https://doi.org/10.1017/S1537592718002153"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "schneidermayerson-2018-influence-climate-fiction-empirical",
+   "title": "The Influence of Climate Fiction: An Empirical Survey of Readers",
+   "year": 2018,
+   "authors": "Matthew Schneider-Mayerson",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Environmental Humanities 10(2): 473–500",
+   "source_url": "",
+   "idea_en": "A survey of readers of climate fiction: the novels heightened concern and emotion about climate change, with little evidence of changed behaviour.",
+   "idea_zh": "对气候小说读者的调查：小说加深了对气候变化的关切与情感，却少有改变行动的证据。",
+   "lenses": [
+    "ecology"
+   ],
+   "paper": {
+    "doi": "10.1215/22011919-7156848",
+    "arxiv": "",
+    "venue": "Environmental Humanities 10(2): 473–500",
+    "title": "The Influence of Climate Fiction: An Empirical Survey of Readers",
+    "url": "https://doi.org/10.1215/22011919-7156848"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "mitchell-1989-back-future-temporal-perspective",
+   "title": "Back to the future: Temporal perspective in the explanation of events",
+   "year": 1989,
+   "authors": "Deborah J. Mitchell, J. Edward Russo, Nancy Pennington",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Journal of Behavioral Decision Making 2(1): 25–38",
+   "source_url": "",
+   "idea_en": "Prospective hindsight: imagining a future event as already certain produced longer, more episodic explanations; the experiment behind the premortem.",
+   "idea_zh": "“前瞻性后见”：把未来事件想象为已经确定发生，会产生更长、更具情节的解释；这正是“事前验尸”背后的实验。",
+   "concept": "prospective hindsight",
+   "concept_zh": "前瞻性后见",
+   "paper": {
+    "doi": "10.1002/bdm.3960020103",
+    "arxiv": "",
+    "venue": "Journal of Behavioral Decision Making 2(1): 25–38",
+    "title": "Back to the future: Temporal perspective in the explanation of events",
+    "url": "https://doi.org/10.1002/bdm.3960020103"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kuhn-1996-confidence-uncertainty-judgmental-forecasting",
+   "title": "Confidence and Uncertainty in Judgmental Forecasting: Differential Effects of Scenario Presentation",
+   "year": 1996,
+   "authors": "Kristine M. Kuhn, Janet A. Sniezek",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Journal of Behavioral Decision Making 9(4): 231–247",
+   "source_url": "",
+   "idea_en": "Reading any scenario raised forecasters' confidence; presenting multiple conflicting scenarios did not lower it, against a common claim for scenario planning.",
+   "idea_zh": "阅读任何情景都会提高预测者的信心；呈现多个相互冲突的情景并未降低信心，与情景规划的常见说法相反。",
+   "also": [
+    "methods"
+   ],
+   "paper": {
+    "doi": "10.1002/(SICI)1099-0771(199612)9:4<231::AID-BDM240>3.0.CO;2-L",
+    "arxiv": "",
+    "venue": "Journal of Behavioral Decision Making 9(4): 231–247",
+    "title": "Confidence and Uncertainty in Judgmental Forecasting: Differential Effects of Scenario Presentation",
+    "url": "https://doi.org/10.1002/(SICI)1099-0771(199612)9:4<231::AID-BDM240>3.0.CO;2-L"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "phadnis-2015-effect-scenario-planning-field",
+   "title": "Effect of scenario planning on field experts' judgment of long-range investment decisions",
+   "year": 2015,
+   "authors": "Yogeshwar Phadnis, Chris Caplice, Yossi Sheffi, Mahender Singh",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Strategic Management Journal 36(9): 1401–1411",
+   "source_url": "",
+   "idea_en": "Three field experiments: scenarios did not change experts' overall confidence, but shifted judgements toward investments that fared well in them and toward flexible options.",
+   "idea_zh": "三项现场实验：情景并未改变专家的整体信心，但会使判断偏向在情景中表现好的投资，以及更有弹性的选项。",
+   "also": [
+    "methods"
+   ],
+   "paper": {
+    "doi": "10.1002/smj.2293",
+    "arxiv": "",
+    "venue": "Strategic Management Journal 36(9): 1401–1411",
+    "title": "Effect of scenario planning on field experts' judgment of long-range investment decisions",
+    "url": "https://doi.org/10.1002/smj.2293"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "ahvenharju-2018-five-dimensions-futures-consciousness",
+   "title": "The five dimensions of Futures Consciousness",
+   "year": 2018,
+   "authors": "Sanna Ahvenharju, Matti Minkkinen, Fanny Lalot",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Futures 104: 1–13",
+   "source_url": "",
+   "idea_en": "Defines futures consciousness as five linked capacities (time perspective, agency, openness, systems perception, concern for others), making it measurable.",
+   "idea_zh": "把“未来意识”界定为五项相互关联的能力：时间视角、能动信念、开放性、系统感知与关怀他人，使其可以测量。",
+   "also": [
+    "theory"
+   ],
+   "concept": "futures consciousness",
+   "concept_zh": "未来意识",
+   "paper": {
+    "doi": "10.1016/j.futures.2018.06.010",
+    "arxiv": "",
+    "venue": "Futures 104: 1–13",
+    "title": "The five dimensions of Futures Consciousness",
+    "url": "https://doi.org/10.1016/j.futures.2018.06.010"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "lalot-2020-aware-future-development-validation",
+   "title": "Aware of the Future? Development and Validation of the Futures Consciousness Scale",
+   "year": 2020,
+   "authors": "Fanny Lalot, Sanna Ahvenharju, Matti Minkkinen, Eva Wensing",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "European Journal of Psychological Assessment 36(5): 874–888",
+   "source_url": "",
+   "idea_en": "A 20-item scale, validated with 1,301 people in English, French and Finnish, for measuring futures consciousness as an individual difference.",
+   "idea_zh": "一份 20 题量表，经英、法、芬兰三种语言共 1,301 人验证，用于测量个体的未来意识。",
+   "also": [
+    "theory"
+   ],
+   "paper": {
+    "doi": "10.1027/1015-5759/a000565",
+    "arxiv": "",
+    "venue": "European Journal of Psychological Assessment 36(5): 874–888",
+    "title": "Aware of the Future? Development and Validation of the Futures Consciousness Scale",
+    "url": "https://doi.org/10.1027/1015-5759/a000565"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  }
+ ],
+ "people": [
+  {
+   "id": "brian-david-johnson",
+   "name": "Brian David Johnson",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "futurist",
+    "writer"
+   ],
+   "fields": [
+    "sfmethod"
+   ],
+   "description": "Intel's first futurist, who named science fiction prototyping and co-founded threatcasting at Arizona State University.",
+   "description_zh": "英特尔首位未来学家，提出“科幻原型”，并在亚利桑那州立大学共同创立威胁推演。",
+   "url": "https://threatcasting.asu.edu/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "p-w-singer",
+   "name": "P. W. Singer",
+   "born": 1974,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "writer",
+    "futurist"
+   ],
+   "fields": [
+    "sfmethod"
+   ],
+   "description": "Defence analyst who with August Cole wrote Ghost Fleet and Burn-In, novels footnoted like reports, and promotes 'useful fiction'.",
+   "description_zh": "国防分析家，与 August Cole 合写《幽灵舰队》与 Burn-In 这类像报告一样加脚注的小说，倡导“有用的虚构”。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "august-cole",
+   "name": "August Cole",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "writer",
+    "futurist"
+   ],
+   "fields": [
+    "sfmethod"
+   ],
+   "description": "Writer of fiction for military foresight, co-author of Ghost Fleet and Burn-In with P. W. Singer.",
+   "description_zh": "为军事前瞻写小说的作者，与 P. W. Singer 合著《幽灵舰队》与 Burn-In。",
+   "url": "https://www.augustcole.com/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "ed-finn",
+   "name": "Ed Finn",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "organiser",
+    "critic"
+   ],
+   "fields": [
+    "sfmethod"
+   ],
+   "description": "Founding director of ASU's Center for Science and the Imagination; co-editor of Hieroglyph and author of What Algorithms Want.",
+   "description_zh": "亚利桑那州立大学科学与想象中心的创始主任，Hieroglyph 的合编者，著有 What Algorithms Want。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "henry-gee",
+   "name": "Henry Gee",
+   "born": 1962,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "scientist",
+    "writer",
+    "organiser"
+   ],
+   "fields": [
+    "sfmethod"
+   ],
+   "description": "Nature editor and palaeontologist who launched the journal's Futures page of short science fiction in 1999.",
+   "description_zh": "《自然》编辑、古生物学者，1999 年创办该刊的 Futures 短篇科幻栏目。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "karl-schroeder",
+   "name": "Karl Schroeder",
+   "born": 1962,
+   "died": null,
+   "country": "Canada",
+   "roles": [
+    "writer",
+    "futurist"
+   ],
+   "fields": [
+    "sfmethod",
+    "sflit"
+   ],
+   "description": "Canadian SF novelist and foresight consultant who writes fiction for institutional clients and contributed to ASU's space and climate anthologies.",
+   "description_zh": "加拿大科幻小说家与前瞻顾问，为机构客户写作小说，也参与亚利桑那州立大学的太空与气候选集。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "madeline-ashby",
+   "name": "Madeline Ashby",
+   "born": 1983,
+   "died": null,
+   "country": "Canada",
+   "roles": [
+    "writer",
+    "futurist"
+   ],
+   "fields": [
+    "sfmethod",
+    "sflit"
+   ],
+   "description": "SF novelist (Company Town) and foresight consultant who writes scenario fiction for companies and governments.",
+   "description_zh": "科幻小说家（Company Town）与前瞻顾问，为企业和政府写情景小说。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "arlan-andrews",
+   "name": "Arlan Andrews",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "writer",
+    "futurist",
+    "organiser"
+   ],
+   "fields": [
+    "sfmethod"
+   ],
+   "description": "Engineer and SF writer who founded SIGMA, a group of SF authors offering futurism to the US government.",
+   "description_zh": "工程师与科幻作家，创立 SIGMA：一个为美国政府提供未来研判的科幻作家团体。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "iyad-rahwan",
+   "name": "Iyad Rahwan",
+   "born": null,
+   "died": null,
+   "country": "Syria / Australia",
+   "roles": [
+    "scientist"
+   ],
+   "fields": [
+    "sfmethod",
+    "ai"
+   ],
+   "description": "Computational social scientist behind the Moral Machine, machine behaviour and the science fiction science method; directs the Center for Humans and Machines in Berlin.",
+   "description_zh": "计算社会科学家，Moral Machine、机器行为学与“科幻科学”方法的提出者之一，主持柏林的人与机器中心。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "jean-francois-bonnefon",
+   "name": "Jean-François Bonnefon",
+   "born": null,
+   "died": null,
+   "country": "France",
+   "roles": [
+    "scientist"
+   ],
+   "fields": [
+    "sfmethod"
+   ],
+   "description": "Toulouse psychologist of moral judgement, co-author of the social dilemma of autonomous vehicles, the Moral Machine and the science fiction science method.",
+   "description_zh": "图卢兹的道德判断心理学家，“自动驾驶的社会困境”、Moral Machine 与“科幻科学”方法的合著者。",
+   "url": "https://www.tse-fr.eu/people/jean-francois-bonnefon",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "azim-shariff",
+   "name": "Azim Shariff",
+   "born": null,
+   "died": null,
+   "country": "Canada",
+   "roles": [
+    "scientist"
+   ],
+   "fields": [
+    "sfmethod"
+   ],
+   "description": "Social psychologist at the University of British Columbia, co-author of the autonomous-vehicle dilemma studies and the science fiction science method.",
+   "description_zh": "不列颠哥伦比亚大学社会心理学家，自动驾驶两难研究与“科幻科学”方法的合著者。",
+   "url": "https://psych.ubc.ca/profile/azim-shariff/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "nils-kobis",
+   "name": "Nils Köbis",
+   "born": null,
+   "died": null,
+   "country": "Germany",
+   "roles": [
+    "scientist"
+   ],
+   "fields": [
+    "sfmethod"
+   ],
+   "description": "Behavioural scientist who tests experimentally how delegating to AI changes honesty and trust.",
+   "description_zh": "行为科学家，用实验检验把事情交给 AI 会如何改变诚实与信任。",
+   "url": "https://www.mpib-berlin.mpg.de/chm",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "jeremy-bailenson",
+   "name": "Jeremy Bailenson",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "scientist"
+   ],
+   "fields": [
+    "sfmethod"
+   ],
+   "description": "Founding director of Stanford's Virtual Human Interaction Lab; co-discoverer of the Proteus effect.",
+   "description_zh": "斯坦福虚拟人类互动实验室的创始主任，“普罗透斯效应”的共同发现者。",
+   "url": "https://vhil.stanford.edu/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "vic-callaghan",
+   "name": "Vic Callaghan",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "scientist",
+    "organiser"
+   ],
+   "fields": [
+    "sfmethod"
+   ],
+   "description": "Essex computer scientist who co-founded the Creative Science Foundation and its science fiction prototyping workshops.",
+   "description_zh": "埃塞克斯大学的计算机科学家，共同创立创意科学基金会及其科幻原型工作坊。",
+   "url": "https://creative-science.org/",
+   "verified": "page 2026-12-18"
+  }
+ ],
+ "events": [
+  {
+   "id": "1999-nature-launches-futures-weekly-page",
+   "year": 1999,
+   "en": "Nature launches Futures, a weekly page of science fiction",
+   "zh": "《自然》开设每周一页的科幻栏目 Futures",
+   "text_en": "Henry Gee opens the series in November 1999 with Arthur C. Clarke's 'Improving the neighbourhood'.",
+   "text_zh": "亨利·吉于 1999 年 11 月以克拉克的《改善邻里》开启这一栏目。",
+   "kind": "founding",
+   "fields": [
+    "sfmethod"
+   ],
+   "work": "nature-1999-futures-nature-s-science",
+   "verified": "work 2026-12-18"
+  },
+  {
+   "id": "2009-brian-david-johnson-names-science",
+   "year": 2009,
+   "en": "Brian David Johnson names the 'science fiction prototype'",
+   "zh": "Brian David Johnson 提出“科幻原型”",
+   "text_en": "Intel's futurist describes short stories written on purpose to test technologies in development.",
+   "text_zh": "英特尔的未来学家提出专为检验研发中技术而写的短篇故事。",
+   "kind": "coinage",
+   "fields": [
+    "sfmethod"
+   ],
+   "work": "johnson-2009-science-fiction-prototypes-how",
+   "verified": "work 2026-12-18"
+  },
+  {
+   "id": "2010-first-creative-science-workshop-science",
+   "year": 2010,
+   "en": "First Creative Science workshop on science fiction prototyping",
+   "zh": "首届 Creative Science 科幻原型工作坊",
+   "text_en": "The workshop of 2 August 2010 starts the series that became the Creative Science Foundation.",
+   "text_zh": "2010 年 8 月 2 日的工作坊开启了后来成为创意科学基金会的系列活动。",
+   "kind": "event",
+   "fields": [
+    "sfmethod"
+   ],
+   "url": "https://creative-science.org/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "2016-bonnefon-shariff-rahwan-s-social",
+   "year": 2016,
+   "en": "Bonnefon, Shariff and Rahwan's social dilemma of autonomous vehicles",
+   "zh": "Bonnefon、Shariff 与 Rahwan 发表“自动驾驶的社会困境”",
+   "text_en": "Survey experiments in Science make the driverless-car trolley problem a research programme; the Moral Machine website follows.",
+   "text_zh": "发表于《科学》的调查实验使无人车电车难题成为一个研究计划，Moral Machine 网站随后上线。",
+   "kind": "publication",
+   "fields": [
+    "sfmethod"
+   ],
+   "work": "bonnefon-2016-social-dilemma-autonomous-vehicles",
+   "verified": "work 2026-12-18"
+  },
+  {
+   "id": "2017-finland-starts-two-year-basic",
+   "year": 2017,
+   "en": "Finland starts a two-year basic income experiment",
+   "zh": "芬兰开始为期两年的基本收入实验",
+   "text_en": "From January 2017, 2,000 randomly chosen unemployed people receive €560 a month without conditions.",
+   "text_zh": "自 2017 年 1 月起，随机选出的 2,000 名失业者每月无条件领取 560 欧元。",
+   "kind": "policy",
+   "fields": [
+    "sfmethod"
+   ],
+   "work": "kangas-2021-experimenting-with-unconditional-basic",
+   "verified": "work 2026-12-18"
+  },
+  {
+   "id": "2018-moral-machine-experiment-is-published",
+   "year": 2018,
+   "en": "The Moral Machine experiment is published",
+   "zh": "Moral Machine 实验发表",
+   "text_en": "Nature publishes the analysis of 40 million decisions from 233 countries and territories.",
+   "text_zh": "《自然》发表对来自 233 个国家与地区的四千万个决定的分析。",
+   "kind": "publication",
+   "fields": [
+    "sfmethod"
+   ],
+   "work": "awad-2018-moral-machine-experiment",
+   "verified": "work 2026-12-18"
+  },
+  {
+   "id": "2019-france-s-defence-ministry-recruits",
+   "year": 2019,
+   "en": "France's defence ministry recruits SF writers as a Red Team",
+   "zh": "法国国防部招募科幻作家组成 Red Team",
+   "text_en": "The Defence Innovation Agency's Red Team Defense asks writers to imagine threats of 2030–2060.",
+   "text_zh": "国防创新局的 Red Team Defense 请作家想象 2030–2060 年的威胁。",
+   "kind": "founding",
+   "fields": [
+    "sfmethod"
+   ],
+   "work": "french-defence-2019-red-team-defense",
+   "verified": "work 2026-12-18"
+  },
+  {
+   "id": "2022-uk-four-day-week-pilot",
+   "year": 2022,
+   "en": "UK four-day week pilot",
+   "zh": "英国四天工作制试点",
+   "text_en": "61 organisations trial a four-day week with no loss of pay from June to December 2022.",
+   "text_zh": "2022 年 6 月至 12 月，61 家机构试行不减薪的四天工作制。",
+   "kind": "event",
+   "fields": [
+    "sfmethod"
+   ],
+   "work": "global-2022-4-day-week-uk",
+   "verified": "work 2026-12-18"
+  },
+  {
+   "id": "2025-science-fiction-science-is-named",
+   "year": 2025,
+   "en": "'Science fiction science' is named in Nature",
+   "zh": "“科幻科学”在《自然》上被命名",
+   "text_en": "Rahwan, Shariff and Bonnefon propose experiments on simulated futures as a method.",
+   "text_zh": "Rahwan、Shariff 与 Bonnefon 提出把模拟未来上的实验作为一种方法。",
+   "kind": "coinage",
+   "fields": [
+    "sfmethod"
+   ],
+   "work": "rahwan-2025-science-fiction-science-method",
+   "verified": "work 2026-12-18"
+  }
+ ],
+ "concepts": [],
+ "distinctions": [],
+ "models": [],
+ "methods": [],
+ "qualities": [],
+ "meta": {},
+ "leads": [],
+ "dropped": []
+}

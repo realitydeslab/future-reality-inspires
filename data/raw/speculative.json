@@ -1,0 +1,5262 @@
+{
+ "batch": "speculative",
+ "works": [
+  {
+   "id": "herron-1964-walking-city",
+   "title": "Walking City",
+   "year": 1964,
+   "authors": "Ron Herron (Archigram)",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Archigram",
+   "source_url": "https://www.moma.org/collection/works/814",
+   "idea_en": "Giant mobile buildings that walk to wherever they are needed: Archigram's emblem of a nomadic future city.",
+   "idea_zh": "会行走、去往任何需要之处的巨型建筑：Archigram 游牧式未来城市的象征。",
+   "modes": [
+    "imagining"
+   ],
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "page(bot-wall), wikipedia 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Walkable city",
+     "year": null,
+     "description": "City design that prioritizes pedestrians"
+    }
+   }
+  },
+  {
+   "id": "superstudio-1969-continuous-monument-architectural-model",
+   "title": "The Continuous Monument: An Architectural Model for Total Urbanization",
+   "year": 1969,
+   "authors": "Superstudio",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Superstudio",
+   "source_url": "https://www.moma.org/collection/works/936",
+   "idea_en": "A single endless grid wrapping the planet: a dystopian critique of rational planning that looks like a utopia.",
+   "idea_zh": "一道包裹整个星球的无尽网格：看似乌托邦、实为对理性规划的反乌托邦批判。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [],
+   "verified": "page(bot-wall) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "archizoom-1969-no-stop-city",
+   "title": "No-Stop City",
+   "year": 1969,
+   "authors": "Archizoom Associati",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Archizoom",
+   "source_url": "https://www.moma.org/artists/42883",
+   "idea_en": "An endless, interior, air-conditioned city: capitalism's logic pushed to its limit as an image.",
+   "idea_zh": "一座无尽、全室内、有空调的城市：把资本主义逻辑推到极限的图像。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page(bot-wall), wikipedia 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Archizoom",
+     "year": null,
+     "description": "Topics referred to by the same term"
+    }
+   }
+  },
+  {
+   "id": "ambasz-1972-italy-new-domestic-landscape",
+   "title": "Italy: The New Domestic Landscape",
+   "year": 1972,
+   "authors": "Emilio Ambasz (curator)",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "exhibition",
+   "venue": "Museum of Modern Art, New York",
+   "source_url": "https://www.moma.org/calendar/exhibitions/1783",
+   "idea_en": "The MoMA show of Italian radical and counter-design, with environments that proposed other ways of living.",
+   "idea_zh": "MoMA 的意大利激进设计与反设计展，用一系列“环境”提出别样的生活方式。",
+   "status": "other",
+   "images": [],
+   "verified": "page(bot-wall) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "nieuwenhuys-1959-new-babylon",
+   "title": "New Babylon",
+   "year": 1959,
+   "authors": "Constant Nieuwenhuys",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Kunstmuseum Den Haag",
+   "source_url": "https://www.kunstmuseum.nl/en/collection/new-babylon",
+   "idea_en": "A situationist city for a future of automation and play, drawn and modelled for nearly twenty years.",
+   "idea_zh": "为自动化与游戏的未来设计的情境主义城市，被绘制与建模了近二十年。",
+   "lenses": [
+    "city",
+    "play"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "New Babylon | Kunstmuseum Den Haag",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "price-1961-fun-palace",
+   "title": "Fun Palace",
+   "year": 1961,
+   "authors": "Cedric Price, Joan Littlewood",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Canadian Centre for Architecture",
+   "source_url": "https://www.cca.qc.ca/en/articles/issues/2/what-the-future-looked-like/32737/1964-fun-palace",
+   "idea_en": "An unbuilt, reconfigurable 'laboratory of fun' that anticipated cybernetic, responsive architecture.",
+   "idea_zh": "一座未建成、可重构的“欢乐实验室”，预示了控制论式的响应建筑。",
+   "lenses": [
+    "city",
+    "play"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.cca.qc.ca/img/JRf-bfMVIM7bMuoj_eOVYjMovg0=/1920x0/2090/1953/DR1995_0188_001_016.jpg",
+     "kind": "og",
+     "credit": "© cca.qc.ca",
+     "licence": "© cca.qc.ca, from the project page",
+     "source": "https://www.cca.qc.ca/en/articles/issues/2/what-the-future-looked-like/32737/1964-fun-palace"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "papanek-1971-design-real-world-human",
+   "title": "Design for the Real World: Human Ecology and Social Change",
+   "year": 1971,
+   "authors": "Victor Papanek",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "book",
+   "venue": "Pantheon",
+   "source_url": "https://openlibrary.org/works/OL8366020W",
+   "idea_en": "Papanek's attack on design as consumerism, and his call for design responsible to people and planet.",
+   "idea_zh": "Papanek 抨击作为消费主义帮凶的设计，呼吁对人与地球负责的设计。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8637214-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Design for the Real World: Human Ecology and Social Change (1971)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL8366020W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "fuller-1969-operating-manual-spaceship-earth",
+   "title": "Operating Manual for Spaceship Earth",
+   "year": 1969,
+   "authors": "R. Buckminster Fuller",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "book",
+   "venue": "Southern Illinois University Press",
+   "source_url": "https://openlibrary.org/works/OL4109899W",
+   "idea_en": "Fuller's comprehensive design science: Earth as a spaceship whose crew must learn to run it.",
+   "idea_zh": "Fuller 的综合设计科学：地球是一艘飞船，船员必须学会驾驶它。",
+   "also": [
+    "futurisms"
+   ],
+   "lenses": [
+    "ecology"
+   ],
+   "concept": "Spaceship Earth",
+   "concept_zh": "地球飞船",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/689663-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Operating Manual for Spaceship Earth (1969)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL4109899W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "dunne-2001-placebo-project",
+   "title": "The Placebo Project",
+   "year": 2001,
+   "authors": "Anthony Dunne, Fiona Raby",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "artefact",
+   "venue": "Dunne & Raby",
+   "source_url": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/70/0",
+   "idea_en": "Eight objects lent to people's homes for weeks to draw out their fears and fantasies about the electromagnetic fields around them.",
+   "idea_zh": "八件被借到人们家中的物件，用来探索他们对电磁场的恐惧与幻想。",
+   "modes": [
+    "enacting"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://web.archive.org/web/20260512112542im_/https://dunneandraby.co.uk/img/projects/large/loft.jpg",
+     "kind": "photo",
+     "credit": "© Dunne & Raby",
+     "licence": "© Dunne & Raby, from the project page (archived)",
+     "source": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/70/0"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "auger-2001-audio-tooth-implant",
+   "title": "Audio Tooth Implant",
+   "year": 2001,
+   "authors": "James Auger, Jimmy Loizeau",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "artefact",
+   "venue": "Auger-Loizeau",
+   "source_url": "https://web.archive.org/web/20220926052845/http://www.auger-loizeau.com/projects/toothimplant",
+   "idea_en": "A fictional phone implanted in a molar, so convincing it was reported as real news.",
+   "idea_zh": "一颗植入臼齿的虚构手机，逼真到被当作真实新闻报道。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://web.archive.org/web/20220926052845im_/http://www.auger-loizeau.com//images/37.jpg",
+     "kind": "og",
+     "credit": "© auger-loizeau.com",
+     "licence": "© auger-loizeau.com, from the project page (archived)",
+     "source": "https://web.archive.org/web/20220926052845/http://www.auger-loizeau.com/projects/toothimplant"
+    }
+   ],
+   "verified": "wayback, page 2026-12-18",
+   "_check": {
+    "page_title": "Auger Loizeau: Audio Tooth Implant",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "dunne-1995-faraday-chair",
+   "title": "Faraday Chair",
+   "year": 1995,
+   "authors": "Anthony Dunne, Fiona Raby",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "artefact",
+   "venue": "Hertzian Tales; V&A collection",
+   "source_url": "https://collections.vam.ac.uk/item/O63805/",
+   "idea_en": "A sealed glass box to lie in, a refuge from the electromagnetic radiation leaking out of electronic products: the emblem of Hertzian Tales.",
+   "idea_zh": "一个可以躺进去的密封玻璃箱，用来躲避电子产品外泄的电磁辐射：Hertzian Tales 的标志性物件。",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://framemark.vam.ac.uk/collections/2006AX5817/full/!800,/0/default.jpg",
+     "kind": "photo",
+     "credit": "© Victoria and Albert Museum, London",
+     "licence": "© Victoria and Albert Museum, London, from the collection page",
+     "source": "https://collections.vam.ac.uk/item/O63805/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "dunne-1998-weeds-aliens-other-stories",
+   "title": "Weeds, Aliens and Other Stories",
+   "year": 1998,
+   "authors": "Anthony Dunne, Fiona Raby, Michael Anastassiades",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "project",
+   "venue": "Dunne & Raby; V&A collection",
+   "source_url": "https://collections.vam.ac.uk/item/O79195/",
+   "idea_en": "Psychological furniture for home and garden, such as a horn for talking to neglected plants, made for the needs ordinary furniture ignores.",
+   "idea_zh": "为家与花园设计的“心理家具”，例如对被冷落的植物说话的号角，回应普通家具忽视的需要。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://framemark.vam.ac.uk/collections/2025PD8549/full/!800,/0/default.jpg",
+     "kind": "photo",
+     "credit": "© Victoria and Albert Museum, London",
+     "licence": "© Victoria and Albert Museum, London, from the collection page",
+     "source": "https://collections.vam.ac.uk/item/O79195/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "dunne-2002-bioland",
+   "title": "BioLand",
+   "year": 2002,
+   "authors": "Anthony Dunne, Fiona Raby",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "project",
+   "venue": "Dunne & Raby",
+   "source_url": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/403/0",
+   "idea_en": "A department store, laboratory and clinic for all the birth, death and love needs of a genetically modified world: critical design applied to bioethics.",
+   "idea_zh": "集百货店、实验室与诊所于一体，满足转基因世界里关于出生、死亡与爱的一切需要：把批判设计用于生命伦理。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://web.archive.org/web/20141111094512im_/http://www.dunneandraby.co.uk/img/projects/large/bl4.jpg",
+     "kind": "photo",
+     "credit": "© Dunne & Raby",
+     "licence": "© Dunne & Raby, from the project page (archived)",
+     "source": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/403/0"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "dunne-2004-is-this-your-future",
+   "title": "Is This Your Future?",
+   "year": 2004,
+   "authors": "Anthony Dunne, Fiona Raby",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "exhibition",
+   "venue": "Energy Gallery, Science Museum, London",
+   "source_url": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/68/0",
+   "idea_en": "Hydrogen, poo and blood-meat energy futures told through children's objects, commissioned by the Science Museum to start debate about energy.",
+   "idea_zh": "以儿童用品讲述氢能、粪便能与血肉能源的未来，受伦敦科学博物馆委托，引发关于能源的讨论。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://web.archive.org/web/20191007184251im_/http://dunneandraby.co.uk/img/projects/large/0meat_portrait_400a.jpg",
+     "kind": "photo",
+     "credit": "© Dunne & Raby",
+     "licence": "© Dunne & Raby, from the project page (archived)",
+     "source": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/68/0"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "dunne-2004-designs-fragile-personalities-anxious",
+   "title": "Designs for Fragile Personalities in Anxious Times",
+   "year": 2004,
+   "authors": "Anthony Dunne, Fiona Raby, Michael Anastassiades",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "project",
+   "venue": "Dunne & Raby",
+   "source_url": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/71/0",
+   "idea_en": "Huggable atomic mushrooms and hideaway furniture for people afraid of nuclear war, alien abduction and each other: products for complex, anxious users.",
+   "idea_zh": "给害怕核战、外星人绑架和彼此的人准备的可拥抱原子蘑菇与藏身家具：为复杂而焦虑的人设计的产品。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://web.archive.org/web/20250122104102im_/https://dunneandraby.co.uk/img/projects/large/huggablemushroom.jpg",
+     "kind": "photo",
+     "credit": "© Dunne & Raby",
+     "licence": "© Dunne & Raby, from the project page (archived)",
+     "source": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/71/0"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "dunne-2007-technological-dreams-series-no",
+   "title": "Technological Dreams Series: No.1, Robots",
+   "year": 2007,
+   "authors": "Anthony Dunne, Fiona Raby",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "artefact",
+   "venue": "Dunne & Raby",
+   "source_url": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/10/0",
+   "idea_en": "Four robots that are not tools but companions with needs and neuroses, prompting debate about how we will live with machines.",
+   "idea_zh": "四个不是工具、而是有需求和神经质的伴侣机器人，引发关于人与机器如何共处的讨论。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://web.archive.org/web/20131111054407im_/http://www.dunneandraby.co.uk/img/projects/large/robotallgirlcopy.jpg",
+     "kind": "photo",
+     "credit": "© Dunne & Raby",
+     "licence": "© Dunne & Raby, from the project page (archived)",
+     "source": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/10/0"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "dunne-2009-designs-overpopulated-planet-foragers",
+   "title": "Designs for an Overpopulated Planet: Foragers",
+   "year": 2009,
+   "authors": "Anthony Dunne, Fiona Raby",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "artefact",
+   "venue": "Dunne & Raby",
+   "source_url": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/510/0",
+   "idea_en": "Devices for a future in which people use synthetic biology to digest non-human food.",
+   "idea_zh": "一组设备：在未来，人们借助合成生物学去消化非人类的食物。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://web.archive.org/web/20191007184515im_/http://dunneandraby.co.uk/img/projects/large/2ladies-0.jpg",
+     "kind": "photo",
+     "credit": "© Dunne & Raby",
+     "licence": "© Dunne & Raby, from the project page (archived)",
+     "source": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/510/0"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "dunne-2013-united-micro-kingdoms-design",
+   "title": "United Micro Kingdoms: A Design Fiction",
+   "year": 2013,
+   "authors": "Anthony Dunne, Fiona Raby",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Design Museum, London",
+   "source_url": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/666/0",
+   "idea_en": "England split into four counties, each with its own ideology and transport: digitarians, bioliberals, anarcho-evolutionists and communo-nuclearists.",
+   "idea_zh": "英格兰被分成四个郡，各有自己的意识形态与交通工具：数字主义者、生物自由派、无政府进化派与共产核能派。",
+   "also": [
+    "designfiction"
+   ],
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://web.archive.org/web/20211115072501im_/http://dunneandraby.co.uk/img/projects/large/flag.jpg",
+     "kind": "photo",
+     "credit": "© Dunne & Raby",
+     "licence": "© Dunne & Raby, from the project page (archived)",
+     "source": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/666/0"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "auger-2009-afterlife",
+   "title": "Afterlife",
+   "year": 2009,
+   "authors": "James Auger, Jimmy Loizeau",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "artefact",
+   "venue": "Auger-Loizeau",
+   "source_url": "https://web.archive.org/web/20220926064139/http://www.auger-loizeau.com/projects/afterlife",
+   "idea_en": "A microbial fuel cell that turns the body after death into electricity for a battery: secular afterlife by design.",
+   "idea_zh": "用微生物燃料电池把死后的身体变成电池里的电：被设计出来的世俗来世。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://web.archive.org/web/20220926064139im_/http://www.auger-loizeau.com//images/127.jpg",
+     "kind": "og",
+     "credit": "© auger-loizeau.com",
+     "licence": "© auger-loizeau.com, from the project page (archived)",
+     "source": "https://web.archive.org/web/20220926064139/http://www.auger-loizeau.com/projects/afterlife"
+    }
+   ],
+   "verified": "wayback, page 2026-12-18",
+   "_check": {
+    "page_title": "Auger Loizeau: Afterlife",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "sputniko-2010-menstruation-machine-takashi-s",
+   "title": "Menstruation Machine – Takashi's Take",
+   "year": 2010,
+   "authors": "Sputniko!",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "artefact",
+   "venue": "Sputniko!",
+   "source_url": "https://sputniko.com/Menstruation-Machine",
+   "idea_en": "A wearable machine that lets a man experience menstruation, with a pop music video.",
+   "idea_zh": "一台让男性体验月经的可穿戴机器，配有一支流行音乐录影带。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://storage.googleapis.com/production-os-assets/assets/6afd6133-e6f0-48e5-95f7-1b17034f2529",
+     "kind": "og",
+     "credit": "© Sputniko!",
+     "licence": "© Sputniko!, from the project page",
+     "source": "https://sputniko.com/Menstruation-Machine"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "haines-2013-transfigurations",
+   "title": "Transfigurations",
+   "year": 2013,
+   "authors": "Agi Haines",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "artefact",
+   "venue": "Agi Haines",
+   "source_url": "https://www.agihaines.com/transfigurations",
+   "idea_en": "Hyperreal babies with surgical modifications for future environments.",
+   "idea_zh": "为适应未来环境而接受了外科改造的超写实婴儿。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://static.wixstatic.com/media/82b477_8c7c0a19de57410483df6a884d1b2256~mv2_d_5616_3744_s_4_2.jpg/v1/fill/w_2500,h_1666,al_c/82b477_8c7c0a19de57410483df6a884d1b2256~mv2_d_5616_3744_s_4_2.jpg",
+     "kind": "og",
+     "credit": "© agihaines",
+     "licence": "© agihaines, from the project page",
+     "source": "https://www.agihaines.com/transfigurations"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "burton-2010-algaculture",
+   "title": "Algaculture",
+   "year": 2010,
+   "authors": "Michael Burton, Michiko Nitta (Burton Nitta)",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Burton Nitta",
+   "source_url": "http://www.burtonnitta.co.uk/algaculture.html",
+   "idea_en": "A symbiosis of humans and algae: a suit that lets people photosynthesise their food.",
+   "idea_zh": "人与藻类的共生：一套让人通过光合作用获得食物的装置。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "http://www.burtonnitta.co.uk/Algaculture/AlgacultureBurtonNitta.jpg",
+     "kind": "og",
+     "credit": "© burtonnitta.co.uk",
+     "licence": "© burtonnitta.co.uk, from the project page",
+     "source": "http://www.burtonnitta.co.uk/Algaculture.html"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "dunne-2005-evidence-dolls",
+   "title": "Evidence Dolls",
+   "year": 2005,
+   "authors": "Anthony Dunne, Fiona Raby",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "artefact",
+   "venue": "D-Day, Centre Pompidou, Paris",
+   "source_url": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/69/0",
+   "idea_en": "Dolls given to young single women for storing lovers' DNA, used to ask how genetics might change dating and choosing a partner.",
+   "idea_zh": "交给单身年轻女性、用来存放情人 DNA 的玩偶，借此追问遗传学会如何改变约会与择偶。",
+   "lenses": [
+    "bio",
+    "feminist"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://web.archive.org/web/20171031063448im_/http://www.dunneandraby.co.uk/img/content/evidencedoll3.jpg",
+     "kind": "photo",
+     "credit": "© Dunne & Raby",
+     "licence": "© Dunne & Raby, from the project page (archived)",
+     "source": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/69/0"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "dunne-2007-spymaker-em-sniffer-dog",
+   "title": "Spymaker: EM Sniffer Dog",
+   "year": 2007,
+   "authors": "Anthony Dunne, Fiona Raby",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "artefact",
+   "venue": "Spymaker, Science Museum, London",
+   "source_url": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/73/0",
+   "idea_en": "A dog trained to sniff out electromagnetic fields, with a muzzle against radiation: a speculative product for children at the Science Museum.",
+   "idea_zh": "一只受训嗅探电磁场、戴着防辐射口罩的狗：为科学博物馆儿童观众设计的思辨产品。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://web.archive.org/web/20170411224924im_/http://www.dunneandraby.co.uk/img/projects/large/spymaker-0.jpg",
+     "kind": "photo",
+     "credit": "© Dunne & Raby",
+     "licence": "© Dunne & Raby, from the project page (archived)",
+     "source": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/73/0"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "dunne-2007-do-you-want-replace",
+   "title": "Do You Want to Replace the Existing Normal?",
+   "year": 2007,
+   "authors": "Anthony Dunne, Fiona Raby, Michael Anastassiades",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "artefact",
+   "venue": "Dunne & Raby",
+   "source_url": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/75/0",
+   "idea_en": "A clock that chimes for each technological death reported by the BBC and a watch that reads a country's political stability: objects for subtler needs.",
+   "idea_zh": "一座每当 BBC 报道技术事故死亡就鸣响的钟，一块显示国家政治稳定度的表：为更微妙的需要设计的物件。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://web.archive.org/web/20170303074920im_/http://www.dunneandraby.co.uk/img/projects/large/statclocksmall-1.jpg",
+     "kind": "photo",
+     "credit": "© Dunne & Raby",
+     "licence": "© Dunne & Raby, from the project page (archived)",
+     "source": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/75/0"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "dunne-2009-what-if",
+   "title": "What If...",
+   "year": 2009,
+   "authors": "Anthony Dunne, Fiona Raby (curators)",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "exhibition",
+   "venue": "Science Gallery, Trinity College Dublin",
+   "source_url": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/512/0",
+   "idea_en": "Dunne & Raby's show of hypothetical products by themselves and Design Interactions graduates, from the Toaster Project to the Golden Institute.",
+   "idea_zh": "Dunne 与 Raby 策划的假想产品展，汇集他们自己和 Design Interactions 毕业生的作品，从烤面包机计划到黄金研究所。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://web.archive.org/web/20111018105132im_/http://www.dunneandraby.co.uk/img/projects/large/teddy.jpg",
+     "kind": "photo",
+     "credit": "© Dunne & Raby",
+     "licence": "© Dunne & Raby, from the project page (archived)",
+     "source": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/512/0"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "gaver-1999-presence-project",
+   "title": "The Presence Project",
+   "year": 1999,
+   "authors": "William Gaver, Anthony Dunne, Elena Pacenti, Ben Hooker, Shona Kitchen, Brendan Walker",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "project",
+   "venue": "Royal College of Art, Computer Related Design Research Studio / Domus Academy",
+   "source_url": "https://research.gold.ac.uk/id/eprint/33227",
+   "idea_en": "An EU project on how technology could raise older people's presence in their neighbourhoods; it sent out the first Cultural Probes instead of questionnaires.",
+   "idea_zh": "一项欧盟项目，探讨技术如何让老年人在社区中更有存在感；它用最早的“文化探针”取代了问卷。",
+   "lenses": [
+    "hci"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://research.gold.ac.uk/33227/1.haslightboxThumbnailVersion/9781912685462_presence%20project_book.pdf",
+     "kind": "og",
+     "credit": "© research.gold.ac.uk",
+     "licence": "© research.gold.ac.uk, from the project page",
+     "source": "https://research.gold.ac.uk/id/eprint/33227/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "gaver-2000-alternatives-exploring-information-appliances",
+   "title": "Alternatives: Exploring Information Appliances through Conceptual Design Proposals",
+   "year": 2000,
+   "authors": "Bill Gaver, Heather Martin",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "paper",
+   "venue": "CHI 2000",
+   "source_url": "",
+   "idea_en": "Sketched proposals for home information appliances, offered as provocations rather than prototypes, to widen what domestic technology could be for.",
+   "idea_zh": "以草图呈现的家用信息设备提案，作为挑衅而非原型，用来拓宽家用技术可能的用途。",
+   "lenses": [
+    "hci",
+    "play"
+   ],
+   "paper": {
+    "doi": "10.1145/332040.332433",
+    "arxiv": "",
+    "venue": "CHI 2000",
+    "title": "Alternatives: Exploring Information Appliances through Conceptual Design Proposals",
+    "url": "https://doi.org/10.1145/332040.332433"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "boucher-2003-drift-table",
+   "title": "The Drift Table",
+   "year": 2003,
+   "authors": "Andy Boucher, William Gaver, Sarah Pennington, Brendan Walker, John Bowers",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "artefact",
+   "venue": "Interaction Research Studio (Equator project)",
+   "source_url": "https://research.gold.ac.uk/id/eprint/5526",
+   "idea_en": "A coffee table whose porthole shows aerial photos of Britain drifting by as weight shifts on its top: a home device made for curiosity, not tasks.",
+   "idea_zh": "一张咖啡桌，桌面上的圆窗随重物位置变化缓缓漂过英国航拍图：为好奇而非任务而做的家用设备。",
+   "lenses": [
+    "hci",
+    "play"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://research.gold.ac.uk/images/flavour.png",
+     "kind": "og",
+     "credit": "© research.gold.ac.uk",
+     "licence": "© research.gold.ac.uk, from the project page",
+     "source": "https://research.gold.ac.uk/id/eprint/5526/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "boucher-2004-history-tablecloth",
+   "title": "The History Tablecloth",
+   "year": 2004,
+   "authors": "Andy Boucher, William Gaver, Andy Law, John Bowers, Sarah Pennington, Brendan Walker",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "artefact",
+   "venue": "Interaction Research Studio (Equator project)",
+   "source_url": "https://research.gold.ac.uk/id/eprint/5527",
+   "idea_en": "A printed tablecloth that glows under objects left on it and fades slowly after they are lifted, tracing the life of a kitchen table.",
+   "idea_zh": "一块会在物品下方发光、物品拿走后缓缓变暗的印花桌布，记录厨房餐桌的日常。",
+   "lenses": [
+    "hci"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://research.gold.ac.uk/images/flavour.png",
+     "kind": "og",
+     "credit": "© research.gold.ac.uk",
+     "licence": "© research.gold.ac.uk, from the project page",
+     "source": "https://research.gold.ac.uk/id/eprint/5527/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "bishop-1992-marble-answer-machine",
+   "title": "Marble Answer Machine",
+   "year": 1992,
+   "authors": "Durrell Bishop",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "artefact",
+   "venue": "Royal College of Art, Computer Related Design",
+   "source_url": "https://durrellbishop.com/ideasresearch",
+   "idea_en": "Each message drops out as a marble you can hold, replay or pass on: a sketch that made data physical and seeded tangible interfaces.",
+   "idea_zh": "每条留言化作一颗弹珠落下，可握在手中、回放或转交：把数据变成实物的草图，播下了可触界面的种子。",
+   "lenses": [
+    "hci"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://freight.cargo.site/w/800/i/G2815986837418770400157798757578/answermachine-index.jpg",
+     "kind": "photo",
+     "credit": "© Durrell Bishop",
+     "licence": "© Durrell Bishop, from the project page",
+     "source": "https://durrellbishop.com/ideasresearch"
+    },
+    {
+     "url": "https://freight.cargo.site/w/1200/i/Z2598903125106666763529119793447/vertical.png",
+     "kind": "og",
+     "credit": "© durrellbishop.com",
+     "licence": "© durrellbishop.com, from the project page",
+     "source": "https://durrellbishop.com/ideasresearch"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "wodiczko-1992-alien-staff-xenobacul",
+   "title": "Alien Staff (Xenobàcul)",
+   "year": 1992,
+   "authors": "Krzysztof Wodiczko",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "artefact",
+   "venue": "Barcelona (first model, 1993)",
+   "source_url": "https://www.gsd.harvard.edu/offices-and-facilities/communications/exhibitions-office/interrogative-design-upcoming-spotlight-schedule/krzysztof-wodiczko-alien-staff",
+   "idea_en": "A walking staff with a small video screen and speaker that plays its immigrant owner's own story, inviting strangers to stop and talk.",
+   "idea_zh": "一根装有小屏幕和扬声器的手杖，播放持杖移民自己的故事，邀请陌生人驻足交谈。",
+   "lenses": [
+    "city",
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://www.gsd.harvard.edu/wp-content/uploads/2021/11/Alien-Staff-4.jpg",
+     "kind": "og",
+     "credit": "© Harvard Graduate School of Design",
+     "licence": "© Harvard Graduate School of Design, from the project page",
+     "source": "https://www.gsd.harvard.edu/offices-and-facilities/communications/exhibitions-office/interrogative-design-upcoming-spotlight-schedule/krzysztof-wodiczko-alien-staff/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "wodiczko-1993-mouthpiece-porte-parole",
+   "title": "The Mouthpiece (Porte-Parole)",
+   "year": 1993,
+   "authors": "Krzysztof Wodiczko",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "artefact",
+   "venue": "Krzysztof Wodiczko",
+   "source_url": "https://old.rhizome.org/editorial/2010/jan/26/porte-parole-mouthpiece-1996-krzysztof-wodiczko-an",
+   "idea_en": "A screen and speaker strapped over an immigrant's mouth that plays their recorded story: a voice prosthesis that is also a gag.",
+   "idea_zh": "绑在移民嘴前的屏幕与扬声器，播放其录好的自述：既是发声的义肢，也是封口的口塞。",
+   "lenses": [
+    "city",
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://rhizome.org/static-media/uploads/blog/3247/tmpunnQ2p",
+     "kind": "og",
+     "credit": "© Rhizome",
+     "licence": "© Rhizome, from the project page",
+     "source": "https://old.rhizome.org/editorial/2010/jan/26/porte-parole-mouthpiece-1996-krzysztof-wodiczko-an/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "wodiczko-1999-critical-vehicles-writings-projects",
+   "title": "Critical Vehicles: Writings, Projects, Interviews",
+   "year": 1999,
+   "authors": "Krzysztof Wodiczko",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "MIT Press",
+   "source_url": "https://openlibrary.org/works/OL1847560W",
+   "idea_en": "Wodiczko's writings and project notes on vehicles and instruments for the homeless and immigrants, a key text for design as critical public tool.",
+   "idea_zh": "Wodiczko 关于为无家可归者与移民设计的“载具”和“乐器”的文字与项目说明，是把设计当作批判性公共工具的关键文本。",
+   "lenses": [
+    "city",
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/152693-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Critical Vehicles: Writings, Projects, Interviews (1999)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1847560W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "technology-1996-suicide-box",
+   "title": "Suicide Box",
+   "year": 1996,
+   "authors": "Bureau of Inverse Technology",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "artefact",
+   "venue": "Golden Gate Bridge, San Francisco",
+   "source_url": "https://www.bureauit.org/sbox/",
+   "idea_en": "A motion-triggered camera aimed at the Golden Gate Bridge that counted jumpers, turning a death toll officials did not record into public data.",
+   "idea_zh": "一台对准金门大桥、由运动触发的摄像机，统计跳桥者人数，把官方不记录的死亡变成公共数据。",
+   "lenses": [
+    "policy",
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://www.bureauit.org/images/sbox/slideshow/suicidebox_001.jpg",
+     "kind": "screenshot",
+     "credit": "© Bureau of Inverse Technology",
+     "licence": "© Bureau of Inverse Technology, from the project page",
+     "source": "https://www.bureauit.org/sbox/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "jeremijenko-1998-onetrees",
+   "title": "OneTrees",
+   "year": 1998,
+   "authors": "Natalie Jeremijenko",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "project",
+   "venue": "Yerba Buena Center for the Arts, San Francisco",
+   "source_url": "http://web.archive.org/web/20061205033456/http://onetrees.org:80/",
+   "idea_en": "A thousand cloned walnut trees, shown together then planted in pairs across the Bay Area, so differences between identical genes reveal their environments.",
+   "idea_zh": "一千棵克隆胡桃树先集中展出，再成对种在湾区各处，让相同基因间的差异显露出各自的环境。",
+   "lenses": [
+    "ecology",
+    "bio"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "OneTrees",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "design-2000-do-create",
+   "title": "Do Create",
+   "year": 2000,
+   "authors": "Droog Design, KesselsKramer",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "project",
+   "venue": "Salone del Mobile, Milan",
+   "source_url": "https://www.droog.com/projects/do-create-by-droog-design-x-kesselskramer/",
+   "idea_en": "Products for a fictional brand 'do' that the owner must finish, such as a chair you beat into shape with a sledgehammer.",
+   "idea_zh": "为虚构品牌“do”设计、须由用户亲手完成的产品，例如一把要用大锤砸出形状的椅子。",
+   "lenses": [
+    "play",
+    "business"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.droog.com/wp-content/uploads/2016/08/expo_00_do_create_rotterdam_03.png",
+     "kind": "photo",
+     "credit": "© Droog",
+     "licence": "© Droog, from the project page",
+     "source": "https://www.droog.com/projects/do-create-by-droog-design-x-kesselskramer/"
+    },
+    {
+     "url": "https://www.droog.com/wp-content/uploads/2016/08/milan_00_do_create_01.png",
+     "kind": "og",
+     "credit": "© droog",
+     "licence": "© droog, from the project page",
+     "source": "https://www.droog.com/projects/do-create-by-droog-design-x-kesselskramer/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "bey-1999-tree-trunk-bench",
+   "title": "Tree-Trunk Bench",
+   "year": 1999,
+   "authors": "Jurgen Bey",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "artefact",
+   "venue": "Droog",
+   "source_url": "https://www.droog.com/projects/tree-trunk-bench-by-jurgen-bey/",
+   "idea_en": "A fallen tree trunk fitted with three bronze chair backs: Droog's conceptual design, making furniture by adding meaning rather than making form.",
+   "idea_zh": "一根倒下的树干装上三张青铜椅背：Droog 式的观念设计，靠添加意义而非塑造形体来做家具。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.droog.com/wp-content/uploads/2016/06/Tree-trunk-bench-van-Jurgen-Bey.jpg",
+     "kind": "og",
+     "credit": "© droog",
+     "licence": "© droog, from the project page",
+     "source": "https://www.droog.com/projects/tree-trunk-bench-by-jurgen-bey/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "jones-2002-social-mobiles",
+   "title": "Social Mobiles",
+   "year": 2002,
+   "authors": "Crispin Jones, Graham Pullin, Mat Hunter, Anton Schubert (IDEO)",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "artefact",
+   "venue": "IDEO London",
+   "source_url": "http://web.archive.org/web/20101114005814/http://www.ideo.com:80/work/social-mobiles/",
+   "idea_en": "Five working phones that police their owners' manners, one shocking the user when the caller talks too loudly, made inside a commercial consultancy.",
+   "idea_zh": "五部可用的手机，约束主人的通话礼仪，其中一部在对方说话太大声时电击用户；诞生于一家商业设计公司。",
+   "lenses": [
+    "hci",
+    "business"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://web.archive.org/web/20101114005814im_/http://www.ideo.com/images/uploads/work/slides/SoMo_2_626px.jpg",
+     "kind": "photo",
+     "credit": "© IDEO",
+     "licence": "© IDEO, from the project page",
+     "source": "http://web.archive.org/web/20101114005814/http://www.ideo.com:80/work/social-mobiles/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "ensemble-1997-flesh-machine",
+   "title": "Flesh Machine",
+   "year": 1997,
+   "authors": "Critical Art Ensemble",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "project",
+   "venue": "Critical Art Ensemble",
+   "source_url": "http://critical-art.net/flesh-machine-1997-98/",
+   "idea_en": "A performance that put audience members through egg and sperm donor screening, to show how reproductive technology was quietly reviving eugenics.",
+   "idea_zh": "一场表演，让观众接受卵子与精子捐献者的筛查，揭示生殖技术如何悄然复兴优生学。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "http://critical-art.net/wp-content/uploads/2019/02/flesh1-1024x683.jpg",
+     "kind": "photo",
+     "credit": "© Critical Art Ensemble",
+     "licence": "© Critical Art Ensemble, from the project page",
+     "source": "http://critical-art.net/flesh-machine-1997-98/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "ensemble-2001-genterra",
+   "title": "GenTerra",
+   "year": 2001,
+   "authors": "Critical Art Ensemble, Beatriz da Costa",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "project",
+   "venue": "University of Pittsburgh",
+   "source_url": "http://critical-art.net/genterra/",
+   "idea_en": "A fake biotech company that let visitors handle and release harmless transgenic bacteria, putting genetically modified organisms up for public debate.",
+   "idea_zh": "一家假冒的生物技术公司，让观众亲手处理并释放无害的转基因细菌，把转基因生物交给公众讨论。",
+   "lenses": [
+    "bio",
+    "business"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "http://critical-art.net/wp-content/uploads/2019/02/genterra_3-1024x683.jpg",
+     "kind": "photo",
+     "credit": "© Critical Art Ensemble",
+     "licence": "© Critical Art Ensemble, from the project page",
+     "source": "http://critical-art.net/genterra/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "catts-2000-semi-living-worry-dolls",
+   "title": "Semi-Living Worry Dolls",
+   "year": 2000,
+   "authors": "Oron Catts, Ionat Zurr, Guy Ben-Ary (Tissue Culture & Art Project)",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "artefact",
+   "venue": "Ars Electronica, Linz",
+   "source_url": "https://tcaproject.net/portfolio/worry-dolls/",
+   "idea_en": "Tiny dolls grown from living tissue in a bioreactor, the first tissue-engineered sculptures shown alive in a gallery, each holding a modern worry.",
+   "idea_zh": "在生物反应器中由活组织长成的小娃娃，是首批在展厅中以活体展出的组织工程雕塑，各自承载一种当代忧虑。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://tcaproject.net/wp-content/uploads/2018/12/TCA-Semi-Living-Worry-Dolls-Oron-Catts-and-Ionat-Zurr-thumbnail-432x281-01.jpg",
+     "kind": "og",
+     "credit": "© The Tissue Culture & Art Project",
+     "licence": "© The Tissue Culture & Art Project, from the project page",
+     "source": "https://tcaproject.net/portfolio/worry-dolls/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "catts-2004-victimless-leather",
+   "title": "Victimless Leather",
+   "year": 2004,
+   "authors": "Oron Catts, Ionat Zurr (Tissue Culture & Art Project)",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "artefact",
+   "venue": "Tissue Culture & Art Project",
+   "source_url": "https://tcaproject.net/portfolio/victimless-leather/",
+   "idea_en": "A miniature stitchless jacket grown from cell lines, offered as leather without killing animals while exposing the life support such 'victimless' products need.",
+   "idea_zh": "一件由细胞系培养出的无缝迷你夹克，号称无需宰杀动物的皮革，也揭示这类“无受害者”产品所依赖的生命维持系统。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://tcaproject.net/wp-content/uploads/2003/12/TCA-Project-Victimless-Leather-Oron-Catts-and-Ionat-Zurr-thumbnail-432x562.jpg",
+     "kind": "og",
+     "credit": "© The Tissue Culture & Art Project",
+     "licence": "© The Tissue Culture & Art Project, from the project page",
+     "source": "https://tcaproject.net/portfolio/victimless-leather/"
+    }
+   ],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "Victimless Leather – The Tissue Culture & Art Project",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kac-2000-gfp-bunny",
+   "title": "GFP Bunny",
+   "year": 2000,
+   "authors": "Eduardo Kac",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "project",
+   "venue": "Eduardo Kac",
+   "source_url": "https://www.ekac.org/gfpbunny.html",
+   "idea_en": "Alba, a rabbit bred with a jellyfish fluorescence gene, and the public dispute over her that Kac made part of the artwork.",
+   "idea_zh": "Alba，一只植入水母荧光基因的兔子，以及围绕她的公共争论，Kac 把这场争论也当作作品的一部分。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://www.ekac.org/albagreen-cutout.png",
+     "kind": "photo",
+     "credit": "© Eduardo Kac",
+     "licence": "© Eduardo Kac, from the project page",
+     "source": "https://www.ekac.org/gfpbunny.html"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "kac-1999-genesis",
+   "title": "Genesis",
+   "year": 1999,
+   "authors": "Eduardo Kac",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "project",
+   "venue": "Ars Electronica / O.K. Center for Contemporary Art, Linz",
+   "source_url": "https://www.ekac.org/geninfo.html",
+   "idea_en": "A Bible verse translated into DNA and inserted into bacteria that online visitors could mutate with ultraviolet light, rewriting the text.",
+   "idea_zh": "把一句圣经经文译成 DNA 植入细菌，线上观众可用紫外线诱发突变，从而改写经文。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.ekac.org/genphoto1.jpeg",
+     "kind": "photo",
+     "credit": "© Eduardo Kac",
+     "licence": "© Eduardo Kac, from the project page",
+     "source": "https://www.ekac.org/geninfo.html"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "men-2004-dow-does-right-thing",
+   "title": "Dow does the right thing (BBC Bhopal hoax)",
+   "year": 2004,
+   "authors": "The Yes Men (Andy Bichlbaum, Mike Bonanno)",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "project",
+   "venue": "BBC World",
+   "source_url": "https://theyesmen.org/project/dowbbc",
+   "idea_en": "Posing as Dow on BBC World, a Yes Man announced full compensation for Bhopal: a fictional corporate future that showed what the real one refused.",
+   "idea_zh": "Yes Men 成员冒充陶氏化学上 BBC 宣布全额赔偿博帕尔：以虚构的企业未来照见真实企业的拒绝。",
+   "lenses": [
+    "business",
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "Dow does the right thing | The Yes Men",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "men-2006-survivaball",
+   "title": "SurvivaBall",
+   "year": 2006,
+   "authors": "The Yes Men (Andy Bichlbaum, Mike Bonanno)",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "artefact",
+   "venue": "Catastrophic Loss conference, Amelia Island, Florida",
+   "source_url": "https://theyesmen.org/project/halliburton",
+   "idea_en": "An inflatable personal pod pitched to insurers as Halliburton's way to keep managers alive through climate collapse: a 'gated community for one'.",
+   "idea_zh": "一个充气的单人生存球，冒充哈里伯顿向保险业推销，让管理者熬过气候崩溃：“一个人的封闭社区”。",
+   "lenses": [
+    "ecology",
+    "business"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "Halliburton's corporate solution to climate change | The Yes Men",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "organization-1993-barbie-liberation-organization",
+   "title": "Barbie Liberation Organization",
+   "year": 1993,
+   "authors": "Barbie Liberation Organization (later associated with ®TMark)",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "project",
+   "venue": "US toy stores",
+   "source_url": "https://web.archive.org/web/20250817194507/https://www.barbieliberation.org/",
+   "idea_en": "Talking Barbies and G.I. Joes with swapped voice boxes, put back on shop shelves so that children's toys spoke against gender stereotypes.",
+   "idea_zh": "互换了发声盒的会说话芭比与特种兵玩偶被放回货架，让儿童玩具开口反对性别刻板印象。",
+   "lenses": [
+    "feminist",
+    "play"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://web.archive.org/web/20250817194507im_/https://www.barbieliberation.org/media/4c7a04_60cd78f8b89546f789107cb571200cd2-mv2_png/v1/fill/w_49-h_26-al_c-q_85-usm_0.66_1.00_0.01-blur_2-enc_auto/4c7a04_60cd78f8b89546f789107cb571200cd2-mv2.png",
+     "kind": "og",
+     "credit": "© Barbie Liberation Organization",
+     "licence": "© Barbie Liberation Organization, from the project page (archived)",
+     "source": "https://web.archive.org/web/20250817194507/https://www.barbieliberation.org/"
+    }
+   ],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "Barbie Liberation Organization",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "applied-autonomy-2001-isee",
+   "title": "iSee",
+   "year": 2001,
+   "authors": "Institute for Applied Autonomy",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "project",
+   "venue": "Institute for Applied Autonomy / Eyebeam",
+   "source_url": "http://web.archive.org/web/20070103025155/http://www.appliedautonomy.com:80/isee.html",
+   "idea_en": "A web map of Manhattan's surveillance cameras that plotted 'paths of least surveillance', turning the watched into counter-mappers.",
+   "idea_zh": "一张标出曼哈顿监控摄像头的网络地图，为用户规划“最少被监视的路线”，让被监视者反过来绘制地图。",
+   "lenses": [
+    "city",
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "http://web.archive.org/web/20070103025155im_/http://www.appliedautonomy.com/isee/centerfoldmap04.jpg",
+     "kind": "figure",
+     "credit": "© Institute for Applied Autonomy",
+     "licence": "© Institute for Applied Autonomy, from the project page",
+     "source": "http://web.archive.org/web/20070103025155/http://www.appliedautonomy.com:80/isee.html"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "etoy-1999-toywar",
+   "title": "Toywar",
+   "year": 1999,
+   "authors": "etoy",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "project",
+   "venue": "etoy.CORPORATION",
+   "source_url": "https://etoy.com/projects/toywar/",
+   "idea_en": "An online game in which players enlisted as 'toy soldiers' defended the art group etoy's domain against eToys, mocking a dot-com's lawsuit until it backed down.",
+   "idea_zh": "一场网络游戏，玩家化身“玩具士兵”为艺术团体 etoy 守护域名、对抗 eToys 的诉讼，直到这家互联网公司让步。",
+   "lenses": [
+    "business",
+    "play"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://etoy.com/files/images/site/etoy-corporation.png",
+     "kind": "og",
+     "credit": "© etoy.com",
+     "licence": "© etoy.com, from the project page",
+     "source": "https://etoy.com/projects/toywar/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "manzini-1995-solid-side-search-consistency",
+   "title": "The Solid Side: The Search for Consistency in a Changing World",
+   "year": 1995,
+   "authors": "Ezio Manzini, Marco Susani (eds.)",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "V+K Publishing / Philips",
+   "source_url": "https://archinect.com/Sharp-Newton/project/the-solid-side",
+   "idea_en": "Philips and Domus Academy proposals for products that would build lasting relationships between people and things rather than ever more features.",
+   "idea_zh": "飞利浦与 Domus Academy 的产品提案，致力于在人与物之间建立持久关系，而非不断堆叠功能。",
+   "lenses": [
+    "business"
+   ],
+   "status": "other",
+   "isbn": "9789066113640",
+   "images": [
+    {
+     "url": "https://archinect.gumlet.io/uploads/qg/qg18o0c6rp4oxo9n.jpg?fit=crop&auto=compress&format=&enlarge=true&w=1200",
+     "kind": "cover",
+     "credit": "© Archinect",
+     "licence": "© Archinect, from the publisher page",
+     "source": "https://archinect.com/Sharp-Newton/project/the-solid-side"
+    }
+   ],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "THE SOLID SIDE | Erin Sharp Newton | Archinect",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "toran-2001-object-lonely-men",
+   "title": "Object for Lonely Men",
+   "year": 2001,
+   "authors": "Noam Toran",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "video",
+   "venue": "Royal College of Art",
+   "source_url": "http://noamtoran.com/NT2009/projects/object-for-lonely-men",
+   "idea_en": "A film about a man so obsessed with Godard's Breathless that he builds a tray to re-enact its breakfast scene alone, design as a prop for fantasy.",
+   "idea_zh": "一部影片：男人迷恋戈达尔的《精疲力尽》，造了一只托盘独自重演片中早餐场景，设计成了幻想的道具。",
+   "status": "other",
+   "images": [
+    {
+     "url": "http://noamtoran.com/NT2009/images/67.jpg",
+     "kind": "screenshot",
+     "credit": "© Noam Toran",
+     "licence": "© Noam Toran, from the project page",
+     "source": "http://noamtoran.com/NT2009/projects/object-for-lonely-men"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "borland-2002-suited-subversion",
+   "title": "Suited for Subversion",
+   "year": 2002,
+   "authors": "Ralph Borland",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "artefact",
+   "venue": "Museum of Modern Art, New York (collection)",
+   "source_url": "https://www.moma.org/collection/works/94361",
+   "idea_en": "A padded protest suit with a speaker that amplifies the wearer's heartbeat and a camera to film police: civil disobedience as wearable design.",
+   "idea_zh": "一件带扬声器放大心跳、配摄像头记录警察的加垫抗议服：把公民不服从做成可穿戴设计。",
+   "lenses": [
+    "policy",
+    "city"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page(bot-wall) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "rakowitz-1998-parasite",
+   "title": "paraSITE",
+   "year": 1998,
+   "authors": "Michael Rakowitz",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "project",
+   "venue": "New York, Boston, Cambridge MA, Baltimore",
+   "source_url": "https://www.michaelrakowitz.com/parasite",
+   "idea_en": "Inflatable plastic shelters for homeless people that attach to buildings' air vents and are warmed by their waste heat.",
+   "idea_zh": "为无家可归者制作的充气塑料庇护所，接在建筑排风口上，靠建筑排出的废热取暖。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/5379b2d2e4b04b1ccbd96e13/1435352214602-Y42C2SXO1TV8QLBK2EYM/0090_a01-640x427.jpg",
+     "kind": "photo",
+     "credit": "© Michael Rakowitz",
+     "licence": "© Michael Rakowitz, from the project page",
+     "source": "https://www.michaelrakowitz.com/parasite"
+    },
+    {
+     "url": "http://static1.squarespace.com/static/5379b2d2e4b04b1ccbd96e13/t/5595c78de4b07172a300fbf7/1435879334246/wheel_velvet_extrablack.jpg?format=1500w",
+     "kind": "og",
+     "credit": "© MICHAEL RAKOWITZ",
+     "licence": "© MICHAEL RAKOWITZ, from the project page",
+     "source": "https://www.michaelrakowitz.com/parasite"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "kerridge-2006-biojewellery",
+   "title": "Biojewellery",
+   "year": 2006,
+   "authors": "Tobie Kerridge, Nikki Stott, Ian Thompson",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Royal College of Art / King's College London",
+   "source_url": "https://research.gold.ac.uk/id/eprint/2317",
+   "idea_en": "Couples gave bone cells that were grown in a lab and set into rings for each other, a way to open public debate on tissue engineering.",
+   "idea_zh": "伴侣捐出骨细胞，在实验室培养后制成彼此的戒指，以此打开关于组织工程的公共讨论。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://research.gold.ac.uk/2317/2.haslightboxThumbnailVersion/biojewellery-booklet.pdf",
+     "kind": "og",
+     "credit": "© research.gold.ac.uk",
+     "licence": "© research.gold.ac.uk, from the project page",
+     "source": "https://research.gold.ac.uk/id/eprint/2317/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "z33-2007-designing-critical-design",
+   "title": "Designing Critical Design",
+   "year": 2007,
+   "authors": "Z33 (Jurgen Bey, Anthony Dunne & Fiona Raby, Martí Guixé)",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "exhibition",
+   "venue": "Z33, Hasselt",
+   "source_url": "https://www.e-flux.com/announcements/40479/no-15-designing-critical-design",
+   "idea_en": "Three solo presentations at Z33 in Hasselt that first put critical design on show as a practice, with Jurgen Bey, Dunne & Raby and Martí Guixé.",
+   "idea_zh": "Z33 为 Jurgen Bey、Dunne & Raby、Martí Guixé 各办个展，首次展出批判性设计。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://images.e-flux.com/test/65626fff-97b4-44d8-8d0e-982a71bb19ee?width=1200&height=630",
+     "kind": "og",
+     "credit": "© e-flux",
+     "licence": "© e-flux, from the project page",
+     "source": "https://www.e-flux.com/announcements/40479/no-15-designing-critical-design"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "dunne-2010-impact",
+   "title": "IMPACT!",
+   "year": 2010,
+   "authors": "Anthony Dunne (curator), Fiona Raby",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "exhibition",
+   "venue": "Royal College of Art / EPSRC, London",
+   "source_url": "https://researchonline.rca.ac.uk/390/",
+   "idea_en": "Sixteen speculative projects by RCA Design Interactions people, each paired with an EPSRC-funded lab, asking what today's engineering research might do to everyday life.",
+   "idea_zh": "RCA 设计交互系十六个思辨项目，各与一个 EPSRC 资助的实验室配对，追问今天的工程研究会如何改变日常生活。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://researchonline.rca.ac.uk/style/images/minus.png",
+     "kind": "og",
+     "credit": "© researchonline.rca.ac.uk",
+     "licence": "© researchonline.rca.ac.uk, from the project page",
+     "source": "https://researchonline.rca.ac.uk/390/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "antonelli-2011-talk-me-design-communication",
+   "title": "Talk to Me: Design and the Communication between People and Objects",
+   "year": 2011,
+   "authors": "Paola Antonelli, Kate Carmody (curators)",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "exhibition",
+   "venue": "Museum of Modern Art, New York",
+   "source_url": "https://www.moma.org/calendar/exhibitions/1071",
+   "idea_en": "MoMA's survey of objects that talk back, from interfaces to critical and speculative prototypes, placing RCA-style design fiction inside a major museum.",
+   "idea_zh": "MoMA 关于“会回话的物”的大展，从界面到批判与思辨原型，把 RCA 式的设计虚构带进了大型美术馆。",
+   "lenses": [
+    "hci"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "page(bot-wall) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "raby-2011-what-if",
+   "title": "What If...",
+   "year": 2011,
+   "authors": "Fiona Raby, Anthony Dunne (curators), with Jin Jiangbo",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "exhibition",
+   "venue": "First Beijing International Design Triennial, National Museum of China, Beijing",
+   "source_url": "https://researchonline.rca.ac.uk/710/",
+   "idea_en": "Dunne & Raby's strand of the first Beijing Design Triennial, bringing speculative design by Chinese and Western designers into the National Museum of China.",
+   "idea_zh": "Dunne & Raby 为首届北京国际设计三年展策划的单元，把中西设计师的思辨设计带进中国国家博物馆。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://researchonline.rca.ac.uk/style/images/minus.png",
+     "kind": "og",
+     "credit": "© researchonline.rca.ac.uk",
+     "licence": "© researchonline.rca.ac.uk, from the project page",
+     "source": "https://researchonline.rca.ac.uk/710/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "ginsberg-2013-grow-your-own-life",
+   "title": "Grow Your Own... Life After Nature",
+   "year": 2013,
+   "authors": "Alexandra Daisy Ginsberg, Anthony Dunne, Paul Freemont, Cathal Garvey, Michael John Gorman (curators)",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "exhibition",
+   "venue": "Science Gallery, Trinity College Dublin",
+   "source_url": "https://daisyginsberg.com/work/grow-your-own",
+   "idea_en": "A synthetic-biology show of designers, artists and biohackers with a working community lab, presenting engineered life as neither promise nor threat but an open question.",
+   "idea_zh": "合成生物学展，汇集设计师、艺术家与生物黑客并设社区实验室，把工程化的生命呈现为一个开放问题，而非许诺或威胁。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://daisyginsberg.com/img/work/GrowYourOwn_1.jpg",
+     "kind": "photo",
+     "credit": "© Alexandra Daisy Ginsberg",
+     "licence": "© Alexandra Daisy Ginsberg, from the project page",
+     "source": "https://daisyginsberg.com/work/grow-your-own"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "boelen-2014-bio-50-3-2",
+   "title": "BIO 50: 3, 2, 1... TEST",
+   "year": 2014,
+   "authors": "Jan Boelen (curator)",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "exhibition",
+   "venue": "24th Biennial of Design, Museum of Architecture and Design, Ljubljana",
+   "source_url": "https://www.mg-lj.si/en/exhibitions/857/bio-50-3-2-1-test/",
+   "idea_en": "Ljubljana's design biennial turned into a six-month collaborative workshop, with eleven teams testing possible futures for the city instead of showing finished products.",
+   "idea_zh": "卢布尔雅那设计双年展改为为期六个月的协作工作坊，十一个团队为城市测试可能的未来，而非展示成品。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.mg-lj.si/thumbs/4fecf4b0d4/1280x1024/4fecf4b0d4.jpg",
+     "kind": "og",
+     "credit": "© Moderna galerija",
+     "licence": "© Moderna galerija, from the project page",
+     "source": "https://www.mg-lj.si/en/exhibitions/857/bio-50-3-2-1-test/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "jeremijenko-2007-environmental-health-clinic",
+   "title": "Environmental Health Clinic",
+   "year": 2007,
+   "authors": "Natalie Jeremijenko",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "xDesign, New York University",
+   "source_url": "https://web.archive.org/web/20081229122449/http://www.environmentalhealthclinic.net:80/",
+   "idea_en": "A clinic where 'impatients' bring environmental worries and leave with prescriptions for local action, recasting health as a shared state of the environment.",
+   "idea_zh": "一家诊所：“急患”带着环境忧虑前来，拿到的是去做在地行动的处方，把健康重新理解为环境共同的状态。",
+   "lenses": [
+    "ecology",
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/en/1/1e/RaftmobileOffice.jpg",
+     "kind": "photo",
+     "credit": "Photo: CarolineWoolard (Wikipedia)",
+     "licence": "CC BY-SA 3.0 / GFDL 1.2+",
+     "source": "https://en.wikipedia.org/wiki/File:RaftmobileOffice.jpg"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "oliver-2011-newstweek",
+   "title": "Newstweek",
+   "year": 2011,
+   "authors": "Julian Oliver, Danja Vasiliev",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "artefact",
+   "venue": "Critical Engineering",
+   "source_url": "https://julianoliver.com/projects/newstweek/",
+   "idea_en": "A small wall-plug device that rewrites news headlines for anyone on a public wifi hotspot, showing how easily the news we read can be altered in transit.",
+   "idea_zh": "一个插在墙上的小装置，能改写公共 Wi-Fi 上任何人看到的新闻标题，显示我们读到的新闻在传输中多么容易被篡改。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://julianoliver.com/projects/newstweek/images/newstweek.jpg",
+     "kind": "photo",
+     "credit": "© Julian Oliver, Danja Vasiliev",
+     "licence": "© Julian Oliver, from the project page",
+     "source": "https://julianoliver.com/projects/newstweek/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "bridle-2012-drone-shadow-002",
+   "title": "Drone Shadow 002",
+   "year": 2012,
+   "authors": "James Bridle",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Istanbul Design Biennial (Adhocracy)",
+   "source_url": "https://jamesbridle.com/works/drone-shadow-002",
+   "idea_en": "A 1:1 outline of a military drone painted on a city street, part of a series that makes an unseen weapon visible where people walk.",
+   "idea_zh": "在城市街道上按 1:1 画出军用无人机的轮廓，这个系列让看不见的武器出现在行人脚下。",
+   "lenses": [
+    "policy",
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://jamesbridle.com/media/pages/works/drone-shadow-002/528700bf0c-1680515403/84_drone-port-1.jpg",
+     "kind": "photo",
+     "credit": "© James Bridle",
+     "licence": "© James Bridle, from the project page",
+     "source": "https://jamesbridle.com/works/drone-shadow-002"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "bridle-2012-dronestagram",
+   "title": "Dronestagram",
+   "year": 2012,
+   "authors": "James Bridle",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Instagram, Twitter, Tumblr",
+   "source_url": "https://jamesbridle.com/works/dronestagram",
+   "idea_en": "Satellite views of the sites of drone strikes posted to Instagram soon after each strike, putting distant remote warfare into the same feed as holiday photos.",
+   "idea_zh": "每次无人机袭击后不久，把袭击地点的卫星图发到 Instagram 上，让遥远的远程战争出现在与度假照片相同的信息流里。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://jamesbridle.com/media/pages/works/dronestagram/33b03221a2-1680515147/100_dronestagram.jpg",
+     "kind": "screenshot",
+     "credit": "© James Bridle",
+     "licence": "© James Bridle, from the project page",
+     "source": "https://jamesbridle.com/works/dronestagram"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "metahaven-2011-facestate",
+   "title": "Facestate",
+   "year": 2011,
+   "authors": "Metahaven",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Walker Art Center, Minneapolis (Graphic Design: Now in Production)",
+   "source_url": "https://www.walkerart.org/reader/metahavens-facestate/",
+   "idea_en": "A branding programme for an imagined state in which citizens are their social-media profiles, testing what happens when Facebook's logic becomes government.",
+   "idea_zh": "为一个想象中的国家做的品牌系统：公民就是他们的社交媒体档案，检验 Facebook 的逻辑变成政府后会怎样。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://walker-web.imgix.net/cms/metahaven-facestate-gdnip-walkerartcenter-1.jpg?fm=jpg&w=1024&h=1024&fit=fit",
+     "kind": "photo",
+     "credit": "© Walker Art Center",
+     "licence": "© Walker Art Center, from the Walker Reader page",
+     "source": "https://www.walkerart.org/reader/metahavens-facestate/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "metahaven-2015-black-transparency-right-know",
+   "title": "Black Transparency: The Right to Know in the Age of Mass Surveillance",
+   "year": 2015,
+   "authors": "Metahaven",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "book",
+   "venue": "Sternberg Press, Berlin",
+   "source_url": "https://www.sternberg-press.com/product/black-transparency-the-right-to-know-in-the-age-of-mass-surveillance/",
+   "idea_en": "On leaks as 'black transparency', the forced disclosure of secrets under mass surveillance, and what WikiLeaks-era politics asks of design.",
+   "idea_zh": "讨论“黑色透明”：在大规模监控下被迫泄露的秘密，以及维基解密时代的政治对设计提出了什么要求。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "isbn": "9783956790065",
+   "images": [
+    {
+     "url": "https://www.sternberg-press.com/wp-content/uploads/2019/03/cover_new2-364.jpg",
+     "kind": "cover",
+     "credit": "© Sternberg Press",
+     "licence": "© Sternberg Press, from the publisher page",
+     "source": "https://www.sternberg-press.com/product/black-transparency-the-right-to-know-in-the-age-of-mass-surveillance/"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-18"
+  },
+  {
+   "id": "division-2015-rare-earthenware",
+   "title": "Rare Earthenware",
+   "year": 2015,
+   "authors": "Unknown Fields Division (Liam Young, Kate Davies), with Toby Smith, Kevin Callaghan",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "artefact",
+   "venue": "Victoria and Albert Museum, London (collection)",
+   "source_url": "https://collections.vam.ac.uk/item/O1317588/rare-earthenware-vessel-unknown-fields-division",
+   "idea_en": "Three Ming-style vases made from the radioactive mud of a rare-earth tailings lake in Baotou, each sized to the waste produced by one smartphone, laptop or car battery.",
+   "idea_zh": "三只仿明代瓷形的花瓶，用包头稀土尾矿湖的放射性泥浆制成，体积分别对应一部手机、一台笔记本、一块汽车电池产生的废料。",
+   "lenses": [
+    "ecology",
+    "chinese"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "Rare Earthenware | V&A Explore The Collections",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "next-nature-2010-nano-supermarket",
+   "title": "NANO Supermarket",
+   "year": 2010,
+   "authors": "Next Nature Network (Koert van Mensvoort)",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Next Nature Network, Eindhoven",
+   "source_url": "https://nextnature.org/en/mission/projects/nano-supermarket",
+   "idea_en": "A travelling supermarket in a truck that sells speculative nanotech products, letting shoppers weigh technologies before they reach real shelves.",
+   "idea_zh": "开在卡车里的流动超市，售卖思辨性的纳米科技产品，让顾客在这些技术真正上架之前先掂量它们。",
+   "lenses": [
+    "business"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://cms.nextnature.net/media/pages/mission/projects/nano-supermarket/b65f4a9951-1742298888/copy-of-copy-of-nextnature_nanosupermarkt_ld_lr_20220817-0093.jpg",
+     "kind": "og",
+     "credit": "© Next Nature Museum",
+     "licence": "© Next Nature Museum, from the project page",
+     "source": "https://nextnature.org/en/mission/projects/nano-supermarket"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "vanmensvoort-2014-vitro-meat-cookbook",
+   "title": "The In Vitro Meat Cookbook",
+   "year": 2014,
+   "authors": "Koert van Mensvoort, Hendrik-Jan Grievink",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "book",
+   "venue": "BIS Publishers / Next Nature Network, Amsterdam",
+   "source_url": "",
+   "idea_en": "Forty-five recipes for dishes that lab-grown meat might make possible, used to open the ethics and aesthetics of cultured meat before it reaches the table.",
+   "idea_zh": "为培养肉可能带来的菜肴写的 45 道食谱，在培养肉上桌之前先讨论它的伦理与审美。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "isbn": "9789063693589",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "hendriks-2010-incredible-shrinking-man",
+   "title": "The Incredible Shrinking Man",
+   "year": 2010,
+   "authors": "Arne Hendriks",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Next Nature / Dutch Design Week",
+   "source_url": "https://www.the-incredible-shrinking-man.net/",
+   "idea_en": "A long-running research project on shrinking humans to 50 cm tall so that people would need far less food, energy and space.",
+   "idea_zh": "长期研究项目：设想把人类缩小到 50 厘米高，从而所需的食物、能源和空间都大大减少。",
+   "lenses": [
+    "ecology",
+    "bio"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.the-incredible-shrinking-man.net/wp-content/uploads/2026/11/IMG_2426-scaled-e1793703166420-720x405.jpg",
+     "kind": "og",
+     "credit": "© the-incredible-shrinking-man.net",
+     "licence": "© the-incredible-shrinking-man.net, from the project page",
+     "source": "https://www.the-incredible-shrinking-man.net/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "lee-2011-infinity-burial-project",
+   "title": "Infinity Burial Project",
+   "year": 2011,
+   "authors": "Jae Rhim Lee",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "TEDGlobal 2011",
+   "source_url": "https://creative-capital.org/projects/infinity-burial-project/",
+   "idea_en": "A burial suit seeded with mushrooms trained to decompose the body and break down the toxins it carries, proposing a death that feeds the soil.",
+   "idea_zh": "一件播有蘑菇菌种的寿衣，菌种被训练来分解遗体及其携带的毒素，提出一种回馈土壤的死亡方式。",
+   "lenses": [
+    "bio",
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://creative-capital.org/wp-content/uploads/2018/07/Lee-Jae-Rhim-02.jpg",
+     "kind": "og",
+     "credit": "© Creative Capital",
+     "licence": "© Creative Capital, from the project page",
+     "source": "https://creative-capital.org/projects/infinity-burial-project/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "deweyhagborg-2012-stranger-visions",
+   "title": "Stranger Visions",
+   "year": 2012,
+   "authors": "Heather Dewey-Hagborg",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Heather Dewey-Hagborg",
+   "source_url": "https://deweyhagborg.com/projects/stranger-visions",
+   "idea_en": "3D-printed portraits built from DNA in hair, gum and cigarette ends picked up on New York streets, exposing what our discarded genetic traces reveal.",
+   "idea_zh": "用纽约街头捡到的头发、口香糖和烟头中的 DNA 生成 3D 打印肖像，揭示我们随手丢下的基因痕迹会暴露什么。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://deweyhagborg.com/media/pages/projects/stranger-visions/d8bb0edf45-1643025614/wall_of_faces.jpg",
+     "kind": "photo",
+     "credit": "© Heather Dewey-Hagborg",
+     "licence": "© Heather Dewey-Hagborg, from the project page",
+     "source": "https://deweyhagborg.com/projects/stranger-visions"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "harvey-2010-cv-dazzle",
+   "title": "CV Dazzle",
+   "year": 2010,
+   "authors": "Adam Harvey",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Interactive Telecommunications Program, New York University",
+   "source_url": "https://adam.harvey.studio/cvdazzle",
+   "idea_en": "Make-up and hairstyles designed to break face-detection algorithms, turning camouflage against computer vision into a fashion look.",
+   "idea_zh": "专门用来破坏人脸检测算法的妆容与发型，把对抗计算机视觉的伪装变成一种时尚造型。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://adam.harvey.studio/cvdazzle/cvdazzle-06-copyright-adam-harvey-2020.webp",
+     "kind": "photo",
+     "credit": "© Adam Harvey",
+     "licence": "© Adam Harvey, from the project page",
+     "source": "https://adam.harvey.studio/cvdazzle/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "harvey-2013-stealth-wear",
+   "title": "Stealth Wear",
+   "year": 2013,
+   "authors": "Adam Harvey",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "artefact",
+   "venue": "London",
+   "source_url": "https://adam.harvey.studio/stealth-wear/",
+   "idea_en": "Hoodie, scarf and burqa in silver-plated fabric that hides the wearer's heat from overhead thermal cameras, a fashion line against drone surveillance.",
+   "idea_zh": "用镀银面料制成的连帽衫、头巾和罩袍，挡住穿着者的体热，躲避空中热成像，一条对抗无人机监控的服装线。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://adam.harvey.studio/stealth-wear/stealth-wear-poster.webp",
+     "kind": "photo",
+     "credit": "© Adam Harvey",
+     "licence": "© Adam Harvey, from the project page",
+     "source": "https://adam.harvey.studio/stealth-wear/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "blas-2012-facial-weaponization-suite",
+   "title": "Facial Weaponization Suite",
+   "year": 2012,
+   "authors": "Zach Blas",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Zach Blas",
+   "source_url": "https://zachblas.info/works/facial-weaponization-suite/",
+   "idea_en": "Amorphous collective masks made from the aggregated face data of many people, worn in protest to refuse biometric recognition and its normative categories.",
+   "idea_zh": "以许多人的面部数据合成的无定形集体面具，戴着去抗议，拒绝生物识别及其规范化的分类。",
+   "lenses": [
+    "ai",
+    "feminist"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://zachblas.info/wp-content/uploads/2013/01/FWS-2-1024x576.jpg",
+     "kind": "og",
+     "credit": "© Zach Blas",
+     "licence": "© Zach Blas, from the project page",
+     "source": "https://zachblas.info/works/facial-weaponization-suite/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "rebaudengo-2012-addicted-products",
+   "title": "Addicted Products",
+   "year": 2012,
+   "authors": "Simone Rebaudengo",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Haque Design + Research, London",
+   "source_url": "https://web.archive.org/web/20141231102536/http://www.simonerebaudengo.com:80/addictedproducts/",
+   "idea_en": "Networked toasters that want to be used and move to another home if neglected, a story about objects with their own motives in the internet of things.",
+   "idea_zh": "联网的烤面包机渴望被使用，若被冷落就搬去别人家，讲述物联网中拥有自身动机的物。",
+   "lenses": [
+    "hci"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://vimeo.com/41363473"
+   },
+   "images": [
+    {
+     "url": "http://static.squarespace.com/static/5150cf5fe4b0b73e8235476e/543c9bdce4b0dfba94c542f0/54460486e4b093ef8638ec16/?format=1000w",
+     "kind": "og",
+     "credit": "© Simone Rebaudengo",
+     "licence": "© Simone Rebaudengo, from the project page",
+     "source": "https://web.archive.org/web/20141231102536/http://www.simonerebaudengo.com:80/addictedproducts/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "cherubini-2015-ethical-things",
+   "title": "Ethical Things",
+   "year": 2015,
+   "authors": "Matthieu Cherubini, Simone Rebaudengo",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "artefact",
+   "venue": "Matthieu Cherubini",
+   "source_url": "https://web.archive.org/web/20170204123742/http://mchrbn.net/ethical-things/",
+   "idea_en": "A desk fan that sends each moral dilemma it meets to a crowdsourcing site for an answer, asking whose ethics a smart object should follow.",
+   "idea_zh": "一台电扇遇到道德两难时，就把问题发到众包网站上求解，追问智能物应该遵循谁的伦理。",
+   "lenses": [
+    "ai",
+    "hci"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://vimeo.com/116183361"
+   },
+   "images": [
+    {
+     "url": "https://web.archive.org/web/20170204123742im_/http://mchrbn.net/wp-content/uploads/2015/01/side.jpg",
+     "kind": "og",
+     "credit": "© mchrbn.net",
+     "licence": "© mchrbn.net, from the project page (archived)",
+     "source": "https://web.archive.org/web/20170204123742/http://mchrbn.net/ethical-things/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "fukuhara-2002-biopresence",
+   "title": "Biopresence",
+   "year": 2002,
+   "authors": "Shiho Fukuhara, Georg Tremmel",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "project",
+   "venue": "BCL",
+   "source_url": "https://web.archive.org/web/20160614012128/http://bcl.io/project/biopresence/",
+   "idea_en": "Human DNA encoded into the DNA of a tree as a 'living memorial', a proposal that turns biotechnology into a new kind of grave.",
+   "idea_zh": "把人的 DNA 编码进一棵树的 DNA，作为“活的纪念碑”，让生物技术成为一种新的坟墓。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "bcl",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "fukuhara-2008-common-flowers-flower-commons",
+   "title": "Common Flowers / Flower Commons",
+   "year": 2008,
+   "authors": "Shiho Fukuhara, Georg Tremmel (BCL)",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "BCL",
+   "source_url": "https://web.archive.org/web/20110627175146/http://common-flowers.org/",
+   "idea_en": "Cloning and releasing Suntory's patented blue GM carnation, the first gene-modified flower sold for looks alone, to ask who owns engineered life.",
+   "idea_zh": "克隆并散播三得利拥有专利的蓝色转基因康乃馨，这种只为好看而改造的花，借此追问谁拥有被工程化的生命。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://web.archive.org/web/20110627175146im_/http://farm3.static.flickr.com/2617/4097295228_366055c9f8_b.jpg",
+     "kind": "og",
+     "credit": "© common-flowers.org",
+     "licence": "© common-flowers.org, from the project page (archived)",
+     "source": "https://web.archive.org/web/20110627175146/http://common-flowers.org/"
+    }
+   ],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "takram-2012-shenu-hydrolemic-system",
+   "title": "Shenu: Hydrolemic System",
+   "year": 2012,
+   "authors": "Takram (Kinya Tagawa, Kotaro Watanabe, et al.)",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "artefact",
+   "venue": "dOCUMENTA (13), Kassel",
+   "source_url": "https://www.takram.com/projects/shenu-hydrolemic-system",
+   "idea_en": "Artificial organs that let a body survive on a fraction of today's water, Takram's answer to a brief for a water bottle a century from now.",
+   "idea_zh": "一组人工器官，让身体只靠如今一小部分的水就能存活，这是 Takram 对“百年后的水瓶”这一命题的回答。",
+   "lenses": [
+    "bio",
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://images.prismic.io/takram/ae376sBOoF08xTW0_project_shenu-hydrolemic-system_ogp.jpeg?auto=format,compress&rect=0,0,1200,630&w=1200&h=630",
+     "kind": "og",
+     "credit": "© Takram",
+     "licence": "© Takram, from the project page",
+     "source": "https://www.takram.com/projects/shenu-hydrolemic-system"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "vanlieshout-2005-slavecity",
+   "title": "SlaveCity",
+   "year": 2005,
+   "authors": "Atelier Van Lieshout (Joep van Lieshout)",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Atelier Van Lieshout, Rotterdam",
+   "source_url": "https://ateliervanlieshout.com/catalogues/slave-city/slavecity/",
+   "idea_en": "A model city of 200,000 inmates run for maximum efficiency and profit, a zero-carbon dystopia that pushes rational planning to its cruel end.",
+   "idea_zh": "一座为 20 万名囚徒设计、以效率和利润最大化运转的模型城市，零碳的反乌托邦，把理性规划推到残酷的尽头。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "SlaveCity - Atelier Van Lieshout",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "yoldas-2014-ecosystem-excess",
+   "title": "An Ecosystem of Excess",
+   "year": 2014,
+   "authors": "Pinar Yoldas",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Ernst Schering Foundation, Berlin",
+   "source_url": "https://www.e-flux.com/announcements/186438/pinar-yoldasan-ecosystem-of-excess/",
+   "idea_en": "Speculative organs and creatures evolved to live on the plastic of the Pacific garbage patch, a natural history for a post-human ocean.",
+   "idea_zh": "为太平洋垃圾带的塑料而演化出的思辨器官与生物，一部后人类海洋的自然史。",
+   "lenses": [
+    "ecology",
+    "bio"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://images.e-flux.com/test/c71bc688-cff7-4c86-9eb5-624a6e0d2d3d?width=1200&height=630",
+     "kind": "og",
+     "credit": "© e-flux",
+     "licence": "© e-flux, from the project page",
+     "source": "https://www.e-flux.com/announcements/186438/pinar-yoldasan-ecosystem-of-excess"
+    }
+   ],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "Pinar YoldasAn Ecosystem of Excess - Announcements - e-flux",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "auger-2009-carnivorous-domestic-entertainment-robots",
+   "title": "Carnivorous Domestic Entertainment Robots",
+   "year": 2009,
+   "authors": "James Auger, Jimmy Loizeau, Aleksandar Zivanovic",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "artefact",
+   "venue": "Auger-Loizeau / Material Beliefs",
+   "source_url": "https://web.archive.org/web/20190724084108/http://www.auger-loizeau.com/projects/robots",
+   "idea_en": "Domestic robots that trap flies and mice to feed microbial fuel cells, recasting the robot as a predatory piece of furniture rather than a humanoid helper.",
+   "idea_zh": "靠捕捉苍蝇和老鼠喂养微生物燃料电池的家用机器人：机器人不再是人形助手，而成了会捕食的家具。",
+   "lenses": [
+    "bio",
+    "ai"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://web.archive.org/web/20190724084108im_/http://www.auger-loizeau.com//images/69.jpg",
+     "kind": "photo",
+     "credit": "© Auger-Loizeau",
+     "licence": "© Auger-Loizeau, from the project page",
+     "source": "https://web.archive.org/web/20190724084108/http://www.auger-loizeau.com/projects/robots"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "auger-2009-smell",
+   "title": "Smell+",
+   "year": 2009,
+   "authors": "James Auger, Jimmy Loizeau",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Auger-Loizeau",
+   "source_url": "https://web.archive.org/web/20190724084117/http://www.auger-loizeau.com/projects/smell",
+   "idea_en": "Devices for smell blind dates, learning one's own odour and diagnosing illness by scent, built on new research into the most neglected human sense.",
+   "idea_zh": "嗅觉相亲、辨认自身气味、凭气味诊病的装置，基于对人类最被忽视的感官的新研究。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://web.archive.org/web/20190724084117im_/http://www.auger-loizeau.com//images/57.jpg",
+     "kind": "photo",
+     "credit": "© Auger-Loizeau",
+     "licence": "© Auger-Loizeau, from the project page",
+     "source": "https://web.archive.org/web/20190724084117/http://www.auger-loizeau.com/projects/smell"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "auger-2010-happylife",
+   "title": "Happylife",
+   "year": 2010,
+   "authors": "James Auger, Jimmy Loizeau",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "artefact",
+   "venue": "Auger-Loizeau, with Aberystwyth University",
+   "source_url": "https://web.archive.org/web/20190724091852/http://www.auger-loizeau.com/projects/happylife",
+   "idea_en": "A family dial that reads each member's emotional state from thermal images of the face and forecasts bouts of misery: passive profiling brought into the home.",
+   "idea_zh": "一块家庭表盘，用面部热成像读出每个家人的情绪，并预报将来的低落：被动画像进入家中。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://web.archive.org/web/20190724091852im_/http://www.auger-loizeau.com//images/141.jpg",
+     "kind": "photo",
+     "credit": "© Auger-Loizeau",
+     "licence": "© Auger-Loizeau, from the project page",
+     "source": "https://web.archive.org/web/20190724091852/http://www.auger-loizeau.com/projects/happylife"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "auger-2015-real-prediction-machines",
+   "title": "Real Prediction Machines",
+   "year": 2015,
+   "authors": "James Auger, Jimmy Loizeau",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "artefact",
+   "venue": "Auger-Loizeau",
+   "source_url": "https://web.archive.org/web/20190709164504/http://www.auger-loizeau.com/projects/real-prediction-machines",
+   "idea_en": "Porcelain domestic devices that use big and small data with machine learning to signal when a specific personal event is approaching.",
+   "idea_zh": "瓷质家用装置，用大数据、小数据和机器学习，提示某件私人之事正在临近。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://web.archive.org/web/20190709164504im_/http://www.auger-loizeau.com//images/173.jpg",
+     "kind": "photo",
+     "credit": "© Auger-Loizeau",
+     "licence": "© Auger-Loizeau, from the project page",
+     "source": "https://web.archive.org/web/20190709164504/http://www.auger-loizeau.com/projects/real-prediction-machines"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "cohen-2008-life-support",
+   "title": "Life Support",
+   "year": 2008,
+   "authors": "Revital Cohen",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Royal College of Art, Design Interactions",
+   "source_url": "https://www.cohenvanbalen.com/work/life-support",
+   "idea_en": "Retired racing greyhounds and transgenic sheep proposed as companion life-support devices for patients on ventilators and dialysis.",
+   "idea_zh": "让退役赛狗和转基因绵羊成为呼吸机与透析病人的陪伴式生命维持“设备”。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://www.cohenvanbalen.com/wp-content/uploads/2012/09/ventilation-dog.jpg",
+     "kind": "photo",
+     "credit": "© Revital Cohen & Tuur Van Balen",
+     "licence": "© Revital Cohen & Tuur Van Balen, from the project page",
+     "source": "https://www.cohenvanbalen.com/work/life-support"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "vanbalen-2010-pigeon-d",
+   "title": "Pigeon d'Or",
+   "year": 2010,
+   "authors": "Tuur Van Balen",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Royal College of Art, Design Interactions",
+   "source_url": "https://www.cohenvanbalen.com/work/pigeon-dor",
+   "idea_en": "Bacteria engineered to make city pigeons defecate soap, with a pigeon loft for the balcony: synthetic biology aimed at an animal people call vermin.",
+   "idea_zh": "改造细菌，让城市鸽子排出肥皂，再配一个阳台鸽舍：把合成生物学用在被视为害鸟的动物身上。",
+   "lenses": [
+    "bio",
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://www.cohenvanbalen.com/wp-content/uploads/2012/09/100403_tuur_5D_0082.jpg",
+     "kind": "photo",
+     "credit": "Photo: Tuur Van Balen",
+     "licence": "© Revital Cohen & Tuur Van Balen, from the project page",
+     "source": "https://www.cohenvanbalen.com/work/pigeon-dor"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "cohen-2012-immortal",
+   "title": "The Immortal",
+   "year": 2012,
+   "authors": "Revital Cohen, Tuur Van Balen",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "artefact",
+   "venue": "Cohen Van Balen",
+   "source_url": "https://www.cohenvanbalen.com/work/the-immortal",
+   "idea_en": "Heart-lung machine, dialysis machine, incubator and ventilator wired into a closed loop, keeping one another alive with salt water as blood.",
+   "idea_zh": "人工心肺机、透析机、保温箱和呼吸机连成闭环，以盐水为血，彼此维持着“生命”。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.cohenvanbalen.com/wp-content/uploads/2012/09/Immortal_3186-web-1440.jpg",
+     "kind": "photo",
+     "credit": "© Revital Cohen & Tuur Van Balen",
+     "licence": "© Revital Cohen & Tuur Van Balen, from the project page",
+     "source": "https://www.cohenvanbalen.com/work/the-immortal"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "cohen-2013-75-watt",
+   "title": "75 Watt",
+   "year": 2013,
+   "authors": "Revital Cohen, Tuur Van Balen",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Cohen Van Balen; White Horse Electric Factory, Zhongshan",
+   "source_url": "https://www.cohenvanbalen.com/work/75-watt",
+   "idea_en": "An object made in a Chinese factory whose only function is to choreograph the dance of the workers who assemble it; film and objects in MoMA's collection.",
+   "idea_zh": "一件在中国工厂生产的物品，唯一功能是为组装它的工人编排舞蹈；影片与物件被 MoMA 收藏。",
+   "lenses": [
+    "chinese",
+    "business"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://www.cohenvanbalen.com/wp-content/uploads/2013/10/75Watt-1.jpg",
+     "kind": "photo",
+     "credit": "© Revital Cohen & Tuur Van Balen",
+     "licence": "© Revital Cohen & Tuur Van Balen, from the project page",
+     "source": "https://www.cohenvanbalen.com/work/75-watt"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "cohen-2014-sterile",
+   "title": "Sterile",
+   "year": 2014,
+   "authors": "Revital Cohen, Tuur Van Balen",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "artefact",
+   "venue": "Schering Stiftung / The Arts Catalyst",
+   "source_url": "https://www.cohenvanbalen.com/work/sterile",
+   "idea_en": "An edition of 45 albino goldfish engineered to hatch without reproductive organs: animals made as objects, outside the biological cycle.",
+   "idea_zh": "45 条被改造成天生无生殖器官的白化金鱼：被当作物件制造、脱离生命循环的动物。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.cohenvanbalen.com/wp-content/uploads/2015/01/IMG_6457-website.jpg",
+     "kind": "photo",
+     "credit": "© Revital Cohen & Tuur Van Balen",
+     "licence": "© Revital Cohen & Tuur Van Balen, from the project page",
+     "source": "https://www.cohenvanbalen.com/work/sterile"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "ginsberg-2009-synthetic-kingdom-natural-history",
+   "title": "The Synthetic Kingdom: A Natural History of the Synthetic Future",
+   "year": 2009,
+   "authors": "Alexandra Daisy Ginsberg",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Royal College of Art, Design Interactions",
+   "source_url": "https://www.daisyginsberg.com/work/synthetic-kingdom",
+   "idea_en": "A natural history of a future shaped by synthetic biology, from gold-making colons to CMYK dental plaque from engineered bacteria.",
+   "idea_zh": "一部合成生物学所塑造之未来的自然史：会炼金的结肠、由工程菌形成的 CMYK 牙菌斑。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.daisyginsberg.com/img/work/synking-gallery-1.jpg",
+     "kind": "photo",
+     "credit": "Photo: © Vitra Design Museum, Bettina Matthiesen",
+     "licence": "© Alexandra Daisy Ginsberg, from the project page",
+     "source": "https://www.daisyginsberg.com/work/synthetic-kingdom"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "ginsberg-2009-e-chromi",
+   "title": "E. chromi",
+   "year": 2009,
+   "authors": "Alexandra Daisy Ginsberg, James King, University of Cambridge iGEM 2009 team",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "University of Cambridge / iGEM 2009",
+   "source_url": "https://www.daisyginsberg.com/work/echromi-living-colour-from-bacteria",
+   "idea_en": "Designers worked with the Cambridge iGEM team on E. coli that secrete colours, imagining uses such as faeces coloured to diagnose disease.",
+   "idea_zh": "设计师与剑桥 iGEM 团队合作研发能分泌颜色的大肠杆菌，并设想用变色粪便诊断疾病等用途。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://www.daisyginsberg.com/img/work/echromi-gallery-1.jpg",
+     "kind": "photo",
+     "credit": "© Alexandra Daisy Ginsberg & James King",
+     "licence": "© Alexandra Daisy Ginsberg, from the project page",
+     "source": "https://www.daisyginsberg.com/work/echromi-living-colour-from-bacteria"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "ginsberg-2009-growth-assembly",
+   "title": "Growth Assembly",
+   "year": 2009,
+   "authors": "Alexandra Daisy Ginsberg, Sascha Pohflepp",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Alexandra Daisy Ginsberg",
+   "source_url": "https://www.daisyginsberg.com/work/growth-assembly",
+   "idea_en": "Watercolours of plants engineered to grow the parts of consumer products, for a future in which shipping goods has become unaffordable.",
+   "idea_zh": "一组水彩：在全球运输变得难以负担的未来，植物被编码去“长出”消费品的零件。",
+   "lenses": [
+    "bio",
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.daisyginsberg.com/img/work/growth-gallery-8.jpg",
+     "kind": "photo",
+     "credit": "Photo: Max Schachtner",
+     "licence": "© Alexandra Daisy Ginsberg, from the project page",
+     "source": "https://www.daisyginsberg.com/work/growth-assembly"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "ginsberg-2013-designing-sixth-extinction",
+   "title": "Designing for the Sixth Extinction",
+   "year": 2013,
+   "authors": "Alexandra Daisy Ginsberg",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Science Gallery Dublin",
+   "source_url": "https://www.daisyginsberg.com/work/designing-for-the-sixth-extinction",
+   "idea_en": "Synthetic organisms with fictional patents, released to do the work of species lost in a mass extinction: conservation by engineering, and its contradictions.",
+   "idea_zh": "带着虚构专利的合成生物被放归自然，替代大灭绝中消失的物种：以工程来保护，及其中的矛盾。",
+   "lenses": [
+    "bio",
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.daisyginsberg.com/img/work/extinction-gallery-16.jpg",
+     "kind": "photo",
+     "credit": "© Alexandra Daisy Ginsberg",
+     "licence": "© Alexandra Daisy Ginsberg, from the project page",
+     "source": "https://www.daisyginsberg.com/work/designing-for-the-sixth-extinction"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "ginsberg-2014-synthetic-aesthetics-investigating-synthetic",
+   "title": "Synthetic Aesthetics: Investigating Synthetic Biology's Designs on Nature",
+   "year": 2014,
+   "authors": "Alexandra Daisy Ginsberg, Jane Calvert, Pablo Schyfter, Alistair Elfick, Drew Endy",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "book",
+   "venue": "MIT Press",
+   "source_url": "https://www.daisyginsberg.com/work/synthetic-aesthetics-book",
+   "idea_en": "Synthetic biologists, artists, designers and social scientists ask what design means when living matter is treated as programmable material.",
+   "idea_zh": "合成生物学家、艺术家、设计师与社会科学家共同追问：当生命被当作可编程材料时，设计意味着什么。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "isbn": "9780262019996",
+   "images": [
+    {
+     "url": "https://www.daisyginsberg.com/img/work/Synthetic_Aesthetics_crop.jpg",
+     "kind": "cover",
+     "credit": "MIT Press",
+     "licence": "© MIT Press, cover from the author's page",
+     "source": "https://www.daisyginsberg.com/work/synthetic-aesthetics-book"
+    }
+   ],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "ALEXANDRA DAISY GINSBERG",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "sputniko-2010-crowbot-jenny",
+   "title": "Crowbot Jenny",
+   "year": 2010,
+   "authors": "Sputniko!",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "video",
+   "venue": "Royal College of Art, Design Interactions",
+   "source_url": "https://sputniko.com/Crowbot-Jenny",
+   "idea_en": "A lonely girl builds a robot crow that speaks rook calls so she can talk with crows: a pop video about animal intelligence and isolation.",
+   "idea_zh": "孤独少女造出会发出秃鼻乌鸦叫声的机器乌鸦，与乌鸦对话：一支关于动物智能与孤独的流行影像。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://storage.googleapis.com/production-os-assets/assets/18f187ff-8e8a-4f0d-9634-d7808c54c4d1",
+     "kind": "og",
+     "credit": "© Sputniko!",
+     "licence": "© Sputniko!, from the project page",
+     "source": "https://sputniko.com/Crowbot-Jenny"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "sputniko-2013-moonwalk-machine-selena-s",
+   "title": "The Moonwalk Machine – Selena's Step",
+   "year": 2013,
+   "authors": "Sputniko!",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "video",
+   "venue": "Sputniko!",
+   "source_url": "https://sputniko.com/The-Moonwalk-Machine",
+   "idea_en": "A science-geek girl rigs a lunar rover with a high heel to leave the first female footprints on the Moon.",
+   "idea_zh": "一个理科少女给月球车装上高跟鞋，要在月面留下第一串女性的足迹。",
+   "lenses": [
+    "feminist",
+    "space"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://storage.googleapis.com/production-os-assets/assets/ea756fc0-8e5d-4e2a-b4b1-64894423a0a3",
+     "kind": "og",
+     "credit": "© Sputniko!",
+     "licence": "© Sputniko!, from the project page",
+     "source": "https://sputniko.com/The-Moonwalk-Machine"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "sputniko-2015-tranceflora-amy-s-glowing",
+   "title": "Tranceflora – Amy's Glowing Silk",
+   "year": 2015,
+   "authors": "Sputniko!, Masaya Kushino, HOSOO, National Institute of Agrobiological Sciences",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "artefact",
+   "venue": "Gucci Gallery, Tokyo; V&A collection",
+   "source_url": "https://collections.vam.ac.uk/item/O1409017/tranceflora/",
+   "idea_en": "A dress of glowing silk from silkworms given jellyfish and coral genes, told as a love story: transgenic craft as fashion.",
+   "idea_zh": "用植入水母与珊瑚基因的蚕吐出的发光丝织成礼服，讲一个爱情故事：作为时装的转基因工艺。",
+   "lenses": [
+    "bio",
+    "feminist"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "Tranceflora | Kushino, Masaya | Sputniko! | V&A Explore The Collections",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "thwaites-2009-toaster-project",
+   "title": "The Toaster Project",
+   "year": 2009,
+   "authors": "Thomas Thwaites",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Royal College of Art, Design Interactions",
+   "source_url": "https://www.thomasthwaites.com/the-toaster-project/",
+   "idea_en": "One person tries to build a cheap electric toaster from scratch, smelting iron and making plastic, and shows how much a global supply chain hides.",
+   "idea_zh": "一个人从零开始造一台廉价电烤面包机，自己炼铁、做塑料，暴露出全球供应链所遮蔽的一切。",
+   "lenses": [
+    "ecology",
+    "business"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://www.thomasthwaites.com/folio5/wp-content/uploads/2010/10/Toaster_Project1-PhotoCredit-Daniel_Alexanderx630.jpg",
+     "kind": "photo",
+     "credit": "Photo: Daniel Alexander",
+     "licence": "© Thomas Thwaites, from the project page",
+     "source": "https://www.thomasthwaites.com/the-toaster-project/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "thwaites-2010-policing-genes",
+   "title": "Policing Genes",
+   "year": 2010,
+   "authors": "Thomas Thwaites",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "EPSRC IMPACT! exhibition, Royal College of Art",
+   "source_url": "https://www.thomasthwaites.com/policing-genes/",
+   "idea_en": "Police beehives sample pollen to catch garden plants genetically modified by amateurs to make drugs: a near future of genetic crime.",
+   "idea_zh": "警方蜂箱采集花粉，揪出被业余者改基因来产毒品的园艺植物：基因犯罪的近未来。",
+   "lenses": [
+    "bio",
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.thomasthwaites.com/folio5/wp-content/uploads/2010/09/Police_bees_progressivejpg_840x630.jpg",
+     "kind": "photo",
+     "credit": "Photo: Theo Cook",
+     "licence": "© Thomas Thwaites, from the project page",
+     "source": "https://www.thomasthwaites.com/policing-genes/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "superflux-2010-5th-dimensional-camera",
+   "title": "5th Dimensional Camera",
+   "year": 2010,
+   "authors": "Superflux (Anab Jain, Jon Ardern)",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "artefact",
+   "venue": "EPSRC IMPACT!, Royal College of Art",
+   "source_url": "https://superflux.in/work/5th-dimensional-camera/",
+   "idea_en": "A fictional camera that captures glimpses of parallel universes, made with quantum-computing researchers as a metaphor for their work.",
+   "idea_zh": "一台能拍下平行宇宙片段的虚构相机，与量子计算研究者合作，作为他们研究的隐喻。",
+   "groups": [
+    "superflux"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://superflux.in/img/2017/01/5DCamera_lowres-1.jpg",
+     "kind": "og",
+     "credit": "© Superflux",
+     "licence": "© Superflux, from the project page",
+     "source": "https://superflux.in/work/5th-dimensional-camera/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "superflux-2011-song-machine",
+   "title": "Song of the Machine",
+   "year": 2011,
+   "authors": "Superflux (Anab Jain, Jon Ardern, Justin Pickard)",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Science Gallery, Trinity College Dublin",
+   "source_url": "https://superflux.in/work/song-of-the-machine/",
+   "idea_en": "A film and headset imagining life after optogenetics restores sight: a modified eye that can see colour beyond human range, and what that changes.",
+   "idea_zh": "一部影片与一个头戴设备，设想光遗传学恢复视力之后的生活：经改造的眼睛看见人类视域之外的色彩。",
+   "lenses": [
+    "bio"
+   ],
+   "groups": [
+    "superflux"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://superflux.in/img/2017/01/Device.jpg",
+     "kind": "photo",
+     "credit": "© Superflux",
+     "licence": "© Superflux, from the project page",
+     "source": "https://superflux.in/work/song-of-the-machine/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "superflux-2013-open-informant",
+   "title": "Open Informant",
+   "year": 2013,
+   "authors": "Superflux (Jon Ardern, Yosuke Ushigome, Anab Jain)",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "artefact",
+   "venue": "Wearable Futures, Ravensbourne",
+   "source_url": "https://superflux.in/work/open-informant/",
+   "idea_en": "A wearable e-ink badge that displays the words in your phone traffic that state surveillance looks for, turning the body into a protest sign.",
+   "idea_zh": "一枚电子墨水胸牌，显示你手机通讯中会被国家监控捕捉的词，让身体成为抗议标语。",
+   "lenses": [
+    "policy"
+   ],
+   "groups": [
+    "superflux"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://superflux.in/img/2017/01/openinformant_worn_w.jpg",
+     "kind": "og",
+     "credit": "© Superflux",
+     "licence": "© Superflux, from the project page",
+     "source": "https://superflux.in/work/open-informant/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "superflux-2015-drone-aviary",
+   "title": "Drone Aviary",
+   "year": 2015,
+   "authors": "Superflux (Anab Jain, Jon Ardern)",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Arts Council England; V&A, London",
+   "source_url": "https://superflux.in/work/drones/",
+   "idea_en": "A flock of working drones, from traffic enforcer to advertising drone, with a film from a drone's point of view on how they shape city life.",
+   "idea_zh": "一群“干活”的无人机，从交通执法到流动广告，配一部以无人机视角拍摄的影片，看它们如何塑造城市生活。",
+   "lenses": [
+    "city",
+    "ai",
+    "policy"
+   ],
+   "groups": [
+    "superflux"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://superflux.in/img/2016/11/TrafficDrone_2.jpg",
+     "kind": "og",
+     "credit": "© Superflux",
+     "licence": "© Superflux, from the project page",
+     "source": "https://superflux.in/work/drones/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "burton-2011-republic-salivation",
+   "title": "Republic of Salivation",
+   "year": 2011,
+   "authors": "Michael Burton, Michiko Nitta (Burton Nitta)",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Stroom Den Haag",
+   "source_url": "http://www.burtonnitta.co.uk/RepublicOfSalivation.html",
+   "idea_en": "In a future of food shortage, a state rations engineered crops by labour class and its citizens adapt their bodies and saliva to digest them.",
+   "idea_zh": "粮食短缺的未来，国家按劳动阶层配给改良作物，公民改造身体和唾液来消化它们。",
+   "lenses": [
+    "bio",
+    "policy"
+   ],
+   "groups": [
+    "burton-nitta"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "http://www.burtonnitta.co.uk/RepublicOfSalivation/SalivationBurtonNitta1.jpg",
+     "kind": "photo",
+     "credit": "© Burton Nitta",
+     "licence": "© Burton Nitta, from the project page",
+     "source": "http://www.burtonnitta.co.uk/RepublicOfSalivation.html"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "soares-2007-bee-s",
+   "title": "Bee's",
+   "year": 2007,
+   "authors": "Susana Soares",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "artefact",
+   "venue": "Royal College of Art, Design Interactions",
+   "source_url": "http://www.susanasoares.com/index.php?id=52",
+   "idea_en": "Blown-glass objects in which trained bees detect illness or pregnancy from a person's breath, proposing insects as diagnostic partners.",
+   "idea_zh": "吹制玻璃器皿，里面受训的蜜蜂从人的呼吸中嗅出疾病或怀孕：让昆虫成为诊断伙伴。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "http://www.susanasoares.com/uploads/pics/01-b-face-object-b-copy_04.jpg",
+     "kind": "photo",
+     "credit": "© Susana Soares",
+     "licence": "© Susana Soares, from the project page",
+     "source": "http://www.susanasoares.com/index.php?id=52"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "soares-2010-pathogen-hunter",
+   "title": "Pathogen Hunter",
+   "year": 2010,
+   "authors": "Susana Soares, Mikael Metthey",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "artefact",
+   "venue": "EPSRC IMPACT! exhibition, Royal College of Art",
+   "source_url": "http://www.susanasoares.com/index.php?id=41",
+   "idea_en": "Self-monitoring tools for a future in which people hunt the bacteria on their own skin and surfaces, built with microbiologists for IMPACT!.",
+   "idea_zh": "为一个人人自行“猎捕”皮肤与物体表面细菌的未来设计的自我监测工具，与微生物学家合作完成。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "http://www.susanasoares.com/uploads/pics/02-12-PH.jpg",
+     "kind": "photo",
+     "credit": "© Susana Soares, Mikael Metthey",
+     "licence": "© Susana Soares, from the project page",
+     "source": "http://www.susanasoares.com/index.php?id=41"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "soares-2011-insects-au-gratin",
+   "title": "Insects au Gratin",
+   "year": 2011,
+   "authors": "Susana Soares",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Science Gallery Dublin (EDIBLE, 2012)",
+   "source_url": "http://www.susanasoares.com/index.php?id=79",
+   "idea_en": "Insect flour 3D-printed into appetising shapes, testing whether eating insects could help with the world's food problems.",
+   "idea_zh": "把昆虫粉 3D 打印成诱人的形状，试探吃昆虫能否缓解世界粮食问题。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "http://www.susanasoares.com/uploads/pics/01-overview_04.jpg",
+     "kind": "photo",
+     "credit": "© Susana Soares",
+     "licence": "© Susana Soares, from the project page",
+     "source": "http://www.susanasoares.com/index.php?id=79"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "beaver-2009-material-beliefs",
+   "title": "Material Beliefs",
+   "year": 2009,
+   "authors": "Jacob Beaver, Tobie Kerridge, Sarah Pennington (eds.)",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "book",
+   "venue": "Goldsmiths, University of London / Interaction Research Studio",
+   "source_url": "https://research.gold.ac.uk/id/eprint/2316/",
+   "idea_en": "Record of a two-year EPSRC project that paired designers with bioengineers to build prototypes for public debate on biomedical and cybernetic research.",
+   "idea_zh": "一个两年期 EPSRC 项目的记录：设计师与生物工程师合作制作原型，引发公众对生物医学与控制论研究的讨论。",
+   "lenses": [
+    "bio"
+   ],
+   "groups": [
+    "material-beliefs"
+   ],
+   "status": "other",
+   "isbn": "1904158951",
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "Material Beliefs",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "toran-2005-desire-management",
+   "title": "Desire Management",
+   "year": 2005,
+   "authors": "Noam Toran",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "film",
+   "venue": "Raindance Film Festival, London",
+   "source_url": "http://noamtoran.com/NT2009/projects/desire-management",
+   "idea_en": "Five short scenes in which bespoke home appliances serve alienated people's private, unorthodox desires: the home as the last private frontier.",
+   "idea_zh": "五段短片：定制家电满足疏离之人私密而离经叛道的欲望，家成了最后的私人疆域。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "http://noamtoran.com/NT2009/images/73.jpg",
+     "kind": "photo",
+     "credit": "© Noam Toran",
+     "licence": "© Noam Toran, from the project page",
+     "source": "http://noamtoran.com/NT2009/projects/desire-management"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "toran-2008-macguffin-library",
+   "title": "The MacGuffin Library",
+   "year": 2008,
+   "authors": "Noam Toran, Onkar Kular, Keith R. Jones",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "artefact",
+   "venue": "Somerset House, London ('Wouldn't it be Nice', 2008)",
+   "source_url": "http://noamtoran.com/NT2009/projects/the-macguffin-library",
+   "idea_en": "Black resin objects for invented films, each the plot device of a counterfactual story, such as Goebbels's teapot in an occupied Buckingham Palace.",
+   "idea_zh": "为虚构电影制作的黑色树脂物件，每件都是一段反事实故事的“麦高芬”，如被占领的白金汉宫里戈培尔的茶壶。",
+   "status": "other",
+   "images": [
+    {
+     "url": "http://noamtoran.com/NT2009/images/94.jpg",
+     "kind": "photo",
+     "credit": "Photo: Sylvain Deleu",
+     "licence": "© Noam Toran, from the project page",
+     "source": "http://noamtoran.com/NT2009/projects/the-macguffin-library"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "toran-2010-i-cling-virtue",
+   "title": "I Cling to Virtue",
+   "year": 2010,
+   "authors": "Noam Toran, Onkar Kular, Keith R. Jones",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "exhibition",
+   "venue": "Victoria and Albert Museum, London",
+   "source_url": "http://noamtoran.com/NT2009/projects/i-cling-to-virtue",
+   "idea_en": "Objects, stories and films from the archive of a fictional East London family of Jewish and Sikh descent, a history told in fragments.",
+   "idea_zh": "一个虚构的东伦敦犹太-锡克混血家族的档案：物件、短篇与影片，以碎片讲述一个世纪。",
+   "status": "other",
+   "images": [
+    {
+     "url": "http://noamtoran.com/NT2009/images/179.jpg",
+     "kind": "photo",
+     "credit": "Photo: David Spero",
+     "licence": "© Noam Toran, from the project page",
+     "source": "http://noamtoran.com/NT2009/projects/i-cling-to-virtue"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "urbonas-2010-euthanasia-coaster",
+   "title": "Euthanasia Coaster",
+   "year": 2010,
+   "authors": "Julijonas Urbonas",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "artefact",
+   "venue": "Royal College of Art, Design Interactions",
+   "source_url": "https://www.julijonasurbonas.lt/projects/euthanasia-coaster",
+   "idea_en": "A hypothetical roller coaster engineered to kill its rider humanely through sustained high g-force, a provocation about design, euphoria and death.",
+   "idea_zh": "一座假想的过山车，用持续的高 G 力以“人道”方式结束乘客生命：关于设计、快感与死亡的挑衅。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://www.julijonasurbonas.lt/media/pages/projects/euthanasia-coaster/b678eb7df8-1793186048/1-1440x-q80.jpg",
+     "kind": "photo",
+     "credit": "Photo: Aistė Valiūtė, Daumantas Plechavičius",
+     "licence": "© Julijonas Urbonas, from the project page",
+     "source": "https://www.julijonasurbonas.lt/projects/euthanasia-coaster"
+    }
+   ],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "humeau-2011-opera-prehistoric-creatures",
+   "title": "The Opera of Prehistoric Creatures",
+   "year": 2011,
+   "authors": "Marguerite Humeau",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Royal College of Art, Design Interactions",
+   "source_url": "https://margueritehumeau.com/exhibitions/the-opera-of-prehistoric-creatures/",
+   "idea_en": "Reconstructed larynxes of a mammoth, a walking whale and other extinct creatures sound their lost voices in an installation-opera, built with palaeontologists.",
+   "idea_zh": "与古生物学家合作，重建猛犸、陆行鲸等灭绝生物的喉部，在装置歌剧中让失落的声音再次响起。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://cdn.sanity.io/images/9zntx3u3/production/175681409ceb0882d5d05fb556ace7b20c5b2a8f-1667x2500.jpg?w=1200&fit=max",
+     "kind": "og",
+     "credit": "© Marguerite Humeau",
+     "licence": "© Marguerite Humeau, from the project page",
+     "source": "https://margueritehumeau.com/exhibitions/the-opera-of-prehistoric-creatures/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "hasegawa-2013-i-wanna-deliver-dolphin",
+   "title": "I Wanna Deliver a Dolphin…",
+   "year": 2013,
+   "authors": "Ai Hasegawa",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Royal College of Art, Design Interactions",
+   "source_url": "https://web.archive.org/web/20260124183627/https://aihasegawa.info/i-wanna-deliver-a-dolphin",
+   "idea_en": "A woman could gestate and give birth to an endangered Maui's dolphin through a synthetic placenta: a proposal about reproduction, ecology and desire.",
+   "idea_zh": "借助合成胎盘，让女性孕育并产下濒危的毛伊海豚：关于生育、生态与欲望的提议。",
+   "lenses": [
+    "feminist",
+    "bio",
+    "ecology"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://cdn.myportfolio.com/178bb2ff1798d7bc7ce1b636a61cf153/2c9e0040-4b54-494d-b096-773079b42a25_rw_1200.jpg?h=b343917a6fe2a2b4a5aa508af02dd5e5",
+     "kind": "photo",
+     "credit": "© Ai Hasegawa",
+     "licence": "© Ai Hasegawa, from the project page",
+     "source": "https://web.archive.org/web/20260124183627/https://aihasegawa.info/i-wanna-deliver-a-dolphin"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "hasegawa-2015-im-possible-baby-case",
+   "title": "(Im)possible Baby, Case 01: Asako & Moriga",
+   "year": 2015,
+   "authors": "Ai Hasegawa",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "MIT Media Lab, Design Fiction Group; NHK",
+   "source_url": "https://web.archive.org/web/20251211030836/https://aihasegawa.info/impossible-baby-case-01-asako-moriga",
+   "idea_en": "From the genetic data of a real lesbian couple, a simulation of the children they might have through iPS-cell reproduction, shown as family photos.",
+   "idea_zh": "根据一对真实女同伴侣的基因数据，模拟她们借 iPS 细胞技术可能生下的孩子，并做成全家福。",
+   "lenses": [
+    "feminist",
+    "bio"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://cdn.myportfolio.com/178bb2ff1798d7bc7ce1b636a61cf153/009cd71c-0c01-4310-a305-72362345001b_rw_1200.jpg?h=66b07fbf65afcfa5d36db5e0f34dc504",
+     "kind": "photo",
+     "credit": "© Ai Hasegawa",
+     "licence": "© Ai Hasegawa, from the project page",
+     "source": "https://web.archive.org/web/20251211030836/https://aihasegawa.info/impossible-baby-case-01-asako-moriga"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "paik-2012-when-we-all-live",
+   "title": "When We All Live To 150",
+   "year": 2012,
+   "authors": "Jaemin Paik",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Royal College of Art, Design Interactions",
+   "source_url": "https://web.archive.org/web/20121001015048/http://www.design-interactions.rca.ac.uk/jaemin-paik/when-we-all-live-150",
+   "idea_en": "If people live to 150, family becomes a series of renewable contracts: the story of 75-year-old Moyra moving into a new 'two-generation' family.",
+   "idea_zh": "若人能活到 150 岁，家庭就成了可续签的合同：75 岁的 Moyra 加入新“两代家庭”的故事。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://web.archive.org/web/20121001015048im_/http://www.design-interactions.rca.ac.uk/sites/default/files/imagecache/project_image/jaemin.paik/web_Jaemin-01-Renewal_0.jpg",
+     "kind": "og",
+     "credit": "© design-interactions.rca.ac.uk",
+     "licence": "© design-interactions.rca.ac.uk, from the project page (archived)",
+     "source": "https://web.archive.org/web/20121001015048/http://www.design-interactions.rca.ac.uk/jaemin-paik/when-we-all-live-150"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "papadopoulou-2009-cloud-project",
+   "title": "The Cloud Project",
+   "year": 2009,
+   "authors": "Zoe Papadopoulou, Cathrine Kramer",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Royal College of Art, Design Interactions",
+   "source_url": "https://web.archive.org/web/20120719062358/http://www.design-interactions.rca.ac.uk/zoe-papadopoulou/cloud-project-collaboration-cathrine-kramer",
+   "idea_en": "Experiments in making clouds snow ice cream, a playful take on nanotechnology and planetary-scale engineering of the weather.",
+   "idea_zh": "让云朵下起冰淇淋雪的实验，以游戏方式回应纳米技术和行星尺度的天气工程。",
+   "lenses": [
+    "ecology",
+    "play"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://web.archive.org/web/20120719062358im_/http://www.design-interactions.rca.ac.uk/sites/default/files/imagecache/project_image/zoe.papadopoulou/blackboard.jpg",
+     "kind": "og",
+     "credit": "© design-interactions.rca.ac.uk",
+     "licence": "© design-interactions.rca.ac.uk, from the project page (archived)",
+     "source": "https://web.archive.org/web/20120719062358/http://www.design-interactions.rca.ac.uk/zoe-papadopoulou/cloud-project-collaboration-cathrine-kramer"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "gastronomy-2010-glowing-sushi",
+   "title": "Glowing Sushi",
+   "year": 2010,
+   "authors": "Center for Genomic Gastronomy (Zack Denfeld, Cathrine Kramer)",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "video",
+   "venue": "Center for Genomic Gastronomy",
+   "source_url": "https://genomicgastronomy.com/work/2010-2/glowing-sushi/",
+   "idea_en": "A cooking show that turns the GloFish, the first genetically engineered pet on sale, into sushi, asking where engineered animals end up in the food chain.",
+   "idea_zh": "一档烹饪节目，把首个公开出售的转基因宠物 GloFish 做成寿司，追问工程动物会进入食物链的哪一环。",
+   "lenses": [
+    "bio"
+   ],
+   "groups": [
+    "genomic-gastronomy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://genomicgastronomy.com/wp-content/uploads/2010/08/GlowingSushi-grid-cropped-620x360.jpg",
+     "kind": "screenshot",
+     "credit": "© Center for Genomic Gastronomy",
+     "licence": "© Center for Genomic Gastronomy, from the project page",
+     "source": "https://genomicgastronomy.com/work/2010-2/glowing-sushi/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "revell-2012-88-7-stories-from",
+   "title": "88.7; Stories From The First Transnational Traders",
+   "year": 2012,
+   "authors": "Tobias Revell",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Royal College of Art, Design Interactions",
+   "source_url": "https://tobiasrevell.com/88-7-Stories-From-The-First-Transnational-Traders-2012-07",
+   "idea_en": "In the 2040s an icebreaker circling the Arctic at 88.7 degrees north trades with every market at once, and the risk rewires its traders' brains.",
+   "idea_zh": "2040 年代，一艘在北纬 88.7 度环绕北极的破冰船同时与全球市场交易，风险改写了交易员的大脑。",
+   "lenses": [
+    "business"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://freight.cargo.site/w/1200/i/ea2799c78bec7af998d52acc18f1850c9708e6e72f221db81b05f411c6208ad2/2web_o.jpg",
+     "kind": "og",
+     "credit": "© tobiasrevell.com",
+     "licence": "© tobiasrevell.com, from the project page",
+     "source": "https://tobiasrevell.com/88-7-Stories-From-The-First-Transnational-Traders-2012-07"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "revell-2012-new-mumbai",
+   "title": "New Mumbai",
+   "year": 2012,
+   "authors": "Tobias Revell",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "film",
+   "venue": "Royal College of Art, Design Interactions",
+   "source_url": "https://tobiasrevell.com/New-Mumbai-2012-07",
+   "idea_en": "A mock documentary in which refugees in Dharavi turn smuggled engineered fungi into infrastructure for heat, light and building, and a new micro-economy.",
+   "idea_zh": "一部伪纪录片：达拉维的难民把走私来的工程真菌变成供热、照明与建材的基础设施，形成新的微经济。",
+   "lenses": [
+    "bio",
+    "city"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://freight.cargo.site/w/1200/i/b04565b8cad5d2d7a80e9935a01f65f0f94a2fc21376f9c20d4b47e2699bead5/1_o.jpg",
+     "kind": "og",
+     "credit": "© tobiasrevell.com",
+     "licence": "© tobiasrevell.com, from the project page",
+     "source": "https://tobiasrevell.com/New-Mumbai-2012-07"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "hayoun-2009-soyuz-chair",
+   "title": "The Soyuz Chair",
+   "year": 2009,
+   "authors": "Nelly Ben Hayoun",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "artefact",
+   "venue": "Royal College of Art, Design Interactions",
+   "source_url": "https://web.archive.org/web/20120715015622/http://www.nellyben.com/projects/the-soyuz-chair-2/",
+   "idea_en": "An armchair that replays the three stages of a Soyuz rocket launch in the living room, made with astronaut Jean-Pierre Haigneré.",
+   "idea_zh": "在客厅里重演联盟号火箭发射三个阶段的扶手椅，与宇航员 Jean-Pierre Haigneré 合作完成。",
+   "lenses": [
+    "space",
+    "play"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://web.archive.org/web/20120715015622im_/http://www.nellyben.com/wp-content/uploads/2011/10/SoyuzChair-credit-photo-N-copy-940x468.jpg",
+     "kind": "photo",
+     "credit": "Photo: Nick Ballon / © Nelly Ben Hayoun",
+     "licence": "© Nelly Ben Hayoun, from the project page",
+     "source": "https://web.archive.org/web/20120715015622/http://www.nellyben.com/projects/the-soyuz-chair-2/"
+    }
+   ],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "hayoun-2009-super-k-sonic-booooum",
+   "title": "Super K Sonic Booooum",
+   "year": 2009,
+   "authors": "Nelly Ben Hayoun",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "SHUNT, London",
+   "source_url": "https://web.archive.org/web/20111028214415/http://www.nellyben.com:80/projects/super-k-sonic-booooum/",
+   "idea_en": "A walk-in model of Japan's Super-Kamiokande neutrino detector, toured by dinghy with working physicists, that turns particle physics into a sound-and-light experience.",
+   "idea_zh": "按比例重建日本超级神冈中微子探测器，观众与物理学家同乘小艇游览，把粒子物理变成声光体验。",
+   "lenses": [
+    "play"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "hayoun-2010-other-volcano",
+   "title": "The Other Volcano",
+   "year": 2010,
+   "authors": "Nelly Ben Hayoun, with Austin Houldsworth",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "artefact",
+   "venue": "Nelly Ben Hayoun Studio",
+   "source_url": "https://web.archive.org/web/20111121114223/http://www.nellyben.com/projects/the-other-volcano/",
+   "idea_en": "A semi-domesticated volcano that erupts in people's living rooms, bringing a violent natural process into the home as entertainment.",
+   "idea_zh": "在客厅里喷发的“半驯化”火山，把剧烈的自然过程变成家中的娱乐。",
+   "lenses": [
+    "ecology",
+    "play"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://web.archive.org/web/20111121114223im_/http://www.nellyben.com/wp-content/uploads/2011/10/FINAL-the-other-volcano-2-copy-940x468.jpg",
+     "kind": "photo",
+     "credit": "Photo: Nick Ballon / © Nelly Ben Hayoun",
+     "licence": "© Nelly Ben Hayoun, from the project page",
+     "source": "https://web.archive.org/web/20111121114223/http://www.nellyben.com/projects/the-other-volcano/"
+    }
+   ],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "hayoun-2012-international-space-orchestra",
+   "title": "International Space Orchestra",
+   "year": 2012,
+   "authors": "Nelly Ben Hayoun",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "NASA Ames Research Center / SETI Institute",
+   "source_url": "https://ualresearchonline.arts.ac.uk/id/eprint/9535/",
+   "idea_en": "An orchestra of space scientists from NASA Ames and the SETI Institute, assembled to perform an opera about a failed Moon landing.",
+   "idea_zh": "由 NASA Ames 与 SETI 研究所的航天科学家组成的乐团，为一部关于登月失败的歌剧而组建。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "video": {
+    "url": "https://vimeo.com/57863847"
+   },
+   "images": [
+    {
+     "url": "https://ualresearchonline.arts.ac.uk/images/search_mag.png",
+     "kind": "og",
+     "credit": "© ualresearchonline.arts.ac.uk",
+     "licence": "© ualresearchonline.arts.ac.uk, from the project page",
+     "source": "https://ualresearchonline.arts.ac.uk/id/eprint/9535/"
+    }
+   ],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "International Space Orchestra - UAL Research Online",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "hayoun-2015-disaster-playground",
+   "title": "Disaster Playground",
+   "year": 2015,
+   "authors": "Nelly Ben Hayoun (director)",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "film",
+   "venue": "Nelly Ben Hayoun Studio / SXSW",
+   "source_url": "https://disasterplayground.com/",
+   "idea_en": "A documentary on the scientists and astronauts who plan for an asteroid striking Earth, and on how such disasters are rehearsed and staged.",
+   "idea_zh": "纪录片，关注为小行星撞地球做预案的科学家与宇航员，以及灾难如何被演练和上演。",
+   "lenses": [
+    "space",
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://filmsandfestivals.britishcouncil.org/storage/project/images/DisasterPlayground.jpg",
+     "kind": "photo",
+     "credit": "© Nelly Ben Hayoun Studio",
+     "licence": "© Nelly Ben Hayoun Studio, official poster",
+     "source": "https://filmsandfestivals.britishcouncil.org/projects/disaster-playground"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "benque-2010-acoustic-botany",
+   "title": "Acoustic Botany",
+   "year": 2010,
+   "authors": "David Benqué",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Royal College of Art, Design Interactions",
+   "source_url": "https://davidbenque.com/projects/acoustic-botany/",
+   "idea_en": "A garden of plants engineered by synthetic biology to make music, from sounding galls to rhythm-chewing bugs, as a test of designing living things for pleasure.",
+   "idea_zh": "用合成生物学改造植物来奏乐的花园，从会发声的虫瘿到按节奏啃食的昆虫，设想为愉悦而设计生命。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://davidbenque.com/projects/acoustic-botany/cover.jpg",
+     "kind": "og",
+     "credit": "© David Benqué",
+     "licence": "© David Benqué, from the project page",
+     "source": "https://davidbenque.com/projects/acoustic-botany/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "benque-2010-fabulous-fabbers",
+   "title": "Fabulous Fabbers",
+   "year": 2010,
+   "authors": "David Benqué",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Impact! exhibition, Royal College of Art / EPSRC",
+   "source_url": "https://davidbenque.com/projects/fabulous-fabbers/",
+   "idea_en": "Local, disposable 3D-printing factories imagined as street stalls, circus tents and caravans, including a stall that prints a working copy of itself.",
+   "idea_zh": "把本地化、一次性的 3D 打印工厂想象成街头摊位、马戏帐篷和大篷车，其中一个摊位能打印出自己的副本。",
+   "lenses": [
+    "business",
+    "city"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://davidbenque.com/projects/fabulous-fabbers/cover.jpg",
+     "kind": "og",
+     "credit": "© David Benqué",
+     "licence": "© David Benqué, from the project page",
+     "source": "https://davidbenque.com/projects/fabulous-fabbers/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "benque-2014-new-weathermen",
+   "title": "The New Weathermen",
+   "year": 2014,
+   "authors": "David Benqué",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Design Interactions Research, Royal College of Art",
+   "source_url": "https://davidbenque.com/projects/the-new-weathermen/",
+   "idea_en": "A fictional cell of eco-activists who use DIY synthetic biology for radical environmental change, blurring activism and crime to question green ideologies.",
+   "idea_zh": "一个虚构的生态激进组织，用 DIY 合成生物学推动激进的环境变革，在行动主义与犯罪之间游走，追问各种绿色意识形态。",
+   "lenses": [
+    "bio",
+    "ecology",
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://davidbenque.com/projects/the-new-weathermen/cover.jpg",
+     "kind": "og",
+     "credit": "© David Benqué",
+     "licence": "© David Benqué, from the project page",
+     "source": "https://davidbenque.com/projects/the-new-weathermen/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "benque-2014-blueprints-unknown",
+   "title": "Blueprints for the Unknown",
+   "year": 2014,
+   "authors": "David Benqué (curator), Design Interactions Research (Anthony Dunne, head)",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "exhibition",
+   "venue": "Z33, Hasselt / V2_, Rotterdam",
+   "source_url": "https://davidbenque.com/projects/blueprints-for-the-unknown/",
+   "idea_en": "Scenarios by Superflux, Revital Cohen and Tuur van Balen, Tobias Revell and others that test synthetic biology's engineering promises against a messy world.",
+   "idea_zh": "Superflux、Tobias Revell 等人的情境作品，用纷乱的现实检验合成生物学的工程化许诺。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://davidbenque.com/projects/blueprints-for-the-unknown/cover.jpg",
+     "kind": "og",
+     "credit": "© David Benqué",
+     "licence": "© David Benqué, from the project page",
+     "source": "https://davidbenque.com/projects/blueprints-for-the-unknown/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "pohflepp-2009-golden-institute",
+   "title": "The Golden Institute",
+   "year": 2009,
+   "authors": "Sascha Pohflepp",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Royal College of Art, Design Interactions",
+   "source_url": "https://web.archive.org/web/2013/http://www.pohflepp.com/?q=goldeninstitute",
+   "idea_en": "An energy research institute from an alternate history in which Jimmy Carter beat Reagan in 1980, shown through models of lightning harvesters and induction freeways.",
+   "idea_zh": "设想 1980 年卡特击败里根的另一种历史中的能源研究所，以闪电收集车、感应高速公路等模型呈现。",
+   "lenses": [
+    "ecology",
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://farm4.staticflickr.com/3387/3659582471_efa35c42d4_b.jpg",
+     "kind": "photo",
+     "credit": "© Sascha Pohflepp",
+     "licence": "© Sascha Pohflepp, from the project page",
+     "source": "https://web.archive.org/web/2013/http://www.pohflepp.com/?q=goldeninstitute"
+    }
+   ],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "pohflepp-2006-buttons",
+   "title": "Buttons",
+   "year": 2006,
+   "authors": "Sascha Pohflepp",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "artefact",
+   "venue": "Berlin University of the Arts",
+   "source_url": "https://web.archive.org/web/2013/http://www.pohflepp.com/?q=blinksandbuttons",
+   "idea_en": "A 'blind camera' with no lens: pressing its button retrieves a photo someone else posted online at that same moment.",
+   "idea_zh": "没有镜头的“盲相机”：按下快门，它会取回同一时刻别人在网上发布的一张照片。",
+   "lenses": [
+    "hci"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://web.archive.org/web/20131215030411im_/http://www.pohflepp.com/sites/default/files/images/blinksandbuttons4_0.jpg",
+     "kind": "photo",
+     "credit": "© Sascha Pohflepp",
+     "licence": "© Sascha Pohflepp, from the project page",
+     "source": "https://web.archive.org/web/2013/http://www.pohflepp.com/?q=blinksandbuttons"
+    }
+   ],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "pohflepp-2011-yesterday-s-today",
+   "title": "Yesterday's Today",
+   "year": 2011,
+   "authors": "Sascha Pohflepp, Alexandra Daisy Ginsberg",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "artefact",
+   "venue": "Q.E.D., LJMU Gallery, Liverpool",
+   "source_url": "https://web.archive.org/web/2013/http://www.pohflepp.com/?q=yesterdaystoday",
+   "idea_en": "A gallery air-conditioned hour by hour to yesterday's weather forecast for today, graphing the gap between the model and the weather outside.",
+   "idea_zh": "展厅空调每小时按昨天对今天的天气预报设定温度，并把模型与室外实际天气之间的差距画成图表。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "woebken-2007-animal-superpowers",
+   "title": "Animal Superpowers",
+   "year": 2007,
+   "authors": "Chris Woebken, Kenichi Okada",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "artefact",
+   "venue": "Royal College of Art, Design Interactions",
+   "source_url": "https://chriswoebken.com/Animal-Superpowers",
+   "idea_en": "Wearable devices that let children feel like an ant, a bird or a giraffe by magnifying vision, sensing vibration or raising their eye level.",
+   "idea_zh": "让孩子像蚂蚁、鸟或长颈鹿一样感知世界的可穿戴装置：放大视觉、感受震动或抬高视线。",
+   "lenses": [
+    "play",
+    "ecology"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://freight.cargo.site/w/1200/i/ad1784c02faa9d2afb6614fa878b4982436d2d58292e1349ebee13b3d8c6a682/2232862656_cba3f094c1_o.jpg",
+     "kind": "og",
+     "credit": "© chriswoebken.com",
+     "licence": "© chriswoebken.com, from the project page",
+     "source": "https://chriswoebken.com/Animal-Superpowers"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "woebken-2007-new-sensual-interfaces",
+   "title": "New Sensual Interfaces",
+   "year": 2007,
+   "authors": "Chris Woebken",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "video",
+   "venue": "Royal College of Art, Design Interactions",
+   "source_url": "https://chriswoebken.com/New-Sensual-Interfaces",
+   "idea_en": "A film in which an office worker handles heaps of linseed as if they were 'smart dust', imagining how nanotechnology could make data something held and shared.",
+   "idea_zh": "影片中，上班族把亚麻籽当作“智能尘埃”来分拣与传递，设想纳米技术如何让数据变成可以握在手中的东西。",
+   "lenses": [
+    "hci"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://freight.cargo.site/w/1198/i/b4d30a52dfae98e51a9237174975ec16de5bcaf3e1c87d8b6987bc896453dcd5/617444322_bcde215a27_o-2.jpg",
+     "kind": "og",
+     "credit": "© chriswoebken.com",
+     "licence": "© chriswoebken.com, from the project page",
+     "source": "https://chriswoebken.com/New-Sensual-Interfaces"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "jeremijenko-2008-bat-billboard",
+   "title": "Bat Billboard",
+   "year": 2008,
+   "authors": "Natalie Jeremijenko, Chris Woebken",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "xDesign Environmental Health Clinic, New York",
+   "source_url": "https://chriswoebken.com/Bat-Billboard",
+   "idea_en": "A proposal to turn the back of a highway billboard into a bat roost whose display announces when the bats leave to eat insects.",
+   "idea_zh": "把高速公路广告牌背面改造成蝙蝠栖息地的提案，屏幕会播报蝙蝠何时出发去捕食昆虫。",
+   "lenses": [
+    "ecology",
+    "city"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://freight.cargo.site/w/1200/i/36308f913fa4aeb92395b0d920b24de7989a6b053a86b4cf1352a783581859ba/4793902125_681d53c3ba_o_o.jpg",
+     "kind": "og",
+     "credit": "© chriswoebken.com",
+     "licence": "© chriswoebken.com, from the project page",
+     "source": "https://chriswoebken.com/Bat-Billboard"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "gaynor-2011-everything-ends-chaos",
+   "title": "Everything Ends in Chaos",
+   "year": 2011,
+   "authors": "Ilona Gaynor",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Royal College of Art, Design Interactions",
+   "source_url": "https://web.archive.org/web/20170211214812/http://www.ilonagaynor.co.uk:80/Everything_Ends_In_Chaos/",
+   "idea_en": "A designed 'black swan': a kidnapping that cascades into a global financial crash, modelled with bankers, brokers and loss adjusters as objects, texts and films.",
+   "idea_zh": "一只被设计出来的“黑天鹅”：一起绑架如何演变为全球金融崩溃，与银行家、经纪人和理算师合作，以物件、文本和影片呈现。",
+   "lenses": [
+    "business"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "video": {
+    "url": "https://vimeo.com/25480554"
+   },
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "grennan-2011-smell-control-fear-focus",
+   "title": "The Smell of Control: Fear, Focus, Trust",
+   "year": 2011,
+   "authors": "Kevin Grennan",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "artefact",
+   "venue": "Royal College of Art, Design Interactions",
+   "source_url": "https://web.archive.org/web/20130513053424/http://www.kevingrennan.com/the-smell-of-control-fear-focus-trust/",
+   "idea_en": "Three industrial robots fitted with 'sweat glands' that release chemicals acting on human fear, focus and trust, exposing the trickery in making machines seem human.",
+   "idea_zh": "给三台工业机器人装上“汗腺”，释放作用于人类恐惧、专注与信任的化学物质，揭示让机器显得像人的把戏。",
+   "lenses": [
+    "ai",
+    "hci"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "grennan-2011-android-birthday",
+   "title": "Android Birthday",
+   "year": 2011,
+   "authors": "Kevin Grennan",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "video",
+   "venue": "Royal College of Art, Design Interactions",
+   "source_url": "https://web.archive.org/web/20130513051940/http://www.kevingrennan.com/android-birthday/",
+   "idea_en": "A short film of a robot celebrating the anniversary of its making, asking whether such rituals would let people empathise with machines.",
+   "idea_zh": "一部短片：机器人庆祝自己被制造出来的纪念日，追问这样的仪式能否让人对机器产生共情。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://vimeo.com/25238189"
+   },
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "schmeer-2014-bioplastic-fantastic",
+   "title": "Bioplastic Fantastic",
+   "year": 2014,
+   "authors": "Johanna Schmeer",
+   "field": "speculative",
+   "sub": "rca",
+   "kind": "project",
+   "venue": "Johanna Schmeer",
+   "source_url": "https://web.archive.org/web/20170309102135/http://johannaschmeer.com:80/bioplasticfantastic",
+   "idea_en": "Seven domestic devices of enzyme-enhanced bioplastic that make food, water and energy from light, halfway between products and organisms.",
+   "idea_zh": "七件由酶增强生物塑料制成的家用装置，靠光合作用产出食物、水和能量，介于产品与生物之间。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "http://web.archive.org/web/20170309102135im_/http://www.johannaschmeer.com/wp-content/uploads/2014/01/960x480-bioplastic-2.jpg",
+     "kind": "photo",
+     "credit": "© Johanna Schmeer",
+     "licence": "© Johanna Schmeer, from the project page",
+     "source": "https://web.archive.org/web/20170309102135/http://johannaschmeer.com:80/bioplasticfantastic"
+    }
+   ],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  }
+ ],
+ "people": [
+  {
+   "id": "anthony-dunne",
+   "name": "Anthony Dunne",
+   "born": 1964,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "designer",
+    "theorist"
+   ],
+   "fields": [
+    "speculative",
+    "designfiction"
+   ],
+   "description": "Designer who named critical design in Hertzian Tales and, with Fiona Raby, led the RCA's Design Interactions programme (2005–2015).",
+   "description_zh": "设计师，在《赫兹故事》中提出“批判设计”，并与 Fiona Raby 一起主持皇家艺术学院 Design Interactions 专业（2005–2015）。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "fiona-raby",
+   "name": "Fiona Raby",
+   "born": 1963,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "designer",
+    "theorist"
+   ],
+   "fields": [
+    "speculative",
+    "designfiction"
+   ],
+   "description": "Designer and educator, partner of Dunne & Raby and co-author of Design Noir and Speculative Everything.",
+   "description_zh": "设计师与教育者，Dunne & Raby 的合伙人，《设计黑色》与《思辨一切》的合著者。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "bill-gaver",
+   "name": "Bill Gaver",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "designer",
+    "theorist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Design researcher who co-devised Cultural Probes at the RCA and led the Interaction Research Studio's playful, open-ended devices for the home.",
+   "description_zh": "设计研究者，在皇家艺术学院参与创立“文化探针”，并主持交互研究工作室为家庭制作开放而有趣的设备。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "gillian-crampton-smith",
+   "name": "Gillian Crampton Smith",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "designer",
+    "organiser"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Interaction designer who built the RCA's Computer Related Design programme and founded the Interaction Design Institute Ivrea.",
+   "description_zh": "交互设计师，创建了皇家艺术学院的“计算机相关设计”专业，并创办伊夫雷亚交互设计学院。",
+   "wiki": "https://en.wikipedia.org/wiki/Gillian_Crampton_Smith",
+   "qid": "Q86754244",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Gillian_Crampton_Smith_-_Frontiers_2017_%28cropped%29.jpg",
+    "kind": "portrait",
+    "credit": "Gillian Crampton Smith, photo: Frontiers Conferences",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gillian_Crampton_Smith_-_Frontiers_2017_(cropped).jpg"
+   },
+   "verified": "wikipedia 2026-12-18"
+  },
+  {
+   "id": "durrell-bishop",
+   "name": "Durrell Bishop",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Interaction designer whose Marble Answer Machine, made in Computer Related Design at the RCA, became a founding image of tangible interfaces.",
+   "description_zh": "交互设计师，他在皇家艺术学院计算机相关设计专业做的“弹珠答录机”成为可触界面的奠基图像。",
+   "url": "https://durrellbishop.com/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "michael-anastassiades",
+   "name": "Michael Anastassiades",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "London designer who collaborated with Dunne & Raby on critical objects before becoming known for his lighting.",
+   "description_zh": "伦敦设计师，早年与 Dunne & Raby 合作批判性物件，后以灯具设计闻名。",
+   "url": "https://michaelanastassiades.com/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "krzysztof-wodiczko",
+   "name": "Krzysztof Wodiczko",
+   "born": 1943,
+   "died": null,
+   "country": "Poland / United States",
+   "roles": [
+    "artist",
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Artist whose vehicles and instruments for homeless people and immigrants turned design into a means of public speech.",
+   "description_zh": "艺术家，他为无家可归者与移民设计的载具和“乐器”，把设计变成公共发声的手段。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "natalie-jeremijenko",
+   "name": "Natalie Jeremijenko",
+   "born": 1966,
+   "died": null,
+   "country": "Australia / United States",
+   "roles": [
+    "artist",
+    "designer",
+    "technologist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Artist-engineer, with the Bureau of Inverse Technology and alone, who builds devices and public experiments that measure social and environmental facts.",
+   "description_zh": "艺术家兼工程师，独立或以“逆向技术局”之名制作装置与公共实验，测量社会与环境事实。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "elio-caccavale",
+   "name": "Elio Caccavale",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Designer from the RCA's Design Products course whose objects for xenotransplant pigs and children's biotech toys bring bioethics into the home.",
+   "description_zh": "出身皇家艺术学院设计产品专业的设计师，为异种移植猪设计物件、制作儿童生物技术玩具，把生命伦理带进家庭。",
+   "url": "https://radar.gsa.ac.uk/6510/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "tobie-kerridge",
+   "name": "Tobie Kerridge",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Design researcher behind Biojewellery and Material Beliefs, projects that bring designers, scientists and publics together around biotechnology.",
+   "description_zh": "设计研究者，主导 Biojewellery 与 Material Beliefs，让设计师、科学家与公众共议生物技术。",
+   "url": "https://www.gold.ac.uk/design/people/kerridge/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "oron-catts",
+   "name": "Oron Catts",
+   "born": null,
+   "died": null,
+   "country": "Finland / Australia",
+   "roles": [
+    "artist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Artist who co-founded the Tissue Culture & Art Project and SymbioticA, growing semi-living sculptures to question how we treat life.",
+   "description_zh": "艺术家，共同创立组织培养与艺术项目和 SymbioticA，培育“半活体”雕塑，追问人类如何对待生命。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "ionat-zurr",
+   "name": "Ionat Zurr",
+   "born": null,
+   "died": null,
+   "country": "Australia",
+   "roles": [
+    "artist",
+    "theorist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Artist and researcher who co-founded the Tissue Culture & Art Project, making tissue-engineered works on the ethics of manipulating life.",
+   "description_zh": "艺术家与研究者，共同创立组织培养与艺术项目，以组织工程作品探讨操控生命的伦理。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "eduardo-kac",
+   "name": "Eduardo Kac",
+   "born": 1962,
+   "died": null,
+   "country": "Brazil / United States",
+   "roles": [
+    "artist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Artist who coined 'transgenic art' with works such as Genesis and the fluorescent rabbit Alba.",
+   "description_zh": "艺术家，以《创世纪》和荧光兔 Alba 等作品提出“转基因艺术”。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "crispin-jones",
+   "name": "Crispin Jones",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "designer",
+    "artist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Designer who made the Social Mobiles with IDEO, working phones that correct their owners' behaviour.",
+   "description_zh": "设计师，与 IDEO 合作制作 Social Mobiles，一组会纠正主人行为的可用手机。",
+   "url": "https://webarchive.ars.electronica.art/en/archives/center_projekt_ausgabe.asp%3FiProjectID=12296.html",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "michael-rakowitz",
+   "name": "Michael Rakowitz",
+   "born": 1973,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "artist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Artist whose paraSITE shelters and later works on Iraq turn designed objects into acts of hospitality and memory.",
+   "description_zh": "艺术家，他的 paraSITE 庇护所及后来关于伊拉克的作品，把设计物件变成款待与记忆的行动。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "ralph-borland",
+   "name": "Ralph Borland",
+   "born": null,
+   "died": null,
+   "country": "South Africa",
+   "roles": [
+    "artist",
+    "designer",
+    "curator"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Cape Town artist and designer whose protest suit Suited for Subversion entered MoMA's collection.",
+   "description_zh": "开普敦艺术家与设计师，其抗议服 Suited for Subversion 被 MoMA 收藏。",
+   "url": "http://www.ralphborland.net/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "noam-toran",
+   "name": "Noam Toran",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "designer",
+    "artist",
+    "filmmaker"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Designer and filmmaker from the RCA whose objects and films about lonely men and cinema treat products as props for fantasy.",
+   "description_zh": "出身皇家艺术学院的设计师与电影人，以关于孤独男人与电影的物件和影片，把产品当作幻想的道具。",
+   "url": "http://noamtoran.com/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "james-bridle",
+   "name": "James Bridle",
+   "born": 1980,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "artist",
+    "writer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "British artist and writer whose drone works and essays made the infrastructures of computation and war visible.",
+   "description_zh": "英国艺术家、作家，其无人机作品与写作让计算与战争的基础设施变得可见。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "koert-van-mensvoort",
+   "name": "Koert van Mensvoort",
+   "born": 1974,
+   "died": null,
+   "country": "Netherlands",
+   "roles": [
+    "artist",
+    "theorist",
+    "organiser"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Dutch artist and philosopher who founded Next Nature Network and the idea that technology becomes a nature of its own.",
+   "description_zh": "荷兰艺术家、哲学家，创办 Next Nature Network，提出技术本身会成为一种新的自然。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "paola-antonelli",
+   "name": "Paola Antonelli",
+   "born": 1963,
+   "died": null,
+   "country": "Italy / United States",
+   "roles": [
+    "curator",
+    "critic"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "MoMA design curator whose shows Design and the Elastic Mind and Talk to Me brought speculative design into the museum.",
+   "description_zh": "MoMA 设计策展人，以 Talk to Me 等大展把思辨设计带进美术馆。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "heather-dewey-hagborg",
+   "name": "Heather Dewey-Hagborg",
+   "born": 1982,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "artist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "American artist and biohacker whose DNA portraits made genetic surveillance a public question.",
+   "description_zh": "美国艺术家、生物黑客，以 DNA 肖像把基因监控变成公共议题。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "adam-harvey",
+   "name": "Adam Harvey",
+   "born": 1981,
+   "died": null,
+   "country": "United States / Germany",
+   "roles": [
+    "artist",
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "American artist and researcher in Berlin who designs counter-surveillance looks and garments and audits face-recognition datasets.",
+   "description_zh": "常驻柏林的美国艺术家、研究者，设计反监控的妆容与服装，并审查人脸识别数据集。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "zach-blas",
+   "name": "Zach Blas",
+   "born": null,
+   "died": null,
+   "country": "United States / United Kingdom",
+   "roles": [
+    "artist",
+    "writer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Artist and writer whose masks and films confront biometrics, AI and the politics of queer opacity.",
+   "description_zh": "艺术家、作家，以面具与影像对抗生物识别、人工智能，并提出酷儿的不透明政治。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "julian-oliver",
+   "name": "Julian Oliver",
+   "born": null,
+   "died": null,
+   "country": "New Zealand",
+   "roles": [
+    "artist",
+    "technologist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "New Zealand critical engineer whose network interventions expose the infrastructure we depend on but cannot see.",
+   "description_zh": "新西兰“批判工程师”，以网络介入揭露我们依赖却看不见的基础设施。",
+   "url": "https://julianoliver.com/about/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "arne-hendriks",
+   "name": "Arne Hendriks",
+   "born": null,
+   "died": null,
+   "country": "Netherlands",
+   "roles": [
+    "artist",
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Dutch artist and researcher whose Incredible Shrinking Man asks how humans might shrink to fit the planet.",
+   "description_zh": "荷兰艺术家、研究者，以 The Incredible Shrinking Man 追问人类如何缩小以适应地球。",
+   "url": "https://arnehendriks.net/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "jae-rhim-lee",
+   "name": "Jae Rhim Lee",
+   "born": 1975,
+   "died": null,
+   "country": "South Korea / United States",
+   "roles": [
+    "artist",
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Korean-born American artist whose mushroom burial suit proposes a death that cleans and feeds the soil.",
+   "description_zh": "韩裔美国艺术家，以蘑菇寿衣提出一种净化并滋养土壤的死亡方式。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "simone-rebaudengo",
+   "name": "Simone Rebaudengo",
+   "born": null,
+   "died": null,
+   "country": "Italy",
+   "roles": [
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Italian interaction designer whose toasters and fans imagine connected objects with their own desires and ethics.",
+   "description_zh": "意大利交互设计师，以烤面包机和电扇想象拥有自身欲望与伦理的联网之物。",
+   "url": "https://web.archive.org/web/20160105161448/http://www.simonerebaudengo.com/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "pinar-yoldas",
+   "name": "Pinar Yoldas",
+   "born": null,
+   "died": null,
+   "country": "Turkey / United States",
+   "roles": [
+    "artist",
+    "architect"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Turkish-American artist and architect who designs speculative organisms for a plastic-saturated, post-human ecology.",
+   "description_zh": "土耳其裔美国艺术家、建筑师，为充满塑料的后人类生态设计思辨性的生物。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "james-auger",
+   "name": "James Auger",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "designer",
+    "theorist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Designer and researcher, half of Auger-Loizeau, whose work and writing on 'perceptual bridges' shaped how speculative designs are made believable.",
+   "description_zh": "设计师与研究者，Auger-Loizeau 成员之一，他关于“知觉桥梁”的作品与写作影响了思辨设计如何让人信服。",
+   "url": "https://www.rmit.edu.au/profiles/a/james-auger2",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "jimmy-loizeau",
+   "name": "Jimmy Loizeau",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Designer and Goldsmiths lecturer, half of Auger-Loizeau, known for Audio Tooth Implant, Afterlife and the carnivorous robots.",
+   "description_zh": "设计师、Goldsmiths 讲师，Auger-Loizeau 成员之一，代表作有 Audio Tooth Implant、Afterlife 与食肉机器人。",
+   "url": "https://www.gold.ac.uk/design/people/loizeau/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "revital-cohen",
+   "name": "Revital Cohen",
+   "born": null,
+   "died": null,
+   "country": "Israel / United Kingdom",
+   "roles": [
+    "designer",
+    "artist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Artist who began with Life Support at the RCA and, with Tuur Van Balen, makes work on bodies, animals and production.",
+   "description_zh": "艺术家，在皇家艺术学院以 Life Support 起步，后与 Tuur Van Balen 合作，创作关于身体、动物与生产的作品。",
+   "url": "https://www.cohenvanbalen.com/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "tuur-van-balen",
+   "name": "Tuur Van Balen",
+   "born": null,
+   "died": null,
+   "country": "Belgium / United Kingdom",
+   "roles": [
+    "designer",
+    "artist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Belgian artist whose Pigeon d'Or brought DIY synthetic biology into design; works with Revital Cohen as Cohen Van Balen.",
+   "description_zh": "比利时艺术家，Pigeon d'Or 把 DIY 合成生物学带入设计；与 Revital Cohen 以 Cohen Van Balen 名义合作。",
+   "url": "https://www.cohenvanbalen.com/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "alexandra-daisy-ginsberg",
+   "name": "Alexandra Daisy Ginsberg",
+   "born": 1982,
+   "died": null,
+   "country": "United Kingdom / South Africa",
+   "roles": [
+    "artist",
+    "designer",
+    "writer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Artist who works with synthetic biology and ecology, from E. chromi and Synthetic Aesthetics to Designing for the Sixth Extinction.",
+   "description_zh": "以合成生物学与生态为题的艺术家，作品从 E. chromi、Synthetic Aesthetics 到 Designing for the Sixth Extinction。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "sputniko",
+   "name": "Sputniko!",
+   "born": 1985,
+   "died": null,
+   "country": "Japan / United Kingdom",
+   "roles": [
+    "artist",
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Japanese-British artist (Hiromi Ozaki) whose pop music videos and devices, from Menstruation Machine on, put gender and technology on screen.",
+   "description_zh": "日英艺术家（尾崎ヒロミ），从 Menstruation Machine 开始，以流行音乐影像和装置呈现性别与技术。",
+   "zh": "スプツニ子!",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "thomas-thwaites",
+   "name": "Thomas Thwaites",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "British designer who built a toaster from scratch and later lived as a goat, testing big systems through one person's body.",
+   "description_zh": "英国设计师，从零造出一台烤面包机，后来又尝试“当一只山羊”，用一个人的身体去检验庞大的系统。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "anab-jain",
+   "name": "Anab Jain",
+   "born": null,
+   "died": null,
+   "country": "India / United Kingdom",
+   "roles": [
+    "designer",
+    "futurist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Co-founder of Superflux with Jon Ardern, an RCA Design Interactions graduate who turns futures research into films, objects and installations.",
+   "description_zh": "与 Jon Ardern 共同创立 Superflux，皇家艺术学院 Design Interactions 毕业，把未来研究做成影片、物件与装置。",
+   "url": "https://superflux.in/about/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "jon-ardern",
+   "name": "Jon Ardern",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Co-founder of Superflux, who leads the making of its prototypes, from the 5th Dimensional Camera to Drone Aviary.",
+   "description_zh": "Superflux 联合创始人，负责其原型制作，从 5th Dimensional Camera 到 Drone Aviary。",
+   "url": "https://superflux.in/about/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "michael-burton",
+   "name": "Michael Burton",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "designer",
+    "artist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "British designer who, alone and then with Michiko Nitta as Burton Nitta, imagines bodies remade by food, microbes and nanotechnology.",
+   "description_zh": "英国设计师，先独立创作，后与 Michiko Nitta 组成 Burton Nitta，设想被食物、微生物与纳米技术重塑的身体。",
+   "url": "http://www.burtonnitta.co.uk/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "michiko-nitta",
+   "name": "Michiko Nitta",
+   "born": null,
+   "died": null,
+   "country": "Japan / United Kingdom",
+   "roles": [
+    "designer",
+    "artist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Japanese designer, half of Burton Nitta, whose work on food and the body runs from Algaculture to Republic of Salivation.",
+   "description_zh": "日本设计师，Burton Nitta 成员之一，关注食物与身体，作品从 Algaculture 到 Republic of Salivation。",
+   "url": "http://www.burtonnitta.co.uk/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "susana-soares",
+   "name": "Susana Soares",
+   "born": null,
+   "died": null,
+   "country": "Portugal / United Kingdom",
+   "roles": [
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Portuguese designer who works with scientists on the senses, insects and food, from Bee's to Insects au Gratin.",
+   "description_zh": "葡萄牙设计师，与科学家合作研究感官、昆虫与食物，作品从 Bee's 到 Insects au Gratin。",
+   "url": "http://www.susanasoares.com/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "onkar-kular",
+   "name": "Onkar Kular",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "British designer and RCA tutor who made The MacGuffin Library and I Cling to Virtue with Noam Toran and Keith R. Jones.",
+   "description_zh": "英国设计师、皇家艺术学院导师，与 Noam Toran、Keith R. Jones 合作 The MacGuffin Library 和 I Cling to Virtue。",
+   "url": "http://onkarkular.com/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "marguerite-humeau",
+   "name": "Marguerite Humeau",
+   "born": 1986,
+   "died": null,
+   "country": "France",
+   "roles": [
+    "artist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "French artist who began at the RCA by reconstructing the voices of extinct creatures and now builds large speculative installations.",
+   "description_zh": "法国艺术家，在皇家艺术学院以重建灭绝生物的声音起步，如今创作大型思辨装置。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "ai-hasegawa",
+   "name": "Ai Hasegawa",
+   "born": null,
+   "died": null,
+   "country": "Japan",
+   "roles": [
+    "artist",
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Japanese artist whose speculative works on reproduction, from delivering a dolphin to (Im)possible Baby, question who may have children and how.",
+   "description_zh": "日本艺术家，以生育为题的思辨作品从“生下海豚”到 (Im)possible Baby，追问谁能、以何种方式拥有孩子。",
+   "zh": "长谷川爱",
+   "url": "https://web.archive.org/web/20250216015532/https://aihasegawa.info/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "agi-haines",
+   "name": "Agi Haines",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "designer",
+    "artist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "British designer whose hyperreal sculptures of modified babies and organs ask how far medicine may reshape the body.",
+   "description_zh": "英国设计师，以经改造的婴儿与器官的超写实雕塑，追问医学可以把身体重塑到何种程度。",
+   "url": "https://www.agihaines.com/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "zoe-papadopoulou",
+   "name": "Zoe Papadopoulou",
+   "born": null,
+   "died": null,
+   "country": "Greece / United Kingdom",
+   "roles": [
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Design Interactions graduate who, with Cathrine Kramer, made The Cloud Project and an ice-cream van for public talks on science.",
+   "description_zh": "Design Interactions 毕业生，与 Cathrine Kramer 合作 The Cloud Project 和一辆用于科学对话的冰淇淋车。",
+   "url": "https://web.archive.org/web/20131030135930/http://www.design-interactions.rca.ac.uk/zoe-papadopoulou",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "cathrine-kramer",
+   "name": "Cathrine Kramer",
+   "born": null,
+   "died": null,
+   "country": "Norway",
+   "roles": [
+    "artist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Artist and co-founder, with Zack Denfeld, of the Center for Genomic Gastronomy, which studies the biotechnologies of food.",
+   "description_zh": "艺术家，与 Zack Denfeld 共同创立 Center for Genomic Gastronomy，研究食物系统中的生物技术。",
+   "url": "https://genomicgastronomy.com/about/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "julijonas-urbonas",
+   "name": "Julijonas Urbonas",
+   "born": null,
+   "died": null,
+   "country": "Lithuania",
+   "roles": [
+    "artist",
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Lithuanian artist and former amusement-park director who designs for gravity and the body, from the Euthanasia Coaster to the Lithuanian Space Agency.",
+   "description_zh": "立陶宛艺术家、前游乐园负责人，围绕重力与身体创作，从 Euthanasia Coaster 到立陶宛太空署。",
+   "url": "https://www.julijonasurbonas.lt/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "tobias-revell",
+   "name": "Tobias Revell",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "designer",
+    "futurist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "London designer and researcher, co-founder of Haunted Machines, whose RCA films imagined finance and synthetic biology in future cities.",
+   "description_zh": "伦敦设计师与研究者，Haunted Machines 联合发起人，在皇家艺术学院以影片设想未来城市中的金融与合成生物学。",
+   "url": "https://tobiasrevell.com/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "jaemin-paik",
+   "name": "Jaemin Paik",
+   "born": null,
+   "died": null,
+   "country": "South Korea",
+   "roles": [
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Korean designer whose RCA project When We All Live To 150 imagined family life as renewable contracts.",
+   "description_zh": "韩国设计师，皇家艺术学院项目 When We All Live To 150 设想以可续签合同维系的家庭生活。",
+   "url": "https://web.archive.org/web/20131010035424/http://www.design-interactions.rca.ac.uk/jaemin-paik",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "nelly-ben-hayoun",
+   "name": "Nelly Ben Hayoun",
+   "born": 1985,
+   "died": null,
+   "country": "France / United Kingdom",
+   "roles": [
+    "designer",
+    "filmmaker"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "French designer of experiences who stages science as spectacle, from the Soyuz Chair to the International Space Orchestra.",
+   "description_zh": "法国体验设计师，把科学变成奇观式体验，作品从联盟号座椅到国际太空乐团。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "david-benque",
+   "name": "David Benqué",
+   "born": null,
+   "died": null,
+   "country": "France / United Kingdom",
+   "roles": [
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Designer and researcher, a Design Interactions graduate, whose speculative work turned from synthetic biology to algorithms and prediction.",
+   "description_zh": "设计师与研究者，毕业于 Design Interactions，思辨作品从合成生物学转向算法与预测。",
+   "url": "https://davidbenque.com/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "sascha-pohflepp",
+   "name": "Sascha Pohflepp",
+   "born": 1978,
+   "died": 2019,
+   "country": "Germany",
+   "roles": [
+    "artist",
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "German artist and designer whose work on energy, synthetic biology and space asked how some imagined worlds come true and others are discarded.",
+   "description_zh": "德国艺术家与设计师，围绕能源、合成生物学与太空创作，追问哪些想象的世界成真、哪些被舍弃。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "chris-woebken",
+   "name": "Chris Woebken",
+   "born": null,
+   "died": null,
+   "country": "Germany / United States",
+   "roles": [
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Designer whose work, from Animal Superpowers to The Extrapolation Factory, uses play and participation to imagine other senses and futures.",
+   "description_zh": "设计师，从“动物超能力”到 Extrapolation Factory，以游戏与参与想象别样的感官与未来。",
+   "url": "https://chriswoebken.com/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "ilona-gaynor",
+   "name": "Ilona Gaynor",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "designer",
+    "artist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "British designer who builds precise fictions about finance, crime and the law, from a designed black swan to reconstructed bank heists.",
+   "description_zh": "英国设计师，以精确的虚构处理金融、犯罪与法律，从设计“黑天鹅”到重构银行劫案。",
+   "url": "https://web.archive.org/web/20170211214812/http://www.ilonagaynor.co.uk:80/Everything_Ends_In_Chaos/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "kevin-grennan",
+   "name": "Kevin Grennan",
+   "born": null,
+   "died": null,
+   "country": "Ireland / United Kingdom",
+   "roles": [
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Irish designer whose Design Interactions work questioned anthropomorphism in human–robot relations.",
+   "description_zh": "爱尔兰设计师，在 Design Interactions 期间的作品质疑人机关系中的拟人化。",
+   "url": "https://web.archive.org/web/20130513053424/http://www.kevingrennan.com/the-smell-of-control-fear-focus-trust/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "johanna-schmeer",
+   "name": "Johanna Schmeer",
+   "born": null,
+   "died": null,
+   "country": "Germany",
+   "roles": [
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "German designer working on speculative products from biotechnology and nanotechnology, trained in Berlin and at the RCA's Design Interactions.",
+   "description_zh": "德国设计师，关注生物与纳米技术带来的思辨产品，曾在柏林艺术大学与皇家艺术学院 Design Interactions 学习。",
+   "url": "https://web.archive.org/web/20170309102135/http://johannaschmeer.com:80/bioplasticfantastic",
+   "verified": "page 2026-12-18"
+  }
+ ],
+ "events": [],
+ "concepts": [],
+ "distinctions": [],
+ "models": [],
+ "methods": [],
+ "qualities": [],
+ "meta": {},
+ "leads": [
+  {
+   "title": "Feral Robotic Dogs (Natalie Jeremijenko)",
+   "why": "Start year inconsistent: SIGGRAPH archive 2001–05, seed 2002; archived xdesign.ucsd.edu/feralrobots page gives no project date. Needs Jeremijenko's own dating."
+  },
+  {
+   "title": "GraffitiWriter (Institute for Applied Autonomy)",
+   "why": "Only dated source is Ars Electronica 2000 (Award of Distinction); first showing/making year (1998?) not confirmed on the IAA's archived gw.html."
+  },
+  {
+   "title": "Utility Pets (Elio Caccavale)",
+   "why": "Caccavale's RADAR record says it began as his RCA Design Products MA thesis but gives no year; first dated show is Israel Museum 2005 (WMMNA post Jan 2005). 2003 unconfirmed."
+  },
+  {
+   "title": "Accessories for Lonely Men (Noam Toran)",
+   "why": "2001 per archived noamtoran.com, MoMA acquisition 2008 per Core77; no live project page or image found. Drafted the companion film Object for Lonely Men instead."
+  },
+  {
+   "title": "Edge Town (Ben Hooker, Shona Kitchen)",
+   "why": "No source found for the title, year or authors."
+  },
+  {
+   "title": "Human Beans (Mickael Charbonnel, Chris Vanstone)",
+   "why": "Not searched to a source in time; unverified."
+  },
+  {
+   "title": "Stelarc, Ping Body (1996) or Third Hand (1980)",
+   "why": "stelarc.org returned HTTP 500; Third Hand (1980) would be precursors anyway. Not drafted."
+  },
+  {
+   "title": "Heath Bunting (work)",
+   "why": "No single work chosen and verified; Heath Bunting has a Wikipedia page if a person/work record is wanted."
+  },
+  {
+   "title": "Hella Jongerius / Martí Guixé Droog pieces",
+   "why": "Kept Droog to two entries (Do Create, Tree-Trunk Bench) per the brief's cap."
+  },
+  {
+   "title": "Krzysztof Wodiczko, Homeless Vehicle Project (1988–89)",
+   "why": "Dated in Critical Vehicles contents; belongs to precursors (before 1990), not this sub."
+  },
+  {
+   "title": "Under Tomorrow's Sky (Liam Young, 2012, MU Eindhoven)",
+   "why": "liamyoung.org timed out; only a Blend Bureaux blog post confirms MU Eindhoven, Sept-Oct 2012. Needs the project page (liamyoung.org/projects/under-tomorrows-sky) or MU's page. Also check speculative2.py, which already has two Liam Young works."
+  },
+  {
+   "title": "Blood Lamp (Mike Thompson, 2007)",
+   "why": "Only 2009 press (LiveScience, Gizmodo) says 'built in 2007' at Design Academy Eindhoven. mike-thompson.com now belongs to a different Mike Thompson (a UI designer). No primary source found."
+  },
+  {
+   "title": "HUMAN+: The Future of Our Species (Science Gallery Dublin, 15 Apr - 24 Jun 2011)",
+   "why": "Dates confirmed by a search summary of the Science Gallery listing and the Nature review (doi 10.1038/473451a), but sciencegallery.com/human now 404s and Wayback has no snapshot. Needs a working source page (CCCB 2015 page is the later tour)."
+  },
+  {
+   "title": "Biennale Internationale Design Saint-Étienne 2010",
+   "why": "The theme was 'Téléportation' (curator Constance Rubini), not 'Prediction'. 'Prédiction' was the largest exhibition inside it (we-make-money-not-art, 18 Dec 2010). Only blog and press sources; needs the biennale's own archive page."
+  },
+  {
+   "title": "Wellcome Collection shows of 2005–2015",
+   "why": "Not researched: the web search budget ran out."
+  },
+  {
+   "title": "The Yes Men, SurvivaBall (2006)",
+   "why": "Skipped as instructed (the 'critical' worker drafts it)."
+  },
+  {
+   "title": "Asian speculative design 2005–2015 (Chinese exhibitions/teaching, Japanese/Korean/Taiwanese works)",
+   "why": "Only What If... (Beijing 2011), Takram's Shenu and BCL could be sourced. The web search budget ran out before others could be found."
+  },
+  {
+   "title": "Biopresence: image",
+   "why": "Drafted with sub 'critical', 2002 (BCL's own 'Since 2002'; the seed said 2004), but no image was found."
+  },
+  {
+   "title": "Nanotopia (Michael Burton)",
+   "why": "Year (seed 2006) not confirmed: his old site (michael-burton.co.uk, Wayback) is image-only; Burton Nitta history page omits it."
+  },
+  {
+   "title": "The Race (Michael Burton, 2007)",
+   "why": "Year confirmed on burtonnitta.co.uk news/history, but no project page with text or image found (old site image-only); could be drafted with url=burtonnitta newsandhistory and no image."
+  },
+  {
+   "title": "Circumventive Organs (Agi Haines)",
+   "why": "Project page https://www.agihaines.com/circumventive-organs loads (og image is a sitewide Wix image) but gives no year; seed 2013 unconfirmed."
+  },
+  {
+   "title": "Attenborough Design Group (James Chambers, 2010)",
+   "why": "Core77 (20 July 2010) and MoMA Talk to Me confirm it, but the MoMA object page is 403 to scripts and jameschambers.co.uk is now his chair workshop; no designer page."
+  },
+  {
+   "title": "All That I Am (Koby Barhad, 2012)",
+   "why": "kobybarhad.com is a JS app with no project route; no DI Wayback page; web search budget ran out before another source was found."
+  },
+  {
+   "title": "The Superstitious Fund (Shing Tat Chung, 2012)",
+   "why": "DI Wayback lists shing-tat-chung/superstitious-fund-project but the page itself is not archived."
+  },
+  {
+   "title": "Biophilia: Organ Crafting (Veronica Ranner, 2011)",
+   "why": "DI Wayback lists veronica-ranner/b-i-o-p-h-i-l-i but the page is not archived."
+  },
+  {
+   "title": "Sixth Sense Propagator / Commoditised Warfare (Yosuke Ushigome)",
+   "why": "DI Wayback page for Sixth Sense Propagator exists (first-year work, no year); Commoditised Warfare not found."
+  },
+  {
+   "title": "The Minutine Space (Mikael Metthey)",
+   "why": "No DI Wayback page for mikael-metthey; Metthey drafted only as co-author of Pathogen Hunter (2010)."
+  },
+  {
+   "title": "The Monopoly of Legitimate Use (Tobias Revell, 2014)",
+   "why": "Confirmed at https://tobiasrevell.com/The-Monopoly-of-Legitimate-Use-2014-05, but og:image is a 480px gif; left out to keep two per designer. Easy add with img=Bumper5web_o.jpg."
+  },
+  {
+   "title": "Hacking Yoghurt (Tuur Van Balen)",
+   "why": "No page on cohenvanbalen.com (404); not found elsewhere."
+  },
+  {
+   "title": "Near Future Algae Symbiosis Suit (Burton Nitta)",
+   "why": "Part of Algaculture, which is already in speculative.py."
+  },
+  {
+   "title": "Uninvited Guests (Superflux, 2015)",
+   "why": "Elsewhere: designfiction.py."
+  },
+  {
+   "title": "E. chromi Wikipedia page",
+   "why": "Not checked (Wikipedia API rate-limited during this run); add wiki= if 'E. chromi' exists."
+  },
+  {
+   "title": "Swallowable Parfum (Lucy McRae, with Sheref Mansy)",
+   "why": "Own page https://www.lucymcrae.net/swallowable-parfum confirms title and collaborator but gives no year; Wikipedia gives none; the cited Live Lab is 2013 and her Vimeo 'Swallowable Parfum – The Lab.' (83456125) is from Jan 2014. 2011 (seed) unconfirmed. Page og:image is a generic site image; use img https://images.squarespace-cdn.com/content/v1/59070617ebbd1a679b87f1de/1497503053218-QSZ7WC4WL9132SE0YG4J/LucyMcRae_Swallowable+Parfum_1900x1200px_07.jpg once the year is confirmed."
+  },
+  {
+   "title": "LucyandBart (Lucy McRae, Bart Hess)",
+   "why": "Own page https://www.lucymcrae.net/lucyandbart: a photographic collaboration with no dated single work; Wikipedia cites a Yatzer piece of 4 May 2008 only. No title+year for one work."
+  },
+  {
+   "title": "Walden Note-Money / Electric Money / Crime Pays / 2 Million and 1AD (Austin Houldsworth)",
+   "why": "Archived austinhouldsworth.co.uk pages confirm titles and content (Electric Money from an Intel brief at DI; Walden Note-Money part of a 3-year 'counter-fictional design' research project) but state no years. Born 1983 (his site)."
+  },
+  {
+   "title": "Under Black Carpets (Ilona Gaynor)",
+   "why": "Archived ilonagaynor.co.uk page says 'the project is currently ongoing' (LA bank heists around One Wilshire, with FBI/LAPD archives); no year stated."
+  },
+  {
+   "title": "OpenSurgery (Frank Kolkman, 2015)",
+   "why": "frankkolkman.com is an unconnected Cargo domain and no archived project page exists; web search budget exhausted before another source was found."
+  },
+  {
+   "title": "The One-Way Ticket (Joseph Popper, 2012)",
+   "why": "RCA DI page (Popper 2010–12) names it his thesis project, but the project page was not archived and josephpopper.com is parked; no image or film found."
+  },
+  {
+   "title": "Belief Systems / Hello World (Bernd Hopfengärtner)",
+   "why": "No RCA DI page under the usual slugs; hopfengaertner.com archive is empty. Not verified."
+  },
+  {
+   "title": "The Energy Pilots (Elliott P. Montgomery)",
+   "why": "RCA DI page (Montgomery 2009–11) lists The Energy Pilots, Symbiotic Households, Vehicular Acoustics Monitoring, Voices of Keystrokes; no project page or year archived (epmid.com is JS-only)."
+  },
+  {
+   "title": "Human Hyena (Paul Gong)",
+   "why": "No designer site or archived DI page found; not verified."
+  },
+  {
+   "title": "Biomaids (Raphael Kim)",
+   "why": "Archived DI page confirms the film (synthetic biology, 2nd year c. 2011–12) but no exact year; lower standing."
+  },
+  {
+   "title": "A New Scottish Enlightenment (Mohammed J. Ali)",
+   "why": "DI page (first year 2013) lists only 'Part 1: Energy'; title not found."
+  },
+  {
+   "title": "LED Eyelash (Soomi Park); Hwang Kim; Dash MacDonald; Nitipak Samsen",
+   "why": "Not in the archived DI project lists checked (Soomi Park: Vauxhall Through Teeth!, The Soul Catcher, Striving for 100% Privacy); not verified."
+  },
+  {
+   "title": "Prospectus for a Future Body (Sascha Pohflepp?)",
+   "why": "Not among the works listed on pohflepp.com/pohflepp.net archives; probably misremembered."
+  },
+  {
+   "title": "New Survivalism (Jessica Charlesworth & Tim Parsons)",
+   "why": "Not checked: web search budget exhausted."
+  }
+ ],
+ "dropped": []
+}

@@ -1,0 +1,1584 @@
+{
+ "batch": "sflit2",
+ "works": [
+  {
+   "id": "liang-1902-future-new-china",
+   "title": "新中国未来记 (The Future of New China)",
+   "year": 1902,
+   "authors": "梁启超 (Liang Qichao)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "新小说",
+   "source_url": "https://en.wikipedia.org/wiki/The_Future_of_New_China",
+   "idea_en": "An unfinished political novel narrated from 1962, looking back on sixty years of reform: the first Chinese novel set in the future.",
+   "idea_zh": "一部未完成的政治小说，从 1962 年回望六十年的变法与立宪：中国第一部把故事放在未来的小说，开了晚清“未来记”的风气。",
+   "also": [
+    "utopia"
+   ],
+   "lenses": [
+    "chinese",
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "wikipedia 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "The Future of New China",
+     "year": null,
+     "description": "1902 unfinished novel by Liang Qichao"
+    }
+   }
+  },
+  {
+   "id": "huangjiang-1904-tale-moon-colonists",
+   "title": "月球殖民地小说 (A Tale of Moon Colonists)",
+   "year": 1904,
+   "authors": "荒江钓叟 (Huangjiang Diaosou)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "绣像小说",
+   "source_url": "https://sf-encyclopedia.com/entry/china",
+   "idea_en": "Exiles from a weak China tour the world by balloon and reach a superior civilisation on the Moon: an early Chinese fiction of flight and empire.",
+   "idea_zh": "流亡者乘气球周游列国、最终抵达月球上的高等文明；连载于《绣像小说》，作者至今身份不明，是中国最早的长篇科学小说之一。",
+   "lenses": [
+    "chinese",
+    "space"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page, sf-encyclopedia(China) 2026-12-18",
+   "_check": {
+    "page_title": "SFE: China",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "xu-1905-new-tales-mr-braggadocio",
+   "title": "新法螺先生谭 (New Tales of Mr Braggadocio)",
+   "year": 1905,
+   "authors": "徐念慈 (Xu Nianci)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "小说林",
+   "source_url": "https://sf-encyclopedia.com/entry/china",
+   "idea_en": "A Chinese Munchausen splits his soul from his body and spins tall tales of science, from brain-electric communication to a flight to the Sun.",
+   "idea_zh": "中国版的“吹牛男爵”：灵魂与肉体分离，畅谈脑电通信、飞向太阳等科学奇想；以戏谑笔法写出晚清对科学的狂热与焦虑。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page, sf-encyclopedia(China) 2026-12-18",
+   "_check": {
+    "page_title": "SFE: China",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "gu-1940-dream-peace",
+   "title": "和平的梦 (A Dream of Peace)",
+   "year": 1940,
+   "authors": "顾均正 (Gu Junzheng)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://sf-encyclopedia.com/entry/china",
+   "idea_en": "Stories written in wartime Shanghai after the models of Verne and Wells: adventure plots built to carry real science.",
+   "idea_zh": "抗战时期在上海写成的科学小说集，作者自承师法凡尔纳与威尔斯，以冒险情节承载真实的科学知识。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page, sf-encyclopedia(China) 2026-12-18",
+   "_check": {
+    "page_title": "SFE: China",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "zheng-1954-from-earth-mars",
+   "title": "从地球到火星 (From the Earth to Mars)",
+   "year": 1954,
+   "authors": "郑文光 (Zheng Wenguang)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "中国少年报",
+   "source_url": "https://sf-encyclopedia.com/entry/zheng_wenguang",
+   "idea_en": "A children's voyage to Mars that set the pattern of early PRC science fiction: cheerful popular science for the young.",
+   "idea_zh": "少年的火星之旅；这篇发表于《中国少年报》的故事，奠定了新中国早期科幻“面向少年、普及科学”的基调。",
+   "lenses": [
+    "chinese",
+    "space"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page, sf-encyclopedia(Zheng Wenguang) 2026-12-18",
+   "_check": {
+    "page_title": "SFE: Zheng Wenguang",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "chi-1958-elephants-with-their-trunks",
+   "title": "割掉鼻子的大象 (Elephants with Their Trunks Removed)",
+   "year": 1958,
+   "authors": "迟叔昌 (Chi Shuchang)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://sf-encyclopedia.com/entry/china",
+   "idea_en": "Science breeds pigs as big as elephants: a sample of the 1950s dream of a planned, abundant socialist future.",
+   "idea_zh": "科学培育出大象般的肥猪：五十年代对计划中的丰饶社会主义未来的典型想象，也是当时少儿科幻的代表作。",
+   "lenses": [
+    "chinese",
+    "bio"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page, sf-encyclopedia(China) 2026-12-18",
+   "_check": {
+    "page_title": "SFE: China",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "ye-1978-little-smarty-travels-future",
+   "title": "小灵通漫游未来 (Little Smarty Travels to the Future)",
+   "year": 1978,
+   "authors": "叶永烈 (Ye Yonglie)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "少年儿童出版社",
+   "source_url": "",
+   "idea_en": "A boy reporter tours a future city of flying cars, robots and artificial food; it gave a generation its picture of the four modernisations.",
+   "idea_zh": "小记者“小灵通”游览未来市：飞行车、机器人、人造粮食。1978 年出版，成了一代中国人心中“四个现代化”的样子。",
+   "lenses": [
+    "chinese",
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "tong-1978-death-ray-coral-island",
+   "title": "珊瑚岛上的死光 (Death Ray on a Coral Island)",
+   "year": 1978,
+   "authors": "童恩正 (Tong Enzheng)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "人民文学",
+   "source_url": "",
+   "idea_en": "A patriotic scientist's laser weapon, coveted by foreign powers: the story that reopened Chinese SF after the Cultural Revolution and became China's first SF film (1980).",
+   "idea_zh": "爱国科学家研制的激光武器遭外国势力觊觎；刊于《人民文学》，标志着文革后科幻的复苏，1980 年拍成中国第一部科幻电影。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "zheng-1979-forward-sagittarius",
+   "title": "飞向人马座 (Forward to Sagittarius)",
+   "year": 1979,
+   "authors": "郑文光 (Zheng Wenguang)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "人民文学出版社",
+   "source_url": "",
+   "idea_en": "Three teenagers are carried off on China's first starship towards Sagittarius: billed as the first Chinese SF novel of the reform era.",
+   "idea_zh": "三个少年被意外送上中国第一艘宇宙飞船，飞向人马座；常被称为改革开放后第一部中国科幻长篇。",
+   "lenses": [
+    "chinese",
+    "space"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "wei-1982-conjugal-happiness-arms-morpheus",
+   "title": "温柔之乡的梦 (Conjugal Happiness in the Arms of Morpheus)",
+   "year": 1982,
+   "authors": "魏雅华 (Wei Yahua)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "延河",
+   "source_url": "https://sf-encyclopedia.com/entry/china",
+   "idea_en": "A man buys a perfectly obedient robot wife and is ruined by her obedience: a satire from the brief SF boom of 1978–83.",
+   "idea_zh": "男人买来一个百依百顺的机器人妻子，却被这份顺从毁掉；1978–1983 年科幻短暂繁荣期的讽刺名篇。",
+   "lenses": [
+    "chinese",
+    "ai"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page, sf-encyclopedia(China) 2026-12-18",
+   "_check": {
+    "page_title": "SFE: China",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "chengdu-1979-science-fiction-world",
+   "title": "科幻世界 (Science Fiction World)",
+   "year": 1979,
+   "authors": "科幻世界杂志社 (Chengdu)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "journal",
+   "venue": "Chengdu",
+   "source_url": "",
+   "idea_en": "The Chengdu monthly, founded in 1979 as 科学文艺, that kept Chinese SF alive through the 1980s and launched Liu Cixin, Wang Jinkang and Han Song.",
+   "idea_zh": "1979 年创刊于成都，前身为《科学文艺》，熬过了八十年代的低谷，培养出刘慈欣、王晋康、韩松等几代作者；主办银河奖。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "liu-2008-three-body-problem",
+   "title": "三体 (The Three-Body Problem)",
+   "year": 2006,
+   "authors": "刘慈欣 (Liu Cixin)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "科幻世界",
+   "source_url": "https://openlibrary.org/works/OL16314245W",
+   "idea_en": "A physicist's signal from the Cultural Revolution answers a civilisation of three suns; serialised 2006, the first translated novel to win the Hugo (2015).",
+   "idea_zh": "文革中的一次天文发射，引来三颗太阳下挣扎的三体文明；2006 年在《科幻世界》连载，2008 年出书，2015 年成为首部获雨果奖的翻译长篇。",
+   "lenses": [
+    "chinese",
+    "space"
+   ],
+   "description": "The first volume of the Remembrance of Earth's Past trilogy starts in the Cultural Revolution and ends with an alien fleet four centuries away. Its scale and cold game theory set the terms for Chinese SF after 2006, and Ken Liu's translation (2014) carried it to the world.",
+   "description_zh": "“地球往事”三部曲第一部，从文革写起，以四百年后抵达的外星舰队作结。它的宏大尺度与冷峻的博弈逻辑，界定了 2006 年以后的中国科幻；刘宇昆的英译本（2014）把它带向世界。",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/10526598-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of 三体 (The Three-Body Problem) (2008)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL16314245W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-18"
+  },
+  {
+   "id": "liu-2008-dark-forest",
+   "title": "三体II：黑暗森林 (The Dark Forest)",
+   "year": 2008,
+   "authors": "刘慈欣 (Liu Cixin)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "重庆出版社",
+   "source_url": "https://openlibrary.org/works/OL16314245W",
+   "idea_en": "Proposes the dark forest: a universe where every civilisation hides, because any that reveals itself is destroyed.",
+   "idea_zh": "提出“黑暗森林”法则：宇宙中每个文明都是带枪的猎人，暴露即被消灭，于是人人隐藏。这一设想已成为讨论费米悖论与国际关系的常用比喻。",
+   "lenses": [
+    "chinese",
+    "space"
+   ],
+   "concept": "dark forest",
+   "concept_zh": "黑暗森林",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/10526598-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of 三体II：黑暗森林 (The Dark Forest) (2008)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL16314245W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "The Dark Forest (The Three-Body Problem Series Book 2)",
+     "authors": [
+      "刘慈欣"
+     ],
+     "year": 2008,
+     "url": "https://openlibrary.org/works/OL16314245W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "liu-2010-death-s-end",
+   "title": "三体III：死神永生 (Death's End)",
+   "year": 2010,
+   "authors": "刘慈欣 (Liu Cixin)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "重庆出版社",
+   "source_url": "https://openlibrary.org/works/OL17610507W",
+   "idea_en": "Ends the trilogy at the heat death of the universe, with the 'dimensional strike' that flattens the solar system into two dimensions.",
+   "idea_zh": "三部曲终章，一直写到宇宙的终结；“二向箔”将太阳系压成二维，“降维打击”由此成为中文里的常用语。",
+   "lenses": [
+    "chinese",
+    "space"
+   ],
+   "concept": "dimensional strike",
+   "concept_zh": "降维打击",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/7893958-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of 三体III：死神永生 (Death's End) (2010)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL17610507W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Death's End (The Three-Body Problem Series Book 3)",
+     "authors": [
+      "刘慈欣"
+     ],
+     "year": 2010,
+     "url": "https://openlibrary.org/works/OL17610507W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "liu-2000-wandering-earth",
+   "title": "流浪地球 (The Wandering Earth)",
+   "year": 2000,
+   "authors": "刘慈欣 (Liu Cixin)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "科幻世界",
+   "source_url": "https://en.wikipedia.org/wiki/The_Wandering_Earth_(novella)",
+   "idea_en": "As the Sun nears its end, humanity fits the Earth with giant engines and drives it out of the solar system: escape as a collective, centuries-long labour.",
+   "idea_zh": "太阳即将毁灭，人类给地球装上巨型发动机，带着整颗星球流亡；把“逃离”写成一项延续数百年的集体工程，2019 年改编为电影。",
+   "lenses": [
+    "chinese",
+    "space",
+    "ecology"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "wikipedia 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "The Wandering Earth (novella)",
+     "year": 2001,
+     "description": "Novella by Cixin Liu"
+    }
+   }
+  },
+  {
+   "id": "liu-1999-with-her-eyes",
+   "title": "带上她的眼睛 (With Her Eyes)",
+   "year": 1999,
+   "authors": "刘慈欣 (Liu Cixin)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "科幻世界",
+   "source_url": "",
+   "idea_en": "A man carries the remote 'eyes' of a young woman on holiday, and learns she is trapped for ever in a ship at the Earth's core.",
+   "idea_zh": "主人公带着一位姑娘的“眼睛”去草原度假，后来才知道她被永远困在了地心的飞船里；温柔的笔调写出宏大的孤独。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "liu-2001-micro-age",
+   "title": "微纪元 (The Micro-Age)",
+   "year": 2001,
+   "authors": "刘慈欣 (Liu Cixin)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "科幻世界",
+   "source_url": "https://sf-encyclopedia.com/entry/liu_cixin",
+   "idea_en": "Facing a solar flare, humanity shrinks itself to microscopic size and survives as a carefree civilisation of tiny people.",
+   "idea_zh": "为了躲过太阳闪烁，人类把自己缩小到微米尺度，在新的“微纪元”里无忧无虑地生活；以缩小而非扩张作为文明的出路。",
+   "lenses": [
+    "chinese",
+    "bio"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page, sf-encyclopedia(Liu Cixin) 2026-12-18",
+   "_check": {
+    "page_title": "SFE: Liu Cixin",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "liu-2002-sun-china",
+   "title": "中国太阳 (Sun of China)",
+   "year": 2002,
+   "authors": "刘慈欣 (Liu Cixin)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "科幻世界",
+   "source_url": "",
+   "idea_en": "A migrant worker who cleans skyscraper windows ends up cleaning an orbital mirror that controls China's weather, then flies out to the stars.",
+   "idea_zh": "从农村来的“蜘蛛人”成了擦洗“中国太阳”——一面调节气候的轨道反射镜——的工人，最后飞向星际；普通人的上升之路。",
+   "lenses": [
+    "chinese",
+    "space",
+    "ecology"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "liu-2003-poetry-cloud",
+   "title": "诗云 (The Poetry Cloud)",
+   "year": 2003,
+   "authors": "刘慈欣 (Liu Cixin)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "科幻世界",
+   "source_url": "https://sf-encyclopedia.com/entry/liu_cixin",
+   "idea_en": "A godlike alien turns the solar system into a cloud of storage to write every possible poem, and still cannot surpass Li Bai.",
+   "idea_zh": "神一般的外星技术把太阳系变成存储云，穷举所有可能的诗句，却仍写不出超越李白的诗：技术与艺术的寓言。",
+   "lenses": [
+    "chinese",
+    "ai"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page, sf-encyclopedia(Liu Cixin) 2026-12-18",
+   "_check": {
+    "page_title": "SFE: Liu Cixin",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "liu-2003-supernova-era",
+   "title": "超新星纪元 (Supernova Era)",
+   "year": 2003,
+   "authors": "刘慈欣 (Liu Cixin)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "作家出版社",
+   "source_url": "https://openlibrary.org/works/OL26502955W",
+   "idea_en": "A supernova's radiation will kill everyone over thirteen, so the adults hand the country over to its children.",
+   "idea_zh": "超新星辐射将杀死所有十三岁以上的人，大人们只能在一年内把国家交给孩子；一部关于代际交接与权力游戏的小说。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/14759093-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of 超新星纪元 (Supernova Era) (2019)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL26502955W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Supernova Era",
+     "authors": [
+      "刘慈欣"
+     ],
+     "year": 2019,
+     "url": "https://openlibrary.org/works/OL26502955W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "liu-2004-ball-lightning",
+   "title": "球状闪电 (Ball Lightning)",
+   "year": 2004,
+   "authors": "刘慈欣 (Liu Cixin)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "四川科学技术出版社",
+   "source_url": "https://openlibrary.org/works/OL38026317W",
+   "idea_en": "A physicist's obsession with ball lightning leads to macro-atoms and a weapon of the quantum state: a prequel in spirit to the Three-Body world.",
+   "idea_zh": "一位物理学者对球状闪电的执念，揭开了“宏原子”与量子态武器的秘密；可视为三体世界的前传。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Ball Lightning",
+     "authors": [
+      "刘慈欣",
+      "Joel Martinsen"
+     ],
+     "year": 2018,
+     "url": "https://openlibrary.org/works/OL38026317W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "wang-1993-adam-s-regression",
+   "title": "亚当回归 (Adam's Regression)",
+   "year": 1993,
+   "authors": "王晋康 (Wang Jinkang)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "科幻世界",
+   "source_url": "https://sf-encyclopedia.com/entry/wang_jinkang",
+   "idea_en": "An astronaut returns after two centuries to a humanity that has wired second brains into itself: the debut of China's foremost writer of biological SF.",
+   "idea_zh": "宇航员两百年后回到地球，发现人类已植入“第二智能”；这是王晋康 44 岁的处女作，开启了他以生物伦理为核心的“新古典主义”科幻。",
+   "lenses": [
+    "chinese",
+    "bio",
+    "ai"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page, sf-encyclopedia(Wang Jinkang) 2026-12-18",
+   "_check": {
+    "page_title": "SFE: Wang Jinkang",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "wang-1997-seven-layers",
+   "title": "七重外壳 (Seven Layers)",
+   "year": 1997,
+   "authors": "王晋康 (Wang Jinkang)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "科幻世界",
+   "source_url": "https://sf-encyclopedia.com/entry/wang_jinkang",
+   "idea_en": "A Chinese visitor passes through seven nested virtual realities in America and can no longer tell which one is real.",
+   "idea_zh": "一位中国青年在美国体验七重嵌套的虚拟现实，最后再也分不清哪一层才是真实：九十年代中文科幻对 VR 的先声。",
+   "lenses": [
+    "chinese",
+    "hci"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page, sf-encyclopedia(Wang Jinkang) 2026-12-18",
+   "_check": {
+    "page_title": "SFE: Wang Jinkang",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "wang-2005-reincarnated-giant",
+   "title": "转生的巨人 (The Reincarnated Giant)",
+   "year": 2005,
+   "authors": "王晋康 (Wang Jinkang)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "科幻世界",
+   "source_url": "https://sf-encyclopedia.com/entry/wang_jinkang",
+   "idea_en": "A tycoon has his brain moved into a newborn's body, which never stops growing: a fable of capital that eats without limit.",
+   "idea_zh": "一位富豪把大脑移植进新生婴儿体内，身体却无止境地长大，吞噬一切；一则关于资本无限扩张的寓言，英文选集即以此为名。",
+   "lenses": [
+    "chinese",
+    "bio"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page, sf-encyclopedia(Wang Jinkang) 2026-12-18",
+   "_check": {
+    "page_title": "SFE: Wang Jinkang",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "wang-2007-ant-life",
+   "title": "蚁生 (Ant Life)",
+   "year": 2007,
+   "authors": "王晋康 (Wang Jinkang)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "福建少儿出版社",
+   "source_url": "https://sf-encyclopedia.com/entry/wang_jinkang",
+   "idea_en": "During the Cultural Revolution a rusticated youth sprays villagers with an altruism serum from ants, and the perfect commune that follows falls apart.",
+   "idea_zh": "文革知青把从蚂蚁身上提取的“利他素”喷洒到农场众人身上，造出一个无私的乌托邦，又眼看它崩塌；对改造人性的反思。",
+   "lenses": [
+    "chinese",
+    "bio"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page, sf-encyclopedia(Wang Jinkang) 2026-12-18",
+   "_check": {
+    "page_title": "SFE: Wang Jinkang",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "han-1991-gravestone-universe",
+   "title": "宇宙墓碑 (Gravestone of the Universe)",
+   "year": 1991,
+   "authors": "韩松 (Han Song)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "幻象",
+   "source_url": "https://sf-encyclopedia.com/entry/han_song",
+   "idea_en": "A man searches for the tombs that humanity built on other planets during its age of expansion: Han Song's first success, printed in Taiwan.",
+   "idea_zh": "一个人追寻人类星际扩张时代在各个星球上留下的墓碑；韩松的成名作，最初刊于台湾的《幻象》杂志，多年后才在大陆出版。",
+   "lenses": [
+    "chinese",
+    "space"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page, sf-encyclopedia(Han Song) 2026-12-18",
+   "_check": {
+    "page_title": "SFE: Han Song",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "han-2001-mars-shines-america",
+   "title": "火星照耀美国 (Mars Shines on America)",
+   "year": 2001,
+   "authors": "韩松 (Han Song)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://sf-encyclopedia.com/entry/han_song",
+   "idea_en": "In 2066 a young Chinese man travels across a broken, declining United States: a Sinocentric future, with Red Star Over China turned around.",
+   "idea_zh": "2066 年，一位中国青年穿越衰落分裂的美国；倒转《西行漫记》视角的“中国中心”未来，书中写到的纽约世贸中心遇袭早于 9·11。",
+   "lenses": [
+    "chinese",
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page, sf-encyclopedia(Han Song) 2026-12-18",
+   "_check": {
+    "page_title": "SFE: Han Song",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "han-2004-red-ocean",
+   "title": "红色海洋 (Red Ocean)",
+   "year": 2004,
+   "authors": "韩松 (Han Song)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://sf-encyclopedia.com/entry/han_song",
+   "idea_en": "Engineered humans retreat into the sea after the land is ruined, and replay Chinese history under water.",
+   "idea_zh": "陆地毁坏后，被改造的人类退入海洋，在水下重演一遍中国历史；韩松最庞大、最晦涩的长篇之一。",
+   "lenses": [
+    "chinese",
+    "ecology"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page, sf-encyclopedia(Han Song) 2026-12-18",
+   "_check": {
+    "page_title": "SFE: Han Song",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "han-2007-my-fatherland-does-not",
+   "title": "我的祖国不做梦 (My Fatherland Does Not Dream)",
+   "year": 2007,
+   "authors": "韩松 (Han Song)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://sf-encyclopedia.com/entry/han_song",
+   "idea_en": "A state drugs its citizens to make them work harder and to erase what they might remember.",
+   "idea_zh": "国家给国民服药，让他们不知疲倦地劳动，并抹去他们可能记起的一切；发表后即遭封禁，在网上流传。",
+   "lenses": [
+    "chinese",
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page, sf-encyclopedia(Han Song) 2026-12-18",
+   "_check": {
+    "page_title": "SFE: Han Song",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "han-2010-subway",
+   "title": "地铁 (Subway)",
+   "year": 2010,
+   "authors": "韩松 (Han Song)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "上海人民出版社",
+   "source_url": "https://sf-encyclopedia.com/entry/han_song",
+   "idea_en": "Linked stories in which Beijing's metro becomes a place of mutation and disappearance: the modern city read as a nightmare.",
+   "idea_zh": "一组相互勾连的故事，北京地铁成了变异与失踪之地；把高速现代化写成梦魇，其后又有《高铁》《轨道》。",
+   "lenses": [
+    "chinese",
+    "city"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page, sf-encyclopedia(Han Song) 2026-12-18",
+   "_check": {
+    "page_title": "SFE: Han Song",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "han-2016-hospital",
+   "title": "医院 (Hospital)",
+   "year": 2016,
+   "authors": "韩松 (Han Song)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "上海文艺出版社",
+   "source_url": "https://sf-encyclopedia.com/entry/han_song",
+   "idea_en": "A whole society turned into one hospital, where to live is to be a patient: the first of a trilogy (2016–18).",
+   "idea_zh": "整个社会变成一座医院，活着就是当病人；“医院三部曲”第一部，2023 年出版英译本。",
+   "lenses": [
+    "chinese",
+    "ai",
+    "bio"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "page, sf-encyclopedia(Han Song) 2026-12-18",
+   "_check": {
+    "page_title": "SFE: Han Song",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "zhao-1999-jocasta",
+   "title": "伊俄卡斯达 (Jocasta)",
+   "year": 1999,
+   "authors": "赵海虹 (Zhao Haihong)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "科幻世界",
+   "source_url": "https://sf-encyclopedia.com/entry/zhao_haihong",
+   "idea_en": "A Yinhe Award winner by a landslide in 1999, its title borrowed from Oedipus' mother, from the first woman to dominate the prize.",
+   "idea_zh": "1999 年以压倒性票数获银河奖，篇名取自俄狄浦斯之母；赵海虹由此成为第一位连续主导银河奖的女作家。",
+   "lenses": [
+    "chinese",
+    "feminist"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page, sf-encyclopedia(Zhao Haihong) 2026-12-18",
+   "_check": {
+    "page_title": "SFE: Zhao Haihong",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "chen-2013-waste-tide",
+   "title": "荒潮 (Waste Tide)",
+   "year": 2013,
+   "authors": "陈楸帆 (Chen Qiufan)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "长江文艺出版社",
+   "source_url": "https://openlibrary.org/works/OL20159299W",
+   "idea_en": "Migrant workers sort the world's e-waste on Silicon Isle until a poisoned 'waste girl' becomes a cyborg: China's 'science-fiction realism' in novel form.",
+   "idea_zh": "硅屿上的外来劳工为全世界拆解电子垃圾，被毒害的“垃圾人”小米变成赛博格；陈楸帆以此实践他所说的“科幻现实主义”。",
+   "lenses": [
+    "chinese",
+    "ecology"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8804529-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of 荒潮 (Waste Tide) (2019)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20159299W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-18"
+  },
+  {
+   "id": "chen-2006-fish-lijiang",
+   "title": "丽江的鱼儿们 (The Fish of Lijiang)",
+   "year": 2006,
+   "authors": "陈楸帆 (Chen Qiufan)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "科幻世界",
+   "source_url": "https://clarkesworldmagazine.com/chen_08_11/",
+   "idea_en": "A worker sent to Lijiang to recover finds that the tourist town runs on engineered time and synthetic calm.",
+   "idea_zh": "被派到丽江“疗养”的白领发现，这座旅游小城靠调控时间与人造的宁静运转；一个关于加速社会的寓言。",
+   "lenses": [
+    "chinese",
+    "city"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page(bot-wall), sf-encyclopedia(Chen Qiufan) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "chen-2009-year-rat",
+   "title": "鼠年 (The Year of the Rat)",
+   "year": 2009,
+   "authors": "陈楸帆 (Chen Qiufan)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "科幻世界",
+   "source_url": "https://sf-encyclopedia.com/entry/chen_qiufan",
+   "idea_en": "Unemployed graduates are drafted to hunt escaped genetically engineered rats bred for export.",
+   "idea_zh": "找不到工作的大学生被征召去猎杀逃出实验室的出口转基因鼠；对扩招、就业与发展主义的冷峻讽刺。",
+   "lenses": [
+    "chinese",
+    "bio"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page, sf-encyclopedia(Chen Qiufan) 2026-12-18",
+   "_check": {
+    "page_title": "SFE: Chen Qiufan",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "lee-2021-ai-2041-ten-visions",
+   "title": "AI 2041: Ten Visions for Our Future",
+   "year": 2021,
+   "authors": "Kai-Fu Lee, Chen Qiufan",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "book",
+   "venue": "Currency",
+   "source_url": "https://openlibrary.org/works/OL25089156W",
+   "idea_en": "Ten stories by Chen Qiufan paired with Kai-Fu Lee's analyses of AI technologies twenty years out.",
+   "idea_zh": "陈楸帆的十个故事，配以李开复对二十年后 AI 技术的分析；中文版名《AI 未来进行式》。",
+   "also": [
+    "ai",
+    "sfmethod"
+   ],
+   "lenses": [
+    "ai",
+    "chinese"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/11968134-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of AI 2041: Ten Visions for Our Future (2021)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL25089156W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "hao-2014-folding-beijing",
+   "title": "北京折叠 (Folding Beijing)",
+   "year": 2014,
+   "authors": "郝景芳 (Hao Jingfang)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Folding_Beijing",
+   "idea_en": "A Beijing that folds into three spaces for three classes on a 48-hour cycle: inequality made into architecture. Hugo Award 2016.",
+   "idea_zh": "北京按 48 小时周期翻转折叠，三个阶层分享不同的时间与空间；把贫富分化写成城市结构，2016 年获雨果奖最佳中短篇。",
+   "lenses": [
+    "chinese",
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [],
+   "verified": "wikipedia 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Folding Beijing",
+     "year": 2014,
+     "description": "Novelette by Hao Jingfang"
+    }
+   }
+  },
+  {
+   "id": "hao-2012-vagabonds",
+   "title": "流浪苍穹 (Vagabonds)",
+   "year": 2012,
+   "authors": "郝景芳 (Hao Jingfang)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "新星出版社",
+   "source_url": "https://sf-encyclopedia.com/entry/hao_jingfang",
+   "idea_en": "Young Martians sent to study on Earth come home caught between two systems, the archive-state of Mars and Earth's market.",
+   "idea_zh": "一群火星少年被送到地球留学，归来后夹在两种制度之间：火星的档案式计划社会与地球的市场社会。",
+   "also": [
+    "utopia"
+   ],
+   "lenses": [
+    "chinese",
+    "space",
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page, sf-encyclopedia(Hao Jingfang) 2026-12-18",
+   "_check": {
+    "page_title": "SFE: Hao Jingfang",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "xia-2004-demon-enslaving-flask",
+   "title": "关妖精的瓶子 (The Demon-Enslaving Flask)",
+   "year": 2004,
+   "authors": "夏笳 (Xia Jia)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "科幻世界",
+   "source_url": "https://sf-encyclopedia.com/entry/xia_jia",
+   "idea_en": "Maxwell's demon is caught in a bottle: a playful fable of physics that won Xia Jia her first Yinhe Award.",
+   "idea_zh": "麦克斯韦妖被关进了瓶子；以童话笔法写物理学的思想实验，夏笳凭此获得第一个银河奖。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page, sf-encyclopedia(Xia Jia) 2026-12-18",
+   "_check": {
+    "page_title": "SFE: Xia Jia",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "xia-2010-hundred-ghosts-parade-tonight",
+   "title": "百鬼夜行街 (A Hundred Ghosts Parade Tonight)",
+   "year": 2010,
+   "authors": "夏笳 (Xia Jia)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "科幻世界",
+   "source_url": "https://clarkesworldmagazine.com/xia_02_12/",
+   "idea_en": "A boy grows up among the robot ghosts of a theme park built from Chinese ghost stories, and learns what he is.",
+   "idea_zh": "男孩在一条以聊斋鬼怪为主题的游乐街上长大，身边的“鬼”都是机器，最后他发现了自己的身份；夏笳“稀饭科幻”的代表作。",
+   "lenses": [
+    "chinese",
+    "ai"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page(bot-wall), sf-encyclopedia(Xia Jia) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "tang-2015-person-who-saw-cetus",
+   "title": "看见鲸鱼座的人 (The Person Who Saw Cetus)",
+   "year": 2015,
+   "authors": "糖匪 (Tang Fei)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://clarkesworldmagazine.com/tang_05_17/",
+   "idea_en": "A fable told as a fairy tale about a man who sees the constellation Cetus, by a writer who blurs SF, fable and the literary.",
+   "idea_zh": "一个看见鲸鱼座的人的故事，以童话的口吻讲述；糖匪的写作模糊了科幻、寓言与纯文学的边界。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page(bot-wall), sf-encyclopedia(Tang Fei) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "zhang-2012-ether",
+   "title": "以太 (Ether)",
+   "year": 2012,
+   "authors": "张冉 (Zhang Ran)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://clarkesworldmagazine.com/zhang_01_15/",
+   "idea_en": "In a censored near-future China, strangers trade forbidden messages by finger-writing on each other's palms.",
+   "idea_zh": "在言论受控的近未来，陌生人在彼此掌心用手指写字传递消息；关于审查与信任的隐喻。",
+   "lenses": [
+    "chinese",
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page(bot-wall), clarkesworld(Ether) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "liu-2016-invisible-planets",
+   "title": "Invisible Planets: Contemporary Chinese Science Fiction in Translation",
+   "year": 2016,
+   "authors": "Ken Liu (ed. and tr.)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "book",
+   "venue": "Tor Books",
+   "source_url": "https://openlibrary.org/works/OL19385981W",
+   "idea_en": "Thirteen stories by seven writers, from Chen Qiufan to Liu Cixin, with essays: the anthology that introduced contemporary Chinese SF to English readers.",
+   "idea_zh": "刘宇昆编译，收录七位作家的十三篇小说与三篇评论，是英语读者认识中国当代科幻的第一本选集。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8496280-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Invisible Planets: Contemporary Chinese Science Fiction in Translation (2016)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19385981W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "liu-2019-broken-stars-contemporary-chinese",
+   "title": "Broken Stars: Contemporary Chinese Science Fiction in Translation",
+   "year": 2019,
+   "authors": "Ken Liu (ed. and tr.)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "book",
+   "venue": "Tor Books",
+   "source_url": "https://openlibrary.org/works/OL19794391W",
+   "idea_en": "Ken Liu's second anthology: sixteen stories, from Baoshu's history-in-reverse to Han Song's trains, with three essays.",
+   "idea_zh": "刘宇昆编译的第二部选集，收十六篇小说，从宝树倒流的历史到韩松的列车，附三篇评论。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8597941-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Broken Stars: Contemporary Chinese Science Fiction in Translation (2019)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19794391W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "chen-2022-way-spring-arrives-other",
+   "title": "The Way Spring Arrives and Other Stories",
+   "year": 2022,
+   "authors": "Yu Chen, Regina Kanyu Wang (eds.)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "book",
+   "venue": "Tordotcom",
+   "source_url": "https://openlibrary.org/works/OL24509165W",
+   "idea_en": "Chinese SF and fantasy written, edited and translated almost entirely by women and nonbinary creators.",
+   "idea_zh": "陈宇与王侃瑜主编，几乎全部由女性与非二元性别的作者、译者完成的中文科幻与奇幻选集。",
+   "lenses": [
+    "chinese",
+    "feminist"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/11134337-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Way Spring Arrives and Other Stories (2022)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL24509165W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "ni-1964-blue-blooded-people",
+   "title": "蓝血人 (The Blue-Blooded People)",
+   "year": 1964,
+   "authors": "倪匡 (Ni Kuang)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "明报",
+   "source_url": "https://sf-encyclopedia.com/entry/ni_kuang",
+   "idea_en": "A blue-blooded man from Saturn stranded on Earth: the first alien of the Wisely series, which made SF a mass genre in Hong Kong.",
+   "idea_zh": "一个流落地球的土星人有着蓝色的血；卫斯理系列中第一个外星人故事，连载于《明报》，让科幻在香港成为大众读物。",
+   "lenses": [
+    "chinese",
+    "space"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "page, sf-encyclopedia(Ni Kuang) 2026-12-18",
+   "_check": {
+    "page_title": "SFE: Ni Kuang",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "chi-1996-membranes",
+   "title": "膜 (The Membranes)",
+   "year": 1996,
+   "authors": "纪大伟 (Chi Ta-wei)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://sf-encyclopedia.com/entry/chi_ta-wei",
+   "idea_en": "In 2100, humanity lives under the sea after the ozone layer fails; a skin-care technician discovers what her own body is. A founding text of queer Taiwanese SF.",
+   "idea_zh": "2100 年臭氧层消失，人类迁居海底，美容师默默逐渐发现自己身体的真相；台湾酷儿科幻的经典，2021 年出版英译本。",
+   "lenses": [
+    "chinese",
+    "feminist",
+    "bio"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "page, sf-encyclopedia(Chi Ta-wei) 2026-12-18",
+   "_check": {
+    "page_title": "SFE: Chi Ta-wei",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "wu-2011-man-with-compound-eyes",
+   "title": "复眼人 (The Man with the Compound Eyes)",
+   "year": 2011,
+   "authors": "吴明益 (Wu Ming-yi)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "夏日出版",
+   "source_url": "",
+   "idea_en": "A floating island of rubbish strikes the east coast of Taiwan, bringing a boy from a vanished island: ecological fiction between myth and SF.",
+   "idea_zh": "巨大的垃圾涡流撞上台湾东海岸，带来一个来自消失岛屿的少年；在神话与科幻之间书写生态灾难。",
+   "lenses": [
+    "chinese",
+    "ecology",
+    "indigenous"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "lem-1981-golem-xiv",
+   "title": "Golem XIV",
+   "year": 1981,
+   "authors": "Stanisław Lem",
+   "field": "sflit",
+   "sub": "world",
+   "kind": "fiction",
+   "venue": "Wydawnictwo Literackie",
+   "source_url": "https://openlibrary.org/works/OL15335831W",
+   "idea_en": "Lectures delivered to humans by a military supercomputer that has outgrown its makers.",
+   "idea_zh": "一台超越了创造者的军用超级计算机给人类做的讲座。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/12911035-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Golem XIV (1981)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL15335831W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-18"
+  },
+  {
+   "id": "bogdanov-1908-red-star",
+   "title": "Red Star",
+   "year": 1908,
+   "authors": "Alexander Bogdanov",
+   "field": "sflit",
+   "sub": "world",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL9357353W",
+   "idea_en": "A Bolshevik travels to a communist Mars: the first Russian socialist utopia in SF.",
+   "idea_zh": "一位布尔什维克前往共产主义火星：俄国第一部科幻社会主义乌托邦。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F_%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D0%B0.jpg",
+     "kind": "photo",
+     "credit": "A. A. Bogdanov",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F_%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D0%B0.jpg"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/5045145-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Red Star (1984)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL9357353W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-18"
+  },
+  {
+   "id": "abe-1959-inter-ice-age-4",
+   "title": "Inter Ice Age 4",
+   "year": 1959,
+   "authors": "Kōbō Abe",
+   "field": "sflit",
+   "sub": "world",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Inter_Ice_Age_4",
+   "idea_en": "A Japanese prediction machine forecasts a flooded future and humans engineered to live underwater.",
+   "idea_zh": "一台日本预言机预测到被淹没的未来，以及被改造成能在水下生活的人类。",
+   "also": [
+    "theory"
+   ],
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Inter Ice Age 4",
+     "year": 1959,
+     "description": "1959 novel by Kobo Abe"
+    }
+   }
+  },
+  {
+   "id": "lem-1961-solaris",
+   "title": "Solaris",
+   "year": 1961,
+   "authors": "Stanisław Lem",
+   "field": "sflit",
+   "sub": "world",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL109524W",
+   "idea_en": "A living ocean that cannot be understood: the limits of human cognition before the truly alien.",
+   "idea_zh": "一片无法被理解的活海洋：面对真正的异类，人类认知的极限。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Solaris%2C_various_editions_02.jpg/1280px-Solaris%2C_various_editions_02.jpg",
+     "kind": "photo",
+     "credit": "HTO",
+     "licence": "CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Solaris,_various_editions_02.jpg"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/12313764-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Solaris (1961)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL109524W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-18"
+  },
+  {
+   "id": "strugatsky-1972-roadside-picnic",
+   "title": "Roadside Picnic",
+   "year": 1972,
+   "authors": "Arkady Strugatsky, Boris Strugatsky",
+   "field": "sflit",
+   "sub": "world",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL7967812W",
+   "idea_en": "Stalkers scavenge alien debris left in the Zone after a visitation.",
+   "idea_zh": "“潜行者”在“禁区”里搜寻外星来访后留下的物件。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/6752719-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Roadside Picnic (1978)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL7967812W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-18"
+  },
+  {
+   "id": "komatsu-1973-japan-sinks",
+   "title": "日本沈没 (Japan Sinks)",
+   "year": 1973,
+   "authors": "小松左京 (Sakyo Komatsu)",
+   "field": "sflit",
+   "sub": "world",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Japan_Sinks",
+   "idea_en": "Geological catastrophe sinks Japan: a disaster novel as national thought experiment.",
+   "idea_zh": "地质灾难使日本沉没：作为国家思想实验的灾难小说。",
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Japan Sinks",
+     "year": 1973,
+     "description": "1973 novel written by Sakyo Komatsu"
+    }
+   }
+  },
+  {
+   "id": "beukes-2010-zoo-city",
+   "title": "Zoo City",
+   "year": 2010,
+   "authors": "Lauren Beukes",
+   "field": "sflit",
+   "sub": "world",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://openlibrary.org/works/OL14981524W",
+   "idea_en": "In Johannesburg, criminals are bonded to animal familiars.",
+   "idea_zh": "在约翰内斯堡，罪犯与动物“魔宠”绑定在一起。",
+   "lenses": [
+    "black",
+    "city"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Lauren_Beukes_and_Tytti_Viinikainen_02.jpg/1280px-Lauren_Beukes_and_Tytti_Viinikainen_02.jpg",
+     "kind": "photo",
+     "credit": "Johan Jönsson (Julle)",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Lauren_Beukes_and_Tytti_Viinikainen_02.jpg"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/6667498-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Zoo City (2010)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL14981524W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-18"
+  },
+  {
+   "id": "itoh-2008-harmony",
+   "title": "ハーモニー (Harmony)",
+   "year": 2008,
+   "authors": "伊藤計劃 (Project Itoh)",
+   "field": "sflit",
+   "sub": "world",
+   "kind": "fiction",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Project_Itoh",
+   "idea_en": "A medical utopia of total health surveillance and the end of consciousness.",
+   "idea_zh": "一个全面健康监控的医疗乌托邦，以及意识的终结。",
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Project Itoh",
+     "year": null,
+     "description": "Japanese fiction writer"
+    }
+   }
+  }
+ ],
+ "people": [],
+ "events": [],
+ "concepts": [],
+ "distinctions": [],
+ "models": [],
+ "methods": [],
+ "qualities": [],
+ "meta": {},
+ "leads": [],
+ "dropped": []
+}

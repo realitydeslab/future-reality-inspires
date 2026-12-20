@@ -1,0 +1,521 @@
+{
+ "johnson-2011-science-fiction-prototyping-designing": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "johnson-2009-science-fiction-prototypes-how": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "johnson-2021-threatcasting": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "singer-2015-ghost-fleet-novel-next": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Ghost Fleet (novel)"
+  }
+ ],
+ "graham-2013-exploring-business-visions-using": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "burnamfink-2015-creating-narrative-scenarios-science": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kymalainen-2016-science-fiction-prototypes-as": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "merrie-2018-radical-ocean-futures-scenario": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "burton-2018-how-teach-computer-ethics": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "jordan-2018-exploring-referral-usage-science": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "mubin-2019-reflecting-presence-science-fiction": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "schmitz-2008-survey-human-computer-interaction": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kohno-2011-science-fiction-prototyping-security": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "mubin-2015-science-fiction-reality-hci": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "jordan-2017-fiction-computer-science-qualitative": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "shaw-2017-fiction-as-method": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "Macbeth",
+     [
+      "William Shakespeare"
+     ],
+     1508
+    ],
+    [
+     "Romeo and Juliet, 1750",
+     [
+      "William Shakespeare"
+     ],
+     1750
+    ],
+    [
+     "Mass communication research methods",
+     [
+      "Anders Hansen"
+     ],
+     2009
+    ]
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "berg-2019-future-tense-fiction-stories": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": []
+  }
+ ],
+ "xprize-2017-xprize-science-fiction-advisory": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ghalayini-2019-palestine-100-stories-from": [
+  {
+   "what": "year",
+   "mine": 2019,
+   "openlibrary": 2021,
+   "ol": "https://openlibrary.org/works/OL24530859W"
+  }
+ ],
+ "rahwan-2025-science-fiction-science-method": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "rahwan-2019-machine-behaviour": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kobis-2021-bad-machines-corrupt-good": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bonnefon-2016-social-dilemma-autonomous-vehicles": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "shariff-2017-psychological-roadblocks-adoption-self": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "awad-2018-moral-machine-experiment": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "awad-2020-drivers-are-blamed-more": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "rothenbucher-2016-ghost-driver-field-study": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "faulhaber-2019-human-decisions-moral-dilemmas": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "dietvorst-2015-algorithm-aversion-people-erroneously": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "logg-2019-algorithm-appreciation-people-prefer": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bigman-2018-people-are-averse-machines": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "longoni-2019-resistance-medical-artificial-intelligence": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "crandall-2018-cooperating-with-machines": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ishowooloko-2019-behavioural-evidence-transparencyefficiency-tradeoff": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "karpus-2021-algorithm-exploitation-humans-are": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kobis-2021-artificial-intelligence-versus-maya": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "vonschenk-2024-lie-detection-algorithms-disrupt": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kobis-2025-delegation-artificial-intelligence-can": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "jones-2025-large-language-models-pass": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "slater-2006-virtual-reprise-stanley-milgram": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "yee-2007-proteus-effect-effect-transformed": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "navarrete-2012-virtual-morality-emotion-action": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "francis-2016-virtual-morality-transitioning-from": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "banakou-2013-illusory-ownership-virtual-child": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ahn-2014-short-long-term-effects": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "slater-2016-enhancing-our-lives-with": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "markowitz-2018-immersive-virtual-reality-field": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ersnerhershfield-2009-saving-future-self-neural": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "vangelder-2013-vividness-future-self-predicts": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "peters-2010-episodic-future-thinking-reduces": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "debrigard-2010-if-you-like-it": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "laakasuo-2018-what-makes-people-approve": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "meyer-2023-public-views-polygenic-screening": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "argyle-2023-out-one-many-using": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "horton-2023-large-language-models-as": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "aher-2023-using-large-language-models": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "dillion-2023-can-ai-language-models": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "hauser-2014-cooperating-with-future": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kamijo-2017-negotiating-with-future-incorporating": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kangas-2021-experimenting-with-unconditional-basic": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "global-2022-4-day-week-uk": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "green-2000-role-transportation-persuasiveness-public": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "jones-2018-it-s-end-world": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "schneidermayerson-2018-influence-climate-fiction-empirical": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "mitchell-1989-back-future-temporal-perspective": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kuhn-1996-confidence-uncertainty-judgmental-forecasting": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "phadnis-2015-effect-scenario-planning-field": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ahvenharju-2018-five-dimensions-futures-consciousness": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "lalot-2020-aware-future-development-validation": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "person:brian-david-johnson": [
+  {
+   "what": "person-wiki",
+   "title": "Brian David Johnson",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:p-w-singer": [
+  {
+   "what": "person-wiki",
+   "title": "P. W. Singer",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:august-cole": [
+  {
+   "what": "person-wiki",
+   "title": "August Cole",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:ed-finn": [
+  {
+   "what": "person-wiki",
+   "title": "Ed Finn",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:henry-gee": [
+  {
+   "what": "person-wiki",
+   "title": "Henry Gee",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:karl-schroeder": [
+  {
+   "what": "person-wiki",
+   "title": "Karl Schroeder",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:madeline-ashby": [
+  {
+   "what": "person-wiki",
+   "title": "Madeline Ashby",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:arlan-andrews": [
+  {
+   "what": "person-wiki",
+   "title": "Arlan Andrews",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:iyad-rahwan": [
+  {
+   "what": "person-wiki",
+   "title": "Iyad Rahwan",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:jean-francois-bonnefon": [
+  {
+   "what": "person-wiki",
+   "title": "Jean-François Bonnefon",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:azim-shariff": [
+  {
+   "what": "person-wiki",
+   "title": "Azim Shariff",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:nils-kobis": [
+  {
+   "what": "person-wiki",
+   "title": "Nils Köbis",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:jeremy-bailenson": [
+  {
+   "what": "person-wiki",
+   "title": "Jeremy Bailenson",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:vic-callaghan": [
+  {
+   "what": "person-wiki",
+   "title": "Vic Callaghan",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ]
+}

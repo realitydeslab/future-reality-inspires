@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">The futures cone: nested classes of futures opening from the present (after Voros 2017)</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <rect class="f0" x="130" y="28" width="646" height="412" rx="6"/>
+  <path class="ln-dash" d="M130 240L650 40A16 200 0 0 1 650 440Z"/>
+  <path class="fa" d="M130 240L650 85A14 155 0 0 1 650 395Z"/><path class="sa" d="M130 240L650 85A14 155 0 0 1 650 395Z" stroke-width="1.5"/>
+  <path class="fc" d="M130 240L650 135A11 105 0 0 1 650 345Z"/><path class="sc" d="M130 240L650 135A11 105 0 0 1 650 345Z" stroke-width="1.5"/>
+  <path class="fd" d="M130 240L650 185A8 55 0 0 1 650 295Z"/><path class="sd" d="M130 240L650 185A8 55 0 0 1 650 295Z" stroke-width="1.5"/>
+  <path class="sb" d="M130 240L650 100A9 55 0 0 1 650 210Z" stroke-width="1.75"/>
+  <path class="ln-dash" d="M30 240H130"/>
+  <path class="ln" d="M130 240H684" marker-end="url(#arr)"/>
+  <circle class="dot" cx="130" cy="240" r="5"/>
+  <text x="130" y="268" text-anchor="middle" class="t-h" data-en="Now" data-zh="现在">Now</text>
+  <text x="70" y="230" text-anchor="middle" class="t-s" data-en="past" data-zh="过去">past</text>
+  <text x="690" y="245" text-anchor="start" data-en="Projected" data-zh="推定的">Projected</text>
+  <text x="560" y="156" text-anchor="middle" class="t-b" data-en="Preferable" data-zh="可欲的">Preferable</text>
+  <text x="560" y="268" text-anchor="middle" class="t-d" data-en="Probable" data-zh="很可能的">Probable</text>
+  <text x="560" y="311" text-anchor="middle" class="t-c" data-en="Plausible" data-zh="可信的">Plausible</text>
+  <text x="560" y="353" text-anchor="middle" class="t-a" data-en="Possible" data-zh="可能的">Possible</text>
+  <text x="668" y="436" text-anchor="start" class="t-s" font-size="15" data-en="Preposterous" data-zh="荒谬的">Preposterous</text>
+  <text x="270" y="78" text-anchor="middle" class="t-h" data-en="Potential" data-zh="潜在的">Potential</text>
+  <text x="270" y="100" text-anchor="middle" class="t-s" data-en="all that lies ahead" data-zh="前方的一切">all that lies ahead</text>
+  <path class="ln" d="M150 458H770" marker-end="url(#arr)"/>
+  <text x="770" y="478" text-anchor="end" class="t-s" data-en="time" data-zh="时间">time</text>
+  <text x="28" y="476" text-anchor="start" class="t-s" data-en="after Voros 2017" data-zh="据 Voros（2017）重绘">after Voros 2017</text>
+</svg>

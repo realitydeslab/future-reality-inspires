@@ -1,0 +1,1291 @@
+{
+ "batch": "anticipation",
+ "works": [
+  {
+   "id": "rosen-1985-anticipatory-systems-philosophical-mathematical",
+   "title": "Anticipatory Systems: Philosophical, Mathematical and Methodological Foundations",
+   "year": 1985,
+   "authors": "Robert Rosen",
+   "field": "anticipation",
+   "sub": "systems",
+   "kind": "book",
+   "venue": "Pergamon Press",
+   "source_url": "https://openlibrary.org/works/OL16599188W",
+   "idea_en": "Rosen's theory of systems that contain a predictive model of themselves and act on it now.",
+   "idea_zh": "Rosen 的理论：系统内部含有关于自身的预测模型，并据此在当下行动。",
+   "concept": "anticipatory system",
+   "concept_zh": "预期系统",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8618150-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Anticipatory Systems: Philosophical, Mathematical and Methodological Foundations (2012)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL16599188W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "poli-2017-introduction-anticipation-studies",
+   "title": "Introduction to Anticipation Studies",
+   "year": 2017,
+   "authors": "Roberto Poli",
+   "field": "anticipation",
+   "sub": "systems",
+   "kind": "book",
+   "venue": "Springer",
+   "source_url": "https://doi.org/10.1007/978-3-319-63023-6",
+   "idea_en": "A textbook for anticipation studies: how living, social and technical systems use the future.",
+   "idea_zh": "预期研究的教科书：生命、社会与技术系统如何使用未来。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://media.springernature.com/w153/springer-static/cover/book/978-3-319-63023-6.jpg",
+     "kind": "cover",
+     "credit": "© SpringerLink",
+     "licence": "© SpringerLink, from the publisher page",
+     "source": "https://link.springer.com/book/10.1007/978-3-319-63023-6?error=cookies_not_supported&code=a419ac46-d47b-460f-8d4f-b462fca3ffb0"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/10115868-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Introduction to Anticipation Studies (2017)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20814788W"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-17"
+  },
+  {
+   "id": "poli-2019-handbook-anticipation-theoretical-applied",
+   "title": "Handbook of Anticipation: Theoretical and Applied Aspects of the Use of Future in Decision Making",
+   "year": 2019,
+   "authors": "Roberto Poli (ed.)",
+   "field": "anticipation",
+   "sub": "systems",
+   "kind": "book",
+   "venue": "Springer",
+   "source_url": "https://doi.org/10.1007/978-3-319-91554-8",
+   "idea_en": "The reference handbook of anticipation across disciplines, from biology to design.",
+   "idea_zh": "跨学科的预期研究参考手册，从生物学一直到设计。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://media.springernature.com/w153/springer-static/cover/book/978-3-319-91554-8.jpg",
+     "kind": "cover",
+     "credit": "© SpringerLink",
+     "licence": "© SpringerLink, from the publisher page",
+     "source": "https://link.springer.com/referencework/10.1007/978-3-319-91554-8?error=cookies_not_supported&code=4ed1e6ee-b11b-44f5-9e25-838b314c652e"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/10173111-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Handbook of Anticipation: Theoretical and Applied Aspects of the Use of Future in Decision Making (2019)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20664206W"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-17"
+  },
+  {
+   "id": "unesco-2012-futures-literacy-unesco",
+   "title": "Futures Literacy (UNESCO)",
+   "year": 2012,
+   "authors": "UNESCO",
+   "field": "anticipation",
+   "sub": "systems",
+   "kind": "project",
+   "venue": "UNESCO",
+   "source_url": "https://www.unesco.org/en/futures-literacy",
+   "idea_en": "UNESCO's programme and Futures Literacy Laboratories teaching people to 'use the future' in the present.",
+   "idea_zh": "联合国教科文组织的项目与“未来素养实验室”，教人们在当下“使用未来”。",
+   "modes": [
+    "sharing"
+   ],
+   "lenses": [
+    "policy"
+   ],
+   "concept": "futures literacy",
+   "concept_zh": "未来素养",
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-17",
+   "_check": {
+    "page_title": "Futures Literacy & Foresight | UNESCO",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "gilbert-2007-prospection-experiencing-future",
+   "title": "Prospection: Experiencing the Future",
+   "year": 2007,
+   "authors": "Daniel T. Gilbert, Timothy D. Wilson",
+   "field": "anticipation",
+   "sub": "systems",
+   "kind": "paper",
+   "venue": "Science 317",
+   "source_url": "",
+   "idea_en": "Psychology of prospection: people simulate future events to predict how they will feel.",
+   "idea_zh": "“前瞻”的心理学：人们模拟未来事件，以预测自己会有什么感受。",
+   "paper": {
+    "doi": "10.1126/science.1144161",
+    "arxiv": "",
+    "venue": "Science 317",
+    "title": "Prospection: Experiencing the Future",
+    "url": "https://doi.org/10.1126/science.1144161"
+   },
+   "status": "peer-reviewed",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Daniel_Todd_Gilbert.jpg",
+     "kind": "portrait",
+     "credit": "Daniel Gilbert (psychologist), photo: Daniel Gilbert",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Daniel_Todd_Gilbert.jpg"
+    }
+   ],
+   "verified": "curator 2026-12-17"
+  },
+  {
+   "id": "schacter-2007-remembering-past-imagine-future",
+   "title": "Remembering the past to imagine the future: the prospective brain",
+   "year": 2007,
+   "authors": "Daniel L. Schacter, Donna Rose Addis, Randy L. Buckner",
+   "field": "anticipation",
+   "sub": "systems",
+   "kind": "paper",
+   "venue": "Nature Reviews Neuroscience 8",
+   "source_url": "",
+   "idea_en": "The brain reuses memory to construct possible futures: imagining is recombined remembering.",
+   "idea_zh": "大脑借用记忆来构建可能的未来：想象就是重组的回忆。",
+   "paper": {
+    "doi": "10.1038/nrn2213",
+    "arxiv": "",
+    "venue": "Nature Reviews Neuroscience 8",
+    "title": "Remembering the past to imagine the future: the prospective brain",
+    "url": "https://doi.org/10.1038/nrn2213"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "suddendorf-2007-evolution-foresight-what-is",
+   "title": "The evolution of foresight: What is mental time travel, and is it unique to humans?",
+   "year": 2007,
+   "authors": "Thomas Suddendorf, Michael C. Corballis",
+   "field": "anticipation",
+   "sub": "systems",
+   "kind": "paper",
+   "venue": "Behavioral and Brain Sciences 30",
+   "source_url": "",
+   "idea_en": "Mental time travel into the future as a defining human capacity.",
+   "idea_zh": "向未来的“心理时间旅行”是人类的标志性能力。",
+   "paper": {
+    "doi": "10.1017/S0140525X07001975",
+    "arxiv": "",
+    "venue": "Behavioral and Brain Sciences 30",
+    "title": "The evolution of foresight: What is mental time travel, and is it unique to humans?",
+    "url": "https://doi.org/10.1017/S0140525X07001975"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "seligman-2016-homo-prospectus",
+   "title": "Homo Prospectus",
+   "year": 2016,
+   "authors": "Martin E. P. Seligman, Peter Railton, Roy F. Baumeister, Chandra Sripada",
+   "field": "anticipation",
+   "sub": "systems",
+   "kind": "book",
+   "venue": "Oxford University Press",
+   "source_url": "https://openlibrary.org/works/OL20479364W",
+   "idea_en": "The argument that humans are best understood as creatures who are drawn by the future, not driven by the past.",
+   "idea_zh": "主张最好把人理解为被未来吸引、而非被过去驱动的生物。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9144019-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Homo Prospectus (2016)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20479364W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "merton-1948-self-fulfilling-prophecy",
+   "title": "The Self-Fulfilling Prophecy",
+   "year": 1948,
+   "authors": "Robert K. Merton",
+   "field": "anticipation",
+   "sub": "prophecy",
+   "kind": "paper",
+   "venue": "The Antioch Review 8(2)",
+   "source_url": "",
+   "idea_en": "Merton's classic: a false definition of a situation evokes behaviour that makes it come true.",
+   "idea_zh": "Merton 的经典：对情境的错误界定会引发使之成真的行为。",
+   "concept": "self-fulfilling prophecy",
+   "concept_zh": "自我实现的预言",
+   "paper": {
+    "doi": "10.2307/4609267",
+    "arxiv": "",
+    "venue": "The Antioch Review 8(2)",
+    "title": "The Self-Fulfilling Prophecy",
+    "url": "https://doi.org/10.2307/4609267"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Robert_K._Merton_%281965%29.jpg",
+     "kind": "portrait",
+     "credit": "Robert K. Merton, photo: Eric Koch for Anefo",
+     "licence": "CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Robert_K._Merton_(1965).jpg"
+    }
+   ],
+   "verified": "curator 2026-12-17"
+  },
+  {
+   "id": "thomas-1928-child-america-behavior-problems",
+   "title": "The Child in America: Behavior Problems and Programs",
+   "year": 1928,
+   "authors": "William I. Thomas, Dorothy Swaine Thomas",
+   "field": "anticipation",
+   "sub": "prophecy",
+   "kind": "book",
+   "venue": "Knopf",
+   "source_url": "https://openlibrary.org/works/OL3739154W",
+   "idea_en": "Source of the Thomas theorem: if men define situations as real, they are real in their consequences.",
+   "idea_zh": "托马斯定理的出处：如果人们把情境界定为真实的，其后果就是真实的。",
+   "concept": "Thomas theorem",
+   "concept_zh": "托马斯定理",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/14878866-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Child in America: Behavior Problems and Programs (1928)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL3739154W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "popper-1957-poverty-historicism",
+   "title": "The Poverty of Historicism",
+   "year": 1957,
+   "authors": "Karl Popper",
+   "field": "anticipation",
+   "sub": "prophecy",
+   "kind": "book",
+   "venue": "Routledge & Kegan Paul",
+   "source_url": "https://openlibrary.org/works/OL278491W",
+   "idea_en": "Popper's attack on historical prophecy, with the 'Oedipus effect' of predictions on what they predict.",
+   "idea_zh": "Popper 对历史预言的批判，以及预测对其所预测之事的“俄狄浦斯效应”。",
+   "concept": "Oedipus effect",
+   "concept_zh": "俄狄浦斯效应",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9401549-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Poverty of Historicism (1956)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL278491W"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Karl_Popper.jpg",
+     "kind": "portrait",
+     "credit": "Karl Popper, photo: Franz Barta",
+     "licence": "No restrictions",
+     "source": "https://commons.wikimedia.org/wiki/File:Karl_Popper.jpg"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "grunberg-1954-predictability-social-events",
+   "title": "The Predictability of Social Events",
+   "year": 1954,
+   "authors": "Emile Grunberg, Franco Modigliani",
+   "field": "anticipation",
+   "sub": "prophecy",
+   "kind": "paper",
+   "venue": "Journal of Political Economy 62(6)",
+   "source_url": "",
+   "idea_en": "A formal proof that public predictions can still be correct when people react to them.",
+   "idea_zh": "形式上证明：即使人们会对公开预测作出反应，预测仍可能是正确的。",
+   "paper": {
+    "doi": "10.1086/257604",
+    "arxiv": "",
+    "venue": "Journal of Political Economy 62(6)",
+    "title": "The Predictability of Social Events",
+    "url": "https://doi.org/10.1086/257604"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "mackenzie-2006-engine-not-camera-how",
+   "title": "An Engine, Not a Camera: How Financial Models Shape Markets",
+   "year": 2006,
+   "authors": "Donald MacKenzie",
+   "field": "anticipation",
+   "sub": "prophecy",
+   "kind": "book",
+   "venue": "MIT Press",
+   "source_url": "https://openlibrary.org/works/OL2947188W",
+   "idea_en": "Performativity: the Black–Scholes model did not just describe options markets, it reshaped them to fit.",
+   "idea_zh": "述行性：Black–Scholes 模型不只是描述了期权市场，还把市场改造成符合它的样子。",
+   "concept": "performativity",
+   "concept_zh": "述行性",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/150385-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of An Engine, Not a Camera: How Financial Models Shape Markets (2006)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL2947188W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "oomen-2022-techniques-futuring-how-imagined",
+   "title": "Techniques of futuring: On how imagined futures become socially performative",
+   "year": 2022,
+   "authors": "Jeroen Oomen, Jesse Hoffman, Maarten A. Hajer",
+   "field": "anticipation",
+   "sub": "prophecy",
+   "kind": "paper",
+   "venue": "European Journal of Social Theory 25(2)",
+   "source_url": "",
+   "idea_en": "How scenarios, models and visions make imagined futures act in the present.",
+   "idea_zh": "情景、模型与愿景如何让想象中的未来在当下起作用。",
+   "concept": "techniques of futuring",
+   "concept_zh": "未来化技术",
+   "paper": {
+    "doi": "10.1177/1368431020988826",
+    "arxiv": "",
+    "venue": "European Journal of Social Theory 25(2)",
+    "title": "Techniques of futuring: On how imagined futures become socially performative",
+    "url": "https://doi.org/10.1177/1368431020988826"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "rosenthal-1968-pygmalion-classroom",
+   "title": "Pygmalion in the Classroom",
+   "year": 1968,
+   "authors": "Robert Rosenthal, Lenore Jacobson",
+   "field": "anticipation",
+   "sub": "prophecy",
+   "kind": "book",
+   "venue": "Holt, Rinehart and Winston",
+   "source_url": "https://openlibrary.org/works/OL281220W",
+   "idea_en": "Teachers' expectations of pupils changed the pupils' measured performance: an expectation effect.",
+   "idea_zh": "教师对学生的期望改变了学生的测验成绩：期望效应。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/950905-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Pygmalion in the Classroom (1968)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL281220W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "brown-2003-sociology-expectations-retrospecting-prospects",
+   "title": "A Sociology of Expectations: Retrospecting Prospects and Prospecting Retrospects",
+   "year": 2003,
+   "authors": "Nik Brown, Mike Michael",
+   "field": "anticipation",
+   "sub": "expectations",
+   "kind": "paper",
+   "venue": "Technology Analysis & Strategic Management 15(1)",
+   "source_url": "",
+   "idea_en": "Brown and Michael's programme for studying expectations about technology as social facts.",
+   "idea_zh": "Brown 与 Michael 提出：把对技术的期望当作社会事实来研究。",
+   "concept": "sociology of expectations",
+   "concept_zh": "期望社会学",
+   "paper": {
+    "doi": "10.1080/0953732032000046024",
+    "arxiv": "",
+    "venue": "Technology Analysis & Strategic Management 15(1)",
+    "title": "A Sociology of Expectations: Retrospecting Prospects and Prospecting Retrospects",
+    "url": "https://doi.org/10.1080/0953732032000046024"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "borup-2006-sociology-expectations-science-technology",
+   "title": "The sociology of expectations in science and technology",
+   "year": 2006,
+   "authors": "Mads Borup, Nik Brown, Kornelia Konrad, Harro van Lente",
+   "field": "anticipation",
+   "sub": "expectations",
+   "kind": "paper",
+   "venue": "Technology Analysis & Strategic Management 18(3–4)",
+   "source_url": "",
+   "idea_en": "The field-defining review: expectations are performative, they mobilise resources and coordinate actors.",
+   "idea_zh": "奠定这个领域的综述：期望是述行的，它们动员资源、协调行动者。",
+   "paper": {
+    "doi": "10.1080/09537320600777002",
+    "arxiv": "",
+    "venue": "Technology Analysis & Strategic Management 18(3–4)",
+    "title": "The sociology of expectations in science and technology",
+    "url": "https://doi.org/10.1080/09537320600777002"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "start"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "vanlente-1993-promising-technology-dynamics-expectations",
+   "title": "Promising Technology: The Dynamics of Expectations in Technological Developments",
+   "year": 1993,
+   "authors": "Harro van Lente",
+   "field": "anticipation",
+   "sub": "expectations",
+   "kind": "book",
+   "venue": "Eburon",
+   "source_url": "",
+   "idea_en": "Van Lente's thesis on how promises about technology turn into requirements and agendas.",
+   "idea_zh": "van Lente 的博士论文：关于技术的承诺如何变成要求与议程。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "beckert-2016-imagined-futures-fictional-expectations",
+   "title": "Imagined Futures: Fictional Expectations and Capitalist Dynamics",
+   "year": 2016,
+   "authors": "Jens Beckert",
+   "field": "anticipation",
+   "sub": "expectations",
+   "kind": "book",
+   "venue": "Harvard University Press",
+   "source_url": "https://openlibrary.org/works/OL21824930W",
+   "idea_en": "Capitalism runs on 'fictional expectations': imagined futures that let actors decide under uncertainty.",
+   "idea_zh": "资本主义靠“虚构的预期”运转：想象中的未来让行动者能在不确定中作出决定。",
+   "concept": "fictional expectations",
+   "concept_zh": "虚构的预期",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Beckert.jpg",
+     "kind": "portrait",
+     "credit": "Jens Beckert, photo: Јана Јакшић",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Beckert.jpg"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "adam-2007-future-matters-action-knowledge",
+   "title": "Future Matters: Action, Knowledge, Ethics",
+   "year": 2007,
+   "authors": "Barbara Adam, Chris Groves",
+   "field": "anticipation",
+   "sub": "expectations",
+   "kind": "book",
+   "venue": "Brill",
+   "source_url": "https://openlibrary.org/works/OL2684167W",
+   "idea_en": "A social theory of how societies produce, tame and take responsibility for futures.",
+   "idea_zh": "关于社会如何生产、驯服未来并为之负责的社会理论。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/3338314-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Future Matters: Action, Knowledge, Ethics (2007)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL2684167W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "urry-2016-what-is-future",
+   "title": "What Is the Future?",
+   "year": 2016,
+   "authors": "John Urry",
+   "field": "anticipation",
+   "sub": "expectations",
+   "kind": "book",
+   "venue": "Polity",
+   "source_url": "https://openlibrary.org/works/OL21600671W",
+   "idea_en": "Urry's sociology of futures: how futures are made, and why the social sciences must study them.",
+   "idea_zh": "Urry 的未来社会学：未来如何被制造，以及社会科学为何必须研究它。",
+   "status": "other",
+   "images": [],
+   "verified": "openlibrary 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "What Is the Future?",
+     "authors": [
+      "John Urry"
+     ],
+     "year": 2016,
+     "url": "https://openlibrary.org/works/OL21600671W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "appadurai-2013-future-as-cultural-fact",
+   "title": "The Future as Cultural Fact: Essays on the Global Condition",
+   "year": 2013,
+   "authors": "Arjun Appadurai",
+   "field": "anticipation",
+   "sub": "expectations",
+   "kind": "book",
+   "venue": "Verso",
+   "source_url": "https://openlibrary.org/works/OL17479922W",
+   "idea_en": "Appadurai on the 'capacity to aspire' and the future as a cultural fact, not only an economic one.",
+   "idea_zh": "Appadurai 论“渴望的能力”，以及作为文化事实（而不仅是经济事实）的未来。",
+   "lenses": [
+    "decolonial"
+   ],
+   "concept": "capacity to aspire",
+   "concept_zh": "渴望的能力",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/7661658-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Future as Cultural Fact: Essays on the Global Condition (2013)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL17479922W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "guston-2014-understanding-anticipatory-governance",
+   "title": "Understanding 'anticipatory governance'",
+   "year": 2014,
+   "authors": "David H. Guston",
+   "field": "anticipation",
+   "sub": "expectations",
+   "kind": "paper",
+   "venue": "Social Studies of Science 44(2)",
+   "source_url": "",
+   "idea_en": "Anticipatory governance: building foresight, engagement and integration into the governance of emerging technology.",
+   "idea_zh": "预期治理：把前瞻、公众参与与整合纳入新兴技术的治理。",
+   "lenses": [
+    "policy"
+   ],
+   "concept": "anticipatory governance",
+   "concept_zh": "预期治理",
+   "paper": {
+    "doi": "10.1177/0306312713508669",
+    "arxiv": "",
+    "venue": "Social Studies of Science 44(2)",
+    "title": "Understanding 'anticipatory governance'",
+    "url": "https://doi.org/10.1177/0306312713508669"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "stilgoe-2013-developing-framework-responsible-innovation",
+   "title": "Developing a framework for responsible innovation",
+   "year": 2013,
+   "authors": "Jack Stilgoe, Richard Owen, Phil Macnaghten",
+   "field": "anticipation",
+   "sub": "expectations",
+   "kind": "paper",
+   "venue": "Research Policy 42(9)",
+   "source_url": "",
+   "idea_en": "Responsible innovation as anticipation, reflexivity, inclusion and responsiveness.",
+   "idea_zh": "负责任创新：预期、反思、包容与回应。",
+   "lenses": [
+    "policy"
+   ],
+   "paper": {
+    "doi": "10.1016/j.respol.2013.05.008",
+    "arxiv": "",
+    "venue": "Research Policy 42(9)",
+    "title": "Developing a framework for responsible innovation",
+    "url": "https://doi.org/10.1016/j.respol.2013.05.008"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "jasanoff-2015-dreamscapes-modernity-sociotechnical-imaginaries",
+   "title": "Dreamscapes of Modernity: Sociotechnical Imaginaries and the Fabrication of Power",
+   "year": 2015,
+   "authors": "Sheila Jasanoff, Sang-Hyun Kim (eds.)",
+   "field": "anticipation",
+   "sub": "imaginaries",
+   "kind": "book",
+   "venue": "University of Chicago Press",
+   "source_url": "https://openlibrary.org/works/OL20315159W",
+   "idea_en": "Sociotechnical imaginaries: collectively held, institutionally stabilised visions of desirable futures.",
+   "idea_zh": "社会技术想象：被集体持有、由制度稳定下来的可欲未来愿景。",
+   "concept": "sociotechnical imaginaries",
+   "concept_zh": "社会技术想象",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8976291-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Dreamscapes of Modernity: Sociotechnical Imaginaries and the Fabrication of Power (2015)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20315159W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "jasanoff-2009-containing-atom-sociotechnical-imaginaries",
+   "title": "Containing the Atom: Sociotechnical Imaginaries and Nuclear Power in the United States and South Korea",
+   "year": 2009,
+   "authors": "Sheila Jasanoff, Sang-Hyun Kim",
+   "field": "anticipation",
+   "sub": "imaginaries",
+   "kind": "paper",
+   "venue": "Minerva 47(2)",
+   "source_url": "",
+   "idea_en": "The paper that introduced sociotechnical imaginaries, comparing nuclear futures in the US and South Korea.",
+   "idea_zh": "首次提出“社会技术想象”的论文，比较美国与韩国的核能未来。",
+   "paper": {
+    "doi": "10.1007/s11024-009-9124-4",
+    "arxiv": "",
+    "venue": "Minerva 47(2)",
+    "title": "Containing the Atom: Sociotechnical Imaginaries and Nuclear Power in the United States and South Korea",
+    "url": "https://doi.org/10.1007/s11024-009-9124-4"
+   },
+   "status": "peer-reviewed",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Jasanoff-Stewart-USE.JPG",
+     "kind": "portrait",
+     "credit": "Sheila Jasanoff, photo: Martha Stewart",
+     "licence": "CC BY 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Jasanoff-Stewart-USE.JPG"
+    }
+   ],
+   "verified": "curator 2026-12-17"
+  },
+  {
+   "id": "taylor-2004-modern-social-imaginaries",
+   "title": "Modern Social Imaginaries",
+   "year": 2004,
+   "authors": "Charles Taylor",
+   "field": "anticipation",
+   "sub": "imaginaries",
+   "kind": "book",
+   "venue": "Duke University Press",
+   "source_url": "https://openlibrary.org/works/OL17923570W",
+   "idea_en": "How ordinary people imagine their social existence, and how modern imaginaries (the economy, the public sphere) arose.",
+   "idea_zh": "普通人如何想象自己的社会存在，以及现代社会想象（经济、公共领域）如何产生。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/622765-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Modern Social Imaginaries (2004)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL17923570W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "castoriadis-1975-imaginary-institution-society",
+   "title": "The Imaginary Institution of Society",
+   "year": 1975,
+   "authors": "Cornelius Castoriadis",
+   "field": "anticipation",
+   "sub": "imaginaries",
+   "kind": "book",
+   "venue": "Éditions du Seuil",
+   "source_url": "https://openlibrary.org/works/OL33536102W",
+   "idea_en": "Society institutes itself through a radical imaginary: the root of later work on social imaginaries.",
+   "idea_zh": "社会通过一种根本性的想象来建立自身：后来社会想象研究的源头。",
+   "note": "French original L'institution imaginaire de la société (1975); English translation 1987.",
+   "note_zh": "法文原版 1975 年；英译本 1987 年。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Cornelius_Castoriadis.jpg",
+     "kind": "portrait",
+     "credit": "Cornelius Castoriadis, photo: David Ames Curtis",
+     "licence": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Cornelius_Castoriadis.jpg"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "barbrook-1995-californian-ideology",
+   "title": "The Californian Ideology",
+   "year": 1995,
+   "authors": "Richard Barbrook, Andy Cameron",
+   "field": "anticipation",
+   "sub": "imaginaries",
+   "kind": "essay",
+   "venue": "Mute",
+   "source_url": "https://web.archive.org/web/20251109210004/https://www.metamute.org/editorial/articles/californian-ideology",
+   "idea_en": "A critique of the fusion of hippie and yuppie that shaped Silicon Valley's vision of the digital future.",
+   "idea_zh": "批判嬉皮与雅皮融合而成、塑造了硅谷数字未来愿景的意识形态。",
+   "lenses": [
+    "business"
+   ],
+   "concept": "Californian Ideology",
+   "concept_zh": "加州意识形态",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://web.archive.org/web/20251109210004im_/https://www.metamute.org/sites/www.metamute.org/files/styles/box/public/field/image/dont-panic_cover.jpg?itok=anyqp-KC",
+     "kind": "og",
+     "credit": "© Mute",
+     "licence": "© Mute, from the project page (archived)",
+     "source": "https://web.archive.org/web/20251109210004/https://www.metamute.org/editorial/articles/californian-ideology"
+    }
+   ],
+   "verified": "page 2026-12-17"
+  },
+  {
+   "id": "barbrook-2007-imaginary-futures-from-thinking",
+   "title": "Imaginary Futures: From Thinking Machines to the Global Village",
+   "year": 2007,
+   "authors": "Richard Barbrook",
+   "field": "anticipation",
+   "sub": "imaginaries",
+   "kind": "book",
+   "venue": "Pluto Press",
+   "source_url": "https://openlibrary.org/works/OL3740743W",
+   "idea_en": "How Cold War America invented the future of the information society, and why it keeps being promised.",
+   "idea_zh": "冷战时期的美国如何发明了信息社会的未来，以及它为何一再被许诺。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/1387824-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Imaginary Futures: From Thinking Machines to the Global Village (2007)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL3740743W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "turner-2006-from-counterculture-cyberculture-stewart",
+   "title": "From Counterculture to Cyberculture: Stewart Brand, the Whole Earth Network, and the Rise of Digital Utopianism",
+   "year": 2006,
+   "authors": "Fred Turner",
+   "field": "anticipation",
+   "sub": "imaginaries",
+   "kind": "book",
+   "venue": "University of Chicago Press",
+   "source_url": "https://openlibrary.org/works/OL3272110W",
+   "idea_en": "How the Whole Earth network turned counterculture into the digital utopianism of the internet era.",
+   "idea_zh": "“全球概览”网络如何把反文化变成互联网时代的数字乌托邦主义。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/143348-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of From Counterculture to Cyberculture: Stewart Brand, the Whole Earth Network, and the Rise of Digital Utopianism (2006)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL3272110W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "mager-2021-future-imaginaries-making-governing",
+   "title": "Future imaginaries in the making and governing of digital technology: Multiple, contested, commodified",
+   "year": 2021,
+   "authors": "Astrid Mager, Christian Katzenbach",
+   "field": "anticipation",
+   "sub": "imaginaries",
+   "kind": "paper",
+   "venue": "New Media & Society 23(2)",
+   "source_url": "",
+   "idea_en": "Digital futures are multiple and contested, and increasingly produced and sold by tech companies.",
+   "idea_zh": "数字未来是多元且有争议的，而且越来越由科技公司生产并出售。",
+   "paper": {
+    "doi": "10.1177/1461444820929321",
+    "arxiv": "",
+    "venue": "New Media & Society 23(2)",
+    "title": "Future imaginaries in the making and governing of digital technology: Multiple, contested, commodified",
+    "url": "https://doi.org/10.1177/1461444820929321"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "anderson-1983-imagined-communities",
+   "title": "Imagined Communities",
+   "year": 1983,
+   "authors": "Benedict Anderson",
+   "field": "anticipation",
+   "sub": "imaginaries",
+   "kind": "book",
+   "venue": "Verso",
+   "source_url": "https://openlibrary.org/works/OL1702855W",
+   "idea_en": "Nations as imagined communities, made possible by print and shared time: the template for collective imagination.",
+   "idea_zh": "民族是“想象的共同体”，由印刷与共享的时间所成就：集体想象的范本。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/652236-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Imagined Communities (1983)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1702855W"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Ben_Anderson.png",
+     "kind": "portrait",
+     "credit": "Benedict Anderson, photo: UCD School of Sociology",
+     "licence": "CC BY 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Ben_Anderson.png"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "brand-1996-long-now-foundation",
+   "title": "The Long Now Foundation",
+   "year": 1996,
+   "authors": "Stewart Brand, Danny Hillis, Brian Eno et al.",
+   "field": "anticipation",
+   "sub": "longterm",
+   "kind": "project",
+   "venue": "The Long Now Foundation",
+   "source_url": "https://longnow.org/",
+   "idea_en": "A foundation for long-term thinking, writing years with five digits (01996).",
+   "idea_zh": "一个推动长期思考的基金会，用五位数写年份（01996）。",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://static.longnow.org/2025/08/longnow-1200x630-social-card-020241126-5-1.png",
+     "kind": "og",
+     "credit": "© Long Now",
+     "licence": "© Long Now, from the project page",
+     "source": "https://longnow.org/"
+    }
+   ],
+   "verified": "page 2026-12-17"
+  },
+  {
+   "id": "hillis-1999-clock-long-now",
+   "title": "The Clock of the Long Now",
+   "year": 1999,
+   "authors": "Danny Hillis (The Long Now Foundation)",
+   "field": "anticipation",
+   "sub": "longterm",
+   "kind": "artefact",
+   "venue": "The Long Now Foundation",
+   "source_url": "https://longnow.org/clock/",
+   "idea_en": "A mechanical clock designed to run for 10,000 years, being built inside a mountain in Texas.",
+   "idea_zh": "一座设计运行一万年的机械钟，正在德州的一座山体内建造。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://static.longnow.org/2025/08/longnow-1200x630-social-card-020241126-5-1.png",
+     "kind": "og",
+     "credit": "© Long Now",
+     "licence": "© Long Now, from the project page",
+     "source": "https://longnow.org/clock/"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Clock_of_the_Long_Now.JPG/1280px-Clock_of_the_Long_Now.JPG",
+     "kind": "photo",
+     "credit": "Pkirlin at en.wikipedia",
+     "licence": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Clock_of_the_Long_Now.JPG"
+    }
+   ],
+   "verified": "page, wikipedia 2026-12-17"
+  },
+  {
+   "id": "brand-1999-clock-long-now-time",
+   "title": "The Clock of the Long Now: Time and Responsibility",
+   "year": 1999,
+   "authors": "Stewart Brand",
+   "field": "anticipation",
+   "sub": "longterm",
+   "kind": "book",
+   "venue": "Basic Books",
+   "source_url": "https://openlibrary.org/works/OL823145W",
+   "idea_en": "Brand's book on long-term responsibility, introducing pace layering.",
+   "idea_zh": "Brand 关于长期责任的书，提出了“节奏分层”。",
+   "concept": "pace layers",
+   "concept_zh": "节奏分层",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/7877514-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Clock of the Long Now: Time and Responsibility (1999)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL823145W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "long-now-2014-manual-civilization",
+   "title": "The Manual for Civilization",
+   "year": 2014,
+   "authors": "The Long Now Foundation",
+   "field": "anticipation",
+   "sub": "longterm",
+   "kind": "project",
+   "venue": "The Long Now Foundation",
+   "source_url": "https://longnow.org/ideas/manual-for-civilization/",
+   "idea_en": "A crowd-curated library of the 3,500 books you would want to restart civilisation.",
+   "idea_zh": "一份众筹策展的书单：重启文明所需的约 3500 本书。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://viennasecession.typepad.com/photos/uncategorized/6_warrencentertreevergara.jpg",
+     "kind": "og",
+     "credit": "© Long Now",
+     "licence": "© Long Now, from the project page",
+     "source": "https://longnow.org/ideas/manual-for-civilization/"
+    }
+   ],
+   "verified": "page 2026-12-17"
+  },
+  {
+   "id": "long-now-2002-rosetta-project",
+   "title": "The Rosetta Project",
+   "year": 2002,
+   "authors": "The Long Now Foundation",
+   "field": "anticipation",
+   "sub": "longterm",
+   "kind": "project",
+   "venue": "The Long Now Foundation",
+   "source_url": "https://rosettaproject.org/",
+   "idea_en": "A micro-etched nickel disk of 1,500 human languages meant to last millennia.",
+   "idea_zh": "一张微刻镍盘，记录 1500 种人类语言，设计保存数千年。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://media.longnow.org/files/2/Rosetta_disk_web_image.png",
+     "kind": "og",
+     "credit": "© rosettaproject.org",
+     "licence": "© rosettaproject.org, from the project page",
+     "source": "https://rosettaproject.org/"
+    }
+   ],
+   "verified": "page 2026-12-17"
+  },
+  {
+   "id": "sagan-1977-voyager-golden-record",
+   "title": "Voyager Golden Record",
+   "year": 1977,
+   "authors": "Carl Sagan et al. (NASA)",
+   "field": "anticipation",
+   "sub": "longterm",
+   "kind": "artefact",
+   "venue": "NASA / JPL",
+   "source_url": "https://science.nasa.gov/mission/voyager/voyager-golden-record-overview/",
+   "idea_en": "A message to whoever finds it: sounds and images of Earth sent into interstellar space.",
+   "idea_zh": "写给发现它的任何存在的讯息：被送入星际空间的地球声音与图像。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/internal_resources/3576/Golden_record_with_cover_that_includes_details_about_Earths_location_in_space.jpeg?w=1024&h=576&fit=clip",
+     "kind": "og",
+     "credit": "© NASA Science",
+     "licence": "© NASA Science, from the project page",
+     "source": "https://science.nasa.gov/mission/voyager/voyager-golden-record-overview/"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg/1280px-The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg",
+     "kind": "photo",
+     "credit": "NASA/JPL",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg"
+    }
+   ],
+   "verified": "page, wikipedia 2026-12-17"
+  },
+  {
+   "id": "sebeok-1984-communication-measures-bridge-ten",
+   "title": "Communication Measures to Bridge Ten Millennia",
+   "year": 1984,
+   "authors": "Thomas A. Sebeok",
+   "field": "anticipation",
+   "sub": "longterm",
+   "kind": "essay",
+   "venue": "Office of Nuclear Waste Isolation / US Department of Energy",
+   "source_url": "https://doi.org/10.2172/6705990",
+   "idea_en": "Nuclear semiotics: how to warn people 10,000 years from now about buried nuclear waste (an 'atomic priesthood').",
+   "idea_zh": "核符号学：如何警告一万年后的人类不要靠近埋藏的核废料（“原子祭司”）。",
+   "concept": "nuclear semiotics",
+   "concept_zh": "核符号学",
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-17",
+   "_check": {
+    "page_title": "Communication Measures to Bridge Ten Millennia (Technical Report) | OSTI.GOV",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "paterson-2014-future-library",
+   "title": "Future Library",
+   "year": 2014,
+   "authors": "Katie Paterson",
+   "field": "anticipation",
+   "sub": "longterm",
+   "kind": "artefact",
+   "venue": "Future Library Trust, Oslo",
+   "source_url": "https://www.futurelibrary.no/",
+   "idea_en": "A forest planted in Oslo in 2014 to print, in 2114, one hundred books that no one may read until then.",
+   "idea_zh": "2014 年在奥斯陆种下的一片森林，要在 2114 年印刷一百本到那时才能阅读的书。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://www.futurelibrary.no/assets/images/pages/author/margaretatwood.jpg",
+     "kind": "og",
+     "credit": "© futurelibrary.no",
+     "licence": "© futurelibrary.no, from the project page",
+     "source": "https://www.futurelibrary.no/"
+    }
+   ],
+   "verified": "page, wikipedia 2026-12-17"
+  },
+  {
+   "id": "jonas-1979-imperative-responsibility-search-ethics",
+   "title": "The Imperative of Responsibility: In Search of an Ethics for the Technological Age",
+   "year": 1979,
+   "authors": "Hans Jonas",
+   "field": "anticipation",
+   "sub": "longterm",
+   "kind": "book",
+   "venue": "University of Chicago Press",
+   "source_url": "https://en.wikipedia.org/wiki/Hans_Jonas",
+   "idea_en": "Jonas's ethics of the future: act so that the effects of your action are compatible with the permanence of human life.",
+   "idea_zh": "Jonas 的未来伦理：行动要使其后果与人类生命的长存相容。",
+   "note": "German original Das Prinzip Verantwortung (1979); English translation 1984.",
+   "note_zh": "德文原版《责任原理》（1979）；英译本 1984 年。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Hans_Jonas_an_der_Universit%C3%A4t_St._Gallen_%281983%29_HSGH_022-001945_%28cropped%29.jpg/1280px-Hans_Jonas_an_der_Universit%C3%A4t_St._Gallen_%281983%29_HSGH_022-001945_%28cropped%29.jpg",
+     "kind": "photo",
+     "credit": "Wikimedia Commons",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Hans_Jonas_an_der_Universit%C3%A4t_St._Gallen_(1983)_HSGH_022-001945_(cropped).jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Hans Jonas",
+     "year": null,
+     "description": "German-American philosopher of environmentalism and Gnosticism (1903–1993)"
+    }
+   }
+  },
+  {
+   "id": "krznaric-2020-good-ancestor-how-think",
+   "title": "The Good Ancestor: How to Think Long Term in a Short-Term World",
+   "year": 2020,
+   "authors": "Roman Krznaric",
+   "field": "anticipation",
+   "sub": "longterm",
+   "kind": "book",
+   "venue": "W. H. Allen",
+   "source_url": "https://openlibrary.org/works/OL21663854W",
+   "idea_en": "Six ways to think long term, from deep-time humility to cathedral thinking.",
+   "idea_zh": "六种长期思考方式，从深时谦卑到“大教堂思维”。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/10720547-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Good Ancestor: How to Think Long Term in a Short-Term World (2020)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL21663854W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "macaskill-2022-what-we-owe-future",
+   "title": "What We Owe the Future",
+   "year": 2022,
+   "authors": "William MacAskill",
+   "field": "anticipation",
+   "sub": "longterm",
+   "kind": "book",
+   "venue": "Basic Books",
+   "source_url": "https://openlibrary.org/works/OL27138977W",
+   "idea_en": "The case for longtermism: positively influencing the long-term future as a key moral priority (described, not endorsed).",
+   "idea_zh": "长期主义的论证：积极影响长远未来是一项关键的道德优先事项（此处只作描述）。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/13110566-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of What We Owe the Future (2022)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL27138977W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "ord-2020-precipice-existential-risk-future",
+   "title": "The Precipice: Existential Risk and the Future of Humanity",
+   "year": 2020,
+   "authors": "Toby Ord",
+   "field": "anticipation",
+   "sub": "longterm",
+   "kind": "book",
+   "venue": "Hachette",
+   "source_url": "https://openlibrary.org/works/OL20670327W",
+   "idea_en": "Ord's estimates of existential risks this century, from asteroids to unaligned AI.",
+   "idea_zh": "Ord 对本世纪生存性风险的估计，从小行星到未对齐的 AI。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9338949-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Precipice: Existential Risk and the Future of Humanity (2020)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20670327W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  }
+ ],
+ "leads": [],
+ "dropped": []
+}

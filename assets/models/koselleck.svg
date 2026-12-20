@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Space of experience and horizon of expectation: the gap that opens in modernity, and Hartog&#x27;s presentism</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <rect class="f0" x="250" y="60" width="160" height="360"/>
+  <text x="330" y="84" text-anchor="middle" class="t-s" data-en="Sattelzeit" data-zh="鞍型期">Sattelzeit</text>
+  <text x="330" y="102" text-anchor="middle" class="t-s" data-en="c. 1750–1850" data-zh="约 1750–1850">c. 1750–1850</text>
+  <path class="ln-dash" d="M620 60V420"/>
+  <text x="620" y="48" text-anchor="middle" class="t-s" data-en="c. 1989" data-zh="约 1989">c. 1989</text>
+  <path class="ln" d="M60 420H744" marker-end="url(#arr)"/>
+  <text x="744" y="446" text-anchor="end" class="t-s" data-en="time" data-zh="时间">time</text>
+  <path class="fa" d="M250 334C320 326 380 290 440 240C520 180 580 158 620 152V340C500 340 350 340 250 340z"/>
+  <path class="sc" d="M70 348C150 346 220 342 250 340H740"/>
+  <path class="sb" d="M70 342C150 340 220 337 250 334C320 326 380 290 440 240C520 180 580 158 620 152"/>
+  <path class="sb" d="M620 152C660 170 700 230 740 300" stroke-dasharray="6 5"/>
+  <text x="150" y="374" text-anchor="middle" class="t-c" data-en="space of experience" data-zh="经验空间">space of experience</text>
+  <text x="150" y="318" text-anchor="middle" class="t-b" data-en="horizon of expectation" data-zh="期待视域">horizon of expectation</text>
+  <text x="525" y="286" text-anchor="middle" class="t-a" data-en="the gap widens" data-zh="差距扩大">the gap widens</text>
+  <text x="525" y="306" text-anchor="middle" class="t-s" data-en="progress, acceleration" data-zh="进步与加速">progress, acceleration</text>
+  <text x="700" y="110" text-anchor="middle" class="t-b" data-en="presentism" data-zh="当下主义">presentism</text>
+  <text x="700" y="128" text-anchor="middle" class="t-s" data-en="(Hartog)" data-zh="（Hartog）">(Hartog)</text>
+  <text x="28" y="474" text-anchor="start" class="t-s" data-en="schematic, after Koselleck 1979 and Hartog 2003" data-zh="示意，据 Koselleck（1979）与 Hartog（2003）">schematic, after Koselleck 1979 and Hartog 2003</text>
+</svg>

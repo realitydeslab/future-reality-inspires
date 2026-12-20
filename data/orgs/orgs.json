@@ -1,0 +1,1135 @@
+{
+ "batch": "orgs",
+ "orgs": [
+  {
+   "id": "superflux",
+   "name": "Superflux",
+   "type": "studio",
+   "fields": [
+    "speculative",
+    "experiential"
+   ],
+   "based": "London",
+   "based_zh": "伦敦",
+   "url": "https://superflux.in/",
+   "description": "Anab Jain and Jon Ardern's studio of speculative design and immersive future worlds, from Mitigation of Shock to Invocation for Hope.",
+   "description_zh": "Anab Jain 与 Jon Ardern 的工作室，做思辨设计与沉浸式未来世界，作品从 Mitigation of Shock 到 Invocation for Hope。",
+   "people": [
+    "Anab Jain",
+    "Jon Ardern"
+   ],
+   "image": {
+    "url": "https://superflux.in/img/2026/07/SF-Social-Share-Card-1.jpg",
+    "kind": "lab",
+    "credit": "© Superflux",
+    "licence": "© Superflux, from their site",
+    "source": "https://superflux.in/"
+   }
+  },
+  {
+   "id": "nfl",
+   "name": "Near Future Laboratory",
+   "type": "studio",
+   "fields": [
+    "designfiction"
+   ],
+   "based": "Los Angeles and Barcelona",
+   "based_zh": "洛杉矶与巴塞罗那",
+   "url": "https://nearfuturelaboratory.com/",
+   "description": "Julian Bleecker, Nick Foster, Fabien Girardin and Nicolas Nova's design fiction studio: TBD Catalog, Curious Rituals, the Manual of Design Fiction.",
+   "description_zh": "Julian Bleecker、Nick Foster、Fabien Girardin 与 Nicolas Nova 的设计虚构工作室：TBD Catalog、Curious Rituals、Manual of Design Fiction。",
+   "people": [
+    "Julian Bleecker",
+    "Nick Foster",
+    "Fabien Girardin",
+    "Nicolas Nova"
+   ],
+   "image": {
+    "url": "https://imagedelivery.net/gaLGizR3kCgx5yRLtiRIOw/7eeaafdc-7283-46fc-2ca3-01862afd5100/public?format=webp",
+    "kind": "lab",
+    "credit": "© Near Future Laboratory",
+    "licence": "© Near Future Laboratory, from their site",
+    "source": "https://nearfuturelaboratory.com/"
+   }
+  },
+  {
+   "id": "situation-lab",
+   "name": "Situation Lab",
+   "type": "lab",
+   "fields": [
+    "experiential"
+   ],
+   "based": "OCAD University, Toronto",
+   "based_zh": "多伦多 OCAD 大学",
+   "url": "https://situationlab.org/",
+   "description": "Stuart Candy and Jeff Watson's lab for experiential futures; publisher of The Thing From The Future.",
+   "description_zh": "Stuart Candy 与 Jeff Watson 的经验性未来实验室；《未来之物》卡牌游戏的出品方。",
+   "people": [
+    "Stuart Candy",
+    "Jeff Watson"
+   ]
+  },
+  {
+   "id": "dunne-raby",
+   "name": "Dunne & Raby",
+   "type": "studio",
+   "fields": [
+    "speculative"
+   ],
+   "based": "London, then New York",
+   "based_zh": "伦敦，后迁纽约",
+   "url": "https://dunneandraby.co.uk/",
+   "description": "Anthony Dunne and Fiona Raby, who named critical design and taught speculative design at the RCA and The New School.",
+   "description_zh": "Anthony Dunne 与 Fiona Raby，提出“批判设计”，并在皇家艺术学院与新学院教授思辨设计。",
+   "people": [
+    "Anthony Dunne",
+    "Fiona Raby"
+   ]
+  },
+  {
+   "id": "auger-loizeau",
+   "name": "Auger-Loizeau",
+   "type": "studio",
+   "fields": [
+    "speculative"
+   ],
+   "based": "London and Lisbon",
+   "based_zh": "伦敦与里斯本",
+   "url": "",
+   "description": "James Auger and Jimmy Loizeau's speculative design partnership: Audio Tooth Implant, Afterlife, Carnivorous Domestic Entertainment Robots.",
+   "description_zh": "James Auger 与 Jimmy Loizeau 的思辨设计搭档：Audio Tooth Implant、Afterlife、Carnivorous Domestic Entertainment Robots。",
+   "note": "Their old domain is no longer theirs; no link is given.",
+   "note_zh": "其旧域名已不归他们所有，故不提供链接。",
+   "people": [
+    "James Auger",
+    "Jimmy Loizeau"
+   ]
+  },
+  {
+   "id": "extrapolation-factory",
+   "name": "The Extrapolation Factory",
+   "type": "studio",
+   "fields": [
+    "experiential"
+   ],
+   "based": "New York",
+   "based_zh": "纽约",
+   "url": "https://extrapolationfactory.com/",
+   "description": "Elliott P. Montgomery and Christopher Woebken's participatory futures studio: 99¢ Futures, the Extrapolation Factory Operator's Manual.",
+   "description_zh": "Elliott P. Montgomery 与 Christopher Woebken 的参与式未来工作室：99¢ Futures、Operator's Manual。",
+   "people": [
+    "Elliott P. Montgomery",
+    "Christopher Woebken"
+   ]
+  },
+  {
+   "id": "changeist",
+   "name": "Changeist",
+   "type": "studio",
+   "fields": [
+    "foresight",
+    "designfiction"
+   ],
+   "based": "Amsterdam",
+   "based_zh": "阿姆斯特丹",
+   "url": "https://www.changeist.com/",
+   "description": "Scott Smith and Susan Cox-Smith's futures practice, known for Thingclash and 'flat-pack futures' critique.",
+   "description_zh": "Scott Smith 与 Susan Cox-Smith 的未来实践，以 Thingclash 和对“扁平组装式未来”的批评著称。",
+   "people": [
+    "Scott Smith",
+    "Susan Cox-Smith"
+   ],
+   "image": {
+    "url": "http://static1.squarespace.com/static/64526e1b434c47748dfd275a/t/647758e39c2d2903877391bb/1685543139510/changeistcolor.png?format=1500w",
+    "kind": "lab",
+    "credit": "© Changeist",
+    "licence": "© Changeist, from their site",
+    "source": "https://changeist.com/"
+   }
+  },
+  {
+   "id": "future-laboratory",
+   "name": "The Future Laboratory",
+   "type": "studio",
+   "fields": [
+    "foresight"
+   ],
+   "based": "London",
+   "based_zh": "伦敦",
+   "url": "https://www.thefuturelaboratory.com/",
+   "description": "Trend forecasting and strategic foresight consultancy, publisher of LS:N Global.",
+   "description_zh": "趋势预测与战略前瞻咨询公司，出版 LS:N Global。",
+   "image": {
+    "url": "https://www.thefuturelaboratory.com/hubfs/Dare%20to%20Know%20600x400.gif",
+    "kind": "lab",
+    "credit": "© The Future Laboratory",
+    "licence": "© The Future Laboratory, from their site",
+    "source": "https://www.thefuturelaboratory.com/"
+   }
+  },
+  {
+   "id": "liam-young",
+   "name": "Liam Young",
+   "type": "person",
+   "fields": [
+    "speculative",
+    "screen"
+   ],
+   "based": "Los Angeles",
+   "based_zh": "洛杉矶",
+   "url": "https://liamyoung.org/",
+   "description": "Speculative architect and film-maker: Where the City Can't See, Planet City.",
+   "description_zh": "思辨建筑师与电影人：Where the City Can't See、Planet City。"
+  },
+  {
+   "id": "keiichi-matsuda",
+   "name": "Keiichi Matsuda",
+   "type": "person",
+   "fields": [
+    "designfiction",
+    "screen"
+   ],
+   "based": "London",
+   "based_zh": "伦敦",
+   "url": "https://web.archive.org/web/20261121091512/http://km.cx/",
+   "description": "Designer and film-maker of augmented-reality futures: HYPER-REALITY, Merger, Sight's world.",
+   "description_zh": "增强现实未来的设计师与电影人：HYPER-REALITY、Merger。",
+   "image": {
+    "url": "https://web.archive.org/web/20261121091512im_/http://km.cx/",
+    "kind": "lab",
+    "credit": "© Keiichi Matsuda",
+    "licence": "© Keiichi Matsuda, from their site",
+    "source": "https://web.archive.org/web/20261121091512/http://km.cx/"
+   }
+  },
+  {
+   "id": "ian-cheng",
+   "name": "Ian Cheng",
+   "type": "person",
+   "fields": [
+    "experiential"
+   ],
+   "based": "New York",
+   "based_zh": "纽约",
+   "url": "https://iancheng.com/",
+   "description": "Artist of live simulations and the author of Worlding Raga: Emissaries, BOB, Life After BOB.",
+   "description_zh": "现场模拟作品艺术家，《Worlding Raga》作者：Emissaries、BOB、Life After BOB。"
+  },
+  {
+   "id": "herndon-dryhurst",
+   "name": "Holly Herndon & Mat Dryhurst",
+   "type": "person",
+   "fields": [
+    "ai"
+   ],
+   "based": "Berlin",
+   "based_zh": "柏林",
+   "url": "https://herndondryhurst.studio/",
+   "description": "Artists working on AI, voice and training data: Holly+, Spawning, All Media Is Training Data.",
+   "description_zh": "研究 AI、声音与训练数据的艺术家：Holly+、Spawning、All Media Is Training Data。",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Holly_Herndon_%28cropped%29.jpg",
+    "kind": "photo",
+    "credit": "matdryhurst",
+    "licence": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Holly_Herndon_(cropped).jpg"
+   }
+  },
+  {
+   "id": "wbi",
+   "name": "World Building Institute",
+   "type": "institute",
+   "fields": [
+    "experiential",
+    "screen"
+   ],
+   "based": "Los Angeles",
+   "based_zh": "洛杉矶",
+   "url": "https://web.archive.org/web/20260714132710/https://worldbuilding.institute/",
+   "description": "Alex McDowell's institute for world building as a design practice, grown out of Minority Report.",
+   "description_zh": "Alex McDowell 创办的机构，把“世界构建”作为一种设计实践，源于《少数派报告》。",
+   "people": [
+    "Alex McDowell"
+   ]
+  },
+  {
+   "id": "strelka",
+   "name": "Strelka Institute",
+   "type": "institute",
+   "fields": [
+    "speculative"
+   ],
+   "based": "Moscow (closed 2022)",
+   "based_zh": "莫斯科（2022 年关闭）",
+   "url": "",
+   "description": "Moscow institute of media, architecture and design that hosted Bratton's The Terraforming programme.",
+   "description_zh": "莫斯科的媒体、建筑与设计学院，曾举办 Bratton 主持的 The Terraforming 项目。",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Strelka_institute_2010.jpg",
+    "kind": "photo",
+    "credit": "© Сергей Леонтьев",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Strelka_institute_2010.jpg"
+   }
+  },
+  {
+   "id": "antikythera",
+   "name": "Antikythera",
+   "type": "institute",
+   "fields": [
+    "theory",
+    "speculative"
+   ],
+   "based": "Berggruen Institute, Los Angeles",
+   "based_zh": "洛杉矶伯格鲁恩研究院",
+   "url": "https://antikythera.org/",
+   "description": "Benjamin Bratton's programme on the speculative philosophy of planetary computation.",
+   "description_zh": "Benjamin Bratton 主持的“行星尺度计算”思辨哲学项目。",
+   "people": [
+    "Benjamin Bratton"
+   ],
+   "image": {
+    "url": "https://framerusercontent.com/images/PoJNTvBMo1HrMxKQWdd1vnzSxE.png",
+    "kind": "lab",
+    "credit": "© Antikythera",
+    "licence": "© Antikythera, from their site",
+    "source": "https://antikythera.org/"
+   }
+  },
+  {
+   "id": "imaginationlancaster",
+   "name": "ImaginationLancaster",
+   "type": "lab",
+   "fields": [
+    "designfiction"
+   ],
+   "based": "Lancaster University",
+   "based_zh": "兰卡斯特大学",
+   "url": "https://imagination.lancaster.ac.uk/",
+   "description": "Design research lab where Paul Coulton and Joseph Lindley developed design fiction as world building.",
+   "description_zh": "设计研究实验室，Paul Coulton 与 Joseph Lindley 在此发展了“作为世界构建的设计虚构”。",
+   "people": [
+    "Paul Coulton",
+    "Joseph Lindley"
+   ]
+  },
+  {
+   "id": "asu-csi",
+   "name": "ASU Center for Science and the Imagination",
+   "type": "lab",
+   "fields": [
+    "practice"
+   ],
+   "based": "Arizona State University, Tempe",
+   "based_zh": "亚利桑那州立大学",
+   "url": "https://csi.asu.edu/",
+   "description": "Ed Finn's centre for collaborative imagination: Project Hieroglyph, Future Tense Fiction, Frankenstein Bicentennial.",
+   "description_zh": "Ed Finn 主持的协作想象中心：Hieroglyph、Future Tense Fiction、弗兰肯斯坦二百周年项目。",
+   "people": [
+    "Ed Finn"
+   ]
+  },
+  {
+   "id": "imaginaries-lab",
+   "name": "Imaginaries Lab",
+   "type": "lab",
+   "fields": [
+    "speculative"
+   ],
+   "based": "Carnegie Mellon University, then independent",
+   "based_zh": "卡内基梅隆大学",
+   "url": "https://imaginari.es/",
+   "description": "Dan Lockton's lab for new ways of imagining, using mental imagery and metaphor in design.",
+   "description_zh": "Dan Lockton 的实验室，以心理意象与隐喻探索新的想象方式。",
+   "people": [
+    "Dan Lockton"
+   ]
+  },
+  {
+   "id": "cfi",
+   "name": "Leverhulme Centre for the Future of Intelligence",
+   "type": "institute",
+   "fields": [
+    "ai"
+   ],
+   "based": "University of Cambridge",
+   "based_zh": "剑桥大学",
+   "url": "https://www.lcfi.ac.uk/",
+   "description": "Cambridge centre whose AI Narratives project studies how stories about AI shape its development.",
+   "description_zh": "剑桥的研究中心，其“AI 叙事”项目研究关于 AI 的故事如何影响其发展。",
+   "people": [
+    "Stephen Cave",
+    "Kanta Dihal"
+   ],
+   "image": {
+    "url": "https://www.lcfi.ac.uk/wp-content/uploads/2024/04/Generic_Audience_with_cfi_logo.jpg",
+    "kind": "lab",
+    "credit": "© LCFI - Leverhulme Centre for the Future of Intelligence",
+    "licence": "© LCFI - Leverhulme Centre for the Future of Intelligence, from their site",
+    "source": "https://www.lcfi.ac.uk/"
+   }
+  },
+  {
+   "id": "mpib-chm",
+   "name": "Center for Humans and Machines",
+   "type": "lab",
+   "fields": [
+    "practice",
+    "ai"
+   ],
+   "based": "Max Planck Institute for Human Development, Berlin",
+   "based_zh": "柏林马克斯·普朗克人类发展研究所",
+   "url": "https://www.mpib-berlin.mpg.de/chm",
+   "description": "Iyad Rahwan's centre for machine behaviour and the science fiction science method.",
+   "description_zh": "Iyad Rahwan 主持的研究中心：机器行为学与“科幻科学”方法。",
+   "people": [
+    "Iyad Rahwan"
+   ],
+   "image": {
+    "url": "https://www.mpib-berlin.mpg.de/2490805/original-1794866677.jpeg?t=ZXlKM2FXUjBhQ0k2TVRJd01Dd2lhR1ZwWjJoMElqcHVkV3hzTENKbWFYUWlPbTUxYkd3c0ltOWlhbDlwWkNJNk1qUTVNRGd3TlgwPS0tZjA4ZDY1NjI3MTE5YjRlNzgzOGFmMWUwOTAzZjc5OWUzNWE1OTgyMw",
+    "kind": "lab",
+    "credit": "© Center for Humans and Machines",
+    "licence": "© Center for Humans and Machines, from their site",
+    "source": "https://www.mpib-berlin.mpg.de/chm"
+   }
+  },
+  {
+   "id": "houston-foresight",
+   "name": "Houston Foresight",
+   "type": "lab",
+   "fields": [
+    "foresight"
+   ],
+   "based": "University of Houston",
+   "based_zh": "休斯敦大学",
+   "url": "https://www.houstonforesight.org/",
+   "description": "The oldest graduate programme in foresight in the US, founded at Clear Lake in 1974 and home of the Framework Foresight method.",
+   "description_zh": "美国历史最久的前瞻研究生项目，1974 年创办于 Clear Lake，Framework Foresight 方法的发源地。",
+   "people": [
+    "Peter Bishop",
+    "Andy Hines"
+   ],
+   "image": {
+    "url": "https://www.houstonforesight.org/wp-content/uploads/2025/03/website-id-logo-100.png",
+    "kind": "lab",
+    "credit": "© Houston Foresight",
+    "licence": "© Houston Foresight, from their site",
+    "source": "https://www.houstonforesight.org/"
+   }
+  },
+  {
+   "id": "hrcfs",
+   "name": "Hawaii Research Center for Futures Studies",
+   "type": "institute",
+   "fields": [
+    "futures",
+    "experiential"
+   ],
+   "based": "University of Hawaiʻi at Mānoa",
+   "based_zh": "夏威夷大学马诺阿分校",
+   "url": "https://www.futures.hawaii.edu/",
+   "description": "Jim Dator's 'Manoa School': four generic images of the future, and the training ground of experiential futures.",
+   "description_zh": "Jim Dator 的“马诺阿学派”：四种未来原型，也是经验性未来的发源地。",
+   "people": [
+    "Jim Dator"
+   ]
+  },
+  {
+   "id": "ffrc",
+   "name": "Finland Futures Research Centre",
+   "type": "institute",
+   "fields": [
+    "futures"
+   ],
+   "based": "University of Turku",
+   "based_zh": "图尔库大学",
+   "url": "https://www.utu.fi/en/university/turku-school-of-economics/finland-futures-research-centre",
+   "description": "A leading academic futures centre, home of the Futures of a Complex World conference.",
+   "description_zh": "领先的学术未来研究中心，举办 Futures of a Complex World 会议。",
+   "image": {
+    "url": "https://www.utu.fi/sites/default/files/styles/open_graph_image/public/media/drupal/benjamin-davies-JrZ1yE1PjQ0-unsplash.jpg?itok=b0qjlvip",
+    "kind": "lab",
+    "credit": "© Finland Futures Research Centre",
+    "licence": "© Finland Futures Research Centre, from their site",
+    "source": "https://www.utu.fi/en/university/turku-school-of-economics/finland-futures-research-centre"
+   }
+  },
+  {
+   "id": "rca-di",
+   "name": "Royal College of Art Design Interactions",
+   "type": "lab",
+   "fields": [
+    "speculative"
+   ],
+   "based": "Royal College of Art, London (2005–2015)",
+   "based_zh": "伦敦皇家艺术学院（2005–2015）",
+   "url": "",
+   "description": "The RCA programme led by Anthony Dunne where speculative and critical design was taught and spread.",
+   "description_zh": "由 Anthony Dunne 主持的皇家艺术学院专业，思辨与批判设计在此被教授和传播。",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Darwin_Building%2C_Royal_College_of_Art_in_London%2C_spring_2013.JPG/1280px-Darwin_Building%2C_Royal_College_of_Art_in_London%2C_spring_2013.JPG",
+    "kind": "photo",
+    "credit": "Chmee2",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Darwin_Building,_Royal_College_of_Art_in_London,_spring_2013.JPG"
+   }
+  },
+  {
+   "id": "sustech-csi",
+   "name": "SUSTech Center for Science and Human Imagination",
+   "type": "lab",
+   "fields": [
+    "sftheory",
+    "practice"
+   ],
+   "based": "Southern University of Science and Technology, Shenzhen",
+   "based_zh": "深圳南方科技大学",
+   "url": "",
+   "description": "Wu Yan's centre for science fiction studies and science and human imagination in China.",
+   "description_zh": "吴岩主持的科学与人类想象力研究中心，推动中国科幻研究。",
+   "people": [
+    "Wu Yan (吴岩)"
+   ]
+  },
+  {
+   "id": "iftf",
+   "name": "Institute for the Future",
+   "type": "institute",
+   "fields": [
+    "foresight",
+    "experiential"
+   ],
+   "based": "Palo Alto",
+   "based_zh": "帕洛阿尔托",
+   "url": "https://www.iftf.org/",
+   "description": "Non-profit futures think tank founded in 1968 by RAND alumni: Delphi studies, Superstruct, Foresight Engine.",
+   "description_zh": "1968 年由兰德公司旧人创办的非营利未来智库：德尔菲研究、Superstruct、Foresight Engine。",
+   "image": {
+    "url": "https://www.iftf.org/images/site/_1200x630_crop_center-center_none/What-IF.png",
+    "kind": "lab",
+    "credit": "© IFTF",
+    "licence": "© IFTF, from their site",
+    "source": "https://www.iftf.org/"
+   }
+  },
+  {
+   "id": "rand",
+   "name": "RAND Corporation",
+   "type": "institute",
+   "fields": [
+    "foresight"
+   ],
+   "based": "Santa Monica",
+   "based_zh": "圣莫尼卡",
+   "url": "https://www.rand.org/",
+   "description": "Cold War think tank where Herman Kahn developed scenarios and Helmer and Dalkey the Delphi method.",
+   "description_zh": "冷战智库：Herman Kahn 在此发展情景方法，Helmer 与 Dalkey 发明德尔菲法。",
+   "image": {
+    "url": "https://www.rand.org/etc.clientlibs/rand/designs/common/social-images/resources/rand.png",
+    "kind": "lab",
+    "credit": "© RAND Corporation",
+    "licence": "© RAND Corporation, from their site",
+    "source": "https://www.rand.org/"
+   }
+  },
+  {
+   "id": "long-now",
+   "name": "The Long Now Foundation",
+   "type": "institute",
+   "fields": [
+    "anticipation"
+   ],
+   "based": "San Francisco",
+   "based_zh": "旧金山",
+   "url": "https://longnow.org/",
+   "description": "Founded in 1996 to foster long-term thinking: the 10,000-Year Clock, Rosetta Project, Long Bets.",
+   "description_zh": "1996 年成立，倡导长远思考：万年钟、罗塞塔计划、Long Bets。",
+   "image": {
+    "url": "https://static.longnow.org/2025/08/longnow-1200x630-social-card-020241126-5-1.png",
+    "kind": "lab",
+    "credit": "© Long Now",
+    "licence": "© Long Now, from their site",
+    "source": "https://longnow.org/"
+   }
+  },
+  {
+   "id": "soif",
+   "name": "School of International Futures",
+   "type": "institute",
+   "fields": [
+    "foresight"
+   ],
+   "based": "London",
+   "based_zh": "伦敦",
+   "url": "https://soif.org.uk/",
+   "description": "Foresight practice for governments and civil society, with work on intergenerational fairness.",
+   "description_zh": "为政府与公民社会提供前瞻服务的机构，从事代际公平等工作。",
+   "image": {
+    "url": "https://soif.org.uk/app/uploads/2025/01/Website-image-1.png",
+    "kind": "lab",
+    "credit": "© School of International Futures",
+    "licence": "© School of International Futures, from their site",
+    "source": "https://soif.org.uk/"
+   }
+  },
+  {
+   "id": "club-of-rome",
+   "name": "Club of Rome",
+   "type": "institute",
+   "fields": [
+    "futures"
+   ],
+   "based": "Winterthur (founded Rome 1968)",
+   "based_zh": "温特图尔（1968 年创立于罗马）",
+   "url": "https://www.clubofrome.org/",
+   "description": "The association that commissioned The Limits to Growth (1972) and Earth for All (2022).",
+   "description_zh": "委托撰写《增长的极限》（1972）与《人人共享的地球》（2022）的组织。",
+   "image": {
+    "url": "http://www.clubofrome.org/wp-content/uploads/2026/01/club-of-rome-home.png",
+    "kind": "lab",
+    "credit": "© Club of Rome",
+    "licence": "© Club of Rome, from their site",
+    "source": "https://www.clubofrome.org/"
+   }
+  },
+  {
+   "id": "millennium-project",
+   "name": "The Millennium Project",
+   "type": "institute",
+   "fields": [
+    "foresight"
+   ],
+   "based": "Washington, DC",
+   "based_zh": "华盛顿",
+   "url": "https://www.millennium-project.org/",
+   "description": "Global participatory futures think tank of nodes in about 70 countries; publisher of the State of the Future and the Futures Research Methodology.",
+   "description_zh": "由约 70 个国家节点组成的全球参与式未来智库；出版《未来状况》与《未来研究方法论》。",
+   "people": [
+    "Jerome C. Glenn"
+   ],
+   "image": {
+    "url": "https://www.millennium-project.org/wp-content/uploads/2025/11/Governance.png",
+    "kind": "lab",
+    "credit": "© The Millennium Project",
+    "licence": "© The Millennium Project, from their site",
+    "source": "https://www.millennium-project.org/"
+   }
+  },
+  {
+   "id": "wfsf",
+   "name": "World Futures Studies Federation",
+   "type": "community",
+   "fields": [
+    "futures"
+   ],
+   "based": "founded Paris 1973",
+   "based_zh": "1973 年创立于巴黎",
+   "url": "https://wfsf.org/",
+   "description": "The global network of futures scholars, a UNESCO and UN consultative partner.",
+   "description_zh": "全球未来研究学者网络，联合国教科文组织与联合国的咨询伙伴。"
+  },
+  {
+   "id": "apf",
+   "name": "Association of Professional Futurists",
+   "type": "community",
+   "fields": [
+    "foresight"
+   ],
+   "based": "founded 2002",
+   "based_zh": "2002 年成立",
+   "url": "https://www.apf.org/",
+   "description": "Professional association of futurists and foresight practitioners.",
+   "description_zh": "未来学家与前瞻从业者的专业协会。"
+  },
+  {
+   "id": "cifs",
+   "name": "Copenhagen Institute for Futures Studies",
+   "type": "institute",
+   "fields": [
+    "foresight"
+   ],
+   "based": "Copenhagen",
+   "based_zh": "哥本哈根",
+   "url": "https://cifs.dk/",
+   "description": "Independent futures institute founded in 1969 on the initiative of Thorkil Kristensen.",
+   "description_zh": "1969 年在 Thorkil Kristensen 倡议下成立的独立未来研究所。",
+   "image": {
+    "url": "https://cdn.prod.website-files.com/6632a4a102f9281cefbeeda3/67f8bde61043e931023d21ba_Logo_secondary_colour_DK.png",
+    "kind": "lab",
+    "credit": "© Copenhagen Institute for Futures Studies",
+    "licence": "© Copenhagen Institute for Futures Studies, from their site",
+    "source": "https://www.cifs.dk/"
+   }
+  },
+  {
+   "id": "futuribles",
+   "name": "Futuribles International",
+   "type": "institute",
+   "fields": [
+    "futures",
+    "foresight"
+   ],
+   "based": "Paris",
+   "based_zh": "巴黎",
+   "url": "https://www.futuribles.com/",
+   "description": "Bertrand de Jouvenel's prospective centre and journal, the home of French la prospective.",
+   "description_zh": "Bertrand de Jouvenel 创办的展望中心与期刊，法国“展望学”的家园。",
+   "people": [
+    "Bertrand de Jouvenel",
+    "Hugues de Jouvenel"
+   ]
+  },
+  {
+   "id": "fli",
+   "name": "Future of Life Institute",
+   "type": "institute",
+   "fields": [
+    "ai"
+   ],
+   "based": "Campbell, California",
+   "based_zh": "加州坎贝尔",
+   "url": "https://futureoflife.org/",
+   "description": "Non-profit on extreme risks from transformative technologies; ran the 2022 Worldbuilding Competition.",
+   "description_zh": "关注变革性技术极端风险的非营利机构；举办 2022 年世界构建竞赛。",
+   "image": {
+    "url": "https://futureoflife.org/wp-content/uploads/2023/03/FLi_Banner-05.jpg",
+    "kind": "lab",
+    "credit": "© Future of Life Institute",
+    "licence": "© Future of Life Institute, from their site",
+    "source": "https://futureoflife.org/"
+   }
+  },
+  {
+   "id": "metagov",
+   "name": "Metagov",
+   "type": "community",
+   "fields": [
+    "futurisms"
+   ],
+   "based": "online",
+   "based_zh": "线上",
+   "url": "https://metagov.org/",
+   "description": "Research community on digital governance; a sponsor of the Protopian Prize.",
+   "description_zh": "研究数字治理的社群；进托邦奖的赞助方之一。",
+   "image": {
+    "url": "https://metagov.org/media/site/a4742924ef-1700846822/metagov-social-image-1200x630.jpg",
+    "kind": "lab",
+    "credit": "© Metagov",
+    "licence": "© Metagov, from their site",
+    "source": "https://metagov.org/"
+   }
+  },
+  {
+   "id": "speculative-futures",
+   "name": "Speculative Futures",
+   "type": "community",
+   "fields": [
+    "experiential"
+   ],
+   "based": "global chapters",
+   "based_zh": "全球分会",
+   "url": "https://web.archive.org/web/20210416031503/http://speculativefutures.org/",
+   "description": "A grassroots network of local meetups on design and futures, started by the Design Futures Initiative.",
+   "description_zh": "由 Design Futures Initiative 发起的草根网络，在各地举办设计与未来聚会。"
+  },
+  {
+   "id": "bqf",
+   "name": "Black Quantum Futurism",
+   "type": "studio",
+   "fields": [
+    "futurisms"
+   ],
+   "based": "Philadelphia",
+   "based_zh": "费城",
+   "url": "https://www.blackquantumfuturism.com/",
+   "description": "Rasheedah Phillips and Camae Ayewa's collective on Black temporalities and community futures.",
+   "description_zh": "Rasheedah Phillips 与 Camae Ayewa 的团体，研究黑人时间性与社区未来。",
+   "people": [
+    "Rasheedah Phillips",
+    "Camae Ayewa"
+   ]
+  },
+  {
+   "id": "iif",
+   "name": "Initiative for Indigenous Futures",
+   "type": "lab",
+   "fields": [
+    "futurisms"
+   ],
+   "based": "Concordia University, Montréal",
+   "based_zh": "蒙特利尔康考迪亚大学",
+   "url": "https://indigenousfutures.net/",
+   "description": "Indigenous futures workshops, symposia and residencies of Aboriginal Territories in Cyberspace.",
+   "description_zh": "Aboriginal Territories in Cyberspace 主办的原住民未来工作坊、研讨会与驻留。",
+   "people": [
+    "Jason Edward Lewis",
+    "Skawennati"
+   ]
+  },
+  {
+   "id": "ai-futures-project",
+   "name": "AI Futures Project",
+   "type": "institute",
+   "fields": [
+    "ai"
+   ],
+   "based": "Berkeley",
+   "based_zh": "伯克利",
+   "url": "https://ai-futures.org/",
+   "description": "Non-profit forecasting the future of AI; authors of AI 2027.",
+   "description_zh": "预测 AI 未来的非营利机构；《AI 2027》的作者。",
+   "people": [
+    "Daniel Kokotajlo"
+   ]
+  },
+  {
+   "id": "epoch",
+   "name": "Epoch AI",
+   "type": "institute",
+   "fields": [
+    "ai"
+   ],
+   "based": "San Francisco",
+   "based_zh": "旧金山",
+   "url": "https://epoch.ai/",
+   "description": "Research institute on the trajectory of AI: compute, data and algorithmic progress.",
+   "description_zh": "研究 AI 发展轨迹的机构：算力、数据与算法进展。",
+   "image": {
+    "url": "https://epoch.ai/assets/images/thumbnails/general.png",
+    "kind": "lab",
+    "credit": "© Epoch AI",
+    "licence": "© Epoch AI, from their site",
+    "source": "https://epoch.ai/"
+   }
+  },
+  {
+   "id": "metaculus",
+   "name": "Metaculus",
+   "type": "community",
+   "fields": [
+    "foresight"
+   ],
+   "based": "online",
+   "based_zh": "线上",
+   "url": "https://www.metaculus.com/",
+   "description": "Forecasting platform and community that aggregates predictions on science, technology and world events.",
+   "description_zh": "汇集科学、技术与世界大事预测的预测平台与社区。"
+  },
+  {
+   "id": "gjp",
+   "name": "Good Judgment",
+   "type": "community",
+   "fields": [
+    "foresight"
+   ],
+   "based": "New York",
+   "based_zh": "纽约",
+   "url": "https://goodjudgment.com/",
+   "description": "Philip Tetlock and Barbara Mellers' forecasting company, born from the Good Judgment Project's superforecasters.",
+   "description_zh": "Philip Tetlock 与 Barbara Mellers 的预测公司，源于 Good Judgment Project 的超级预测者。",
+   "people": [
+    "Philip Tetlock",
+    "Barbara Mellers"
+   ],
+   "image": {
+    "url": "https://goodjudgment.com/wp-content/uploads/2023/09/services-banner-img2.jpg",
+    "kind": "lab",
+    "credit": "© Good Judgment",
+    "licence": "© Good Judgment, from their site",
+    "source": "https://goodjudgment.com/"
+   }
+  },
+  {
+   "id": "shell-scenarios",
+   "name": "Shell Scenarios team",
+   "type": "studio",
+   "fields": [
+    "foresight"
+   ],
+   "based": "London and The Hague",
+   "based_zh": "伦敦与海牙",
+   "url": "https://www.shell.com/news-and-insights/scenarios.html",
+   "description": "Corporate scenario planning since Pierre Wack in the early 1970s.",
+   "description_zh": "自 1970 年代初 Pierre Wack 以来的企业情景规划团队。",
+   "image": {
+    "url": "https://www.shell.com/news-and-insights/scenarios/_jcr_content/root/metadata.shellimg.jpeg/1712830297916/shell-scenarios.jpeg?imwidth=1280&impolicy=amidala-image-191x100",
+    "kind": "lab",
+    "credit": "© Shell Scenarios team",
+    "licence": "© Shell Scenarios team, from their site",
+    "source": "https://www.shell.com/news-and-insights/scenarios.html"
+   }
+  },
+  {
+   "id": "nesta",
+   "name": "Nesta",
+   "type": "institute",
+   "fields": [
+    "foresight",
+    "experiential"
+   ],
+   "based": "London",
+   "based_zh": "伦敦",
+   "url": "https://www.nesta.org.uk/",
+   "description": "UK innovation foundation, publisher of Our Futures on participatory futures.",
+   "description_zh": "英国创新基金会，出版关于参与式未来的 Our Futures。",
+   "image": {
+    "url": "https://www.nesta.org.uk/static/images/og-image.e4d67cc58ccf.png",
+    "kind": "lab",
+    "credit": "© nesta",
+    "licence": "© nesta, from their site",
+    "source": "https://www.nesta.org.uk/"
+   }
+  },
+  {
+   "id": "unesco-fl",
+   "name": "UNESCO Futures Literacy",
+   "type": "government",
+   "fields": [
+    "anticipation"
+   ],
+   "based": "Paris",
+   "based_zh": "巴黎",
+   "url": "https://www.unesco.org/en/futures-literacy",
+   "description": "UNESCO's programme of Futures Literacy Laboratories, led for years by Riel Miller.",
+   "description_zh": "联合国教科文组织的“未来素养实验室”项目，长期由 Riel Miller 主持。",
+   "people": [
+    "Riel Miller"
+   ],
+   "image": {
+    "url": "https://www.unesco.org/sites/default/files/styles/best_image/public/2026-02/FLF%20visual%20identity%20%28hero%20image%29%20%2813%29.png.webp?itok=2O1wVhmC",
+    "kind": "lab",
+    "credit": "© UNESCO Futures Literacy",
+    "licence": "© UNESCO Futures Literacy, from their site",
+    "source": "https://www.unesco.org/en/futures-literacy"
+   }
+  },
+  {
+   "id": "oecd-sfu",
+   "name": "OECD Strategic Foresight Unit",
+   "type": "government",
+   "fields": [
+    "foresight"
+   ],
+   "based": "Paris",
+   "based_zh": "巴黎",
+   "url": "https://www.oecd.org/en/about/programmes/strategic-foresight.html",
+   "description": "Foresight unit of the OECD secretariat, running the Government Foresight Community.",
+   "description_zh": "经合组织秘书处的前瞻单位，运营政府前瞻社群。"
+  },
+  {
+   "id": "eu-jrc",
+   "name": "EU Policy Lab (Joint Research Centre)",
+   "type": "government",
+   "fields": [
+    "foresight",
+    "speculative"
+   ],
+   "based": "Brussels and Ispra",
+   "based_zh": "布鲁塞尔与伊斯普拉",
+   "url": "https://policy-lab.ec.europa.eu/",
+   "description": "The European Commission's lab that uses foresight and design in policy, publisher of the Strategic Foresight Reports.",
+   "description_zh": "欧盟委员会的实验室，把前瞻与设计用于政策，出版《战略前瞻报告》。",
+   "image": {
+    "url": "https://policy-lab.ec.europa.eu/profiles/contrib/ewcms/modules/ewcms_seo/assets/images/ec-socialmedia-fallback.png",
+    "kind": "lab",
+    "credit": "© EU Policy Lab",
+    "licence": "© EU Policy Lab, from their site",
+    "source": "https://policy-lab.ec.europa.eu/select-language?destination=/node/1"
+   }
+  },
+  {
+   "id": "csf-sg",
+   "name": "Centre for Strategic Futures",
+   "type": "government",
+   "fields": [
+    "foresight"
+   ],
+   "based": "Prime Minister's Office, Singapore",
+   "based_zh": "新加坡总理公署",
+   "url": "https://www.csf.gov.sg/",
+   "description": "Singapore's government futures centre, founded 2009.",
+   "description_zh": "新加坡政府的未来中心，2009 年成立。",
+   "image": {
+    "url": "https://isomer-user-content.by.gov.sg/460/7cf118c4-6b07-4f5b-8835-0a4195432c7e/DF%20backs.jpeg",
+    "kind": "lab",
+    "credit": "© Centre for Strategic Futures",
+    "licence": "© Centre for Strategic Futures, from their site",
+    "source": "https://www.csf.gov.sg/"
+   }
+  },
+  {
+   "id": "go-science",
+   "name": "Government Office for Science",
+   "type": "government",
+   "fields": [
+    "foresight"
+   ],
+   "based": "London",
+   "based_zh": "伦敦",
+   "url": "https://www.gov.uk/government/organisations/government-office-for-science",
+   "description": "UK government foresight and futures; publisher of the Futures Toolkit.",
+   "description_zh": "英国政府的前瞻与未来工作；出版《未来工具包》。",
+   "image": {
+    "url": "https://www.gov.uk/assets/collections/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
+    "kind": "lab",
+    "credit": "© GOV.UK",
+    "licence": "© GOV.UK, from their site",
+    "source": "https://www.gov.uk/government/organisations/government-office-for-science"
+   }
+  },
+  {
+   "id": "wales-fg",
+   "name": "Future Generations Commissioner for Wales",
+   "type": "government",
+   "fields": [
+    "foresight",
+    "anticipation"
+   ],
+   "based": "Cardiff",
+   "based_zh": "卡迪夫",
+   "url": "https://www.futuregenerations.wales/",
+   "description": "The office created by the Well-being of Future Generations (Wales) Act 2015 to speak for those not yet born.",
+   "description_zh": "依据 2015 年《威尔士未来世代福祉法》设立的机构，为尚未出生的人发声。"
+  },
+  {
+   "id": "dff",
+   "name": "Dubai Future Foundation / Museum of the Future",
+   "type": "museum",
+   "fields": [
+    "experiential",
+    "foresight"
+   ],
+   "based": "Dubai",
+   "based_zh": "迪拜",
+   "url": "https://museumofthefuture.ae/",
+   "description": "Government foundation running the Museum of the Future, opened in 2022.",
+   "description_zh": "运营 2022 年开幕的未来博物馆的政府基金会。",
+   "image": {
+    "url": "https://motf-p-16570672ab7e.imgix.net/f21d4a68-c003-4ce6-82c9-167f74b1a452/MOTF_Default_Social1.jpeg",
+    "kind": "lab",
+    "credit": "© Museum of the Future",
+    "licence": "© Museum of the Future, from their site",
+    "source": "https://museumofthefuture.ae/en"
+   }
+  },
+  {
+   "id": "futurium",
+   "name": "Futurium",
+   "type": "museum",
+   "fields": [
+    "experiential"
+   ],
+   "based": "Berlin",
+   "based_zh": "柏林",
+   "url": "https://futurium.de/en",
+   "description": "A house of futures in Berlin with an exhibition, lab and forum, opened 2019.",
+   "description_zh": "柏林的“未来之家”，设有展览、实验室与论坛，2019 年开放。",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Mitte_Kapelle-Ufer_Futurium-001.jpg/1280px-Mitte_Kapelle-Ufer_Futurium-001.jpg",
+    "kind": "photo",
+    "credit": "Fridolin freudenfett",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mitte_Kapelle-Ufer_Futurium-001.jpg"
+   }
+  },
+  {
+   "id": "sfra",
+   "name": "Science Fiction Research Association",
+   "type": "community",
+   "fields": [
+    "sftheory"
+   ],
+   "based": "founded 1970",
+   "based_zh": "1970 年成立",
+   "url": "https://www.sfra.org/",
+   "description": "The oldest professional organisation for the study of SF and fantasy.",
+   "description_zh": "历史最久的科幻与奇幻研究专业组织。"
+  },
+  {
+   "id": "sfs",
+   "name": "Science Fiction Studies",
+   "type": "community",
+   "fields": [
+    "sftheory"
+   ],
+   "based": "DePauw University",
+   "based_zh": "德堡大学",
+   "url": "https://www.depauw.edu/sfs/",
+   "description": "The journal founded in 1973 in which Suvin, Jameson and others built the theory of SF.",
+   "description_zh": "1973 年创刊的期刊，Suvin、Jameson 等人在此建立科幻理论。"
+  },
+  {
+   "id": "kehuan-shijie",
+   "name": "Science Fiction World (科幻世界)",
+   "type": "community",
+   "fields": [
+    "sfworks"
+   ],
+   "based": "Chengdu",
+   "based_zh": "成都",
+   "url": "",
+   "description": "China's largest SF magazine since 1979; it serialised Liu Cixin's The Three-Body Problem.",
+   "description_zh": "1979 年以来中国最大的科幻杂志；连载了刘慈欣的《三体》。"
+  },
+  {
+   "id": "faa",
+   "name": "Future Affairs Administration (未来事务管理局)",
+   "type": "studio",
+   "fields": [
+    "sfworks",
+    "practice"
+   ],
+   "based": "Beijing",
+   "based_zh": "北京",
+   "url": "",
+   "description": "Beijing SF studio that publishes, translates and commissions Chinese SF and runs the Gravity Award.",
+   "description_zh": "北京的科幻机构，出版、翻译、委约中国科幻并举办“引力奖”。"
+  },
+  {
+   "id": "clarkesworld",
+   "name": "Clarkesworld Magazine",
+   "type": "community",
+   "fields": [
+    "sfworks"
+   ],
+   "based": "online",
+   "based_zh": "线上",
+   "url": "https://clarkesworldmagazine.com/",
+   "description": "Online SF magazine that publishes Chinese SF in translation, and closed submissions in 2023 after a flood of AI-written stories.",
+   "description_zh": "在线科幻杂志，翻译发表中国科幻；2023 年因 AI 生成稿件泛滥而暂停投稿。",
+   "image": {
+    "url": "https://clarkesworldmagazine.com/covers/cw_243_800.jpg?3",
+    "kind": "lab",
+    "credit": "© Clarkesworld Magazine",
+    "licence": "© Clarkesworld Magazine, from their site",
+    "source": "https://clarkesworldmagazine.com/"
+   }
+  },
+  {
+   "id": "reality-design-lab",
+   "name": "Reality Design Lab",
+   "type": "lab",
+   "fields": [
+    "speculative",
+    "ai",
+    "experiential"
+   ],
+   "based": "",
+   "based_zh": "",
+   "url": "https://reality.design/",
+   "description": "Botao Amber Hu's lab for speculative and protocol design; its papers on Protocol Futuring and speculative agents appear in this survey, and the site's four modes of futuring are her lens.",
+   "description_zh": "Botao Amber Hu 的思辨设计与协议设计实验室；其 Protocol Futuring 与思辨智能体研究收录于本综述，本站的“四种未来化模式”也出自她的视角。",
+   "people": [
+    "Botao Amber Hu"
+   ],
+   "amber": true,
+   "image": {
+    "url": "https://reality.design/static/images/twitter-card.png",
+    "kind": "lab",
+    "credit": "© reality design lab",
+    "licence": "© reality design lab, from their site",
+    "source": "https://reality.design/"
+   }
+  }
+ ]
+}

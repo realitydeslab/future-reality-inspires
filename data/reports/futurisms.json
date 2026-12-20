@@ -1,0 +1,409 @@
+{
+ "boccioni-1910-manifesto-futurist-painters": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Manifesto of the Futurist Painters"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "marinetti-1909-mafarka-le-futuriste-mafarka": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Mafarka the Futurist"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "marinetti-1914-zang-tumb-tuuum": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Zang Tumb Tumb"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "boccioni-1910-city-rises": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "The City Rises"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "balla-1912-dynamism-dog-leash": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Dynamism of a Dog on a Leash"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "boccioni-1913-unique-forms-continuity-space": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Unique Forms of Continuity in Space"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "russolo-1913-l-arte-dei-rumori": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "The Art of Noises"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "russolo-1913-intonarumori": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Intonarumori"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "desaintpoint-1912-manifeste-de-la-femme": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Valentine de Saint-Point"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "loy-1914-feminist-manifesto": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Feminist Manifesto"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "santelia-1914-manifesto-futurist-architecture": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "it:Manifesto dell'architettura futurista"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "balla-1915-ricostruzione-futurista-dell-universo": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "it:Ricostruzione futurista dell'universo"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bragaglia-1913-fotodinamismo-futurista-futurist-photodynamism": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Anton Giulio Bragaglia"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "rosa-1918-una-donna-con-tre": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Rosa Rosà"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "balla-1929-manifesto-dell-aeropittura-manifesto": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Aeropittura"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "marinetti-1932-la-cucina-futurista-futurist": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "Cocina Futurista, La - Una Comida Que Evito El Suicidio",
+     [
+      "Filippo Tommaso Marinetti",
+      "Fillìa"
+     ],
+     1932
+    ]
+   ]
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "it:La cucina futurista"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "burliuk-1912-slap-face-public-taste": [
+  {
+   "what": "wiki-mismatch",
+   "asked": "A Slap in the Face of Public Taste",
+   "got": "Russian Futurism"
+  },
+  {
+   "what": "wiki",
+   "error": null,
+   "title": "A Slap in the Face of Public Taste"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "larionov-1913-rayonism": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Rayonism"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "malevich-1915-black-square": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Black Square"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "khlebnikov-1921-radio-future": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "ru:Радио будущего"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "tatlin-1920-monument-third-international-tatlin": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Tatlin's Tower"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "lissitzky-1919-beat-whites-with-red": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Beat the Whites with the Red Wedge"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "gabo-1920-realistic-manifesto": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Realistic Manifesto"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "avraamov-1922-symphony-factory-sirens": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Symphony of Factory Sirens"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "mayakovsky-1929-bedbug": [
+  {
+   "what": "year",
+   "mine": 1929,
+   "openlibrary": 1960,
+   "ol": "https://openlibrary.org/works/OL2141393W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "The Bedbug"
+  }
+ ],
+ "vertov-1929-man-with-movie-camera": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Man with a Movie Camera"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "fedorov-1906-philosophy-common-task": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "tsiolkovsky-1903-exploration-cosmic-space-by": [
+  {
+   "what": "wiki",
+   "error": "no such Wikipedia page",
+   "title": "ru:Исследование мировых пространств реактивными приборами"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "lewis-1914-blast": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Blast (magazine)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "arce-1921-actual-no-1-hoja": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Estridentismo"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "schlemmer-1922-triadisches-ballett-triadic-ballet": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Triadic Ballet"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "corbusier-1923-vers-une-architecture-toward": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Toward an Architecture"
+  }
+ ],
+ "leger-1924-ballet-mecanique": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Ballet Mécanique"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kahn-1926-der-mensch-als-industriepalast": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "de:Der Mensch als Industriepalast"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "deandrade-1928-manifesto-antropofago-cannibalist-manifesto": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Manifesto Antropófago"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "moholynagy-1930-light-prop-electric-stage": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Light-Space Modulator"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "vidokle-2014-immortality-all-film-trilogy": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "title": "Anton Vidokle"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "cote-1910-en-l-2000-france": [
+  {
+   "what": "year",
+   "mine": 1910,
+   "wikidata": 1900,
+   "wiki": "https://en.wikipedia.org/wiki/En_L%27An_2000"
+  }
+ ],
+ "kelly-2011-protopia": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bielskyte-2021-protopia-futures": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "rowland-2017-hopepunk": [
+  {
+   "what": "no-visual"
+  }
+ ]
+}

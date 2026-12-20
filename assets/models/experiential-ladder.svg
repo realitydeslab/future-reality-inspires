@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">The Experiential Futures Ladder: from a setting down to the stuff of a single situation</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="ln" d="M330 70V440"/>
+  <path class="ln" d="M470 70V440"/>
+  <rect class="fa" x="330" y="96" width="140" height="44"/><path class="sa" d="M330 140H470"/>
+  <rect class="fb" x="330" y="186" width="140" height="44"/><path class="sb" d="M330 230H470"/>
+  <rect class="fc" x="330" y="276" width="140" height="44"/><path class="sc" d="M330 320H470"/>
+  <rect class="fd" x="330" y="366" width="140" height="44"/><path class="sd" d="M330 410H470"/>
+  <text x="400" y="124" text-anchor="middle" class="t-a" data-en="Setting" data-zh="背景">Setting</text>
+  <text x="400" y="214" text-anchor="middle" class="t-b" data-en="Scenario" data-zh="情景">Scenario</text>
+  <text x="400" y="304" text-anchor="middle" class="t-c" data-en="Situation" data-zh="处境">Situation</text>
+  <text x="400" y="394" text-anchor="middle" class="t-d" data-en="Stuff" data-zh="物件">Stuff</text>
+  <text x="500" y="114" text-anchor="start" data-en="the broad future context" data-zh="宽泛的未来语境">the broad future context</text>
+  <text x="500" y="134" text-anchor="start" class="t-s" data-en="what kind of world?" data-zh="是怎样的一个世界？">what kind of world?</text>
+  <text x="500" y="204" text-anchor="start" data-en="one story of that world" data-zh="那个世界里的一个故事">one story of that world</text>
+  <text x="500" y="224" text-anchor="start" class="t-s" data-en="what happened there?" data-zh="那里发生了什么？">what happened there?</text>
+  <text x="500" y="294" text-anchor="start" data-en="a moment in it" data-zh="其中的一个时刻">a moment in it</text>
+  <text x="500" y="314" text-anchor="start" class="t-s" data-en="where and when do we meet it?" data-zh="我们在何时何地遇见它？">where and when do we meet it?</text>
+  <text x="500" y="384" text-anchor="start" data-en="the things of that moment" data-zh="那个时刻里的东西">the things of that moment</text>
+  <text x="500" y="404" text-anchor="start" class="t-s" data-en="what can be touched?" data-zh="什么可以被触摸？">what can be touched?</text>
+  <path class="ln" d="M190 100V404" marker-end="url(#arr)"/>
+  <text x="190" y="86" text-anchor="middle" class="t-s" data-en="abstract" data-zh="抽象">abstract</text>
+  <text x="190" y="432" text-anchor="middle" class="t-s" data-en="concrete," data-zh="具体、">concrete,</text>
+  <text x="190" y="450" text-anchor="middle" class="t-s" data-en="experiential" data-zh="可体验">experiential</text>
+  <text x="776" y="474" text-anchor="end" class="t-s" data-en="after Candy &amp; Dunagan 2017" data-zh="据 Candy 与 Dunagan（2017）重绘">after Candy &amp; Dunagan 2017</text>
+</svg>

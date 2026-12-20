@@ -1,0 +1,904 @@
+{
+ "batch": "theory",
+ "works": [
+  {
+   "id": "benjamin-1940-concept-history-theses-philosophy",
+   "title": "On the Concept of History (Theses on the Philosophy of History)",
+   "year": 1940,
+   "authors": "Walter Benjamin",
+   "field": "theory",
+   "sub": "time",
+   "kind": "essay",
+   "venue": "written 1940, published 1942",
+   "source_url": "https://en.wikipedia.org/wiki/Theses_on_the_Philosophy_of_History",
+   "idea_en": "The angel of history faces the past while the storm of progress blows him into the future.",
+   "idea_zh": "历史天使面朝过去，进步的风暴把他吹向未来。",
+   "concept": "angel of history",
+   "concept_zh": "历史天使",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/%C3%9Cber_den_Begriff_der_Geschichte.jpg",
+     "kind": "photo",
+     "credit": "Unknown authorUnknown author",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:%C3%9Cber_den_Begriff_der_Geschichte.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "koselleck-1979-futures-past-semantics-historical",
+   "title": "Futures Past: On the Semantics of Historical Time",
+   "year": 1979,
+   "authors": "Reinhart Koselleck",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "Suhrkamp (Vergangene Zukunft); MIT Press 1985",
+   "source_url": "https://openlibrary.org/works/OL21525304W",
+   "idea_en": "Modernity opened a gap between the 'space of experience' and the 'horizon of expectation'.",
+   "idea_zh": "现代性在“经验空间”与“期待视域”之间打开了一道裂隙。",
+   "concept": "horizon of expectation",
+   "concept_zh": "期待视域",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "openlibrary 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Futures Past",
+     "authors": [
+      "Reinhart Koselleck"
+     ],
+     "year": 2004,
+     "url": "https://openlibrary.org/works/OL21525304W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "hartog-2003-regimes-historicity-presentism-experiences",
+   "title": "Regimes of Historicity: Presentism and Experiences of Time",
+   "year": 2003,
+   "authors": "François Hartog",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "Seuil; Columbia University Press 2015",
+   "source_url": "https://openlibrary.org/works/OL23198618W",
+   "idea_en": "Since 1989 the West lives in 'presentism': the present has swallowed both past and future.",
+   "idea_zh": "1989 年以后，西方生活在“当下主义”中：当下吞没了过去与未来。",
+   "concept": "presentism",
+   "concept_zh": "当下主义",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/14512219-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Regimes of Historicity: Presentism and Experiences of Time (2015)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL23198618W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "derrida-1993-specters-marx",
+   "title": "Specters of Marx",
+   "year": 1993,
+   "authors": "Jacques Derrida",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "Galilée; Routledge 1994",
+   "source_url": "https://openlibrary.org/works/OL15243W",
+   "idea_en": "Hauntology: the present is haunted by lost futures and by the ghosts of Marx.",
+   "idea_zh": "幽灵学：当下被失落的未来与马克思的幽灵所纠缠。",
+   "concept": "hauntology",
+   "concept_zh": "幽灵学",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/268383-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Specters of Marx (1994)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL15243W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "fukuyama-1989-end-history",
+   "title": "The End of History?",
+   "year": 1989,
+   "authors": "Francis Fukuyama",
+   "field": "theory",
+   "sub": "time",
+   "kind": "essay",
+   "venue": "The National Interest 16",
+   "source_url": "https://en.wikipedia.org/wiki/The_End_of_History_and_the_Last_Man",
+   "idea_en": "Liberal democracy as the endpoint of ideological evolution; the thesis futurists still argue with.",
+   "idea_zh": "自由民主是意识形态演化的终点；未来学者至今仍在与这一论点争论。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/The_End_of_History_and_the_Last_Man.jpg",
+     "kind": "photo",
+     "credit": "Unknown authorUnknown author",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:The_End_of_History_and_the_Last_Man.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-17"
+  },
+  {
+   "id": "rosa-2005-social-acceleration-new-theory",
+   "title": "Social Acceleration: A New Theory of Modernity",
+   "year": 2005,
+   "authors": "Hartmut Rosa",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "Suhrkamp; Columbia University Press 2013",
+   "source_url": "https://openlibrary.org/works/OL16726967W",
+   "idea_en": "Technical acceleration, accelerated social change and a faster pace of life feed each other.",
+   "idea_zh": "技术加速、社会变迁加速与生活节奏加速相互推动。",
+   "concept": "social acceleration",
+   "concept_zh": "社会加速",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Hartmut_Rosa%2C_2015_%28cropped%29.jpg",
+     "kind": "portrait",
+     "credit": "Hartmut Rosa, photo: Stifterverband",
+     "licence": "CC BY 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Hartmut_Rosa,_2015_(cropped).jpg"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "fabian-1981-time-other-how-anthropology",
+   "title": "Time and the Other: How Anthropology Makes Its Object",
+   "year": 1981,
+   "authors": "Johannes Fabian",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "Columbia University Press",
+   "source_url": "https://openlibrary.org/works/OL2732948W",
+   "idea_en": "The 'denial of coevalness': anthropology placed other peoples in the past rather than in a shared present.",
+   "idea_zh": "“否认同时代性”：人类学把其他民族放进过去，而非一个共享的当下。",
+   "lenses": [
+    "decolonial"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/4278136-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Time and the Other: How Anthropology Makes Its Object (1983)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL2732948W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "toffler-1970-future-shock",
+   "title": "Future Shock",
+   "year": 1970,
+   "authors": "Alvin Toffler",
+   "field": "theory",
+   "sub": "culture",
+   "kind": "book",
+   "venue": "Random House",
+   "source_url": "https://openlibrary.org/works/OL2869043W",
+   "idea_en": "'Too much change in too short a period of time': the bestseller that made the future a public worry.",
+   "idea_zh": "“在太短时间内发生太多变化”：让未来成为公众焦虑的畅销书。",
+   "concept": "future shock",
+   "concept_zh": "未来冲击",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/368968-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Future Shock (1801)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL2869043W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "toffler-1980-third-wave",
+   "title": "The Third Wave",
+   "year": 1980,
+   "authors": "Alvin Toffler",
+   "field": "theory",
+   "sub": "culture",
+   "kind": "book",
+   "venue": "William Morrow",
+   "source_url": "https://openlibrary.org/works/OL2869042W",
+   "idea_en": "After agrarian and industrial waves, an information wave: prosumers and electronic cottages.",
+   "idea_zh": "继农业与工业浪潮之后的信息浪潮：产消者与电子小屋。",
+   "also": [
+    "futures"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/5290051-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Third Wave (1980)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL2869042W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "mcluhan-1964-understanding-media-extensions-man",
+   "title": "Understanding Media: The Extensions of Man",
+   "year": 1964,
+   "authors": "Marshall McLuhan",
+   "field": "theory",
+   "sub": "culture",
+   "kind": "book",
+   "venue": "McGraw-Hill",
+   "source_url": "https://openlibrary.org/works/OL871783W",
+   "idea_en": "'The medium is the message': technologies reshape the senses before they carry content.",
+   "idea_zh": "“媒介即讯息”：技术在承载内容之前先重塑了感官。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/6572346-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Understanding Media: The Extensions of Man (1964)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL871783W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "baudrillard-1981-simulacra-simulation",
+   "title": "Simulacra and Simulation",
+   "year": 1981,
+   "authors": "Jean Baudrillard",
+   "field": "theory",
+   "sub": "culture",
+   "kind": "book",
+   "venue": "Éditions Galilée",
+   "source_url": "https://openlibrary.org/works/OL790308W",
+   "idea_en": "The map precedes the territory: a world of simulations with no original; the Matrix's prop book.",
+   "idea_zh": "地图先于领土：一个没有原本的拟像世界；也是《黑客帝国》中的道具书。",
+   "concept": "simulacrum",
+   "concept_zh": "拟像",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Simulacres_et_Simulation.jpg",
+     "kind": "photo",
+     "credit": "Wikimedia Commons",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Simulacres_et_Simulation.jpg"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/307858-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Simulacra and Simulation (1994)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL790308W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "jameson-1994-seeds-time",
+   "title": "The Seeds of Time",
+   "year": 1994,
+   "authors": "Fredric Jameson",
+   "field": "theory",
+   "sub": "culture",
+   "kind": "book",
+   "venue": "Columbia University Press",
+   "source_url": "https://openlibrary.org/works/OL71494W",
+   "idea_en": "'It seems easier to imagine the deterioration of the earth than the breakdown of late capitalism.'",
+   "idea_zh": "“想象地球的衰败似乎比想象晚期资本主义的崩溃更容易。”",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/3874216-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Seeds of Time (1994)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL71494W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "jameson-2003-future-city",
+   "title": "Future City",
+   "year": 2003,
+   "authors": "Fredric Jameson",
+   "field": "theory",
+   "sub": "culture",
+   "kind": "paper",
+   "venue": "New Left Review 21",
+   "source_url": "https://newleftreview.org/issues/ii21/articles/fredric-jameson-future-city",
+   "idea_en": "On Koolhaas and the shopping city: 'easier to imagine the end of the world than the end of capitalism'.",
+   "idea_zh": "论 Koolhaas 与购物城市：“想象世界末日比想象资本主义的终结更容易”。",
+   "lenses": [
+    "city"
+   ],
+   "status": "peer-reviewed",
+   "paper": {
+    "doi": "10.64590/dwk",
+    "arxiv": "",
+    "venue": "New Left Review 21",
+    "title": "Future City",
+    "url": "https://doi.org/10.64590/dwk"
+   },
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Fredric_Jameson_no_Fronteiras_Porto_Alegre_%285765587378%29_%28cropped%29.jpg/1280px-Fredric_Jameson_no_Fronteiras_Porto_Alegre_%285765587378%29_%28cropped%29.jpg",
+     "kind": "portrait",
+     "credit": "Fredric Jameson, photo: Fronteiras do Pensamento",
+     "licence": "CC BY-SA 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Fredric_Jameson_no_Fronteiras_Porto_Alegre_(5765587378)_(cropped).jpg"
+    }
+   ],
+   "verified": "page, crossref 2026-12-17"
+  },
+  {
+   "id": "fisher-2009-capitalist-realism-is-there",
+   "title": "Capitalist Realism: Is There No Alternative?",
+   "year": 2009,
+   "authors": "Mark Fisher",
+   "field": "theory",
+   "sub": "culture",
+   "kind": "book",
+   "venue": "Zero Books",
+   "source_url": "https://openlibrary.org/works/OL15683250W",
+   "idea_en": "The widespread sense that capitalism is the only viable system and that no alternative can be imagined.",
+   "idea_zh": "普遍的感觉：资本主义是唯一可行的系统，连替代方案都无法想象。",
+   "concept": "capitalist realism",
+   "concept_zh": "资本主义现实主义",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/6707037-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Capitalist Realism: Is There No Alternative? (2009)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL15683250W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "fisher-2014-ghosts-my-life-writings",
+   "title": "Ghosts of My Life: Writings on Depression, Hauntology and Lost Futures",
+   "year": 2014,
+   "authors": "Mark Fisher",
+   "field": "theory",
+   "sub": "culture",
+   "kind": "book",
+   "venue": "Zero Books",
+   "source_url": "https://openlibrary.org/works/OL20712666W",
+   "idea_en": "The 'slow cancellation of the future': twenty-first-century culture recycles the past.",
+   "idea_zh": "“未来的缓慢取消”：二十一世纪文化在循环利用过去。",
+   "concept": "slow cancellation of the future",
+   "concept_zh": "未来的缓慢取消",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9392479-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Ghosts of My Life: Writings on Depression, Hauntology and Lost Futures (2014)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20712666W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "fisher-2016-weird-eerie",
+   "title": "The Weird and the Eerie",
+   "year": 2016,
+   "authors": "Mark Fisher",
+   "field": "theory",
+   "sub": "culture",
+   "kind": "book",
+   "venue": "Repeater Books",
+   "source_url": "https://openlibrary.org/works/OL23884794W",
+   "idea_en": "Two modes of the strange that open the outside: what does not belong, and agency where there should be none.",
+   "idea_zh": "两种打开“外部”的怪异：不该在此之物，以及不该有能动性之处的能动性。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/10526331-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Weird and the Eerie (2017)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL23884794W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "berardi-2011-after-future",
+   "title": "After the Future",
+   "year": 2011,
+   "authors": "Franco 'Bifo' Berardi",
+   "field": "theory",
+   "sub": "culture",
+   "kind": "book",
+   "venue": "AK Press",
+   "source_url": "https://openlibrary.org/works/OL20432419W",
+   "idea_en": "The twentieth century trusted the future; that trust ended around 1977.",
+   "idea_zh": "二十世纪信任未来；这种信任在 1977 年前后终结。",
+   "concept": "slow cancellation",
+   "concept_zh": "未来的取消",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9099234-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of After the Future (2011)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20432419W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "reynolds-2011-retromania-pop-culture-s",
+   "title": "Retromania: Pop Culture's Addiction to Its Own Past",
+   "year": 2011,
+   "authors": "Simon Reynolds",
+   "field": "theory",
+   "sub": "culture",
+   "kind": "book",
+   "venue": "Faber & Faber",
+   "source_url": "https://openlibrary.org/works/OL16096959W",
+   "idea_en": "Pop culture stuck in reissues, revivals and remakes.",
+   "idea_zh": "流行文化困在再版、复兴与翻拍之中。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/6929441-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Retromania: Pop Culture's Addiction to Its Own Past (2011)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL16096959W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "graeber-2012-flying-cars-declining-rate",
+   "title": "Of Flying Cars and the Declining Rate of Profit",
+   "year": 2012,
+   "authors": "David Graeber",
+   "field": "theory",
+   "sub": "culture",
+   "kind": "essay",
+   "venue": "The Baffler 19",
+   "source_url": "https://thebaffler.com/salvos/of-flying-cars-and-the-declining-rate-of-profit",
+   "idea_en": "Where are the flying cars? Bureaucratic technologies replaced poetic ones.",
+   "idea_zh": "飞行汽车在哪里？官僚技术取代了诗意技术。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://thebaffler.com/wp-content/uploads/2012/05/BFLR19-Graeber1.jpg",
+     "kind": "og",
+     "credit": "© The Baffler",
+     "licence": "© The Baffler, from the project page",
+     "source": "https://thebaffler.com/salvos/of-flying-cars-and-the-declining-rate-of-profit"
+    }
+   ],
+   "verified": "page 2026-12-17"
+  },
+  {
+   "id": "edgerton-2004-shock-old-technology-global",
+   "title": "The Shock of the Old: Technology and Global History Since 1900",
+   "year": 2004,
+   "authors": "David Edgerton",
+   "field": "theory",
+   "sub": "culture",
+   "kind": "book",
+   "venue": "Profile Books",
+   "source_url": "https://openlibrary.org/works/OL2983245W",
+   "idea_en": "A history of technology-in-use: old things matter more than inventions, against futurist hype.",
+   "idea_zh": "一部“使用中的技术”史：旧事物比新发明更重要，以此反驳未来主义的炒作。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/5481971-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Shock of the Old: Technology and Global History Since 1900 (2006)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL2983245W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "good-1965-speculations-concerning-first-ultraintelligent",
+   "title": "Speculations Concerning the First Ultraintelligent Machine",
+   "year": 1965,
+   "authors": "I. J. Good",
+   "field": "theory",
+   "sub": "tech",
+   "kind": "paper",
+   "venue": "Advances in Computers 6",
+   "source_url": "",
+   "idea_en": "An ultraintelligent machine would be 'the last invention that man need ever make': the intelligence explosion.",
+   "idea_zh": "超智能机器将是“人类需要做的最后一项发明”：智能爆炸。",
+   "also": [
+    "ai"
+   ],
+   "concept": "intelligence explosion",
+   "concept_zh": "智能爆炸",
+   "paper": {
+    "doi": "10.1016/S0065-2458(08)60418-0",
+    "arxiv": "",
+    "venue": "Advances in Computers 6",
+    "title": "Speculations Concerning the First Ultraintelligent Machine",
+    "url": "https://doi.org/10.1016/S0065-2458(08)60418-0"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "vinge-1993-coming-technological-singularity-how",
+   "title": "The Coming Technological Singularity: How to Survive in the Post-Human Era",
+   "year": 1993,
+   "authors": "Vernor Vinge",
+   "field": "theory",
+   "sub": "tech",
+   "kind": "essay",
+   "venue": "VISION-21 Symposium, NASA Lewis Research Center",
+   "source_url": "https://edoras.sdsu.edu/~vinge/misc/singularity.html",
+   "idea_en": "'Within thirty years, we will have the technological means to create superhuman intelligence.'",
+   "idea_zh": "“三十年内，我们将拥有创造超人智能的技术手段。”",
+   "also": [
+    "ai"
+   ],
+   "concept": "technological singularity",
+   "concept_zh": "技术奇点",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Vernor_Vinge_small.jpg",
+     "kind": "portrait",
+     "credit": "Vernor Vinge, photo: Raul654, Maarten1980, Zanaq",
+     "licence": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Vernor_Vinge_small.jpg"
+    }
+   ],
+   "verified": "page 2026-12-17"
+  },
+  {
+   "id": "moravec-1988-mind-children-future-robot",
+   "title": "Mind Children: The Future of Robot and Human Intelligence",
+   "year": 1988,
+   "authors": "Hans Moravec",
+   "field": "theory",
+   "sub": "tech",
+   "kind": "book",
+   "venue": "Harvard University Press",
+   "source_url": "https://openlibrary.org/works/OL8003283W",
+   "idea_en": "Robots as our 'mind children' who will inherit the future.",
+   "idea_zh": "机器人是我们的“心智之子”，它们将继承未来。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/4061301-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Mind Children: The Future of Robot and Human Intelligence (1988)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL8003283W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "kurzweil-2005-singularity-is-near-when",
+   "title": "The Singularity Is Near: When Humans Transcend Biology",
+   "year": 2005,
+   "authors": "Ray Kurzweil",
+   "field": "theory",
+   "sub": "tech",
+   "kind": "book",
+   "venue": "Viking",
+   "source_url": "https://openlibrary.org/works/OL1958850W",
+   "idea_en": "Exponential trends and the 'law of accelerating returns' point to a singularity around 2045.",
+   "idea_zh": "指数趋势与“加速回报定律”指向 2045 年前后的奇点。",
+   "also": [
+    "foresight"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/400518-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Singularity Is Near: When Humans Transcend Biology (2005)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1958850W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "bostrom-2014-superintelligence-paths-dangers-strategies",
+   "title": "Superintelligence: Paths, Dangers, Strategies",
+   "year": 2014,
+   "authors": "Nick Bostrom",
+   "field": "theory",
+   "sub": "tech",
+   "kind": "book",
+   "venue": "Oxford University Press",
+   "source_url": "https://openlibrary.org/works/OL17319280W",
+   "idea_en": "The control problem of machine superintelligence, which put AI risk on the policy agenda.",
+   "idea_zh": "机器超级智能的控制问题，把 AI 风险带入政策议程。",
+   "also": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8039542-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Superintelligence: Paths, Dangers, Strategies (2014)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL17319280W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "bostrom-2002-existential-risks-analyzing-human",
+   "title": "Existential Risks: Analyzing Human Extinction Scenarios and Related Hazards",
+   "year": 2002,
+   "authors": "Nick Bostrom",
+   "field": "theory",
+   "sub": "tech",
+   "kind": "paper",
+   "venue": "Journal of Evolution and Technology 9",
+   "source_url": "https://jetpress.org/volume9/risks.html",
+   "idea_en": "Defines existential risk: an adverse outcome that would annihilate or permanently curtail humanity's potential.",
+   "idea_zh": "定义“生存风险”：会毁灭人类或永久削减人类潜能的不利结果。",
+   "also": [
+    "anticipation"
+   ],
+   "concept": "existential risk",
+   "concept_zh": "生存风险",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Prof_Nick_Bostrom_324-1.jpg/1280px-Prof_Nick_Bostrom_324-1.jpg",
+     "kind": "portrait",
+     "credit": "Nick Bostrom, photo: Future of Humanity Institute",
+     "licence": "CC BY 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Prof_Nick_Bostrom_324-1.jpg"
+    }
+   ],
+   "verified": "page 2026-12-17"
+  },
+  {
+   "id": "stiegler-1994-technics-time-1-fault",
+   "title": "Technics and Time, 1: The Fault of Epimetheus",
+   "year": 1994,
+   "authors": "Bernard Stiegler",
+   "field": "theory",
+   "sub": "tech",
+   "kind": "book",
+   "venue": "Galilée; Stanford University Press 1998",
+   "source_url": "https://openlibrary.org/works/OL38052506W",
+   "idea_en": "Humans are constituted by technics, which are exteriorised memory; anticipation depends on it.",
+   "idea_zh": "人由技术构成，技术是外化的记忆；预期依赖于它。",
+   "concept": "tertiary retention",
+   "concept_zh": "第三持存",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/2016_HTNM_Bernard_Stiegler_%2830301265471%29_%28cropped%29.jpg",
+     "kind": "portrait",
+     "credit": "Bernard Stiegler, photo: Berkeley Center for New Media",
+     "licence": "CC BY-SA 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:2016_HTNM_Bernard_Stiegler_(30301265471)_(cropped).jpg"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "bratton-2015-stack-software-sovereignty",
+   "title": "The Stack: On Software and Sovereignty",
+   "year": 2015,
+   "authors": "Benjamin H. Bratton",
+   "field": "theory",
+   "sub": "tech",
+   "kind": "book",
+   "venue": "MIT Press",
+   "source_url": "https://mitpress.mit.edu/9780262029575/the-stack/",
+   "idea_en": "Planetary computation as an accidental megastructure of six layers, from Earth to User.",
+   "idea_zh": "行星尺度计算是一个偶然形成的六层巨型结构：从地球到用户。",
+   "lenses": [
+    "city",
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/14832820-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Stack: On Software and Sovereignty (2015)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20028558W"
+    }
+   ],
+   "verified": "page(bot-wall), openlibrary 2026-12-17"
+  },
+  {
+   "id": "bratton-2019-terraforming",
+   "title": "The Terraforming",
+   "year": 2019,
+   "authors": "Benjamin Bratton",
+   "field": "theory",
+   "sub": "tech",
+   "kind": "book",
+   "venue": "Strelka Press",
+   "source_url": "https://openlibrary.org/works/OL37915543W",
+   "idea_en": "A planetary-scale rationality to 'terraform' Earth itself for climate survival.",
+   "idea_zh": "以行星尺度的理性来“地球化”地球本身，应对气候生存。",
+   "also": [
+    "speculative"
+   ],
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/14595747-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Terraforming (2019)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL37915543W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  },
+  {
+   "id": "frank-2022-intelligence-as-planetary-scale",
+   "title": "Intelligence as a planetary scale process",
+   "year": 2022,
+   "authors": "Adam Frank, David Grinspoon, Sara Walker",
+   "field": "theory",
+   "sub": "tech",
+   "kind": "paper",
+   "venue": "International Journal of Astrobiology 21(2)",
+   "source_url": "",
+   "idea_en": "Intelligence as a property of planets: an immature technosphere versus a mature one in step with the biosphere.",
+   "idea_zh": "智能是行星的属性：不成熟的技术圈与和生物圈协调的成熟技术圈。",
+   "lenses": [
+    "ecology"
+   ],
+   "paper": {
+    "doi": "10.1017/S147355042100029X",
+    "arxiv": "",
+    "venue": "International Journal of Astrobiology 21(2)",
+    "title": "Intelligence as a planetary scale process",
+    "url": "https://doi.org/10.1017/S147355042100029X"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-17",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "tegmark-2017-life-3-0-being",
+   "title": "Life 3.0: Being Human in the Age of Artificial Intelligence",
+   "year": 2017,
+   "authors": "Max Tegmark",
+   "field": "theory",
+   "sub": "tech",
+   "kind": "book",
+   "venue": "Knopf",
+   "source_url": "https://openlibrary.org/works/OL19717530W",
+   "idea_en": "Twelve scenarios for life with superintelligence, from 'libertarian utopia' to 'self-destruction'.",
+   "idea_zh": "与超级智能共存的十二种情景，从“自由意志主义乌托邦”到“自我毁灭”。",
+   "also": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/10239283-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Life 3.0: Being Human in the Age of Artificial Intelligence (2017)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19717530W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-17"
+  },
+  {
+   "id": "hayles-1999-how-we-became-posthuman",
+   "title": "How We Became Posthuman: Virtual Bodies in Cybernetics, Literature, and Informatics",
+   "year": 1999,
+   "authors": "N. Katherine Hayles",
+   "field": "theory",
+   "sub": "tech",
+   "kind": "book",
+   "venue": "University of Chicago Press",
+   "source_url": "https://openlibrary.org/works/OL1950416W",
+   "idea_en": "How information lost its body: cybernetics, SF and the posthuman.",
+   "idea_zh": "信息如何失去了身体：控制论、科幻与后人类。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/3735862-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of How We Became Posthuman: Virtual Bodies in Cybernetics, Literature, and Informatics (1999)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1950416W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-17"
+  }
+ ],
+ "leads": [],
+ "dropped": []
+}

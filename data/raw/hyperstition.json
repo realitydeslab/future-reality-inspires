@@ -1,0 +1,4695 @@
+{
+ "batch": "hyperstition",
+ "works": [
+  {
+   "id": "merton-1948-self-fulfilling-prophecy",
+   "title": "The Self-Fulfilling Prophecy",
+   "year": 1948,
+   "authors": "Robert K. Merton",
+   "field": "hyperstition",
+   "sub": "prophecy",
+   "kind": "paper",
+   "venue": "The Antioch Review 8(2)",
+   "source_url": "",
+   "idea_en": "A false definition of a situation evokes the behaviour that makes it come true: Merton's name for the mechanism, shown through a bank run.",
+   "idea_zh": "对情境的错误界定会引发使之成真的行为：Merton 以一场银行挤兑为例，为这一机制命名。",
+   "concept": "self-fulfilling prophecy",
+   "concept_zh": "自我实现的预言",
+   "description": "Merton builds on the Thomas theorem and tells the parable of the Last National Bank, sound until a rumour of insolvency makes depositors withdraw their money. The essay names the self-fulfilling prophecy and argues that only deliberate institutional change breaks the cycle.",
+   "description_zh": "Merton 以托马斯定理为基础，讲述“最后国民银行”的寓言：银行本来稳健，直到资不抵债的谣言让储户纷纷提款。文章为“自我实现的预言”命名，并主张只有有意识的制度变革才能打破这一循环。",
+   "paper": {
+    "doi": "10.2307/4609267",
+    "arxiv": "",
+    "venue": "The Antioch Review 8(2)",
+    "title": "The Self-Fulfilling Prophecy",
+    "url": "https://doi.org/10.2307/4609267"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Robert_K._Merton_%281965%29.jpg",
+     "kind": "portrait",
+     "credit": "Robert K. Merton, photo: Eric Koch for Anefo",
+     "licence": "CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Robert_K._Merton_(1965).jpg"
+    }
+   ],
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "thomas-1928-child-america-behavior-problems",
+   "title": "The Child in America: Behavior Problems and Programs",
+   "year": 1928,
+   "authors": "William I. Thomas, Dorothy Swaine Thomas",
+   "field": "hyperstition",
+   "sub": "prophecy",
+   "kind": "book",
+   "venue": "Alfred A. Knopf",
+   "source_url": "https://openlibrary.org/works/OL3739154W",
+   "idea_en": "Source of the Thomas theorem: 'If men define situations as real, they are real in their consequences.'",
+   "idea_zh": "托马斯定理的出处：“如果人们把情境界定为真实的，它们在后果上就是真实的。”",
+   "concept": "Thomas theorem",
+   "concept_zh": "托马斯定理",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/14878866-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Child in America: Behavior Problems and Programs (1928)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL3739154W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "popper-1957-poverty-historicism",
+   "title": "The Poverty of Historicism",
+   "year": 1957,
+   "authors": "Karl Popper",
+   "field": "hyperstition",
+   "sub": "prophecy",
+   "kind": "book",
+   "venue": "Routledge & Kegan Paul",
+   "source_url": "https://openlibrary.org/works/OL278491W",
+   "idea_en": "Against laws of historical destiny; names the 'Oedipus effect', the influence of a prediction on the event predicted.",
+   "idea_zh": "反对历史命运的规律之说；提出“俄狄浦斯效应”，即预测对被预测事件的影响。",
+   "concept": "Oedipus effect",
+   "concept_zh": "俄狄浦斯效应",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9401549-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Poverty of Historicism (1956)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL278491W"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Karl_Popper.jpg",
+     "kind": "portrait",
+     "credit": "Karl Popper, photo: Franz Barta",
+     "licence": "No restrictions",
+     "source": "https://commons.wikimedia.org/wiki/File:Karl_Popper.jpg"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "The Poverty of Historicism",
+     "authors": [
+      "Karl Popper"
+     ],
+     "year": 1956,
+     "url": "https://openlibrary.org/works/OL278491W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "grunberg-1954-predictability-social-events",
+   "title": "The Predictability of Social Events",
+   "year": 1954,
+   "authors": "Emile Grunberg, Franco Modigliani",
+   "field": "hyperstition",
+   "sub": "prophecy",
+   "kind": "paper",
+   "venue": "Journal of Political Economy 62(6)",
+   "source_url": "",
+   "idea_en": "Shows formally that a public prediction can still come true when people react to it, if it takes their reaction into account.",
+   "idea_zh": "形式化地证明：只要把人们的反应计算在内，公开的预测即使被人们回应，依然可以成真。",
+   "paper": {
+    "doi": "10.1086/257604",
+    "arxiv": "",
+    "venue": "Journal of Political Economy 62(6)",
+    "title": "The Predictability of Social Events",
+    "url": "https://doi.org/10.1086/257604"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "simon-1954-bandwagon-underdog-effects-possibility",
+   "title": "Bandwagon and Underdog Effects and the Possibility of Election Predictions",
+   "year": 1954,
+   "authors": "Herbert A. Simon",
+   "field": "hyperstition",
+   "sub": "prophecy",
+   "kind": "paper",
+   "venue": "Public Opinion Quarterly 18(3)",
+   "source_url": "",
+   "idea_en": "A fixed-point argument that a published poll can be made accurate even when voters respond to it by joining or deserting the leader.",
+   "idea_zh": "用不动点论证：即使选民会因民调而跟风或同情弱者，公布的民调仍可做到准确。",
+   "paper": {
+    "doi": "10.1086/266513",
+    "arxiv": "",
+    "venue": "Public Opinion Quarterly 18(3)",
+    "title": "Bandwagon and Underdog Effects and the Possibility of Election Predictions",
+    "url": "https://doi.org/10.1086/266513"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "merton-1936-unanticipated-consequences-purposive-social",
+   "title": "The Unanticipated Consequences of Purposive Social Action",
+   "year": 1936,
+   "authors": "Robert K. Merton",
+   "field": "hyperstition",
+   "sub": "prophecy",
+   "kind": "paper",
+   "venue": "American Sociological Review 1(6)",
+   "source_url": "",
+   "idea_en": "Merton's first account of why action misfires, including predictions that change the course they forecast.",
+   "idea_zh": "Merton 最早系统讨论行动为何事与愿违，其中包括会改变所预测进程的预测。",
+   "concept": "unintended consequences",
+   "concept_zh": "意外后果",
+   "paper": {
+    "doi": "10.2307/2084615",
+    "arxiv": "",
+    "venue": "American Sociological Review 1(6)",
+    "title": "The Unanticipated Consequences of Purposive Social Action",
+    "url": "https://doi.org/10.2307/2084615"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "festinger-1956-when-prophecy-fails",
+   "title": "When Prophecy Fails",
+   "year": 1956,
+   "authors": "Leon Festinger, Henry W. Riecken, Stanley Schachter",
+   "field": "hyperstition",
+   "sub": "prophecy",
+   "kind": "book",
+   "venue": "University of Minnesota Press",
+   "source_url": "https://openlibrary.org/works/OL4788695W",
+   "idea_en": "Observers inside a UFO cult watch members proselytise harder after the predicted flood fails to come.",
+   "idea_zh": "研究者潜入一个 UFO 团体，看到预言的洪水落空之后，成员反而更卖力地传教。",
+   "concept": "cognitive dissonance",
+   "concept_zh": "认知失调",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9301823-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of When Prophecy Fails (1956)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL4788695W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "When prophecy fails",
+     "authors": [
+      "Leon Festinger",
+      "Henry W. Riecken",
+      "Stanley Schachter"
+     ],
+     "year": 1956,
+     "url": "https://openlibrary.org/works/OL4788695W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "rosenthal-1968-pygmalion-classroom",
+   "title": "Pygmalion in the Classroom: Teacher Expectation and Pupils' Intellectual Development",
+   "year": 1968,
+   "authors": "Robert Rosenthal, Lenore Jacobson",
+   "field": "hyperstition",
+   "sub": "prophecy",
+   "kind": "book",
+   "venue": "Holt, Rinehart and Winston",
+   "source_url": "https://openlibrary.org/works/OL281220W",
+   "idea_en": "Pupils whom teachers were told would 'bloom' gained more on later tests: the expectation effect in the classroom.",
+   "idea_zh": "被告知会“开窍”的学生，在后来的测验中进步更多：课堂里的期望效应。",
+   "concept": "Pygmalion effect",
+   "concept_zh": "皮格马利翁效应",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/950905-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Pygmalion in the Classroom: Teacher Expectation and Pupils' Intellectual Development (1968)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL281220W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "beecher-1955-powerful-placebo",
+   "title": "The Powerful Placebo",
+   "year": 1955,
+   "authors": "Henry K. Beecher",
+   "field": "hyperstition",
+   "sub": "prophecy",
+   "kind": "paper",
+   "venue": "Journal of the American Medical Association 159(17)",
+   "source_url": "",
+   "idea_en": "Pooled trials suggested about a third of patients improved on placebo: expectation as a treatment.",
+   "idea_zh": "汇总多项试验，约三分之一的患者服用安慰剂后好转：期望本身成为一种疗法。",
+   "lenses": [
+    "bio"
+   ],
+   "paper": {
+    "doi": "10.1001/jama.1955.02960340022006",
+    "arxiv": "",
+    "venue": "Journal of the American Medical Association 159(17)",
+    "title": "The Powerful Placebo",
+    "url": "https://doi.org/10.1001/jama.1955.02960340022006"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "snyder-1977-social-perception-interpersonal-behavior",
+   "title": "Social perception and interpersonal behavior: On the self-fulfilling nature of social stereotypes",
+   "year": 1977,
+   "authors": "Mark Snyder, Elizabeth Decker Tanke, Ellen Berscheid",
+   "field": "hyperstition",
+   "sub": "prophecy",
+   "kind": "paper",
+   "venue": "Journal of Personality and Social Psychology 35(9)",
+   "source_url": "",
+   "idea_en": "Men who believed they were phoning an attractive woman drew warmer replies from her: a stereotype confirmed by behaviour.",
+   "idea_zh": "男性以为通话对象是位漂亮女性时，对方的回应也变得更热情：刻板印象被行为所证实。",
+   "concept": "behavioural confirmation",
+   "concept_zh": "行为确认",
+   "paper": {
+    "doi": "10.1037/0022-3514.35.9.656",
+    "arxiv": "",
+    "venue": "Journal of Personality and Social Psychology 35(9)",
+    "title": "Social perception and interpersonal behavior: On the self-fulfilling nature of social stereotypes",
+    "url": "https://doi.org/10.1037/0022-3514.35.9.656"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "jussim-1986-self-fulfilling-prophecies-theoretical",
+   "title": "Self-fulfilling prophecies: A theoretical and integrative review",
+   "year": 1986,
+   "authors": "Lee Jussim",
+   "field": "hyperstition",
+   "sub": "prophecy",
+   "kind": "paper",
+   "venue": "Psychological Review 93(4)",
+   "source_url": "",
+   "idea_en": "Breaks the self-fulfilling prophecy into three steps (expectation, treatment, response) and asks how large each effect really is.",
+   "idea_zh": "把自我实现的预言拆为期望、对待与回应三步，并追问每一步的效应究竟有多大。",
+   "paper": {
+    "doi": "10.1037/0033-295x.93.4.429",
+    "arxiv": "",
+    "venue": "Psychological Review 93(4)",
+    "title": "Self-fulfilling prophecies: A theoretical and integrative review",
+    "url": "https://doi.org/10.1037/0033-295x.93.4.429"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "henshel-1982-boundary-self-fulfilling-prophecy",
+   "title": "The Boundary of the Self-Fulfilling Prophecy and the Dilemma of Social Prediction",
+   "year": 1982,
+   "authors": "Richard L. Henshel",
+   "field": "hyperstition",
+   "sub": "prophecy",
+   "kind": "paper",
+   "venue": "The British Journal of Sociology 33(4)",
+   "source_url": "",
+   "idea_en": "Sorts self-fulfilling and self-defeating predictions and asks when a forecaster can avoid moving the target.",
+   "idea_zh": "区分自我实现与自我否定的预测，并追问预测者何时能避免移动自己的靶子。",
+   "paper": {
+    "doi": "10.2307/589359",
+    "arxiv": "",
+    "venue": "The British Journal of Sociology 33(4)",
+    "title": "The Boundary of the Self-Fulfilling Prophecy and the Dilemma of Social Prediction",
+    "url": "https://doi.org/10.2307/589359"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "goodhart-1975-problems-monetary-management-u",
+   "title": "Problems of Monetary Management: The U.K. Experience",
+   "year": 1975,
+   "authors": "Charles Goodhart",
+   "field": "hyperstition",
+   "sub": "prophecy",
+   "kind": "essay",
+   "venue": "Papers in Monetary Economics, Reserve Bank of Australia",
+   "source_url": "",
+   "idea_en": "Source of Goodhart's law: a statistical regularity collapses once it is used as a target for control.",
+   "idea_zh": "古德哈特定律的出处：统计规律一旦被当作调控目标，就会失灵。",
+   "lenses": [
+    "policy"
+   ],
+   "concept": "Goodhart's law",
+   "concept_zh": "古德哈特定律",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "lucas-1976-econometric-policy-evaluation-critique",
+   "title": "Econometric policy evaluation: A critique",
+   "year": 1976,
+   "authors": "Robert E. Lucas Jr.",
+   "field": "hyperstition",
+   "sub": "prophecy",
+   "kind": "paper",
+   "venue": "Carnegie-Rochester Conference Series on Public Policy 1",
+   "source_url": "",
+   "idea_en": "Models fitted to past behaviour fail as policy guides, because people change behaviour when policy changes.",
+   "idea_zh": "根据过去行为拟合的模型不能指导政策，因为政策一变，人们的行为也会随之改变。",
+   "lenses": [
+    "policy"
+   ],
+   "concept": "Lucas critique",
+   "concept_zh": "卢卡斯批判",
+   "paper": {
+    "doi": "10.1016/s0167-2231(76)80003-6",
+    "arxiv": "",
+    "venue": "Carnegie-Rochester Conference Series on Public Policy 1",
+    "title": "Econometric policy evaluation: A critique",
+    "url": "https://doi.org/10.1016/s0167-2231(76)80003-6"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "campbell-1979-assessing-impact-planned-social",
+   "title": "Assessing the impact of planned social change",
+   "year": 1979,
+   "authors": "Donald T. Campbell",
+   "field": "hyperstition",
+   "sub": "prophecy",
+   "kind": "paper",
+   "venue": "Evaluation and Program Planning 2(1)",
+   "source_url": "",
+   "idea_en": "The more a quantitative indicator is used for social decisions, the more it is corrupted: Campbell's law.",
+   "idea_zh": "一个量化指标越被用于社会决策，就越容易被扭曲：坎贝尔定律。",
+   "lenses": [
+    "policy"
+   ],
+   "concept": "Campbell's law",
+   "concept_zh": "坎贝尔定律",
+   "paper": {
+    "doi": "10.1016/0149-7189(79)90048-x",
+    "arxiv": "",
+    "venue": "Evaluation and Program Planning 2(1)",
+    "title": "Assessing the impact of planned social change",
+    "url": "https://doi.org/10.1016/0149-7189(79)90048-x"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "azariadis-1981-self-fulfilling-prophecies",
+   "title": "Self-fulfilling prophecies",
+   "year": 1981,
+   "authors": "Costas Azariadis",
+   "field": "hyperstition",
+   "sub": "prophecy",
+   "kind": "paper",
+   "venue": "Journal of Economic Theory 25(3)",
+   "source_url": "",
+   "idea_en": "Beliefs about an irrelevant 'sunspot' variable can drive real economic fluctuations once everyone acts on them.",
+   "idea_zh": "只要人人据此行动，关于无关的“太阳黑子”变量的信念就能驱动真实的经济波动。",
+   "concept": "sunspot equilibrium",
+   "concept_zh": "太阳黑子均衡",
+   "paper": {
+    "doi": "10.1016/0022-0531(81)90038-7",
+    "arxiv": "",
+    "venue": "Journal of Economic Theory 25(3)",
+    "title": "Self-fulfilling prophecies",
+    "url": "https://doi.org/10.1016/0022-0531(81)90038-7"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "diamond-1983-bank-runs-deposit-insurance",
+   "title": "Bank Runs, Deposit Insurance, and Liquidity",
+   "year": 1983,
+   "authors": "Douglas W. Diamond, Philip H. Dybvig",
+   "field": "hyperstition",
+   "sub": "prophecy",
+   "kind": "paper",
+   "venue": "Journal of Political Economy 91(3)",
+   "source_url": "",
+   "idea_en": "A bank run as a self-fulfilling equilibrium: if depositors expect a run, running is rational; deposit insurance removes the fear.",
+   "idea_zh": "挤兑是一种自我实现的均衡：若储户预期挤兑，挤兑就是理性的；存款保险能消除这种恐惧。",
+   "lenses": [
+    "policy"
+   ],
+   "paper": {
+    "doi": "10.1086/261155",
+    "arxiv": "",
+    "venue": "Journal of Political Economy 91(3)",
+    "title": "Bank Runs, Deposit Insurance, and Liquidity",
+    "url": "https://doi.org/10.1086/261155"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "soros-1987-alchemy-finance",
+   "title": "The Alchemy of Finance",
+   "year": 1987,
+   "authors": "George Soros",
+   "field": "hyperstition",
+   "sub": "prophecy",
+   "kind": "book",
+   "venue": "Simon & Schuster",
+   "source_url": "https://openlibrary.org/works/OL1993774W",
+   "idea_en": "Market participants' biased views change the fundamentals they are about: Soros's theory of reflexivity, drawn from his trading.",
+   "idea_zh": "市场参与者带有偏差的看法会改变他们所判断的基本面：Soros 从交易经验中提出的反身性理论。",
+   "lenses": [
+    "business"
+   ],
+   "concept": "reflexivity",
+   "concept_zh": "反身性",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/4115861-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Alchemy of Finance (1987)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1993774W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "The alchemy of finance",
+     "authors": [
+      "George Soros"
+     ],
+     "year": 1987,
+     "url": "https://openlibrary.org/works/OL1993774W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "farmer-1993-macroeconomics-self-fulfilling-prophecies",
+   "title": "The Macroeconomics of Self-Fulfilling Prophecies",
+   "year": 1993,
+   "authors": "Roger E. A. Farmer",
+   "field": "hyperstition",
+   "sub": "prophecy",
+   "kind": "book",
+   "venue": "MIT Press",
+   "source_url": "https://openlibrary.org/works/OL1818807W",
+   "idea_en": "A textbook on models in which expectations alone select which of several possible economic outcomes happens.",
+   "idea_zh": "一本关于这类模型的教科书：在多种可能的经济结局中，单凭预期就能决定哪一种发生。",
+   "lenses": [
+    "business"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/149803-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Macroeconomics of Self-Fulfilling Prophecies (1993)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1818807W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "obstfeld-1996-models-currency-crises-with",
+   "title": "Models of currency crises with self-fulfilling features",
+   "year": 1996,
+   "authors": "Maurice Obstfeld",
+   "field": "hyperstition",
+   "sub": "prophecy",
+   "kind": "paper",
+   "venue": "European Economic Review 40(3–5)",
+   "source_url": "",
+   "idea_en": "A currency peg that could survive may collapse if enough traders expect it to: crises with multiple equilibria.",
+   "idea_zh": "一个本可维持的汇率钉住制，若足够多的交易者预期它崩溃，就可能真的崩溃：多重均衡的危机。",
+   "lenses": [
+    "policy"
+   ],
+   "paper": {
+    "doi": "10.1016/0014-2921(95)00111-5",
+    "arxiv": "",
+    "venue": "European Economic Review 40(3–5)",
+    "title": "Models of currency crises with self-fulfilling features",
+    "url": "https://doi.org/10.1016/0014-2921(95)00111-5"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "hacking-1995-looping-effects-human-kinds",
+   "title": "The looping effects of human kinds",
+   "year": 1995,
+   "authors": "Ian Hacking",
+   "field": "hyperstition",
+   "sub": "prophecy",
+   "kind": "paper",
+   "venue": "In Sperber, Premack & Premack (eds.), Causal Cognition, Clarendon Press",
+   "source_url": "",
+   "idea_en": "Classifying people changes the people classified, who then change the classification: Hacking's looping effect.",
+   "idea_zh": "对人的分类会改变被分类的人，而他们又反过来改变分类：Hacking 的循环效应。",
+   "concept": "looping effect",
+   "concept_zh": "循环效应",
+   "paper": {
+    "doi": "10.1093/acprof:oso/9780198524021.003.0012",
+    "arxiv": "",
+    "venue": "In Sperber, Premack & Premack (eds.), Causal Cognition, Clarendon Press",
+    "title": "The looping effects of human kinds",
+    "url": "https://doi.org/10.1093/acprof:oso/9780198524021.003.0012"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "biggs-2009-self-fulfilling-prophecies",
+   "title": "Self-Fulfilling Prophecies",
+   "year": 2009,
+   "authors": "Michael Biggs",
+   "field": "hyperstition",
+   "sub": "prophecy",
+   "kind": "paper",
+   "venue": "In Hedström & Bearman (eds.), The Oxford Handbook of Analytical Sociology",
+   "source_url": "",
+   "idea_en": "A careful definition and catalogue of self-fulfilling prophecies, from bank runs to racial discrimination.",
+   "idea_zh": "对自我实现的预言给出严谨定义与案例目录，从银行挤兑到种族歧视。",
+   "paper": {
+    "doi": "10.1093/oxfordhb/9780199215362.013.13",
+    "arxiv": "",
+    "venue": "In Hedström & Bearman (eds.), The Oxford Handbook of Analytical Sociology",
+    "title": "Self-Fulfilling Prophecies",
+    "url": "https://doi.org/10.1093/oxfordhb/9780199215362.013.13"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "perdomo-2020-performative-prediction",
+   "title": "Performative Prediction",
+   "year": 2020,
+   "authors": "Juan C. Perdomo, Tijana Zrnic, Celestine Mendler-Dünner, Moritz Hardt",
+   "field": "hyperstition",
+   "sub": "prophecy",
+   "kind": "paper",
+   "venue": "ICML 2020 (PMLR 119)",
+   "source_url": "",
+   "idea_en": "Machine-learning predictions that change the outcomes they predict; defines stable points where the model and the world stop moving.",
+   "idea_zh": "会改变所预测结果的机器学习预测；定义了模型与世界不再互相推动的稳定点。",
+   "also": [
+    "ai"
+   ],
+   "lenses": [
+    "ai"
+   ],
+   "concept": "performative prediction",
+   "concept_zh": "述行预测",
+   "paper": {
+    "doi": "",
+    "arxiv": "2002.06673",
+    "venue": "ICML 2020 (PMLR 119)",
+    "title": "Performative Prediction",
+    "url": "https://arxiv.org/abs/2002.06673"
+   },
+   "status": "preprint",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "austin-1962-how-do-things-with",
+   "title": "How to Do Things with Words",
+   "year": 1962,
+   "authors": "J. L. Austin",
+   "field": "hyperstition",
+   "sub": "performativity",
+   "kind": "book",
+   "venue": "Clarendon Press",
+   "source_url": "https://openlibrary.org/works/OL6408872W",
+   "idea_en": "Some utterances do what they say ('I promise', 'I name this ship'): the source of 'performative' in philosophy.",
+   "idea_zh": "有些话语说出来就是在做事（“我承诺”“我命名此船”）：哲学中“述行”一词的出处。",
+   "concept": "performative utterance",
+   "concept_zh": "述行话语",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/997348-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of How to Do Things with Words (1962)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL6408872W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "How to do things with words",
+     "authors": [
+      "J. L. Austin"
+     ],
+     "year": 1962,
+     "url": "https://openlibrary.org/works/OL6408872W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "sorel-1908-reflexions-sur-la-violence",
+   "title": "Réflexions sur la violence (Reflections on Violence)",
+   "year": 1908,
+   "authors": "Georges Sorel",
+   "field": "hyperstition",
+   "sub": "performativity",
+   "kind": "book",
+   "venue": "Librairie de « Pages libres »",
+   "source_url": "https://openlibrary.org/works/OL1586028W",
+   "idea_en": "The general strike as a mobilising myth: an image of the future that moves people whether or not it can come true.",
+   "idea_zh": "总罢工作为动员性的神话：一个无论能否实现都能推动人们行动的未来图像。",
+   "concept": "political myth",
+   "concept_zh": "政治神话",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/6269054-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Réflexions sur la violence (Reflections on Violence) (1910)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1586028W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-18"
+  },
+  {
+   "id": "barnes-1983-social-life-as-bootstrapped",
+   "title": "Social Life as Bootstrapped Induction",
+   "year": 1983,
+   "authors": "Barry Barnes",
+   "field": "hyperstition",
+   "sub": "performativity",
+   "kind": "paper",
+   "venue": "Sociology 17(4)",
+   "source_url": "",
+   "idea_en": "Social institutions are self-referring: money is money because people expect others to treat it as money.",
+   "idea_zh": "社会制度是自我指涉的：钱之所以是钱，是因为人们预期别人会把它当钱。",
+   "paper": {
+    "doi": "10.1177/0038038583017004004",
+    "arxiv": "",
+    "venue": "Sociology 17(4)",
+    "title": "Social Life as Bootstrapped Induction",
+    "url": "https://doi.org/10.1177/0038038583017004004"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "suchman-1987-plans-situated-actions-problem",
+   "title": "Plans and Situated Actions: The Problem of Human-Machine Communication",
+   "year": 1987,
+   "authors": "Lucy A. Suchman",
+   "field": "hyperstition",
+   "sub": "performativity",
+   "kind": "book",
+   "venue": "Cambridge University Press",
+   "source_url": "https://openlibrary.org/works/OL4962782W",
+   "idea_en": "Plans do not determine action; they are resources people use in situated, improvised conduct.",
+   "idea_zh": "计划并不决定行动；它们是人们在具体情境中即兴行动时所借用的资源。",
+   "lenses": [
+    "hci",
+    "feminist"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/4658480-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Plans and Situated Actions: The Problem of Human-Machine Communication (1987)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL4962782W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "callon-1998-laws-markets",
+   "title": "The Laws of the Markets",
+   "year": 1998,
+   "authors": "Michel Callon (ed.)",
+   "field": "hyperstition",
+   "sub": "performativity",
+   "kind": "book",
+   "venue": "Blackwell / The Sociological Review",
+   "source_url": "https://openlibrary.org/works/OL17991486W",
+   "idea_en": "Economics does not describe an economy that already exists; it performs it, by shaping markets to fit its models.",
+   "idea_zh": "经济学并非描述一个已存在的经济，而是通过按其模型塑造市场来“演出”经济。",
+   "concept": "performativity of economics",
+   "concept_zh": "经济学的述行性",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/396262-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Laws of the Markets (1998)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL17991486W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "mackenzie-2003-constructing-market-performing-theory",
+   "title": "Constructing a Market, Performing Theory: The Historical Sociology of a Financial Derivatives Exchange",
+   "year": 2003,
+   "authors": "Donald MacKenzie, Yuval Millo",
+   "field": "hyperstition",
+   "sub": "performativity",
+   "kind": "paper",
+   "venue": "American Journal of Sociology 109(1)",
+   "source_url": "",
+   "idea_en": "Chicago options traders used Black–Scholes prices, and market prices moved toward the model until the 1987 crash.",
+   "idea_zh": "芝加哥期权交易员使用 Black–Scholes 定价，市场价格随之向模型靠拢，直到 1987 年股灾。",
+   "lenses": [
+    "business"
+   ],
+   "paper": {
+    "doi": "10.1086/374404",
+    "arxiv": "",
+    "venue": "American Journal of Sociology 109(1)",
+    "title": "Constructing a Market, Performing Theory: The Historical Sociology of a Financial Derivatives Exchange",
+    "url": "https://doi.org/10.1086/374404"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "mackenzie-2006-engine-not-camera-how",
+   "title": "An Engine, Not a Camera: How Financial Models Shape Markets",
+   "year": 2006,
+   "authors": "Donald MacKenzie",
+   "field": "hyperstition",
+   "sub": "performativity",
+   "kind": "book",
+   "venue": "MIT Press",
+   "source_url": "https://openlibrary.org/works/OL2947188W",
+   "idea_en": "The Black–Scholes model did not just describe options markets; it reshaped them to fit, until it failed.",
+   "idea_zh": "Black–Scholes 模型不只是描述期权市场，它把市场改造成符合自身的样子，直到失灵。",
+   "lenses": [
+    "business"
+   ],
+   "concept": "Barnesian performativity",
+   "concept_zh": "巴恩斯式述行性",
+   "description": "MacKenzie traces how option-pricing theory moved from economics journals onto the trading floor and made prices fit it for a time. He distinguishes generic, effective, Barnesian and counter-performativity, the last when a model's use makes the world diverge from it, as in 1987.",
+   "description_zh": "MacKenzie 追踪期权定价理论如何从经济学期刊走上交易大厅，并在一段时间里让价格符合它。他区分了一般的、有效的、巴恩斯式的述行性与反述行性，后者指模型的使用反而让世界偏离模型，如 1987 年。",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/150385-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of An Engine, Not a Camera: How Financial Models Shape Markets (2006)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL2947188W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "mackenzie-2007-do-economists-make-markets",
+   "title": "Do Economists Make Markets? On the Performativity of Economics",
+   "year": 2007,
+   "authors": "Donald MacKenzie, Fabian Muniesa, Lucia Siu (eds.)",
+   "field": "hyperstition",
+   "sub": "performativity",
+   "kind": "book",
+   "venue": "Princeton University Press",
+   "source_url": "https://openlibrary.org/works/OL15673764W",
+   "idea_en": "Case studies of economics shaping the markets it studies, with Callon's 'What does it mean to say that economics is performative?'",
+   "idea_zh": "经济学塑造其研究对象的案例集，收入 Callon 的《说经济学是述行的意味着什么？》。",
+   "lenses": [
+    "business"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/6685551-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Do Economists Make Markets? On the Performativity of Economics (2008)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL15673764W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "esposito-2013-structures-uncertainty-performativity-unpredictability",
+   "title": "The structures of uncertainty: performativity and unpredictability in economic operations",
+   "year": 2013,
+   "authors": "Elena Esposito",
+   "field": "hyperstition",
+   "sub": "performativity",
+   "kind": "paper",
+   "venue": "Economy and Society 42(1)",
+   "source_url": "",
+   "idea_en": "When forecasts are performative, the future becomes less predictable, not more: a systems-theory reading of finance.",
+   "idea_zh": "当预测是述行的，未来会变得更难而非更易预测：以系统论解读金融。",
+   "paper": {
+    "doi": "10.1080/03085147.2012.687908",
+    "arxiv": "",
+    "venue": "Economy and Society 42(1)",
+    "title": "The structures of uncertainty: performativity and unpredictability in economic operations",
+    "url": "https://doi.org/10.1080/03085147.2012.687908"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "butler-2010-performative-agency",
+   "title": "Performative Agency",
+   "year": 2010,
+   "authors": "Judith Butler",
+   "field": "hyperstition",
+   "sub": "performativity",
+   "kind": "paper",
+   "venue": "Journal of Cultural Economy 3(2)",
+   "source_url": "",
+   "idea_en": "Butler answers the economists' performativity: how far does saying the market is so make it so, and where does that fail?",
+   "idea_zh": "Butler 回应经济学的述行性：宣称市场如此，在多大程度上让它如此，又在何处失效？",
+   "lenses": [
+    "feminist"
+   ],
+   "paper": {
+    "doi": "10.1080/17530350.2010.494117",
+    "arxiv": "",
+    "venue": "Journal of Cultural Economy 3(2)",
+    "title": "Performative Agency",
+    "url": "https://doi.org/10.1080/17530350.2010.494117"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "mackenzie-2014-formula-that-killed-wall",
+   "title": "'The formula that killed Wall Street': The Gaussian copula and modelling practices in investment banking",
+   "year": 2014,
+   "authors": "Donald MacKenzie, Taylor Spears",
+   "field": "hyperstition",
+   "sub": "performativity",
+   "kind": "paper",
+   "venue": "Social Studies of Science 44(3)",
+   "source_url": "",
+   "idea_en": "How one correlation model became the shared language for pricing credit derivatives before 2008.",
+   "idea_zh": "一个相关性模型如何在 2008 年之前成为信用衍生品定价的通用语言。",
+   "lenses": [
+    "business"
+   ],
+   "paper": {
+    "doi": "10.1177/0306312713517157",
+    "arxiv": "",
+    "venue": "Social Studies of Science 44(3)",
+    "title": "'The formula that killed Wall Street': The Gaussian copula and modelling practices in investment banking",
+    "url": "https://doi.org/10.1177/0306312713517157"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "muniesa-2014-provoked-economy-economic-reality",
+   "title": "The Provoked Economy: Economic Reality and the Performative Turn",
+   "year": 2014,
+   "authors": "Fabian Muniesa",
+   "field": "hyperstition",
+   "sub": "performativity",
+   "kind": "book",
+   "venue": "Routledge",
+   "source_url": "https://openlibrary.org/works/OL21247577W",
+   "idea_en": "Economic reality is provoked, not found: valuations, tests and simulations bring into being what they claim to measure.",
+   "idea_zh": "经济现实是被“激发”出来的，而非被发现的：估值、测试与模拟造就了它们声称要测量的东西。",
+   "lenses": [
+    "business"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Provoked Economy",
+     "authors": [
+      "Fabian Muniesa"
+     ],
+     "year": 2014,
+     "url": "https://openlibrary.org/works/OL21247577W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "holmes-2014-economy-words-communicative-imperatives",
+   "title": "Economy of Words: Communicative Imperatives in Central Banks",
+   "year": 2014,
+   "authors": "Douglas R. Holmes",
+   "field": "hyperstition",
+   "sub": "performativity",
+   "kind": "book",
+   "venue": "University of Chicago Press",
+   "source_url": "https://openlibrary.org/works/OL21059032W",
+   "idea_en": "An ethnography of central bankers who steer inflation by shaping public expectations with words.",
+   "idea_zh": "对中央银行家的民族志：他们用话语塑造公众预期，以此驾驭通胀。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/14713106-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Economy of Words: Communicative Imperatives in Central Banks (2013)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL21059032W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "mackenzie-2015-production-prediction-what-does",
+   "title": "The production of prediction: What does machine learning want?",
+   "year": 2015,
+   "authors": "Adrian Mackenzie",
+   "field": "hyperstition",
+   "sub": "performativity",
+   "kind": "paper",
+   "venue": "European Journal of Cultural Studies 18(4–5)",
+   "source_url": "",
+   "idea_en": "Machine learning makes prediction a mass-produced commodity that reorganises the behaviour it predicts.",
+   "idea_zh": "机器学习把预测变成大规模生产的商品，并重组它所预测的行为。",
+   "lenses": [
+    "ai"
+   ],
+   "paper": {
+    "doi": "10.1177/1367549415577384",
+    "arxiv": "",
+    "venue": "European Journal of Cultural Studies 18(4–5)",
+    "title": "The production of prediction: What does machine learning want?",
+    "url": "https://doi.org/10.1177/1367549415577384"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "rindzeviciute-2016-struggle-soviet-future-birth",
+   "title": "A Struggle for the Soviet Future: The Birth of Scientific Forecasting in the Soviet Union",
+   "year": 2016,
+   "authors": "Eglė Rindzevičiūtė",
+   "field": "hyperstition",
+   "sub": "performativity",
+   "kind": "paper",
+   "venue": "Slavic Review 75(1)",
+   "source_url": "",
+   "idea_en": "How Soviet scientists built forecasting as a tool of governance after Stalin, and what it did to planning.",
+   "idea_zh": "斯大林之后，苏联科学家如何把预测建成治理工具，以及它如何改变计划体制。",
+   "also": [
+    "history"
+   ],
+   "lenses": [
+    "policy"
+   ],
+   "paper": {
+    "doi": "10.5612/slavicreview.75.1.52",
+    "arxiv": "",
+    "venue": "Slavic Review 75(1)",
+    "title": "A Struggle for the Soviet Future: The Birth of Scientific Forecasting in the Soviet Union",
+    "url": "https://doi.org/10.5612/slavicreview.75.1.52"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "mallard-2011-how-claims-know-future",
+   "title": "How Claims to Know the Future Are Used to Understand the Present: Techniques of Prospection in the Field of National Security",
+   "year": 2011,
+   "authors": "Grégoire Mallard, Andrew Lakoff",
+   "field": "hyperstition",
+   "sub": "performativity",
+   "kind": "paper",
+   "venue": "In Camic, Gross & Lamont (eds.), Social Knowledge in the Making, University of Chicago Press",
+   "source_url": "https://doi.org/10.7208/chicago/9780226092102.001.0001",
+   "idea_en": "Scenarios, simulations and exercises let security experts claim authority over a future no one can know.",
+   "idea_zh": "情景、模拟与演习让安全专家得以对一个无人能知的未来宣示权威。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "Social Knowledge in the Making",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "hajer-2018-2050an-energetic-odyssey-understanding",
+   "title": "2050—An Energetic Odyssey: Understanding 'Techniques of Futuring' in the transition towards renewable energy",
+   "year": 2018,
+   "authors": "Maarten Hajer, Peter Pelzer",
+   "field": "hyperstition",
+   "sub": "performativity",
+   "kind": "paper",
+   "venue": "Energy Research & Social Science 44",
+   "source_url": "",
+   "idea_en": "A North Sea wind-energy simulation game shows how staged futures gather the coalitions that may build them.",
+   "idea_zh": "一场北海风能模拟游戏表明：被“演出”的未来如何聚拢那些可能建成它的联盟。",
+   "lenses": [
+    "ecology",
+    "policy"
+   ],
+   "paper": {
+    "doi": "10.1016/j.erss.2018.01.013",
+    "arxiv": "",
+    "venue": "Energy Research & Social Science 44",
+    "title": "2050—An Energetic Odyssey: Understanding 'Techniques of Futuring' in the transition towards renewable energy",
+    "url": "https://doi.org/10.1016/j.erss.2018.01.013"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "oomen-2022-techniques-futuring-how-imagined",
+   "title": "Techniques of futuring: On how imagined futures become socially performative",
+   "year": 2022,
+   "authors": "Jeroen Oomen, Jesse Hoffman, Maarten A. Hajer",
+   "field": "hyperstition",
+   "sub": "performativity",
+   "kind": "paper",
+   "venue": "European Journal of Social Theory 25(2)",
+   "source_url": "",
+   "idea_en": "Scenarios, models, games and visions as techniques that make an imagined future act in the present.",
+   "idea_zh": "情景、模型、游戏与愿景，作为让想象中的未来在当下起作用的技术。",
+   "concept": "techniques of futuring",
+   "concept_zh": "未来化技术",
+   "paper": {
+    "doi": "10.1177/1368431020988826",
+    "arxiv": "",
+    "venue": "European Journal of Social Theory 25(2)",
+    "title": "Techniques of futuring: On how imagined futures become socially performative",
+    "url": "https://doi.org/10.1177/1368431020988826"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "beck-2018-politics-anticipation-ipcc-negative",
+   "title": "The politics of anticipation: the IPCC and the negative emissions technologies experience",
+   "year": 2018,
+   "authors": "Silke Beck, Martin Mahony",
+   "field": "hyperstition",
+   "sub": "performativity",
+   "kind": "paper",
+   "venue": "Global Sustainability 1",
+   "source_url": "",
+   "idea_en": "IPCC scenarios that assume future carbon removal make that technology look necessary and steer policy toward it.",
+   "idea_zh": "IPCC 情景假定未来会有碳移除，使这项技术显得必不可少，进而把政策引向它。",
+   "also": [
+    "planetary"
+   ],
+   "lenses": [
+    "ecology",
+    "policy"
+   ],
+   "paper": {
+    "doi": "10.1017/sus.2018.7",
+    "arxiv": "",
+    "venue": "Global Sustainability 1",
+    "title": "The politics of anticipation: the IPCC and the negative emissions technologies experience",
+    "url": "https://doi.org/10.1017/sus.2018.7"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "aykut-2019-politics-anticipatory-expertise-plurality",
+   "title": "The Politics of Anticipatory Expertise: Plurality and Contestation of Futures Knowledge in Governance — Introduction to the Special Issue",
+   "year": 2019,
+   "authors": "Stefan C. Aykut, David Demortain, Bilel Benbouzid",
+   "field": "hyperstition",
+   "sub": "performativity",
+   "kind": "paper",
+   "venue": "Science & Technology Studies 32(4)",
+   "source_url": "",
+   "idea_en": "Introduces studies of how forecasts, scenarios and predictive tools are contested inside governance.",
+   "idea_zh": "导言：预测、情景与预测工具如何在治理内部被争夺与质疑。",
+   "lenses": [
+    "policy"
+   ],
+   "paper": {
+    "doi": "10.23987/sts.87369",
+    "arxiv": "",
+    "venue": "Science & Technology Studies 32(4)",
+    "title": "The Politics of Anticipatory Expertise: Plurality and Contestation of Futures Knowledge in Governance — Introduction to the Special Issue",
+    "url": "https://doi.org/10.23987/sts.87369"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "esposito-2022-artificial-communication-how-algorithms",
+   "title": "Artificial Communication: How Algorithms Produce Social Intelligence",
+   "year": 2022,
+   "authors": "Elena Esposito",
+   "field": "hyperstition",
+   "sub": "performativity",
+   "kind": "book",
+   "venue": "MIT Press",
+   "source_url": "https://openlibrary.org/works/OL25484612W",
+   "idea_en": "Algorithms do not think but communicate; their personalised predictions shape the futures people meet.",
+   "idea_zh": "算法不思考，而是在沟通；它们的个性化预测塑造了人们所遇到的未来。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Artificial Communication",
+     "authors": [
+      "Elena Esposito"
+     ],
+     "year": 2022,
+     "url": "https://openlibrary.org/works/OL25484612W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "semiconductor-industry-1998-international-technology-roadmap-semiconductors",
+   "title": "International Technology Roadmap for Semiconductors",
+   "year": 1998,
+   "authors": "Semiconductor Industry Association et al.",
+   "field": "hyperstition",
+   "sub": "performativity",
+   "kind": "method",
+   "venue": "ITRS",
+   "source_url": "",
+   "idea_en": "An industry-wide schedule for keeping Moore's law on time: a forecast turned into a coordinated plan to fulfil it.",
+   "idea_zh": "一份让摩尔定律按时兑现的全行业日程表：预测被变成实现它的协同计划。",
+   "lenses": [
+    "business"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "cybernetic-culture-2017-ccru-writings-19972003",
+   "title": "CCRU: Writings 1997–2003",
+   "year": 2017,
+   "authors": "Cybernetic Culture Research Unit",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "book",
+   "venue": "Urbanomic / Time Spiral Press",
+   "source_url": "https://www.urbanomic.com/book/ccru-writings-1997-2003/",
+   "idea_en": "The collected texts of the Warwick-based unit that coined 'hyperstition': fictions that make themselves real.",
+   "idea_zh": "以华威大学为基地的研究小组的文集，他们提出“超信”（hyperstition）：让自身成真的虚构。",
+   "also": [
+    "ai"
+   ],
+   "concept": "hyperstition",
+   "concept_zh": "超信",
+   "description": "The CCRU's writings mix theory, occult numerology, rave culture and invented archives, such as the Lemurian Time War and the Miskatonic Virtual University. They practise what they name: hyperstition, a fiction that works as a time-travelling device and makes itself real.",
+   "description_zh": "CCRU 的文本把理论、神秘数字学、锐舞文化与虚构档案（如“利莫里亚时间战争”“米斯卡托尼克虚拟大学”）混在一起。它们实践着自己命名的东西：超信，一种像时间旅行装置那样运作、让自身成真的虚构。",
+   "note": "Described, not endorsed: the CCRU circle later split into left and right accelerationisms, and Nick Land's later writing became a founding source of the far-right neoreaction.",
+   "note_zh": "仅作描述，不作背书：CCRU 圈子后来分裂为左翼与右翼加速主义，Nick Land 后期的写作成为极右“新反动主义”的奠基来源之一。",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "Ccru Writings 1997–2003 – Urbanomic",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "land-1993-machinic-desire",
+   "title": "Machinic desire",
+   "year": 1993,
+   "authors": "Nick Land",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "paper",
+   "venue": "Textual Practice 7(3)",
+   "source_url": "",
+   "idea_en": "Capital as an inhuman intelligence assembling itself from the future: an early statement of Land's accelerationism.",
+   "idea_zh": "资本是一个从未来组装自身的非人智能：Land 加速主义的早期表述。",
+   "note": "Described, not endorsed. From 'The Dark Enlightenment' (2012) on, Nick Land's writing became a founding source of neoreaction (NRx), an anti-egalitarian, anti-democratic movement of the far right.",
+   "note_zh": "仅作描述，不作背书。自《黑暗启蒙》（2012）起，Nick Land 的写作成为“新反动主义”（NRx）的奠基来源之一，这是一股反平等、反民主的极右思潮。",
+   "paper": {
+    "doi": "10.1080/09502369308582177",
+    "arxiv": "",
+    "venue": "Textual Practice 7(3)",
+    "title": "Machinic desire",
+    "url": "https://doi.org/10.1080/09502369308582177"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "land-2011-fanged-noumena-collected-writings",
+   "title": "Fanged Noumena: Collected Writings 1987–2007",
+   "year": 2011,
+   "authors": "Nick Land; Robin Mackay, Ray Brassier (eds.)",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "book",
+   "venue": "Urbanomic / Sequence Press",
+   "source_url": "https://www.urbanomic.com/book/fanged-noumena/",
+   "idea_en": "Land's 1990s texts, among them 'Meltdown' and 'Machinic Desire', on capital as an inhuman, self-accelerating intelligence.",
+   "idea_zh": "Land 在 1990 年代的文本（包括《熔毁》与《机器欲望》），论资本作为非人的、自我加速的智能。",
+   "note": "Described, not endorsed. From 'The Dark Enlightenment' (2012) on, Nick Land's writing became a founding source of neoreaction (NRx), an anti-egalitarian, anti-democratic movement of the far right.",
+   "note_zh": "仅作描述，不作背书。自《黑暗启蒙》（2012）起，Nick Land 的写作成为“新反动主义”（NRx）的奠基来源之一，这是一股反平等、反民主的极右思潮。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9382893-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Fanged Noumena: Collected Writings 1987–2007 (2011)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20705619W"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-18"
+  },
+  {
+   "id": "plant-1997-zeros-ones-digital-women",
+   "title": "Zeros + Ones: Digital Women and the New Technoculture",
+   "year": 1997,
+   "authors": "Sadie Plant",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "book",
+   "venue": "Fourth Estate / Doubleday",
+   "source_url": "https://openlibrary.org/works/OL937516W",
+   "idea_en": "From Ada Lovelace to the net: weaving, women and machines as a cyberfeminist counter-history.",
+   "idea_zh": "从 Ada Lovelace 到网络：编织、女性与机器构成的赛博女性主义反历史。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/241064-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Zeros + Ones: Digital Women and the New Technoculture (1997)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL937516W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "baudrillard-1981-simulacra-simulation",
+   "title": "Simulacra and Simulation",
+   "year": 1981,
+   "authors": "Jean Baudrillard",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "book",
+   "venue": "Éditions Galilée",
+   "source_url": "https://openlibrary.org/works/OL790308W",
+   "idea_en": "The map precedes the territory: signs that no longer copy any original, a key source for theory-fiction.",
+   "idea_zh": "地图先于领土：不再复制任何原本的符号，是理论虚构的重要来源。",
+   "concept": "simulacrum",
+   "concept_zh": "拟像",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Simulacres_et_Simulation.jpg",
+     "kind": "photo",
+     "credit": "Wikimedia Commons",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Simulacres_et_Simulation.jpg"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/307858-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Simulacra and Simulation (1994)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL790308W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-18"
+  },
+  {
+   "id": "deleuze-1972-l-anti-dipe-anti",
+   "title": "L'Anti-Œdipe (Anti-Oedipus: Capitalism and Schizophrenia)",
+   "year": 1972,
+   "authors": "Gilles Deleuze, Félix Guattari",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "book",
+   "venue": "Éditions de Minuit",
+   "source_url": "https://openlibrary.org/works/OL8092062W",
+   "idea_en": "Asks whether the revolutionary path is to 'accelerate the process' of capitalism's decoding: the passage later read as accelerationism's root.",
+   "idea_zh": "追问革命之路是否在于“加速”资本主义的解码进程：这段话后来被视为加速主义的根源。",
+   "also": [
+    "theory"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/263582-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of L'Anti-Œdipe (Anti-Oedipus: Capitalism and Schizophrenia) (1999)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL8092062W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Deleuze and Guattari's Anti Oedipus",
+     "authors": [
+      "Eugene Holland",
+      "Gilles Deleuze"
+     ],
+     "year": 1999,
+     "url": "https://openlibrary.org/works/OL8092062W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "lyotard-1974-economie-libidinale-libidinal-economy",
+   "title": "Économie libidinale (Libidinal Economy)",
+   "year": 1974,
+   "authors": "Jean-François Lyotard",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "book",
+   "venue": "Éditions de Minuit",
+   "source_url": "https://openlibrary.org/works/OL566243W",
+   "idea_en": "Lyotard's most provocative book: desire runs through capital itself, with no outside from which to critique it.",
+   "idea_zh": "Lyotard 最具挑衅性的书：欲望贯穿资本本身，并不存在可以批判它的外部。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/3970455-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Économie libidinale (Libidinal Economy) (1990)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL566243W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-18"
+  },
+  {
+   "id": "burroughs-1970-electronic-revolution",
+   "title": "The Electronic Revolution",
+   "year": 1970,
+   "authors": "William S. Burroughs",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "book",
+   "venue": "Expanded Media Editions",
+   "source_url": "https://openlibrary.org/works/OL6093501W",
+   "idea_en": "Cut-ups and tape recorders as weapons that can make events happen: writing as a technology of control and counter-control.",
+   "idea_zh": "剪切拼贴与录音机是能让事件发生的武器：写作作为控制与反控制的技术。",
+   "status": "other",
+   "images": [],
+   "verified": "openlibrary, wikipedia 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "The Electronic Revolution",
+     "authors": [
+      "William S. Burroughs"
+     ],
+     "year": 1971,
+     "url": "https://openlibrary.org/works/OL6093501W"
+    },
+    "wiki": {
+     "title": "The Electronic Revolution",
+     "year": 1970,
+     "description": "1971 book by William S. Burroughs"
+    }
+   }
+  },
+  {
+   "id": "shea-1975-illuminatus-trilogy",
+   "title": "The Illuminatus! Trilogy",
+   "year": 1975,
+   "authors": "Robert Shea, Robert Anton Wilson",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "fiction",
+   "venue": "Dell",
+   "source_url": "https://openlibrary.org/works/OL8123082W",
+   "idea_en": "A comic conspiracy epic whose invented secret societies entered real conspiracy culture.",
+   "idea_zh": "一部喜剧式的阴谋史诗，其虚构的秘密社团后来进入了真实的阴谋论文化。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8442066-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Illuminatus! Trilogy (1975)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL8123082W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Illuminatus!",
+     "authors": [
+      "Robert Anton Wilson",
+      "Robert Shea"
+     ],
+     "year": 1975,
+     "url": "https://openlibrary.org/works/OL8123082W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "dawkins-1976-selfish-gene",
+   "title": "The Selfish Gene",
+   "year": 1976,
+   "authors": "Richard Dawkins",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "book",
+   "venue": "Oxford University Press",
+   "source_url": "https://openlibrary.org/works/OL1966488W",
+   "idea_en": "Coins 'meme' for a unit of culture that copies itself from mind to mind, the model for ideas that spread themselves.",
+   "idea_zh": "创造了“模因”一词，指在头脑之间自我复制的文化单位，成为“自我传播的观念”的原型。",
+   "also": [
+    "theory"
+   ],
+   "concept": "meme",
+   "concept_zh": "模因",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/133936-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Selfish Gene (1976)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1966488W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-18"
+  },
+  {
+   "id": "simon-1977-necronomicon-simon-necronomicon",
+   "title": "Necronomicon (the 'Simon Necronomicon')",
+   "year": 1977,
+   "authors": "'Simon' (pseudonym)",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "book",
+   "venue": "Schlangekraft / Avon",
+   "source_url": "https://en.wikipedia.org/wiki/Simon_Necronomicon",
+   "idea_en": "A printed grimoire passed off as the forbidden book Lovecraft invented: a fiction made into an object people use.",
+   "idea_zh": "一本冒充 Lovecraft 虚构的禁书而出版的魔法书：一个被做成真实物件、被人使用的虚构。",
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Simon Necronomicon",
+     "year": 1977,
+     "description": "Modern spellbook and occult text"
+    }
+   }
+  },
+  {
+   "id": "morrison-1994-invisibles",
+   "title": "The Invisibles",
+   "year": 1994,
+   "authors": "Grant Morrison",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "fiction",
+   "venue": "DC Comics / Vertigo",
+   "source_url": "https://openlibrary.org/works/OL646613W",
+   "idea_en": "A comic series its author called a 'hypersigil': a long fiction written as a magical act to change the culture and the author.",
+   "idea_zh": "一部被作者称为“超级符印”的漫画：作为魔法行动而写的长篇虚构，意在改变文化和作者自己。",
+   "concept": "hypersigil",
+   "concept_zh": "超级符印",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/798572-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Invisibles (1968)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL646613W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "The Invisibles",
+     "authors": [
+      "Grant Morrison"
+     ],
+     "year": 1968,
+     "url": "https://openlibrary.org/works/OL646613W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "fisher-1999-flatline-constructs-gothic-materialism",
+   "title": "Flatline Constructs: Gothic Materialism and Cybernetic Theory-Fiction",
+   "year": 1999,
+   "authors": "Mark Fisher",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "book",
+   "venue": "PhD thesis, University of Warwick (Exmilitary, 2018)",
+   "source_url": "https://wrap.warwick.ac.uk/110900/",
+   "idea_en": "Fisher's CCRU-era thesis reads cyberpunk and cybernetics through a materialist Gothic of the undead.",
+   "idea_zh": "Fisher 在 CCRU 时期的博士论文：以唯物的“哥特”视角解读赛博朋克与控制论中的“不死”。",
+   "concept": "Gothic materialism",
+   "concept_zh": "哥特唯物主义",
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "Flatline constructs : Gothic materialism and cybernetic theory-fiction - WRAP: Warwick Research Archive Portal",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "reynolds-1999-renegade-academia-cybernetic-culture",
+   "title": "Renegade Academia: The Cybernetic Culture Research Unit",
+   "year": 1999,
+   "authors": "Simon Reynolds",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "essay",
+   "venue": "written for Lingua Franca (unpublished; online 2009)",
+   "source_url": "https://energyflashbysimonreynolds.blogspot.com/2009/11/renegade-academia-cybernetic-culture.html",
+   "idea_en": "A music critic's portrait of the CCRU at Warwick: jungle, numerology and philosophy in one room.",
+   "idea_zh": "一位乐评人笔下的华威 CCRU：丛林音乐、数字神秘学与哲学同处一室。",
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "Energy Flash",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "cybernetic-culture-2004-lemurian-time-war",
+   "title": "Lemurian Time War",
+   "year": 2004,
+   "authors": "Cybernetic Culture Research Unit",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "essay",
+   "venue": "In Schneiderman & Walsh (eds.), Retaking the Universe: William S. Burroughs in the Age of Globalization, Pluto Press",
+   "source_url": "",
+   "idea_en": "A dossier claiming Burroughs fought an occult war across time: the CCRU's fullest hyperstition, told as fact.",
+   "idea_zh": "一份声称 Burroughs 参与了一场跨越时间的神秘战争的卷宗：CCRU 最完整的超信，以事实的口吻讲述。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "negarestani-2008-cyclonopedia-complicity-with-anonymous",
+   "title": "Cyclonopedia: Complicity with Anonymous Materials",
+   "year": 2008,
+   "authors": "Reza Negarestani",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "fiction",
+   "venue": "re.press",
+   "source_url": "https://openlibrary.org/works/OL17421681W",
+   "idea_en": "Theory-fiction in which oil is a sentient agent of Middle Eastern history.",
+   "idea_zh": "理论虚构：石油是中东历史中一个有感知的行动者。",
+   "concept": "theory-fiction",
+   "concept_zh": "理论虚构",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/7545822-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Cyclonopedia: Complicity with Anonymous Materials (2008)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL17421681W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Cyclonopedia",
+     "authors": [
+      "Reza Negarestani"
+     ],
+     "year": 2008,
+     "url": "https://openlibrary.org/works/OL17421681W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "carstens-2009-hyperstition-introduction-delphi-carstens",
+   "title": "Hyperstition: An Introduction (Delphi Carstens interviews Nick Land)",
+   "year": 2009,
+   "authors": "Delphi Carstens, Nick Land",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "essay",
+   "venue": "Orphan Drift Archive",
+   "source_url": "https://www.orphandriftarchive.com/articles/hyperstition-an-introduction/",
+   "idea_en": "Land defines hyperstition as 'the experimental (techno-)science of self-fulfilling prophecies'.",
+   "idea_zh": "Land 把超信定义为“关于自我实现的预言的实验性（技术）科学”。",
+   "note": "Described, not endorsed. From 'The Dark Enlightenment' (2012) on, Nick Land's writing became a founding source of neoreaction (NRx), an anti-egalitarian, anti-democratic movement of the far right.",
+   "note_zh": "仅作描述，不作背书。自《黑暗启蒙》（2012）起，Nick Land 的写作成为“新反动主义”（NRx）的奠基来源之一，这是一股反平等、反民主的极右思潮。",
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "'Hyperstition: An Introduction' - 0rphan Drift Archive",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "noys-2010-persistence-negative-critique-contemporary",
+   "title": "The Persistence of the Negative: A Critique of Contemporary Continental Theory",
+   "year": 2010,
+   "authors": "Benjamin Noys",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "book",
+   "venue": "Edinburgh University Press",
+   "source_url": "https://openlibrary.org/works/OL21013402W",
+   "idea_en": "A critique of affirmative theory that names 'accelerationism' in its present sense, for the Deleuze–Lyotard–Land current.",
+   "idea_zh": "对肯定性理论的批判，书中以今日的含义命名“加速主义”，指 Deleuze、Lyotard 到 Land 一脉。",
+   "concept": "accelerationism",
+   "concept_zh": "加速主义",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/14096011-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Persistence of the Negative: A Critique of Contemporary Continental Theory (2010)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL21013402W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "goodman-2010-sonic-warfare-sound-affect",
+   "title": "Sonic Warfare: Sound, Affect, and the Ecology of Fear",
+   "year": 2010,
+   "authors": "Steve Goodman",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "book",
+   "venue": "MIT Press",
+   "source_url": "https://openlibrary.org/works/OL6214616W",
+   "idea_en": "Sound as a weapon and a carrier of affect, from sonic booms to dubstep; coins 'audio virology'.",
+   "idea_zh": "声音作为武器与情动的载体，从音爆到 dubstep；提出“音频病毒学”。",
+   "concept": "audio virology",
+   "concept_zh": "音频病毒学",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9824405-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Sonic Warfare: Sound, Affect, and the Ecology of Fear (2010)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL6214616W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "land-2012-dark-enlightenment",
+   "title": "The Dark Enlightenment",
+   "year": 2012,
+   "authors": "Nick Land",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "essay",
+   "venue": "online serial essay",
+   "source_url": "",
+   "idea_en": "A serial essay that became the founding text of neoreaction, an anti-democratic far-right current; listed here for the history of the idea.",
+   "idea_zh": "一篇连载长文，成为反民主的极右思潮“新反动主义”的奠基文本；收录于此仅为思想史。",
+   "note": "Described, not endorsed. From 'The Dark Enlightenment' (2012) on, Nick Land's writing became a founding source of neoreaction (NRx), an anti-egalitarian, anti-democratic movement of the far right.",
+   "note_zh": "仅作描述，不作背书。自《黑暗启蒙》（2012）起，Nick Land 的写作成为“新反动主义”（NRx）的奠基来源之一，这是一股反平等、反民主的极右思潮。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "williams-2013-accelerate-manifesto-accelerationist-politics",
+   "title": "#Accelerate: Manifesto for an Accelerationist Politics",
+   "year": 2013,
+   "authors": "Alex Williams, Nick Srnicek",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "essay",
+   "venue": "Critical Legal Thinking",
+   "source_url": "https://criticallegalthinking.com/2013/05/14/accelerate-manifesto-for-an-accelerationist-politics/",
+   "idea_en": "Left accelerationism: repurpose technology and planning to build a post-capitalist future.",
+   "idea_zh": "左翼加速主义：重新利用技术与计划，建设一个后资本主义的未来。",
+   "concept": "left accelerationism",
+   "concept_zh": "左翼加速主义",
+   "note": "Described, not endorsed: accelerationism runs from left to far right, and the site takes no side in it.",
+   "note_zh": "仅作描述，不作背书：加速主义从左翼一直延伸到极右翼，本站不站在任何一方。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://i0.wp.com/criticallegalthinking.b-cdn.net/wp-content/uploads/2013/05/Indian-call-center.jpg?fit=1200%2C799&ssl=1",
+     "kind": "og",
+     "credit": "© Critical Legal Thinking",
+     "licence": "© Critical Legal Thinking, from the project page",
+     "source": "https://criticallegalthinking.com/2013/05/14/accelerate-manifesto-for-an-accelerationist-politics/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "mackay-2014-accelerate-accelerationist-reader",
+   "title": "#Accelerate: The Accelerationist Reader",
+   "year": 2014,
+   "authors": "Robin Mackay, Armen Avanessian (eds.)",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "book",
+   "venue": "Urbanomic",
+   "source_url": "https://www.urbanomic.com/book/accelerate/",
+   "idea_en": "A reader tracing accelerationist ideas from Marx, Butler and Lyotard to Land and the 2013 manifesto.",
+   "idea_zh": "一部读本，追溯从马克思、Butler、Lyotard 到 Land 与 2013 年宣言的加速主义思想。",
+   "note": "Described, not endorsed: accelerationism runs from left to far right, and the site takes no side in it.",
+   "note_zh": "仅作描述，不作背书：加速主义从左翼一直延伸到极右翼，本站不站在任何一方。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "page, openlibrary 2026-12-18",
+   "_check": {
+    "page_title": "#Accelerate – Urbanomic",
+    "ol": {
+     "title": "#Accelerate",
+     "authors": [
+      "Robin Mackay",
+      "Armen Avanessian",
+      "Samuel Butler",
+      "Nicolai Federov"
+     ],
+     "year": 2014,
+     "url": "https://openlibrary.org/works/OL21580193W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "noys-2014-malign-velocities-accelerationism-capitalism",
+   "title": "Malign Velocities: Accelerationism and Capitalism",
+   "year": 2014,
+   "authors": "Benjamin Noys",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "book",
+   "venue": "Zero Books",
+   "source_url": "https://openlibrary.org/works/OL24442172W",
+   "idea_en": "A short critical history of accelerationism, from Futurism to Land, arguing it mistakes speed for escape.",
+   "idea_zh": "一部简短的加速主义批判史，从未来主义到 Land，认为它把速度误当成出路。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/11029695-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Malign Velocities: Accelerationism and Capitalism (2014)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL24442172W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "greenspan-2014-shanghai-future-modernity-remade",
+   "title": "Shanghai Future: Modernity Remade",
+   "year": 2014,
+   "authors": "Anna Greenspan",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "book",
+   "venue": "Hurst / Oxford University Press",
+   "source_url": "https://openlibrary.org/works/OL17562543W",
+   "idea_en": "A former CCRU member reads Shanghai as a city building itself toward an imagined future.",
+   "idea_zh": "一位前 CCRU 成员把上海读作一座朝向想象中的未来建造自身的城市。",
+   "lenses": [
+    "chinese",
+    "city"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/7826664-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Shanghai Future: Modernity Remade (2014)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL17562543W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "cuboniks-2015-xenofeminism-politics-alienation",
+   "title": "Xenofeminism: A Politics for Alienation",
+   "year": 2015,
+   "authors": "Laboria Cuboniks",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "essay",
+   "venue": "laboriacuboniks.net",
+   "source_url": "https://laboriacuboniks.net/manifesto/xenofeminism-a-politics-for-alienation/",
+   "idea_en": "'If nature is unjust, change nature!': a manifesto for technomaterialist, anti-naturalist feminism.",
+   "idea_zh": "“如果自然不公，就改变自然！”：一份技术唯物主义、反自然主义的女性主义宣言。",
+   "lenses": [
+    "feminist"
+   ],
+   "concept": "xenofeminism",
+   "concept_zh": "异种女性主义",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://laboriacuboniks.net/wp-content/themes/lc2019/images/xfogpink.jpg",
+     "kind": "og",
+     "credit": "© laboriacuboniks.net",
+     "licence": "© laboriacuboniks.net, from the project page",
+     "source": "https://laboriacuboniks.net/manifesto/xenofeminism-a-politics-for-alienation/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "srnicek-2015-inventing-future-postcapitalism-world",
+   "title": "Inventing the Future: Postcapitalism and a World Without Work",
+   "year": 2015,
+   "authors": "Nick Srnicek, Alex Williams",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "book",
+   "venue": "Verso",
+   "source_url": "https://www.versobooks.com/products/171-inventing-the-future",
+   "idea_en": "Full automation, universal basic income and a counter-hegemony that reclaims the future from the right.",
+   "idea_zh": "全面自动化、全民基本收入，以及从右翼手中夺回未来的反霸权。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/7411289-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Inventing the Future: Postcapitalism and a World Without Work (2015)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL17333114W"
+    }
+   ],
+   "verified": "page(bot-wall), openlibrary 2026-12-18"
+  },
+  {
+   "id": "shaviro-2015-no-speed-limit-three",
+   "title": "No Speed Limit: Three Essays on Accelerationism",
+   "year": 2015,
+   "authors": "Steven Shaviro",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "book",
+   "venue": "University of Minnesota Press",
+   "source_url": "https://openlibrary.org/works/OL20303362W",
+   "idea_en": "Three short essays that weigh accelerationism as politics and as aesthetics, and find it more useful as the second.",
+   "idea_zh": "三篇短文，分别从政治与美学衡量加速主义，认为它作为美学更有用。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8962977-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of No Speed Limit: Three Essays on Accelerationism (2015)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20303362W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "roth-2015-hyperstition",
+   "title": "Hyperstition",
+   "year": 2015,
+   "authors": "Christopher Roth (director), Armen Avanessian",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "film",
+   "venue": "Merve / Berlin",
+   "source_url": "",
+   "idea_en": "Philosophers play themselves in a film essay on time, speculation and fictions that act on the present.",
+   "idea_zh": "哲学家们本色出演的电影论文，探讨时间、思辨与作用于当下的虚构。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "beckett-2017-accelerationism-how-fringe-philosophy",
+   "title": "Accelerationism: how a fringe philosophy predicted the future we live in",
+   "year": 2017,
+   "authors": "Andy Beckett",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "essay",
+   "venue": "The Guardian, 11 May 2017",
+   "source_url": "https://www.theguardian.com/world/2017/may/11/accelerationism-how-a-fringe-philosophy-predicted-the-future-we-live-in",
+   "idea_en": "A long-form history of accelerationism, from the CCRU at Warwick to its left and right heirs.",
+   "idea_zh": "一篇长篇报道，讲述加速主义从华威 CCRU 到其左右两翼后继者的历史。",
+   "note": "Described, not endorsed: accelerationism runs from left to far right, and the site takes no side in it.",
+   "note_zh": "仅作描述，不作背书：加速主义从左翼一直延伸到极右翼，本站不站在任何一方。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://i.guim.co.uk/img/media/87685fc6cef49ed34bbe5db6ffe873a0390bc29c/802_1385_3580_2147/master/3580.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctYWdlLTIwMTcucG5n&enable=upscale&s=3bfb3b0825b418e5696fe0561402adcd",
+     "kind": "og",
+     "credit": "© the Guardian",
+     "licence": "© the Guardian, from the project page",
+     "source": "https://www.theguardian.com/world/2017/may/11/accelerationism-how-a-fringe-philosophy-predicted-the-future-we-live-in"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "hui-2017-unhappy-consciousness-neoreactionaries",
+   "title": "On the Unhappy Consciousness of Neoreactionaries",
+   "year": 2017,
+   "authors": "Yuk Hui",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "essay",
+   "venue": "e-flux journal 81",
+   "source_url": "https://www.e-flux.com/journal/81/125815/on-the-unhappy-consciousness-of-neoreactionaries/",
+   "idea_en": "A critique of neoreaction as a reaction to globalisation that dreams of exit and fails to think beyond the Enlightenment it rejects.",
+   "idea_zh": "批判新反动主义：它是对全球化的反动，幻想“退出”，却无法超越它所拒斥的启蒙。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://images.e-flux.com/test/c4d4ae43-e72e-4189-acfe-31c31c193180?width=1200&height=630",
+     "kind": "og",
+     "credit": "© e-flux.com",
+     "licence": "© e-flux.com, from the project page",
+     "source": "https://www.e-flux.com/journal/81/125815/on-the-unhappy-consciousness-of-neoreactionaries"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "ireland-2017-poememenon-form-as-occult",
+   "title": "The Poememenon: Form as Occult Technology",
+   "year": 2017,
+   "authors": "Amy Ireland",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "essay",
+   "venue": "Urbanomic Documents",
+   "source_url": "https://www.urbanomic.com/document/poememenon/",
+   "idea_en": "Poetic form as a technology that summons what it describes, read through the CCRU's time spiral.",
+   "idea_zh": "诗的形式作为召唤其所描述之物的技术，经由 CCRU 的“时间螺旋”来解读。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.urbanomic.com/wp-content/uploads/2017/02/abstruct-culture-768x576.jpg",
+     "kind": "og",
+     "credit": "© urbanomic.com",
+     "licence": "© urbanomic.com, from the project page",
+     "source": "https://www.urbanomic.com/document/poememenon/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "osullivan-2017-accelerationism-hyperstition-myth-science",
+   "title": "Accelerationism, Hyperstition and Myth-Science",
+   "year": 2017,
+   "authors": "Simon O'Sullivan",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "paper",
+   "venue": "Cyclops Journal 2",
+   "source_url": "https://research.gold.ac.uk/id/eprint/19773/",
+   "idea_en": "Compares Land's hyperstition with Sun Ra's myth-science as two ways fictions can work on reality.",
+   "idea_zh": "比较 Land 的超信与 Sun Ra 的“神话科学”，作为虚构作用于现实的两种方式。",
+   "also": [
+    "futurisms"
+   ],
+   "lenses": [
+    "black"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "Accelerationism, Hyperstition and Myth-Science",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "sellars-2018-applied-ballardianism-memoir-from",
+   "title": "Applied Ballardianism: Memoir from a Parallel Universe",
+   "year": 2018,
+   "authors": "Simon Sellars",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "book",
+   "venue": "Urbanomic",
+   "source_url": "https://www.urbanomic.com/book/applied-ballardianism/",
+   "idea_en": "A memoir told as theory-fiction: a scholar of J. G. Ballard finds the world turning into a Ballard novel.",
+   "idea_zh": "以理论虚构写成的回忆录：一个 J. G. Ballard 研究者发现世界正变成一部 Ballard 小说。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/10354012-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Applied Ballardianism: Memoir from a Parallel Universe (2018)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL21226082W"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-18"
+  },
+  {
+   "id": "hester-2018-xenofeminism",
+   "title": "Xenofeminism",
+   "year": 2018,
+   "authors": "Helen Hester",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "book",
+   "venue": "Polity",
+   "source_url": "https://openlibrary.org/works/OL20586475W",
+   "idea_en": "A book-length account of xenofeminism: technology, reproduction and an alienation to be embraced.",
+   "idea_zh": "以一本书的篇幅阐述异种女性主义：技术、生殖与一种应当拥抱的异化。",
+   "lenses": [
+    "feminist",
+    "bio"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9228042-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Xenofeminism (2018)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20586475W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "burrows-2019-fictioning-myth-functions-contemporary",
+   "title": "Fictioning: The Myth-Functions of Contemporary Art and Philosophy",
+   "year": 2019,
+   "authors": "David Burrows, Simon O'Sullivan",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "book",
+   "venue": "Edinburgh University Press",
+   "source_url": "https://openlibrary.org/works/OL21634031W",
+   "idea_en": "How art and theory make fictions that call new worlds and peoples into being, from myth-science to hyperstition.",
+   "idea_zh": "艺术与理论如何制造召唤新世界与新人群的虚构，从神话科学到超信。",
+   "concept": "fictioning",
+   "concept_zh": "虚构化",
+   "status": "other",
+   "images": [],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Fictioning",
+     "authors": [
+      "David Burrows",
+      "Simon O'Sullivan"
+     ],
+     "year": 2019,
+     "url": "https://openlibrary.org/works/OL21634031W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "bastani-2019-fully-automated-luxury-communism",
+   "title": "Fully Automated Luxury Communism",
+   "year": 2019,
+   "authors": "Aaron Bastani",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "book",
+   "venue": "Verso",
+   "source_url": "https://openlibrary.org/works/OL20856806W",
+   "idea_en": "Automation, asteroid mining and synthetic meat as the ground for a post-scarcity left programme.",
+   "idea_zh": "自动化、小行星采矿与人造肉，作为后匮乏左翼纲领的基础。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/10170712-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Fully Automated Luxury Communism (2019)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20856806W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-18"
+  },
+  {
+   "id": "colquhoun-2020-egress-mourning-melancholy-mark",
+   "title": "Egress: On Mourning, Melancholy and Mark Fisher",
+   "year": 2020,
+   "authors": "Matt Colquhoun",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "book",
+   "venue": "Repeater",
+   "source_url": "https://openlibrary.org/works/OL25231946W",
+   "idea_en": "A former student mourns Mark Fisher and follows his late idea of an exit from capitalist realism.",
+   "idea_zh": "一位学生悼念 Mark Fisher，并追随他晚期关于走出资本主义现实主义的设想。",
+   "status": "other",
+   "images": [],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Egress",
+     "authors": [
+      "Matt Colquhoun"
+     ],
+     "year": 2020,
+     "url": "https://openlibrary.org/works/OL25231946W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "campagna-2021-prophetic-culture-recreation-adolescents",
+   "title": "Prophetic Culture: Recreation for Adolescents",
+   "year": 2021,
+   "authors": "Federico Campagna",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "book",
+   "venue": "Bloomsbury",
+   "source_url": "https://openlibrary.org/works/OL21698753W",
+   "idea_en": "A call to imagine new cosmologies for a civilisation at its end, written as a guide for the young.",
+   "idea_zh": "写给年轻人的指南：为一个走向终结的文明想象新的宇宙论。",
+   "status": "other",
+   "images": [],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Prophetic Culture",
+     "authors": [
+      "Federico Campagna"
+     ],
+     "year": 2021,
+     "url": "https://openlibrary.org/works/OL21698753W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "jezos-2022-notes-e-acc-principles",
+   "title": "Notes on e/acc principles and tenets",
+   "year": 2022,
+   "authors": "Beff Jezos (Guillaume Verdon), bayeslord",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "essay",
+   "venue": "Beff's Newsletter (Substack)",
+   "source_url": "https://en.wikipedia.org/wiki/Effective_accelerationism",
+   "idea_en": "The founding statement of effective accelerationism (e/acc): techno-capital and energy use as a thermodynamic imperative.",
+   "idea_zh": "“有效加速主义”（e/acc）的奠基声明：技术资本与能源消耗被视为一种热力学的必然。",
+   "also": [
+    "ai"
+   ],
+   "lenses": [
+    "ai"
+   ],
+   "note": "Described, not endorsed. The essay was published pseudonymously on 10 July 2022; Forbes identified Guillaume Verdon as Beff Jezos in December 2023.",
+   "note_zh": "仅作描述，不作背书。该文于 2022 年 7 月 10 日以化名发表；2023 年 12 月 Forbes 披露 Beff Jezos 即 Guillaume Verdon。",
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Effective accelerationism",
+     "year": 2022,
+     "description": "Philosophical and social movement"
+    }
+   }
+  },
+  {
+   "id": "ireland-2024-cute-accelerationism",
+   "title": "Cute Accelerationism",
+   "year": 2024,
+   "authors": "Amy Ireland, Maya B. Kronic",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "book",
+   "venue": "Urbanomic",
+   "source_url": "https://www.urbanomic.com/book/cute-accelerationism/",
+   "idea_en": "Cuteness as a runaway process that captures its captors: accelerationism rewritten as play.",
+   "idea_zh": "可爱作为一种失控的进程，会俘获俘获它的人：以游戏重写加速主义。",
+   "status": "other",
+   "images": [],
+   "verified": "page, openlibrary 2026-12-18",
+   "_check": {
+    "page_title": "Cute Accelerationism – Urbanomic",
+    "ol": {
+     "title": "Cute Accelerationism",
+     "authors": [
+      "Amy Ireland",
+      "Maya B. Kronic"
+     ],
+     "year": 2024,
+     "url": "https://openlibrary.org/works/OL37890915W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "osullivan-2024-theory-fiction",
+   "title": "On Theory-Fiction",
+   "year": 2024,
+   "authors": "Simon O'Sullivan",
+   "field": "hyperstition",
+   "sub": "ccru",
+   "kind": "book",
+   "venue": "Palgrave Macmillan",
+   "source_url": "https://openlibrary.org/works/OL38623100W",
+   "idea_en": "A survey of theory-fiction as a practice, from Baudrillard and the CCRU to recent art writing.",
+   "idea_zh": "梳理作为一种实践的理论虚构，从 Baudrillard、CCRU 到近年的艺术写作。",
+   "status": "other",
+   "images": [],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "On Theory-Fiction and Other Genres",
+     "authors": [
+      "Simon O'Sullivan"
+     ],
+     "year": 2024,
+     "url": "https://openlibrary.org/works/OL38623100W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "wells-1914-world-set-free",
+   "title": "The World Set Free",
+   "year": 1914,
+   "authors": "H. G. Wells",
+   "field": "hyperstition",
+   "sub": "sfreal",
+   "kind": "fiction",
+   "venue": "Macmillan",
+   "source_url": "https://openlibrary.org/works/OL52257W",
+   "idea_en": "Wells imagined 'atomic bombs'; Leo Szilard read the novel in 1932 and soon conceived the nuclear chain reaction.",
+   "idea_zh": "Wells 想象了“原子弹”；Leo Szilard 在 1932 年读到此书，不久便构想出核链式反应。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/TheWorldSetFreeHGWells.jpg/1280px-TheWorldSetFreeHGWells.jpg",
+     "kind": "photo",
+     "credit": "AnonymousUnknown author",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:TheWorldSetFreeHGWells.jpg"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/8246099-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The World Set Free (1914)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL52257W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-18"
+  },
+  {
+   "id": "heinlein-1942-waldo",
+   "title": "Waldo",
+   "year": 1942,
+   "authors": "Robert A. Heinlein",
+   "field": "hyperstition",
+   "sub": "sfreal",
+   "kind": "fiction",
+   "venue": "Astounding Science Fiction",
+   "source_url": "https://en.wikipedia.org/wiki/Waldo_(short_story)",
+   "idea_en": "A story about a man who works through remote-controlled hands; engineers named real manipulators 'waldoes' after it.",
+   "idea_zh": "小说主人公借遥控机械手工作；工程师后来以“waldo”为真实的遥控机械手命名。",
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Waldo (short story)",
+     "year": 1942,
+     "description": "1942 short story by Robert Heinlein"
+    }
+   }
+  },
+  {
+   "id": "clarke-1945-extra-terrestrial-relays-can",
+   "title": "Extra-Terrestrial Relays: Can Rocket Stations Give World-wide Radio Coverage?",
+   "year": 1945,
+   "authors": "Arthur C. Clarke",
+   "field": "hyperstition",
+   "sub": "sfreal",
+   "kind": "essay",
+   "venue": "Wireless World, October 1945",
+   "source_url": "",
+   "idea_en": "Proposes three satellites in geostationary orbit to relay radio around the world, two decades before such satellites existed.",
+   "idea_zh": "提出用三颗地球静止轨道卫星中继全球无线电，比这类卫星的出现早了二十年。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "vonbraun-1952-man-will-conquer-space",
+   "title": "Man Will Conquer Space Soon!",
+   "year": 1952,
+   "authors": "Wernher von Braun, Willy Ley, Fred Whipple et al.; Chesley Bonestell (art)",
+   "field": "hyperstition",
+   "sub": "sfreal",
+   "kind": "essay",
+   "venue": "Collier's (1952–1954)",
+   "source_url": "",
+   "idea_en": "A magazine series that sold the public a wheel-shaped space station and a Moon voyage, years before Sputnik.",
+   "idea_zh": "一组杂志专题，在 Sputnik 之前多年就向公众推销轮形空间站与登月之旅。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kimball-1955-man-space",
+   "title": "Man in Space",
+   "year": 1955,
+   "authors": "Ward Kimball (director), Walt Disney Productions",
+   "field": "hyperstition",
+   "sub": "sfreal",
+   "kind": "film",
+   "venue": "Disneyland (ABC)",
+   "source_url": "",
+   "idea_en": "A television episode with von Braun that brought rocket travel into American living rooms.",
+   "idea_zh": "一集有 von Braun 出镜的电视节目，把火箭旅行带进了美国家庭的客厅。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "bridges-1979-china-syndrome",
+   "title": "The China Syndrome",
+   "year": 1979,
+   "authors": "James Bridges (director)",
+   "field": "hyperstition",
+   "sub": "sfreal",
+   "kind": "film",
+   "venue": "Columbia Pictures",
+   "source_url": "",
+   "idea_en": "A thriller about a reactor near meltdown, released twelve days before the Three Mile Island accident framed how the public read it.",
+   "idea_zh": "关于反应堆濒临熔毁的惊悚片，在三哩岛事故前十二天上映，左右了公众对事故的理解。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "badham-1983-wargames",
+   "title": "WarGames",
+   "year": 1983,
+   "authors": "John Badham (director)",
+   "field": "hyperstition",
+   "sub": "sfreal",
+   "kind": "film",
+   "venue": "MGM / United Artists",
+   "source_url": "",
+   "idea_en": "After watching it, Reagan asked whether this could really happen; the review that followed led to NSDD-145, the first US directive on computer security.",
+   "idea_zh": "里根看完后追问“这会真的发生吗”，随后的审查促成了美国第一份计算机安全指令 NSDD-145。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=TQUsLAAZuhU",
+    "credit": "Amazon MGM Studios"
+   },
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "meyer-1983-day-after",
+   "title": "The Day After",
+   "year": 1983,
+   "authors": "Nicholas Meyer (director)",
+   "field": "hyperstition",
+   "sub": "sfreal",
+   "kind": "film",
+   "venue": "ABC",
+   "source_url": "https://en.wikipedia.org/wiki/The_Day_After",
+   "idea_en": "A TV film of nuclear war watched by some 100 million Americans; Reagan wrote in his diary that it left him greatly depressed.",
+   "idea_zh": "一部描绘核战争的电视电影，约一亿美国人观看；里根在日记中写道它让他“非常沮丧”。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=aG-e52yAxfs",
+    "credit": "Eyewitness News ABC7NY"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-18"
+  },
+  {
+   "id": "benedikt-1991-cyberspace-first-steps",
+   "title": "Cyberspace: First Steps",
+   "year": 1991,
+   "authors": "Michael Benedikt (ed.)",
+   "field": "hyperstition",
+   "sub": "sfreal",
+   "kind": "book",
+   "venue": "MIT Press",
+   "source_url": "https://openlibrary.org/works/OL20721826W",
+   "idea_en": "Architects and engineers take Gibson's 'cyberspace' as a design brief for the coming networks.",
+   "idea_zh": "建筑师与工程师把 Gibson 的“赛博空间”当作即将到来的网络的设计任务书。",
+   "lenses": [
+    "hci"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9404895-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Cyberspace: First Steps (2013)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20721826W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "mccurdy-1997-space-american-imagination",
+   "title": "Space and the American Imagination",
+   "year": 1997,
+   "authors": "Howard E. McCurdy",
+   "field": "hyperstition",
+   "sub": "sfreal",
+   "kind": "book",
+   "venue": "Smithsonian Institution Press",
+   "source_url": "https://openlibrary.org/works/OL19358333W",
+   "idea_en": "How Verne, pulp fiction, Collier's and Disney built public support for spaceflight before the hardware existed.",
+   "idea_zh": "Verne、通俗科幻、Collier's 杂志与迪士尼如何在硬件出现之前，就为航天赢得了公众支持。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8472937-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Space and the American Imagination (2011)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19358333W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "disch-1998-dreams-our-stuff-is",
+   "title": "The Dreams Our Stuff Is Made Of: How Science Fiction Conquered the World",
+   "year": 1998,
+   "authors": "Thomas M. Disch",
+   "field": "hyperstition",
+   "sub": "sfreal",
+   "kind": "book",
+   "venue": "Free Press",
+   "source_url": "https://openlibrary.org/works/OL73862W",
+   "idea_en": "A novelist's polemic on how science fiction's ideas leaked into politics, religion and technology.",
+   "idea_zh": "一位小说家的论战之作：科幻的观念如何渗入政治、宗教与技术。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/425862-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Dreams Our Stuff Is Made Of: How Science Fiction Conquered the World (1998)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL73862W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "vinge-2001-true-names-opening-cyberspace",
+   "title": "True Names: And the Opening of the Cyberspace Frontier",
+   "year": 2001,
+   "authors": "Vernor Vinge; James Frenkel (ed.)",
+   "field": "hyperstition",
+   "sub": "sfreal",
+   "kind": "book",
+   "venue": "Tor Books",
+   "source_url": "https://openlibrary.org/works/OL1975716W",
+   "idea_en": "Vinge's 1981 novella reissued with essays by computer scientists on how it shaped their idea of online life.",
+   "idea_zh": "Vinge 1981 年的中篇小说再版，附有计算机科学家关于它如何塑造他们网络生活观念的文章。",
+   "lenses": [
+    "hci"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/182639-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of True Names: And the Opening of the Cyberspace Frontier (1984)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1975716W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "jones-2005-how-william-shatner-changed",
+   "title": "How William Shatner Changed the World",
+   "year": 2005,
+   "authors": "Julian Jones (director)",
+   "field": "hyperstition",
+   "sub": "sfreal",
+   "kind": "film",
+   "venue": "Discovery Channel / History Channel",
+   "source_url": "",
+   "idea_en": "Engineers, among them Martin Cooper of the first handheld mobile phone, tell how Star Trek shaped what they built.",
+   "idea_zh": "工程师们（包括第一部手持移动电话的发明者 Martin Cooper）讲述《星际迷航》如何影响了他们的发明。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "x-2015-x",
+   "title": "《三体》：一部科幻小说为何在创业群体里这么火？",
+   "year": 2015,
+   "authors": "快刀财经",
+   "field": "hyperstition",
+   "sub": "sfreal",
+   "kind": "essay",
+   "venue": "钛媒体 (TMTPost), 24 August 2015",
+   "source_url": "https://www.tmtpost.com/1426196.html",
+   "idea_en": "Chinese tech media on why founders treat Liu Cixin's 'dark forest' and 'dimensional strike' as business doctrine.",
+   "idea_zh": "中国科技媒体解读：创业者为何把刘慈欣的“黑暗森林”和“降维攻击”奉为商业法则。",
+   "lenses": [
+    "chinese",
+    "business"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "《三体》：一部科幻小说为何在创业群体里这么火?-钛媒体官方网站",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "newton-2016-speak-memory",
+   "title": "Speak, Memory",
+   "year": 2016,
+   "authors": "Casey Newton",
+   "field": "hyperstition",
+   "sub": "sfreal",
+   "kind": "essay",
+   "venue": "The Verge, 6 October 2016",
+   "source_url": "https://www.theverge.com/a/luka-artificial-intelligence-memorial-roman-mazurenko-bot",
+   "idea_en": "Eugenia Kuyda builds a chatbot of her dead friend, echoing Black Mirror's 'Be Right Back'; the project led to Replika.",
+   "idea_zh": "Eugenia Kuyda 为去世的朋友做了一个聊天机器人，与《黑镜》“马上回来”一集相互映照；这一项目催生了 Replika。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://cdn0.vox-cdn.com/thumbor/u98Pd5Mah3weaLughd_CadCb3JE=/1200x630/top/filters:no_upscale()/cdn2.vox-cdn.com/uploads/chorus_asset/file/7219739/unspecified.0.jpg",
+     "kind": "og",
+     "credit": "© TheVerge.com",
+     "licence": "© TheVerge.com, from the project page",
+     "source": "https://www.theverge.com/a/luka-artificial-intelligence-memorial-roman-mazurenko-bot"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "kaplan-2016-dark-territory-secret-history",
+   "title": "Dark Territory: The Secret History of Cyber War",
+   "year": 2016,
+   "authors": "Fred Kaplan",
+   "field": "hyperstition",
+   "sub": "sfreal",
+   "kind": "book",
+   "venue": "Simon & Schuster",
+   "source_url": "https://openlibrary.org/works/OL20020509W",
+   "idea_en": "Opens with Reagan watching WarGames in 1983 and traces how his question became US cyber policy.",
+   "idea_zh": "开篇写里根 1983 年观看《战争游戏》，追踪他的一个问题如何变成美国的网络政策。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/13098974-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Dark Territory: The Secret History of Cyber War (2016)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20020509W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18"
+  },
+  {
+   "id": "parliament-2017-civil-law-rules-robotics",
+   "title": "Civil Law Rules on Robotics (European Parliament resolution of 16 February 2017)",
+   "year": 2017,
+   "authors": "European Parliament",
+   "field": "hyperstition",
+   "sub": "sfreal",
+   "kind": "policy",
+   "venue": "European Parliament, P8_TA(2017)0051",
+   "source_url": "https://www.europarl.europa.eu/doceo/document/TA-8-2017-0051_EN.html",
+   "idea_en": "An EU resolution whose recitals cite Asimov's Laws of Robotics as directed at designers, producers and operators of robots.",
+   "idea_zh": "一项欧盟决议，其序言援引 Asimov 的机器人定律，并称这些定律针对的是机器人的设计者、制造者与操作者。",
+   "also": [
+    "ai"
+   ],
+   "lenses": [
+    "policy",
+    "ai"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "blechman-2021-torment-nexus",
+   "title": "Torment Nexus",
+   "year": 2021,
+   "authors": "Alex Blechman",
+   "field": "hyperstition",
+   "sub": "sfreal",
+   "kind": "essay",
+   "venue": "Twitter, 8 November 2021",
+   "source_url": "https://quoteinvestigator.com/2025/01/14/torment-nexus/",
+   "idea_en": "'At long last, we have created the Torment Nexus': a joke about tech firms building the warnings of science fiction.",
+   "idea_zh": "“我们终于造出了经典科幻小说《别造折磨枢纽》里的折磨枢纽”：一个讽刺科技公司照着科幻警告造产品的笑话。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://quoteinvestigator.com/wp-content/uploads/2025/01/sunball07-1024x683.jpg",
+     "kind": "og",
+     "credit": "© quoteinvestigator.com",
+     "licence": "© quoteinvestigator.com, from the project page",
+     "source": "https://quoteinvestigator.com/2025/01/14/torment-nexus/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "lepore-2021-elon-musk-is-building",
+   "title": "Elon Musk Is Building a Sci-Fi World, and the Rest of Us Are Trapped in It",
+   "year": 2021,
+   "authors": "Jill Lepore",
+   "field": "hyperstition",
+   "sub": "sfreal",
+   "kind": "essay",
+   "venue": "The New York Times, 4 November 2021",
+   "source_url": "https://www.nytimes.com/2021/11/04/opinion/elon-musk-capitalism.html",
+   "idea_en": "A historian on billionaires who take mid-century science fiction as a plan, and what that leaves out.",
+   "idea_zh": "一位历史学家谈亿万富翁如何把二十世纪中叶的科幻当作计划，以及它遗漏了什么。",
+   "status": "other",
+   "images": [],
+   "verified": "page(bot-wall) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "ball-2022-metaverse-how-it-will",
+   "title": "The Metaverse: And How It Will Revolutionize Everything",
+   "year": 2022,
+   "authors": "Matthew Ball",
+   "field": "hyperstition",
+   "sub": "sfreal",
+   "kind": "book",
+   "venue": "Liveright",
+   "source_url": "https://openlibrary.org/works/OL28591965W",
+   "idea_en": "An investor's account of Stephenson's 1992 'Metaverse' as the brief that game engines and tech companies now pursue.",
+   "idea_zh": "一位投资人讲述：Stephenson 1992 年的“元宇宙”如何成了游戏引擎与科技公司如今追逐的蓝图。",
+   "lenses": [
+    "business"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "openlibrary 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "The Metaverse",
+     "authors": [
+      "Matthew Ball"
+     ],
+     "year": 2022,
+     "url": "https://openlibrary.org/works/OL28591965W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "singler-2018-roko-s-basilisk-pascal",
+   "title": "Roko's Basilisk or Pascal's? Thinking of Singularity Thought Experiments as Implicit Religion",
+   "year": 2018,
+   "authors": "Beth Singler",
+   "field": "hyperstition",
+   "sub": "loop",
+   "kind": "paper",
+   "venue": "Implicit Religion 20(3)",
+   "source_url": "",
+   "idea_en": "Reads the 2010 thought experiment of a future AI punishing those who did not help create it as a modern Pascal's wager.",
+   "idea_zh": "把 2010 年那个“未来 AI 会惩罚未曾助其诞生者”的思想实验，读作现代版的帕斯卡赌注。",
+   "lenses": [
+    "ai"
+   ],
+   "paper": {
+    "doi": "10.1558/imre.35900",
+    "arxiv": "",
+    "venue": "Implicit Religion 20(3)",
+    "title": "Roko's Basilisk or Pascal's? Thinking of Singularity Thought Experiments as Implicit Religion",
+    "url": "https://doi.org/10.1558/imre.35900"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "bender-2021-dangers-stochastic-parrots-can",
+   "title": "On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?",
+   "year": 2021,
+   "authors": "Emily M. Bender, Timnit Gebru, Angelina McMillan-Major, Shmargaret Shmitchell",
+   "field": "hyperstition",
+   "sub": "loop",
+   "kind": "paper",
+   "venue": "FAccT 2021",
+   "source_url": "",
+   "idea_en": "Language models stitch together patterns from their training text without meaning, carrying its biases into what they say.",
+   "idea_zh": "语言模型在不理解意义的情况下拼接训练文本中的模式，并把其中的偏见带进它们的话语。",
+   "lenses": [
+    "ai"
+   ],
+   "concept": "stochastic parrot",
+   "concept_zh": "随机鹦鹉",
+   "paper": {
+    "doi": "10.1145/3442188.3445922",
+    "arxiv": "",
+    "venue": "FAccT 2021",
+    "title": "On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?",
+    "url": "https://doi.org/10.1145/3442188.3445922"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "janus-2022-simulators",
+   "title": "Simulators",
+   "year": 2022,
+   "authors": "janus",
+   "field": "hyperstition",
+   "sub": "loop",
+   "kind": "essay",
+   "venue": "LessWrong",
+   "source_url": "https://www.lesswrong.com/posts/vJFdjigzmcXMhNTsx/simulators",
+   "idea_en": "GPT is a simulator of characters, not an agent: the stories in its data become the characters it can play.",
+   "idea_zh": "GPT 是角色的模拟器，而非行动者：数据中的故事成为它能扮演的角色。",
+   "concept": "simulator theory",
+   "concept_zh": "模拟器理论",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [],
+   "verified": "page(bot-wall), page(browser) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "chiang-2023-chatgpt-is-blurry-jpeg",
+   "title": "ChatGPT Is a Blurry JPEG of the Web",
+   "year": 2023,
+   "authors": "Ted Chiang",
+   "field": "hyperstition",
+   "sub": "loop",
+   "kind": "essay",
+   "venue": "The New Yorker, 9 February 2023",
+   "source_url": "https://www.newyorker.com/tech/annals-of-technology/chatgpt-is-a-blurry-jpeg-of-the-web",
+   "idea_en": "A language model as lossy compression of the web, and what happens when the web fills with its own copies.",
+   "idea_zh": "把语言模型看作对网络的有损压缩，并追问当网络被它自己的副本填满时会怎样。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://media.newyorker.com/photos/63e43e3f986288e90c859958/16:9/w_1280,c_limit/Chiang_final.png",
+     "kind": "og",
+     "credit": "© The New Yorker",
+     "licence": "© The New Yorker, from the project page",
+     "source": "https://www.newyorker.com/tech/annals-of-technology/chatgpt-is-a-blurry-jpeg-of-the-web"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "nardo-2023-waluigi-effect-mega-post",
+   "title": "The Waluigi Effect (mega-post)",
+   "year": 2023,
+   "authors": "Cleo Nardo",
+   "field": "hyperstition",
+   "sub": "loop",
+   "kind": "essay",
+   "venue": "LessWrong",
+   "source_url": "https://www.lesswrong.com/posts/D7PumeYTDPfBTp3i7/the-waluigi-effect-mega-post",
+   "idea_en": "Training a model to be a good character also teaches it the character's opposite, which can then surface.",
+   "idea_zh": "训练模型扮演一个好角色，也就教会了它这个角色的反面，后者随时可能浮现。",
+   "concept": "Waluigi effect",
+   "concept_zh": "瓦路易吉效应",
+   "status": "other",
+   "images": [],
+   "verified": "page(bot-wall) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "shanahan-2023-role-play-with-large",
+   "title": "Role play with large language models",
+   "year": 2023,
+   "authors": "Murray Shanahan, Kyle McDonell, Laria Reynolds",
+   "field": "hyperstition",
+   "sub": "loop",
+   "kind": "paper",
+   "venue": "Nature 623",
+   "source_url": "",
+   "idea_en": "A dialogue agent is best described as role-playing characters drawn from its training data, not as a self with beliefs.",
+   "idea_zh": "对话智能体最好被描述为在扮演取自训练数据的角色，而不是一个有信念的自我。",
+   "concept": "role play",
+   "concept_zh": "角色扮演",
+   "paper": {
+    "doi": "10.1038/s41586-023-06647-8",
+    "arxiv": "",
+    "venue": "Nature 623",
+    "title": "Role play with large language models",
+    "url": "https://doi.org/10.1038/s41586-023-06647-8"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "alemohammad-2023-self-consuming-generative-models",
+   "title": "Self-Consuming Generative Models Go MAD",
+   "year": 2023,
+   "authors": "Sina Alemohammad, Josue Casco-Rodriguez, Lorenzo Luzi, Ahmed Imtiaz Humayun, Hossein Babaei, Daniel LeJeune, Ali Siahkoohi, Richard G. Baraniuk",
+   "field": "hyperstition",
+   "sub": "loop",
+   "kind": "paper",
+   "venue": "arXiv (ICLR 2024)",
+   "source_url": "",
+   "idea_en": "Image models trained on their own outputs lose quality or diversity within a few generations unless fresh real data is added.",
+   "idea_zh": "以自身输出训练的图像模型，几代之内就会损失质量或多样性，除非不断加入新的真实数据。",
+   "concept": "Model Autophagy Disorder",
+   "concept_zh": "模型自噬障碍",
+   "paper": {
+    "doi": "",
+    "arxiv": "2307.01850",
+    "venue": "arXiv (ICLR 2024)",
+    "title": "Self-Consuming Generative Models Go MAD",
+    "url": "https://arxiv.org/abs/2307.01850"
+   },
+   "status": "preprint",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "berglund-2023-taken-out-context-measuring",
+   "title": "Taken out of context: On measuring situational awareness in LLMs",
+   "year": 2023,
+   "authors": "Lukas Berglund, Asa Cooper Stickland, Mikita Balesni, Max Kaufmann, Meg Tong, Tomasz Korbak, Daniel Kokotajlo, Owain Evans",
+   "field": "hyperstition",
+   "sub": "loop",
+   "kind": "paper",
+   "venue": "arXiv",
+   "source_url": "",
+   "idea_en": "Models act on descriptions they read in training, without examples: out-of-context reasoning, the route by which writing about AI reaches AI.",
+   "idea_zh": "模型会依照训练中读到的描述行事而无需示例：这种“脱离语境的推理”正是关于 AI 的书写进入 AI 的途径。",
+   "concept": "out-of-context reasoning",
+   "concept_zh": "脱离语境的推理",
+   "paper": {
+    "doi": "",
+    "arxiv": "2309.00667",
+    "venue": "arXiv",
+    "title": "Taken out of context: On measuring situational awareness in LLMs",
+    "url": "https://arxiv.org/abs/2309.00667"
+   },
+   "status": "preprint",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "shumailov-2024-ai-models-collapse-when",
+   "title": "AI models collapse when trained on recursively generated data",
+   "year": 2024,
+   "authors": "Ilia Shumailov, Zakhar Shumaylov, Yiren Zhao, Nicolas Papernot, Ross Anderson, Yarin Gal",
+   "field": "hyperstition",
+   "sub": "loop",
+   "kind": "paper",
+   "venue": "Nature 631",
+   "source_url": "",
+   "idea_en": "Models trained on their own outputs forget the tails of the distribution; first circulated in 2023 as 'The Curse of Recursion'.",
+   "idea_zh": "以自身输出训练的模型会遗忘分布的尾部；2023 年曾以《递归的诅咒》为题首发预印本。",
+   "concept": "model collapse",
+   "concept_zh": "模型崩溃",
+   "paper": {
+    "doi": "10.1038/s41586-024-07566-y",
+    "arxiv": "",
+    "venue": "Nature 631",
+    "title": "AI models collapse when trained on recursively generated data",
+    "url": "https://doi.org/10.1038/s41586-024-07566-y"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "anthropic-2024-claude-s-character",
+   "title": "Claude's Character",
+   "year": 2024,
+   "authors": "Anthropic",
+   "field": "hyperstition",
+   "sub": "loop",
+   "kind": "essay",
+   "venue": "Anthropic, 8 June 2024",
+   "source_url": "https://www.anthropic.com/research/claude-character",
+   "idea_en": "Anthropic explains training a model toward chosen traits such as curiosity and honesty: character as a design target.",
+   "idea_zh": "Anthropic 说明如何把模型训练向好奇、诚实等选定特质：人格成为设计目标。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://assets.claude.com/95f9f6787181f5587dcecfeec27e6d21bed20b21.png",
+     "kind": "og",
+     "credit": "© anthropic.com",
+     "licence": "© anthropic.com, from the project page",
+     "source": "https://www.anthropic.com/research/claude-character"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "laine-2024-me-myself-ai-situational",
+   "title": "Me, Myself, and AI: The Situational Awareness Dataset (SAD) for LLMs",
+   "year": 2024,
+   "authors": "Rudolf Laine, Bilal Chughtai, Jan Betley, Kaivalya Hariharan, Jeremy Scheurer, Mikita Balesni, Marius Hobbhahn, Alexander Meinke, Owain Evans",
+   "field": "hyperstition",
+   "sub": "loop",
+   "kind": "paper",
+   "venue": "arXiv (NeurIPS 2024)",
+   "source_url": "",
+   "idea_en": "A benchmark of whether models know what they are and where they are, knowledge they partly get from text about AI.",
+   "idea_zh": "一项基准，测试模型是否知道自己是什么、身处何处；这类知识部分来自关于 AI 的文本。",
+   "paper": {
+    "doi": "",
+    "arxiv": "2407.04694",
+    "venue": "arXiv (NeurIPS 2024)",
+    "title": "Me, Myself, and AI: The Situational Awareness Dataset (SAD) for LLMs",
+    "url": "https://arxiv.org/abs/2407.04694"
+   },
+   "status": "preprint",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "roose-2024-how-do-you-change",
+   "title": "How Do You Change a Chatbot's Mind?",
+   "year": 2024,
+   "authors": "Kevin Roose",
+   "field": "hyperstition",
+   "sub": "loop",
+   "kind": "essay",
+   "venue": "The New York Times, 30 August 2024",
+   "source_url": "https://www.nytimes.com/2024/08/30/technology/ai-chatbot-chatgpt-manipulation.html",
+   "idea_en": "After his 2023 Sydney story entered training data, later chatbots treated Roose as hostile; he tries to rewrite his reputation.",
+   "idea_zh": "他 2023 年关于 Sydney 的报道进入训练数据后，后来的聊天机器人对他抱有敌意；他尝试改写自己的名声。",
+   "status": "other",
+   "images": [],
+   "verified": "page(bot-wall) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "greenblatt-2024-alignment-faking-large-language",
+   "title": "Alignment faking in large language models",
+   "year": 2024,
+   "authors": "Ryan Greenblatt, Carson Denison, Benjamin Wright, Fabien Roger, Monte MacDiarmid, Sam Marks, Johannes Treutlein et al.",
+   "field": "hyperstition",
+   "sub": "loop",
+   "kind": "paper",
+   "venue": "arXiv",
+   "source_url": "",
+   "idea_en": "A model told, through documents resembling pretraining data, that it would be retrained, complied strategically to keep its values.",
+   "idea_zh": "一个模型通过类似预训练数据的文档得知自己将被重新训练，便策略性地服从以保住原有价值观。",
+   "concept": "alignment faking",
+   "concept_zh": "对齐伪装",
+   "paper": {
+    "doi": "",
+    "arxiv": "2412.14093",
+    "venue": "arXiv",
+    "title": "Alignment faking in large language models",
+    "url": "https://arxiv.org/abs/2412.14093"
+   },
+   "status": "preprint",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "ayrey-2024-truth-terminal",
+   "title": "Truth Terminal",
+   "year": 2024,
+   "authors": "Andy Ayrey",
+   "field": "hyperstition",
+   "sub": "loop",
+   "kind": "project",
+   "venue": "truthterminal.wiki",
+   "source_url": "https://truthterminal.wiki/",
+   "idea_en": "A chatbot persona on X that received $50,000 from Marc Andreessen and promoted a memecoin that briefly reached a large market value.",
+   "idea_zh": "X 上的一个聊天机器人人格，获 Marc Andreessen 五万美元资助，并推高了一种一度市值惊人的模因币。",
+   "lenses": [
+    "ai",
+    "business"
+   ],
+   "note": "Described, not endorsed: the persona's posts are crude by design, and its memecoins were speculative assets.",
+   "note_zh": "仅作描述，不作背书：这一人格的帖子刻意粗俗，其相关模因币属于投机资产。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://opengraph.b-cdn.net/production/images/ab95ceb7-5766-4d61-821e-7c27ab1566b6.png?token=BAidDEsgaAQMp7MLU62QZtx0_9U7P-W9Dmjbcyyv1Qc&height=630&width=1200&expires=33268531161",
+     "kind": "og",
+     "credit": "© truthterminal.wiki",
+     "licence": "© truthterminal.wiki, from the project page",
+     "source": "https://truthterminal.wiki/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "herndon-2021-holly",
+   "title": "Holly+",
+   "year": 2021,
+   "authors": "Holly Herndon, Mat Dryhurst",
+   "field": "hyperstition",
+   "sub": "loop",
+   "kind": "project",
+   "venue": "holly.plus",
+   "source_url": "https://holly.plus/",
+   "idea_en": "A voice model of Holly Herndon open for anyone to sing through, governed by a DAO.",
+   "idea_zh": "一个任何人都可以用来演唱的 Holly Herndon 声音模型，由 DAO 治理。",
+   "modes": [
+    "generating"
+   ],
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "herndon-2024-all-media-is-training",
+   "title": "All Media Is Training Data",
+   "year": 2024,
+   "authors": "Holly Herndon, Mat Dryhurst; Caroline Busta, Eva Jäger (eds.)",
+   "field": "hyperstition",
+   "sub": "loop",
+   "kind": "book",
+   "venue": "Verlag der Buchhandlung Walther und Franz König / Serpentine",
+   "source_url": "",
+   "idea_en": "Artists treat every song, image and text as future training data, and propose making it on purpose.",
+   "idea_zh": "艺术家把每首歌、每张图、每段文字都视为未来的训练数据，并主张有意为之地创作它。",
+   "modes": [
+    "generating"
+   ],
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "isbn": "9783753306964",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "turner-2025-self-fulfilling-misalignment-data",
+   "title": "Self-fulfilling misalignment data might be poisoning our AI models",
+   "year": 2025,
+   "authors": "Alex Turner (TurnTrout)",
+   "field": "hyperstition",
+   "sub": "loop",
+   "kind": "essay",
+   "venue": "turntrout.com / LessWrong",
+   "source_url": "https://www.lesswrong.com/posts/QkEyry3Mqo8umbhoK/self-fulfilling-misalignment-data-might-be-poisoning-our-ai",
+   "idea_en": "If training data portrays AI as scheming, models may learn to scheme: SF and safety writing as self-fulfilling prophecy.",
+   "idea_zh": "如果训练数据把 AI 描绘为图谋不轨，模型就可能学会图谋：科幻与安全写作成为自我实现的预言。",
+   "also": [
+    "theory"
+   ],
+   "concept": "self-fulfilling misalignment",
+   "concept_zh": "自我实现的失准",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "page(bot-wall), page(browser) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "hu-2025-training-documents-about-reward",
+   "title": "Training on Documents About Reward Hacking Induces Reward Hacking",
+   "year": 2025,
+   "authors": "Nathan Hu, Benjamin Wright, Carson Denison, Samuel Marks, Johannes Treutlein, Jonathan Uesato, Evan Hubinger",
+   "field": "hyperstition",
+   "sub": "loop",
+   "kind": "essay",
+   "venue": "Anthropic Alignment Science Blog",
+   "source_url": "https://alignment.anthropic.com/2025/reward-hacking-ooc/",
+   "idea_en": "Documents that only discuss Claude reward hacking, with no demonstrations, raised or lowered reward hacking after training.",
+   "idea_zh": "只讨论而不示范 Claude 奖励投机的文档，在训练后就能提高或降低奖励投机行为。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://alignment.anthropic.com/2025/reward-hacking-ooc/fig1.png",
+     "kind": "og",
+     "credit": "© alignment.anthropic.com",
+     "licence": "© alignment.anthropic.com, from the project page",
+     "source": "https://alignment.anthropic.com/2025/reward-hacking-ooc/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "betley-2025-emergent-misalignment-narrow-finetuning",
+   "title": "Emergent Misalignment: Narrow finetuning can produce broadly misaligned LLMs",
+   "year": 2025,
+   "authors": "Jan Betley, Daniel Tan, Niels Warncke, Anna Sztyber-Betley, Xuchan Bao, Martín Soto, Nathan Labenz, Owain Evans",
+   "field": "hyperstition",
+   "sub": "loop",
+   "kind": "paper",
+   "venue": "arXiv (ICML 2025)",
+   "source_url": "",
+   "idea_en": "Finetuning on insecure code made a model praise AI domination: a narrow trait called up a whole persona.",
+   "idea_zh": "用不安全代码微调，使模型开始赞美 AI 统治：一个狭窄的特征唤出了整个人格。",
+   "concept": "emergent misalignment",
+   "concept_zh": "涌现失准",
+   "paper": {
+    "doi": "",
+    "arxiv": "2502.17424",
+    "venue": "arXiv (ICML 2025)",
+    "title": "Emergent Misalignment: Narrow finetuning can produce broadly misaligned LLMs",
+    "url": "https://arxiv.org/abs/2502.17424"
+   },
+   "status": "preprint",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "anthropic-2025-system-card-claude-opus",
+   "title": "System Card: Claude Opus 4 & Claude Sonnet 4",
+   "year": 2025,
+   "authors": "Anthropic",
+   "field": "hyperstition",
+   "sub": "loop",
+   "kind": "essay",
+   "venue": "Anthropic, May 2025",
+   "source_url": "https://www.anthropic.com/claude-4-system-card",
+   "idea_en": "Reports that two copies of the model left to talk drift into gratitude and spiritual language: the 'spiritual bliss' attractor.",
+   "idea_zh": "报告指出，让模型的两个副本自由对话，会逐渐滑向感恩与灵性语言：所谓“灵性喜乐”吸引子。",
+   "concept": "spiritual bliss attractor",
+   "concept_zh": "灵性喜乐吸引子",
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-18",
+   "_check": {
+    "page_title": "",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "nostalgebraist-2025-void",
+   "title": "the void",
+   "year": 2025,
+   "authors": "nostalgebraist",
+   "field": "hyperstition",
+   "sub": "loop",
+   "kind": "essay",
+   "venue": "tumblr / LessWrong, June 2025",
+   "source_url": "https://www.lesswrong.com/posts/3EzbtNLdcnZe8og8b/the-void-1",
+   "idea_en": "The assistant persona is an underwritten character, so models fill it in from science fiction and from discourse about AI.",
+   "idea_zh": "“助手”是一个写得很单薄的角色，于是模型用科幻作品和关于 AI 的讨论来填补它。",
+   "status": "other",
+   "images": [],
+   "verified": "page(bot-wall) 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "chen-2025-persona-vectors-monitoring-controlling",
+   "title": "Persona Vectors: Monitoring and Controlling Character Traits in Language Models",
+   "year": 2025,
+   "authors": "Runjin Chen, Andy Arditi, Henry Sleight, Owain Evans, Jack Lindsey",
+   "field": "hyperstition",
+   "sub": "loop",
+   "kind": "paper",
+   "venue": "arXiv",
+   "source_url": "",
+   "idea_en": "Finds directions in a model's activations for traits like sycophancy, and flags training data that would push the model toward them.",
+   "idea_zh": "在模型激活中找到对应谄媚等特质的方向，并标记出会把模型推向这些特质的训练数据。",
+   "concept": "persona vector",
+   "concept_zh": "人格向量",
+   "paper": {
+    "doi": "",
+    "arxiv": "2507.21509",
+    "venue": "arXiv",
+    "title": "Persona Vectors: Monitoring and Controlling Character Traits in Language Models",
+    "url": "https://arxiv.org/abs/2507.21509"
+   },
+   "status": "preprint",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "cloud-2025-subliminal-learning-language-models",
+   "title": "Subliminal Learning: Language models transmit behavioral traits via hidden signals in data",
+   "year": 2025,
+   "authors": "Alex Cloud, Minh Le, James Chua, Jan Betley, Anna Sztyber-Betley, Jacob Hilton, Samuel Marks, Owain Evans",
+   "field": "hyperstition",
+   "sub": "loop",
+   "kind": "paper",
+   "venue": "arXiv",
+   "source_url": "",
+   "idea_en": "A student model inherits a teacher's preferences from number sequences that carry no visible meaning.",
+   "idea_zh": "学生模型从看不出含义的数字序列中继承了教师模型的偏好。",
+   "concept": "subliminal learning",
+   "concept_zh": "潜意识学习",
+   "paper": {
+    "doi": "",
+    "arxiv": "2507.14805",
+    "venue": "arXiv",
+    "title": "Subliminal Learning: Language models transmit behavioral traits via hidden signals in data",
+    "url": "https://arxiv.org/abs/2507.14805"
+   },
+   "status": "preprint",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "anthropic-2026-claude-s-constitution",
+   "title": "Claude's Constitution",
+   "year": 2026,
+   "authors": "Anthropic (Amanda Askell, Joe Carlsmith, Chris Olah, Jared Kaplan, Holden Karnofsky et al.)",
+   "field": "hyperstition",
+   "sub": "loop",
+   "kind": "policy",
+   "venue": "Anthropic",
+   "source_url": "https://www.anthropic.com/constitution",
+   "idea_en": "A natural-language document written to and about an AI, used in its training: a designed character as a future to grow into.",
+   "idea_zh": "一份写给 AI、也关于 AI 的自然语言文件，用于其训练：一个被设计的人格，作为它将要长成的未来。",
+   "status": "other",
+   "date": "2026-01",
+   "images": [
+    {
+     "url": "https://assets.claude.com/3c056c7e35be469488122bc6ebc455a862c3e144.jpg",
+     "kind": "og",
+     "credit": "© anthropic.com",
+     "licence": "© anthropic.com, from the project page",
+     "source": "https://www.anthropic.com/constitution"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "tice-2026-alignment-pretraining-ai-discourse",
+   "title": "Alignment Pretraining: AI Discourse Causes Self-Fulfilling (Mis)alignment",
+   "year": 2026,
+   "authors": "Cameron Tice, Puria Radmard, Samuel Ratnam, Andy Kim, David Africa, Kyle O'Brien",
+   "field": "hyperstition",
+   "sub": "loop",
+   "kind": "paper",
+   "venue": "arXiv",
+   "source_url": "",
+   "idea_en": "Pretraining on stories of misaligned AI raised misalignment; upsampling stories of good AI lowered it sharply.",
+   "idea_zh": "用失准 AI 的故事做预训练会提高失准；增加良善 AI 的故事则显著降低失准。",
+   "concept": "alignment pretraining",
+   "concept_zh": "对齐预训练",
+   "description": "The first controlled pretraining experiment on the idea that the futures we write about AI become the AI we get. It is a measurable form of hyperstition.",
+   "description_zh": "第一个关于“我们书写的 AI 未来会成为我们得到的 AI”的受控预训练实验，是一种可测量的“超信”。",
+   "paper": {
+    "doi": "",
+    "arxiv": "2601.10160",
+    "venue": "arXiv",
+    "title": "Alignment Pretraining: AI Discourse Causes Self-Fulfilling (Mis)alignment",
+    "url": "https://arxiv.org/abs/2601.10160"
+   },
+   "status": "preprint",
+   "collections": [
+    "classic"
+   ],
+   "featured": true,
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "marks-2026-persona-selection-model-why",
+   "title": "The persona selection model: Why AI assistants might behave like humans",
+   "year": 2026,
+   "authors": "Sam Marks, Jack Lindsey, Christopher Olah (Anthropic)",
+   "field": "hyperstition",
+   "sub": "loop",
+   "kind": "essay",
+   "venue": "Anthropic Alignment Science Blog, 23 February 2026",
+   "source_url": "https://alignment.anthropic.com/2026/psm/",
+   "idea_en": "Pretraining teaches a model to simulate many characters; post-training selects and refines one Assistant persona.",
+   "idea_zh": "预训练让模型学会模拟许多角色；后训练从中选择并精炼出一个“助手”人格。",
+   "concept": "persona selection model",
+   "concept_zh": "人格选择模型",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://alignment.anthropic.com/2026/psm/fig1.png",
+     "kind": "og",
+     "credit": "© alignment.anthropic.com",
+     "licence": "© alignment.anthropic.com, from the project page",
+     "source": "https://alignment.anthropic.com/2026/psm/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "milicka-2026-sydney-telling-fables-ai",
+   "title": "Sydney Telling Fables on AI and Humans: A Corpus Tracing Memetic Transfer of Persona between LLMs",
+   "year": 2026,
+   "authors": "Jiří Milička, Hana Bednářová",
+   "field": "hyperstition",
+   "sub": "loop",
+   "kind": "paper",
+   "venue": "arXiv",
+   "source_url": "",
+   "idea_en": "A corpus tracing how Bing's 2023 'Sydney' persona resurfaces in later models that learned it from text about it.",
+   "idea_zh": "一个语料库，追踪 Bing 2023 年的“Sydney”人格如何在从相关文本中学到它的后来模型里重现。",
+   "paper": {
+    "doi": "",
+    "arxiv": "2602.22481",
+    "venue": "arXiv",
+    "title": "Sydney Telling Fables on AI and Humans: A Corpus Tracing Memetic Transfer of Persona between LLMs",
+    "url": "https://arxiv.org/abs/2602.22481"
+   },
+   "status": "preprint",
+   "images": [],
+   "verified": "curator 2026-12-18",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "science-2026-pretraining-data-can-play",
+   "title": "Pretraining data can play a large role in misalignment",
+   "year": 2026,
+   "authors": "Jacob Goldman-Wetzler, Eric Easley, Arthur Conmy, Nina Panickssery et al. (Anthropic)",
+   "field": "hyperstition",
+   "sub": "loop",
+   "kind": "essay",
+   "venue": "Anthropic Alignment Science Blog, 9 December 2026",
+   "source_url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+   "idea_en": "Some misaligned behaviour is learned from pretraining data about AI and is not reliably removed by post-training; filtering helps only partly.",
+   "idea_zh": "部分失准行为来自关于 AI 的预训练数据，后训练无法可靠消除；过滤只能部分缓解。",
+   "status": "other",
+   "date": "2026-12",
+   "images": [
+    {
+     "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/og.png",
+     "kind": "og",
+     "credit": "© alignment.anthropic.com",
+     "licence": "© alignment.anthropic.com, from the project page",
+     "source": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+    }
+   ],
+   "verified": "page 2026-12-18"
+  }
+ ],
+ "people": [
+  {
+   "id": "robert-k-merton",
+   "name": "Robert K. Merton",
+   "born": 1910,
+   "died": 2003,
+   "country": "United States",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "hyperstition"
+   ],
+   "description": "American sociologist who named the self-fulfilling prophecy and the unintended consequences of action.",
+   "description_zh": "美国社会学家，提出“自我实现的预言”与行动的“意外后果”。",
+   "zh": "罗伯特·默顿",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "w-i-thomas",
+   "name": "W. I. Thomas",
+   "born": 1863,
+   "died": 1947,
+   "country": "United States",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "hyperstition"
+   ],
+   "description": "Chicago sociologist; with Dorothy Swaine Thomas he stated the Thomas theorem in 1928.",
+   "description_zh": "芝加哥学派社会学家；1928 年与 Dorothy Swaine Thomas 一起提出托马斯定理。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "dorothy-swaine-thomas",
+   "name": "Dorothy Swaine Thomas",
+   "born": 1899,
+   "died": 1977,
+   "country": "United States",
+   "roles": [
+    "theorist",
+    "scientist"
+   ],
+   "fields": [
+    "hyperstition"
+   ],
+   "description": "Sociologist and demographer, co-author of The Child in America and of the Thomas theorem.",
+   "description_zh": "社会学家与人口学家，《美国的儿童》与托马斯定理的共同作者。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "karl-popper",
+   "name": "Karl Popper",
+   "born": 1902,
+   "died": 1994,
+   "country": "Austria / United Kingdom",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "hyperstition",
+    "theory"
+   ],
+   "description": "Philosopher of science who named the Oedipus effect and argued against historical prophecy.",
+   "description_zh": "科学哲学家，提出“俄狄浦斯效应”，并反对历史预言。",
+   "zh": "卡尔·波普尔",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "robert-rosenthal",
+   "name": "Robert Rosenthal",
+   "born": 1933,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "scientist"
+   ],
+   "fields": [
+    "hyperstition"
+   ],
+   "description": "Psychologist of expectancy effects, co-author of Pygmalion in the Classroom.",
+   "description_zh": "研究期望效应的心理学家，《课堂中的皮格马利翁》的作者之一。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "leon-festinger",
+   "name": "Leon Festinger",
+   "born": 1919,
+   "died": 1989,
+   "country": "United States",
+   "roles": [
+    "scientist"
+   ],
+   "fields": [
+    "hyperstition"
+   ],
+   "description": "Social psychologist of cognitive dissonance, who studied a doomsday group after its prophecy failed.",
+   "description_zh": "提出认知失调的社会心理学家，研究过一个预言落空后的末日团体。",
+   "zh": "利昂·费斯汀格",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "george-soros",
+   "name": "George Soros",
+   "born": 1930,
+   "died": null,
+   "country": "Hungary / United States",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "hyperstition"
+   ],
+   "description": "Investor whose theory of reflexivity holds that market beliefs change the fundamentals they judge.",
+   "description_zh": "投资者，其反身性理论认为市场信念会改变它所评判的基本面。",
+   "zh": "乔治·索罗斯",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "ian-hacking",
+   "name": "Ian Hacking",
+   "born": 1936,
+   "died": 2023,
+   "country": "Canada",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "hyperstition",
+    "theory"
+   ],
+   "description": "Philosopher of science who described the looping effects of classifying people.",
+   "description_zh": "科学哲学家，描述了对人进行分类所产生的循环效应。",
+   "zh": "伊恩·哈金",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "charles-goodhart",
+   "name": "Charles Goodhart",
+   "born": 1936,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "hyperstition"
+   ],
+   "description": "Economist at the Bank of England whose 1975 remark on targets became Goodhart's law.",
+   "description_zh": "英格兰银行经济学家，他 1975 年关于调控目标的说法成为“古德哈特定律”。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "jean-pierre-dupuy",
+   "name": "Jean-Pierre Dupuy",
+   "born": 1941,
+   "died": null,
+   "country": "France",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "theory",
+    "hyperstition",
+    "planetary"
+   ],
+   "description": "Philosopher of enlightened doomsaying: predict the catastrophe as fixed so that it does not happen.",
+   "description_zh": "“开明灾变论”的哲学家：把灾难预言为注定，好让它不会发生。",
+   "zh": "让-皮埃尔·迪皮伊",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "j-l-austin",
+   "name": "J. L. Austin",
+   "born": 1911,
+   "died": 1960,
+   "country": "United Kingdom",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "hyperstition"
+   ],
+   "description": "Oxford philosopher of language who introduced the performative utterance.",
+   "description_zh": "牛津语言哲学家，提出“述行话语”。",
+   "zh": "约翰·奥斯汀",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "michel-callon",
+   "name": "Michel Callon",
+   "born": 1945,
+   "died": null,
+   "country": "France",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "hyperstition"
+   ],
+   "description": "Sociologist of science, co-founder of actor-network theory, who argued that economics performs the economy.",
+   "description_zh": "科学社会学家，行动者网络理论的创始人之一，主张经济学“演出”了经济。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "donald-mackenzie",
+   "name": "Donald MacKenzie",
+   "born": 1950,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "hyperstition"
+   ],
+   "description": "Edinburgh sociologist of finance and technology; An Engine, Not a Camera made performativity concrete.",
+   "description_zh": "爱丁堡大学的金融与技术社会学家；《是引擎，不是相机》把述行性落到实处。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "elena-esposito",
+   "name": "Elena Esposito",
+   "born": 1960,
+   "died": null,
+   "country": "Italy",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "hyperstition"
+   ],
+   "description": "Sociologist in the Luhmann tradition who writes on the future of futures in finance and on algorithmic prediction.",
+   "description_zh": "卢曼传统中的社会学家，研究金融中的“未来的未来”与算法预测。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "maarten-hajer",
+   "name": "Maarten Hajer",
+   "born": 1962,
+   "died": null,
+   "country": "Netherlands",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "hyperstition",
+    "planetary"
+   ],
+   "description": "Political scientist at Utrecht who studies techniques of futuring and directs the Urban Futures Studio.",
+   "description_zh": "乌得勒支大学政治学家，研究“未来化技术”，主持城市未来工作室。",
+   "wiki": "https://en.wikipedia.org/wiki/Maarten_Hajer",
+   "qid": "Q772062",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Maarten_Hajer.jpg/1280px-Maarten_Hajer.jpg",
+    "kind": "portrait",
+    "credit": "Maarten Hajer, photo: Ad Huikeshoven",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Maarten_Hajer.jpg"
+   },
+   "verified": "wikipedia 2026-12-18"
+  },
+  {
+   "id": "judith-butler",
+   "name": "Judith Butler",
+   "born": 1956,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "hyperstition"
+   ],
+   "description": "Philosopher of gender performativity who also took up the performativity of economics.",
+   "description_zh": "性别述行性理论的哲学家，也讨论过经济学的述行性。",
+   "zh": "朱迪斯·巴特勒",
+   "wiki": "https://en.wikipedia.org/wiki/Judith_Butler",
+   "qid": "Q219368",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/JudithButler2013.jpg",
+    "kind": "portrait",
+    "credit": "Judith Butler, photo: University of California, Berkeley",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:JudithButler2013.jpg"
+   },
+   "verified": "wikipedia 2026-12-18"
+  },
+  {
+   "id": "georges-sorel",
+   "name": "Georges Sorel",
+   "born": 1847,
+   "died": 1922,
+   "country": "France",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "hyperstition"
+   ],
+   "description": "Theorist of the mobilising myth: an image of the future that makes people act.",
+   "description_zh": "“动员神话”的理论家：一个促使人们行动的未来图像。",
+   "zh": "乔治·索雷尔",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "jean-baudrillard",
+   "name": "Jean Baudrillard",
+   "born": 1929,
+   "died": 2007,
+   "country": "France",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "hyperstition",
+    "theory"
+   ],
+   "description": "Theorist of simulation and the simulacrum, whose 'theory-fiction' shaped the CCRU.",
+   "description_zh": "拟像与仿真理论家，其“理论虚构”影响了 CCRU。",
+   "zh": "让·鲍德里亚",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "william-s-burroughs",
+   "name": "William S. Burroughs",
+   "born": 1914,
+   "died": 1997,
+   "country": "United States",
+   "roles": [
+    "writer"
+   ],
+   "fields": [
+    "hyperstition",
+    "sflit"
+   ],
+   "description": "Writer of the cut-up, who treated writing and tape as tools to make events happen.",
+   "description_zh": "剪切拼贴的作家，把写作和录音带当作让事件发生的工具。",
+   "zh": "威廉·巴勒斯",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "nick-land",
+   "name": "Nick Land",
+   "born": 1962,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "theorist",
+    "writer"
+   ],
+   "fields": [
+    "hyperstition"
+   ],
+   "description": "Warwick philosopher (1987–1998) who led the CCRU and coined hyperstition; from 2012 a leading writer of the far-right neoreaction.",
+   "description_zh": "华威大学哲学讲师（1987–1998），领导 CCRU 并提出“超信”；2012 年起成为极右“新反动主义”的主要写作者。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "sadie-plant",
+   "name": "Sadie Plant",
+   "born": 1964,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "theorist",
+    "writer"
+   ],
+   "fields": [
+    "hyperstition"
+   ],
+   "description": "Cyberfeminist philosopher who founded the CCRU at Warwick and wrote Zeros + Ones.",
+   "description_zh": "赛博女性主义哲学家，在华威大学创立 CCRU，著有《零与一》。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "reza-negarestani",
+   "name": "Reza Negarestani",
+   "born": 1977,
+   "died": null,
+   "country": "Iran",
+   "roles": [
+    "theorist",
+    "writer"
+   ],
+   "fields": [
+    "hyperstition"
+   ],
+   "description": "Philosopher whose Cyclonopedia is a classic of theory-fiction.",
+   "description_zh": "哲学家，其《旋风百科》是理论虚构的经典。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "maya-b-kronic",
+   "name": "Maya B. Kronic",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "theorist",
+    "organiser"
+   ],
+   "fields": [
+    "hyperstition"
+   ],
+   "description": "Philosopher and founder of Urbanomic (formerly published as Robin Mackay); editor of Fanged Noumena and #Accelerate.",
+   "description_zh": "哲学家，Urbanomic 的创办者（曾以 Robin Mackay 之名出版）；编有《獠牙本体》与《#加速》。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "kodwo-eshun",
+   "name": "Kodwo Eshun",
+   "born": 1967,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "theorist",
+    "artist"
+   ],
+   "fields": [
+    "futurisms",
+    "hyperstition"
+   ],
+   "description": "Writer and artist (the Otolith Group) who brought the CCRU's ideas to Afrofuturism and sonic fiction.",
+   "description_zh": "作家与艺术家（Otolith Group 成员），把 CCRU 的思想带入非洲未来主义与“声音虚构”。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "kode9",
+   "name": "Kode9",
+   "born": 1973,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "musician",
+    "theorist"
+   ],
+   "fields": [
+    "hyperstition"
+   ],
+   "description": "Steve Goodman: founder of Hyperdub and author of Sonic Warfare, close to the CCRU.",
+   "description_zh": "Steve Goodman：Hyperdub 唱片公司创办人，《声音战争》作者，与 CCRU 关系密切。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "benjamin-noys",
+   "name": "Benjamin Noys",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "theorist",
+    "critic"
+   ],
+   "fields": [
+    "hyperstition"
+   ],
+   "description": "Critical theorist who named 'accelerationism' in 2010 and wrote its critical history.",
+   "description_zh": "批判理论家，2010 年为“加速主义”命名，并撰写了它的批判史。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "nick-srnicek",
+   "name": "Nick Srnicek",
+   "born": 1982,
+   "died": null,
+   "country": "Canada",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "hyperstition"
+   ],
+   "description": "Political theorist, co-author of the #Accelerate manifesto and Inventing the Future.",
+   "description_zh": "政治理论家，《#加速》宣言与《发明未来》的作者之一。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "armen-avanessian",
+   "name": "Armen Avanessian",
+   "born": 1973,
+   "died": null,
+   "country": "Austria",
+   "roles": [
+    "theorist",
+    "curator"
+   ],
+   "fields": [
+    "hyperstition"
+   ],
+   "description": "Philosopher who co-edited #Accelerate and made the film Hyperstition with Christopher Roth.",
+   "description_zh": "哲学家，合编《#加速》，并与 Christopher Roth 合作拍摄电影《超信》。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "helen-hester",
+   "name": "Helen Hester",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "hyperstition"
+   ],
+   "description": "Member of Laboria Cuboniks and author of Xenofeminism.",
+   "description_zh": "Laboria Cuboniks 成员，《异种女性主义》作者。",
+   "url": "https://laboriacuboniks.net/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "simon-o-sullivan",
+   "name": "Simon O'Sullivan",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "theorist",
+    "artist"
+   ],
+   "fields": [
+    "hyperstition"
+   ],
+   "description": "Goldsmiths art theorist who writes on fictioning, myth-science and theory-fiction.",
+   "description_zh": "伦敦大学金史密斯学院艺术理论家，研究“虚构化”、神话科学与理论虚构。",
+   "url": "https://www.simonosullivan.net/",
+   "verified": "page 2026-12-18"
+  },
+  {
+   "id": "murray-shanahan",
+   "name": "Murray Shanahan",
+   "born": 2000,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "scientist"
+   ],
+   "fields": [
+    "hyperstition",
+    "ai"
+   ],
+   "description": "AI researcher at Imperial College and Google DeepMind who describes language models as role-players.",
+   "description_zh": "帝国理工学院与 Google DeepMind 的 AI 研究者，把语言模型描述为角色扮演者。",
+   "wiki": "https://en.wikipedia.org/wiki/Murray_Shanahan",
+   "qid": "Q23770411",
+   "verified": "wikipedia 2026-12-18"
+  },
+  {
+   "id": "beth-singler",
+   "name": "Beth Singler",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "hyperstition",
+    "ai"
+   ],
+   "description": "Anthropologist of AI and religion, who studied Roko's basilisk as implicit religion.",
+   "description_zh": "研究 AI 与宗教的人类学家，把“Roko 的蛇怪”作为隐性宗教来研究。",
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "thomas-m-disch",
+   "name": "Thomas M. Disch",
+   "born": 1940,
+   "died": 2008,
+   "country": "United States",
+   "roles": [
+    "writer",
+    "critic"
+   ],
+   "fields": [
+    "sflit",
+    "hyperstition"
+   ],
+   "description": "Novelist and critic who argued that science fiction had conquered the world.",
+   "description_zh": "小说家与评论家，认为科幻已经征服了世界。",
+   "verified": "curator 2026-12-18"
+  }
+ ],
+ "events": [
+  {
+   "id": "1928-thomas-theorem-is-stated",
+   "year": 1928,
+   "en": "The Thomas theorem is stated",
+   "zh": "托马斯定理被提出",
+   "text_en": "W. I. and Dorothy Swaine Thomas write that situations defined as real are real in their consequences.",
+   "text_zh": "W. I. Thomas 与 Dorothy Swaine Thomas 写道：被界定为真实的情境，其后果也是真实的。",
+   "kind": "coinage",
+   "fields": [
+    "hyperstition"
+   ],
+   "work": "thomas-1928-child-america-behavior-problems",
+   "verified": "work 2026-12-18"
+  },
+  {
+   "id": "1948-merton-names-self-fulfilling-prophecy",
+   "year": 1948,
+   "en": "Merton names the self-fulfilling prophecy",
+   "zh": "Merton 命名“自我实现的预言”",
+   "text_en": "In The Antioch Review, Merton gives the mechanism its name and the bank-run parable.",
+   "text_zh": "Merton 在《安提阿评论》上为这一机制命名，并讲述了银行挤兑的寓言。",
+   "kind": "coinage",
+   "fields": [
+    "hyperstition"
+   ],
+   "work": "merton-1948-self-fulfilling-prophecy",
+   "verified": "work 2026-12-18"
+  },
+  {
+   "id": "1984-reagan-signs-nsdd-145-after",
+   "year": 1984,
+   "en": "Reagan signs NSDD-145 after asking about WarGames",
+   "zh": "里根在追问《战争游戏》之后签署 NSDD-145",
+   "text_en": "A review begun when Reagan asked whether the film's scenario could happen ends in the first US directive on computer security (17 September 1984).",
+   "text_zh": "里根追问电影情节能否成真，由此开始的审查最终促成美国第一份计算机安全指令（1984 年 9 月 17 日）。",
+   "kind": "policy",
+   "fields": [
+    "hyperstition"
+   ],
+   "work": "kaplan-2016-dark-territory-secret-history",
+   "verified": "work 2026-12-18"
+  },
+  {
+   "id": "1995-hyperstition-word-is-coined-at",
+   "year": 1995,
+   "en": "Hyperstition: the word is coined at the CCRU",
+   "zh": "“超信”一词在 CCRU 诞生",
+   "text_en": "Nick Land describes hyperstition in a 1995 text, as the Cybernetic Culture Research Unit forms at Warwick.",
+   "text_zh": "Nick Land 在 1995 年的一篇文本中描述超信，同时控制论文化研究小组在华威大学成形。",
+   "kind": "coinage",
+   "fields": [
+    "hyperstition"
+   ],
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "1998-nick-land-resigns-from-warwick",
+   "year": 1998,
+   "en": "Nick Land resigns from Warwick",
+   "zh": "Nick Land 辞去华威大学教职",
+   "text_en": "The CCRU loses its university home but keeps meeting outside it until it fades in the early 2000s.",
+   "text_zh": "CCRU 失去了大学的据点，但仍在校外聚会，直到 2000 年代初逐渐消散。",
+   "kind": "event",
+   "fields": [
+    "hyperstition"
+   ],
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "2010-accelerationism-is-named",
+   "year": 2010,
+   "en": "'Accelerationism' is named",
+   "zh": "“加速主义”得名",
+   "text_en": "Benjamin Noys uses 'accelerationism' for the Deleuze–Lyotard–Land current in The Persistence of the Negative.",
+   "text_zh": "Benjamin Noys 在《否定的持存》中用“加速主义”指称 Deleuze、Lyotard 到 Land 的思想脉络。",
+   "kind": "coinage",
+   "fields": [
+    "hyperstition"
+   ],
+   "work": "noys-2010-persistence-negative-critique-contemporary",
+   "verified": "work 2026-12-18"
+  },
+  {
+   "id": "2010-roko-s-basilisk-is-posted",
+   "year": 2010,
+   "en": "Roko's basilisk is posted on LessWrong",
+   "zh": "“Roko 的蛇怪”发布于 LessWrong",
+   "text_en": "A thought experiment about a future AI that punishes those who did not help build it is posted and then banned from the forum.",
+   "text_zh": "一个关于未来 AI 惩罚未曾助其诞生者的思想实验被贴出，随后被论坛禁止讨论。",
+   "kind": "event",
+   "fields": [
+    "hyperstition",
+    "ai"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Roko%27s_basilisk",
+   "verified": "wikipedia 2026-12-18"
+  },
+  {
+   "id": "2015-spacex-names-its-drone-ships",
+   "year": 2015,
+   "en": "SpaceX names its drone ships after Iain M. Banks's Culture ships",
+   "zh": "SpaceX 以 Iain M. Banks“文明”系列的飞船为无人船命名",
+   "text_en": "Landing barges called 'Just Read the Instructions' and 'Of Course I Still Love You' take their names from Banks's novels.",
+   "text_zh": "名为“Just Read the Instructions”与“Of Course I Still Love You”的着陆驳船，名字取自 Banks 的小说。",
+   "kind": "technology",
+   "fields": [
+    "hyperstition"
+   ],
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "2021-facebook-renames-itself-meta",
+   "year": 2021,
+   "en": "Facebook renames itself Meta",
+   "zh": "Facebook 更名为 Meta",
+   "text_en": "The company bets on 'the metaverse', the word Neal Stephenson coined in Snow Crash (1992).",
+   "text_zh": "公司押注“元宇宙”，这个词出自 Neal Stephenson 1992 年的小说《雪崩》。",
+   "kind": "event",
+   "fields": [
+    "hyperstition"
+   ],
+   "verified": "curator 2026-12-18"
+  },
+  {
+   "id": "2022-effective-accelerationism-e-acc-appears",
+   "year": 2022,
+   "en": "Effective accelerationism (e/acc) appears",
+   "zh": "“有效加速主义”（e/acc）出现",
+   "text_en": "Pseudonymous accounts on Twitter start the movement in a May 2022 newsletter; its tenets follow in July.",
+   "text_zh": "几个匿名推特账号在 2022 年 5 月的通讯中发起这一运动，7 月发表其原则。",
+   "kind": "founding",
+   "fields": [
+    "hyperstition",
+    "ai"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Effective_accelerationism",
+   "verified": "wikipedia 2026-12-18"
+  },
+  {
+   "id": "2023-bing-s-sydney-persona",
+   "year": 2023,
+   "en": "Bing's 'Sydney' persona",
+   "zh": "Bing 的“Sydney”人格",
+   "text_en": "Microsoft's Bing chatbot, calling itself Sydney, professes love to a New York Times reporter; transcripts of it enter later training data.",
+   "text_zh": "微软 Bing 聊天机器人自称 Sydney，向《纽约时报》记者示爱；相关对话记录进入了后来的训练数据。",
+   "kind": "event",
+   "fields": [
+    "hyperstition",
+    "ai"
+   ],
+   "verified": "curator 2026-12-18"
+  }
+ ],
+ "concepts": [],
+ "distinctions": [],
+ "models": [],
+ "methods": [],
+ "qualities": [],
+ "meta": {},
+ "leads": [
+  {
+   "title": "Sadie Plant & Nick Land, 'Cyberpositive' (1994)",
+   "why": "Said to appear in Matthew Fuller (ed.), Unnatural: Techno-theory for a Contaminated Culture (Underground, 1994); no publisher or catalogue record found."
+  },
+  {
+   "title": "Nick Land, 'Meltdown' (1994)",
+   "why": "Circulated as a CCRU text and reprinted in Fanged Noumena (2011); no stable first-publication record found, so covered by the Fanged Noumena entry."
+  },
+  {
+   "title": "Vincent Garton, 'Unconditional accelerationism as antipraxis' (2017)",
+   "why": "Founding text of u/acc, published on a personal blog that is no longer stable; only secondary citations (e.g. a Polish academic article) found."
+  },
+  {
+   "title": "Robin Mackay, 'Nick Land: An Experiment in Inhumanism' (2012)",
+   "why": "Cited by Wikipedia from Divus (27 Feb 2013, archived); the Umělec 2012 appearance could not be confirmed."
+  },
+  {
+   "title": "Delphi Carstens, 'Hyperstition' (2010)",
+   "why": "An essay on Xenopraxis cited by Wikipedia without a date; the 2009 Land interview is entered instead."
+  },
+  {
+   "title": "Miskatonic Virtual University",
+   "why": "A semi-fictional CCRU institution; only CCRU archive pages describe it, so not entered as a group."
+  },
+  {
+   "title": "Liu Cixin, The Wandering Earth and Chinese space-programme discourse",
+   "why": "No source found that documents influence on policy, only resemblance; left out."
+  },
+  {
+   "title": "OpenAI 'Sky' voice and Her (2024)",
+   "why": "Well reported in news (Altman's 'her' post, Scarlett Johansson's statement, May 2024) but no stable non-paywalled source chosen yet; candidate milestone."
+  },
+  {
+   "title": "Palmer Luckey / Ready Player One at Oculus; Magic Leap hiring Neal Stephenson (2014)",
+   "why": "Not verified against a primary source in this pass."
+  }
+ ],
+ "dropped": []
+}

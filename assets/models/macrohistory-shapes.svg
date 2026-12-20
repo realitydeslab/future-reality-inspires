@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">The shapes of time in macrohistory: linear, cyclical, spiral and pendulum</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="sa" d="M50 300L170 160" marker-end="url(#arr)"/>
+  <path class="sb" d="M235 230C235 180 335 180 335 230C335 280 235 280 235 230" marker-end="url(#arr)"/>
+  <path class="sc" d="M420 285C400 255 425 225 450 245C470 262 450 288 435 268C420 245 450 205 480 220C505 232 495 268 475 255C455 238 485 190 520 200C545 208 548 240 530 236" marker-end="url(#arr)"/>
+  <path class="sd" d="M620 290Q680 330 740 290" stroke-dasharray="1 0" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <path class="ln-soft" d="M680 180L640 285M680 180L720 285M680 180V305"/>
+  <circle class="dot" cx="680" cy="180" r="4"/>
+  <text x="110" y="360" text-anchor="middle" class="t-a" data-en="Linear" data-zh="线性">Linear</text>
+  <text x="110" y="382" text-anchor="middle" class="t-s" data-en="progress by stages" data-zh="分阶段前进">progress by stages</text>
+  <text x="110" y="404" text-anchor="middle" data-en="Spencer, Comte" data-zh="Spencer、Comte">Spencer, Comte</text>
+  <text x="285" y="360" text-anchor="middle" class="t-b" data-en="Cyclical" data-zh="循环">Cyclical</text>
+  <text x="285" y="382" text-anchor="middle" class="t-s" data-en="rise and fall" data-zh="兴衰往复">rise and fall</text>
+  <text x="285" y="404" text-anchor="middle" data-en="Spengler, Toynbee" data-zh="Spengler、Toynbee">Spengler, Toynbee</text>
+  <text x="475" y="360" text-anchor="middle" class="t-c" data-en="Spiral" data-zh="螺旋">Spiral</text>
+  <text x="475" y="382" text-anchor="middle" class="t-s" data-en="some things advance," data-zh="有些向前，">some things advance,</text>
+  <text x="475" y="400" text-anchor="middle" class="t-s" data-en="some repeat" data-zh="有些重复">some repeat</text>
+  <text x="680" y="360" text-anchor="middle" class="t-d" data-en="Pendulum" data-zh="钟摆">Pendulum</text>
+  <text x="680" y="382" text-anchor="middle" class="t-s" data-en="swings between poles" data-zh="在两极间摆动">swings between poles</text>
+  <text x="680" y="404" text-anchor="middle" data-en="Sorokin" data-zh="Sorokin">Sorokin</text>
+  <text x="28" y="476" text-anchor="start" class="t-s" data-en="after Galtung &amp; Inayatullah 1997" data-zh="据 Galtung 与 Inayatullah（1997）重绘">after Galtung &amp; Inayatullah 1997</text>
+</svg>

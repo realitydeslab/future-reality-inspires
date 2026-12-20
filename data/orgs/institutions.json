@@ -1,0 +1,34 @@
+{
+ "batch": "institutions",
+ "orgs": [
+  {
+   "id": "rand",
+   "name": "RAND Corporation",
+   "type": "institute",
+   "fields": [
+    "institutions",
+    "methods"
+   ],
+   "based": "Santa Monica, California",
+   "based_zh": "加州圣莫尼卡",
+   "url": "https://www.rand.org/",
+   "description": "Policy research organisation founded in 1948 out of the US Air Force's Project RAND; birthplace of systems analysis, the Delphi method and Kahn's scenarios.",
+   "description_zh": "1948 年由美国空军 RAND 计划独立而成的政策研究机构；系统分析、德尔菲法与 Kahn 情景方法的发源地。",
+   "people": [
+    "Herman Kahn",
+    "Olaf Helmer",
+    "Albert Wohlstetter",
+    "Roberta Wohlstetter",
+    "Andrew Marshall"
+   ],
+   "founded": 1948,
+   "image": {
+    "url": "https://www.rand.org/etc.clientlibs/rand/designs/common/social-images/resources/rand.png",
+    "kind": "lab",
+    "credit": "© RAND Corporation",
+    "licence": "© RAND Corporation, from their site",
+    "source": "https://www.rand.org/"
+   }
+  }
+ ]
+}
