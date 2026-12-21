@@ -1,0 +1,152 @@
+{
+ "simon-1981-ultimate-resource": [
+  {
+   "what": "year",
+   "mine": 1981,
+   "openlibrary": 1996,
+   "ol": "https://openlibrary.org/works/OL2961916W"
+  }
+ ],
+ "thiel-2014-zero-one-notes-startups": [
+  {
+   "what": "year",
+   "mine": 2014,
+   "openlibrary": 2001,
+   "ol": "https://openlibrary.org/works/OL17078706W"
+  }
+ ],
+ "ford-2015-rise-robots-technology-threat": [
+  {
+   "what": "year",
+   "mine": 2015,
+   "openlibrary": 1708,
+   "ol": "https://openlibrary.org/works/OL19668878W"
+  }
+ ],
+ "hawking-2018-brief-answers-big-questions": [
+  {
+   "what": "year",
+   "mine": 2018,
+   "openlibrary": 2014,
+   "ol": "https://openlibrary.org/works/OL19552275W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Brief Answers to the Big Questions"
+  }
+ ],
+ "gates-2021-how-avoid-climate-disaster": [
+  {
+   "what": "year",
+   "mine": 2021,
+   "openlibrary": 2019,
+   "ol": "https://openlibrary.org/works/OL21667536W"
+  }
+ ],
+ "massachusetts-technology-1899-mit-technology-review": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "raison-1956-new-scientist": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "New Scientist"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "keeton-1978-omni": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Omni (magazine)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "sirius-1989-mondo-2000": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Mondo 2000"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "rossetto-1993-wired": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Wired (magazine)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "grasshoff-1972-future-shock": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Future Shock (film)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "beyond-television-1981-beyond-2000": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Beyond Tomorrow (TV series)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "rushkoff-2016-team-human": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "roose-2022-hard-fork": [
+  {
+   "what": "wiki",
+   "error": "no such Wikipedia page",
+   "title": "Hard Fork"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "asimov-1964-visit-world-s-fair": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "gates-1995-internet-tidal-wave": [
+  {
+   "what": "wiki",
+   "error": "no such Wikipedia page",
+   "title": "The Internet Tidal Wave"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "jobs-2007-iphone-introduction-keynote-macworld": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "thunberg-2019-speech-at-un-climate": [
+  {
+   "what": "no-visual"
+  }
+ ]
+}

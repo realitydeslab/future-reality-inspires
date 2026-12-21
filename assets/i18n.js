@@ -47,6 +47,8 @@ window.NRI_I18N = {
     diagram_soon: "Diagram being drawn", parts: "Its parts", how_to_read: "How to read it", criticised: "What it is criticised for", lineage: "Lineage", reference: "Reference", sources_on_site: "Sources on this site",
     // methods
     methods_lede: "Where the ways of working on the future came from: a family tree of methods, from oracle bones and astrology to counterfactual, archaeological and generated futures.",
+    nav_highlights: "Highlights", highlights_lede: "The classics, picked by hand: the books, stories, films, designs and theories people mean when they talk about the future. Start here; every work opens to its full entry.",
+    n_highlights: (n, s) => `${n} works in ${s} sections`,
     nav_quality: "Quality", quality_title: "Quality of Speculation", quality_lede: "What a future is judged by. Every forecast, scenario, vision, design fiction or prophecy attends to some qualities and neglects others: how likely, how believable, how strange, how desirable, for whom, made by whom, and what it does once it is out in the world.",
     q_count: (q, f, c, t) => `${q} qualities in ${f} families · ${c} sets of criteria · ${t} tensions`,
     q_families: "The qualities", q_families_lede: "Each quality is a dial between two poles. The dots on the arc show how many families of methods sit at each point; open a quality to see which.",
@@ -142,6 +144,8 @@ window.NRI_I18N = {
     models_lede: "人们用来思考未来的图示，每一张都以统一风格重绘，并说明出处、读法与所受的批评。",
     diagram_soon: "图示正在绘制", parts: "组成部分", how_to_read: "怎么读", criticised: "受到的批评", lineage: "源流", reference: "参考文献", sources_on_site: "本站收录的来源",
     methods_lede: "研究未来的各种方法从哪里来：一棵方法家族树，从甲骨占卜与星占，到反事实的、考古式的与生成的未来。",
+    nav_highlights: "精选", highlights_lede: "手选的经典：人们谈论未来时所指的那些书、小说、电影、设计与理论。从这里开始；每一项都能打开完整条目。",
+    n_highlights: (n, s) => `${s} 个分区，${n} 项作品`,
     nav_quality: "品质", quality_title: "思辨的品质", quality_lede: "一个未来以什么来评判。每个预测、情景、愿景、设计虚构或预言，都关注某些品质而忽视另一些：有多大可能、有多可信、有多陌生、有多可取、为了谁、由谁来做，以及它进入世界之后做了什么。",
     q_count: (q, f, c, t) => `${f} 族 ${q} 种品质 · ${c} 套标准 · ${t} 组张力`,
     q_families: "品质", q_families_lede: "每种品质都是两极之间的一个刻度。弧上的点表示有多少类方法落在该处；打开一种品质可以看到是哪些方法。",

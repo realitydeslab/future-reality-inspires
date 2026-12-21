@@ -1,0 +1,336 @@
+{
+ "batch": "screen2",
+ "orgs": [
+  {
+   "id": "kraftwerk",
+   "name": "Kraftwerk",
+   "type": "studio",
+   "fields": [
+    "screen"
+   ],
+   "based": "Düsseldorf (founded 1970)",
+   "based_zh": "杜塞尔多夫（1970 年成立）",
+   "url": "https://kraftwerk.com/",
+   "description": "German electronic group whose Kling Klang studio made the robot, the motorway and the computer into pop; it shaped techno, electro and synth-pop.",
+   "description_zh": "德国电子乐团，他们的 Kling Klang 录音室把机器人、高速公路与电脑变成流行音乐，深刻影响了 techno、electro 与合成器流行。",
+   "people": [
+    "Ralf Hütter",
+    "Florian Schneider",
+    "Karl Bartos",
+    "Wolfgang Flür"
+   ],
+   "founded": 1970,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Kraftwerk_In_Chicago-01.jpg/1280px-Kraftwerk_In_Chicago-01.jpg",
+    "kind": "photo",
+    "credit": "SafeForWork",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kraftwerk_In_Chicago-01.jpg"
+   }
+  },
+  {
+   "id": "yellow-magic-orchestra",
+   "name": "Yellow Magic Orchestra",
+   "type": "studio",
+   "fields": [
+    "screen"
+   ],
+   "based": "Tokyo (founded 1978)",
+   "based_zh": "东京（1978 年成立）",
+   "url": "",
+   "description": "Japanese trio that made synthesizer techno-pop a mainstream sound and an image of technological Tokyo.",
+   "description_zh": "日本三人组，让合成器电子流行成为主流声音，也成为科技东京的形象。",
+   "people": [
+    "Haruomi Hosono",
+    "Ryuichi Sakamoto",
+    "Yukihiro Takahashi"
+   ],
+   "founded": 1978
+  },
+  {
+   "id": "sun-ra-arkestra",
+   "name": "Sun Ra Arkestra",
+   "type": "studio",
+   "fields": [
+    "screen",
+    "futurisms"
+   ],
+   "based": "Chicago, later Philadelphia (from the 1950s)",
+   "based_zh": "芝加哥，后迁费城（1950 年代起）",
+   "url": "",
+   "description": "Sun Ra's big band, which has kept playing his cosmic jazz since his death under Marshall Allen.",
+   "description_zh": "Sun Ra 的大乐队，在他去世后由 Marshall Allen 带领，继续演奏他的宇宙爵士。",
+   "people": [
+    "Sun Ra",
+    "Marshall Allen",
+    "John Gilmore"
+   ]
+  },
+  {
+   "id": "bbc-radiophonic-workshop",
+   "name": "BBC Radiophonic Workshop",
+   "type": "lab",
+   "fields": [
+    "screen"
+   ],
+   "based": "London (1958–1998)",
+   "based_zh": "伦敦（1958—1998）",
+   "url": "",
+   "description": "The BBC's sound effects unit that made electronic music for radio and television, including the Doctor Who theme.",
+   "description_zh": "BBC 的音效部门，为广播电视制作电子音乐，包括《神秘博士》主题曲。",
+   "people": [
+    "Daphne Oram",
+    "Desmond Briscoe",
+    "Delia Derbyshire"
+   ],
+   "founded": 1958
+  },
+  {
+   "id": "underground-resistance",
+   "name": "Underground Resistance",
+   "type": "studio",
+   "fields": [
+    "screen",
+    "futurisms"
+   ],
+   "based": "Detroit (founded 1989)",
+   "based_zh": "底特律（1989 年成立）",
+   "url": "",
+   "description": "Detroit techno collective and label with a militant, Afrofuturist stance against the music industry.",
+   "description_zh": "底特律 techno 团体与厂牌，以激进的非洲未来主义姿态对抗音乐工业。",
+   "people": [
+    "Mike Banks",
+    "Jeff Mills",
+    "Robert Hood"
+   ],
+   "founded": 1989
+  },
+  {
+   "id": "drexciya",
+   "name": "Drexciya",
+   "type": "studio",
+   "fields": [
+    "screen",
+    "futurisms"
+   ],
+   "based": "Detroit (1989–2002)",
+   "based_zh": "底特律（1989—2002）",
+   "url": "",
+   "description": "Detroit electro duo who built an underwater Black Atlantis myth across their records, staying anonymous.",
+   "description_zh": "底特律 electro 二人组，在唱片中构建一个水下黑人亚特兰蒂斯神话，始终保持匿名。",
+   "people": [
+    "James Stinson",
+    "Gerald Donald"
+   ]
+  },
+  {
+   "id": "pc-music",
+   "name": "PC Music",
+   "type": "journal",
+   "fields": [
+    "screen"
+   ],
+   "based": "London (2013–2023)",
+   "based_zh": "伦敦（2013—2023）",
+   "url": "",
+   "description": "A. G. Cook's label of exaggerated, hyper-synthetic pop that fed the sound later called hyperpop.",
+   "description_zh": "A. G. Cook 创办的厂牌，夸张、超合成的流行乐，催生了后来被称作 hyperpop 的声音。",
+   "people": [
+    "A. G. Cook",
+    "SOPHIE",
+    "Hannah Diamond",
+    "Danny L Harle"
+   ],
+   "founded": 2013
+  },
+  {
+   "id": "svbkvlt",
+   "name": "SVBKVLT",
+   "type": "journal",
+   "fields": [
+    "screen"
+   ],
+   "based": "Shanghai",
+   "based_zh": "上海",
+   "url": "https://svbkvlt.bandcamp.com/",
+   "description": "Shanghai experimental electronic label tied to the club ALL, releasing 33EMYBW, Hyph11E and other Chinese producers.",
+   "description_zh": "与 ALL 俱乐部相关的上海实验电子厂牌，发行 33EMYBW、Hyph11E 等中国制作人的作品。",
+   "people": [
+    "Gaz Williams"
+   ]
+  },
+  {
+   "id": "crypton-future-media",
+   "name": "Crypton Future Media",
+   "type": "company",
+   "fields": [
+    "screen"
+   ],
+   "based": "Sapporo (founded 1995)",
+   "based_zh": "札幌（1995 年成立）",
+   "url": "https://www.crypton.co.jp/",
+   "description": "Japanese company that made the Hatsune Miku voice and lets fans use the character under a licence that grew a vast creator scene.",
+   "description_zh": "日本公司，开发了初音未来音源，并以开放的授权让粉丝使用这一角色，催生了庞大的创作者生态。",
+   "founded": 1995,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Crypton_Future_Media_logo.svg/1280px-Crypton_Future_Media_logo.svg.png",
+    "kind": "photo",
+    "credit": "Crypton Future Media, Inc. Fixed with official text color by the uploader.",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Crypton_Future_Media_logo.svg"
+   }
+  },
+  {
+   "id": "territory-studio",
+   "name": "Territory Studio",
+   "type": "studio",
+   "fields": [
+    "screen"
+   ],
+   "based": "London (founded 2010)",
+   "based_zh": "伦敦（2010 年成立）",
+   "url": "https://territorystudio.com/",
+   "description": "Studio behind the screen graphics of Blade Runner 2049, The Martian and Ex Machina, which now also designs real interfaces.",
+   "description_zh": "为《银翼杀手 2049》《火星救援》《机械姬》制作屏幕图形的工作室，如今也设计真实的界面。",
+   "founded": 2010,
+   "image": {
+    "url": "https://territorystudio.com/wp-content/uploads/2018/09/TerritoryStudio_BR_WSp_00064.jpg",
+    "kind": "lab",
+    "credit": "© Territory Studio",
+    "licence": "© Territory Studio, from their site",
+    "source": "https://territorystudio.com/"
+   }
+  },
+  {
+   "id": "oblong-industries",
+   "name": "Oblong Industries",
+   "type": "company",
+   "fields": [
+    "screen",
+    "designfiction"
+   ],
+   "based": "Los Angeles (founded 2006)",
+   "based_zh": "洛杉矶（2006 年成立）",
+   "url": "",
+   "description": "Company founded by John Underkoffler to turn Minority Report's gestural interface into g-speak and Mezzanine.",
+   "description_zh": "由 John Underkoffler 创办，把《少数派报告》的手势界面做成 g-speak 与 Mezzanine 产品。",
+   "people": [
+    "John Underkoffler"
+   ],
+   "founded": 2006
+  },
+  {
+   "id": "science-entertainment-exchange",
+   "name": "The Science & Entertainment Exchange",
+   "type": "institute",
+   "fields": [
+    "screen"
+   ],
+   "based": "Los Angeles, National Academy of Sciences (founded 2008)",
+   "based_zh": "洛杉矶，美国国家科学院（2008 年成立）",
+   "url": "https://scienceandentertainmentexchange.org/",
+   "description": "A National Academy of Sciences programme that connects film and TV makers with scientists, free of charge.",
+   "description_zh": "美国国家科学院的项目，免费为影视创作者联络科学家。",
+   "founded": 2008
+  },
+  {
+   "id": "r-talsorian-games",
+   "name": "R. Talsorian Games",
+   "type": "company",
+   "fields": [
+    "screen"
+   ],
+   "based": "United States",
+   "based_zh": "美国",
+   "url": "https://rtalsoriangames.com/",
+   "description": "Mike Pondsmith's tabletop publisher of Cyberpunk, Mekton and Castle Falkenstein.",
+   "description_zh": "Mike Pondsmith 的桌游出版社，出版 Cyberpunk、Mekton 与 Castle Falkenstein。",
+   "people": [
+    "Mike Pondsmith"
+   ],
+   "image": {
+    "url": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvaTAud3AuY29tXC9ydGFsc29yaWFuZ2FtZXMuY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDE4XC8wOVwvUlRhbExvZ29TaXRlMy5wbmc_Zml0PTU3MzUlMkM1NDAmc3NsPTEiLCJ0eHQiOiJSLiBUYWxzb3JpYW4gR2FtZXMiLCJ0ZW1wbGF0ZSI6ImVkZ2UiLCJmb250IjoiIiwiYmxvZ19pZCI6MzkyMzgxNzJ9.MYO8uvHF3IEkvgIr_Pm7YChWfzdICr2VYMoyIaC40a8MQ",
+    "kind": "lab",
+    "credit": "© R. Talsorian Games",
+    "licence": "© R. Talsorian Games, from their site",
+    "source": "https://rtalsoriangames.com/"
+   }
+  },
+  {
+   "id": "cd-projekt-red",
+   "name": "CD Projekt Red",
+   "type": "studio",
+   "fields": [
+    "screen"
+   ],
+   "based": "Warsaw (founded 2002)",
+   "based_zh": "华沙（2002 年成立）",
+   "url": "https://www.cdprojektred.com/",
+   "description": "Polish studio of The Witcher games and Cyberpunk 2077.",
+   "description_zh": "波兰工作室，开发了《巫师》系列与《赛博朋克2077》。",
+   "founded": 2002,
+   "image": {
+    "url": "https://www.cdprojektred.com/build/images/cdpr-default-bfdad7d2.jpg",
+    "kind": "lab",
+    "credit": "© CD PROJEKT RED",
+    "licence": "© CD PROJEKT RED, from their site",
+    "source": "https://www.cdprojektred.com/en"
+   }
+  },
+  {
+   "id": "maxis",
+   "name": "Maxis",
+   "type": "studio",
+   "fields": [
+    "screen"
+   ],
+   "based": "Walnut Creek, California (founded 1987)",
+   "based_zh": "加州核桃溪（1987 年成立）",
+   "url": "",
+   "description": "Will Wright and Jeff Braun's studio of system simulations: SimCity, SimEarth, The Sims and Spore.",
+   "description_zh": "Will Wright 与 Jeff Braun 创办的系统模拟游戏工作室：《模拟城市》《模拟地球》《模拟人生》《孢子》。",
+   "people": [
+    "Will Wright",
+    "Jeff Braun"
+   ],
+   "founded": 1987
+  },
+  {
+   "id": "looking-glass-studios",
+   "name": "Looking Glass Studios",
+   "type": "studio",
+   "fields": [
+    "screen"
+   ],
+   "based": "Cambridge, Massachusetts (1990–2000)",
+   "based_zh": "马萨诸塞州剑桥（1990—2000）",
+   "url": "",
+   "description": "Studio of Ultima Underworld, System Shock and Thief, the origin of the immersive sim.",
+   "description_zh": "开发了《地下创世纪》《网络奇兵》《神偷》的工作室，沉浸式模拟游戏的源头。",
+   "people": [
+    "Paul Neurath",
+    "Doug Church",
+    "Warren Spector"
+   ],
+   "founded": 1990
+  },
+  {
+   "id": "za-um",
+   "name": "ZA/UM",
+   "type": "studio",
+   "fields": [
+    "screen"
+   ],
+   "based": "London and Tallinn (founded 2016)",
+   "based_zh": "伦敦与塔林（2016 年成立）",
+   "url": "",
+   "description": "Studio grown from an Estonian art collective that made Disco Elysium.",
+   "description_zh": "由爱沙尼亚艺术团体发展而来的工作室，开发了《极乐迪斯科》。",
+   "people": [
+    "Robert Kurvitz",
+    "Aleksander Rostov"
+   ],
+   "founded": 2016
+  }
+ ]
+}

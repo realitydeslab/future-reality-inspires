@@ -1,0 +1,1793 @@
+{
+ "heinlein-1940-if-this-goes": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "Revolt in 2100",
+     [
+      "Robert A. Heinlein"
+     ],
+     1777
+    ],
+    [
+     "The past through tomorrow",
+     [
+      "Robert A. Heinlein"
+     ],
+     1967
+    ],
+    [
+     "Kapina 2100",
+     [
+      "Robert A. Heinlein",
+      "Jari Niittylä",
+      "Book Studio oy"
+     ],
+     2000
+    ]
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "vanvogt-1942-weapon-shop": [
+  {
+   "what": "year",
+   "mine": 1942,
+   "openlibrary": 1951,
+   "ol": "https://openlibrary.org/works/OL21832W"
+  }
+ ],
+ "padgett-1943-mimsy-were-borogoves": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "The Science Fiction Hall of Fame -- Volume One",
+     [
+      "Robert Silverberg",
+      "Robert A. Heinlein",
+      "Arthur C. Clarke",
+      "Isaac Asimov",
+      "Ray Bradbury"
+     ],
+     1970
+    ],
+    [
+     "The Golden Years of Science Fiction -- Third Series",
+     [
+      "Isaac Asimov",
+      "Martin H. Greenberg",
+      "P. Schuyler Miller",
+      "Leigh Brackett",
+      "Lewis Padgett",
+      "Anthony Boucher",
+      "Lawrence O'Donnell",
+      "Edmond Hamilton",
+      "Fredric Brown",
+      "C. L. Moore",
+      "A. E. van Vogt",
+      "Eric Frank Russell",
+      "Clifford D. Simak",
+      "Lester del Rey",
+      "Theodore Sturgeon"
+     ],
+     1984
+    ],
+    [
+     "Analog's Children of the future",
+     [
+      "Stanley Schmidt"
+     ],
+     1982
+    ]
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "odonnell-1946-vintage-season": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "The astounding-analog reader",
+     [
+      "Harry Harrison",
+      "Brian W. Aldiss"
+     ],
+     1972
+    ],
+    [
+     "Isaac Asimov Presents The Great SF Stories 8 (1946)",
+     [
+      "Isaac Asimov",
+      "Martin H. Greenberg",
+      "Murray Leinster",
+      "Theodore Sturgeon",
+      "Arthur C. Clarke",
+      "Chandler Davis",
+      "Fredric Brown",
+      "Nelson S. Bond",
+      "Ray Bradbury",
+      "Leigh Brackett",
+      "Paul Allen Carter",
+      "Dolton Edwards",
+      "Henry Kuttner",
+      "C. L. Moore"
+     ],
+     1982
+    ],
+    [
+     "The science fiction hall of fame",
+     [
+      "Robert Silverberg",
+      "Ben Nova",
+      "Science Fiction Writers of America"
+     ],
+     2001
+    ]
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "vonnegut-1950-report-barnhouse-effect": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "Welcome to the Monkey House",
+     [
+      "Kurt Vonnegut"
+     ],
+     1950
+    ],
+    [
+     "Canary in a cat house",
+     [
+      "Kurt Vonnegut"
+     ],
+     1961
+    ],
+    [
+     "Welcome to the Monkey House",
+     [
+      "Kurt Vonnegut"
+     ],
+     1974
+    ]
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kornbluth-1950-little-black-bag": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "The best of C. M. Kornbluth",
+     [
+      "Cyril M. Kornbluth"
+     ],
+     1976
+    ],
+    [
+     "His share of glory",
+     [
+      "Cyril M. Kornbluth"
+     ],
+     1997
+    ],
+    [
+     "Science Fiction. The Great Years",
+     [
+      "Carol Pohl",
+      "Frederik Pohl",
+      "Eric Frank Russell",
+      "William Tenn",
+      "Raymond Z. Gallun",
+      "Fredric Brown",
+      "James MacCreigh",
+      "Cyril M. Kornbluth",
+      "H. L. Gold"
+     ],
+     1973
+    ]
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "vance-1950-dying-earth": [
+  {
+   "what": "year",
+   "mine": 1950,
+   "openlibrary": 2000,
+   "ol": "https://openlibrary.org/works/OL2071447W"
+  }
+ ],
+ "kornbluth-1951-marching-morons": [
+  {
+   "what": "year",
+   "mine": 1951,
+   "openlibrary": 1959,
+   "ol": "https://openlibrary.org/works/OL34306588W"
+  }
+ ],
+ "asimov-1951-fun-they-had": [
+  {
+   "what": "year",
+   "mine": 1951,
+   "openlibrary": 1990,
+   "ol": "https://openlibrary.org/works/OL20653734W"
+  }
+ ],
+ "clarke-1951-superiority": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "The Collected Stories of Arthur C. Clarke",
+     [
+      "Arthur C. Clarke"
+     ],
+     2001
+    ],
+    [
+     "Expedition to Earth",
+     [
+      "Arthur C. Clarke"
+     ],
+     1953
+    ],
+    [
+     "The collected stories of Arthur C. Clarke",
+     [
+      "Arthur C. Clarke"
+     ],
+     2000
+    ]
+   ]
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Superiority (short story)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bradbury-1951-pedestrian": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Pedestrian"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "blish-1952-surface-tension": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "BEST OF JAMES BLISH",
+     [
+      "James Blish"
+     ],
+     1979
+    ],
+    [
+     "Best science fiction stories of James Blish",
+     [
+      "James Blish"
+     ],
+     1973
+    ],
+    [
+     "In this world, or another",
+     [
+      "James Blish"
+     ],
+     2003
+    ]
+   ]
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Surface Tension (short story)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "wyndham-1953-kraken-wakes": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Kraken Wakes"
+  }
+ ],
+ "dick-1953-second-variety": [
+  {
+   "what": "year",
+   "mine": 1953,
+   "openlibrary": 1853,
+   "ol": "https://openlibrary.org/works/OL25417538W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Second Variety"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bradbury-1953-murderer": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "Long After Midnight",
+     [
+      "Ray Bradbury"
+     ],
+     1920
+    ],
+    [
+     "The golden apples of the sun and other stories",
+     [
+      "Ray Bradbury"
+     ],
+     1953
+    ],
+    [
+     "A Memory of Murder",
+     [
+      "Ray Bradbury"
+     ],
+     1984
+    ]
+   ]
+  }
+ ],
+ "bradbury-1954-all-summer-day": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "Medicine for Melancholy and Other Stories",
+     [
+      "Ray Bradbury"
+     ],
+     1959
+    ],
+    [
+     "Study Guide -- The Other Wes Moore by Wes Moore",
+     [
+      "SuperSummary"
+     ],
+     2018
+    ],
+    [
+     "Study Guide",
+     [
+      "SuperSummary"
+     ],
+     2018
+    ]
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bester-1954-fondly-fahrenheit": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "Starlight",
+     [
+      "Alfred Bester"
+     ],
+     1976
+    ],
+    [
+     "The light fantastic",
+     [
+      "Alfred Bester"
+     ],
+     1976
+    ],
+    [
+     "The Androids Are Coming",
+     [
+      "Robert Silverberg"
+     ],
+     1979
+    ]
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "smith-1955-game-rat-dragon": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "The best of Cordwainer Smith",
+     [
+      "Paul Myron Anthony Linebarger"
+     ],
+     1975
+    ],
+    [
+     "The Rediscovery of Man",
+     [
+      "Paul Myron Anthony Linebarger"
+     ],
+     1988
+    ],
+    [
+     "Fantastic Creatures",
+     [
+      "Isaac Asimov",
+      "Martin H. Greenberg",
+      "Charles Waugh",
+      "Anne McCaffrey",
+      "Lloyd Biggle Jr",
+      "Jack Ritchie",
+      "Harry Harrison",
+      "Craig Sayre ",
+      "Will H. Gray",
+      "Roger D. Aycock",
+      "Cordwainer Smith"
+     ],
+     1981
+    ]
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "asimov-1955-franchise": [
+  {
+   "what": "year",
+   "mine": 1955,
+   "openlibrary": 1989,
+   "ol": "https://openlibrary.org/works/OL14959124W"
+  }
+ ],
+ "asimov-1956-dead-past": [
+  {
+   "what": "year",
+   "mine": 1956,
+   "openlibrary": 1977,
+   "ol": "https://openlibrary.org/works/OL16492161W"
+  }
+ ],
+ "knight-1956-country-kind": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "The Science Fiction Hall of Fame -- Volume One",
+     [
+      "Robert Silverberg",
+      "Robert A. Heinlein",
+      "Arthur C. Clarke",
+      "Isaac Asimov",
+      "Ray Bradbury"
+     ],
+     1970
+    ],
+    [
+     "The better angels of our nature",
+     [
+      "Steven Pinker"
+     ],
+     2011
+    ],
+    [
+     "By the King",
+     [
+      "England and Wales. Sovereign (1625-1649 : Charles I)."
+     ],
+     1625
+    ]
+   ]
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Country of the Kind"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "asimov-1957-profession": [
+  {
+   "what": "year",
+   "mine": 1957,
+   "openlibrary": 1977,
+   "ol": "https://openlibrary.org/works/OL14959096W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Profession (novella)"
+  }
+ ],
+ "asimov-1956-naked-sun": [
+  {
+   "what": "year",
+   "mine": 1956,
+   "openlibrary": 1954,
+   "ol": "https://openlibrary.org/works/OL46398W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Naked Sun"
+  }
+ ],
+ "heinlein-1956-door-into-summer": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Door into Summer"
+  }
+ ],
+ "hoyle-1957-black-cloud": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Black Cloud"
+  }
+ ],
+ "ballard-1957-concentration-city": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": []
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "asimov-1958-feeling-power": [
+  {
+   "what": "year",
+   "mine": 1958,
+   "openlibrary": 1988,
+   "ol": "https://openlibrary.org/works/OL14959102W"
+  }
+ ],
+ "smith-1961-alpha-ralpha-boulevard": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "The best of Cordwainer Smith",
+     [
+      "Paul Myron Anthony Linebarger"
+     ],
+     1975
+    ],
+    [
+     "The Rediscovery of Man",
+     [
+      "Paul Myron Anthony Linebarger"
+     ],
+     1988
+    ],
+    [
+     "The best of Cordwainer Smith",
+     [
+      "Paul Myron Anthony Linebarger"
+     ],
+     1975
+    ]
+   ]
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Alpha Ralpha Boulevard"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ballard-1961-billennium": [
+  {
+   "what": "year",
+   "mine": 1961,
+   "openlibrary": 1983,
+   "ol": "https://openlibrary.org/works/OL20104244W"
+  }
+ ],
+ "clarke-1961-fall-moondust": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "A Fall of Moondust"
+  }
+ ],
+ "smith-1962-ballad-lost-c-mell": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "The best of Cordwainer Smith",
+     [
+      "Paul Myron Anthony Linebarger"
+     ],
+     1975
+    ],
+    [
+     "12 great classics of science fiction",
+     [
+      "Conklin, Groff"
+     ],
+     1963
+    ],
+    [
+     "Isaac Asimov Presents The Great SF Stories 24 (1962)",
+     [
+      "Isaac Asimov",
+      "Martin H. Greenberg",
+      "J. G. Ballard",
+      "James White",
+      "R. A. Lafferty",
+      "Poul Anderson",
+      "Fritz Leiber",
+      "Mark Clifton",
+      "Theodore L. Thomas",
+      "Mack Reynolds",
+      "Harry Harrison",
+      "Theodore Sturgeon",
+      "Cordwainer Smith",
+      "Christopher Anvil",
+      "Gordon R. Dickson"
+     ],
+     1992
+    ]
+   ]
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Ballad of Lost C'Mell"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "vonnegut-1962-2-b-r-0": [
+  {
+   "what": "year",
+   "mine": 1962,
+   "openlibrary": 2012,
+   "ol": "https://openlibrary.org/works/OL20369458W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "2 B R 0 2 B"
+  }
+ ],
+ "burgess-1962-wanting-seed": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Wanting Seed"
+  }
+ ],
+ "simak-1963-way-station": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Way Station (novel)"
+  }
+ ],
+ "zelazny-1963-rose-ecclesiastes": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "Four for tomorrow",
+     [
+      "Roger Zelazny"
+     ],
+     1967
+    ],
+    [
+     "The doors of his face, the lamps of his mouth",
+     [
+      "Roger Zelazny"
+     ],
+     1971
+    ],
+    [
+     "Fourth Planet from the Sun",
+     [
+      "Gordon van Gelder",
+      "Arthur C. Clarke",
+      "Leigh Brackett",
+      "Roger Zelazny",
+      "Philip K. Dick",
+      "Gordon Eklund",
+      "Gregory Benford",
+      "John Varley",
+      "Jerry Oltion",
+      "Ray Bradbury"
+     ],
+     2005
+    ]
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "clarke-1964-dial-f-frankenstein": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "The Collected Stories of Arthur C. Clarke",
+     [
+      "Arthur C. Clarke"
+     ],
+     2001
+    ],
+    [
+     "The collected stories of Arthur C. Clarke",
+     [
+      "Arthur C. Clarke"
+     ],
+     2000
+    ],
+    [
+     "The wind from the sun",
+     [
+      "Arthur C. Clarke"
+     ],
+     1972
+    ]
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "pohl-1966-day-million": [
+  {
+   "what": "year",
+   "mine": 1966,
+   "openlibrary": 1970,
+   "ol": "https://openlibrary.org/works/OL60922W"
+  }
+ ],
+ "delany-1967-aye-gomorrah": [
+  {
+   "what": "year",
+   "mine": 1967,
+   "openlibrary": 2003,
+   "ol": "https://openlibrary.org/works/OL56809W"
+  }
+ ],
+ "farmer-1967-riders-purple-wage": [
+  {
+   "what": "year",
+   "mine": 1967,
+   "openlibrary": 1992,
+   "ol": "https://openlibrary.org/works/OL15344955W"
+  }
+ ],
+ "nolan-1967-logan-s-run": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Logan's Run"
+  }
+ ],
+ "vonnegut-1968-welcome-monkey-house": [
+  {
+   "what": "year",
+   "mine": 1968,
+   "openlibrary": 1950,
+   "ol": "https://openlibrary.org/works/OL98480W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Welcome to the Monkey House"
+  }
+ ],
+ "dick-1969-electric-ant": [
+  {
+   "what": "year",
+   "mine": 1969,
+   "openlibrary": 2011,
+   "ol": "https://openlibrary.org/works/OL21031071W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Electric Ant"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ellison-1969-boy-his-dog": [
+  {
+   "what": "year",
+   "mine": 1969,
+   "openlibrary": 2016,
+   "ol": "https://openlibrary.org/works/OL24170362W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "A Boy and His Dog"
+  }
+ ],
+ "leguin-1969-nine-lives": [
+  {
+   "what": "year",
+   "mine": 1969,
+   "openlibrary": 1992,
+   "ol": "https://openlibrary.org/works/OL59805W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Nine Lives (novelette)"
+  }
+ ],
+ "levin-1970-this-perfect-day": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "This Perfect Day"
+  }
+ ],
+ "niven-1971-inconstant-moon": [
+  {
+   "what": "year",
+   "mine": 1971,
+   "openlibrary": 1900,
+   "ol": "https://openlibrary.org/works/OL10587703W"
+  }
+ ],
+ "clarke-1971-meeting-with-medusa": [
+  {
+   "what": "year",
+   "mine": 1971,
+   "openlibrary": 1988,
+   "ol": "https://openlibrary.org/works/OL14931724W"
+  }
+ ],
+ "leguin-1971-vaster-than-empires-more": [
+  {
+   "what": "year",
+   "mine": 1971,
+   "openlibrary": 2017,
+   "ol": "https://openlibrary.org/works/OL26568891W"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "tiptree-1973-love-is-plan-plan": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "The Devotional Bible for Dads",
+     [
+      "Bible"
+     ],
+     1200
+    ],
+    [
+     "Her Smoke Rose Up Forever",
+     [
+      "James Tiptree, Jr."
+     ],
+     1990
+    ],
+    [
+     "James Tiptree, Jr",
+     [
+      "Julie Phillips"
+     ],
+     2006
+    ]
+   ]
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Love Is the Plan the Plan Is Death"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "obrien-1974-z-zachariah": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Z for Zachariah"
+  }
+ ],
+ "niven-1974-mote-god-s-eye": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Mote in God's Eye"
+  }
+ ],
+ "leguin-1974-day-before-revolution": [
+  {
+   "what": "year",
+   "mine": 1974,
+   "openlibrary": 2017,
+   "ol": "https://openlibrary.org/works/OL17637351W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Day Before the Revolution"
+  }
+ ],
+ "dick-1974-flow-my-tears-policeman": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Flow My Tears, the Policeman Said"
+  }
+ ],
+ "smith-1975-norstrilia": [
+  {
+   "what": "year",
+   "mine": 1975,
+   "openlibrary": 2014,
+   "ol": "https://openlibrary.org/works/OL20939920W"
+  }
+ ],
+ "sheldon-1977-screwfly-solution": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "Her Smoke Rose Up Forever",
+     [
+      "James Tiptree, Jr."
+     ],
+     1990
+    ],
+    [
+     "Out of the Everywhere and Other Extraordinary Visions",
+     [
+      "James Tiptree, Jr."
+     ],
+     1981
+    ],
+    [
+     "The 1978 annual world's best SF",
+     [
+      "Donald A. Wollheim"
+     ],
+     1978
+    ]
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "longyear-1979-enemy-mine": [
+  {
+   "what": "year",
+   "mine": 1979,
+   "openlibrary": 1986,
+   "ol": "https://openlibrary.org/works/OL2893599W"
+  }
+ ],
+ "gibson-1981-johnny-mnemonic": [
+  {
+   "what": "year",
+   "mine": 1981,
+   "openlibrary": 1995,
+   "ol": "https://openlibrary.org/works/OL27250W"
+  }
+ ],
+ "vonnegut-1985-galapagos": [
+  {
+   "what": "year",
+   "mine": 1985,
+   "openlibrary": 1820,
+   "ol": "https://openlibrary.org/works/OL98471W"
+  }
+ ],
+ "card-1986-speaker-dead": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Speaker for the Dead"
+  }
+ ],
+ "clarke-1986-songs-distant-earth": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Songs of Distant Earth"
+  }
+ ],
+ "cherryh-1988-cyteen": [
+  {
+   "what": "year",
+   "mine": 1988,
+   "openlibrary": 1900,
+   "ol": "https://openlibrary.org/works/OL60589W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Cyteen"
+  }
+ ],
+ "bujold-1989-mountains-mourning": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Mountains of Mourning"
+  }
+ ],
+ "banks-1989-state-art": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The State of the Art"
+  }
+ ],
+ "egan-1990-learning-be-me": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "Ἰλιάς",
+     [
+      "Ὅμηρος"
+     ],
+     1505
+    ],
+    [
+     "The year's best science fiction - eighth annual collection",
+     [
+      "Gardner R. Dozois",
+      "Jonathan Lethem"
+     ],
+     1991
+    ],
+    [
+     "Beyond flesh",
+     [
+      "Jack Dann",
+      "Gardner R. Dozois"
+     ],
+     2002
+    ]
+   ]
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Learning to Be Me"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "willis-1992-even-queen": [
+  {
+   "what": "year",
+   "mine": 1992,
+   "openlibrary": 1998,
+   "ol": "https://openlibrary.org/works/OL14858384W"
+  }
+ ],
+ "griffith-1995-slow-river": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "Rio Lento",
+     [
+      "Nicola Griffith"
+     ],
+     1995
+    ],
+    [
+     "Slow River by Nicola Griffith (1996-08-20)",
+     null,
+     null
+    ],
+    [
+     "The history of Detroit and Michigan",
+     [
+      "Silas Farmer"
+     ],
+     1884
+    ]
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "vinge-2001-fast-times-at-fairmont": [
+  {
+   "what": "year",
+   "mine": 2001,
+   "openlibrary": 2013,
+   "ol": "https://openlibrary.org/works/OL20369660W"
+  }
+ ],
+ "moon-2002-speed-dark": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Speed of Dark"
+  }
+ ],
+ "mitchell-2004-cloud-atlas": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Cloud Atlas (novel)"
+  }
+ ],
+ "egan-2008-crystal-nights": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Crystal Nights (short story)"
+  }
+ ],
+ "mcintosh-2009-bridesicle": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": []
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Bridesicle"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "watts-2009-island": [
+  {
+   "what": "year",
+   "mine": 2009,
+   "openlibrary": 1974,
+   "ol": "https://openlibrary.org/works/OL13385595W"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "atwood-2009-year-flood": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Year of the Flood"
+  }
+ ],
+ "banks-2010-surface-detail": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Surface Detail"
+  }
+ ],
+ "liu-2012-mono-no-aware": [
+  {
+   "what": "year",
+   "mine": 2012,
+   "openlibrary": 2015,
+   "ol": "https://openlibrary.org/works/OL19702111W"
+  }
+ ],
+ "palmer-2017-secret-life-bots": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "The Year's Best Science Fiction & Fantasy 2018 Edition (Year's Best Science Fiction and Fantasy)",
+     [
+      "Rich Horton"
+     ],
+     2018
+    ]
+   ]
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Secret Life of Bots"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "crouch-2019-recursion": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Recursion (Crouch novel)"
+  }
+ ],
+ "elmohtar-2019-this-is-how-you": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "This Is How You Lose the Time War"
+  }
+ ],
+ "chambers-2019-be-taught-if-fortunate": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "To Be Taught, If Fortunate"
+  }
+ ],
+ "jemisin-2019-emergency-skin": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Emergency Skin"
+  }
+ ],
+ "chiang-2019-anxiety-is-dizziness-freedom": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": []
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "chambers-2022-prayer-crown-shy": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "beauman-2022-venomous-lumpsucker": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Venomous Lumpsucker"
+  }
+ ],
+ "newitz-2023-terraformers": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Terraformers"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kritzer-2023-better-living-through-algorithms": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": []
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Better Living Through Algorithms"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "tchaikovsky-2024-service-model": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Service Model"
+  }
+ ],
+ "lem-1957-dzienniki-gwiazdowe-star-diaries": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Star Diaries"
+  }
+ ],
+ "lem-1959-eden": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Eden (Lem novel)"
+  }
+ ],
+ "lem-1961-powrot-z-gwiazd-return": [
+  {
+   "what": "year",
+   "mine": 1961,
+   "openlibrary": 1968,
+   "ol": "https://openlibrary.org/works/OL2683606W"
+  }
+ ],
+ "lem-1961-pamietnik-znaleziony-w-wannie": [
+  {
+   "what": "year",
+   "mine": 1961,
+   "openlibrary": 1971,
+   "ol": "https://openlibrary.org/works/OL109516W"
+  }
+ ],
+ "strugatsky-1963-far-rainbow": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "Dalekaia Raduga",
+     [
+      "Аркадий Стругацкий",
+      "Arkady and Boris Strugatsky"
+     ],
+     1997
+    ],
+    [
+     "L'arc-en-ciel lointain",
+     [
+      "Аркадий Стругацкий",
+      "Arkady and Boris Strugatsky"
+     ],
+     1984
+    ],
+    [
+     "Polden XXII Vek Dalekaia Raduga",
+     [
+      "Аркадий Стругацкий",
+      "Arkady and Boris Strugatsky"
+     ],
+     1992
+    ]
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "strugatsky-1965-final-circle-paradise": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "Khishchnye Veshchi Veka",
+     [
+      "Аркадий Стругацкий",
+      "Arkady and Boris Strugatsky"
+     ],
+     null
+    ],
+    [
+     "Хищные вещи века",
+     [
+      "Аркадий Стругацкий",
+      "Arkady and Boris Strugatsky"
+     ],
+     2016
+    ],
+    [
+     "Хищные вещи века",
+     [
+      "Strugatskiy Arkadiy Natanovich; Strugatskiy Boris Natanovich",
+      "Arkady and Boris Strugatsky"
+     ],
+     2018
+    ]
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "strugatsky-1969-prisoners-of-power": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "Obitaemyj ostrov",
+     [
+      "Аркадий Стругацкий",
+      "Arkady and Boris Strugatsky"
+     ],
+     2007
+    ],
+    [
+     "Obitaemyĭ ostrov",
+     [
+      "Аркадий Стругацкий",
+      "Борис Стругацкий",
+      "Arkady and Boris Strugatsky"
+     ],
+     1971
+    ],
+    [
+     "Prisoners of power",
+     [
+      "Аркадий Стругацкий",
+      "Arkady and Boris Strugatsky"
+     ],
+     1977
+    ]
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "strugatsky-1979-beetle-in-the-anthill": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "Beetle in the anthill",
+     [
+      "Аркадий Стругацкий",
+      "Борис Стругацкий",
+      "Arkady and Boris Strugatsky"
+     ],
+     1980
+    ],
+    [
+     "Zhuk v muraveĭnike",
+     [
+      "Arkadiĭ Natanovich Strugat͡skiĭ",
+      "Arkady and Boris Strugatsky"
+     ],
+     1979
+    ],
+    [
+     "O Besouro no Formigueiro",
+     [
+      "Аркадий Стругацкий",
+      "Борис Стругацкий",
+      "Arkady and Boris Strugatsky"
+     ],
+     1999
+    ]
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "tanaka-1982-legend-galactic-heroes": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": []
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "derojas-1990-el-ano-200": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "damasio-1999-la-zone-du-dehors": [
+  {
+   "what": "year",
+   "mine": 1999,
+   "openlibrary": 2014,
+   "ol": "https://openlibrary.org/works/OL17606319W"
+  }
+ ],
+ "nojiri-2002-usurper-of-the-sun": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": []
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ubukata-2003-mardock-scramble": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": []
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Mardock Scramble"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ogawa-2003-next-continent": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": []
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kishi-2008-from-the-new-world": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": []
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "From the New World (novel)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "zeh-2009-corpus-delicti-ein-prozess": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Method (novel)"
+  }
+ ],
+ "ueda-2010-ocean-chronicles": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": []
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Sayuri Ueda"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "pelevin-2011-snuff": [
+  {
+   "what": "year",
+   "mine": 2011,
+   "openlibrary": 2015,
+   "ol": "https://openlibrary.org/works/OL19758994W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "S.N.U.F.F."
+  }
+ ],
+ "hase-2012-beatless": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": []
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "fujii-2013-gene-mapper": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": []
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "sorokin-2013-telluria": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": []
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "isukari-2016-yokohama-station-sf": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": []
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "anyuru-2017-de-kommer-att-drunkna": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": []
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "They Will Drown in their Mothers' Tears"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "basu-2020-chosen-spirits": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "Science Fiction in India",
+     [
+      "Shweta Khilnani",
+      "Ritwick Bhattacharjee"
+     ],
+     2022
+    ]
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "wang-1995-song-of-life": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "liu-2001-village-teacher": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "liu-2001-full-spectrum-barrage-jamming": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "pan-2001-run-dajiao": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "wang-2001-doing-lords-work": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "liu-2002-heard-it-morning": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "liu-2002-sea-of-dreams": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "hexi-2002-six-ways-multitude": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "liu-2003-cannonball": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "hexi-2003-broken-hearted": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "liu-2004-mirror": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "liu-2005-taking-care-of-god": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "liu-2005-benefit-of-mankind": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "For the Benefit of Mankind"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "liu-2006-mountain": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "wang-2014-escape-mother-universe": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "liu-2014-circle": [
+  {
+   "what": "no-visual"
+  }
+ ]
+}

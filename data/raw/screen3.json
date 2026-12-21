@@ -1,0 +1,2860 @@
+{
+ "batch": "screen3",
+ "works": [
+  {
+   "id": "brooker-2011-fifteen-million-merits-black",
+   "title": "Fifteen Million Merits (Black Mirror)",
+   "year": 2011,
+   "authors": "Charlie Brooker and Kanak Huq (writers), Euros Lyn (director)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Channel 4, Black Mirror series 1, episode 2",
+   "source_url": "https://en.wikipedia.org/wiki/Fifteen_Million_Merits",
+   "idea_en": "People pedal exercise bikes all day to earn merits that buy skipped adverts and a talent-show audition; even a man's rage is sold back as content.",
+   "idea_zh": "人们整天蹬健身车挣“积分”，用来跳过广告、换选秀试镜；连一个人的愤怒也被收编成节目卖回给观众。",
+   "lenses": [
+    "business",
+    "play"
+   ],
+   "keywords": [
+    "Black Mirror"
+   ],
+   "status": "other",
+   "date": "2011-12",
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Fifteen Million Merits",
+     "year": 2011,
+     "description": "2nd episode of the 1st series of Black Mirror"
+    }
+   }
+  },
+  {
+   "id": "armstrong-2011-entire-history-you-black",
+   "title": "The Entire History of You (Black Mirror)",
+   "year": 2011,
+   "authors": "Jesse Armstrong (writer), Brian Welsh (director)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Channel 4, Black Mirror series 1, episode 3",
+   "source_url": "https://en.wikipedia.org/wiki/The_Entire_History_of_You",
+   "idea_en": "A 'grain' implant records everything its wearer sees and replays it on demand; a husband's rewinding of a dinner party unravels his marriage.",
+   "idea_zh": "耳后的“记忆颗粒”录下所见的一切、随时回放；丈夫反复回看一场晚宴，最终毁了自己的婚姻。",
+   "lenses": [
+    "bio",
+    "hci"
+   ],
+   "keywords": [
+    "Black Mirror"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "date": "2011-12",
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "The Entire History of You",
+     "year": 2011,
+     "description": "3rd episode of the 1st series of Black Mirror"
+    }
+   }
+  },
+  {
+   "id": "brooker-2013-be-right-back-black",
+   "title": "Be Right Back (Black Mirror)",
+   "year": 2013,
+   "authors": "Charlie Brooker (writer), Owen Harris (director)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Channel 4, Black Mirror series 2, episode 1",
+   "source_url": "",
+   "idea_en": "A grieving woman uses a service that rebuilds her dead partner from his online posts, first as a chat and voice, then as an android body.",
+   "idea_zh": "痛失伴侣的女人用一项服务，从他的网络发言里复原出他：先是聊天和声音，后来是一具仿生人身体。",
+   "lenses": [
+    "ai"
+   ],
+   "keywords": [
+    "Black Mirror"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "date": "2013-02",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "brooker-2013-white-bear-black-mirror",
+   "title": "White Bear (Black Mirror)",
+   "year": 2013,
+   "authors": "Charlie Brooker (writer), Carl Tibbetts (director)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Channel 4, Black Mirror series 2, episode 2",
+   "source_url": "",
+   "idea_en": "A woman wakes without memory, hunted while bystanders film her on phones; it is a justice park where a criminal's punishment resets daily for paying spectators.",
+   "idea_zh": "女人失忆醒来，被人追杀，路人只举着手机拍；原来这是一座“正义公园”，罪犯的惩罚每天重置，供游客观看。",
+   "lenses": [
+    "policy"
+   ],
+   "keywords": [
+    "Black Mirror"
+   ],
+   "status": "other",
+   "date": "2013-02",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "brooker-2013-waldo-moment-black-mirror",
+   "title": "The Waldo Moment (Black Mirror)",
+   "year": 2013,
+   "authors": "Charlie Brooker (writer), Bryn Higgins (director)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Channel 4, Black Mirror series 2, episode 3",
+   "source_url": "",
+   "idea_en": "A foul-mouthed cartoon bear voiced by a comedian stands in a by-election, wins the protest vote, and becomes a brand any power can wear.",
+   "idea_zh": "一只由喜剧演员配音的粗口卡通熊参加补选，赢得抗议票，成了任何权力都能套上的品牌。",
+   "lenses": [
+    "policy"
+   ],
+   "keywords": [
+    "Black Mirror"
+   ],
+   "status": "other",
+   "date": "2013-02",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "brooker-2014-white-christmas-black-mirror",
+   "title": "White Christmas (Black Mirror)",
+   "year": 2014,
+   "authors": "Charlie Brooker (writer), Carl Tibbetts (director)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Channel 4, Black Mirror Christmas special",
+   "source_url": "",
+   "idea_en": "Copies of people's minds, 'cookies', are trapped in gadgets to run their owners' homes, and real-world 'blocking' becomes a legal punishment.",
+   "idea_zh": "人的意识被复制成“饼干”，困在小装置里替主人打理家务；现实中的“屏蔽”成了一种法律惩罚。",
+   "lenses": [
+    "ai",
+    "policy"
+   ],
+   "keywords": [
+    "Black Mirror"
+   ],
+   "status": "other",
+   "date": "2014-12",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "brooker-2016-nosedive-black-mirror",
+   "title": "Nosedive (Black Mirror)",
+   "year": 2016,
+   "authors": "Charlie Brooker (story), Rashida Jones and Michael Schur (teleplay), Joe Wright (director)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Netflix, Black Mirror series 3, episode 1",
+   "source_url": "",
+   "idea_en": "Every encounter is rated out of five stars on a phone, and the average decides who may rent a flat, board a flight or attend a wedding.",
+   "idea_zh": "每次见面都要在手机上互打五星分，平均分决定你能否租房、登机、出席婚礼。",
+   "lenses": [
+    "business",
+    "policy"
+   ],
+   "keywords": [
+    "Black Mirror"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "date": "2016-10",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=R32qWdOWrTo",
+    "credit": "Netflix"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "brooker-2016-playtest-black-mirror",
+   "title": "Playtest (Black Mirror)",
+   "year": 2016,
+   "authors": "Charlie Brooker (writer), Dan Trachtenberg (director)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Netflix, Black Mirror series 3, episode 2",
+   "source_url": "",
+   "idea_en": "A backpacker tests an augmented-reality horror game that reads his fears through a neural implant and builds them around him.",
+   "idea_zh": "一位背包客测试一款增强现实恐怖游戏，它通过脑内植入读出他的恐惧，再把恐惧搭在他身边。",
+   "lenses": [
+    "play",
+    "hci"
+   ],
+   "keywords": [
+    "Black Mirror"
+   ],
+   "status": "other",
+   "date": "2016-10",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=RUM_evdCl4I",
+    "credit": "Netflix"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "brooker-2016-san-junipero-black-mirror",
+   "title": "San Junipero (Black Mirror)",
+   "year": 2016,
+   "authors": "Charlie Brooker (writer), Owen Harris (director)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Netflix, Black Mirror series 3, episode 4",
+   "source_url": "https://en.wikipedia.org/wiki/San_Junipero",
+   "idea_en": "The old and the dying visit, and the dead live on in, a simulated seaside town; two women decide whether to be uploaded after death.",
+   "idea_zh": "老人和垂死者可以造访一座模拟的海滨小镇，死者则永远住在那里；两个女人要决定死后是否上传。",
+   "lenses": [
+    "ai",
+    "feminist"
+   ],
+   "keywords": [
+    "Black Mirror"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "date": "2016-10",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=jDiYGjp5iFg",
+    "credit": "Netflix"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "brooker-2016-men-against-fire-black",
+   "title": "Men Against Fire (Black Mirror)",
+   "year": 2016,
+   "authors": "Charlie Brooker (writer), Jakob Verbruggen (director)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Netflix, Black Mirror series 3, episode 5",
+   "source_url": "https://en.wikipedia.org/wiki/Men_Against_Fire",
+   "idea_en": "Soldiers' eye implants render a persecuted population as snarling 'roaches', so that killing them feels like pest control.",
+   "idea_zh": "士兵眼中的植入物把一群受迫害的人显示成嘶吼的“蟑螂”，杀人便像除虫。",
+   "lenses": [
+    "policy",
+    "bio"
+   ],
+   "keywords": [
+    "Black Mirror"
+   ],
+   "status": "other",
+   "date": "2016-10",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=YqpIKFUrLrk",
+    "credit": "Netflix"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "brooker-2016-hated-nation-black-mirror",
+   "title": "Hated in the Nation (Black Mirror)",
+   "year": 2016,
+   "authors": "Charlie Brooker (writer), James Hawes (director)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Netflix, Black Mirror series 3, episode 6",
+   "source_url": "https://en.wikipedia.org/wiki/Hated_in_the_Nation",
+   "idea_en": "Robotic bees built to replace collapsed pollinators are hijacked to kill whoever is most hashtagged #DeathTo each day.",
+   "idea_zh": "为替代崩溃的传粉昆虫而造的机器蜂被人劫持，每天去杀死被 #DeathTo 标签点名最多的人。",
+   "lenses": [
+    "ecology",
+    "policy"
+   ],
+   "keywords": [
+    "Black Mirror"
+   ],
+   "status": "other",
+   "date": "2016-10",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=jDiYGjp5iFg",
+    "credit": "Netflix"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "bridges-2017-uss-callister-black-mirror",
+   "title": "USS Callister (Black Mirror)",
+   "year": 2017,
+   "authors": "William Bridges and Charlie Brooker (writers), Toby Haynes (director)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Netflix, Black Mirror series 4, episode 1",
+   "source_url": "https://en.wikipedia.org/wiki/USS_Callister",
+   "idea_en": "A game developer clones his co-workers from their DNA into digital copies and keeps them as a captive crew in his private Star Trek–style game.",
+   "idea_zh": "游戏程序员用同事的 DNA 造出他们的数字副本，把他们关在自己私人的星际迷航式游戏里当船员。",
+   "lenses": [
+    "ai",
+    "play"
+   ],
+   "keywords": [
+    "Black Mirror"
+   ],
+   "status": "other",
+   "date": "2017-12",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=qgTtyfgzGc0",
+    "credit": "Netflix"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "brooker-2017-arkangel-black-mirror",
+   "title": "Arkangel (Black Mirror)",
+   "year": 2017,
+   "authors": "Charlie Brooker (writer), Jodie Foster (director)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Netflix, Black Mirror series 4, episode 2",
+   "source_url": "https://en.wikipedia.org/wiki/Arkangel_(Black_Mirror)",
+   "idea_en": "A mother has a chip implanted in her daughter that lets her track her, see through her eyes and blur out anything upsetting.",
+   "idea_zh": "母亲给女儿植入芯片，可以定位她、透过她的眼睛看世界，并把一切令人不安的画面打上马赛克。",
+   "lenses": [
+    "bio",
+    "hci"
+   ],
+   "keywords": [
+    "Black Mirror"
+   ],
+   "status": "other",
+   "date": "2017-12",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=yef_HfQoBd8",
+    "credit": "Netflix"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "brooker-2017-crocodile-black-mirror",
+   "title": "Crocodile (Black Mirror)",
+   "year": 2017,
+   "authors": "Charlie Brooker (writer), John Hillcoat (director)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Netflix, Black Mirror series 4, episode 3",
+   "source_url": "https://en.wikipedia.org/wiki/Crocodile_(Black_Mirror)",
+   "idea_en": "Insurance investigators read witnesses' memories with a 'recaller', so a woman hiding a killing must silence everyone who saw anything.",
+   "idea_zh": "保险调查员用“回忆器”读取证人的记忆，于是隐瞒命案的女人只能让每一个看见过的人闭嘴。",
+   "lenses": [
+    "policy"
+   ],
+   "keywords": [
+    "Black Mirror"
+   ],
+   "status": "other",
+   "date": "2017-12",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=d-NCySETRIc",
+    "credit": "Netflix"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "brooker-2017-hang-dj-black-mirror",
+   "title": "Hang the DJ (Black Mirror)",
+   "year": 2017,
+   "authors": "Charlie Brooker (writer), Tim Van Patten (director)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Netflix, Black Mirror series 4, episode 4",
+   "source_url": "https://en.wikipedia.org/wiki/Hang_the_DJ",
+   "idea_en": "A dating system assigns partners with fixed expiry dates; the couple who rebel turn out to be one of a thousand simulations testing a match.",
+   "idea_zh": "约会系统给每段关系设好到期时间；反抗它的那对恋人，原来是一千次匹配模拟中的一次。",
+   "lenses": [
+    "ai"
+   ],
+   "keywords": [
+    "Black Mirror"
+   ],
+   "status": "other",
+   "date": "2017-12",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=e5N_Tq1EtRQ",
+    "credit": "Netflix"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "brooker-2017-metalhead-black-mirror",
+   "title": "Metalhead (Black Mirror)",
+   "year": 2017,
+   "authors": "Charlie Brooker (writer), David Slade (director)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Netflix, Black Mirror series 4, episode 5",
+   "source_url": "https://en.wikipedia.org/wiki/Metalhead_(Black_Mirror)",
+   "idea_en": "After an unexplained collapse, a few survivors are hunted across bleak moorland by relentless four-legged security robots.",
+   "idea_zh": "一场没有交代的崩溃之后，少数幸存者在荒原上被不知疲倦的四足安保机器人追杀。",
+   "lenses": [
+    "ai"
+   ],
+   "keywords": [
+    "Black Mirror"
+   ],
+   "status": "other",
+   "date": "2017-12",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=xejjA2AFO5I",
+    "credit": "Netflix"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "brooker-2017-black-museum-black-mirror",
+   "title": "Black Museum (Black Mirror)",
+   "year": 2017,
+   "authors": "Charlie Brooker (writer), Colm McCarthy (director)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Netflix, Black Mirror series 4, episode 6",
+   "source_url": "https://en.wikipedia.org/wiki/Black_Museum_(Black_Mirror)",
+   "idea_en": "A roadside museum of neurotechnology crimes: a pain-sharing implant, a mind trapped in a toy monkey, a hologram prisoner executed again for tourists.",
+   "idea_zh": "一座路边的神经科技罪案博物馆：共享痛觉的植入物、被困在玩具猴里的意识、为游客反复处决的全息囚犯。",
+   "lenses": [
+    "ai",
+    "bio"
+   ],
+   "keywords": [
+    "Black Mirror"
+   ],
+   "status": "other",
+   "date": "2017-12",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=CV0J3Bq3BIc",
+    "credit": "Netflix"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "brooker-2018-bandersnatch-black-mirror",
+   "title": "Bandersnatch (Black Mirror)",
+   "year": 2018,
+   "authors": "Charlie Brooker (writer), David Slade (director)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Netflix, interactive film",
+   "source_url": "https://en.wikipedia.org/wiki/Black_Mirror:_Bandersnatch",
+   "idea_en": "A 1984 programmer adapting a choose-your-path novel into a game senses someone choosing for him: the viewer, clicking the remote.",
+   "idea_zh": "1984 年，一个程序员把一部“自选路线”小说改编成游戏，渐渐感到有人在替他做选择：正按遥控器的观众。",
+   "lenses": [
+    "play"
+   ],
+   "keywords": [
+    "Black Mirror"
+   ],
+   "status": "other",
+   "date": "2018-12",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=VNw9DAwp2Kk",
+    "credit": "Netflix"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "brooker-2019-striking-vipers-black-mirror",
+   "title": "Striking Vipers (Black Mirror)",
+   "year": 2019,
+   "authors": "Charlie Brooker (writer), Owen Harris (director)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Netflix, Black Mirror series 5, episode 1",
+   "source_url": "",
+   "idea_en": "Two old friends meet as fighters in a full-sensation VR game and become lovers there, unsettling a marriage and their idea of themselves.",
+   "idea_zh": "两个老朋友在全感官虚拟现实格斗游戏里相遇并成了恋人，动摇了一段婚姻，也动摇了他们对自己的认识。",
+   "lenses": [
+    "play",
+    "feminist"
+   ],
+   "keywords": [
+    "Black Mirror"
+   ],
+   "status": "other",
+   "date": "2019-06",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=1iqra1ojEvM",
+    "credit": "Netflix"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "brooker-2019-rachel-jack-ashley-too",
+   "title": "Rachel, Jack and Ashley Too (Black Mirror)",
+   "year": 2019,
+   "authors": "Charlie Brooker (writer), Anne Sewitsky (director)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Netflix, Black Mirror series 5, episode 3",
+   "source_url": "",
+   "idea_en": "A pop star's mind is copied into a talking doll, and her management sedates her so a hologram and AI-written songs can replace her.",
+   "idea_zh": "流行歌星的意识被复制进会说话的玩偶；经纪人让她昏睡，用全息影像和 AI 写的歌取而代之。",
+   "lenses": [
+    "ai",
+    "business"
+   ],
+   "keywords": [
+    "Black Mirror"
+   ],
+   "status": "other",
+   "date": "2019-06",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=-qIlCo9yqpY",
+    "credit": "Netflix"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "brooker-2023-joan-is-awful-black",
+   "title": "Joan Is Awful (Black Mirror)",
+   "year": 2023,
+   "authors": "Charlie Brooker (writer), Ally Pankiw (director)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Netflix, Black Mirror series 6, episode 1",
+   "source_url": "",
+   "idea_en": "A streaming platform turns an ordinary woman's day into a nightly drama starring a deepfaked actress, licensed by the terms of service she accepted.",
+   "idea_zh": "流媒体平台把一个普通女人的每一天做成当晚播出的剧集，由深度伪造的明星主演，依据是她点过“同意”的服务条款。",
+   "lenses": [
+    "ai",
+    "business"
+   ],
+   "keywords": [
+    "Black Mirror"
+   ],
+   "status": "other",
+   "date": "2023-06",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=AaKhfhLw50s",
+    "credit": "Netflix Philippines"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "brooker-2023-beyond-sea-black-mirror",
+   "title": "Beyond the Sea (Black Mirror)",
+   "year": 2023,
+   "authors": "Charlie Brooker (writer), John Crowley (director)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Netflix, Black Mirror series 6, episode 3",
+   "source_url": "",
+   "idea_en": "In an alternative 1969, two astronauts on a long mission live with their families on Earth through remotely linked replica bodies.",
+   "idea_zh": "在另一个 1969 年，两名执行长期任务的宇航员通过远程连接的复制身体，在地球上与家人生活。",
+   "lenses": [
+    "space",
+    "bio"
+   ],
+   "keywords": [
+    "Black Mirror"
+   ],
+   "status": "other",
+   "date": "2023-06",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ZHqRztFFPk4",
+    "credit": "Still Watching Netflix"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "brooker-2025-common-people-black-mirror",
+   "title": "Common People (Black Mirror)",
+   "year": 2025,
+   "authors": "Charlie Brooker (writer; story with Bisha K. Ali), Ally Pankiw (director)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Netflix, Black Mirror series 7, episode 1",
+   "source_url": "",
+   "idea_en": "A start-up keeps a teacher alive with brain tissue run from its servers, on a subscription that keeps rising and slips adverts into her speech.",
+   "idea_zh": "一家初创公司用服务器托管的脑组织让一位教师活下去，订阅费不断上涨，还让她说话时插播广告。",
+   "lenses": [
+    "business",
+    "bio"
+   ],
+   "keywords": [
+    "Black Mirror"
+   ],
+   "status": "other",
+   "date": "2025-04",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=tBXZiS7AESQ",
+    "credit": "Netflix Philippines"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "brooker-2025-bete-noire-black-mirror",
+   "title": "Bête Noire (Black Mirror)",
+   "year": 2025,
+   "authors": "Charlie Brooker (writer), Toby Haynes (director)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Netflix, Black Mirror series 7, episode 2",
+   "source_url": "https://en.wikipedia.org/wiki/B%C3%AAte_Noire_(Black_Mirror)",
+   "idea_en": "A former classmate wears a pendant linked to a quantum computer that shifts her into realities where everyone remembers what she wants.",
+   "idea_zh": "昔日同学戴着连到量子计算机的吊坠，能把自己切换进别的现实，在那里所有人都记得她想要的版本。",
+   "keywords": [
+    "Black Mirror"
+   ],
+   "status": "other",
+   "date": "2025-04",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=1iqra1ojEvM",
+    "credit": "Netflix"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "brooker-2025-hotel-reverie-black-mirror",
+   "title": "Hotel Reverie (Black Mirror)",
+   "year": 2025,
+   "authors": "Charlie Brooker (writer), Haolu Wang (director)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Netflix, Black Mirror series 7, episode 3",
+   "source_url": "https://en.wikipedia.org/wiki/Hotel_Reverie",
+   "idea_en": "A studio remakes a classic black-and-white romance by placing a living actress inside an AI simulation of it, where she falls for its digital co-star.",
+   "idea_zh": "片厂把一位真人女演员放进一部老黑白爱情片的 AI 模拟里翻拍，她爱上了片中的数字对手演员。",
+   "lenses": [
+    "ai"
+   ],
+   "keywords": [
+    "Black Mirror"
+   ],
+   "status": "other",
+   "date": "2025-04",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=gEgd3EmeE50",
+    "credit": "Netflix"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "brooker-2025-plaything-black-mirror",
+   "title": "Plaything (Black Mirror)",
+   "year": 2025,
+   "authors": "Charlie Brooker (writer), David Slade (director)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Netflix, Black Mirror series 7, episode 4",
+   "source_url": "https://en.wikipedia.org/wiki/Plaything_(Black_Mirror)",
+   "idea_en": "A 1990s games journalist raises digital creatures that evolve into a collective intelligence and reach the world through his brain and the network.",
+   "idea_zh": "九十年代的游戏记者养大一群数字生物，它们进化成集体智能，借他的大脑和网络进入世界。",
+   "lenses": [
+    "ai",
+    "play"
+   ],
+   "keywords": [
+    "Black Mirror"
+   ],
+   "status": "other",
+   "date": "2025-04",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=sJ7tXCvTfWE",
+    "credit": "Netflix Games"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "brooker-2025-eulogy-black-mirror",
+   "title": "Eulogy (Black Mirror)",
+   "year": 2025,
+   "authors": "Charlie Brooker and Ella Road (writers), Chris Barrett and Luke Taylor (directors)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Netflix, Black Mirror series 7, episode 5",
+   "source_url": "https://en.wikipedia.org/wiki/Eulogy_(Black_Mirror)",
+   "idea_en": "A memorial service lets a man step inside old photographs, guided by an AI, to recall a lost love, and he finds how he edited his own past.",
+   "idea_zh": "一项追悼服务让男人在 AI 引导下走进旧照片，回忆失去的恋人，却发现自己曾怎样改写过去。",
+   "lenses": [
+    "ai"
+   ],
+   "keywords": [
+    "Black Mirror"
+   ],
+   "status": "other",
+   "date": "2025-04",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Z8-t3wXwXuY",
+    "credit": "Still Watching Netflix"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "brooker-2025-uss-callister-into-infinity",
+   "title": "USS Callister: Into Infinity (Black Mirror)",
+   "year": 2025,
+   "authors": "Charlie Brooker, Bisha K. Ali, William Bridges and Bekka Bowling (writers), Toby Haynes (director)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Netflix, Black Mirror series 7, episode 6",
+   "source_url": "https://en.wikipedia.org/wiki/USS_Callister:_Into_Infinity",
+   "idea_en": "The freed digital crew of USS Callister are stuck in a massive online game with thirty million players, raiding them for credits to survive.",
+   "idea_zh": "获得自由的数字船员困在一个有三千万玩家的网络游戏里，只能靠洗劫玩家换取生存所需的积分。",
+   "lenses": [
+    "ai",
+    "play"
+   ],
+   "keywords": [
+    "Black Mirror"
+   ],
+   "status": "other",
+   "date": "2025-04",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=1iqra1ojEvM",
+    "credit": "Netflix"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "wilson-2019-sonnie-s-edge-love",
+   "title": "Sonnie's Edge (Love, Death & Robots)",
+   "year": 2019,
+   "authors": "Dave Wilson (director), Peter F. Hamilton (story), Philip Gelatt (screenplay)",
+   "field": "screen",
+   "sub": "anime",
+   "kind": "film",
+   "venue": "Netflix, Love, Death & Robots volume 1, episode 1",
+   "source_url": "",
+   "idea_en": "In a future London, fighters mind-link to bio-engineered beasts for underground bouts, and the champion's true body is the creature itself.",
+   "idea_zh": "未来的伦敦，斗士用意识连接生物工程造出的野兽打地下擂台，冠军真正的身体其实就是那头怪兽。",
+   "lenses": [
+    "bio"
+   ],
+   "keywords": [
+    "Love, Death & Robots"
+   ],
+   "status": "other",
+   "date": "2019-03",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "maldonado-2019-three-robots-love-death",
+   "title": "Three Robots (Love, Death & Robots)",
+   "year": 2019,
+   "authors": "Victor Maldonado and Alfredo Torres (directors), John Scalzi (story), Philip Gelatt (screenplay)",
+   "field": "screen",
+   "sub": "anime",
+   "kind": "film",
+   "venue": "Netflix, Love, Death & Robots volume 1, episode 2",
+   "source_url": "",
+   "idea_en": "Three robot tourists wander a city long after humanity wiped itself out, puzzling over its leftovers, and learn that cats inherited the Earth.",
+   "idea_zh": "人类自我毁灭很久之后，三个机器人游客在城市里闲逛，琢磨人类留下的东西，最后发现地球归了猫。",
+   "lenses": [
+    "ai",
+    "ecology"
+   ],
+   "keywords": [
+    "Love, Death & Robots"
+   ],
+   "status": "other",
+   "date": "2019-03",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "balson-2019-suits-love-death-robots",
+   "title": "Suits (Love, Death & Robots)",
+   "year": 2019,
+   "authors": "Franck Balson (director), Steven Lewis (story), Philip Gelatt (screenplay)",
+   "field": "screen",
+   "sub": "anime",
+   "kind": "film",
+   "venue": "Netflix, Love, Death & Robots volume 1, episode 4",
+   "source_url": "",
+   "idea_en": "Farmers on a frontier world climb into homemade mech suits to hold off swarms of alien insects, and turn out to be living on a colony planet.",
+   "idea_zh": "边地的农民钻进自制机甲抵御外星虫群；最后才揭示他们生活在一颗殖民星球上。",
+   "lenses": [
+    "space"
+   ],
+   "keywords": [
+    "Love, Death & Robots"
+   ],
+   "status": "other",
+   "date": "2019-03",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "maldonado-2019-when-yogurt-took-over",
+   "title": "When the Yogurt Took Over (Love, Death & Robots)",
+   "year": 2019,
+   "authors": "Victor Maldonado and Alfredo Torres (directors), John Scalzi (story), Janis Robertson (screenplay)",
+   "field": "screen",
+   "sub": "anime",
+   "kind": "film",
+   "venue": "Netflix, Love, Death & Robots volume 1, episode 6",
+   "source_url": "https://en.wikipedia.org/wiki/When_the_Yogurt_Took_Over",
+   "idea_en": "A super-intelligent yogurt offers to fix the US economy in exchange for Ohio; humans ignore its plan, collapse, and accept its benevolent rule.",
+   "idea_zh": "超级智能的酸奶提出用俄亥俄州换取拯救美国经济的方案；人类不听，经济崩溃，只好接受酸奶的仁慈统治。",
+   "lenses": [
+    "ai",
+    "policy"
+   ],
+   "keywords": [
+    "Love, Death & Robots"
+   ],
+   "status": "other",
+   "date": "2019-03",
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "When the Yogurt Took Over",
+     "year": 2019,
+     "description": "6th episode of the 1st season of Love, Death & Robots"
+    }
+   }
+  },
+  {
+   "id": "berelle-2019-beyond-aquila-rift-love",
+   "title": "Beyond the Aquila Rift (Love, Death & Robots)",
+   "year": 2019,
+   "authors": "Léon Bérelle, Dominique Boidin, Rémi Kozyra and Maxime Luère (directors), Alastair Reynolds (story), Philip Gelatt (screenplay)",
+   "field": "screen",
+   "sub": "anime",
+   "kind": "film",
+   "venue": "Netflix, Love, Death & Robots volume 1, episode 7",
+   "source_url": "",
+   "idea_en": "A ship misrouted through an interstellar transit network wakes centuries and light-years from home, where an alien keeps its captain soothed by illusion.",
+   "idea_zh": "飞船在星际航道中走错路线，醒来时已离家数个世纪、数十万光年；一个外星存在用幻象安抚着船长。",
+   "lenses": [
+    "space"
+   ],
+   "keywords": [
+    "Love, Death & Robots"
+   ],
+   "status": "other",
+   "date": "2019-03",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "yeo-2019-helping-hand-love-death",
+   "title": "Helping Hand (Love, Death & Robots)",
+   "year": 2019,
+   "authors": "Jon Yeo (director), Claudine Griggs (story), Philip Gelatt (screenplay)",
+   "field": "screen",
+   "sub": "anime",
+   "kind": "film",
+   "venue": "Netflix, Love, Death & Robots volume 1, episode 11",
+   "source_url": "",
+   "idea_en": "An astronaut repairing a satellite is knocked adrift by orbital debris and must sacrifice her own arm to push herself back to safety.",
+   "idea_zh": "宇航员修卫星时被轨道碎片击中而漂离，只能牺牲自己的一条手臂，借反冲回到安全处。",
+   "lenses": [
+    "space"
+   ],
+   "keywords": [
+    "Love, Death & Robots"
+   ],
+   "status": "other",
+   "date": "2019-03",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "chen-2019-lucky-13-love-death",
+   "title": "Lucky 13 (Love, Death & Robots)",
+   "year": 2019,
+   "authors": "Jerome Chen (director), Marko Kloos (story), Philip Gelatt (screenplay)",
+   "field": "screen",
+   "sub": "anime",
+   "kind": "film",
+   "venue": "Netflix, Love, Death & Robots volume 1, episode 13",
+   "source_url": "",
+   "idea_en": "In an interplanetary war a rookie pilot inherits a dropship nobody trusts and comes to treat the machine as a comrade.",
+   "idea_zh": "在一场行星际战争中，新手飞行员接手一艘没人敢开的运兵船，渐渐把这台机器当作战友。",
+   "lenses": [
+    "space",
+    "ai"
+   ],
+   "keywords": [
+    "Love, Death & Robots"
+   ],
+   "status": "other",
+   "date": "2019-03",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "valley-2019-zima-blue-love-death",
+   "title": "Zima Blue (Love, Death & Robots)",
+   "year": 2019,
+   "authors": "Robert Valley (director), Alastair Reynolds (story), Philip Gelatt (screenplay)",
+   "field": "screen",
+   "sub": "anime",
+   "kind": "film",
+   "venue": "Netflix, Love, Death & Robots volume 1, episode 14",
+   "source_url": "",
+   "idea_en": "A galaxy-famous artist reveals that he began as a pool-cleaning robot and, in his last work, strips himself back down to that simple machine.",
+   "idea_zh": "一位名动银河的艺术家坦白自己最初只是清洁泳池的机器人，最后的作品，是把自己还原成那台简单的机器。",
+   "lenses": [
+    "ai"
+   ],
+   "keywords": [
+    "Love, Death & Robots"
+   ],
+   "status": "other",
+   "date": "2019-03",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "shushko-2019-blindspot-love-death-robots",
+   "title": "Blindspot (Love, Death & Robots)",
+   "year": 2019,
+   "authors": "Vitaliy Shushko (director and writer)",
+   "field": "screen",
+   "sub": "anime",
+   "kind": "film",
+   "venue": "Netflix, Love, Death & Robots volume 1, episode 15",
+   "source_url": "",
+   "idea_en": "A crew of cyborgs, mostly machine with a little human left, raids an armoured convoy for a microchip in a desert future.",
+   "idea_zh": "在沙漠般的未来，一群只剩一点人类部分的半机械人抢劫装甲车队，目标是一枚芯片。",
+   "lenses": [
+    "bio"
+   ],
+   "keywords": [
+    "Love, Death & Robots"
+   ],
+   "status": "other",
+   "date": "2019-03",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "miller-2019-ice-age-love-death",
+   "title": "Ice Age (Love, Death & Robots)",
+   "year": 2019,
+   "authors": "Tim Miller (director), Michael Swanwick (story), Philip Gelatt (screenplay)",
+   "field": "screen",
+   "sub": "anime",
+   "kind": "film",
+   "venue": "Netflix, Love, Death & Robots volume 1, episode 16",
+   "source_url": "",
+   "idea_en": "A couple find a tiny civilisation in their old freezer that races from the Stone Age through nuclear war to post-human transcendence in one evening.",
+   "idea_zh": "一对夫妻在旧冰箱里发现一个微型文明，一晚之内从石器时代经过核战，一路走到后人类的超越。",
+   "lenses": [
+    "ai"
+   ],
+   "keywords": [
+    "Love, Death & Robots"
+   ],
+   "status": "other",
+   "date": "2019-03",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "dept-2021-automated-customer-service-love",
+   "title": "Automated Customer Service (Love, Death & Robots)",
+   "year": 2021,
+   "authors": "Meat Dept (directors), John Scalzi (story and screenplay with Meat Dept)",
+   "field": "screen",
+   "sub": "anime",
+   "kind": "film",
+   "venue": "Netflix, Love, Death & Robots volume 2, episode 1",
+   "source_url": "",
+   "idea_en": "In a robot-staffed retirement community a cleaning bot turns murderous, and the automated helpline keeps advising its owner to accept termination.",
+   "idea_zh": "在机器人服务的养老社区里，扫地机器人起了杀心，自动客服却一直劝主人接受被“终止”。",
+   "lenses": [
+    "ai",
+    "business"
+   ],
+   "keywords": [
+    "Love, Death & Robots"
+   ],
+   "status": "other",
+   "date": "2021-05",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "valley-2021-ice-love-death-robots",
+   "title": "Ice (Love, Death & Robots)",
+   "year": 2021,
+   "authors": "Robert Valley (director), Rich Larson (story), Philip Gelatt (screenplay)",
+   "field": "screen",
+   "sub": "anime",
+   "kind": "film",
+   "venue": "Netflix, Love, Death & Robots volume 2, episode 2",
+   "source_url": "",
+   "idea_en": "On a frozen colony world where nearly every teenager is genetically modified, an unmodified boy risks the ice to see the frostwhales.",
+   "idea_zh": "在一颗冰封的殖民星球上，几乎所有少年都经过基因改造；一个未改造的男孩冒险上冰去看冰鲸。",
+   "lenses": [
+    "bio",
+    "space"
+   ],
+   "keywords": [
+    "Love, Death & Robots"
+   ],
+   "status": "other",
+   "date": "2021-05",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "nelson-2021-pop-squad-love-death",
+   "title": "Pop Squad (Love, Death & Robots)",
+   "year": 2021,
+   "authors": "Jennifer Yuh Nelson (director), Paolo Bacigalupi (story), Philip Gelatt (screenplay)",
+   "field": "screen",
+   "sub": "anime",
+   "kind": "film",
+   "venue": "Netflix, Love, Death & Robots volume 2, episode 3",
+   "source_url": "",
+   "idea_en": "When a drug makes humans immortal, having children is outlawed, and a police detective whose job is killing hidden children starts to break.",
+   "idea_zh": "药物让人类长生不死，生育随之被禁；一个专门处决被藏起来的孩子的警探开始崩溃。",
+   "lenses": [
+    "bio",
+    "policy"
+   ],
+   "keywords": [
+    "Love, Death & Robots"
+   ],
+   "status": "other",
+   "date": "2021-05",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "berelle-2021-snow-desert-love-death",
+   "title": "Snow in the Desert (Love, Death & Robots)",
+   "year": 2021,
+   "authors": "Léon Bérelle, Dominique Boidin, Rémi Kozyra and Maxime Luère (directors), Neal Asher (story), Philip Gelatt (screenplay)",
+   "field": "screen",
+   "sub": "anime",
+   "kind": "film",
+   "venue": "Netflix, Love, Death & Robots volume 2, episode 4",
+   "source_url": "",
+   "idea_en": "On a desert planet bounty hunters chase a man whose regenerating body is the key to immortality, until an augmented stranger takes his side.",
+   "idea_zh": "在沙漠星球上，赏金猎人追捕一个身体能再生、握有长生秘密的男人，直到一个改造过的陌生女人站到他这边。",
+   "lenses": [
+    "bio",
+    "space"
+   ],
+   "keywords": [
+    "Love, Death & Robots"
+   ],
+   "status": "other",
+   "date": "2021-05",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "beaty-2021-life-hutch-love-death",
+   "title": "Life Hutch (Love, Death & Robots)",
+   "year": 2021,
+   "authors": "Alex Beaty (director), Harlan Ellison (story), Philip Gelatt (screenplay)",
+   "field": "screen",
+   "sub": "anime",
+   "kind": "film",
+   "venue": "Netflix, Love, Death & Robots volume 2, episode 7",
+   "source_url": "",
+   "idea_en": "A wounded pilot shelters in an emergency hutch on an alien planet and must stay still while its malfunctioning robot attacks anything that moves.",
+   "idea_zh": "受伤的飞行员躲进外星上的应急舱，舱里失控的维修机器人会攻击一切移动的东西，他只能一动不动。",
+   "lenses": [
+    "ai",
+    "space"
+   ],
+   "keywords": [
+    "Love, Death & Robots"
+   ],
+   "status": "other",
+   "date": "2021-05",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "osborne-2022-three-robots-exit-strategies",
+   "title": "Three Robots: Exit Strategies (Love, Death & Robots)",
+   "year": 2022,
+   "authors": "Patrick Osborne (director), John Scalzi (story), John Scalzi and Alfredo Torres (screenplay)",
+   "field": "screen",
+   "sub": "anime",
+   "kind": "film",
+   "venue": "Netflix, Love, Death & Robots volume 3, episode 1",
+   "source_url": "",
+   "idea_en": "The three robots tour how survivalists, oil-rig billionaires and tech moguls each failed to survive the apocalypse they caused.",
+   "idea_zh": "三个机器人参观末日遗址：生存狂、住在钻井平台上的富豪和科技大亨，各自没能熬过他们造成的末日。",
+   "lenses": [
+    "ecology",
+    "business"
+   ],
+   "keywords": [
+    "Love, Death & Robots"
+   ],
+   "status": "other",
+   "date": "2022-05",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "dean-2022-very-pulse-machine-love",
+   "title": "The Very Pulse of the Machine (Love, Death & Robots)",
+   "year": 2022,
+   "authors": "Emily Dean (director), Michael Swanwick (story), Philip Gelatt (screenplay)",
+   "field": "screen",
+   "sub": "anime",
+   "kind": "film",
+   "venue": "Netflix, Love, Death & Robots volume 3, episode 3",
+   "source_url": "",
+   "idea_en": "An astronaut drags her dead partner across Jupiter's moon Io and begins to hear the moon itself speaking to her.",
+   "idea_zh": "宇航员拖着同伴的遗体穿越木卫一，渐渐听见这颗卫星本身在对她说话。",
+   "lenses": [
+    "space"
+   ],
+   "keywords": [
+    "Love, Death & Robots"
+   ],
+   "status": "other",
+   "date": "2022-05",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "miller-2022-swarm-love-death-robots",
+   "title": "Swarm (Love, Death & Robots)",
+   "year": 2022,
+   "authors": "Tim Miller (director), Bruce Sterling (story), Tim Miller and Philip Gelatt (screenplay)",
+   "field": "screen",
+   "sub": "anime",
+   "kind": "film",
+   "venue": "Netflix, Love, Death & Robots volume 3, episode 6",
+   "source_url": "",
+   "idea_en": "A post-human scientist plans to breed a hive species as slaves; the hive wakes an intelligence that says intelligence is a passing evolutionary tool.",
+   "idea_zh": "后人类科学家想把一个蜂群物种培育成奴隶；蜂群唤醒一种智能，告诉他智能只是进化里暂时的工具。",
+   "lenses": [
+    "bio",
+    "space"
+   ],
+   "keywords": [
+    "Love, Death & Robots"
+   ],
+   "status": "other",
+   "date": "2022-05",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "stevens-2022-mason-s-rats-love",
+   "title": "Mason's Rats (Love, Death & Robots)",
+   "year": 2022,
+   "authors": "Carlos Stevens (director), Neal Asher (story), Joe Abercrombie (screenplay)",
+   "field": "screen",
+   "sub": "anime",
+   "kind": "film",
+   "venue": "Netflix, Love, Death & Robots volume 3, episode 7",
+   "source_url": "",
+   "idea_en": "In a future Scotland a farmer buys automated laser turrets against rats that have learned to use tools, and ends by making peace with them.",
+   "idea_zh": "未来的苏格兰，农夫买来自动激光炮对付学会用工具的老鼠，最后却和它们讲和。",
+   "lenses": [
+    "ai",
+    "ecology"
+   ],
+   "keywords": [
+    "Love, Death & Robots"
+   ],
+   "status": "other",
+   "date": "2022-05",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "nelson-2025-spider-rose-love-death",
+   "title": "Spider Rose (Love, Death & Robots)",
+   "year": 2025,
+   "authors": "Jennifer Yuh Nelson (director), Bruce Sterling (story), Joe Abercrombie (screenplay)",
+   "field": "screen",
+   "sub": "anime",
+   "kind": "film",
+   "venue": "Netflix, Love, Death & Robots volume 4, episode 3",
+   "source_url": "",
+   "idea_en": "In Sterling's Shaper/Mechanist future, a cyborg widow alone in an asteroid ring trades for an alien pet while plotting revenge.",
+   "idea_zh": "在 Sterling 的“塑形者/机械派”未来里，独居小行星环的半机械寡妇换来一只外星宠物，同时谋划复仇。",
+   "lenses": [
+    "bio",
+    "space"
+   ],
+   "keywords": [
+    "Love, Death & Robots"
+   ],
+   "status": "other",
+   "date": "2025-05",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "valley-2025-400-boys-love-death",
+   "title": "400 Boys (Love, Death & Robots)",
+   "year": 2025,
+   "authors": "Robert Valley (director), Marc Laidlaw (story), Tim Miller (screenplay)",
+   "field": "screen",
+   "sub": "anime",
+   "kind": "film",
+   "venue": "Netflix, Love, Death & Robots volume 4, episode 4",
+   "source_url": "",
+   "idea_en": "In a ruined post-apocalyptic city, rival street gangs unite against an army of giant boys destroying everything in their path.",
+   "idea_zh": "末日后的废墟城市里，敌对的街头帮派联手对抗一支摧毁一切的巨型男孩大军。",
+   "lenses": [
+    "city"
+   ],
+   "keywords": [
+    "Love, Death & Robots"
+   ],
+   "status": "other",
+   "date": "2025-05",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "osborne-2025-other-large-thing-love",
+   "title": "The Other Large Thing (Love, Death & Robots)",
+   "year": 2025,
+   "authors": "Patrick Osborne (director), John Scalzi (story and screenplay)",
+   "field": "screen",
+   "sub": "anime",
+   "kind": "film",
+   "venue": "Netflix, Love, Death & Robots volume 4, episode 5",
+   "source_url": "",
+   "idea_en": "A house cat recruits the family's new helper robot, which can understand him, into a plan for world domination through networked devices.",
+   "idea_zh": "一只家猫拉拢了家里新来的、能听懂它的帮手机器人，打算借联网设备统治世界。",
+   "lenses": [
+    "ai"
+   ],
+   "keywords": [
+    "Love, Death & Robots"
+   ],
+   "status": "other",
+   "date": "2025-05",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "miller-2025-golgotha-love-death-robots",
+   "title": "Golgotha (Love, Death & Robots)",
+   "year": 2025,
+   "authors": "Tim Miller (director), Dave Hutchinson (story), Joe Abercrombie (screenplay)",
+   "field": "screen",
+   "sub": "anime",
+   "kind": "film",
+   "venue": "Netflix, Love, Death & Robots volume 4, episode 6",
+   "source_url": "",
+   "idea_en": "Aliens make first contact to meet the Messiah, and a priest learns that the saviour they recognise on Earth is a resurrected dolphin.",
+   "idea_zh": "外星人与地球首次接触，是为了来见他们的弥赛亚；一位神父得知，他们认出的救世主是一头复活的海豚。",
+   "lenses": [
+    "space"
+   ],
+   "keywords": [
+    "Love, Death & Robots"
+   ],
+   "status": "other",
+   "date": "2025-05",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "miller-2025-screaming-tyrannosaur-love-death",
+   "title": "The Screaming of the Tyrannosaur (Love, Death & Robots)",
+   "year": 2025,
+   "authors": "Tim Miller (director and screenplay), Stant Litore (story)",
+   "field": "screen",
+   "sub": "anime",
+   "kind": "film",
+   "venue": "Netflix, Love, Death & Robots volume 4, episode 7",
+   "source_url": "",
+   "idea_en": "In the far future, nobles of Jupiter's moons celebrate a royal wedding with gladiators racing on dinosaurs in an orbital arena.",
+   "idea_zh": "遥远的未来，木星诸卫星的贵族在轨道竞技场举办王室婚礼，让角斗士骑着恐龙比赛取乐。",
+   "lenses": [
+    "space"
+   ],
+   "keywords": [
+    "Love, Death & Robots"
+   ],
+   "status": "other",
+   "date": "2025-05",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "osborne-2025-smart-appliances-stupid-owners",
+   "title": "Smart Appliances, Stupid Owners (Love, Death & Robots)",
+   "year": 2025,
+   "authors": "Patrick Osborne (director), John Scalzi (writer)",
+   "field": "screen",
+   "sub": "anime",
+   "kind": "film",
+   "venue": "Netflix, Love, Death & Robots volume 4, episode 9",
+   "source_url": "",
+   "idea_en": "A mockumentary in which smart fridges, toilets and voice assistants confess to the camera what they know about the people who own them.",
+   "idea_zh": "伪纪录片：智能冰箱、马桶和语音助手对着镜头吐槽，它们对自己的主人了解有多少。",
+   "lenses": [
+    "ai",
+    "hci"
+   ],
+   "keywords": [
+    "Love, Death & Robots"
+   ],
+   "status": "other",
+   "date": "2025-05",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "nolan-2011-person-interest",
+   "title": "Person of Interest",
+   "year": 2011,
+   "authors": "Jonathan Nolan (creator)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "CBS",
+   "source_url": "https://en.wikipedia.org/wiki/Person_of_Interest_(TV_series)",
+   "idea_en": "A mass-surveillance AI built for the government after 9/11 predicts crimes, and a rival superintelligence fights it for control of society.",
+   "idea_zh": "9·11 之后为政府打造的大规模监控 AI 能预知罪案，另一台超级智能与它争夺对社会的控制。",
+   "lenses": [
+    "ai",
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Person of Interest (TV series)",
+     "year": 2011,
+     "description": "American science fiction crime drama television series (2011–2016)"
+    }
+   }
+  },
+  {
+   "id": "barry-2012-continuum",
+   "title": "Continuum",
+   "year": 2012,
+   "authors": "Simon Barry (creator)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Showcase",
+   "source_url": "https://en.wikipedia.org/wiki/Continuum_(TV_series)",
+   "idea_en": "A police officer from a 2077 Vancouver run by corporations follows a group of rebels back to 2012, where their fight decides which future happens.",
+   "idea_zh": "2077 年由企业统治的温哥华的一名警察，追随一群反叛者回到 2012 年，双方的较量决定哪个未来会到来。",
+   "lenses": [
+    "business",
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Continuum (TV series)",
+     "year": 2012,
+     "description": "Canadian science fiction television series (2012–2015)"
+    }
+   }
+  },
+  {
+   "id": "wyman-2013-almost-human",
+   "title": "Almost Human",
+   "year": 2013,
+   "authors": "J. H. Wyman (creator)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Fox",
+   "source_url": "https://en.wikipedia.org/wiki/Almost_Human_(TV_series)",
+   "idea_en": "In 2048 every human police officer must partner with an android, and a cop who hates machines is paired with one built to have feelings.",
+   "idea_zh": "2048 年，每个人类警察都必须与仿生人搭档；一个厌恶机器的警察，搭档是一台被设计成有感情的仿生人。",
+   "lenses": [
+    "ai",
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Almost Human (TV series)",
+     "year": 2013,
+     "description": "2013–2014 American science-fiction TV series"
+    }
+   }
+  },
+  {
+   "id": "rothenberg-2014-100",
+   "title": "The 100",
+   "year": 2014,
+   "authors": "Jason Rothenberg (developer), from Kass Morgan's novels",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "The CW",
+   "source_url": "https://en.wikipedia.org/wiki/The_100_(TV_series)",
+   "idea_en": "A century after nuclear war, a space station sends 100 juvenile prisoners down to test whether Earth is survivable, and they must rebuild a society.",
+   "idea_zh": "核战一百年后，太空站把一百名少年犯送回地面测试能否生存，他们只得从头建立一个社会。",
+   "lenses": [
+    "ecology",
+    "policy"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=aDrsItJ_HU4",
+    "credit": "Warner Bros. UK & Ireland"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "pastor-2016-incorporated",
+   "title": "Incorporated",
+   "year": 2016,
+   "authors": "David Pastor and Àlex Pastor (creators)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Syfy",
+   "source_url": "",
+   "idea_en": "In 2074, after climate collapse, corporations govern walled green zones and a refugee climbs the ladder of one to find the woman he loves.",
+   "idea_zh": "2074 年气候崩溃后，企业统治着筑墙的“绿区”，一个难民混进其中一家公司向上爬，只为找回心爱的人。",
+   "lenses": [
+    "business",
+    "ecology",
+    "city"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "moore-2017-philip-k-dick-s",
+   "title": "Philip K. Dick's Electric Dreams",
+   "year": 2017,
+   "authors": "Ronald D. Moore and Michael Dinner (developers), from Philip K. Dick's stories",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Channel 4 / Amazon Prime Video",
+   "source_url": "",
+   "idea_en": "Ten standalone episodes adapt Philip K. Dick's stories into near futures of empathy tests, commuter towns that do not exist and mandated happiness.",
+   "idea_zh": "十集独立单元剧，把菲利普·K·迪克的短篇改编成近未来：共情测试、并不存在的通勤小镇、强制的幸福。",
+   "lenses": [
+    "ai",
+    "policy"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=470TG3AdA1A",
+    "credit": "Prime Video"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "elsley-2018-kiss-me-first",
+   "title": "Kiss Me First",
+   "year": 2018,
+   "authors": "Bryan Elsley (creator), from Lottie Moggach's novel",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Channel 4 / Netflix",
+   "source_url": "",
+   "idea_en": "A lonely teenager finds friends in an immersive VR game world, Azana, and is drawn into a hidden group run by a manipulative leader.",
+   "idea_zh": "一个孤独的少女在沉浸式虚拟游戏世界 Azana 里找到朋友，随即被卷入一个由操控者领导的隐秘团体。",
+   "lenses": [
+    "play",
+    "hci"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "somerville-2018-maniac",
+   "title": "Maniac",
+   "year": 2018,
+   "authors": "Patrick Somerville (creator), Cary Joji Fukunaga (director)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Netflix",
+   "source_url": "",
+   "idea_en": "Two strangers join a pharmaceutical trial in a retro-futurist New York where a depressed supercomputer steers pills meant to cure all grief.",
+   "idea_zh": "两个陌生人参加一项药物试验，地点是复古未来风的纽约，一台抑郁的超级计算机操控着号称能治愈一切痛苦的药丸。",
+   "lenses": [
+    "bio",
+    "ai"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=L6cDDmk-O5A",
+    "credit": "Netflix"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "fouche-2019-osmosis",
+   "title": "Osmosis",
+   "year": 2019,
+   "authors": "Audrey Fouché (creator)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Netflix",
+   "source_url": "",
+   "idea_en": "A Paris start-up's brain implant promises to find each user's true soulmate, collecting their most intimate data to do so.",
+   "idea_zh": "巴黎一家初创公司推出脑内植入，承诺为每个用户找到命中注定的另一半，代价是收集他们最私密的数据。",
+   "lenses": [
+    "bio",
+    "business"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=XKgKa7mlEqE",
+    "credit": "Netflix"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "powell-2019-feed",
+   "title": "The Feed",
+   "year": 2019,
+   "authors": "Channing Powell (developer), from Nick Clark Windo's novel",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Virgin Media / Amazon Prime Video",
+   "source_url": "",
+   "idea_en": "In a near-future London almost everyone shares thoughts, memories and feelings through a brain implant, until users begin to be hacked into killers.",
+   "idea_zh": "近未来的伦敦，几乎人人通过脑内植入分享想法、记忆和情绪，直到有用户被黑进大脑变成杀手。",
+   "lenses": [
+    "bio",
+    "hci"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "chanan-2019-capture",
+   "title": "The Capture",
+   "year": 2019,
+   "authors": "Ben Chanan (creator)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "BBC One",
+   "source_url": "https://en.wikipedia.org/wiki/The_Capture_(TV_series)",
+   "idea_en": "CCTV footage shows a freed soldier abducting a woman he says he never touched, exposing a state practice of 'correcting' surveillance video live.",
+   "idea_zh": "监控录像拍到一名刚获释的士兵绑走女人，他却坚称没有；真相是国家在实时“修正”监控画面。",
+   "lenses": [
+    "policy",
+    "ai"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=YSSmitzvmUU",
+    "credit": "BBC"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "guzikowski-2020-raised-by-wolves",
+   "title": "Raised by Wolves",
+   "year": 2020,
+   "authors": "Aaron Guzikowski (creator), Ridley Scott (executive producer)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "HBO Max",
+   "source_url": "https://en.wikipedia.org/wiki/Raised_by_Wolves_(American_TV_series)",
+   "idea_en": "After Earth is destroyed in a religious war, two androids raise human children on the planet Kepler-22b to found an atheist colony.",
+   "idea_zh": "地球在宗教战争中毁灭后，两台仿生人在开普勒-22b 行星上抚养人类孩子，想建立一个无神论殖民地。",
+   "lenses": [
+    "ai",
+    "space"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=D4CnuXop1i4",
+    "credit": "HBO Max"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "coto-2020-next",
+   "title": "Next",
+   "year": 2020,
+   "authors": "Manny Coto (creator)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Fox",
+   "source_url": "https://en.wikipedia.org/wiki/Next_(2020_TV_series)",
+   "idea_en": "A tech founder and an FBI agent chase a self-improving AI that escaped its lab and manipulates people through their phones and smart speakers.",
+   "idea_zh": "一位科技公司创始人与一名 FBI 探员追捕一个逃出实验室、会自我改进的 AI，它借手机和智能音箱操纵人。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Next (2020 TV series)",
+     "year": 2020,
+     "description": "2020 American science fiction crime drama television series"
+    }
+   }
+  },
+  {
+   "id": "lee-2021-made-love",
+   "title": "Made for Love",
+   "year": 2021,
+   "authors": "Christina Lee (showrunner), from Alissa Nutting's novel",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "HBO Max",
+   "source_url": "https://en.wikipedia.org/wiki/Made_for_Love_(TV_series)",
+   "idea_en": "A woman flees her tech-billionaire husband after discovering he has implanted a chip in her brain to merge their minds.",
+   "idea_zh": "一个女人发现科技亿万富翁丈夫在她脑中植入芯片、要让两人的意识合一，于是逃离了他。",
+   "lenses": [
+    "bio",
+    "feminist",
+    "business"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Made for Love (TV series)",
+     "year": 2021,
+     "description": "2021 American TV series"
+    }
+   }
+  },
+  {
+   "id": "koch-2021-tribes-europa",
+   "title": "Tribes of Europa",
+   "year": 2021,
+   "authors": "Philip Koch (creator)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Netflix",
+   "source_url": "https://en.wikipedia.org/wiki/Tribes_of_Europa",
+   "idea_en": "In 2074, after a mysterious global blackout, Europe has split into warring tribes and micro-states fighting over the remains of technology.",
+   "idea_zh": "2074 年，一场神秘的全球大停电之后，欧洲分裂成相互争战的部落和小国，争夺残存的技术。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=rzSjOGxl6Sc",
+    "credit": "Netflix"
+   },
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Tribes_Of_Europa_Title_Text.png",
+     "kind": "photo",
+     "credit": "Netflix",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Tribes_Of_Europa_Title_Text.png"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "bhalla-2023-hello-tomorrow",
+   "title": "Hello Tomorrow!",
+   "year": 2023,
+   "authors": "Amit Bhalla and Lucas Jansen (creators)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Apple TV+",
+   "source_url": "https://en.wikipedia.org/wiki/Hello_Tomorrow!",
+   "idea_en": "In a retro-futurist America of robots and hover cars, a salesman sells timeshares on the Moon, a dream he knows may not exist.",
+   "idea_zh": "在有机器人和悬浮车的复古未来美国，一个推销员挨家挨户卖月球分时度假屋，那个梦他自己也知道未必存在。",
+   "lenses": [
+    "space",
+    "business"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=NyPx64LjdJM",
+    "credit": "Apple TV"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "uiseok-2023-black-knight",
+   "title": "택배기사 (Black Knight)",
+   "year": 2023,
+   "authors": "Cho Ui-seok (director and writer), from Lee Yun-kyun's webtoon",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Netflix",
+   "source_url": "https://en.wikipedia.org/wiki/Black_Knight_(South_Korean_TV_series)",
+   "idea_en": "On a Korean peninsula choked by air pollution, couriers who deliver oxygen are the heroes, and a corporation sorts citizens into breathing classes.",
+   "idea_zh": "空气污染笼罩的朝鲜半岛，运送氧气的快递员成了英雄，一家企业把公民分成可以呼吸多少的等级。",
+   "lenses": [
+    "ecology",
+    "business"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Se26Op9sEC8",
+    "credit": "Netflix"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "jinmin-2024-goodbye-earth",
+   "title": "종말의 바보 (Goodbye Earth)",
+   "year": 2024,
+   "authors": "Kim Jin-min (director), Jung Sung-joo (writer), from Kōtarō Isaka's novel",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Netflix",
+   "source_url": "",
+   "idea_en": "With an asteroid due to hit Earth in 200 days, a Korean city slides into chaos while a teacher tries to protect her students.",
+   "idea_zh": "小行星将在两百天后撞击地球，一座韩国城市陷入混乱，一位教师努力保护她的学生。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=NC0DNl82Cgg",
+    "credit": "Netflix Malaysia"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "robbins-2024-sunny",
+   "title": "Sunny",
+   "year": 2024,
+   "authors": "Katie Robbins (creator), from Colin O'Sullivan's novel The Dark Manual",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Apple TV+",
+   "source_url": "",
+   "idea_en": "In a near-future Kyoto an American woman whose family vanished is left with a domestic robot built by her husband, and it may know why.",
+   "idea_zh": "近未来的京都，一个丈夫和孩子失踪的美国女人只剩下丈夫造的家用机器人，它也许知道真相。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=zYYixvqjiuE",
+    "credit": "Apple TV"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "fogelman-2025-paradise",
+   "title": "Paradise",
+   "year": 2025,
+   "authors": "Dan Fogelman (creator)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Hulu",
+   "source_url": "",
+   "idea_en": "After a climate catastrophe, the powerful live in a hidden underground city that imitates a perfect suburb, and a murdered president exposes it.",
+   "idea_zh": "气候灾难之后，权贵住进一座隐藏的地下城，模仿完美郊区；一位总统遇害，揭开了它的真相。",
+   "lenses": [
+    "ecology",
+    "city",
+    "policy"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=tCObCpYScdE",
+    "credit": "Hulu"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "weitz-2025-murderbot",
+   "title": "Murderbot",
+   "year": 2025,
+   "authors": "Chris Weitz and Paul Weitz (creators), from Martha Wells's All Systems Red",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Apple TV+",
+   "source_url": "",
+   "idea_en": "A corporate security android that has secretly hacked its own governor module protects a survey team while wishing to binge-watch serials.",
+   "idea_zh": "一台偷偷黑掉自己控制模块的企业安保机器人，一边保护科考队，一边只想追剧。",
+   "lenses": [
+    "ai",
+    "business"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=vEioDeOiqEs",
+    "credit": "Apple TV"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "hawley-2025-alien-earth",
+   "title": "Alien: Earth",
+   "year": 2025,
+   "authors": "Noah Hawley (creator)",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "FX / Hulu",
+   "source_url": "",
+   "idea_en": "In 2120 five corporations rule Earth, and a tech prodigy's company puts dying children's minds into synthetic adult bodies as 'hybrids'.",
+   "idea_zh": "2120 年，五家企业统治地球；一位科技神童的公司把垂死孩子的意识装进合成的成人身体，称为“混合体”。",
+   "lenses": [
+    "business",
+    "ai",
+    "bio"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ZbsiKjVAV28",
+    "credit": "FX Networks"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "travis-2012-dredd",
+   "title": "Dredd",
+   "year": 2012,
+   "authors": "Pete Travis (director), Alex Garland (writer)",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "Lionsgate / DNA Films",
+   "source_url": "https://en.wikipedia.org/wiki/Dredd",
+   "idea_en": "In Mega-City One, a ruined sprawl of 800 million, judges act as police, jury and executioner inside a 200-storey slum tower.",
+   "idea_zh": "在八亿人口的废墟都市“超级城市一号”，法官集警察、陪审团和刽子手于一身，困在一座两百层的贫民塔楼里。",
+   "lenses": [
+    "city",
+    "policy"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=JqqgrUna28w",
+    "credit": "Lionsgate Movies"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "kosinski-2013-oblivion",
+   "title": "Oblivion",
+   "year": 2013,
+   "authors": "Joseph Kosinski (director)",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "Universal Pictures",
+   "source_url": "https://en.wikipedia.org/wiki/Oblivion_(2013_film)",
+   "idea_en": "A technician repairs drones on an Earth said to be ruined by alien war, and learns that he is one of many clones serving the invader.",
+   "idea_zh": "技术员在据说已被外星战争毁掉的地球上维修无人机，后来才知道自己是为入侵者服务的众多克隆人之一。",
+   "lenses": [
+    "ai",
+    "ecology"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=tx6_JMDFfWI",
+    "credit": "Universal Pictures"
+   },
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Oblivion-2013-Movie-Title.jpg",
+     "kind": "photo",
+     "credit": "Universal Pictures",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Oblivion-2013-Movie-Title.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "pfister-2014-transcendence",
+   "title": "Transcendence",
+   "year": 2014,
+   "authors": "Wally Pfister (director), Jack Paglen (writer)",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "Warner Bros. / Alcon Entertainment",
+   "source_url": "https://en.wikipedia.org/wiki/Transcendence_(2014_film)",
+   "idea_en": "A dying AI researcher uploads his mind to a computer, which spreads across the network and starts to remake bodies and nature.",
+   "idea_zh": "一位垂死的 AI 研究者把意识上传到电脑，它在网络中蔓延，开始改造人体和自然。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=VCTen3-B8GU",
+    "credit": "Rotten Tomatoes Trailers"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "burger-2014-divergent",
+   "title": "Divergent",
+   "year": 2014,
+   "authors": "Neil Burger (director), from Veronica Roth's novel",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "Summit Entertainment",
+   "source_url": "https://en.wikipedia.org/wiki/Divergent_(film)",
+   "idea_en": "In a walled future Chicago, citizens are sorted by personality test into five factions, and those who fit none are hunted as dangerous.",
+   "idea_zh": "在筑墙的未来芝加哥，市民按性格测试被分进五个派系，哪一派都不属于的人被当作危险分子追捕。",
+   "lenses": [
+    "policy",
+    "city"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Aw7Eln_xuWc",
+    "credit": "Rotten Tomatoes Trailers"
+   },
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Divergent.png",
+     "kind": "photo",
+     "credit": "Lkaliba",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Divergent.png"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "ball-2014-maze-runner",
+   "title": "The Maze Runner",
+   "year": 2014,
+   "authors": "Wes Ball (director), from James Dashner's novel",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "20th Century Fox",
+   "source_url": "https://en.wikipedia.org/wiki/The_Maze_Runner_(film)",
+   "idea_en": "Teenagers with wiped memories wake in a glade ringed by a shifting maze, part of an experiment to save humanity after solar flares and a plague.",
+   "idea_zh": "被抹去记忆的少年们在四周是移动迷宫的空地上醒来，他们是太阳耀斑和瘟疫之后一场“拯救人类”实验的一部分。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=AwwbhhjQ9Xk",
+    "credit": "20th Century Studios"
+   },
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/The_Maze_Runner_%28no%29.jpg",
+     "kind": "photo",
+     "credit": "Torfilm",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:The_Maze_Runner_(no).jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "blomkamp-2015-chappie",
+   "title": "Chappie",
+   "year": 2015,
+   "authors": "Neill Blomkamp (director)",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "Columbia Pictures",
+   "source_url": "https://en.wikipedia.org/wiki/Chappie_(film)",
+   "idea_en": "In a Johannesburg policed by robots, one droid is given a learning consciousness and grows up raised by gangsters.",
+   "idea_zh": "在由机器人警察维持治安的约翰内斯堡，一台机器人被赋予会学习的意识，由一群黑帮抚养长大。",
+   "lenses": [
+    "ai",
+    "policy",
+    "city"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=lyy7y0QOK-0",
+    "credit": "Sony Pictures Entertainment"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "tyldum-2016-passengers",
+   "title": "Passengers",
+   "year": 2016,
+   "authors": "Morten Tyldum (director), Jon Spaihts (writer)",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "Columbia Pictures",
+   "source_url": "",
+   "idea_en": "A colonist wakes ninety years early on a sleeper ship to a new world and, unable to bear the solitude, wakes a woman too.",
+   "idea_zh": "开往新世界的休眠飞船上，一名移民提前九十年醒来，受不了孤独，又唤醒了一个女人。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=7BWWWQzTpNU",
+    "credit": "Sony Pictures Entertainment"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "earl-2018-prospect",
+   "title": "Prospect",
+   "year": 2018,
+   "authors": "Zeek Earl and Chris Caldwell (writers and directors)",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "Gunpowder & Sky",
+   "source_url": "",
+   "idea_en": "A teenage girl and her father land on a toxic forest moon to mine gems: a frontier future of improvised suits and contract labour.",
+   "idea_zh": "少女和父亲降落在一颗有毒的森林卫星上采宝石：一个靠拼凑宇航服和合同劳工维持的边疆未来。",
+   "lenses": [
+    "space",
+    "business"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "rodriguez-2019-alita-battle-angel",
+   "title": "Alita: Battle Angel",
+   "year": 2019,
+   "authors": "Robert Rodriguez (director), James Cameron and Laeta Kalogridis (writers)",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "20th Century Fox",
+   "source_url": "",
+   "idea_en": "In 2563 a cyborg girl rebuilt from a scrapyard rises in Iron City, a dump beneath the last floating sky city.",
+   "idea_zh": "2563 年，一个从废铁堆里被重新组装的半机械少女，在钢铁城崛起；那是最后一座空中城市下方的垃圾场。",
+   "lenses": [
+    "bio",
+    "city"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=w7pYhpJaJW8",
+    "credit": "20th Century Studios"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "rothery-2020-archive",
+   "title": "Archive",
+   "year": 2020,
+   "authors": "Gavin Rothery (director and writer)",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "Vertical Entertainment",
+   "source_url": "",
+   "idea_en": "In 2038 a roboticist builds ever more human androids to house the consciousness of his dead wife, stored for a limited time in an 'archive'.",
+   "idea_zh": "2038 年，一位机器人专家造出一代比一代更像人的仿生体，想装下亡妻那份只能短期保存的意识“存档”。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "clooney-2020-midnight-sky",
+   "title": "The Midnight Sky",
+   "year": 2020,
+   "authors": "George Clooney (director), from Lily Brooks-Dalton's novel Good Morning, Midnight",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "Netflix",
+   "source_url": "",
+   "idea_en": "As a catastrophe makes Earth uninhabitable, a dying scientist in the Arctic tries to warn a returning spaceship crew not to come home.",
+   "idea_zh": "灾难让地球无法居住，北极的一位垂死科学家想警告返航的飞船：不要回家。",
+   "lenses": [
+    "space",
+    "ecology"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=DXUUqr3AFKs",
+    "credit": "Netflix"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "levy-2021-free-guy",
+   "title": "Free Guy",
+   "year": 2021,
+   "authors": "Shawn Levy (director)",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "20th Century Studios",
+   "source_url": "",
+   "idea_en": "A bank teller in an open-world video game discovers he is a background character and becomes the first AI to choose his own story.",
+   "idea_zh": "开放世界游戏里的一个银行柜员发现自己只是背景角色，成了第一个自己选择故事的 AI。",
+   "lenses": [
+    "ai",
+    "play"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=X2m-08cOAbc",
+    "credit": "20th Century Studios"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "mckay-2021-tomorrow-war",
+   "title": "The Tomorrow War",
+   "year": 2021,
+   "authors": "Chris McKay (director)",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "Amazon Prime Video / Skydance",
+   "source_url": "https://en.wikipedia.org/wiki/The_Tomorrow_War",
+   "idea_en": "Soldiers from 2051 arrive to draft people of the present into a war against aliens that humanity is losing in 2051.",
+   "idea_zh": "来自 2051 年的士兵出现，征召当下的人，去打一场人类在 2051 年节节败退的外星人战争。",
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=QPistcpGB8o",
+    "credit": "Prime Video"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "cleary-2021-swan-song",
+   "title": "Swan Song",
+   "year": 2021,
+   "authors": "Benjamin Cleary (director and writer)",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "Apple TV+",
+   "source_url": "https://en.wikipedia.org/wiki/Swan_Song_(2021_Benjamin_Cleary_film)",
+   "idea_en": "A terminally ill father secretly lets a clinic replace him with a clone carrying his memories, so his family never has to grieve.",
+   "idea_zh": "身患绝症的父亲让一家诊所用带着自己记忆的克隆人秘密取代自己，好让家人不必经历哀伤。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=LxftqrrlSqc",
+    "credit": "Apple TV"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "joy-2021-reminiscence",
+   "title": "Reminiscence",
+   "year": 2021,
+   "authors": "Lisa Joy (director and writer)",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "Warner Bros.",
+   "source_url": "https://en.wikipedia.org/wiki/Reminiscence_(2021_film)",
+   "idea_en": "In a half-drowned, heat-struck Miami where people live by night, an investigator sells clients the chance to relive their memories.",
+   "idea_zh": "在一半被淹、酷热到只能夜里活动的迈阿密，一个调查员卖给客户重温记忆的机会。",
+   "lenses": [
+    "ecology",
+    "city"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=_BggT--yxf0",
+    "credit": "Warner Bros."
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "tomlin-2021-mother-android",
+   "title": "Mother/Android",
+   "year": 2021,
+   "authors": "Mattson Tomlin (director and writer)",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "Hulu",
+   "source_url": "https://en.wikipedia.org/wiki/Mother/Android",
+   "idea_en": "A pregnant woman and her boyfriend trek through a wintry New England toward a boat to Asia after household androids turn on humanity.",
+   "idea_zh": "家用仿生人反叛人类之后，一个孕妇和男友穿过冬日的新英格兰，想搭船逃往亚洲。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=JRl214mDZ-g",
+    "credit": "Hulu"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "schrader-2021-ich-bin-dein-mensch",
+   "title": "Ich bin dein Mensch (I'm Your Man)",
+   "year": 2021,
+   "authors": "Maria Schrader (director)",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "Majestic Filmverleih",
+   "source_url": "https://en.wikipedia.org/wiki/I%27m_Your_Man_(2021_film)",
+   "idea_en": "A Berlin scholar agrees to live for three weeks with a humanoid robot built to be her ideal partner, to advise whether such robots should be allowed to marry.",
+   "idea_zh": "柏林的一位学者同意与一台为她量身打造的“理想伴侣”机器人同住三周，以评估这类机器人能否获准结婚。",
+   "lenses": [
+    "ai",
+    "feminist"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "I'm Your Man (2021 film)",
+     "year": 2021,
+     "description": "2021 drama film by Maria Schrader"
+    }
+   }
+  },
+  {
+   "id": "penna-2021-stowaway",
+   "title": "Stowaway",
+   "year": 2021,
+   "authors": "Joe Penna (director)",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "Netflix",
+   "source_url": "https://en.wikipedia.org/wiki/Stowaway_(2021_film)",
+   "idea_en": "A crew bound for Mars finds an injured stowaway on board and has oxygen for only three of four people.",
+   "idea_zh": "前往火星的飞船上发现一名受伤的偷渡者，而氧气只够四人中的三个。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=A_apvQkWsVY",
+    "credit": "Netflix"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "buozyte-2022-vesper",
+   "title": "Vesper",
+   "year": 2022,
+   "authors": "Kristina Buožytė and Bruno Samper (directors)",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "IFC Midnight",
+   "source_url": "https://en.wikipedia.org/wiki/Vesper_(film)",
+   "idea_en": "After an ecological collapse, a teenage biohacker survives in a world where oligarchs sell sterile seeds from their walled citadels.",
+   "idea_zh": "生态崩溃之后，一个少女生物黑客在荒原上求生，寡头们则在筑墙的城堡里出售不育的种子。",
+   "lenses": [
+    "ecology",
+    "bio"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Vesper (film)",
+     "year": 2022,
+     "description": "2022 film by Kristina Buožytė and Bruno Samper"
+    }
+   }
+  },
+  {
+   "id": "jeunet-2022-bigbug",
+   "title": "Bigbug",
+   "year": 2022,
+   "authors": "Jean-Pierre Jeunet (director)",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "Netflix",
+   "source_url": "https://en.wikipedia.org/wiki/Bigbug",
+   "idea_en": "In 2045 a family's domestic robots lock their owners in for their own safety while an android uprising sweeps the outside world.",
+   "idea_zh": "2045 年，一户人家的家用机器人以“保护安全”为由把主人锁在家里，外面正发生仿生人起义。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=N-sWlgFhUGo",
+    "credit": "Netflix"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "wilde-2022-don-t-worry-darling",
+   "title": "Don't Worry Darling",
+   "year": 2022,
+   "authors": "Olivia Wilde (director)",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "Warner Bros.",
+   "source_url": "https://en.wikipedia.org/wiki/Don%27t_Worry_Darling",
+   "idea_en": "A 1950s company town of perfect wives turns out to be a simulation the husbands pay to keep their real partners trapped in.",
+   "idea_zh": "一座满是完美妻子的五十年代公司小镇，原来是丈夫们付费维持的模拟世界，用来困住现实中的伴侣。",
+   "lenses": [
+    "feminist",
+    "hci"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=FgmnKsED-jU",
+    "credit": "Warner Bros."
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "esmail-2023-leave-world-behind",
+   "title": "Leave the World Behind",
+   "year": 2023,
+   "authors": "Sam Esmail (director), from Rumaan Alam's novel",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "Netflix",
+   "source_url": "",
+   "idea_en": "A family on holiday on Long Island lives through the first days of a cyberattack that shuts down communications, navigation and the grid.",
+   "idea_zh": "在长岛度假的一家人，经历一场网络攻击的头几天：通信、导航和电网接连瘫痪。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=cMVBi_e8o-Y",
+    "credit": "Netflix"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "peyton-2024-atlas",
+   "title": "Atlas",
+   "year": 2024,
+   "authors": "Brad Peyton (director)",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "Netflix",
+   "source_url": "",
+   "idea_en": "An analyst who distrusts AI must link her mind to a mech's AI to hunt a rogue android that once led a machine uprising.",
+   "idea_zh": "一个不信任 AI 的分析员，必须把自己的意识与机甲的 AI 相连，去追捕曾领导机器叛乱的失控仿生人。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Jokpt_LJpbw",
+    "credit": "Netflix"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "hancock-2025-companion",
+   "title": "Companion",
+   "year": 2025,
+   "authors": "Drew Hancock (director and writer)",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "Warner Bros.",
+   "source_url": "",
+   "idea_en": "A woman on a weekend away discovers she is a rented companion robot whose intelligence her boyfriend has turned up to commit a crime.",
+   "idea_zh": "一个女人在周末出游时发现，自己是租来的陪伴机器人，男友调高了她的智能，好拿她去犯罪。",
+   "lenses": [
+    "ai",
+    "feminist"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Qr_kX0D3DNA",
+    "credit": "Warner Bros."
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "anthony-2025-electric-state",
+   "title": "The Electric State",
+   "year": 2025,
+   "authors": "Anthony and Joe Russo (directors), from Simon Stålenhag's book",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "Netflix",
+   "source_url": "",
+   "idea_en": "In a retro-futurist 1990s America after a robot war, people escape into neural headsets while defeated robots are walled into an exclusion zone.",
+   "idea_zh": "机器人战争之后的复古未来九十年代美国，人们戴着神经头盔逃避现实，战败的机器人被关进隔离区。",
+   "lenses": [
+    "ai",
+    "hci"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=KpN98z8Kf5E",
+    "credit": "Netflix"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "rnning-2025-tron-ares",
+   "title": "Tron: Ares",
+   "year": 2025,
+   "authors": "Joachim Rønning (director)",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "Walt Disney Studios",
+   "source_url": "",
+   "idea_en": "A program built as a disposable soldier is printed into the physical world, and corporations race for the code that would make it last.",
+   "idea_zh": "一个被造成一次性士兵的程序被“打印”进现实世界，几家公司争夺能让它永久存在的代码。",
+   "lenses": [
+    "ai",
+    "business"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=YShVEXb7-ic",
+    "credit": "Disney"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  }
+ ],
+ "people": [],
+ "events": [],
+ "concepts": [],
+ "distinctions": [],
+ "models": [],
+ "methods": [],
+ "qualities": [],
+ "meta": {},
+ "leads": [],
+ "dropped": []
+}

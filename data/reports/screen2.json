@@ -1,0 +1,1711 @@
+{
+ "miller-1977-traveller": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Traveller (role-playing game)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "costikyan-1984-paranoia": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Paranoia (role-playing game)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "pondsmith-1988-cyberpunk-cyberpunk-2013-cyberpunk": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Cyberpunk (role-playing game)"
+  }
+ ],
+ "weisman-1989-shadowrun": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Shadowrun"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "blankenship-1990-gurps-cyberpunk": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "GURPS Cyberpunk"
+  }
+ ],
+ "priestley-1987-warhammer-40-000": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Warhammer 40,000"
+  }
+ ],
+ "boyle-2009-eclipse-phase": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Eclipse Phase"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "garfield-2012-android-netrunner": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Android: Netrunner"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "leacock-2008-pandemic": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Pandemic (board game)"
+  },
+  {
+   "what": "youtube",
+   "spec": "Pandemic board game trailer|Z-Man Games",
+   "error": "no video from the expected channel",
+   "candidates": [
+    {
+     "id": "2iIFKh1OCTQ",
+     "title": "Pandemic - Announcement Trailer",
+     "channel": "Twin Sails Interactive"
+    },
+    {
+     "id": "nV25C4El3io",
+     "title": "Pandemic Launch Trailer",
+     "channel": "XBOX"
+    },
+    {
+     "id": "ojkScPkdgsk",
+     "title": "Pandemic - How To Play",
+     "channel": "Watch It Played"
+    },
+    {
+     "id": "8RujYMrU1w8",
+     "title": "Pandemic Legacy - Season 1 - Trailer",
+     "channel": "ZManGamesOfficial"
+    }
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "fryxelius-2016-terraforming-mars": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Terraforming Mars (board game)"
+  }
+ ],
+ "parkinsonmorgan-2019-lancer": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Lancer (role-playing game)"
+  }
+ ],
+ "braben-1984-elite": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "meretzky-1985-mind-forever-voyaging": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "wright-1990-simearth": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "SimEarth"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "meier-1991-civilization": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "cecil-1994-beneath-steel-sky": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Beneath a Steel Sky"
+  }
+ ],
+ "church-1994-system-shock": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "System Shock"
+  }
+ ],
+ "ellison-1995-i-have-no-mouth": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "I Have No Mouth, and I Must Scream (video game)"
+  }
+ ],
+ "sakaguchi-1995-chrono-trigger": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Chrono Trigger"
+  }
+ ],
+ "cain-1997-fallout": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Fallout (video game)"
+  }
+ ],
+ "newell-1998-half-life": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Half-Life (video game)"
+  }
+ ],
+ "reynolds-1999-sid-meier-s-alpha": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Sid Meier's Alpha Centauri"
+  }
+ ],
+ "spector-2000-deus-ex": [
+  {
+   "what": "page-unrelated",
+   "url": "https://www.gog.com/en/game/deus_ex",
+   "got": "Deus Ex™ GOTY Edition 50% off | GOG.COM"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kojima-2001-metal-gear-solid-2": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Metal Gear Solid 2: Sons of Liberty"
+  },
+  {
+   "what": "youtube",
+   "spec": "Metal Gear Solid 2 Sons of Liberty trailer|KONAMI|PlayStation|IGN",
+   "error": "no video from the expected channel",
+   "candidates": [
+    {
+     "id": "OBXpTMGyYXg",
+     "title": "METAL GEAR SOLID 2: SONS OF LIBERTY ( HD EDITION) TGS 2001 TRAILER",
+     "channel": "MGSmainthemeBACK"
+    },
+    {
+     "id": "URWzvrb5qII",
+     "title": "Metal Gear Solid 2 Sons of Liberty - Trailer - ECTS 2000 - PS2",
+     "channel": "PlayscopeTimeline"
+    },
+    {
+     "id": "cq6L1HV5gz4",
+     "title": "Metal Gear Solid 2 Sons of Liberty - E3 2000 Trailer - PS2",
+     "channel": "PlayscopeTimeline"
+    },
+    {
+     "id": "PjM4ZGHRqrs",
+     "title": "Metal Gear Solid 2: Sons of Liberty - 2016 Cinematic Trailer",
+     "channel": "tvdl"
+    }
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bungie-2001-halo-combat-evolved": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Halo: Combat Evolved"
+  }
+ ],
+ "rosedale-2003-second-life": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Second Life"
+  }
+ ],
+ "swift-2007-portal": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Portal (video game)"
+  }
+ ],
+ "hudson-2007-mass-effect": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Mass Effect (video game)"
+  }
+ ],
+ "wright-2008-spore": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Spore (2008 video game)"
+  }
+ ],
+ "dice-2008-mirror-s-edge": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Mirror's Edge"
+  }
+ ],
+ "persson-2011-minecraft": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Minecraft"
+  }
+ ],
+ "montreal-2011-deus-ex-human-revolution": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Deus Ex: Human Revolution"
+  }
+ ],
+ "druckmann-2013-last-us": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Last of Us"
+  }
+ ],
+ "montreal-2014-watch-dogs": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Watch Dogs (video game)"
+  }
+ ],
+ "croteam-2014-talos-principle": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Talos Principle"
+  }
+ ],
+ "creative-2014-alien-isolation": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Alien: Isolation"
+  }
+ ],
+ "games-2015-soma": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Soma (video game)"
+  }
+ ],
+ "falanghe-2015-kerbal-space-program": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Kerbal Space Program"
+  }
+ ],
+ "osmotic-2016-orwell": [
+  {
+   "what": "youtube",
+   "spec": "Orwell Keeping an Eye on You trailer|Fellow Traveller|Osmotic|GOG",
+   "error": "no video from the expected channel",
+   "candidates": [
+    {
+     "id": "RNq8T4Sfx5g",
+     "title": "Orwell: Keeping an Eye on You - Gameplay Trailer",
+     "channel": "Should You Play It?"
+    },
+    {
+     "id": "lxkp4K9_ZhU",
+     "title": "Orwell: Keeping an Eye On You Trailer - Android & iOS",
+     "channel": "GamesTrack"
+    },
+    {
+     "id": "IJeegCcbp8k",
+     "title": "Orwell Keeping an Eye On You • Launch Trailer • SW",
+     "channel": "Playscope Gaming"
+    },
+    {
+     "id": "5WP8ivGE1YY",
+     "title": "Orwell: Keeping An Eye On You - Announcement Trailer",
+     "channel": "AdventureAdvocate"
+    }
+   ]
+  }
+ ],
+ "taro-2017-nier-automata": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Nier: Automata"
+  }
+ ],
+ "arkane-2017-prey": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Prey (2017 video game)"
+  }
+ ],
+ "11-bit-2018-frostpunk": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Frostpunk"
+  }
+ ],
+ "kurvitz-2019-disco-elysium": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Disco Elysium"
+  }
+ ],
+ "kojima-2019-death-stranding": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Death Stranding"
+  }
+ ],
+ "beachum-2019-outer-wilds": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Outer Wilds"
+  }
+ ],
+ "lives-2023-terra-nil": [
+  {
+   "what": "youtube",
+   "spec": "Terra Nil launch trailer|Devolver Digital",
+   "error": "no video from the expected channel",
+   "candidates": [
+    {
+     "id": "mzVkzahcepY",
+     "title": "Terra Nil - Official Launch Trailer",
+     "channel": "GameTrailers"
+    },
+    {
+     "id": "F8eYqNNxICE",
+     "title": "Terra Nil - Reveal Trailer",
+     "channel": "DevolverDigital"
+    },
+    {
+     "id": "mhKBeFlZ0bw",
+     "title": "Terra Nil - Gameplay Trailer | Wholesome Direct 2022",
+     "channel": "DevolverDigital"
+    },
+    {
+     "id": "vwgOIPPJ-yc",
+     "title": "Terra Nil – Release Date Trailer – Nintendo Switch",
+     "channel": "Nintendo of America"
+    }
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "visitor-2024-1000xresist": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "1000xResist"
+  }
+ ],
+ "youthcat-2021-dyson-sphere-program": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Dyson Sphere Program"
+  },
+  {
+   "what": "youtube",
+   "spec": "Dyson Sphere Program trailer|Gamera Games|Dyson Sphere Program",
+   "error": "no video from the expected channel",
+   "candidates": [
+    {
+     "id": "PJ3fDcm5qaQ",
+     "title": "Dyson Sphere Program Trailer",
+     "channel": "Gamirror Games"
+    },
+    {
+     "id": "Eh-voJ3TSt8",
+     "title": "Dyson Sphere Program Release Date Announcement Trailer",
+     "channel": "Gamirror Games"
+    },
+    {
+     "id": "AVW8H7wgrSI",
+     "title": "Dyson Sphere Program: Rise of the Dark Fog - Official Release Date Announcement Trailer",
+     "channel": "GameTrailers"
+    },
+    {
+     "id": "zoqkAqZqfog",
+     "title": "Dyson Sphere Program - Gameplay Trailer Sec. 3",
+     "channel": "Gamirror Games"
+    }
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "hypergryph-2019-arknights": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Arknights"
+  }
+ ],
+ "mihoyo-2023-honkai-star-rail": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Honkai: Star Rail"
+  }
+ ],
+ "games-2016-va-11-hall-cyberpunk": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "VA-11 Hall-A"
+  }
+ ],
+ "5pb-2009-steins-gate": [
+  {
+   "what": "wiki",
+   "error": "no such Wikipedia page",
+   "title": "Steins;Gate (video game)"
+  }
+ ],
+ "tringham-2014-science-fiction-video-games": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "chang-2019-playing-nature-ecology-video": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "theremin-1920-theremin": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Theremin"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "varese-1958-poeme-electronique": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Poème électronique"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "meek-1960-i-hear-new-world": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "I Hear a New World"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ra-1962-futuristic-sounds-sun-ra": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Futuristic Sounds of Sun Ra"
+  }
+ ],
+ "grainer-1963-doctor-who-theme": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Doctor Who theme music"
+  }
+ ],
+ "oram-1962-oramics": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Oramics"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "scott-1964-soothing-sounds-baby": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "carlos-1968-switched-bach": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bowie-1972-rise-fall-ziggy-stardust": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars"
+  }
+ ],
+ "ra-1973-space-is-place-album": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Space Is the Place (album)"
+  }
+ ],
+ "kraftwerk-1974-autobahn": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Autobahn (album)"
+  }
+ ],
+ "dream-1974-phaedra": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Phaedra (album)"
+  }
+ ],
+ "parliament-1975-mothership-connection": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Mothership Connection"
+  }
+ ],
+ "upsetters-1976-super-ape": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Super Ape"
+  }
+ ],
+ "jarre-1976-oxygene": [
+  {
+   "what": "youtube",
+   "spec": "Jean-Michel Jarre Oxygene Part 4|Jean-Michel Jarre",
+   "error": "no video from the expected channel",
+   "candidates": [
+    {
+     "id": "kSIMVnPA994",
+     "title": "Jean-Michel Jarre - Oxygene, Pt. 4",
+     "channel": "Jean Michel Jarre"
+    },
+    {
+     "id": "_PycXs9LpEM",
+     "title": "Oxygene 4 - Jean Michel Jarre 1976",
+     "channel": "Matthijs van baardewijk"
+    },
+    {
+     "id": "s_SVhB-a7cc",
+     "title": "Oxygene Part 4 (extended) - Jean-Michel Jarre",
+     "channel": "maximaster 67"
+    },
+    {
+     "id": "KEZjFfk6fIQ",
+     "title": "Jean-Michel Jarre - Oxygène, Pt. 4 (2026 Remaster)",
+     "channel": "Jean Michel Jarre"
+    }
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "pistols-1977-god-save-queen": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "God Save the Queen (Sex Pistols song)"
+  }
+ ],
+ "devo-1978-q-are-we-not": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Q: Are We Not Men? A: We Are Devo!"
+  }
+ ],
+ "orchestra-1979-solid-state-survivor": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Solid State Survivor"
+  }
+ ],
+ "army-1979-are-friends-electric": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Are 'Friends' Electric?"
+  }
+ ],
+ "kraftwerk-1981-computer-world": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Computer World"
+  }
+ ],
+ "anderson-1981-o-superman": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "O Superman"
+  }
+ ],
+ "hancock-1983-rockit": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Rockit"
+  }
+ ],
+ "cybotron-1983-clear": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Clear (Cybotron song)"
+  }
+ ],
+ "500-1985-no-ufo-s": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "No UFO's"
+  }
+ ],
+ "rhythim-1987-strings-life": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Strings of Life"
+  }
+ ],
+ "may-1988-techno-new-dance-sound": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Techno! The New Dance Sound of Detroit"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "4hero-1994-parallel-universe": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Parallel Universe (4hero album)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "gerald-1995-black-secret-technology": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "goldie-1995-timeless": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Timeless (Goldie album)"
+  }
+ ],
+ "outkast-1996-atliens": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "ATLiens"
+  }
+ ],
+ "elliott-1997-rain-supa-dupa-fly": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Rain (Supa Dupa Fly)"
+  }
+ ],
+ "drexciya-1997-quest": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Quest (Drexciya album)"
+  }
+ ],
+ "radiohead-1997-ok-computer": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "OK Computer"
+  }
+ ],
+ "canada-1998-music-has-right-children": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Music Has the Right to Children"
+  }
+ ],
+ "homosapien-2000-deltron-3030": [
+  {
+   "what": "youtube",
+   "spec": "Deltron 3030 Virus|Deltron 3030",
+   "error": "no video from the expected channel",
+   "candidates": [
+    {
+     "id": "34k3GwQtbbs",
+     "title": "Virus",
+     "channel": "OfficialDELTRON"
+    },
+    {
+     "id": "ijPE7fe4XTg",
+     "title": "Deltron 3030-virus",
+     "channel": "diinero0"
+    },
+    {
+     "id": "WJaxFbdjm8c",
+     "title": "Ai Generated Music Video - Deltron 3030 - Virus",
+     "channel": "Ben Gillin"
+    },
+    {
+     "id": "0HYzv1jFbFQ",
+     "title": "Upgrade (A Baymar College College)",
+     "channel": "OfficialDELTRON"
+    }
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kode9-2006-memories-future": [
+  {
+   "what": "wiki",
+   "error": "no such Wikipedia page",
+   "title": "Memories of the Future (album)"
+  }
+ ],
+ "burial-2007-untrue": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Untrue (album)"
+  }
+ ],
+ "media-2007-hatsune-miku": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Hatsune Miku"
+  }
+ ],
+ "monae-2010-archandroid": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The ArchAndroid"
+  }
+ ],
+ "lotus-2010-cosmogramma": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Cosmogramma"
+  }
+ ],
+ "ferraro-2011-far-side-virtual": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Far Side Virtual"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "plus-2011-floral-shoppe": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Floral Shoppe"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "eno-2017-reflection": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Reflection (Brian Eno album)"
+  }
+ ],
+ "sophie-2018-oil-every-pearl-s": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Oil of Every Pearl's Un-Insides"
+  }
+ ],
+ "k-2018-pop-stars": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Pop/Stars"
+  }
+ ],
+ "herndon-2019-proto": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Proto (album)"
+  }
+ ],
+ "33emybw-2019-arthropods": [
+  {
+   "what": "page-unrelated",
+   "url": "https://svbkvlt.bandcamp.com/album/arthropods",
+   "got": "Client Challenge"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "grimes-2020-miss-anthropocene": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Miss Anthropocene"
+  }
+ ],
+ "attali-1977-noise-political-economy-music": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "toop-1995-ocean-sound-aether-talk": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "reynolds-1998-energy-flash-journey-through": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "taylor-2001-strange-sounds-music-technology": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "cope-2001-virtual-music-computer-synthesis": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "weheliye-2005-phonographies-grooves-sonic-afro": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "lewis-2000-too-many-notes-computers": [
+  {
+   "what": "crossref",
+   "error": "no Crossref match",
+   "candidates": [
+    [
+     "Too Many Notes: Computers, Complexity and Culture in\n                    <i>Voya",
+     "10.1162/096112100570585"
+    ],
+    [
+     "8461 Blood culture utilisation in a high-turnover paediatric admission unit: how",
+     "10.1136/archdischild-2025-rcpch.472"
+    ],
+    [
+     "Current Resident Work Hours: Too Many or Not Enough?",
+     "10.1001/jama.287.14.1802"
+    ]
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "dhariwal-2020-jukebox-generative-model-music": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "reynolds-2024-futuromania-electronic-dreams-desiring": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "paul-1926-amazing-stories-first-issue": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Amazing Stories"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ley-1949-conquest-space": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "giger-1977-h-r-giger-s": [
+  {
+   "what": "wiki",
+   "error": "no such Wikipedia page",
+   "title": "H. R. Giger's Necronomicon"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "foss-1978-21st-century-foss": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "mead-1979-sentinel": [
+  {
+   "what": "page-unrelated",
+   "url": "https://www.sydmead.com/",
+   "got": "Syd Mead | Visual Futurist | Official Site"
+  }
+ ],
+ "titelman-1979-art-star-wars": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "frayling-2005-ken-adam-art-production": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "beeple-2021-everydays-first-5000-days": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "okuda-1987-lcars": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "novarese-1962-eurostile": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Eurostile"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "mead-1982-spinner": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Spinner (Blade Runner)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "thorne-2014-science-interstellar": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Science of Interstellar"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "james-2015-gravitational-lensing-by-spinning": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "addey-2018-typeset-future-typography-design": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bizony-2014-making-stanley-kubrick-s": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "frayling-2015-2001-file-harry-lange": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "sammon-1996-future-noir-making-blade": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "lapointe-2017-art-soul-blade-runner": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "batylda-2020-world-cyberpunk-2077": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "sobchack-1980-screening-space-american-science": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bruno-1987-ramble-city-postmodernism-blade": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kuhn-1990-alien-zone-cultural-theory": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "neumann-1996-film-architecture-set-designs": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "albrecht-1986-designing-dreams-modern-architecture": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bukatman-1997-blade-runner": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "telotte-2001-science-fiction-film": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "person:mike-pondsmith": [
+  {
+   "what": "person-wiki",
+   "title": "Mike Pondsmith",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:will-wright": [
+  {
+   "what": "person-wiki",
+   "title": "Will Wright (game designer)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:sid-meier": [
+  {
+   "what": "person-wiki",
+   "title": "Sid Meier",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:yoko-taro": [
+  {
+   "what": "person-wiki",
+   "title": "Yoko Taro",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:robert-kurvitz": [
+  {
+   "what": "person-wiki",
+   "title": "Robert Kurvitz",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:luigi-russolo": [
+  {
+   "what": "person-wiki",
+   "title": "Luigi Russolo",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:louis-barron": [
+  {
+   "what": "person-wiki",
+   "title": "Louis and Bebe Barron",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:bebe-barron": [
+  {
+   "what": "person-wiki",
+   "title": "Bebe Barron",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:daphne-oram": [
+  {
+   "what": "person-wiki",
+   "title": "Daphne Oram",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:delia-derbyshire": [
+  {
+   "what": "person-wiki",
+   "title": "Delia Derbyshire",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:sun-ra": [
+  {
+   "what": "person-wiki",
+   "title": "Sun Ra",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:wendy-carlos": [
+  {
+   "what": "person-wiki",
+   "title": "Wendy Carlos",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:david-bowie": [
+  {
+   "what": "person-wiki",
+   "title": "David Bowie",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:george-clinton": [
+  {
+   "what": "person-wiki",
+   "title": "George Clinton (funk musician)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:lee-scratch-perry": [
+  {
+   "what": "person-wiki",
+   "title": "Lee \"Scratch\" Perry",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:ryuichi-sakamoto": [
+  {
+   "what": "person-wiki",
+   "title": "Ryuichi Sakamoto",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:juan-atkins": [
+  {
+   "what": "person-wiki",
+   "title": "Juan Atkins",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:derrick-may": [
+  {
+   "what": "person-wiki",
+   "title": "Derrick May (musician)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:jeff-mills": [
+  {
+   "what": "person-wiki",
+   "title": "Jeff Mills",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:bjork": [
+  {
+   "what": "person-wiki",
+   "title": "Björk",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:janelle-monae": [
+  {
+   "what": "person-wiki",
+   "title": "Janelle Monáe",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:holly-herndon": [
+  {
+   "what": "person-wiki",
+   "title": "Holly Herndon",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:sophie": [
+  {
+   "what": "person-wiki",
+   "title": "Sophie (musician)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:frank-r-paul": [
+  {
+   "what": "person-wiki",
+   "title": "Frank R. Paul",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:chesley-bonestell": [
+  {
+   "what": "person-wiki",
+   "title": "Chesley Bonestell",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:shigeru-komatsuzaki": [
+  {
+   "what": "person-wiki",
+   "title": "Shigeru Komatsuzaki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:robert-mccall": [
+  {
+   "what": "person-wiki",
+   "title": "Robert McCall",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:ron-cobb": [
+  {
+   "what": "person-wiki",
+   "title": "Ron Cobb",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:moebius": [
+  {
+   "what": "person-wiki",
+   "title": "Jean Giraud",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:h-r-giger": [
+  {
+   "what": "person-wiki",
+   "title": "H. R. Giger",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:douglas-trumbull": [
+  {
+   "what": "person-wiki",
+   "title": "Douglas Trumbull",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:chris-foss": [
+  {
+   "what": "person-wiki",
+   "title": "Chris Foss (illustrator)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:ben-burtt": [
+  {
+   "what": "person-wiki",
+   "title": "Ben Burtt",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:michael-okuda": [
+  {
+   "what": "born",
+   "mine": 1956,
+   "wikidata": 2000,
+   "wiki": "https://en.wikipedia.org/wiki/Michael_Okuda"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:john-underkoffler": [
+  {
+   "what": "person-wiki",
+   "title": "John Underkoffler",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:vivian-sobchack": [
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:nathan-shedroff": [
+  {
+   "what": "person-wiki",
+   "title": "Nathan Shedroff",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:christopher-noessel": [
+  {
+   "what": "person-wiki",
+   "title": "Christopher Noessel",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:hussein-chalayan": [
+  {
+   "what": "person-wiki",
+   "title": "Hussein Chalayan",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:iris-van-herpen": [
+  {
+   "what": "person-wiki",
+   "title": "Iris van Herpen",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:yoji-shinkawa": [
+  {
+   "what": "person-wiki",
+   "title": "Yoji Shinkawa",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:viktor-antonov": [
+  {
+   "what": "person-wiki",
+   "title": "Viktor Antonov",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "event:1958-bbc-radiophonic-workshop-founded": [
+  {
+   "what": "wiki",
+   "title": "BBC Radiophonic Workshop",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1956-forbidden-planet-first-all-electronic": [
+  {
+   "what": "wiki",
+   "title": "Forbidden Planet",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ]
+}

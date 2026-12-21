@@ -1,0 +1,235 @@
+{
+ "hippo-400-confessions-book-xi": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Confessions (Augustine)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kierkegaard-1844-concept-anxiety": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Concept of Anxiety"
+  }
+ ],
+ "mctaggart-1908-unreality-time": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Unreality of Time"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "berlin-1954-historical-inevitability": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "thompson-1967-time-work-discipline-industrial": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "deleuze-1968-difference-repetition": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Difference and Repetition"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "habermas-1981-modernity-versus-postmodernity": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "berman-1982-all-that-is-solid": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "All That Is Solid Melts into Air"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "derrida-1984-no-apocalypse-not-now": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "badiou-1988-being-event": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "Etre et l'événement",
+     [
+      "Alain Badiou",
+      "Oliver Feltham",
+      "Alain Badiou"
+     ],
+     1988
+    ],
+    [
+     "Logics of Worlds",
+     [
+      "Alain Badiou",
+      "Alain Badiou"
+     ],
+     2009
+    ],
+    [
+     "Badiou's 'Being and Event'",
+     [
+      "Christopher Norris"
+     ],
+     2009
+    ]
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "malabou-1996-future-hegel-plasticity-temporality": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "agamben-2008-what-is-contemporary": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "rovelli-2017-order-time": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "L'ordine del tempo",
+     [
+      "Carlo Rovelli"
+     ],
+     2017
+    ],
+    [
+     "Summary of The Order of Time; Carlo Rovelli",
+     [
+      "CityPrint"
+     ],
+     2019
+    ],
+    [
+     "Summary of Carlo Rovelli's the Order of Time",
+     [
+      "Irb Media"
+     ],
+     2022
+    ]
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "freire-1992-pedagogy-hope-reliving-pedagogy": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Pedagogy of Hope"
+  }
+ ],
+ "pels-2015-modern-times-seven-steps": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "nordmann-2007-if-then-critique-speculative": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "mitchell-2014-economentality-how-future-entered": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "dechardin-1955-phenomenon-man": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Phenomenon of Man"
+  }
+ ],
+ "zizek-2010-living-end-times": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Living in the End Times"
+  }
+ ],
+ "santos-2014-epistemologies-south-justice-against": [
+  {
+   "what": "year",
+   "mine": 2014,
+   "openlibrary": 2023,
+   "ol": "https://openlibrary.org/works/OL29048163W"
+  }
+ ],
+ "graeber-2021-dawn-everything-new-history": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Dawn of Everything"
+  }
+ ],
+ "jasanoff-2003-technologies-humility-citizen-participation": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "chakrabarty-2009-climate-history-four-theses": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "stengers-2009-catastrophic-times-resisting-coming": [
+  {
+   "what": "openlibrary",
+   "error": "no Open Library match",
+   "candidates": [
+    [
+     "In Freud's tracks",
+     [
+      "Sergio Benvenuto",
+      "Anthony Molino"
+     ],
+     2009
+    ],
+    [
+     "The anthropocene and the global environmental crisis",
+     [
+      "Clive Hamilton",
+      "Christophe Bonneuil",
+      "François Gemenne"
+     ],
+     2015
+    ]
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ]
+}

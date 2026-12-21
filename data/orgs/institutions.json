@@ -29,6 +29,1029 @@
     "licence": "© RAND Corporation, from their site",
     "source": "https://www.rand.org/"
    }
+  },
+  {
+   "id": "hudson",
+   "name": "Hudson Institute",
+   "type": "institute",
+   "fields": [
+    "institutions",
+    "futures"
+   ],
+   "based": "Washington, DC (founded at Croton-on-Hudson, New York)",
+   "based_zh": "华盛顿（创立于纽约州 Croton-on-Hudson）",
+   "url": "https://www.hudson.org/",
+   "description": "Think tank founded by Herman Kahn after he left RAND; in the 1960s and 70s it wrote long-range scenarios such as The Year 2000.",
+   "description_zh": "Herman Kahn 离开 RAND 后创办的智库；1960–70 年代撰写了《2000 年》等长期情景。",
+   "people": [
+    "Herman Kahn",
+    "Anthony J. Wiener"
+   ],
+   "founded": 1961
+  },
+  {
+   "id": "iftf",
+   "name": "Institute for the Future",
+   "type": "institute",
+   "fields": [
+    "institutions",
+    "experiential",
+    "methods"
+   ],
+   "based": "Palo Alto, California",
+   "based_zh": "加州帕洛阿尔托",
+   "url": "https://www.iftf.org/",
+   "description": "Non-profit futures research centre founded in 1968 by former RAND researchers; known for its Ten-Year Forecast, signals method and foresight games.",
+   "description_zh": "1968 年由前 RAND 研究者创办的非营利未来研究机构，以“十年预测”、信号方法与前瞻游戏著称。",
+   "people": [
+    "Olaf Helmer",
+    "Paul Baran",
+    "Jane McGonigal"
+   ],
+   "founded": 1968,
+   "image": {
+    "url": "https://www.iftf.org/images/site/_1200x630_crop_center-center_none/What-IF.png",
+    "kind": "lab",
+    "credit": "© IFTF",
+    "licence": "© IFTF, from their site",
+    "source": "https://www.iftf.org/"
+   }
+  },
+  {
+   "id": "gbn",
+   "name": "Global Business Network",
+   "type": "company",
+   "fields": [
+    "institutions",
+    "methods"
+   ],
+   "based": "Emeryville, California (1987–2013)",
+   "based_zh": "加州埃默里维尔（1987–2013）",
+   "url": "",
+   "description": "Scenario consultancy and network founded by Peter Schwartz, Stewart Brand, Jay Ogilvy and others; it spread Shell-style scenario planning to firms and governments.",
+   "description_zh": "由 Peter Schwartz、Stewart Brand、Jay Ogilvy 等人创办的情景咨询公司与网络，把壳牌式情景规划推广到企业与政府。",
+   "people": [
+    "Peter Schwartz",
+    "Stewart Brand",
+    "Jay Ogilvy",
+    "Napier Collyns",
+    "Lawrence Wilkinson"
+   ],
+   "founded": 1987,
+   "closed": 2013
+  },
+  {
+   "id": "sri",
+   "name": "SRI International",
+   "type": "institute",
+   "fields": [
+    "institutions"
+   ],
+   "based": "Menlo Park, California",
+   "based_zh": "加州门洛帕克",
+   "url": "https://www.sri.com/",
+   "description": "Research institute founded by Stanford University in 1946; its futures group produced long-range planning studies and the VALS consumer segmentation.",
+   "description_zh": "1946 年由斯坦福大学创立的研究机构；其未来研究组做过长期规划研究，并开发了 VALS 消费者分类。",
+   "founded": 1946,
+   "image": {
+    "url": "https://www.sri.com/wp-content/uploads/2023/11/about-header-1144x850-1.jpg",
+    "kind": "lab",
+    "credit": "© SRI",
+    "licence": "© SRI, from their site",
+    "source": "https://www.sri.com/"
+   }
+  },
+  {
+   "id": "iaf",
+   "name": "Institute for Alternative Futures",
+   "type": "institute",
+   "fields": [
+    "institutions",
+    "futures"
+   ],
+   "based": "Alexandria, Virginia",
+   "based_zh": "弗吉尼亚州亚历山德里亚",
+   "url": "https://www.altfutures.org/",
+   "description": "Futures institute founded in 1977 by Clement Bezold, Alvin Toffler and Jim Dator, working on health, equity and government foresight.",
+   "description_zh": "1977 年由 Clement Bezold、Alvin Toffler 与 Jim Dator 创办的未来研究所，关注健康、公平与政府前瞻。",
+   "people": [
+    "Clement Bezold",
+    "Alvin Toffler",
+    "Jim Dator"
+   ],
+   "founded": 1977
+  },
+  {
+   "id": "shell-scenarios",
+   "name": "Shell Scenarios team",
+   "type": "company",
+   "fields": [
+    "institutions",
+    "methods"
+   ],
+   "based": "London and The Hague",
+   "based_zh": "伦敦与海牙",
+   "url": "https://www.shell.com/news-and-insights/scenarios.html",
+   "description": "Shell's in-house scenario planners since the early 1970s, from Pierre Wack and Ted Newland to the energy scenarios published today.",
+   "description_zh": "壳牌自 1970 年代初以来的内部情景规划团队，从 Pierre Wack、Ted Newland 到今天公开的能源情景。",
+   "people": [
+    "Pierre Wack",
+    "Ted Newland",
+    "Arie de Geus",
+    "Angela Wilkinson"
+   ],
+   "image": {
+    "url": "https://www.shell.com/news-and-insights/scenarios/_jcr_content/root/metadata.shellimg.jpeg/1712830297916/shell-scenarios.jpeg?imwidth=1280&impolicy=amidala-image-191x100",
+    "kind": "lab",
+    "credit": "© Shell Scenarios team",
+    "licence": "© Shell Scenarios team, from their site",
+    "source": "https://www.shell.com/news-and-insights/scenarios.html"
+   }
+  },
+  {
+   "id": "ota",
+   "name": "Office of Technology Assessment",
+   "type": "government",
+   "fields": [
+    "institutions"
+   ],
+   "based": "Washington, DC (1972–1995)",
+   "based_zh": "华盛顿（1972–1995）",
+   "url": "https://ota.fas.org/",
+   "description": "The US Congress's office for assessing the consequences of technology, created in 1972 and defunded in 1995; its reports remain online.",
+   "description_zh": "美国国会评估技术后果的机构，1972 年设立，1995 年被撤销经费；其报告至今仍可在线查阅。",
+   "founded": 1972,
+   "closed": 1995
+  },
+  {
+   "id": "eduskunta-futures",
+   "name": "Committee for the Future, Parliament of Finland",
+   "type": "government",
+   "fields": [
+    "institutions"
+   ],
+   "based": "Helsinki",
+   "based_zh": "赫尔辛基",
+   "url": "https://www2.eduskunta.fi/EN/valiokunnat/tulevaisuusvaliokunta",
+   "description": "The first parliamentary committee on the future, set up in 1993 and permanent since 2000; it drafts Parliament's reply to the government's report on the future.",
+   "description_zh": "世界上第一个议会未来委员会，1993 年设立，2000 年成为常设机构，负责起草议会对政府未来报告的回应。",
+   "founded": 1993
+  },
+  {
+   "id": "sitra",
+   "name": "Sitra, the Finnish Innovation Fund",
+   "type": "institute",
+   "fields": [
+    "institutions"
+   ],
+   "based": "Helsinki",
+   "based_zh": "赫尔辛基",
+   "url": "https://www.sitra.fi/en/",
+   "description": "Independent public fund under the Finnish Parliament, founded in 1967, which publishes megatrend reports and runs national foresight work.",
+   "description_zh": "隶属芬兰议会的独立公共基金，1967 年成立，发布大趋势报告并开展国家前瞻工作。",
+   "founded": 1967,
+   "image": {
+    "url": "https://www.sitra.fi/wp-content/uploads/2025/07/rahoitus-5-1024x1024-1.jpg",
+    "kind": "lab",
+    "credit": "© Sitra",
+    "licence": "© Sitra, from their site",
+    "source": "https://www.sitra.fi/en/"
+   }
+  },
+  {
+   "id": "csf-sg",
+   "name": "Centre for Strategic Futures",
+   "type": "government",
+   "fields": [
+    "institutions"
+   ],
+   "based": "Prime Minister's Office, Singapore",
+   "based_zh": "新加坡总理公署",
+   "url": "https://www.csf.gov.sg/",
+   "description": "Singapore's government futures centre, set up in 2009 to build on the civil service's scenario planning of the 1990s and the RAHS horizon-scanning system.",
+   "description_zh": "新加坡政府的未来中心，2009 年设立，延续公务员体系 1990 年代以来的情景规划与 RAHS 地平线扫描系统。",
+   "people": [
+    "Peter Ho"
+   ],
+   "founded": 2009,
+   "image": {
+    "url": "https://isomer-user-content.by.gov.sg/460/7cf118c4-6b07-4f5b-8835-0a4195432c7e/DF%20backs.jpeg",
+    "kind": "lab",
+    "credit": "© Centre for Strategic Futures",
+    "licence": "© Centre for Strategic Futures, from their site",
+    "source": "https://www.csf.gov.sg/"
+   }
+  },
+  {
+   "id": "go-science",
+   "name": "Government Office for Science",
+   "type": "government",
+   "fields": [
+    "institutions"
+   ],
+   "based": "London",
+   "based_zh": "伦敦",
+   "url": "https://www.gov.uk/government/organisations/government-office-for-science",
+   "description": "Supports the UK Government Chief Scientific Adviser and runs the government's Foresight projects, horizon scanning and the Futures Toolkit.",
+   "description_zh": "支持英国政府首席科学顾问，负责政府的前瞻项目、地平线扫描与《未来工具包》。",
+   "founded": 2007,
+   "image": {
+    "url": "https://www.gov.uk/assets/collections/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
+    "kind": "lab",
+    "credit": "© GOV.UK",
+    "licence": "© GOV.UK, from their site",
+    "source": "https://www.gov.uk/government/organisations/government-office-for-science"
+   }
+  },
+  {
+   "id": "policy-horizons",
+   "name": "Policy Horizons Canada",
+   "type": "government",
+   "fields": [
+    "institutions"
+   ],
+   "based": "Ottawa",
+   "based_zh": "渥太华",
+   "url": "https://horizons.service.canada.ca/en/home",
+   "description": "The Government of Canada's foresight organisation, named in 2011 and grown out of the Policy Research Initiative of 1996; it publishes regular reports on emerging disruptions.",
+   "description_zh": "加拿大政府的前瞻机构，2011 年定名，前身是 1996 年的政策研究计划，定期发布新兴颠覆报告。",
+   "founded": 2011
+  },
+  {
+   "id": "wales-fg",
+   "name": "Future Generations Commissioner for Wales",
+   "type": "government",
+   "fields": [
+    "institutions",
+    "theory"
+   ],
+   "based": "Cardiff",
+   "based_zh": "卡迪夫",
+   "url": "https://www.futuregenerations.wales/",
+   "description": "The office created by the Well-being of Future Generations (Wales) Act 2015 to advise and review Welsh public bodies on long-term thinking.",
+   "description_zh": "依据 2015 年《威尔士未来世代福祉法》设立的机构，就长期思考为威尔士公共机构提供建议并进行审查。",
+   "people": [
+    "Sophie Howe",
+    "Derek Walker"
+   ],
+   "founded": 2016
+  },
+  {
+   "id": "dff",
+   "name": "Dubai Future Foundation",
+   "type": "government",
+   "fields": [
+    "institutions",
+    "experiential"
+   ],
+   "based": "Dubai",
+   "based_zh": "迪拜",
+   "url": "https://www.dubaifuture.ae/",
+   "description": "Government foundation set up in 2016 to run Dubai's foresight work, future-related programmes and the Museum of the Future.",
+   "description_zh": "2016 年设立的政府基金会，负责迪拜的前瞻工作、未来相关项目与未来博物馆。",
+   "founded": 2016,
+   "image": {
+    "url": "https://www.dubaifuture.ae/wp-content/uploads/2026/09/DFF-home.png",
+    "kind": "lab",
+    "credit": "© Dubai Future Foundation",
+    "licence": "© Dubai Future Foundation, from their site",
+    "source": "https://www.dubaifuture.ae/"
+   }
+  },
+  {
+   "id": "nistep",
+   "name": "National Institute of Science and Technology Policy (NISTEP)",
+   "type": "government",
+   "fields": [
+    "institutions",
+    "methods"
+   ],
+   "based": "Tokyo",
+   "based_zh": "东京",
+   "url": "https://www.nistep.go.jp/en/",
+   "description": "Japan's science policy institute, which runs the national Science and Technology Foresight surveys that began as Delphi studies in 1971.",
+   "description_zh": "日本的科技政策研究所，负责始于 1971 年德尔菲调查的国家科技前瞻调查。",
+   "founded": 1988
+  },
+  {
+   "id": "kistep",
+   "name": "Korea Institute of S&T Evaluation and Planning (KISTEP)",
+   "type": "government",
+   "fields": [
+    "institutions"
+   ],
+   "based": "Eumseong, South Korea",
+   "based_zh": "韩国阴城",
+   "url": "https://www.kistep.re.kr/eng/",
+   "description": "South Korea's agency for science and technology planning, which carries out the national technology foresight surveys.",
+   "description_zh": "韩国的科技规划与评估机构，负责国家技术前瞻调查。",
+   "founded": 1999
+  },
+  {
+   "id": "nafi",
+   "name": "National Assembly Futures Institute",
+   "type": "government",
+   "fields": [
+    "institutions"
+   ],
+   "based": "Seoul",
+   "based_zh": "首尔",
+   "url": "https://www.nafi.re.kr/",
+   "description": "Research institute of the Korean National Assembly, established in 2018 to provide long-term foresight to legislators.",
+   "description_zh": "韩国国会下属研究机构，2018 年设立，为立法者提供长期前瞻。",
+   "founded": 2018,
+   "image": {
+    "url": "https://nafi.re.kr/images/home/kor/user/sns_img.png",
+    "kind": "lab",
+    "credit": "© National Assembly Futures Institute",
+    "licence": "© National Assembly Futures Institute, from their site",
+    "source": "https://www.nafi.re.kr/"
+   }
+  },
+  {
+   "id": "stoa",
+   "name": "STOA, Panel for the Future of Science and Technology",
+   "type": "government",
+   "fields": [
+    "institutions"
+   ],
+   "based": "European Parliament, Brussels and Strasbourg",
+   "based_zh": "欧洲议会（布鲁塞尔与斯特拉斯堡）",
+   "url": "https://www.europarl.europa.eu/stoa/en/home/highlights",
+   "description": "The European Parliament's technology assessment and foresight body, set up in 1987.",
+   "description_zh": "欧洲议会的技术评估与前瞻机构，1987 年设立。",
+   "founded": 1987
+  },
+  {
+   "id": "tab",
+   "name": "Office of Technology Assessment at the German Bundestag (TAB)",
+   "type": "government",
+   "fields": [
+    "institutions"
+   ],
+   "based": "Berlin",
+   "based_zh": "柏林",
+   "url": "https://www.tab-beim-bundestag.de/english/",
+   "description": "Advises the German parliament on the consequences of science and technology; set up in 1990 and run by the Karlsruhe Institute of Technology.",
+   "description_zh": "为德国联邦议院提供科技后果咨询；1990 年设立，由卡尔斯鲁厄理工学院运营。",
+   "founded": 1990
+  },
+  {
+   "id": "rathenau",
+   "name": "Rathenau Instituut",
+   "type": "institute",
+   "fields": [
+    "institutions"
+   ],
+   "based": "The Hague",
+   "based_zh": "海牙",
+   "url": "https://www.rathenau.nl/en",
+   "description": "The Dutch technology assessment institute, founded in 1986, which informs parliament and public debate on science, technology and society.",
+   "description_zh": "荷兰的技术评估机构，1986 年成立，为议会与公众讨论科学、技术与社会提供信息。",
+   "founded": 1986,
+   "image": {
+    "url": "https://www.rathenau.nl/sites/default/files/2018-04/shutterstock_251435335_0.jpg",
+    "kind": "lab",
+    "credit": "© Rathenau Instituut",
+    "licence": "© Rathenau Instituut, from their site",
+    "source": "https://www.rathenau.nl/en"
+   }
+  },
+  {
+   "id": "dbt",
+   "name": "Danish Board of Technology",
+   "type": "institute",
+   "fields": [
+    "institutions",
+    "experiential"
+   ],
+   "based": "Copenhagen",
+   "based_zh": "哥本哈根",
+   "url": "https://tekno.dk/",
+   "description": "Technology assessment body founded in 1986 that pioneered consensus conferences and citizen panels on technology futures.",
+   "description_zh": "1986 年成立的技术评估机构，开创了关于技术未来的共识会议与公民小组。",
+   "founded": 1986
+  },
+  {
+   "id": "wrr",
+   "name": "Netherlands Scientific Council for Government Policy (WRR)",
+   "type": "government",
+   "fields": [
+    "institutions"
+   ],
+   "based": "The Hague",
+   "based_zh": "海牙",
+   "url": "https://www.wrr.nl/",
+   "description": "Independent advisory council founded in 1972 to give the Dutch government long-term, cross-cutting policy advice.",
+   "description_zh": "1972 年成立的独立咨询委员会，为荷兰政府提供长期、跨领域的政策建议。",
+   "founded": 1972,
+   "image": {
+    "url": "https://www.wrr.nl/openGraphImage/open-graph-image.png",
+    "kind": "lab",
+    "credit": "© Netherlands Scientific Council for Government Policy (WRR)",
+    "licence": "© Netherlands Scientific Council for Government Policy (WRR), from their site",
+    "source": "https://www.wrr.nl/"
+   }
+  },
+  {
+   "id": "france-strategie",
+   "name": "Haut-commissariat à la Stratégie et au Plan (France Stratégie)",
+   "type": "government",
+   "fields": [
+    "institutions"
+   ],
+   "based": "Paris",
+   "based_zh": "巴黎",
+   "url": "https://www.strategie-plan.gouv.fr/",
+   "description": "The French government's strategy and foresight body, descended from the Commissariat général du Plan (1946); known as France Stratégie from 2014 and by its present name since May 2025.",
+   "description_zh": "法国政府的战略与前瞻机构，源自 1946 年的计划总署；2014 年起称 France Stratégie，2025 年 5 月起改为现名。",
+   "founded": 1946
+  },
+  {
+   "id": "iffs",
+   "name": "Institute for Futures Studies",
+   "type": "institute",
+   "fields": [
+    "institutions",
+    "futures"
+   ],
+   "based": "Stockholm",
+   "based_zh": "斯德哥尔摩",
+   "url": "https://www.iffs.se/en/",
+   "description": "Independent Swedish research foundation, founded in 1987 as successor to the government's Secretariat for Futures Studies (1973).",
+   "description_zh": "瑞典的独立研究基金会，1987 年成立，前身为政府的未来研究秘书处（1973）。",
+   "founded": 1987
+  },
+  {
+   "id": "oecd-sfu",
+   "name": "OECD Strategic Foresight Unit",
+   "type": "government",
+   "fields": [
+    "institutions"
+   ],
+   "based": "Paris",
+   "based_zh": "巴黎",
+   "url": "https://www.oecd.org/en/about/programmes/strategic-foresight.html",
+   "description": "Foresight unit of the OECD secretariat; it runs the Government Foresight Community and continues the International Futures Programme begun in 1990.",
+   "description_zh": "经合组织秘书处的前瞻单位，运营政府前瞻社群，延续 1990 年开始的国际未来计划。",
+   "founded": 1990
+  },
+  {
+   "id": "eu-policy-lab",
+   "name": "EU Policy Lab (Joint Research Centre)",
+   "type": "government",
+   "fields": [
+    "institutions",
+    "speculative"
+   ],
+   "based": "Brussels and Ispra",
+   "based_zh": "布鲁塞尔与伊斯普拉",
+   "url": "https://policy-lab.ec.europa.eu/",
+   "description": "The European Commission's lab for foresight, behavioural insights and design in policy, part of the Joint Research Centre.",
+   "description_zh": "欧盟委员会的实验室，在政策中运用前瞻、行为洞察与设计，隶属联合研究中心。",
+   "image": {
+    "url": "https://policy-lab.ec.europa.eu/profiles/contrib/ewcms/modules/ewcms_seo/assets/images/ec-socialmedia-fallback.png",
+    "kind": "lab",
+    "credit": "© EU Policy Lab",
+    "licence": "© EU Policy Lab, from their site",
+    "source": "https://policy-lab.ec.europa.eu/select-language?destination=/node/1"
+   }
+  },
+  {
+   "id": "espas",
+   "name": "European Strategy and Policy Analysis System (ESPAS)",
+   "type": "government",
+   "fields": [
+    "institutions"
+   ],
+   "based": "Brussels",
+   "based_zh": "布鲁塞尔",
+   "url": "https://espas.eu/",
+   "description": "Inter-institutional foresight network of the EU institutions, publisher of the Global Trends to 2030 reports.",
+   "description_zh": "欧盟各机构间的前瞻网络，发布《Global Trends to 2030》报告。"
+  },
+  {
+   "id": "undp-gcpse",
+   "name": "UNDP Global Centre for Public Service Excellence",
+   "type": "government",
+   "fields": [
+    "institutions"
+   ],
+   "based": "Singapore",
+   "based_zh": "新加坡",
+   "url": "https://www.undp.org/policy-centre/singapore",
+   "description": "UNDP's policy centre in Singapore, which wrote the Foresight Manual (2018) for national development planners.",
+   "description_zh": "联合国开发计划署在新加坡的政策中心，为各国发展规划者编写了《前瞻手册》（2018）。"
+  },
+  {
+   "id": "un-global-pulse",
+   "name": "UN Global Pulse",
+   "type": "government",
+   "fields": [
+    "institutions"
+   ],
+   "based": "New York",
+   "based_zh": "纽约",
+   "url": "https://www.unglobalpulse.org/",
+   "description": "The UN Secretary-General's innovation lab, set up in 2009, which works on data, AI and strategic foresight across the UN system.",
+   "description_zh": "联合国秘书长的创新实验室，2009 年设立，在联合国系统中从事数据、AI 与战略前瞻工作。",
+   "founded": 2009
+  },
+  {
+   "id": "wef",
+   "name": "World Economic Forum",
+   "type": "institute",
+   "fields": [
+    "institutions"
+   ],
+   "based": "Cologny, Geneva",
+   "based_zh": "日内瓦科洛尼",
+   "url": "https://www.weforum.org/",
+   "description": "Foundation founded by Klaus Schwab in 1971, known for the Davos meeting; publishes the annual Global Risks Report.",
+   "description_zh": "Klaus Schwab 于 1971 年创办的基金会，以达沃斯年会著称，每年发布《全球风险报告》。",
+   "founded": 1971
+  },
+  {
+   "id": "nic",
+   "name": "US National Intelligence Council",
+   "type": "government",
+   "fields": [
+    "institutions"
+   ],
+   "based": "Washington, DC",
+   "based_zh": "华盛顿",
+   "url": "https://www.dni.gov/index.php/global-trends-home",
+   "description": "The US intelligence community's centre for long-range strategic analysis since 1979, author of the Global Trends reports.",
+   "description_zh": "自 1979 年以来美国情报界的长期战略分析中心，《全球趋势》报告的作者。",
+   "founded": 1979
+  },
+  {
+   "id": "ona",
+   "name": "Office of Net Assessment",
+   "type": "government",
+   "fields": [
+    "institutions"
+   ],
+   "based": "The Pentagon, Arlington, Virginia",
+   "based_zh": "弗吉尼亚州阿灵顿五角大楼",
+   "url": "",
+   "description": "The Pentagon office set up in 1973 and led by Andrew Marshall until 2015, which assessed long-term military competition with rivals.",
+   "description_zh": "五角大楼于 1973 年设立的办公室，由 Andrew Marshall 主持至 2015 年，评估与对手的长期军事竞争。",
+   "people": [
+    "Andrew Marshall"
+   ],
+   "founded": 1973
+  },
+  {
+   "id": "dcdc",
+   "name": "Development, Concepts and Doctrine Centre",
+   "type": "government",
+   "fields": [
+    "institutions"
+   ],
+   "based": "Shrivenham, United Kingdom",
+   "based_zh": "英国什里文汉姆",
+   "url": "https://www.gov.uk/government/publications/global-strategic-trends-out-to-2055",
+   "description": "The UK Ministry of Defence's think tank, author of the Global Strategic Trends series.",
+   "description_zh": "英国国防部的智库，《全球战略趋势》系列的作者。"
+  },
+  {
+   "id": "nato-act",
+   "name": "NATO Allied Command Transformation",
+   "type": "government",
+   "fields": [
+    "institutions"
+   ],
+   "based": "Norfolk, Virginia",
+   "based_zh": "弗吉尼亚州诺福克",
+   "url": "https://www.act.nato.int/",
+   "description": "NATO's strategic command for future capabilities, set up in 2003; it writes the Strategic Foresight Analysis and Future Operating Environment reports.",
+   "description_zh": "北约负责未来能力的战略司令部，2003 年设立，撰写《战略前瞻分析》与《未来作战环境》报告。",
+   "founded": 2003
+  },
+  {
+   "id": "iarpa",
+   "name": "IARPA",
+   "type": "government",
+   "fields": [
+    "institutions",
+    "methods"
+   ],
+   "based": "Washington, DC",
+   "based_zh": "华盛顿",
+   "url": "https://www.iarpa.gov/",
+   "description": "The US intelligence community's research agency, founded in 2006; its ACE forecasting tournament produced the superforecasters research.",
+   "description_zh": "美国情报界的研究机构，2006 年成立；其 ACE 预测锦标赛催生了“超级预测者”研究。",
+   "founded": 2006
+  },
+  {
+   "id": "soif",
+   "name": "School of International Futures",
+   "type": "institute",
+   "fields": [
+    "institutions"
+   ],
+   "based": "London",
+   "based_zh": "伦敦",
+   "url": "https://soif.org.uk/",
+   "description": "Foresight practice for governments and civil society, known for its work on intergenerational fairness and on government foresight systems.",
+   "description_zh": "为政府与公民社会服务的前瞻机构，以代际公平与政府前瞻体系的研究著称。",
+   "people": [
+    "Cat Tully"
+   ],
+   "image": {
+    "url": "https://soif.org.uk/app/uploads/2025/01/Website-image-1.png",
+    "kind": "lab",
+    "credit": "© School of International Futures",
+    "licence": "© School of International Futures, from their site",
+    "source": "https://soif.org.uk/"
+   }
+  },
+  {
+   "id": "zpunkt",
+   "name": "Z_punkt",
+   "type": "company",
+   "fields": [
+    "institutions"
+   ],
+   "based": "Cologne",
+   "based_zh": "科隆",
+   "url": "https://www.z-punkt.de/en/",
+   "description": "German foresight consultancy founded in 1997, working on megatrends and corporate foresight.",
+   "description_zh": "1997 年成立的德国前瞻咨询公司，从事大趋势与企业前瞻工作。",
+   "people": [
+    "Cornelia Daheim"
+   ],
+   "founded": 1997,
+   "image": {
+    "url": "https://z-punkt.de/images/startseite-z-punkt-gmbh.webp",
+    "kind": "lab",
+    "credit": "© Z_punkt",
+    "licence": "© Z_punkt, from their site",
+    "source": "https://www.z-punkt.de/en/"
+   }
+  },
+  {
+   "id": "kairos-future",
+   "name": "Kairos Future",
+   "type": "company",
+   "fields": [
+    "institutions"
+   ],
+   "based": "Stockholm",
+   "based_zh": "斯德哥尔摩",
+   "url": "https://www.kairosfuture.com/",
+   "description": "Swedish futures and strategy consultancy, founded in 1993, working on trend analysis and scenarios for companies and public bodies.",
+   "description_zh": "瑞典的未来与战略咨询公司，1993 年成立，为企业与公共机构做趋势分析与情景。",
+   "founded": 1993,
+   "image": {
+    "url": "https://www.kairosfuture.com/site/assets/files/1/start3-1.1200x630.jpg",
+    "kind": "lab",
+    "credit": "© Kairos Future",
+    "licence": "© Kairos Future, from their site",
+    "source": "https://www.kairosfuture.com/"
+   }
+  },
+  {
+   "id": "ftsg",
+   "name": "Future Today Strategy Group (Future Today Institute)",
+   "type": "company",
+   "fields": [
+    "institutions"
+   ],
+   "based": "New York",
+   "based_zh": "纽约",
+   "url": "https://ftsg.com/",
+   "description": "Amy Webb's foresight consultancy, formerly the Future Today Institute, whose annual Tech Trends Report ran for eighteen editions.",
+   "description_zh": "Amy Webb 的前瞻咨询公司，前身为 Future Today Institute，其年度《科技趋势报告》共出了十八版。",
+   "people": [
+    "Amy Webb"
+   ],
+   "image": {
+    "url": "https://ftsg.com/wp-content/uploads/2025/03/cropped-social.jpg",
+    "kind": "lab",
+    "credit": "© Future Today Strategy Group",
+    "licence": "© Future Today Strategy Group, from their site",
+    "source": "https://ftsg.com/"
+   }
+  },
+  {
+   "id": "arup-foresight",
+   "name": "Arup Foresight",
+   "type": "company",
+   "fields": [
+    "institutions"
+   ],
+   "based": "London",
+   "based_zh": "伦敦",
+   "url": "https://www.arup.com/en-us/services/foresight/",
+   "description": "The foresight team of the engineering firm Arup, known for its Drivers of Change cards on the built environment.",
+   "description_zh": "工程公司 Arup 的前瞻团队，以关于建成环境的 Drivers of Change 卡片著称。"
+  },
+  {
+   "id": "space10",
+   "name": "SPACE10",
+   "type": "lab",
+   "fields": [
+    "institutions",
+    "speculative"
+   ],
+   "based": "Copenhagen (2015–2023)",
+   "based_zh": "哥本哈根（2015–2023）",
+   "url": "https://space10.com/",
+   "description": "IKEA's research and design lab on future living, which ran from 2015 to 2023.",
+   "description_zh": "宜家关于未来生活的研究与设计实验室，2015 至 2023 年运作。",
+   "founded": 2015,
+   "closed": 2023,
+   "image": {
+    "url": "https://space10.com/images/space10-cph-hq.jpg",
+    "kind": "lab",
+    "credit": "© SPACE10",
+    "licence": "© SPACE10, from their site",
+    "source": "https://space10.com/"
+   }
+  },
+  {
+   "id": "nesta",
+   "name": "Nesta",
+   "type": "institute",
+   "fields": [
+    "institutions",
+    "experiential"
+   ],
+   "based": "London",
+   "based_zh": "伦敦",
+   "url": "https://www.nesta.org.uk/",
+   "description": "UK innovation foundation, set up in 1998, whose futures team published work on participatory futures.",
+   "description_zh": "英国创新基金会，1998 年成立，其未来团队发表了关于参与式未来的研究。",
+   "founded": 1998
+  },
+  {
+   "id": "demos-helsinki",
+   "name": "Demos Helsinki",
+   "type": "institute",
+   "fields": [
+    "institutions"
+   ],
+   "based": "Helsinki",
+   "based_zh": "赫尔辛基",
+   "url": "https://demoshelsinki.fi/",
+   "description": "Finnish think tank working on futures and governance, including on anticipatory governments.",
+   "description_zh": "芬兰智库，研究未来与治理，包括预期型政府。",
+   "image": {
+    "url": "https://demoshelsinki.fi/new/wp-content/uploads/2024/12/demos_helsinki_og_v2.jpg",
+    "kind": "lab",
+    "credit": "© Demos Helsinki",
+    "licence": "© Demos Helsinki, from their site",
+    "source": "https://demoshelsinki.fi/"
+   }
+  },
+  {
+   "id": "drc",
+   "name": "国务院发展研究中心 (Development Research Center of the State Council)",
+   "type": "government",
+   "fields": [
+    "institutions"
+   ],
+   "based": "Beijing",
+   "based_zh": "北京",
+   "url": "https://www.drc.gov.cn/",
+   "description": "The Chinese State Council's policy research body, which studies medium- and long-term development strategy.",
+   "description_zh": "中国国务院的政策研究机构，研究中长期发展战略。"
+  },
+  {
+   "id": "casted",
+   "name": "中国科学技术发展战略研究院 (CASTED)",
+   "type": "government",
+   "fields": [
+    "institutions"
+   ],
+   "based": "Beijing",
+   "based_zh": "北京",
+   "url": "http://www.casted.org.cn/",
+   "description": "The Chinese Academy of Science and Technology for Development, a research institute of the Ministry of Science and Technology that has run national technology foresight surveys.",
+   "description_zh": "中国科学技术发展战略研究院，科技部所属研究机构，开展过国家技术预测调查。"
+  },
+  {
+   "id": "casisd",
+   "name": "中国科学院科技战略咨询研究院 (CASISD)",
+   "type": "institute",
+   "fields": [
+    "institutions"
+   ],
+   "based": "Beijing",
+   "based_zh": "北京",
+   "url": "http://www.casisd.cn/",
+   "description": "The Chinese Academy of Sciences' institute for science and technology strategy, home of the Academy's technology foresight studies.",
+   "description_zh": "中国科学院科技战略咨询研究院，中科院技术预见研究的所在。"
+  },
+  {
+   "id": "tisi",
+   "name": "腾讯研究院 (Tencent Research Institute)",
+   "type": "company",
+   "fields": [
+    "institutions"
+   ],
+   "based": "Beijing and Shenzhen",
+   "based_zh": "北京与深圳",
+   "url": "https://www.tisi.org/",
+   "description": "Tencent's research institute on internet policy, law and the social effects of technology, which publishes trend and foresight reports.",
+   "description_zh": "腾讯的研究机构，研究互联网政策、法律与技术的社会影响，发布趋势与前瞻报告。"
+  },
+  {
+   "id": "damo",
+   "name": "阿里巴巴达摩院 (Alibaba DAMO Academy)",
+   "type": "lab",
+   "fields": [
+    "institutions",
+    "ai"
+   ],
+   "based": "Hangzhou",
+   "based_zh": "杭州",
+   "url": "https://damo.alibaba.com/",
+   "description": "Alibaba's research academy, founded in 2017, which publishes a yearly list of ten technology trends.",
+   "description_zh": "阿里巴巴的研究院，2017 年成立，每年发布十大科技趋势。",
+   "founded": 2017
+  },
+  {
+   "id": "cgee",
+   "name": "Centro de Gestão e Estudos Estratégicos (CGEE)",
+   "type": "government",
+   "fields": [
+    "institutions"
+   ],
+   "based": "Brasília",
+   "based_zh": "巴西利亚",
+   "url": "https://www.cgee.org.br/",
+   "description": "Brazil's centre for strategic studies in science, technology and innovation, which carries out foresight for the federal government.",
+   "description_zh": "巴西的科技创新战略研究中心，为联邦政府开展前瞻研究。"
+  },
+  {
+   "id": "ilpes",
+   "name": "ILPES (CEPAL)",
+   "type": "government",
+   "fields": [
+    "institutions"
+   ],
+   "based": "Santiago de Chile",
+   "based_zh": "智利圣地亚哥",
+   "url": "https://www.cepal.org/en/subsidiary-bodies/ilpes",
+   "description": "The Latin American and Caribbean Institute for Economic and Social Planning of the UN's CEPAL, which teaches and supports public foresight in the region.",
+   "description_zh": "联合国拉美经委会下属的拉美和加勒比经济社会规划研究所，在该地区教授并支持公共前瞻。"
+  },
+  {
+   "id": "iss-african-futures",
+   "name": "ISS African Futures & Innovation",
+   "type": "institute",
+   "fields": [
+    "institutions"
+   ],
+   "based": "Pretoria",
+   "based_zh": "比勒陀利亚",
+   "url": "https://futures.issafrica.org/",
+   "description": "Programme of the Institute for Security Studies that models long-term development scenarios for African countries with the International Futures model.",
+   "description_zh": "安全研究所的项目，用 International Futures 模型为非洲各国建立长期发展情景。"
+  },
+  {
+   "id": "cltr",
+   "name": "Centre for Long-Term Resilience",
+   "type": "institute",
+   "fields": [
+    "institutions"
+   ],
+   "based": "London",
+   "based_zh": "伦敦",
+   "url": "https://www.longtermresilience.org/",
+   "description": "UK think tank working on government preparedness for extreme risks, from pandemics to AI.",
+   "description_zh": "英国智库，研究政府如何为从大流行到 AI 的极端风险做准备。",
+   "image": {
+    "url": "https://www.longtermresilience.org/wp-content/uploads/2026/11/CLTR_Share-card_simple@2x.png",
+    "kind": "lab",
+    "credit": "© Centre for Long-Term Resilience",
+    "licence": "© Centre for Long-Term Resilience, from their site",
+    "source": "https://www.longtermresilience.org/"
+   }
+  },
+  {
+   "id": "gao-csf",
+   "name": "GAO Center for Strategic Foresight",
+   "type": "government",
+   "fields": [
+    "institutions"
+   ],
+   "based": "Washington, DC",
+   "based_zh": "华盛顿",
+   "url": "https://www.gao.gov/about/what-gao-does/center-strategic-foresight",
+   "description": "Foresight centre of the US Government Accountability Office, which scans emerging issues for Congress.",
+   "description_zh": "美国政府问责局的前瞻中心，为国会扫描新兴议题。"
+  },
+  {
+   "id": "mgi",
+   "name": "McKinsey Global Institute",
+   "type": "company",
+   "fields": [
+    "institutions"
+   ],
+   "based": "Washington, DC and elsewhere",
+   "based_zh": "华盛顿等地",
+   "url": "https://www.mckinsey.com/mgi",
+   "description": "The research arm of McKinsey & Company, founded in 1990, which publishes long-range studies of the global economy.",
+   "description_zh": "麦肯锡公司的研究部门，1990 年成立，发布关于全球经济的长期研究。",
+   "founded": 1990
+  },
+  {
+   "id": "trendwatching",
+   "name": "TrendWatching",
+   "type": "company",
+   "fields": [
+    "institutions"
+   ],
+   "based": "Amsterdam",
+   "based_zh": "阿姆斯特丹",
+   "url": "https://www.trendwatching.com/",
+   "description": "Consumer-trend agency founded in Amsterdam in 2002 by Reinier Evers; publishes trend briefings and a database of innovations.",
+   "description_zh": "2002 年由 Reinier Evers 在阿姆斯特丹创办的消费趋势机构，发布趋势简报与创新数据库。",
+   "people": [
+    "Reinier Evers"
+   ],
+   "founded": 2002,
+   "image": {
+    "url": "https://www.trendwatching.com/hubfs/trendwatching-homepage-share.jpg",
+    "kind": "lab",
+    "credit": "© TrendWatching",
+    "licence": "© TrendWatching, from their site",
+    "source": "https://www.trendwatching.com/"
+   }
+  },
+  {
+   "id": "future-laboratory",
+   "name": "The Future Laboratory",
+   "type": "company",
+   "fields": [
+    "institutions"
+   ],
+   "based": "London",
+   "based_zh": "伦敦",
+   "url": "https://www.thefuturelaboratory.com/",
+   "description": "Trend forecasting and strategic foresight consultancy launched in 2000, publisher of LS:N Global.",
+   "description_zh": "2000 年创立的趋势预测与战略前瞻咨询公司，出版 LS:N Global。",
+   "founded": 2000,
+   "image": {
+    "url": "https://www.thefuturelaboratory.com/hubfs/Dare%20to%20Know%20600x400.gif",
+    "kind": "lab",
+    "credit": "© The Future Laboratory",
+    "licence": "© The Future Laboratory, from their site",
+    "source": "https://www.thefuturelaboratory.com/"
+   }
+  },
+  {
+   "id": "ngfs",
+   "name": "Network for Greening the Financial System (NGFS)",
+   "type": "community",
+   "fields": [
+    "institutions",
+    "planetary"
+   ],
+   "based": "Paris (secretariat at the Banque de France)",
+   "based_zh": "巴黎（秘书处设于法兰西银行）",
+   "url": "https://www.ngfs.net/",
+   "description": "Network of central banks and supervisors, founded in 2017, which publishes climate scenarios for the financial system.",
+   "description_zh": "央行与监管机构网络，2017 年成立，为金融体系发布气候情景。",
+   "founded": 2017,
+   "image": {
+    "url": "https://www.ngfs.net/system/files/2024-12/ngfs_hp.png",
+    "kind": "lab",
+    "credit": "© Network for Greening the Financial System",
+    "licence": "© Network for Greening the Financial System, from their site",
+    "source": "https://www.ngfs.net/en"
+   }
+  },
+  {
+   "id": "csiro-futures",
+   "name": "CSIRO Futures",
+   "type": "government",
+   "fields": [
+    "institutions"
+   ],
+   "based": "Canberra",
+   "based_zh": "堪培拉",
+   "url": "https://www.csiro.au/en/work-with-us/services/consultancy-strategic-advice-services/csiro-futures",
+   "description": "Strategic foresight arm of Australia's national science agency, author of the Our Future World megatrends reports.",
+   "description_zh": "澳大利亚国家科学机构的战略前瞻部门，《Our Future World》大趋势报告的作者。"
+  },
+  {
+   "id": "apec-ctf",
+   "name": "APEC Center for Technology Foresight",
+   "type": "government",
+   "fields": [
+    "institutions"
+   ],
+   "based": "Bangkok",
+   "based_zh": "曼谷",
+   "url": "",
+   "description": "Regional technology foresight centre set up in 1998 under APEC, hosted in Thailand.",
+   "description_zh": "1998 年在亚太经合组织框架下设立的区域技术前瞻中心，设在泰国。",
+   "founded": 1998
   }
  ]
 }

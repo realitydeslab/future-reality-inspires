@@ -1,0 +1,457 @@
+{
+ "batch": "speculative2",
+ "orgs": [
+  {
+   "id": "superflux",
+   "name": "Superflux",
+   "type": "studio",
+   "fields": [
+    "speculative",
+    "experiential"
+   ],
+   "based": "London",
+   "based_zh": "伦敦",
+   "url": "https://superflux.in/",
+   "description": "Anab Jain and Jon Ardern's studio of speculative design and immersive future worlds, from Mitigation of Shock to Invocation for Hope.",
+   "description_zh": "Anab Jain 与 Jon Ardern 的工作室，做思辨设计与沉浸式未来世界，作品从 Mitigation of Shock 到 Invocation for Hope。",
+   "people": [
+    "Anab Jain",
+    "Jon Ardern"
+   ],
+   "founded": 2009,
+   "image": {
+    "url": "https://superflux.in/img/2026/07/SF-Social-Share-Card-1.jpg",
+    "kind": "lab",
+    "credit": "© Superflux",
+    "licence": "© Superflux, from their site",
+    "source": "https://superflux.in/"
+   }
+  },
+  {
+   "id": "extrapolation-factory",
+   "name": "The Extrapolation Factory",
+   "type": "studio",
+   "fields": [
+    "speculative",
+    "experiential"
+   ],
+   "based": "New York",
+   "based_zh": "纽约",
+   "url": "https://extrapolationfactory.com/",
+   "description": "Elliott P. Montgomery and Chris Woebken's studio for collaborative futures prototyping: 99¢ Futures, Alternative Unknowns, the Operator's Manual.",
+   "description_zh": "Elliott P. Montgomery 与 Chris Woebken 的协作式未来原型工作室：99¢ Futures、Alternative Unknowns 与《操作手册》。",
+   "people": [
+    "Elliott P. Montgomery",
+    "Chris Woebken"
+   ]
+  },
+  {
+   "id": "strange-telemetry",
+   "name": "Strange Telemetry",
+   "type": "studio",
+   "fields": [
+    "speculative"
+   ],
+   "based": "London (2014–2018)",
+   "based_zh": "伦敦（2014–2018）",
+   "url": "https://openpolicy.blog.gov.uk/2015/02/26/policy-making-through-possible-futures/",
+   "description": "Speculative design consultancy of Tobias Revell and Georgina Voss that brought speculative design into UK government foresight.",
+   "description_zh": "Tobias Revell 与 Georgina Voss 的思辨设计咨询工作室，把思辨设计带进英国政府的前瞻工作。",
+   "people": [
+    "Tobias Revell",
+    "Georgina Voss"
+   ],
+   "image": {
+    "url": "https://openpolicy.blog.gov.uk/wp-content/uploads/sites/35/2015/02/OPAN_Waterfront_19.jpg",
+    "kind": "lab",
+    "credit": "© Strange Telemetry",
+    "licence": "© Strange Telemetry, from their site",
+    "source": "https://openpolicy.blog.gov.uk/2015/02/26/policy-making-through-possible-futures/"
+   }
+  },
+  {
+   "id": "tellart",
+   "name": "Tellart",
+   "type": "studio",
+   "fields": [
+    "speculative",
+    "experiential"
+   ],
+   "based": "Providence, Amsterdam and San Francisco",
+   "based_zh": "普罗维登斯、阿姆斯特丹与旧金山",
+   "url": "https://www.tellart.com/",
+   "description": "Experience design studio that built the Museum of the Future exhibitions for the World Government Summit in Dubai.",
+   "description_zh": "体验设计工作室，为迪拜世界政府峰会搭建“未来博物馆”系列展览。",
+   "image": {
+    "url": "https://www.tellart.com/wp-content/uploads/2024/10/share_image.jpg",
+    "kind": "lab",
+    "credit": "© Tellart",
+    "licence": "© Tellart, from their site",
+    "source": "https://www.tellart.com/"
+   }
+  },
+  {
+   "id": "nonhuman-nonsense",
+   "name": "Nonhuman Nonsense",
+   "type": "studio",
+   "fields": [
+    "speculative"
+   ],
+   "based": "Stockholm",
+   "based_zh": "斯德哥尔摩",
+   "url": "https://nonhuman-nonsense.com/",
+   "description": "Research-driven design and art studio of more-than-human futures: Pink Chicken Project, Planetary Personhood.",
+   "description_zh": "以研究为导向、关注“多于人类”未来的设计与艺术工作室：Pink Chicken Project、Planetary Personhood。",
+   "image": {
+    "url": "http://static1.squarespace.com/static/591f0cd3d2b857d64548a441/t/5d974563bd39b93acdf3f262/1570194790220/showreel_frame_625_1000.jpg?format=1500w",
+    "kind": "lab",
+    "credit": "© Nonhuman Nonsense",
+    "licence": "© Nonhuman Nonsense, from their site",
+    "source": "https://nonhuman-nonsense.com/"
+   }
+  },
+  {
+   "id": "automato",
+   "name": "automato.farm",
+   "type": "studio",
+   "fields": [
+    "speculative",
+    "designfiction"
+   ],
+   "based": "Shanghai, Barcelona and London",
+   "based_zh": "上海、巴塞罗那与伦敦",
+   "url": "https://automato.farm/",
+   "description": "Simone Rebaudengo's collective for objects and design fictions about smart, learning things: Teacher of Algorithms, Objective Realities.",
+   "description_zh": "Simone Rebaudengo 的团体，做关于智能、会学习之物的物件与设计虚构：Teacher of Algorithms、Objective Realities。",
+   "people": [
+    "Simone Rebaudengo"
+   ]
+  },
+  {
+   "id": "design-earth",
+   "name": "Design Earth",
+   "type": "studio",
+   "fields": [
+    "speculative",
+    "planetary"
+   ],
+   "based": "Cambridge, Massachusetts",
+   "based_zh": "马萨诸塞州剑桥",
+   "url": "https://design-earth.org/",
+   "description": "Research practice founded in 2010 by Rania Ghosn and El Hadi Jazairy that makes the climate crisis public through drawn geostories.",
+   "description_zh": "Rania Ghosn 与 El Hadi Jazairy 于 2010 年创立的研究型实践，以图绘的“地球故事”让气候危机公之于众。",
+   "people": [
+    "Rania Ghosn",
+    "El Hadi Jazairy"
+   ],
+   "founded": 2010
+  },
+  {
+   "id": "formafantasma",
+   "name": "Formafantasma",
+   "type": "studio",
+   "fields": [
+    "speculative"
+   ],
+   "based": "Milan and Rotterdam",
+   "based_zh": "米兰与鹿特丹",
+   "url": "https://formafantasma.com/",
+   "description": "Andrea Trimarchi and Simone Farresin's research-led design studio on ecology and extraction: Ore Streams, Cambio.",
+   "description_zh": "Andrea Trimarchi 与 Simone Farresin 以研究为导向的设计工作室，关注生态与资源掠夺：Ore Streams、Cambio。",
+   "people": [
+    "Andrea Trimarchi",
+    "Simone Farresin"
+   ]
+  },
+  {
+   "id": "designed-realities",
+   "name": "Designed Realities Studio",
+   "type": "lab",
+   "fields": [
+    "speculative"
+   ],
+   "based": "The New School, New York",
+   "based_zh": "纽约新学院",
+   "url": "https://www.designedrealities.org/about",
+   "description": "Dunne & Raby's research and teaching unit at The New School, which uses design to imagine parallel worlds rather than futures.",
+   "description_zh": "Dunne 与 Raby 在新学院的研究与教学单位，用设计想象平行世界，而非未来。",
+   "people": [
+    "Anthony Dunne",
+    "Fiona Raby"
+   ]
+  },
+  {
+   "id": "sciarc-fe",
+   "name": "SCI-Arc Fiction and Entertainment",
+   "type": "lab",
+   "fields": [
+    "speculative",
+    "screen"
+   ],
+   "based": "SCI-Arc, Los Angeles",
+   "based_zh": "洛杉矶南加州建筑学院",
+   "url": "https://www.sciarc.edu/academics/postgraduate/fiction-and-entertainment",
+   "description": "Postgraduate programme founded by Liam Young that trains architects to build worlds through film, games and animation.",
+   "description_zh": "由 Liam Young 创立的研究生项目，训练建筑师借助电影、游戏与动画构建世界。",
+   "people": [
+    "Liam Young"
+   ]
+  },
+  {
+   "id": "speculative-futures",
+   "name": "Speculative Futures",
+   "type": "community",
+   "fields": [
+    "speculative",
+    "experiential"
+   ],
+   "based": "global chapters",
+   "based_zh": "全球分会",
+   "url": "https://speculativefutures.org/",
+   "description": "A global network of local meetup chapters for speculative design and futures practitioners, started by Phil Balagtas.",
+   "description_zh": "由 Phil Balagtas 发起、面向思辨设计与未来实践者的全球地方聚会网络。",
+   "people": [
+    "Phil Balagtas"
+   ]
+  },
+  {
+   "id": "speculativeedu",
+   "name": "SpeculativeEdu",
+   "type": "community",
+   "fields": [
+    "speculative"
+   ],
+   "based": "Split, Lisbon, Reykjavik and partners",
+   "based_zh": "斯普利特、里斯本、雷克雅未克等",
+   "url": "https://speculativeedu.eu/",
+   "description": "Erasmus+ project (2018–2021) that gathered speculative design teaching resources and interviews, and published Beyond Speculative Design.",
+   "description_zh": "Erasmus+ 项目（2018–2021），汇集思辨设计教学资源与访谈，出版了 Beyond Speculative Design。",
+   "people": [
+    "Ivica Mitrović",
+    "James Auger",
+    "Julian Hanna",
+    "Ingi Helgason"
+   ],
+   "founded": 2018
+  },
+  {
+   "id": "decolonising-design",
+   "name": "Decolonising Design",
+   "type": "community",
+   "fields": [
+    "speculative"
+   ],
+   "based": "online (founded 2016)",
+   "based_zh": "线上（2016 年成立）",
+   "url": "http://www.decolonisingdesign.com/",
+   "description": "Platform and group of design researchers founded in 2016 to bring decolonial thought into design studies.",
+   "description_zh": "2016 年成立的设计研究者平台与小组，把去殖民思想带入设计研究。",
+   "people": [
+    "Danah Abdulla",
+    "Ahmed Ansari",
+    "Ece Canlı",
+    "Mahmoud Keshavarz",
+    "Matthew Kiem",
+    "Pedro Oliveira",
+    "Luiza Prado",
+    "Tristan Schultz"
+   ],
+   "founded": 2016
+  },
+  {
+   "id": "uk-policy-lab",
+   "name": "Policy Lab (UK)",
+   "type": "government",
+   "fields": [
+    "speculative",
+    "institutions"
+   ],
+   "based": "London",
+   "based_zh": "伦敦",
+   "url": "https://openpolicy.blog.gov.uk/",
+   "description": "UK government lab for design-led policy making, which brought speculative design into Whitehall from 2015.",
+   "description_zh": "英国政府以设计主导政策制定的实验室，自 2015 年起把思辨设计带入政府。",
+   "founded": 2014,
+   "image": {
+    "url": "https://openpolicy.blog.gov.uk/wp-content/themes/gds-blogs/build/govuk-assets/images/govuk-opengraph-image.png",
+    "kind": "lab",
+    "credit": "© Policy Lab (UK)",
+    "licence": "© Policy Lab (UK), from their site",
+    "source": "https://openpolicy.blog.gov.uk/"
+   }
+  },
+  {
+   "id": "eu-jrc",
+   "name": "EU Policy Lab (Joint Research Centre)",
+   "type": "government",
+   "fields": [
+    "institutions",
+    "speculative"
+   ],
+   "based": "Brussels and Ispra",
+   "based_zh": "布鲁塞尔与伊斯普拉",
+   "url": "https://policy-lab.ec.europa.eu/",
+   "description": "The European Commission's lab for foresight, design and behavioural insights; its speculative work includes #Blockchain4EU.",
+   "description_zh": "欧盟委员会的前瞻、设计与行为洞察实验室，其思辨设计工作包括 #Blockchain4EU。",
+   "image": {
+    "url": "https://policy-lab.ec.europa.eu/profiles/contrib/ewcms/modules/ewcms_seo/assets/images/ec-socialmedia-fallback.png",
+    "kind": "lab",
+    "credit": "© EU Policy Lab",
+    "licence": "© EU Policy Lab, from their site",
+    "source": "https://policy-lab.ec.europa.eu/select-language?destination=/node/1"
+   }
+  },
+  {
+   "id": "pantopicon",
+   "name": "Pantopicon",
+   "type": "studio",
+   "fields": [
+    "speculative",
+    "methods"
+   ],
+   "based": "Antwerp",
+   "based_zh": "安特卫普",
+   "url": "https://pantopicon.be/",
+   "description": "Belgian foresight and design studio founded by Nik Baerten, which uses speculative design in futures work.",
+   "description_zh": "由 Nik Baerten 创立的比利时前瞻与设计工作室，在未来研究中使用思辨设计。",
+   "people": [
+    "Nik Baerten"
+   ],
+   "image": {
+    "url": "https://pantopicon.be/wp-content/themes/pantopicon/img/og-default.jpg",
+    "kind": "lab",
+    "credit": "© PANTOPICON",
+    "licence": "© PANTOPICON, from their site",
+    "source": "https://pantopicon.be/"
+   }
+  },
+  {
+   "id": "quicksand",
+   "name": "Quicksand",
+   "type": "studio",
+   "fields": [
+    "speculative"
+   ],
+   "based": "Bengaluru and Delhi",
+   "based_zh": "班加罗尔与德里",
+   "url": "https://quicksand.co.in/",
+   "description": "Indian design and research studio whose 'design of futures' work includes Decentralising Digital.",
+   "description_zh": "印度设计与研究工作室，其“未来设计”工作包括 Decentralising Digital。",
+   "image": {
+    "url": "https://quicksand.co.in/\"\"",
+    "kind": "lab",
+    "credit": "© Quicksand",
+    "licence": "© Quicksand, from their site",
+    "source": "https://quicksand.co.in/"
+   }
+  },
+  {
+   "id": "unmake-lab",
+   "name": "Unmake Lab",
+   "type": "studio",
+   "fields": [
+    "speculative",
+    "ai"
+   ],
+   "based": "Seoul",
+   "based_zh": "首尔",
+   "url": "https://en.unmakelab.org/",
+   "description": "Korean art and research collective that works with datasets, machine vision and ecological crisis.",
+   "description_zh": "韩国艺术与研究团体，处理数据集、机器视觉与生态危机。"
+  },
+  {
+   "id": "nieuwe-instituut",
+   "name": "Nieuwe Instituut",
+   "type": "museum",
+   "fields": [
+    "speculative",
+    "experiential"
+   ],
+   "based": "Rotterdam",
+   "based_zh": "鹿特丹",
+   "url": "https://nieuweinstituut.nl/en",
+   "description": "Dutch museum for architecture, design and digital culture; developed the Zoöp model and became a Zoöp in 2022.",
+   "description_zh": "荷兰建筑、设计与数字文化博物馆，发展了 Zoöp 模式，并于 2022 年自身成为 Zoöp。",
+   "image": {
+    "url": "https://cmsfiles.nieuweinstituut.nl/97_A3746_2_copy_9244e694e9.jpg",
+    "kind": "lab",
+    "credit": "© Nieuwe Instituut",
+    "licence": "© Nieuwe Instituut, from their site",
+    "source": "https://nieuweinstituut.nl/en"
+   }
+  },
+  {
+   "id": "embassy-north-sea",
+   "name": "Embassy of the North Sea",
+   "type": "community",
+   "fields": [
+    "speculative"
+   ],
+   "based": "The Hague",
+   "based_zh": "海牙",
+   "url": "https://embassyofthenorthsea.com/",
+   "description": "Founded in 2018 to represent the North Sea as a political person, learning to listen to it before speaking for it.",
+   "description_zh": "2018 年成立，把北海作为政治主体来代表：先学会倾听，再为它发声。",
+   "founded": 2018,
+   "image": {
+    "url": "https://embassyofthenorthsea.com/wp-content/uploads/2019/05/Noordzeeslak-blauw.jpg",
+    "kind": "lab",
+    "credit": "© Embassy of the North Sea",
+    "licence": "© Embassy of the North Sea, from their site",
+    "source": "https://embassyofthenorthsea.com/"
+   }
+  },
+  {
+   "id": "terra0",
+   "name": "terra0",
+   "type": "studio",
+   "fields": [
+    "speculative"
+   ],
+   "based": "Berlin",
+   "based_zh": "柏林",
+   "url": "https://terra0.org/",
+   "description": "Art and research collective founded in 2015 that proposed a self-owning forest run by smart contracts.",
+   "description_zh": "2015 年成立的艺术与研究团体，提出由智能合约运作、拥有自己的森林。",
+   "founded": 2015
+  },
+  {
+   "id": "cmu-transition",
+   "name": "Carnegie Mellon School of Design (Transition Design)",
+   "type": "lab",
+   "fields": [
+    "speculative"
+   ],
+   "based": "Pittsburgh",
+   "based_zh": "匹兹堡",
+   "url": "https://design.cmu.edu/",
+   "description": "The design school where Terry Irwin, Gideon Kossoff and Cameron Tonkinwise developed transition design and its PhD programme.",
+   "description_zh": "Terry Irwin、Gideon Kossoff 与 Cameron Tonkinwise 在此发展转型设计及其博士项目的设计学院。",
+   "people": [
+    "Terry Irwin",
+    "Gideon Kossoff",
+    "Cameron Tonkinwise"
+   ]
+  },
+  {
+   "id": "artcenter-mdp",
+   "name": "ArtCenter Media Design Practices",
+   "type": "lab",
+   "fields": [
+    "speculative"
+   ],
+   "based": "ArtCenter College of Design, Pasadena",
+   "based_zh": "帕萨迪纳艺术中心设计学院",
+   "url": "https://www.artcenter.edu/academics/graduate-degrees/media-design-practices/overview.html",
+   "description": "MFA programme in Pasadena known for critical and speculative design and design fiction.",
+   "description_zh": "帕萨迪纳的艺术硕士项目，以批判与思辨设计和设计虚构著称。",
+   "image": {
+    "url": "http://cms.artcenter.edu/image/7176/b24/0.5,0.5",
+    "kind": "lab",
+    "credit": "© ArtCenter College of Design",
+    "licence": "© ArtCenter College of Design, from their site",
+    "source": "https://www.artcenter.edu/academics/graduate-degrees/media-design-practices/overview.html"
+   }
+  }
+ ]
+}

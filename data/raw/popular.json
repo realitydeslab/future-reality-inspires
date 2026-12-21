@@ -1,0 +1,1582 @@
+{
+ "batch": "popular",
+ "works": [
+  {
+   "id": "simon-1981-ultimate-resource",
+   "title": "The Ultimate Resource",
+   "year": 1981,
+   "authors": "Julian L. Simon",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "book",
+   "venue": "Princeton University Press",
+   "source_url": "https://openlibrary.org/works/OL2961916W",
+   "idea_en": "Human ingenuity is the ultimate resource: population growth leads to more ideas, and resources become cheaper, not scarcer.",
+   "idea_zh": "人的创造力才是终极资源：人口增长带来更多想法，资源会变得更便宜，而不是更稀缺。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/441240-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Ultimate Resource (1996)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL2961916W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "The ultimate resource 2",
+     "authors": [
+      "Julian Lincoln Simon"
+     ],
+     "year": 1996,
+     "url": "https://openlibrary.org/works/OL2961916W"
+    },
+    "wiki": {
+     "title": "The Ultimate Resource",
+     "year": 1981,
+     "description": "1981 book by Julian Lincoln Simon"
+    }
+   }
+  },
+  {
+   "id": "mckibben-1989-end-nature",
+   "title": "The End of Nature",
+   "year": 1989,
+   "authors": "Bill McKibben",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "book",
+   "venue": "Random House",
+   "source_url": "https://openlibrary.org/works/OL1815627W",
+   "idea_en": "The first book on global warming for a general audience: by changing the climate, humans have ended nature as a force apart from us.",
+   "idea_zh": "第一本写给大众的全球变暖之书：人类改变了气候，也就终结了作为独立于人之力量的“自然”。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/240473-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The End of Nature (1989)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1815627W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-21"
+  },
+  {
+   "id": "gates-1995-road-ahead",
+   "title": "The Road Ahead",
+   "year": 1995,
+   "authors": "Bill Gates, Nathan Myhrvold, Peter Rinearson",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "book",
+   "venue": "Viking",
+   "source_url": "https://openlibrary.org/works/OL53676W",
+   "idea_en": "Gates foresees an 'information highway' of wallet PCs, video on demand and frictionless commerce.",
+   "idea_zh": "Gates 预见了一条“信息高速公路”：钱包式电脑、视频点播与无摩擦的商业。中译本《未来之路》。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/7867646-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Road Ahead (1995)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL53676W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-21"
+  },
+  {
+   "id": "morris-2010-why-west-rulesfor-now",
+   "title": "Why the West Rules—For Now: The Patterns of History, and What They Reveal About the Future",
+   "year": 2010,
+   "authors": "Ian Morris",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "book",
+   "venue": "Farrar, Straus and Giroux",
+   "source_url": "https://openlibrary.org/works/OL19348743W",
+   "idea_en": "A social-development index over 15,000 years predicts the East will overtake the West this century, unless collapse or singularity intervene.",
+   "idea_zh": "一套跨越一万五千年的社会发展指数预言，东方将在本世纪超越西方，除非先遭遇崩溃或奇点。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8460881-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Why the West Rules—For Now: The Patterns of History, and What They Reveal About the Future (2011)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19348743W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-21"
+  },
+  {
+   "id": "smith-2010-world-2050-four-forces",
+   "title": "The World in 2050: Four Forces Shaping Civilization's Northern Future",
+   "year": 2010,
+   "authors": "Laurence C. Smith",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "book",
+   "venue": "Dutton",
+   "source_url": "https://openlibrary.org/works/OL19333282W",
+   "idea_en": "Demography, resource demand, globalisation and climate change will shift people and power towards the northern rim countries.",
+   "idea_zh": "人口、资源需求、全球化与气候变化，将把人口与权力推向北方环极地国家。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8444300-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The World in 2050: Four Forces Shaping Civilization's Northern Future (2011)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19333282W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "harari-2011-sapiens-brief-history-humankind",
+   "title": "Sapiens: A Brief History of Humankind",
+   "year": 2011,
+   "authors": "Yuval Noah Harari",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "book",
+   "venue": "Kinneret Zmora-Bitan Dvir (Hebrew); Harvill Secker 2014",
+   "source_url": "https://openlibrary.org/works/OL17075811W",
+   "idea_en": "Shared fictions let Homo sapiens cooperate at scale; the book closes by asking whether biotechnology will end Homo sapiens.",
+   "idea_zh": "共同的虚构让智人得以大规模合作；书末追问生物技术是否会终结智人。中译本《人类简史》。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Sapiens_-_A_Brief_History_of_Humankind.jpg/1280px-Sapiens_-_A_Brief_History_of_Humankind.jpg",
+     "kind": "photo",
+     "credit": "宋世怡",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Sapiens_-_A_Brief_History_of_Humankind.jpg"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/8634250-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Sapiens: A Brief History of Humankind (2011)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL17075811W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-21"
+  },
+  {
+   "id": "lanier-2013-who-owns-future",
+   "title": "Who Owns the Future?",
+   "year": 2013,
+   "authors": "Jaron Lanier",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "book",
+   "venue": "Simon & Schuster",
+   "source_url": "https://openlibrary.org/works/OL16801714W",
+   "idea_en": "Free digital services concentrate wealth in 'siren servers'; people should be paid micro-royalties for the data they give.",
+   "idea_zh": "免费的数字服务把财富集中到“塞壬服务器”手里；人们应当为自己提供的数据获得微额版税。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8211733-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Who Owns the Future? (2013)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL16801714W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-21"
+  },
+  {
+   "id": "thiel-2014-zero-one-notes-startups",
+   "title": "Zero to One: Notes on Startups, or How to Build the Future",
+   "year": 2014,
+   "authors": "Peter Thiel, Blake Masters",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "book",
+   "venue": "Crown Business",
+   "source_url": "https://openlibrary.org/works/OL17078706W",
+   "idea_en": "Progress comes from 'definite optimism': founders who plan a specific future and build monopolies, not copies.",
+   "idea_zh": "进步来自“确定的乐观主义”：创始人规划一个具体的未来并建立垄断，而不是复制。中译本《从0到1》。",
+   "concept": "definite optimism",
+   "concept_zh": "确定的乐观主义",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9002334-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Zero to One: Notes on Startups, or How to Build the Future (2001)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL17078706W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Zero to One",
+     "authors": [
+      "Peter A. Thiel",
+      "Blake Masters"
+     ],
+     "year": 2001,
+     "url": "https://openlibrary.org/works/OL17078706W"
+    },
+    "wiki": {
+     "title": "Zero to One",
+     "year": 2014,
+     "description": "2014 book by Peter Thiel and Blake Masters"
+    }
+   }
+  },
+  {
+   "id": "kaku-2014-future-mind-scientific-quest",
+   "title": "The Future of the Mind: The Scientific Quest to Understand, Enhance, and Empower the Mind",
+   "year": 2014,
+   "authors": "Michio Kaku",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "book",
+   "venue": "Doubleday",
+   "source_url": "https://openlibrary.org/works/OL20329646W",
+   "idea_en": "Kaku forecasts telepathy by brain scan, recorded memories, brain-to-brain internet and minds uploaded or sent as laser beams.",
+   "idea_zh": "加来道雄预测：借脑扫描实现心灵感应、记忆可以录制、脑对脑的互联网，以及上传或以激光发送的心智。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8992184-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Future of the Mind: The Scientific Quest to Understand, Enhance, and Empower the Mind (2014)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20329646W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-21"
+  },
+  {
+   "id": "ford-2015-rise-robots-technology-threat",
+   "title": "Rise of the Robots: Technology and the Threat of a Jobless Future",
+   "year": 2015,
+   "authors": "Martin Ford",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "book",
+   "venue": "Basic Books",
+   "source_url": "https://openlibrary.org/works/OL19668878W",
+   "idea_en": "Automation will soon reach white-collar work, hollowing out jobs and demand unless a basic income is introduced.",
+   "idea_zh": "自动化很快会延伸到白领工作，掏空就业与需求，除非引入基本收入。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8576609-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Rise of the Robots: Technology and the Threat of a Jobless Future (1708)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19668878W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Rise of the Robots",
+     "authors": [
+      "Martin Ford"
+     ],
+     "year": 1708,
+     "url": "https://openlibrary.org/works/OL19668878W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "norberg-2016-progress-ten-reasons-look",
+   "title": "Progress: Ten Reasons to Look Forward to the Future",
+   "year": 2016,
+   "authors": "Johan Norberg",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "book",
+   "venue": "Oneworld",
+   "source_url": "https://openlibrary.org/works/OL19715103W",
+   "idea_en": "Data on food, sanitation, life expectancy, poverty, violence and freedom show the world improving, and the future likely better.",
+   "idea_zh": "粮食、卫生、预期寿命、贫困、暴力与自由的数据都显示世界在变好，未来很可能更好。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/13096557-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Progress: Ten Reasons to Look Forward to the Future (2016)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19715103W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "harari-2018-21-lessons-21st-century",
+   "title": "21 Lessons for the 21st Century",
+   "year": 2018,
+   "authors": "Yuval Noah Harari",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "book",
+   "venue": "Spiegel & Grau; Jonathan Cape",
+   "source_url": "https://openlibrary.org/works/OL17917961W",
+   "idea_en": "Present challenges (AI, bioengineering, fake news, terrorism) are reframed as lessons for staying sane amid accelerating change.",
+   "idea_zh": "把当下的挑战（人工智能、生物工程、假新闻、恐怖主义）重述为在加速变化中保持清醒的功课。中译本《今日简史》。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/10108277-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of 21 Lessons for the 21st Century (2018)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL17917961W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-21"
+  },
+  {
+   "id": "kaku-2018-future-humanity-terraforming-mars",
+   "title": "The Future of Humanity: Terraforming Mars, Interstellar Travel, Immortality, and Our Destiny Beyond Earth",
+   "year": 2018,
+   "authors": "Michio Kaku",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "book",
+   "venue": "Doubleday",
+   "source_url": "https://openlibrary.org/works/OL19730256W",
+   "idea_en": "Humanity must leave Earth: Kaku sketches terraformed Mars, starships, immortality and Type I–III civilisations.",
+   "idea_zh": "人类必须离开地球：加来道雄勾勒了地球化的火星、星际飞船、永生与 I–III 型文明。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8807416-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Future of Humanity: Terraforming Mars, Interstellar Travel, Immortality, and Our Destiny Beyond Earth (2018)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19730256W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "hawking-2018-brief-answers-big-questions",
+   "title": "Brief Answers to the Big Questions",
+   "year": 2018,
+   "authors": "Stephen Hawking",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "book",
+   "venue": "Hodder & Stoughton; Bantam",
+   "source_url": "https://openlibrary.org/works/OL19552275W",
+   "idea_en": "Hawking's last book warns that AI and climate change threaten humanity and argues we must colonise space to survive.",
+   "idea_zh": "霍金的遗作警告人工智能与气候变化威胁人类，主张必须殖民太空才能存续。中译本《十问》。",
+   "lenses": [
+    "space",
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8815165-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Brief Answers to the Big Questions (2014)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19552275W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Brief Answers to the Big Questions",
+     "authors": [
+      "Stephen Hawking"
+     ],
+     "year": 2014,
+     "url": "https://openlibrary.org/works/OL19552275W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "rees-2018-future-prospects-humanity",
+   "title": "On the Future: Prospects for Humanity",
+   "year": 2018,
+   "authors": "Martin Rees",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "book",
+   "venue": "Princeton University Press",
+   "source_url": "https://openlibrary.org/works/OL21630340W",
+   "idea_en": "The Astronomer Royal weighs biotech, AI, climate and space, arguing this century decides humanity's long-term future.",
+   "idea_zh": "英国皇家天文学家权衡生物技术、人工智能、气候与太空，认为本世纪将决定人类的长远未来。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/12397803-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of On the Future: Prospects for Humanity (2018)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL21630340W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "mckibben-2019-falter-has-human-game",
+   "title": "Falter: Has the Human Game Begun to Play Itself Out?",
+   "year": 2019,
+   "authors": "Bill McKibben",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "book",
+   "venue": "Henry Holt",
+   "source_url": "https://openlibrary.org/works/OL20157120W",
+   "idea_en": "Climate change, inequality and human-enhancement technologies threaten to shrink the 'human game' itself.",
+   "idea_zh": "气候变化、不平等与人类增强技术，正威胁着要缩小“人类这场游戏”本身。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8802209-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Falter: Has the Human Game Begun to Play Itself Out? (2019)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20157120W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-21"
+  },
+  {
+   "id": "webb-2019-big-nine-how-tech",
+   "title": "The Big Nine: How the Tech Titans and Their Thinking Machines Could Warp Humanity",
+   "year": 2019,
+   "authors": "Amy Webb",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "book",
+   "venue": "PublicAffairs",
+   "source_url": "https://openlibrary.org/works/OL20516671W",
+   "idea_en": "Nine companies in the US and China steer AI; Webb gives optimistic, pragmatic and catastrophic scenarios to 2069.",
+   "idea_zh": "美中两国的九家公司主导着人工智能；Webb 给出到 2069 年的乐观、务实与灾难三种情景。",
+   "lenses": [
+    "ai",
+    "chinese"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9167509-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Big Nine: How the Tech Titans and Their Thinking Machines Could Warp Humanity (2019)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20516671W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "mcafee-2019-more-from-less-surprising",
+   "title": "More from Less: The Surprising Story of How We Learned to Prosper Using Fewer Resources",
+   "year": 2019,
+   "authors": "Andrew McAfee",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "book",
+   "venue": "Scribner",
+   "source_url": "https://openlibrary.org/works/OL20346106W",
+   "idea_en": "Rich economies have begun to 'dematerialise', growing while using fewer resources, so growth and environment need not conflict.",
+   "idea_zh": "富裕经济体已开始“去物质化”，在增长的同时消耗更少资源，因此增长与环境未必冲突。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9011399-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of More from Less: The Surprising Story of How We Learned to Prosper Using Fewer Resources (2019)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20346106W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "diamandis-2020-future-is-faster-than",
+   "title": "The Future Is Faster Than You Think: How Converging Technologies Are Transforming Business, Industries, and Our Lives",
+   "year": 2020,
+   "authors": "Peter H. Diamandis, Steven Kotler",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "book",
+   "venue": "Simon & Schuster",
+   "source_url": "https://openlibrary.org/works/OL20647679W",
+   "idea_en": "Converging exponential technologies (AI, robotics, AR, biotech) will reinvent every industry within a decade.",
+   "idea_zh": "相互融合的指数型技术（人工智能、机器人、增强现实、生物技术）将在十年内重塑每个行业。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9279427-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Future Is Faster Than You Think: How Converging Technologies Are Transforming Business, Industries, and Our Lives (2020)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20647679W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "greene-2020-until-end-time-mind",
+   "title": "Until the End of Time: Mind, Matter, and Our Search for Meaning in an Evolving Universe",
+   "year": 2020,
+   "authors": "Brian Greene",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "book",
+   "venue": "Knopf",
+   "source_url": "https://openlibrary.org/works/OL20650151W",
+   "idea_en": "A physicist follows the universe to its far future of decay and asks what meaning minds can make before thought ends.",
+   "idea_zh": "一位物理学家追随宇宙走向衰亡的遥远未来，追问在思想终结之前，心智能创造怎样的意义。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9286997-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Until the End of Time: Mind, Matter, and Our Search for Meaning in an Evolving Universe (2020)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20650151W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "attenborough-2020-life-our-planet-my",
+   "title": "A Life on Our Planet: My Witness Statement and a Vision for the Future",
+   "year": 2020,
+   "authors": "David Attenborough, Jonnie Hughes",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "book",
+   "venue": "Ebury; with the Netflix film (2020)",
+   "source_url": "https://openlibrary.org/works/OL21691989W",
+   "idea_en": "Attenborough's 'witness statement' on biodiversity loss ends with a vision of rewilding and a stabilised population by the 2100s.",
+   "idea_zh": "Attenborough 关于生物多样性丧失的“证人陈述”，以野化与本世纪末人口稳定的愿景作结。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/10508997-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of A Life on Our Planet: My Witness Statement and a Vision for the Future (2020)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL21691989W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-21"
+  },
+  {
+   "id": "gates-2021-how-avoid-climate-disaster",
+   "title": "How to Avoid a Climate Disaster: The Solutions We Have and the Breakthroughs We Need",
+   "year": 2021,
+   "authors": "Bill Gates",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "book",
+   "venue": "Knopf",
+   "source_url": "https://openlibrary.org/works/OL21667536W",
+   "idea_en": "Getting from 51 billion tonnes of emissions to zero needs 'green premiums' cut by innovation in steel, cement, food and power.",
+   "idea_zh": "从每年 510 亿吨排放降到零，需要靠钢铁、水泥、食物与电力领域的创新压低“绿色溢价”。中译本《气候经济与人类未来》。",
+   "lenses": [
+    "ecology"
+   ],
+   "concept": "green premium",
+   "concept_zh": "绿色溢价",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/How_to_Avoid_a_Climate_Disaster_%28Bill_Gates%29.png",
+     "kind": "photo",
+     "credit": "Bill Gates",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:How_to_Avoid_a_Climate_Disaster_(Bill_Gates).png"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/10656063-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of How to Avoid a Climate Disaster: The Solutions We Have and the Breakthroughs We Need (2019)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL21667536W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "How to Avoid a Climate Disaster",
+     "authors": [
+      "Bill Gates"
+     ],
+     "year": 2019,
+     "url": "https://openlibrary.org/works/OL21667536W"
+    },
+    "wiki": {
+     "title": "How to Avoid a Climate Disaster",
+     "year": 2021,
+     "description": "2021 book by Bill Gates"
+    }
+   }
+  },
+  {
+   "id": "azhar-2021-exponential-how-accelerating-technology",
+   "title": "Exponential: How Accelerating Technology Is Leaving Us Behind and What to Do About It",
+   "year": 2021,
+   "authors": "Azeem Azhar",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "book",
+   "venue": "Random House Business (US: The Exponential Age)",
+   "source_url": "https://openlibrary.org/works/OL25014335W",
+   "idea_en": "Technologies improving exponentially open an 'exponential gap' with institutions that change only incrementally.",
+   "idea_zh": "指数级进步的技术，与只会渐进变化的制度之间，裂开了一道“指数鸿沟”。",
+   "concept": "exponential gap",
+   "concept_zh": "指数鸿沟",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/11943847-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Exponential: How Accelerating Technology Is Leaving Us Behind and What to Do About It (2021)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL25014335W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "suleyman-2023-coming-wave-technology-power",
+   "title": "The Coming Wave: Technology, Power, and the Twenty-First Century's Greatest Dilemma",
+   "year": 2023,
+   "authors": "Mustafa Suleyman, Michael Bhaskar",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "book",
+   "venue": "Crown",
+   "source_url": "https://openlibrary.org/works/OL36525720W",
+   "idea_en": "AI and synthetic biology form a wave that is hard to contain; Suleyman proposes ten steps towards 'containment'.",
+   "idea_zh": "人工智能与合成生物学构成一股难以遏制的浪潮；Suleyman 提出走向“遏制”的十个步骤。",
+   "lenses": [
+    "ai",
+    "bio"
+   ],
+   "concept": "containment",
+   "concept_zh": "遏制",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/15104845-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Coming Wave: Technology, Power, and the Twenty-First Century's Greatest Dilemma (2023)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL36525720W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "mollick-2024-co-intelligence-living-working",
+   "title": "Co-Intelligence: Living and Working with AI",
+   "year": 2024,
+   "authors": "Ethan Mollick",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "book",
+   "venue": "Portfolio",
+   "source_url": "https://openlibrary.org/works/OL37565105W",
+   "idea_en": "Treat AI as a strange co-worker: four rules for using it now, and four scenarios from 'as good as it gets' to superintelligence.",
+   "idea_zh": "把人工智能当作一位古怪的同事：给出眼下使用它的四条规则，以及从“到此为止”到超级智能的四种情景。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/15285334-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Co-Intelligence: Living and Working with AI (2024)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL37565105W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "hoffman-2025-superagency-what-could-possibly",
+   "title": "Superagency: What Could Possibly Go Right with Our AI Future",
+   "year": 2025,
+   "authors": "Reid Hoffman, Greg Beato",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "book",
+   "venue": "Authors Equity",
+   "source_url": "https://openlibrary.org/works/OL42417087W",
+   "idea_en": "A 'bloomer' case: AI broadly distributed will give individuals 'superagency', and iterative public deployment is the safest path.",
+   "idea_zh": "“绽放派”的论证：广泛分发的人工智能将赋予个人“超能动性”，而迭代式的公开部署是最安全的道路。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/14847478-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Superagency: What Could Possibly Go Right with Our AI Future (2025)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL42417087W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "youmans-1872-popular-science",
+   "title": "Popular Science",
+   "year": 1872,
+   "authors": "founded by Edward L. Youmans",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "journal",
+   "venue": "Popular Science (monthly, 1872–2021; online since)",
+   "source_url": "https://www.popsci.com/",
+   "idea_en": "For 150 years its covers showed the near future to lay readers: flying cars, home robots, atomic kitchens, cities under domes.",
+   "idea_zh": "一百五十年来，它的封面向普通读者展示近未来：飞行汽车、家用机器人、原子能厨房、穹顶下的城市。中文常译《大众科学》。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Popular_Science_Monthly_Sep_1915_cover.png/1280px-Popular_Science_Monthly_Sep_1915_cover.png",
+     "kind": "photo",
+     "credit": "The Science Press",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Popular_Science_Monthly_Sep_1915_cover.png"
+    }
+   ],
+   "verified": "page, wikipedia 2026-12-21"
+  },
+  {
+   "id": "massachusetts-technology-1899-mit-technology-review",
+   "title": "MIT Technology Review",
+   "year": 1899,
+   "authors": "Massachusetts Institute of Technology",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "journal",
+   "venue": "MIT",
+   "source_url": "https://www.technologyreview.com/",
+   "idea_en": "MIT's magazine judges which emerging technologies matter, notably through its annual '10 Breakthrough Technologies' list since 2001.",
+   "idea_zh": "麻省理工学院的杂志判断哪些新兴技术重要，尤以 2001 年起每年发布的“十大突破性技术”著称。",
+   "status": "other",
+   "images": [],
+   "verified": "page, wikipedia 2026-12-21",
+   "_check": {
+    "page_title": "MIT Technology Review",
+    "ol": null,
+    "wiki": {
+     "title": "MIT Technology Review",
+     "year": 1899,
+     "description": "Magazine about technology"
+    }
+   }
+  },
+  {
+   "id": "windsor-1902-popular-mechanics",
+   "title": "Popular Mechanics",
+   "year": 1902,
+   "authors": "founded by Henry Haven Windsor",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "journal",
+   "venue": "Hearst",
+   "source_url": "https://www.popularmechanics.com/",
+   "idea_en": "Its forecasts, from personal helicopters to the 1949 forecast that computers 'may weigh no more than 1.5 tons', are an archive of expected futures.",
+   "idea_zh": "它的种种预言——从私人直升机到 1949 年“未来的电脑也许不超过 1.5 吨重”——是一部“被期待的未来”的档案。中文常译《大众机械》。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://hips.hearstapps.com/hmg-prod/images/28d4fc71-b4c0-4e6a-898d-f59cf3d71983.jpg?crop=0.5624xw:1xh;center,top&resize=640:*",
+     "kind": "og",
+     "credit": "© Popular Mechanics",
+     "licence": "© Popular Mechanics, from the project page",
+     "source": "https://www.popularmechanics.com/"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Popular_Mechanics_Cover_Vol_1_Issue_1_11_January_1902.jpg",
+     "kind": "photo",
+     "credit": "see below",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Popular_Mechanics_Cover_Vol_1_Issue_1_11_January_1902.jpg"
+    }
+   ],
+   "verified": "page, wikipedia 2026-12-21"
+  },
+  {
+   "id": "raison-1956-new-scientist",
+   "title": "New Scientist",
+   "year": 1956,
+   "authors": "founded by Max Raison",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "journal",
+   "venue": "New Scientist Ltd, London",
+   "source_url": "https://www.newscientist.com/",
+   "idea_en": "A weekly that brings science news to the public and has run regular forecasts, such as its 1964 series 'The World in 1984'.",
+   "idea_zh": "向公众报道科学新闻的周刊，常刊出对未来的预测，例如 1964 年的系列《1984 年的世界》。",
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "New Scientist | Science news, articles, and features",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "keeton-1978-omni",
+   "title": "Omni",
+   "year": 1978,
+   "authors": "Kathy Keeton, Bob Guccione",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "journal",
+   "venue": "Omni Publications International (1978–1995)",
+   "source_url": "",
+   "idea_en": "A glossy magazine that mixed science reporting, futurism, parapsychology and fiction (Gibson's 'Burning Chrome' first appeared there).",
+   "idea_zh": "一本精装杂志，把科学报道、未来主义、超心理学与小说混在一起（Gibson 的《整垮珂萝米》首发于此）。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "sirius-1989-mondo-2000",
+   "title": "Mondo 2000",
+   "year": 1989,
+   "authors": "R. U. Sirius, Queen Mu (Alison Kennedy), Jude Milhon and others",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "journal",
+   "venue": "Fun City MegaMedia, Berkeley (1989–1998)",
+   "source_url": "",
+   "idea_en": "Cyberdelic magazine of virtual reality, smart drugs, hackers and cyberpunk that announced the digital counterculture's future.",
+   "idea_zh": "一份赛博迷幻杂志，谈虚拟现实、聪明药、黑客与赛博朋克，宣告了数字反文化的未来。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "rossetto-1993-wired",
+   "title": "Wired",
+   "year": 1993,
+   "authors": "Louis Rossetto, Jane Metcalfe",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "journal",
+   "venue": "Wired Ventures; Condé Nast since 1998",
+   "source_url": "https://www.wired.com/",
+   "idea_en": "The magazine of the digital revolution, which told readers the networked future had already arrived (and in 1997 promised 'The Long Boom').",
+   "idea_zh": "数字革命的杂志，告诉读者联网的未来已经到来（1997 年还许诺了“长繁荣”）。中文常译《连线》。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "WIRED - The Latest in Technology, Science, Culture and Business | WIRED",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "grasshoff-1972-future-shock",
+   "title": "Future Shock",
+   "year": 1972,
+   "authors": "Alexander Grasshoff (dir.); Orson Welles (narrator)",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "film",
+   "venue": "Metromedia Producers / McGraw-Hill",
+   "source_url": "",
+   "idea_en": "A documentary of Toffler's book: Welles warns that change is coming too fast for people to cope.",
+   "idea_zh": "根据 Toffler 著作拍摄的纪录片：Welles 警告变化来得太快，人们难以应付。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "beyond-television-1981-beyond-2000",
+   "title": "Beyond 2000",
+   "year": 1981,
+   "authors": "Beyond Television Productions",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "film",
+   "venue": "Seven Network / Network Ten (as Towards 2000, 1981–1984)",
+   "source_url": "",
+   "idea_en": "Australian weekly show of inventions 'that will shape the future', sold to over 100 countries.",
+   "idea_zh": "澳大利亚的每周节目，介绍“将塑造未来”的发明，卖到一百多个国家。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "guggenheim-2006-inconvenient-truth",
+   "title": "An Inconvenient Truth",
+   "year": 2006,
+   "authors": "Davis Guggenheim (dir.), Al Gore",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "film",
+   "venue": "Paramount Classics",
+   "source_url": "https://en.wikipedia.org/wiki/An_Inconvenient_Truth",
+   "idea_en": "Al Gore's slideshow projects rising seas and temperatures to bring a climate future into public debate; it won an Oscar.",
+   "idea_zh": "Al Gore 的幻灯片演讲投射出海平面与气温的上升，把气候的未来带进公共辩论，并获得奥斯卡奖。中译《难以忽视的真相》。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=huX1bmfdkyA",
+    "credit": "Paramount Pictures"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "nutshell-2022-last-human-glimpse-into",
+   "title": "The Last Human – A Glimpse Into The Far Future",
+   "year": 2022,
+   "authors": "Kurzgesagt – In a Nutshell (with Open Philanthropy)",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "video",
+   "venue": "YouTube, 28 June 2022",
+   "source_url": "https://www.youtube.com/watch?v=LEENEFaVUzU",
+   "idea_en": "If humanity survives as long as an average mammal species, over 100 trillion people are yet to be born: we are the ancients.",
+   "idea_zh": "如果人类能像一般哺乳动物物种那样延续，尚未出生的人将超过一百万亿：我们才是“古人”。",
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=LEENEFaVUzU",
+    "credit": "Kurzgesagt – In a Nutshell"
+   },
+   "images": [],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "long-now-2003-seminars-about-long-term",
+   "title": "Seminars About Long-term Thinking",
+   "year": 2003,
+   "authors": "The Long Now Foundation (host Stewart Brand)",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "project",
+   "venue": "Long Now Foundation, San Francisco",
+   "source_url": "https://longnow.org/talks/",
+   "idea_en": "A monthly public lecture series and podcast, begun with Brian Eno in 2003, on thinking in centuries and millennia.",
+   "idea_zh": "每月一次的公开讲座与播客，2003 年由 Brian Eno 开讲，主题是以百年、千年为尺度思考。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://static.longnow.org/2025/08/longnow-1200x630-social-card-020241126-5-1.png",
+     "kind": "og",
+     "credit": "© Long Now",
+     "licence": "© Long Now, from the project page",
+     "source": "https://longnow.org/talks/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "eveleth-2015-flash-forward",
+   "title": "Flash Forward",
+   "year": 2015,
+   "authors": "Rose Eveleth",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "project",
+   "venue": "podcast (2015–2021)",
+   "source_url": "https://www.flashforwardpod.com/",
+   "idea_en": "Each episode stages a possible future in audio drama, then asks experts how likely it is and what it would mean.",
+   "idea_zh": "每一集先用广播剧演出一个可能的未来，再请专家评估其可能性与意义。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.flashforwardpod.com/wp-content/uploads/2016/01/FFWD_header1_narrow.png",
+     "kind": "og",
+     "credit": "© flashforwardpod.com",
+     "licence": "© flashforwardpod.com, from the project page",
+     "source": "https://www.flashforwardpod.com/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "atmos-2018-future-hindsight",
+   "title": "Future Hindsight",
+   "year": 2018,
+   "authors": "Mila Atmos",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "project",
+   "venue": "podcast",
+   "source_url": "https://www.futurehindsight.com/",
+   "idea_en": "Conversations on civic engagement: how ordinary people can shape the future of democracy.",
+   "idea_zh": "关于公民参与的访谈：普通人如何塑造民主的未来。",
+   "status": "other",
+   "images": [
+    {
+     "url": "http://static1.squarespace.com/static/62a79a16fb9d2b6079ea14ba/t/66fb087711bb93693fec0655/1783023036073/EPISODE%2BIMAGE.jpg?format=1500w",
+     "kind": "og",
+     "credit": "© Future Hindsight",
+     "licence": "© Future Hindsight, from the project page",
+     "source": "https://www.futurehindsight.com/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "wiblin-2017-80-000-hours-podcast",
+   "title": "The 80,000 Hours Podcast",
+   "year": 2017,
+   "authors": "Rob Wiblin, Luisa Rodriguez (80,000 Hours)",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "project",
+   "venue": "80,000 Hours, Oxford",
+   "source_url": "https://80000hours.org/podcast/",
+   "idea_en": "Long interviews on the world's most pressing problems: AI risk, pandemics, longtermism and how careers can shape the long-term future.",
+   "idea_zh": "关于世界最紧迫问题的长篇访谈：AI 风险、大流行病、长期主义，以及职业选择如何影响长远未来。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://80000hours.org/wp-content/uploads/2023/12/80000HoursPodcast17March2023Revision.gif",
+     "kind": "og",
+     "credit": "© 80,000 Hours",
+     "licence": "© 80,000 Hours, from the project page",
+     "source": "https://80000hours.org/podcast/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "rushkoff-2016-team-human",
+   "title": "Team Human",
+   "year": 2016,
+   "authors": "Douglas Rushkoff",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "project",
+   "venue": "podcast",
+   "source_url": "https://www.teamhuman.fm/",
+   "idea_en": "Rushkoff's weekly podcast argues against a technology future that optimises humans out, for a humane, social one.",
+   "idea_zh": "Rushkoff 的每周播客反对把人类“优化”掉的技术未来，主张一个有人味的、社会性的未来。",
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "Rushkoff Podcast — Douglas Rushkoff",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "harris-2019-your-undivided-attention",
+   "title": "Your Undivided Attention",
+   "year": 2019,
+   "authors": "Tristan Harris, Aza Raskin (Center for Humane Technology)",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "project",
+   "venue": "podcast",
+   "source_url": "https://www.humanetech.com/podcast",
+   "idea_en": "Interviews on how attention-harvesting technology and AI reshape society, and what a humane technological future requires.",
+   "idea_zh": "访谈攫取注意力的技术与人工智能如何重塑社会，以及一个人道的技术未来需要什么。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.datocms-assets.com/160835/1751894899-cht-share-image.png",
+     "kind": "og",
+     "credit": "© Center for Humane Technology",
+     "licence": "© Center for Humane Technology, from the project page",
+     "source": "https://www.humanetech.com/podcast"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "patel-2020-dwarkesh-podcast",
+   "title": "Dwarkesh Podcast",
+   "year": 2020,
+   "authors": "Dwarkesh Patel",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "project",
+   "venue": "podcast (first as The Lunar Society)",
+   "source_url": "https://www.dwarkesh.com/",
+   "idea_en": "Long-form interviews with AI lab leaders, researchers and historians about AGI timelines and what follows.",
+   "idea_zh": "与 AI 实验室负责人、研究者和历史学家的长篇访谈，讨论通用人工智能的时间线以及之后会发生什么。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://substackcdn.com/image/fetch/$s_!QEPJ!,w_400,h_400,c_fill,f_auto,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F90fa9666-5b8b-4685-a8fb-4b64cb7e0333_1080x1080.png",
+     "kind": "og",
+     "credit": "© dwarkesh.com",
+     "licence": "© dwarkesh.com, from the project page",
+     "source": "https://www.dwarkesh.com/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "roose-2022-hard-fork",
+   "title": "Hard Fork",
+   "year": 2022,
+   "authors": "Kevin Roose, Casey Newton",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "project",
+   "venue": "The New York Times (podcast)",
+   "source_url": "",
+   "idea_en": "A weekly technology podcast that has become a main public forum on where AI and tech are taking us.",
+   "idea_zh": "一档每周科技播客，已成为讨论人工智能与科技将把我们带往何处的主要公共论坛之一。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kennedy-1962-we-choose-go-moon",
+   "title": "We choose to go to the Moon",
+   "year": 1962,
+   "authors": "John F. Kennedy",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "essay",
+   "venue": "Address at Rice University, Houston, 12 September 1962",
+   "source_url": "https://en.wikipedia.org/wiki/We_choose_to_go_to_the_Moon",
+   "idea_en": "Kennedy commits the nation to a lunar landing within the decade, 'not because they are easy, but because they are hard'.",
+   "idea_zh": "肯尼迪承诺十年内登月，“不是因为它们容易，而是因为它们困难”。",
+   "lenses": [
+    "space",
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/John_F._Kennedy_speaks_at_Rice_University.jpg/1280px-John_F._Kennedy_speaks_at_Rice_University.jpg",
+     "kind": "photo",
+     "credit": "Unknown authorUnknown author",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:John_F._Kennedy_speaks_at_Rice_University.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "asimov-1964-visit-world-s-fair",
+   "title": "Visit to the World's Fair of 2014",
+   "year": 1964,
+   "authors": "Isaac Asimov",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "essay",
+   "venue": "The New York Times, 16 August 1964",
+   "source_url": "https://archive.nytimes.com/www.nytimes.com/books/97/03/23/lifetimes/asi-v-fair.html",
+   "idea_en": "After the 1964 fair, Asimov imagines 2014: video calls, robots, self-driving cars, and a population bored by automation.",
+   "idea_zh": "看完 1964 年世博会，阿西莫夫想象 2014 年：视频通话、机器人、自动驾驶汽车，以及因自动化而百无聊赖的人们。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "Visit to the World's Fair of 2014",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "stoll-1995-why-web-won-t",
+   "title": "Why the Web Won't Be Nirvana",
+   "year": 1995,
+   "authors": "Clifford Stoll",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "essay",
+   "venue": "Newsweek, 26 February 1995",
+   "source_url": "https://www.newsweek.com/clifford-stoll-why-web-wont-be-nirvana-185306",
+   "idea_en": "A famous sceptical forecast: no online newspapers, shopping or classrooms will replace the real thing.",
+   "idea_zh": "一则著名的怀疑性预言：网上报纸、网购与网课都不会取代实物。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://assets.newsweek.com/wp-content/uploads/2025/08/207525-clifford-stoll.jpg?w=1200&crop=1",
+     "kind": "og",
+     "credit": "© Newsweek",
+     "licence": "© Newsweek, from the project page",
+     "source": "https://www.newsweek.com/clifford-stoll-why-web-wont-be-nirvana-185306"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "gates-1995-internet-tidal-wave",
+   "title": "The Internet Tidal Wave",
+   "year": 1995,
+   "authors": "Bill Gates",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "essay",
+   "venue": "internal Microsoft memo, 26 May 1995",
+   "source_url": "https://www.justice.gov/atr/cases/exhibits/20.pdf",
+   "idea_en": "Gates tells executives the Internet is 'the most important single development' since the IBM PC and redirects Microsoft towards it.",
+   "idea_zh": "Gates 告诉高管，互联网是自 IBM PC 以来“最重要的单一发展”，并据此调转微软的方向。",
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "barlow-1996-declaration-independence-cyberspace",
+   "title": "A Declaration of the Independence of Cyberspace",
+   "year": 1996,
+   "authors": "John Perry Barlow",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "essay",
+   "venue": "Davos, 8 February 1996; published by EFF",
+   "source_url": "https://www.eff.org/cyberspace-independence",
+   "idea_en": "'Governments of the Industrial World … you are not welcome among us': cyberspace imagined as a sovereign, self-governing future.",
+   "idea_zh": "“工业世界的政府们……我们不欢迎你们”：网络空间被想象为一个主权独立、自我治理的未来。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://www.eff.org/files/banner_library/barlow-og-cyberspace_0.jpg",
+     "kind": "og",
+     "credit": "© Electronic Frontier Foundation",
+     "licence": "© Electronic Frontier Foundation, from the project page",
+     "source": "https://www.eff.org/cyberspace-independence"
+    }
+   ],
+   "verified": "page, wikipedia 2026-12-21"
+  },
+  {
+   "id": "rosling-2006-best-stats-you-ve",
+   "title": "The best stats you've ever seen",
+   "year": 2006,
+   "authors": "Hans Rosling",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "video",
+   "venue": "TED2006",
+   "source_url": "https://www.ted.com/talks/hans_rosling_the_best_stats_you_ve_ever_seen",
+   "idea_en": "Animated bubble charts show developing countries converging with rich ones, overturning the image of a static 'Third World'.",
+   "idea_zh": "动态气泡图显示发展中国家正向富国趋近，推翻了“第三世界”一成不变的印象。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/91206e56-87be-4387-830b-c38f37d02d78/HansRosling_2006-embed.jpg?u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&c=1050%2C550&w=1050",
+     "kind": "og",
+     "credit": "© ted.com",
+     "licence": "© ted.com, from the project page",
+     "source": "https://www.ted.com/talks/hans_rosling_the_best_stats_you_ve_ever_seen"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "jobs-2007-iphone-introduction-keynote-macworld",
+   "title": "iPhone introduction keynote (Macworld 2007)",
+   "year": 2007,
+   "authors": "Steve Jobs (Apple)",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "video",
+   "venue": "Macworld Conference & Expo, San Francisco, 9 January 2007",
+   "source_url": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)",
+   "idea_en": "'An iPod, a phone and an internet communicator': Jobs presents the touchscreen smartphone as the future of computing.",
+   "idea_zh": "“一台 iPod、一部电话、一个互联网通讯器”：乔布斯把触屏智能手机展示为计算的未来。",
+   "lenses": [
+    "hci"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "IPhone (1st generation)",
+     "year": 2007,
+     "description": "2007 smartphone by Apple"
+    }
+   }
+  },
+  {
+   "id": "urban-2015-ai-revolution-road-superintelligence",
+   "title": "The AI Revolution: The Road to Superintelligence",
+   "year": 2015,
+   "authors": "Tim Urban",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "essay",
+   "venue": "Wait But Why",
+   "source_url": "https://waitbutwhy.com/2015/01/artificial-intelligence-revolution-1.html",
+   "idea_en": "A stick-figure blog essay that brought exponential progress, the intelligence explosion and AI risk to millions of readers.",
+   "idea_zh": "一篇配着火柴人插图的博客长文，把指数式进步、智能爆炸与 AI 风险带给了数百万读者。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://waitbutwhy.com/wp-content/uploads/2015/01/G1.jpg",
+     "kind": "og",
+     "credit": "© Wait But Why",
+     "licence": "© Wait But Why, from the project page",
+     "source": "https://waitbutwhy.com/2015/01/artificial-intelligence-revolution-1.html"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "gates-2015-next-outbreak-we-re",
+   "title": "The next outbreak? We're not ready",
+   "year": 2015,
+   "authors": "Bill Gates",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "video",
+   "venue": "TED2015",
+   "source_url": "https://www.ted.com/talks/bill_gates_the_next_outbreak_we_re_not_ready",
+   "idea_en": "After Ebola, Gates warns that a fast-spreading virus is the likeliest global catastrophe and calls for germ games and a medical reserve.",
+   "idea_zh": "埃博拉之后，Gates 警告快速传播的病毒最可能造成全球灾难，呼吁开展“病菌演习”并建立医疗后备队。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://pi.tedcdn.com/r/pe.tedcdn.com/images/ted/2c60223169fd66d3962f9f3c354081824d2914c5_2880x1620.jpg?u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&c=1050%2C550&w=1050",
+     "kind": "og",
+     "credit": "© ted.com",
+     "licence": "© ted.com, from the project page",
+     "source": "https://www.ted.com/talks/bill_gates_the_next_outbreak_we_re_not_ready"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "bostrom-2015-what-happens-when-our",
+   "title": "What happens when our computers get smarter than we are?",
+   "year": 2015,
+   "authors": "Nick Bostrom",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "video",
+   "venue": "TED2015",
+   "source_url": "https://www.ted.com/talks/nick_bostrom_what_happens_when_our_computers_get_smarter_than_we_are",
+   "idea_en": "Machine superintelligence may be the last invention humans need make, so its values must be aligned with ours beforehand.",
+   "idea_zh": "机器超级智能可能是人类需要做出的最后一项发明，因此必须事先让它的价值与我们一致。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://pi.tedcdn.com/r/pe.tedcdn.com/images/ted/a693e3148df55358b76a30436f1accb09d1e2616_2880x1620.jpg?u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&c=1050%2C550&w=1050",
+     "kind": "og",
+     "credit": "© ted.com",
+     "licence": "© ted.com, from the project page",
+     "source": "https://www.ted.com/talks/nick_bostrom_what_happens_when_our_computers_get_smarter_than_we_are"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "harris-2016-can-we-build-ai",
+   "title": "Can we build AI without losing control over it?",
+   "year": 2016,
+   "authors": "Sam Harris",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "video",
+   "venue": "TEDSummit 2016",
+   "source_url": "https://www.ted.com/talks/sam_harris_can_we_build_ai_without_losing_control_over_it",
+   "idea_en": "Harris argues that we cannot marshal an appropriate emotional response to the prospect of superintelligent AI, though we should.",
+   "idea_zh": "Harris 指出，面对超级智能 AI 的前景，我们无法调动起恰当的情绪反应，尽管我们理应如此。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/51c9b741-275c-4ea0-bb9d-11b9aa8d1165/SamHarris_2016T-embed.jpg?u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&c=1050%2C550&w=1050",
+     "kind": "og",
+     "credit": "© ted.com",
+     "licence": "© ted.com, from the project page",
+     "source": "https://www.ted.com/talks/sam_harris_can_we_build_ai_without_losing_control_over_it"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "thunberg-2019-speech-at-un-climate",
+   "title": "Speech at the UN Climate Action Summit ('How dare you')",
+   "year": 2019,
+   "authors": "Greta Thunberg",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "essay",
+   "venue": "United Nations, New York, 23 September 2019",
+   "source_url": "",
+   "idea_en": "'You have stolen my dreams and my childhood': Thunberg accuses leaders of betraying the young and their future.",
+   "idea_zh": "“你们偷走了我的梦想和童年”：Thunberg 指责领导人背叛了年轻一代及其未来。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "yudkowsky-2023-will-superintelligent-ai-end",
+   "title": "Will superintelligent AI end the world?",
+   "year": 2023,
+   "authors": "Eliezer Yudkowsky",
+   "field": "futures",
+   "sub": "popular",
+   "kind": "video",
+   "venue": "TED2023",
+   "source_url": "https://www.ted.com/talks/eliezer_yudkowsky_will_superintelligent_ai_end_the_world",
+   "idea_en": "The leading AI doomer tells a TED audience that, unless development halts, a smarter-than-human AI will most likely kill everyone.",
+   "idea_zh": "最著名的 AI 末日论者对 TED 听众说，除非停止研发，比人类更聪明的 AI 极可能杀死所有人。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/cffc3713-eca7-4c10-95a7-8cc563e50de9/EliezerYudkowsky_2023-embed.jpg?u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&c=1050%2C550&w=1050",
+     "kind": "og",
+     "credit": "© ted.com",
+     "licence": "© ted.com, from the project page",
+     "source": "https://www.ted.com/talks/eliezer_yudkowsky_will_superintelligent_ai_end_the_world"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  }
+ ],
+ "people": [],
+ "events": [],
+ "concepts": [],
+ "distinctions": [],
+ "models": [],
+ "methods": [],
+ "qualities": [],
+ "meta": {},
+ "leads": [],
+ "dropped": []
+}

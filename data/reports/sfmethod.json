@@ -1,15 +1,5 @@
 {
- "johnson-2011-science-fiction-prototyping-designing": [
-  {
-   "what": "no-visual"
-  }
- ],
  "johnson-2009-science-fiction-prototypes-how": [
-  {
-   "what": "no-visual"
-  }
- ],
- "johnson-2021-threatcasting": [
   {
    "what": "no-visual"
   }
@@ -17,8 +7,18 @@
  "singer-2015-ghost-fleet-novel-next": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "Ghost Fleet (novel)"
+  }
+ ],
+ "vanatta-2019-threatcasting-framework-process-model": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "zhang-2014-using-science-fiction-prototyping": [
+  {
+   "what": "no-visual"
   }
  ],
  "graham-2013-exploring-business-visions-using": [
@@ -79,31 +79,11 @@
  "shaw-2017-fiction-as-method": [
   {
    "what": "openlibrary",
-   "error": "no Open Library match",
-   "candidates": [
-    [
-     "Macbeth",
-     [
-      "William Shakespeare"
-     ],
-     1508
-    ],
-    [
-     "Romeo and Juliet, 1750",
-     [
-      "William Shakespeare"
-     ],
-     1750
-    ],
-    [
-     "Mass communication research methods",
-     [
-      "Anders Hansen"
-     ],
-     2009
-    ]
-   ]
-  },
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  }
+ ],
+ "slate-2017-future-tense-fiction": [
   {
    "what": "no-visual"
   }
@@ -111,21 +91,24 @@
  "berg-2019-future-tense-fiction-stories": [
   {
    "what": "openlibrary",
-   "error": "no Open Library match",
-   "candidates": []
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  }
+ ],
+ "microsoft-2015-microsoft-future-visions": [
+  {
+   "what": "year",
+   "mine": 2015,
+   "openlibrary": 1990,
+   "ol": "https://openlibrary.org/works/OL8745928W"
+  },
+  {
+   "what": "no-visual"
   }
  ],
  "xprize-2017-xprize-science-fiction-advisory": [
   {
    "what": "no-visual"
-  }
- ],
- "ghalayini-2019-palestine-100-stories-from": [
-  {
-   "what": "year",
-   "mine": 2019,
-   "openlibrary": 2021,
-   "ol": "https://openlibrary.org/works/OL24530859W"
   }
  ],
  "rahwan-2025-science-fiction-science-method": [
@@ -253,17 +236,7 @@
    "what": "no-visual"
   }
  ],
- "ahn-2014-short-long-term-effects": [
-  {
-   "what": "no-visual"
-  }
- ],
  "slater-2016-enhancing-our-lives-with": [
-  {
-   "what": "no-visual"
-  }
- ],
- "markowitz-2018-immersive-virtual-reality-field": [
   {
    "what": "no-visual"
   }
@@ -392,7 +365,7 @@
   {
    "what": "person-wiki",
    "title": "P. W. Singer",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "what": "no-portrait"
@@ -402,7 +375,7 @@
   {
    "what": "person-wiki",
    "title": "August Cole",
-   "error": "no such Wikipedia page"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "what": "no-portrait"
@@ -412,7 +385,7 @@
   {
    "what": "person-wiki",
    "title": "Ed Finn",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "what": "no-portrait"
@@ -422,16 +395,6 @@
   {
    "what": "person-wiki",
    "title": "Henry Gee",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
-  },
-  {
-   "what": "no-portrait"
-  }
- ],
- "person:karl-schroeder": [
-  {
-   "what": "person-wiki",
-   "title": "Karl Schroeder",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
@@ -440,30 +403,10 @@
  ],
  "person:madeline-ashby": [
   {
-   "what": "person-wiki",
-   "title": "Madeline Ashby",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
    "what": "no-portrait"
   }
  ],
  "person:arlan-andrews": [
-  {
-   "what": "person-wiki",
-   "title": "Arlan Andrews",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
-  },
-  {
-   "what": "no-portrait"
-  }
- ],
- "person:iyad-rahwan": [
-  {
-   "what": "person-wiki",
-   "title": "Iyad Rahwan",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
-  },
   {
    "what": "no-portrait"
   }
@@ -492,7 +435,7 @@
   {
    "what": "person-wiki",
    "title": "Nils Köbis",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "what": "no-portrait"
@@ -502,7 +445,7 @@
   {
    "what": "person-wiki",
    "title": "Jeremy Bailenson",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "what": "no-portrait"
@@ -512,7 +455,7 @@
   {
    "what": "person-wiki",
    "title": "Vic Callaghan",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "what": "no-portrait"

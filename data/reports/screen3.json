@@ -1,0 +1,430 @@
+{
+ "brooker-2011-fifteen-million-merits-black": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "armstrong-2011-entire-history-you-black": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "brooker-2013-be-right-back-black": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Be Right Back"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "brooker-2013-white-bear-black-mirror": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "White Bear (Black Mirror)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "brooker-2013-waldo-moment-black-mirror": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Waldo Moment"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "brooker-2014-white-christmas-black-mirror": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "White Christmas (Black Mirror)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "brooker-2016-nosedive-black-mirror": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Nosedive (Black Mirror)"
+  }
+ ],
+ "brooker-2016-playtest-black-mirror": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Playtest (Black Mirror)"
+  }
+ ],
+ "brooker-2019-striking-vipers-black-mirror": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Striking Vipers"
+  }
+ ],
+ "brooker-2019-rachel-jack-ashley-too": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Rachel, Jack and Ashley Too"
+  }
+ ],
+ "brooker-2023-joan-is-awful-black": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Joan Is Awful"
+  }
+ ],
+ "brooker-2023-beyond-sea-black-mirror": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Beyond the Sea (Black Mirror)"
+  }
+ ],
+ "brooker-2025-common-people-black-mirror": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Common People (Black Mirror)"
+  }
+ ],
+ "wilson-2019-sonnie-s-edge-love": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "maldonado-2019-three-robots-love-death": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "balson-2019-suits-love-death-robots": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "maldonado-2019-when-yogurt-took-over": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "berelle-2019-beyond-aquila-rift-love": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "yeo-2019-helping-hand-love-death": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "chen-2019-lucky-13-love-death": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "valley-2019-zima-blue-love-death": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "shushko-2019-blindspot-love-death-robots": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "miller-2019-ice-age-love-death": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "dept-2021-automated-customer-service-love": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "valley-2021-ice-love-death-robots": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "nelson-2021-pop-squad-love-death": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "berelle-2021-snow-desert-love-death": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "beaty-2021-life-hutch-love-death": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "osborne-2022-three-robots-exit-strategies": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "dean-2022-very-pulse-machine-love": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "miller-2022-swarm-love-death-robots": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "stevens-2022-mason-s-rats-love": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "nelson-2025-spider-rose-love-death": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "valley-2025-400-boys-love-death": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "osborne-2025-other-large-thing-love": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "miller-2025-golgotha-love-death-robots": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "miller-2025-screaming-tyrannosaur-love-death": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "osborne-2025-smart-appliances-stupid-owners": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "nolan-2011-person-interest": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "barry-2012-continuum": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "wyman-2013-almost-human": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "pastor-2016-incorporated": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Incorporated (TV series)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "moore-2017-philip-k-dick-s": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Electric Dreams (2017 TV series)"
+  }
+ ],
+ "elsley-2018-kiss-me-first": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Kiss Me First (TV series)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "somerville-2018-maniac": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Maniac (miniseries)"
+  }
+ ],
+ "fouche-2019-osmosis": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Osmosis (TV series)"
+  }
+ ],
+ "powell-2019-feed": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Feed (British TV series)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "coto-2020-next": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "lee-2021-made-love": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "jinmin-2024-goodbye-earth": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Goodbye Earth"
+  }
+ ],
+ "robbins-2024-sunny": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Sunny (TV series)"
+  }
+ ],
+ "fogelman-2025-paradise": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Paradise (2025 TV series)"
+  }
+ ],
+ "weitz-2025-murderbot": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Murderbot (TV series)"
+  }
+ ],
+ "hawley-2025-alien-earth": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Alien: Earth"
+  }
+ ],
+ "tyldum-2016-passengers": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Passengers (2016 film)"
+  }
+ ],
+ "earl-2018-prospect": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Prospect (film)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "rodriguez-2019-alita-battle-angel": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Alita: Battle Angel"
+  }
+ ],
+ "rothery-2020-archive": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Archive (film)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "clooney-2020-midnight-sky": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Midnight Sky"
+  }
+ ],
+ "levy-2021-free-guy": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Free Guy"
+  }
+ ],
+ "schrader-2021-ich-bin-dein-mensch": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "buozyte-2022-vesper": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "esmail-2023-leave-world-behind": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Leave the World Behind (film)"
+  }
+ ],
+ "peyton-2024-atlas": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Atlas (2024 film)"
+  }
+ ],
+ "hancock-2025-companion": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Companion (film)"
+  }
+ ],
+ "anthony-2025-electric-state": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Electric State (film)"
+  }
+ ],
+ "rnning-2025-tron-ares": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Tron: Ares"
+  }
+ ]
+}

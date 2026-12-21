@@ -11,8 +11,8 @@
    "kind": "essay",
    "venue": "UK Government Office for Science",
    "source_url": "https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts",
-   "idea_en": "The UK civil service manual of horizon scanning, Delphi, scenarios, Three Horizons and visioning, written for policy teams with no foresight training.",
-   "idea_zh": "英国公务员体系的前瞻手册：地平线扫描、德尔菲、情景、三地平线与愿景构建，写给没有前瞻训练的政策团队。",
+   "idea_en": "The UK civil service manual of horizon scanning, Delphi, scenarios, Three Horizons and visioning for policy teams; a second edition followed in 2024.",
+   "idea_zh": "英国公务员体系的前瞻手册：地平线扫描、德尔菲、情景、三地平线与愿景构建；2024 年出版第二版。",
    "also": [
     "methods"
    ],
@@ -24,7 +24,7 @@
     "start"
    ],
    "images": [],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "Futures toolkit for policymakers and analysts - GOV.UK",
     "ol": null,
@@ -57,7 +57,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "Well-being of Future Generations (Wales) Act 2015",
     "ol": null,
@@ -84,7 +84,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "page(bot-wall) 2026-12-18",
+   "verified": "page(bot-wall) 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -122,7 +122,7 @@
      "source": "https://www.nesta.org.uk/report/our-futures-people-people/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "congress-1972-technology-assessment-act-1972",
@@ -144,7 +144,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "Office of Technology Assessment Archive",
     "ol": null,
@@ -176,7 +176,7 @@
      "source": "https://openlibrary.org/works/OL3243946W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "uk-government-1994-foresight-programme-uk",
@@ -198,7 +198,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "Foresight projects - GOV.UK",
     "ol": null,
@@ -222,7 +222,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "page(bot-wall) 2026-12-18",
+   "verified": "page(bot-wall) 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -246,7 +246,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "Features of effective systemic foresight in governments globally - GOV.UK",
     "ol": null,
@@ -279,7 +279,7 @@
    },
    "status": "other",
    "images": [],
-   "verified": "page(bot-wall) 2026-12-18",
+   "verified": "page(bot-wall) 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -310,7 +310,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -344,7 +344,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -377,7 +377,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -409,7 +409,7 @@
      "source": "https://openlibrary.org/works/OL4468811W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "miles-2010-development-technology-foresight-review",
@@ -432,7 +432,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -460,7 +460,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -488,7 +488,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -512,7 +512,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -524,6 +524,241 @@
      "year": 2016,
      "url": "https://openlibrary.org/works/OL21135958W"
     },
+    "wiki": null
+   }
+  },
+  {
+   "id": "fuerth-2009-foresight-anticipatory-governance",
+   "title": "Foresight and anticipatory governance",
+   "year": 2009,
+   "authors": "Leon Fuerth",
+   "field": "institutions",
+   "sub": "government",
+   "kind": "paper",
+   "venue": "Foresight 11(4)",
+   "source_url": "",
+   "idea_en": "Fuerth's first statement of anticipatory governance: foresight joined to policy, networked management and feedback across government.",
+   "idea_zh": "Fuerth 对“预期治理”的首次表述：在整个政府中把前瞻与政策、网络化管理和反馈结合起来。",
+   "lenses": [
+    "policy"
+   ],
+   "paper": {
+    "doi": "10.1108/14636680910982412",
+    "arxiv": "",
+    "venue": "Foresight 11(4)",
+    "title": "Foresight and anticipatory governance",
+    "url": "https://doi.org/10.1108/14636680910982412"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kuosa-2012-evolution-strategic-foresight-navigating",
+   "title": "The Evolution of Strategic Foresight: Navigating Public Policy Making",
+   "year": 2012,
+   "authors": "Tuomo Kuosa",
+   "field": "institutions",
+   "sub": "government",
+   "kind": "book",
+   "venue": "Gower",
+   "source_url": "",
+   "idea_en": "A history of how governments took up strategic foresight, from planning and forecasting to networked horizon scanning.",
+   "idea_zh": "政府如何接纳战略前瞻的历史：从规划与预测到网络化的地平线扫描。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "sarewitz-2000-prediction-science-decision-making",
+   "title": "Prediction: Science, Decision Making, and the Future of Nature",
+   "year": 2000,
+   "authors": "Daniel Sarewitz, Roger A. Pielke Jr., Radford Byerly Jr. (eds.)",
+   "field": "institutions",
+   "sub": "government",
+   "kind": "book",
+   "venue": "Island Press",
+   "source_url": "",
+   "idea_en": "Case studies of scientific prediction in public policy, from earthquakes to climate, and of when predictions help or harm decisions.",
+   "idea_zh": "公共政策中科学预测的案例，从地震到气候，以及预测何时有助于、何时有害于决策。",
+   "lenses": [
+    "policy",
+    "ecology"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "gonzalezricoy-2016-institutions-future-generations",
+   "title": "Institutions for Future Generations",
+   "year": 2016,
+   "authors": "Iñigo González-Ricoy, Axel Gosseries (eds.)",
+   "field": "institutions",
+   "sub": "government",
+   "kind": "book",
+   "venue": "Oxford University Press",
+   "source_url": "",
+   "idea_en": "Philosophers and political scientists weigh the institutions proposed to represent future generations, from ombudsmen to constitutional clauses.",
+   "idea_zh": "哲学家与政治学者评估为子孙后代代言的各种制度设计，从监察专员到宪法条款。",
+   "lenses": [
+    "policy"
+   ],
+   "paper": {
+    "doi": "10.1093/acprof:oso/9780198746959.001.0001",
+    "arxiv": "",
+    "venue": "Oxford University Press",
+    "title": "Institutions for Future Generations",
+    "url": "https://doi.org/10.1093/acprof:oso/9780198746959.001.0001"
+   },
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "jones-2018-representation-future-generations-united",
+   "title": "Representation of future generations in United Kingdom policy-making",
+   "year": 2018,
+   "authors": "Natalie Jones, Mark O'Brien, Thomas Ryan",
+   "field": "institutions",
+   "sub": "government",
+   "kind": "paper",
+   "venue": "Futures 102",
+   "source_url": "",
+   "idea_en": "A survey of how UK policymaking represents future generations and a proposal for a parliamentary committee and commissioner.",
+   "idea_zh": "考察英国决策如何代表子孙后代，并提议设立议会委员会与专员。",
+   "lenses": [
+    "policy"
+   ],
+   "paper": {
+    "doi": "10.1016/j.futures.2018.01.007",
+    "arxiv": "",
+    "venue": "Futures 102",
+    "title": "Representation of future generations in United Kingdom policy-making",
+    "url": "https://doi.org/10.1016/j.futures.2018.01.007"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "mackenzie-2021-future-publics-democracy-deliberation",
+   "title": "Future Publics: Democracy, Deliberation, and Future-Regarding Collective Action",
+   "year": 2021,
+   "authors": "Michael K. MacKenzie",
+   "field": "institutions",
+   "sub": "government",
+   "kind": "book",
+   "venue": "Oxford University Press",
+   "source_url": "",
+   "idea_en": "An argument that deliberative democracy, rather than insulated experts, is the best way to make political systems care about the future.",
+   "idea_zh": "论证审议民主而非隔离的专家，才是让政治体制关心未来的最佳途径。",
+   "lenses": [
+    "policy"
+   ],
+   "paper": {
+    "doi": "10.1093/oso/9780197557150.001.0001",
+    "arxiv": "",
+    "venue": "Oxford University Press",
+    "title": "Future Publics: Democracy, Deliberation, and Future-Regarding Collective Action",
+    "url": "https://doi.org/10.1093/oso/9780197557150.001.0001"
+   },
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "smith-2021-can-democracy-safeguard-future",
+   "title": "Can Democracy Safeguard the Future?",
+   "year": 2021,
+   "authors": "Graham Smith",
+   "field": "institutions",
+   "sub": "government",
+   "kind": "book",
+   "venue": "Polity",
+   "source_url": "",
+   "idea_en": "Why democracies are short-termist and which reforms, from citizens' assemblies to future-generations offices, might counter it.",
+   "idea_zh": "民主为何短视，以及从公民大会到未来世代机构的哪些改革可以纠正。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "national-science-1971-science-technology-foresight-survey",
+   "title": "Science and Technology Foresight Survey (Japan)",
+   "year": 1971,
+   "authors": "National Institute of Science and Technology Policy (NISTEP)",
+   "field": "institutions",
+   "sub": "government",
+   "kind": "project",
+   "venue": "Science and Technology Agency / NISTEP",
+   "source_url": "https://web.archive.org/web/20261205232104/https://www.nistep.go.jp/en/",
+   "idea_en": "Japan's national Delphi survey of future technologies, repeated about every five years since 1971, which became the model for technology foresight elsewhere.",
+   "idea_zh": "日本对未来技术的全国德尔菲调查，自 1971 年起约每五年一次，成为各国技术前瞻的范本。",
+   "also": [
+    "methods"
+   ],
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://web.archive.org/web/20261205232104im_/https://www.nistep.go.jp/en/wp-content/themes/NISPTEP_2012/images/header/bt_nihongo.jpg",
+     "kind": "og",
+     "credit": "© nistep.go.jp",
+     "licence": "© nistep.go.jp, from the project page (archived)",
+     "source": "https://web.archive.org/web/20261205232104/https://www.nistep.go.jp/en/"
+    }
+   ],
+   "verified": "wayback, page 2026-12-21",
+   "_check": {
+    "page_title": "National Institute of Science and Technology Policy (NISTEP)",
+    "ol": null,
     "wiki": null
    }
   },
@@ -547,7 +782,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -588,7 +823,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -617,7 +852,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -659,7 +894,7 @@
      "source": "https://openlibrary.org/works/OL2259845W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "kahn-1962-thinking-about-unthinkable",
@@ -689,7 +924,7 @@
      "source": "https://openlibrary.org/works/OL5255273W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "schelling-1966-arms-influence",
@@ -716,7 +951,7 @@
      "source": "https://openlibrary.org/works/OL2259854W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "vonreisswitz-1824-kriegsspiel",
@@ -735,7 +970,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -769,7 +1004,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -793,7 +1028,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "wikipedia 2026-12-18",
+   "verified": "wikipedia 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -829,7 +1064,7 @@
      "source": "https://openlibrary.org/works/OL29233442W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -866,7 +1101,7 @@
      "source": "https://commons.wikimedia.org/wiki/File:US_Navy_020802-N-8894M-001_An_MH-60S_approaches_the.jpg"
     }
    ],
-   "verified": "wikipedia 2026-12-18"
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "bartels-2020-building-better-games-national",
@@ -893,7 +1128,7 @@
      "source": "https://www.rand.org/pubs/rgs_dissertations/RGSD437.html"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "krepinevich-2015-last-warrior-andrew-marshall",
@@ -920,7 +1155,7 @@
      "source": "https://openlibrary.org/works/OL19994854W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "us-national-1997-global-trends",
@@ -943,7 +1178,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "page(bot-wall) 2026-12-18",
+   "verified": "page(bot-wall) 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -967,7 +1202,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "Global Strategic Trends: Out to 2055 - GOV.UK",
     "ol": null,
@@ -991,7 +1226,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "page(bot-wall) 2026-12-18",
+   "verified": "page(bot-wall) 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1019,7 +1254,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "An Abrupt Climate Change Scenario and Its Implications for United States National Security - GOVPUB-D-PURL-LPS69716 | Content Details | GovInfo",
     "ol": null,
@@ -1045,7 +1280,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -1081,7 +1316,7 @@
      "source": "https://openlibrary.org/works/OL3522536W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "national-terrorist-2004-9-11-commission-report",
@@ -1110,7 +1345,7 @@
      "source": "https://commons.wikimedia.org/wiki/File:911report_cover_HIGHRES.png"
     }
    ],
-   "verified": "page, wikipedia 2026-12-18"
+   "verified": "page, wikipedia 2026-12-21"
   },
   {
    "id": "heuer-1999-psychology-intelligence-analysis",
@@ -1131,7 +1366,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "Psychology of Intelligence Analysis - CSI",
     "ol": null,
@@ -1160,7 +1395,7 @@
      "source": "https://openlibrary.org/works/OL21076070W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "zenko-2015-red-team-how-succeed",
@@ -1184,7 +1419,7 @@
      "source": "https://openlibrary.org/works/OL20019821W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "davis-2007-stages-emergency-cold-war",
@@ -1214,7 +1449,7 @@
      "source": "https://openlibrary.org/works/OL11600785W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "uk-home-1980-protect-survive",
@@ -1230,7 +1465,7 @@
    "idea_zh": "英国政府关于家庭如何为核攻击做准备的手册与宣传片，1980 年公开后引发争议。",
    "status": "other",
    "images": [],
-   "verified": "wikipedia 2026-12-18",
+   "verified": "wikipedia 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1259,7 +1494,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "wikipedia 2026-12-18",
+   "verified": "wikipedia 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1288,7 +1523,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "wikipedia 2026-12-18",
+   "verified": "wikipedia 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1317,7 +1552,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "page(bot-wall) 2026-12-18",
+   "verified": "page(bot-wall) 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1346,7 +1581,7 @@
      "source": "https://openlibrary.org/works/OL8961404W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "qiao-1999-unrestricted-warfare",
@@ -1369,7 +1604,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "wikipedia 2026-12-18",
+   "verified": "wikipedia 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1408,7 +1643,7 @@
      "source": "https://openlibrary.org/works/OL2937046W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "galison-1994-ontology-enemy-norbert-wiener",
@@ -1437,7 +1672,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1466,7 +1701,7 @@
      "source": "https://openlibrary.org/works/OL34647116W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "freedman-2017-future-war-history",
@@ -1493,7 +1728,7 @@
      "source": "https://openlibrary.org/works/OL19726214W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "scharre-2018-army-none-autonomous-weapons",
@@ -1520,7 +1755,7 @@
      "source": "https://openlibrary.org/works/OL19746016W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "faure-1972-learning-be-world-education",
@@ -1542,7 +1777,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -1573,7 +1808,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -1614,7 +1849,7 @@
    },
    "status": "other",
    "images": [],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "Futures of Education | UNESCO",
     "ol": null,
@@ -1649,7 +1884,7 @@
      "source": "https://www.un.org/en/common-agenda"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "united-nations-2024-pact-future-global-digital",
@@ -1680,7 +1915,7 @@
      "source": "https://www.un.org/en/summit-of-the-future/pact-for-the-future"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "european-2020-strategic-foresight-report",
@@ -1702,7 +1937,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "Strategic foresight",
     "ol": null,
@@ -1726,7 +1961,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "page(bot-wall) 2026-12-18",
+   "verified": "page(bot-wall) 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1753,7 +1988,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -1791,7 +2026,7 @@
    },
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1826,7 +2061,7 @@
      "source": "https://openlibrary.org/works/OL10481246W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "stormer-2020-foresight-using-science-evidence",
@@ -1852,7 +2087,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1877,7 +2112,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "The future of food and agriculture | Publications | Agrifood Economics and Policy | FAO",
     "ol": null,
@@ -1905,7 +2140,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "page(bot-wall) 2026-12-18",
+   "verified": "page(bot-wall) 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1941,7 +2176,123 @@
      "source": "https://www.ngfs.net/ngfs-scenarios-portal/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "cagnin-2008-future-oriented-technology-analysis",
+   "title": "Future-Oriented Technology Analysis: Strategic Intelligence for an Innovative Economy",
+   "year": 2008,
+   "authors": "Cristiano Cagnin, Michael Keenan, Ron Johnston, Fabiana Scapolo, Rémi Barré (eds.)",
+   "field": "institutions",
+   "sub": "international",
+   "kind": "book",
+   "venue": "Springer",
+   "source_url": "",
+   "idea_en": "Papers from the EU Joint Research Centre's conferences that joined foresight, forecasting and technology assessment under one name, FTA.",
+   "idea_zh": "源自欧盟联合研究中心会议的论文集，把前瞻、预测与技术评估合称为 FTA。",
+   "lenses": [
+    "policy"
+   ],
+   "paper": {
+    "doi": "10.1007/978-3-540-68811-2",
+    "arxiv": "",
+    "venue": "Springer",
+    "title": "Future-Oriented Technology Analysis: Strategic Intelligence for an Innovative Economy",
+    "url": "https://doi.org/10.1007/978-3-540-68811-2"
+   },
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "strategy-2019-global-trends-2030-challenges",
+   "title": "Global Trends to 2030: Challenges and Choices for Europe",
+   "year": 2019,
+   "authors": "European Strategy and Policy Analysis System (ESPAS)",
+   "field": "institutions",
+   "sub": "international",
+   "kind": "essay",
+   "venue": "ESPAS",
+   "source_url": "https://web.archive.org/web/20261130114331/https://www.espas.eu/",
+   "idea_en": "The EU institutions' joint report on global trends and the choices they pose for Europe, followed in 2024 by Global Trends to 2040.",
+   "idea_zh": "欧盟各机构联合发布的全球趋势报告及其给欧洲带来的选择，2024 年续以《Global Trends to 2040》。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://web.archive.org/web/20261130114331im_/https://www.espas.eu/files/2026/thumbs/espas-1.png",
+     "kind": "og",
+     "credit": "© espas.eu",
+     "licence": "© espas.eu, from the project page (archived)",
+     "source": "https://web.archive.org/web/20261130114331/https://www.espas.eu/"
+    }
+   ],
+   "verified": "wayback, page 2026-12-21",
+   "_check": {
+    "page_title": "ESPAS | Homepage",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "secretarygeneral-2023-un-2-0-forward",
+   "title": "UN 2.0: Forward-thinking culture and cutting-edge skills for better United Nations system impact",
+   "year": 2023,
+   "authors": "United Nations Secretary-General",
+   "field": "institutions",
+   "sub": "international",
+   "kind": "essay",
+   "venue": "Our Common Agenda Policy Brief 11",
+   "source_url": "https://www.un.org/two-zero/en",
+   "idea_en": "A policy brief proposing a 'quintet of change' for the UN system: data, innovation, digital, foresight and behavioural science.",
+   "idea_zh": "一份政策简报，为联合国系统提出“变革五重奏”：数据、创新、数字、前瞻与行为科学。",
+   "lenses": [
+    "policy"
+   ],
+   "concept": "quintet of change",
+   "concept_zh": "变革五重奏",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.un.org/two-zero/sites/default/files/styles/16_9_lg/public/2025-12/headline2.png.webp?h=0fda2bb2&itok=xyooUTAS",
+     "kind": "og",
+     "credit": "© un.org",
+     "licence": "© un.org, from the project page",
+     "source": "https://www.un.org/two-zero/en"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "ilo-global-2019-work-brighter-future",
+   "title": "Work for a Brighter Future",
+   "year": 2019,
+   "authors": "ILO Global Commission on the Future of Work",
+   "field": "institutions",
+   "sub": "international",
+   "kind": "essay",
+   "venue": "International Labour Organization",
+   "source_url": "",
+   "idea_en": "The ILO's centenary report on the future of work, proposing a human-centred agenda and a universal labour guarantee.",
+   "idea_zh": "国际劳工组织百年之际关于工作未来的报告，提出以人为本的议程与普遍劳动保障。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
   },
   {
    "id": "shell-1972-shell-scenarios",
@@ -1975,7 +2326,7 @@
      "source": "https://www.shell.com/news-and-insights/scenarios.html"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "mitchell-1978-vals-values-lifestyles",
@@ -1994,7 +2345,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2028,7 +2379,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2059,7 +2410,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2093,7 +2444,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2124,7 +2475,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2155,7 +2506,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2186,7 +2537,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2217,7 +2568,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2254,7 +2605,7 @@
      "source": "https://openlibrary.org/works/OL3482084W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "mintzberg-1994-rise-fall-strategic-planning",
@@ -2284,7 +2635,7 @@
      "source": "https://openlibrary.org/works/OL1837476W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "christensen-1997-innovator-s-dilemma-when",
@@ -2313,7 +2664,7 @@
      "source": "https://openlibrary.org/works/OL1999873W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -2356,7 +2707,7 @@
      "source": "https://openlibrary.org/works/OL2728405W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "dobbs-2015-no-ordinary-disruption-four",
@@ -2383,7 +2734,7 @@
      "source": "https://openlibrary.org/works/OL20002589W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "disclosures-2017-recommendations-task-force-climate",
@@ -2411,7 +2762,7 @@
      "source": "https://www.fsb-tcfd.org/recommendations/"
     }
    ],
-   "verified": "page, wikipedia 2026-12-18",
+   "verified": "page, wikipedia 2026-12-21",
    "_check": {
     "page_title": "Recommendations | Task Force on Climate-Related Financial Disclosures",
     "ol": null,
@@ -2447,7 +2798,7 @@
      "source": "https://www.swissre.com/institute/research/sonar.html"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "alibaba-2019-damo-academy-top-ten",
@@ -2467,7 +2818,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "达摩院",
     "ol": null,
@@ -2500,7 +2851,117 @@
      "source": "https://www.huawei.com/en/giv"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "ruff-2006-corporate-foresight-integrating-future",
+   "title": "Corporate foresight: integrating the future business environment into innovation and strategy",
+   "year": 2006,
+   "authors": "Frank Ruff",
+   "field": "institutions",
+   "sub": "corporate",
+   "kind": "paper",
+   "venue": "International Journal of Technology Management 34(3/4)",
+   "source_url": "",
+   "idea_en": "How Daimler's Society and Technology Research Group linked long-range studies of society to product strategy.",
+   "idea_zh": "戴姆勒“社会与技术研究组”如何把对社会的长期研究与产品战略联系起来。",
+   "lenses": [
+    "business"
+   ],
+   "paper": {
+    "doi": "10.1504/ijtm.2006.009460",
+    "arxiv": "",
+    "venue": "International Journal of Technology Management 34(3/4)",
+    "title": "Corporate foresight: integrating the future business environment into innovation and strategy",
+    "url": "https://doi.org/10.1504/ijtm.2006.009460"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "iden-2017-nature-strategic-foresight-research",
+   "title": "The nature of strategic foresight research: A systematic literature review",
+   "year": 2017,
+   "authors": "Jon Iden, Leif B. Methlie, Gunnar E. Christensen",
+   "field": "institutions",
+   "sub": "corporate",
+   "kind": "paper",
+   "venue": "Technological Forecasting and Social Change 116",
+   "source_url": "",
+   "idea_en": "A review of two decades of strategic foresight research in organisations: what it studies, how, and what it still lacks.",
+   "idea_zh": "回顾二十年来关于组织战略前瞻的研究：研究什么、如何研究、仍缺什么。",
+   "lenses": [
+    "business"
+   ],
+   "paper": {
+    "doi": "10.1016/j.techfore.2016.11.002",
+    "arxiv": "",
+    "venue": "Technological Forecasting and Social Change 116",
+    "title": "The nature of strategic foresight research: A systematic literature review",
+    "url": "https://doi.org/10.1016/j.techfore.2016.11.002"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "schwartz-2003-inevitable-surprises-thinking-ahead",
+   "title": "Inevitable Surprises: Thinking Ahead in a Time of Turbulence",
+   "year": 2003,
+   "authors": "Peter Schwartz",
+   "field": "institutions",
+   "sub": "corporate",
+   "kind": "book",
+   "venue": "Gotham Books",
+   "source_url": "",
+   "idea_en": "The Global Business Network founder's list of surprises he judged inevitable, from longer lives to climate shifts, and how firms should prepare.",
+   "idea_zh": "Global Business Network 创始人列出他认为必然到来的意外，从寿命延长到气候变化，以及企业应如何准备。",
+   "lenses": [
+    "business"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "lindgren-2003-scenario-planning-link-between",
+   "title": "Scenario Planning: The Link Between Future and Strategy",
+   "year": 2003,
+   "authors": "Mats Lindgren, Hans Bandhold",
+   "field": "institutions",
+   "sub": "corporate",
+   "kind": "book",
+   "venue": "Palgrave Macmillan",
+   "source_url": "",
+   "idea_en": "The scenario method of the Swedish consultancy Kairos Future, written for managers who must connect futures work to strategy.",
+   "idea_zh": "瑞典咨询公司 Kairos Future 的情景方法，写给需要把未来研究与战略相连的管理者。",
+   "lenses": [
+    "business"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
   },
   {
    "id": "china-1953-five-year-plans-china",
@@ -2523,7 +2984,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2548,7 +3009,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2573,7 +3034,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2602,7 +3063,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "国务院关于印发新一代人工智能发展规划的通知_科技_中国政府网",
     "ol": null,
@@ -2627,7 +3088,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2666,7 +3127,7 @@
      "source": "https://openlibrary.org/works/OL3129389W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "ikeda-1960-income-doubling-plan",
@@ -2685,7 +3146,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2709,7 +3170,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "Society 5.0",
     "ol": null,
@@ -2733,7 +3194,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "Moonshot Reseach and Development Program - Science, Technology and Innovation- Cabinet Office Home Page",
     "ol": null,
@@ -2757,7 +3218,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2790,7 +3251,7 @@
      "source": "https://www.smartnation.gov.sg/"
     }
    ],
-   "verified": "page, wikipedia 2026-12-18"
+   "verified": "page, wikipedia 2026-12-21"
   },
   {
    "id": "arabia-2016-saudi-vision-2030",
@@ -2809,7 +3270,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "Saudi Vision 2030",
     "ol": null,
@@ -2836,7 +3297,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2868,7 +3329,7 @@
      "source": "https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/strategies-plans-and-visions/innovation-and-future-shaping/uae-centennial-2071"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "planning-2008-qatar-national-vision-2030",
@@ -2887,7 +3348,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2895,17 +3356,17 @@
    }
   },
   {
-   "id": "union-2015-agenda-2063-africa-we",
+   "id": "union-2013-agenda-2063-africa-we",
    "title": "Agenda 2063: The Africa We Want",
-   "year": 2015,
+   "year": 2013,
    "authors": "African Union",
    "field": "institutions",
    "sub": "national",
    "kind": "policy",
    "venue": "African Union",
    "source_url": "https://au.int/en/agenda2063/overview",
-   "idea_en": "The African Union's fifty-year framework, adopted in 2015, for an integrated, prosperous and peaceful Africa by 2063.",
-   "idea_zh": "非洲联盟 2015 年通过的五十年框架，目标是在 2063 年实现一体化、繁荣与和平的非洲。",
+   "idea_en": "The African Union's fifty-year framework, from the 2013 jubilee declaration to 2063, for an integrated, prosperous and peaceful Africa.",
+   "idea_zh": "非洲联盟的五十年框架，从 2013 年五十周年宣言到 2063 年，目标是一体化、繁荣与和平的非洲。",
    "lenses": [
     "policy",
     "decolonial"
@@ -2915,7 +3376,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "Agenda 2063: The Africa We Want. | African Union",
     "ol": null,
@@ -2939,7 +3400,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2971,7 +3432,7 @@
      "source": "https://vision2030.go.ke/"
     }
    ],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "Kenya Vision 2030 | From Vision to Lasting Change",
     "ol": null,
@@ -2995,7 +3456,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -3023,7 +3484,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "The European Green Deal - European Commission",
     "ol": null,
@@ -3051,7 +3512,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -3075,7 +3536,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -3099,7 +3560,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -3115,7 +3576,7 @@
    "sub": "national",
    "kind": "project",
    "venue": "Government of Chile",
-   "source_url": "",
+   "source_url": "https://en.wikipedia.org/wiki/Project_Cybersyn",
    "idea_en": "Allende's Chile wired factories by telex to a control room in Santiago to steer the economy in real time, until the 1973 coup.",
    "idea_zh": "阿连德时期的智利用电传把工厂连到圣地亚哥的控制室，实时调控经济，直至 1973 年政变。",
    "also": [
@@ -3126,13 +3587,16 @@
    "collections": [
     "classic"
    ],
-   "images": [],
-   "verified": "curator 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": null,
-    "wiki": null
-   }
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Cybersyn.jpg/1280px-Cybersyn.jpg",
+     "kind": "photo",
+     "credit": "Farisori",
+     "licence": "CC BY 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Cybersyn.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "medina-2011-cybernetic-revolutionaries-technology-politics",
@@ -3162,7 +3626,7 @@
      "source": "https://openlibrary.org/works/OL15936045W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "peters-2016-how-not-network-nation",
@@ -3192,7 +3656,7 @@
      "source": "https://openlibrary.org/works/OL21718253W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "scott-1998-seeing-like-state-how",
@@ -3223,7 +3687,7 @@
      "source": "https://openlibrary.org/works/OL26241985W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -3259,7 +3723,7 @@
      "source": "https://openlibrary.org/works/OL1862504W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "company-2006-masdar-city",
@@ -3282,7 +3746,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -3309,7 +3773,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -3337,7 +3801,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "Home | Delta Programme",
     "ol": null,
@@ -3361,7 +3825,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -3393,7 +3857,7 @@
      "source": "https://openlibrary.org/works/OL26195717W"
     }
    ],
-   "verified": "openlibrary, wikipedia 2026-12-18",
+   "verified": "openlibrary, wikipedia 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -3429,7 +3893,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -3452,7 +3916,9 @@
    ],
    "description": "Strategist whose The Absolute Weapon (1946) argued that nuclear arms made averting war the military's chief aim; later at RAND.",
    "description_zh": "战略家，《绝对武器》（1946）主张核武器使避免战争成为军队的首要目标；后任职 RAND。",
-   "verified": "curator 2026-12-18"
+   "wiki": "https://en.wikipedia.org/wiki/Bernard_Brodie_(military_strategist)",
+   "qid": "Q2744371",
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "albert-wohlstetter",
@@ -3468,7 +3934,7 @@
    ],
    "description": "RAND strategist whose basing studies and 'The Delicate Balance of Terror' (1959) shaped thinking on deterrence and surprise attack.",
    "description_zh": "RAND 战略家，其基地研究与《恐怖的微妙平衡》（1959）塑造了关于威慑与突袭的思考。",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "roberta-wohlstetter",
@@ -3484,7 +3950,16 @@
    ],
    "description": "Historian at RAND whose Pearl Harbor: Warning and Decision (1962) founded the study of strategic surprise.",
    "description_zh": "RAND 历史学家，《珍珠港：预警与决策》（1962）开创了战略突袭研究。",
-   "verified": "curator 2026-12-18"
+   "wiki": "https://en.wikipedia.org/wiki/Roberta_Wohlstetter",
+   "qid": "Q3436808",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/1985-Nov-7_Roberta_Wohlstetter_C31804-20_%28cropped%29.tif/lossy-page1-500px-1985-Nov-7_Roberta_Wohlstetter_C31804-20_%28cropped%29.tif.jpg",
+    "kind": "portrait",
+    "credit": "Roberta Wohlstetter, photo: Peter J. Souza, White House official photographer",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:1985-Nov-7_Roberta_Wohlstetter_C31804-20_(cropped).tif"
+   },
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "thomas-schelling",
@@ -3501,7 +3976,7 @@
    "description": "Economist of bargaining and deterrence (The Strategy of Conflict, 1960) who also ran political-military crisis games; Nobel laureate 2005.",
    "description_zh": "研究谈判与威慑的经济学家（《冲突的战略》，1960），也主持过政治—军事危机推演；2005 年诺贝尔奖得主。",
    "zh": "托马斯·谢林",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "andrew-marshall",
@@ -3518,7 +3993,7 @@
    ],
    "description": "RAND analyst who directed the Pentagon's Office of Net Assessment from 1973 to 2015, assessing long-term military competition.",
    "description_zh": "RAND 分析员，1973 至 2015 年主持五角大楼净评估办公室，评估长期军事竞争。",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "richards-j-heuer-jr",
@@ -3536,7 +4011,7 @@
    "description_zh": "中情局资深人士，《情报分析心理学》（1999）把认知偏差研究与结构化技术带入情报工作。",
    "wiki": "https://en.wikipedia.org/wiki/Richards_Heuer",
    "qid": "Q7330291",
-   "verified": "wikipedia 2026-12-18"
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "mathew-j-burrows",
@@ -3554,7 +4029,7 @@
    "description_zh": "分析师，2008–2013 年主持美国国家情报委员会的《全球趋势》报告，后在大西洋理事会从事前瞻工作。",
    "wiki": "https://en.wikipedia.org/wiki/Mathew_J._Burrows",
    "qid": "Q101003055",
-   "verified": "wikipedia 2026-12-18"
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "leon-fuerth",
@@ -3571,7 +4046,7 @@
    ],
    "description": "Former US national security adviser to Vice President Al Gore who developed the idea of anticipatory governance for the US executive branch.",
    "description_zh": "曾任美国副总统戈尔的国家安全顾问，为美国行政部门提出“预期治理”构想。",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "peter-ho",
@@ -3588,7 +4063,7 @@
    ],
    "description": "Former head of Singapore's civil service who championed scenario planning and the RAHS system, later senior adviser to the Centre for Strategic Futures.",
    "description_zh": "新加坡前公共服务首长，推动情景规划与 RAHS 系统，后任战略未来中心高级顾问。",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "sophie-howe",
@@ -3604,7 +4079,7 @@
    ],
    "description": "The first Future Generations Commissioner for Wales (2016–2023), charged with holding public bodies to the long term.",
    "description_zh": "威尔士首任未来世代专员（2016–2023），负责督促公共机构着眼长远。",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "alva-myrdal",
@@ -3621,7 +4096,7 @@
    ],
    "description": "Swedish diplomat and sociologist who chaired the working group behind To Choose a Future (1972), which led to Sweden's Secretariat for Futures Studies; Nobel Peace Prize 1982.",
    "description_zh": "瑞典外交家与社会学家，主持《选择未来》（1972）工作组，促成瑞典未来研究秘书处；1982 年诺贝尔和平奖得主。",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "rene-rohrbeck",
@@ -3638,7 +4113,7 @@
    "description": "Management scholar of corporate foresight whose maturity model and long-run studies link foresight to firm performance.",
    "description_zh": "企业前瞻研究学者，其成熟度模型与长期研究把前瞻与企业绩效联系起来。",
    "url": "https://www.rene-rohrbeck.de/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "kerstin-cuhls",
@@ -3657,7 +4132,7 @@
    "description": "Foresight researcher at Fraunhofer ISI who worked on Japanese and German Delphi studies and the BMBF foresight processes.",
    "description_zh": "Fraunhofer ISI 的前瞻研究者，参与日本与德国的德尔菲研究及德国联邦教研部的前瞻进程。",
    "url": "https://www.isi.fraunhofer.de/en/competence-center/foresight/mitarbeiter/cuhls.html",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "luke-georghiou",
@@ -3673,7 +4148,7 @@
    ],
    "description": "Science policy scholar at Manchester who helped design the UK Technology Foresight Programme and co-edited The Handbook of Technology Foresight.",
    "description_zh": "曼彻斯特大学科技政策学者，参与设计英国技术前瞻计划，并合编《技术前瞻手册》。",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "ben-martin",
@@ -3690,7 +4165,7 @@
    "description": "Science policy researcher at SPRU, Sussex, who with John Irvine brought the term 'foresight' into research policy in the 1980s.",
    "description_zh": "萨塞克斯大学 SPRU 科技政策研究者，与 John Irvine 在 1980 年代把“前瞻”一词带入科研政策。",
    "url": "https://profiles.sussex.ac.uk/p1427-ben-martin",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "jonathan-boston",
@@ -3706,7 +4181,7 @@
    ],
    "description": "New Zealand public policy scholar whose Governing for the Future (2016) studies how democracies can protect long-term interests.",
    "description_zh": "新西兰公共政策学者，《为未来而治理》（2016）研究民主如何保护长期利益。",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "cat-tully",
@@ -3724,7 +4199,7 @@
    "description": "Founder of the School of International Futures, who works on government foresight systems and intergenerational fairness.",
    "description_zh": "国际未来学院创始人，从事政府前瞻体系与代际公平工作。",
    "url": "https://soif.org.uk/about/cat-tully/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "stafford-beer",
@@ -3742,7 +4217,7 @@
    ],
    "description": "Management cybernetician whose Viable System Model guided Chile's Project Cybersyn (1971–73).",
    "description_zh": "管理控制论学者，其可行系统模型指导了智利的 Cybersyn 计划（1971–73）。",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "song-jian",
@@ -3759,7 +4234,7 @@
    "description": "Chinese missile control scientist whose cybernetic population projections of 1979–80 informed the one-child policy; later state councillor for science.",
    "description_zh": "中国导弹控制科学家，1979–80 年以控制论方法所作的人口预测影响了独生子女政策；后任国务委员。",
    "zh": "宋健",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "qian-xuesen",
@@ -3776,7 +4251,7 @@
    "description": "Rocket scientist who led China's missile programme and promoted systems engineering as a method of state planning.",
    "description_zh": "火箭科学家，领导中国导弹计划，并倡导以系统工程作为国家规划方法。",
    "zh": "钱学森",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "mahathir-mohamad",
@@ -3793,7 +4268,7 @@
    "description": "Malaysian prime minister (1981–2003, 2018–2020) who set out the Wawasan 2020 goal in 1991.",
    "description_zh": "马来西亚总理（1981–2003、2018–2020），1991 年提出“2020 宏愿”。",
    "zh": "马哈蒂尔·穆罕默德",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "jacques-delors",
@@ -3810,7 +4285,7 @@
    "description": "President of the European Commission (1985–1995) who chaired UNESCO's commission behind Learning: The Treasure Within (1996).",
    "description_zh": "欧盟委员会主席（1985–1995），主持联合国教科文组织委员会，发表《学习：内在的财富》（1996）。",
    "zh": "雅克·德洛尔",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "wassily-leontief",
@@ -3827,7 +4302,16 @@
    "description": "Economist of input–output analysis who led the UN study The Future of the World Economy (1977); Nobel laureate 1973.",
    "description_zh": "投入产出分析的经济学家，主持联合国研究《世界经济的未来》（1977）；1973 年诺贝尔奖得主。",
    "zh": "瓦西里·里昂惕夫",
-   "verified": "curator 2026-12-18"
+   "wiki": "https://en.wikipedia.org/wiki/Wassily_Leontief",
+   "qid": "Q44061",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Wassily_Leontief_1973.jpg",
+    "kind": "portrait",
+    "credit": "Wassily Leontief, photo: Keystone",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Wassily_Leontief_1973.jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "clayton-christensen",
@@ -3844,7 +4328,7 @@
    "description": "Harvard business scholar whose The Innovator's Dilemma (1997) introduced disruptive innovation.",
    "description_zh": "哈佛商学院学者，《创新者的窘境》（1997）提出颠覆性创新。",
    "zh": "克莱顿·克里斯坦森",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "henry-mintzberg",
@@ -3862,7 +4346,7 @@
    "description": "Management scholar whose The Rise and Fall of Strategic Planning (1994) argued that formal planning cannot forecast discontinuities.",
    "description_zh": "管理学者，《战略规划的兴衰》（1994）认为正式规划无法预见断裂。",
    "zh": "亨利·明茨伯格",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "faith-popcorn",
@@ -3878,7 +4362,7 @@
    ],
    "description": "Trend forecaster who founded the consultancy BrainReserve in 1974 and coined 'cocooning'.",
    "description_zh": "趋势预测师，1974 年创办咨询公司 BrainReserve，提出“茧居”一词。",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "james-c-scott",
@@ -3896,7 +4380,7 @@
    "description": "Political scientist whose Seeing Like a State (1998) explained why high-modernist state plans fail.",
    "description_zh": "政治学者，《国家的视角》（1998）解释了高度现代主义的国家规划为何失败。",
    "zh": "詹姆斯·C·斯科特",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "klaus-schwab",
@@ -3913,7 +4397,7 @@
    "description": "Economist who founded the World Economic Forum in 1971 and led it until 2025.",
    "description_zh": "经济学家，1971 年创办世界经济论坛并领导至 2025 年。",
    "zh": "克劳斯·施瓦布",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "shlomo-shoham",
@@ -3929,7 +4413,7 @@
    ],
    "description": "Retired Israeli judge who served as the Knesset's only Commissioner for Future Generations, 2002–2006.",
    "description_zh": "以色列退休法官，2002–2006 年任以色列议会唯一一任未来世代专员。",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "lawrence-freedman",
@@ -3954,7 +4438,7 @@
     "licence": "CC BY 2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Professor_Sir_Lawrence_Freedman_at_Chatham_House.jpg"
    },
-   "verified": "wikipedia 2026-12-18"
+   "verified": "wikipedia 2026-12-21"
   }
  ],
  "events": [
@@ -3969,7 +4453,7 @@
    "fields": [
     "institutions"
    ],
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "1948-rand-becomes-independent-non-profit",
@@ -3983,7 +4467,7 @@
     "institutions",
     "methods"
    ],
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "1953-china-s-first-five-year",
@@ -3997,7 +4481,7 @@
     "institutions"
    ],
    "work": "china-1953-five-year-plans-china",
-   "verified": "work 2026-12-18"
+   "verified": "work 2026-12-21"
   },
   {
    "id": "1972-us-congress-creates-office-technology",
@@ -4010,7 +4494,7 @@
    "fields": [
     "institutions"
    ],
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "1973-office-net-assessment-set-up",
@@ -4023,7 +4507,7 @@
    "fields": [
     "institutions"
    ],
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "1993-finland-s-parliament-sets-up",
@@ -4037,7 +4521,7 @@
     "institutions"
    ],
    "url": "https://www2.eduskunta.fi/EN/valiokunnat/tulevaisuusvaliokunta",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "1994-uk-technology-foresight-programme-launched",
@@ -4051,7 +4535,7 @@
     "institutions"
    ],
    "work": "uk-government-1994-foresight-programme-uk",
-   "verified": "work 2026-12-18"
+   "verified": "work 2026-12-21"
   },
   {
    "id": "2001-israel-s-knesset-creates-commissioner",
@@ -4064,7 +4548,7 @@
    "fields": [
     "institutions"
    ],
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "2015-wales-passes-well-being-future",
@@ -4078,7 +4562,7 @@
     "institutions"
    ],
    "work": "government-2015-well-being-future-generations",
-   "verified": "work 2026-12-18"
+   "verified": "work 2026-12-21"
   },
   {
    "id": "2024-un-summit-future-adopts-pact",
@@ -4092,7 +4576,7 @@
     "institutions"
    ],
    "work": "united-nations-2024-pact-future-global-digital",
-   "verified": "work 2026-12-18"
+   "verified": "work 2026-12-21"
   }
  ],
  "concepts": [],

@@ -1,9 +1,4 @@
 {
- "guston-2014-understanding-anticipatory-governance": [
-  {
-   "what": "no-visual"
-  }
- ],
  "go-science-2017-futures-toolkit": [
   {
    "what": "no-visual"
@@ -82,6 +77,63 @@
  "boston-2016-governing-future-designing-democratic": [
   {
    "what": "no-visual"
+  }
+ ],
+ "fuerth-2009-foresight-anticipatory-governance": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kuosa-2012-evolution-strategic-foresight-navigating": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "sarewitz-2000-prediction-science-decision-making": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "gonzalezricoy-2016-institutions-future-generations": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "jones-2018-representation-future-generations-united": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "mackenzie-2021-future-publics-democracy-deliberation": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "smith-2021-can-democracy-safeguard-future": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "national-science-1971-science-technology-foresight-survey": [
+  {
+   "what": "archived",
+   "url": "https://www.nistep.go.jp/en/",
+   "archive": "https://web.archive.org/web/20261205232104/https://www.nistep.go.jp/en/"
   }
  ],
  "brodie-1946-absolute-weapon-atomic-power": [
@@ -192,12 +244,438 @@
    "what": "no-visual"
   }
  ],
- "person:bernard-brodie": [
+ "faure-1972-learning-be-world-education": [
   {
-   "what": "person-wiki",
-   "title": "Bernard Brodie (military strategist)",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "what": "year",
+   "mine": 1972,
+   "openlibrary": 1979,
+   "ol": "https://openlibrary.org/works/OL1387494W"
   },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "delors-1996-learning-treasure-within": [
+  {
+   "what": "year",
+   "mine": 1996,
+   "openlibrary": 2003,
+   "ol": "https://openlibrary.org/works/OL2141836W"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "futures-education-2021-reimagining-our-futures-together": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "european-2020-strategic-foresight-report": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "excellence-2018-foresight-manual-empowered-futures": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "interfutures-1979-facing-future-mastering-probable": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "oecd-strategic-2025-strategic-foresight-toolkit-resilient": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "stormer-2020-foresight-using-science-evidence": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "food-2018-future-food-agriculture-alternative": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "forum-2006-global-risks-report": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Global Risks Report"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "cagnin-2008-future-oriented-technology-analysis": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "strategy-2019-global-trends-2030-challenges": [
+  {
+   "what": "archived",
+   "url": "https://espas.eu/",
+   "archive": "https://web.archive.org/web/20261130114331/https://www.espas.eu/"
+  }
+ ],
+ "ilo-global-2019-work-brighter-future": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "mitchell-1978-vals-values-lifestyles": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "VALS"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "rohrbeck-2010-corporate-foresight-towards-maturity": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "rohrbeck-2011-corporate-foresight-its-three": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "rohrbeck-2015-corporate-foresight-emerging-field": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "rohrbeck-2018-corporate-foresight-its-impact": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "vecchiato-2010-strategic-foresight-corporate-organizations": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "daheim-2008-corporate-foresight-europe-from": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "tutton-2017-wicked-futures-meaning-matter": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "christensen-1997-innovator-s-dilemma-when": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Innovator's Dilemma"
+  }
+ ],
+ "disclosures-2017-recommendations-task-force-climate": [
+  {
+   "what": "year",
+   "mine": 2017,
+   "wikidata": 2015,
+   "wiki": "https://en.wikipedia.org/wiki/Task_Force_on_Climate-related_Financial_Disclosures"
+  }
+ ],
+ "alibaba-2019-damo-academy-top-ten": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ruff-2006-corporate-foresight-integrating-future": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "iden-2017-nature-strategic-foresight-research": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "schwartz-2003-inevitable-surprises-thinking-ahead": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "lindgren-2003-scenario-planning-link-between": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "china-1953-five-year-plans-china": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Five-year plans of China"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "enlai-1964-four-modernizations": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Four Modernizations"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "state-peoples-2015-made-china-2025": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Made in China 2025"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "state-peoples-2017-new-generation-artificial-intelligence": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "cpc-2017-xiong-new-area": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Xiong'an"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ikeda-1960-income-doubling-plan": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Income Doubling Plan"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "cabinet-2016-society-5-0": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Society 5.0"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "cabinet-2020-moonshot-research-development-program": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "mohamad-1991-wawasan-2020-vision-2020": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Wawasan 2020"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "arabia-2016-saudi-vision-2030": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Saudi Vision 2030"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "neom-2021-line": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Line, Saudi Arabia"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "planning-2008-qatar-national-vision-2030": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Qatar National Vision 2030"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "union-2013-agenda-2063-africa-we": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Agenda 2063"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "rwanda-2000-rwanda-vision-2020": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Vision 2020 (Rwanda)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kenya-2008-kenya-vision-2030": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Kenya Vision 2030"
+  }
+ ],
+ "european-2000-lisbon-strategy": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Lisbon Strategy"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "european-2019-european-green-deal": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "European Green Deal"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "nasa-1961-apollo-program": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Apollo program"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "eisenhower-1953-atoms-peace": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Atoms for Peace"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "nixon-1973-project-independence": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Project Independence"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "scott-1998-seeing-like-state-how": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Seeing Like a State"
+  }
+ ],
+ "company-2006-masdar-city": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Masdar City"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "indonesia-2019-nusantara": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Nusantara (city)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "commissioner-2010-delta-programme": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "planning-india-1951-five-year-plans-india": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Five-Year Plans of India"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kalam-1998-india-2020-vision-new": [
+  {
+   "what": "year",
+   "mine": 1998,
+   "openlibrary": 2003,
+   "ol": "https://openlibrary.org/works/OL26195717W"
+  }
+ ],
+ "wangchuck-1972-gross-national-happiness": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Gross National Happiness"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "person:bernard-brodie": [
   {
    "what": "no-portrait"
   }
@@ -206,16 +684,6 @@
   {
    "what": "person-wiki",
    "title": "Albert Wohlstetter",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "what": "no-portrait"
-  }
- ],
- "person:roberta-wohlstetter": [
-  {
-   "what": "person-wiki",
-   "title": "Roberta Wohlstetter",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
@@ -244,17 +712,317 @@
  ],
  "person:richards-j-heuer-jr": [
   {
-   "what": "person-wiki",
-   "title": "Richards Heuer",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
    "what": "no-portrait"
   }
  ],
  "person:mathew-j-burrows": [
   {
    "what": "no-portrait"
+  }
+ ],
+ "person:leon-fuerth": [
+  {
+   "what": "person-wiki",
+   "title": "Leon Fuerth",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:peter-ho": [
+  {
+   "what": "person-wiki",
+   "title": "Peter Ho (civil servant)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:sophie-howe": [
+  {
+   "what": "person-wiki",
+   "title": "Sophie Howe",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:alva-myrdal": [
+  {
+   "what": "person-wiki",
+   "title": "Alva Myrdal",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:rene-rohrbeck": [
+  {
+   "what": "person-wiki",
+   "title": "René Rohrbeck",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:kerstin-cuhls": [
+  {
+   "what": "person-wiki",
+   "title": "Kerstin Cuhls",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:luke-georghiou": [
+  {
+   "what": "person-wiki",
+   "title": "Luke Georghiou",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:ben-martin": [
+  {
+   "what": "person-wiki",
+   "title": "Ben Martin",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:jonathan-boston": [
+  {
+   "what": "person-wiki",
+   "title": "Jonathan Boston",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:cat-tully": [
+  {
+   "what": "person-wiki",
+   "title": "Cat Tully",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:stafford-beer": [
+  {
+   "what": "person-wiki",
+   "title": "Stafford Beer",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:song-jian": [
+  {
+   "what": "person-wiki",
+   "title": "Song Jian",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:qian-xuesen": [
+  {
+   "what": "person-wiki",
+   "title": "Qian Xuesen",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:mahathir-mohamad": [
+  {
+   "what": "person-wiki",
+   "title": "Mahathir Mohamad",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:jacques-delors": [
+  {
+   "what": "person-wiki",
+   "title": "Jacques Delors",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:clayton-christensen": [
+  {
+   "what": "person-wiki",
+   "title": "Clayton Christensen",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:henry-mintzberg": [
+  {
+   "what": "person-wiki",
+   "title": "Henry Mintzberg",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:faith-popcorn": [
+  {
+   "what": "person-wiki",
+   "title": "Faith Popcorn",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:james-c-scott": [
+  {
+   "what": "person-wiki",
+   "title": "James C. Scott",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:klaus-schwab": [
+  {
+   "what": "person-wiki",
+   "title": "Klaus Schwab",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:shlomo-shoham": [
+  {
+   "what": "person-wiki",
+   "title": "Shlomo Shoham",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "event:1946-commissariat-general-du-plan-founded": [
+  {
+   "what": "wiki",
+   "title": "Commissariat général du Plan",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1948-rand-becomes-independent-non-profit": [
+  {
+   "what": "wiki",
+   "title": "RAND Corporation",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1972-us-congress-creates-office-technology": [
+  {
+   "what": "wiki",
+   "title": "Office of Technology Assessment",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1973-office-net-assessment-set-up": [
+  {
+   "what": "wiki",
+   "title": "Office of Net Assessment",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1993-finland-s-parliament-sets-up": [
+  {
+   "what": "dead-link",
+   "url": "https://www2.eduskunta.fi/EN/valiokunnat/tulevaisuusvaliokunta",
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:2001-israel-s-knesset-creates-commissioner": [
+  {
+   "what": "wiki",
+   "title": "Shlomo Shoham",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "org:eduskunta-futures": [
+  {
+   "what": "org-dead-link",
+   "url": "https://www2.eduskunta.fi/EN/valiokunnat/tulevaisuusvaliokunta",
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  }
+ ],
+ "org:nistep": [
+  {
+   "what": "org-dead-link",
+   "url": "https://www.nistep.go.jp/en/",
+   "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+  }
+ ],
+ "org:espas": [
+  {
+   "what": "org-dead-link",
+   "url": "https://espas.eu/",
+   "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+  }
+ ],
+ "org:cgee": [
+  {
+   "what": "org-dead-link",
+   "url": "https://www.cgee.org.br/",
+   "error": "URLError: <urlopen error timed out>"
+  }
+ ],
+ "org:mgi": [
+  {
+   "what": "org-dead-link",
+   "url": "https://www.mckinsey.com/mgi",
+   "error": "TimeoutError: The read operation timed out"
   }
  ]
 }

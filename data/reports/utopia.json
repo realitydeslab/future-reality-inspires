@@ -23,25 +23,9 @@
  ],
  "cavendish-1666-description-new-world-called": [
   {
-   "what": "year",
-   "mine": 1666,
-   "openlibrary": 1992,
-   "ol": "https://openlibrary.org/works/OL1112440W"
-  },
-  {
    "what": "wiki",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "The Blazing World"
-  }
- ],
- "depizan-1405-le-livre-de-la": [
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
-   "title": "The Book of the City of Ladies"
-  },
-  {
-   "what": "no-visual"
   }
  ],
  "mercier-1771-l-2440-reve-s": [
@@ -54,100 +38,7 @@
    "what": "no-visual"
   }
  ],
- "fourier-1808-theorie-des-quatre-mouvements": [
-  {
-   "what": "year",
-   "mine": 1808,
-   "openlibrary": 1841,
-   "ol": "https://openlibrary.org/works/OL13119428W"
-  }
- ],
- "owen-1813-new-view-society": [
-  {
-   "what": "year",
-   "mine": 1813,
-   "openlibrary": 1816,
-   "ol": "https://openlibrary.org/works/OL1130192W"
-  }
- ],
- "cabet-1840-voyage-en-icarie": [
-  {
-   "what": "year",
-   "mine": 1840,
-   "openlibrary": 1848,
-   "ol": "https://openlibrary.org/works/OL5301219W"
-  },
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "title": "The Voyage to Icaria"
-  }
- ],
- "butler-1872-erewhon": [
-  {
-   "what": "year",
-   "mine": 1872,
-   "openlibrary": 1708,
-   "ol": "https://openlibrary.org/works/OL22364W"
-  },
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "title": "Erewhon"
-  }
- ],
- "bulwerlytton-1871-coming-race": [
-  {
-   "what": "openlibrary",
-   "error": "no Open Library match",
-   "candidates": [
-    [
-     "The Coming Race",
-     [
-      "Edward Bulwer Lytton, Baron Lytton"
-     ],
-     1871
-    ],
-    [
-     "Rienzi, the last of the Roman tribunes",
-     [
-      "Edward Bulwer Lytton, Baron Lytton"
-     ],
-     1800
-    ],
-    [
-     "The Parisians",
-     [
-      "Edward Bulwer Lytton, Baron Lytton"
-     ],
-     1850
-    ]
-   ]
-  },
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "title": "Vril"
-  },
-  {
-   "what": "no-visual"
-  }
- ],
- "hertzka-1890-freiland-ein-sociales-zukunftsbild": [
-  {
-   "what": "year",
-   "mine": 1890,
-   "openlibrary": 2015,
-   "ol": "https://openlibrary.org/works/OL25071949W"
-  }
- ],
  "herzl-1902-altneuland-old-new-land": [
-  {
-   "what": "year",
-   "mine": 1902,
-   "openlibrary": 1900,
-   "ol": "https://openlibrary.org/works/OL1573588W"
-  },
   {
    "what": "wiki",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
@@ -156,28 +47,8 @@
  ],
  "chernyshevsky-1863-what-is-be-done": [
   {
-   "what": "openlibrary",
-   "error": "no Open Library match",
-   "candidates": [
-    [
-     "Chto delatʹ?",
-     [
-      "Nikolay Gavrilovich Chernyshevsky"
-     ],
-     1863
-    ],
-    [
-     "Автор в романе Н.Г. Чернышевского \"Что делать\"",
-     [
-      "E. A. Podshivalova"
-     ],
-     1983
-    ]
-   ]
-  },
-  {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "What Is to Be Done? (novel)"
   },
   {
@@ -186,80 +57,43 @@
  ],
  "lane-1880-mizora-prophecy": [
   {
-   "what": "year",
-   "mine": 1880,
-   "openlibrary": 1890,
-   "ol": "https://openlibrary.org/works/OL469079W"
-  },
-  {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "Mizora"
   }
  ],
  "wells-1905-modern-utopia": [
   {
-   "what": "year",
-   "mine": 1905,
-   "openlibrary": 1900,
-   "ol": "https://openlibrary.org/works/OL52256W"
-  },
-  {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "A Modern Utopia"
   }
  ],
  "wells-1923-men-like-gods": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "Men Like Gods"
   }
  ],
  "wells-1933-shape-things-come": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "The Shape of Things to Come"
   }
  ],
- "kang-1935-datong-shu-book-great": [
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "title": "zh:大同書"
-  },
-  {
-   "what": "no-visual"
-  }
- ],
  "wu-1905-new-story-stone": [
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "title": "zh:新石頭記"
-  },
   {
    "what": "no-visual"
   }
  ],
  "lu-1910-new-china": [
   {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "title": "zh:陆士谔"
-  },
-  {
    "what": "no-visual"
   }
  ],
  "bihe-1908-new-era": [
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "title": "zh:新紀元 (小說)"
-  },
   {
    "what": "no-visual"
   }
@@ -269,41 +103,13 @@
    "what": "wiki",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "Flowers in the Mirror"
-  },
-  {
-   "what": "no-visual"
   }
  ],
  "alfarabi-1985-mabadi-ara-ahl-al": [
   {
-   "what": "openlibrary",
-   "error": "no Open Library match",
-   "candidates": [
-    [
-     "Al- farabi on the perfect state",
-     [
-      "Fārābī"
-     ],
-     1985
-    ],
-    [
-     "Al-Farabi on the perfect state",
-     [
-      "Fārābī"
-     ],
-     1982
-    ],
-    [
-     "Al Farabi On the Perfect State",
-     [
-      "Fārābī"
-     ],
-     1985
-    ]
-   ]
-  },
-  {
-   "what": "no-visual"
+   "what": "dead-link",
+   "url": "https://openlibrary.org/works/OL824493W",
+   "error": "URLError: <urlopen error [Errno 111] Connection refused>"
   }
  ],
  "tufayl-1671-hayy-ibn-yaqzan-philosophus": [
@@ -316,32 +122,29 @@
    "what": "no-visual"
   }
  ],
- "griggs-1899-imperium-imperio": [
-  {
-   "what": "year",
-   "mine": 1899,
-   "openlibrary": 1999,
-   "ol": "https://openlibrary.org/works/OL8078406W"
-  }
- ],
  "hilton-1933-lost-horizon": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "Lost Horizon"
   }
  ],
  "wright-1942-islandia": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "Islandia (novel)"
   }
  ],
  "harrington-1656-commonwealth-oceana": [
   {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "The Commonwealth of Oceana"
   },
   {
@@ -351,47 +154,19 @@
  "howells-1894-traveler-from-altruria": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "A Traveler from Altruria"
   }
  ],
  "andreae-1619-reipublicae-christianopolitanae-descriptio-christianopolis": [
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
-   "title": "Christianopolis"
-  },
-  {
-   "what": "no-visual"
-  }
- ],
- "benson-1907-lord-world": [
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
-   "title": "Lord of the World"
-  }
- ],
- "lao-1932-cat-country": [
-  {
-   "what": "openlibrary",
-   "error": "no Open Library match",
-   "candidates": []
-  },
   {
    "what": "no-visual"
   }
  ],
  "donnelly-1890-caesar-s-column-story": [
   {
-   "what": "year",
-   "mine": 1890,
-   "openlibrary": 1960,
-   "ol": "https://openlibrary.org/works/OL12033988W"
-  },
-  {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "Caesar's Column"
   }
  ],
@@ -404,100 +179,57 @@
  ],
  "burdekin-1937-swastika-night": [
   {
-   "what": "year",
-   "mine": 1937,
-   "openlibrary": 1940,
-   "ol": "https://openlibrary.org/works/OL3928956W"
-  },
-  {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "Swastika Night"
   }
  ],
  "boye-1940-kallocain": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "Kallocain"
   }
  ],
  "lewis-1935-it-can-t-happen": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "It Can't Happen Here"
   }
  ],
  "rand-1938-anthem": [
   {
-   "what": "year",
-   "mine": 1938,
-   "openlibrary": 1936,
-   "ol": "https://openlibrary.org/works/OL731737W"
-  },
-  {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "Anthem (novella)"
-  }
- ],
- "vonnegut-1961-harrison-bergeron": [
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
-   "title": "Harrison Bergeron"
-  },
-  {
-   "what": "no-visual"
-  }
- ],
- "burgess-1962-clockwork-orange": [
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
-   "title": "A Clockwork Orange (novel)"
-  }
- ],
- "young-1958-rise-meritocracy-18702033": [
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
-   "title": "The Rise of the Meritocracy"
-  }
- ],
- "james-1992-children-men": [
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
-   "title": "The Children of Men"
   }
  ],
  "ishiguro-2005-never-let-me-go": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "Never Let Me Go (novel)"
   }
  ],
  "lowry-1993-giver": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "The Giver"
   }
  ],
  "collins-2008-hunger-games": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "The Hunger Games (novel)"
   }
  ],
  "mccarthy-2006-road": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "The Road"
   }
  ],
@@ -511,113 +243,35 @@
  "eggers-2013-circle": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "The Circle (Eggers novel)"
   }
  ],
- "shteyngart-2010-super-sad-true-love": [
-  {
-   "what": "year",
-   "mine": 2010,
-   "openlibrary": 2001,
-   "ol": "https://openlibrary.org/works/OL15326463W"
-  },
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
-   "title": "Super Sad True Love Story"
-  }
- ],
  "sorokin-2006-day-oprichnik": [
-  {
-   "what": "openlibrary",
-   "error": "no Open Library match",
-   "candidates": []
-  },
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
-   "title": "Day of the Oprichnik"
-  },
-  {
-   "what": "no-visual"
-  }
- ],
- "tolstaya-2000-slynx": [
-  {
-   "what": "openlibrary",
-   "error": "no Open Library match",
-   "candidates": [
-    [
-     "The slynx",
-     [
-      "Tatʹi͡ana Tolstai͡a"
-     ],
-     2003
-    ],
-    [
-     "The slynx",
-     [
-      "Tatʹi͡ana Tolstai͡a"
-     ],
-     2007
-    ],
-    [
-     "The Slynx",
-     [
-      "Tatʹi͡ana Tolstai͡a"
-     ],
-     2003
-    ]
-   ]
-  },
-  {
-   "what": "no-visual"
-  }
- ],
- "platonov-1930-foundation-pit": [
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
-   "title": "The Foundation Pit"
-  },
   {
    "what": "no-visual"
   }
  ],
  "platonov-1928-chevengur": [
   {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "title": "Chevengur"
-  },
-  {
-   "what": "no-visual"
+   "what": "year",
+   "mine": 1928,
+   "wikidata": 1988,
+   "wiki": "https://en.wikipedia.org/wiki/Chevengur"
   }
  ],
  "yoko-1994-memory-police": [
   {
-   "what": "openlibrary",
-   "error": "no Open Library match",
-   "candidates": []
-  },
-  {
    "what": "wiki",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "The Memory Police"
-  },
-  {
-   "what": "no-visual"
   }
  ],
  "yoko-2014-emissary": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "The Last Children of Tokyo"
-  },
-  {
-   "what": "no-visual"
   }
  ],
  "saramago-1995-ensaio-sobre-cegueira-blindness": [
@@ -627,123 +281,923 @@
    "title": "Blindness (novel)"
   }
  ],
- "brandao-1981-nao-veras-pais-nenhum": [
-  {
-   "what": "year",
-   "mine": 1981,
-   "openlibrary": 1985,
-   "ol": "https://openlibrary.org/works/OL21498507W"
-  }
- ],
  "alderman-2016-power": [
   {
-   "what": "year",
-   "mine": 2016,
-   "openlibrary": 1998,
-   "ol": "https://openlibrary.org/works/OL17607742W"
-  },
-  {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "The Power (Alderman novel)"
   }
  ],
  "towfik-2008-utopia": [
   {
-   "what": "year",
-   "mine": 2008,
-   "openlibrary": 2010,
-   "ol": "https://openlibrary.org/works/OL20131278W"
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Utopia (Tawfik novel)"
   }
  ],
  "aziz-2013-queue": [
   {
-   "what": "year",
-   "mine": 2013,
-   "openlibrary": 2016,
-   "ol": "https://openlibrary.org/works/OL20032707W"
-  }
- ],
- "rabie-2014-otared": [
-  {
-   "what": "year",
-   "mine": 2014,
-   "openlibrary": 2016,
-   "ol": "https://openlibrary.org/works/OL21130968W"
-  }
- ],
- "chan-2009-fat-years": [
-  {
-   "what": "openlibrary",
-   "error": "no Open Library match",
-   "candidates": []
-  },
-  {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
-   "title": "The Fat Years"
-  },
-  {
-   "what": "no-visual"
-  }
- ],
- "akbar-2017-leila": [
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
-   "title": "Leila (novel)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Queue (Abdel Aziz novel)"
   }
  ],
  "padmanabhan-1997-harvest": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "Harvest (play)"
   }
  ],
  "moore-1982-v-vendetta": [
   {
-   "what": "year",
-   "mine": 1982,
-   "openlibrary": 1988,
-   "ol": "https://openlibrary.org/works/OL2897797W"
-  },
-  {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "V for Vendetta"
   }
  ],
  "piercy-1976-woman-edge-time": [
   {
    "what": "openlibrary",
-   "error": "no Open Library match",
-   "candidates": [
-    [
-     "Marge Piercy",
-     [
-      "Marge Piercy",
-      "Tanya Eby"
-     ],
-     1976
-    ],
-    [
-     "Kvinne ved tidens rand",
-     [
-      "Marge Piercy",
-      "Tone Formo"
-     ],
-     1981
-    ],
-    [
-     "Kvinde ved tidens rand",
-     [
-      "Marge Piercy",
-      "Arne Herløv Petersen"
-     ],
-     1983
-    ]
-   ]
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "skinner-1948-walden-two": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Walden Two"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "huxley-1962-island": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Island (Huxley novel)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "yefremov-1957-andromeda-space-age-tale": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Andromeda: A Space-Age Tale"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "strugatsky-1962-xxii-noon-22nd-century": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Noon: 22nd Century"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "leguin-1973-ones-who-walk-away": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "delany-1976-trouble-triton-ambiguous-heterotopia": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "wittig-1969-les-guerilleres": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "charnas-1978-motherlines": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "gearhart-1979-wanderground-stories-hill-women": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Wanderground"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "lessing-1980-marriages-between-zones-three": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Marriages Between Zones Three, Four and Five"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "robinson-1990-pacific-edge": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Three Californias Trilogy"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "piercy-1991-he-she-it": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "He, She and It"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "starhawk-1993-fifth-sacred-thing": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Fifth Sacred Thing"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "banks-1994-few-notes-culture": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "butler-1998-parable-talents": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Parable of the Talents"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "doctorow-2003-down-out-magic-kingdom": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "doctorow-2017-walkaway": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "palmer-2016-too-like-lightning": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Too Like the Lightning"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "older-2016-infomocracy": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Infomocracy"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bookchin-1971-post-scarcity-anarchism": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Post-Scarcity Anarchism"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "p-1983-bolo-bolo": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Bolo'bolo"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bregman-2016-utopia-realists": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Utopia for Realists"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "varoufakis-2020-another-now-dispatches-from": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "obrien-2022-everything-everyone-oral-history": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  }
+ ],
+ "owen-1800-new-lanark": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "New Lanark"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "craig-1831-ralahine-commune": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ripley-1841-brook-farm": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Brook Farm"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "noyes-1848-oneida-community": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Oneida Community"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "cabet-1848-icarian-communities": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Icarians"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "godin-1859-familistere-de-guise": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "fr:Familistère de Guise"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "howard-1898-morrow-peaceful-path-real": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Garden Cities of To-morrow"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "howard-1903-letchworth-garden-city": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Letchworth"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "mushanokoji-1918-atarashiki-mura-new-village": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "corbusier-1953-chandigarh": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Chandigarh"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "lavrentyev-1957-akademgorodok": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Akademgorodok"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "communist-1958-people-s-communes": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "People's commune"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "costa-1960-brasilia": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Brasília"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "caddy-1962-findhorn-foundation": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Findhorn Foundation"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "chen-1964-dazhai": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Dazhai"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bernofsky-1965-drop-city": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Drop City"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "disney-1966-epcot-experimental-prototype-community": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "EPCOT (concept)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kinkade-1967-twin-oaks-community": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Twin Oaks Community, Virginia"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "alfassa-1968-auroville": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Auroville"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "squatters-1971-freetown-christiania": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Freetown Christiania"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "gaskin-1971-farm": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Farm (Tennessee)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "biophysics-1972-bios-3": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "nacional-2003-caracoles-zapatista-territories": [
+  {
+   "what": "year",
+   "mine": 2003,
+   "wikidata": 1994,
+   "wiki": "https://en.wikipedia.org/wiki/Zapatista_territories"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "defendre-2009-zad-de-notre-dame": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "ZAD de Notre-Dame-des-Landes"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "movement-2011-occupy-wall-street": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Occupy Wall Street"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ocalan-2012-democratic-confederalism-north-east": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Democratic Autonomous Administration of North and East Syria"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "lansdorp-2012-mars-one": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Mars One"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "beihang-2014-yuegong-1-lunar-palace": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Yuegong-1"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "prospera-2020-prospera": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Próspera"
+  }
+ ],
+ "srinivasan-2022-network-state-how-start": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  }
+ ],
+ "bloch-1918-geist-der-utopie-spirit": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "mumford-1922-story-utopias": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "popper-1945-open-society-its-enemies": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Open Society and Its Enemies"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "buber-1949-paths-utopia": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "marcuse-1967-end-utopia": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kanter-1972-commitment-community-communes-utopias": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "marin-1984-utopiques-jeux-d-espaces": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "hayden-1976-seven-american-utopias-architecture": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "fishman-1977-urban-utopias-twentieth-century": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "manuel-1979-utopian-thought-western-world": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ricoeur-1986-lectures-ideology-utopia": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kumar-1987-utopia-anti-utopia-modern": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bloch-1988-utopian-function-art-literature": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "holston-1989-modernist-city-anthropological-critique": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "levitas-1990-concept-utopia": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "sargent-1994-three-faces-utopianism-revisited": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "pitzer-1997-america-s-communal-utopias": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kotkin-1995-magnetic-mountain-stalinism-as": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "jacoby-1999-end-utopia-politics-culture": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "moylan-2000-scraps-untainted-sky-science": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "harvey-2000-spaces-hope": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "longxi-2002-utopian-vision-east-west": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "jameson-2004-politics-utopia": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "dolan-2005-utopia-performance-finding-hope": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "sargent-2010-utopianism-very-short-introduction": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "claeys-2010-cambridge-companion-utopian-literature": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "gordin-2010-utopia-dystopia-conditions-historical": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "fokkema-2011-perfect-worlds-utopian-fiction": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "cooper-2014-everyday-utopias-conceptual-life": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "claeys-2016-dystopia-natural-history": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "jameson-2016-american-utopia-dual-power": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
   },
   {
    "what": "no-visual"

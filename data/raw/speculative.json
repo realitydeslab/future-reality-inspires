@@ -10,7 +10,7 @@
    "sub": "precursors",
    "kind": "project",
    "venue": "Archigram",
-   "source_url": "https://www.moma.org/collection/works/814",
+   "source_url": "https://www.centrepompidou.fr/en/ressources/oeuvre/c5z5bG",
    "idea_en": "Giant mobile buildings that walk to wherever they are needed: Archigram's emblem of a nomadic future city.",
    "idea_zh": "会行走、去往任何需要之处的巨型建筑：Archigram 游牧式未来城市的象征。",
    "modes": [
@@ -23,17 +23,16 @@
    "collections": [
     "classic"
    ],
-   "images": [],
-   "verified": "page(bot-wall), wikipedia 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": null,
-    "wiki": {
-     "title": "Walkable city",
-     "year": null,
-     "description": "City design that prioritizes pedestrians"
+   "images": [
+    {
+     "url": "https://www.centrepompidou.fr/fileadmin/_processed_/f/6/csm_banniere_39261a8a7c.jpg",
+     "kind": "og",
+     "credit": "© Centre Pompidou",
+     "licence": "© Centre Pompidou, from the project page",
+     "source": "https://www.centrepompidou.fr/en/ressources/oeuvre/c5z5bG"
     }
-   }
+   ],
+   "verified": "page 2026-12-21"
   },
   {
    "id": "superstudio-1969-continuous-monument-architectural-model",
@@ -44,7 +43,7 @@
    "sub": "precursors",
    "kind": "project",
    "venue": "Superstudio",
-   "source_url": "https://www.moma.org/collection/works/936",
+   "source_url": "https://www.centrepompidou.fr/en/ressources/oeuvre/cdLpp6",
    "idea_en": "A single endless grid wrapping the planet: a dystopian critique of rational planning that looks like a utopia.",
    "idea_zh": "一道包裹整个星球的无尽网格：看似乌托邦、实为对理性规划的反乌托邦批判。",
    "lenses": [
@@ -55,13 +54,16 @@
     "start",
     "classic"
    ],
-   "images": [],
-   "verified": "page(bot-wall) 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": null,
-    "wiki": null
-   }
+   "images": [
+    {
+     "url": "https://www.centrepompidou.fr/media/picture/b9/ee/b9eee75f51eef4c747b908bbb157dc78/thumb_large.jpg",
+     "kind": "og",
+     "credit": "© Centre Pompidou",
+     "licence": "© Centre Pompidou, from the project page",
+     "source": "https://www.centrepompidou.fr/en/ressources/oeuvre/cdLpp6"
+    }
+   ],
+   "verified": "page 2026-12-21"
   },
   {
    "id": "archizoom-1969-no-stop-city",
@@ -72,24 +74,23 @@
    "sub": "precursors",
    "kind": "project",
    "venue": "Archizoom",
-   "source_url": "https://www.moma.org/artists/42883",
+   "source_url": "https://www.centrepompidou.fr/en/ressources/oeuvre/cGb5Gp",
    "idea_en": "An endless, interior, air-conditioned city: capitalism's logic pushed to its limit as an image.",
    "idea_zh": "一座无尽、全室内、有空调的城市：把资本主义逻辑推到极限的图像。",
    "lenses": [
     "city"
    ],
    "status": "other",
-   "images": [],
-   "verified": "page(bot-wall), wikipedia 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": null,
-    "wiki": {
-     "title": "Archizoom",
-     "year": null,
-     "description": "Topics referred to by the same term"
+   "images": [
+    {
+     "url": "https://www.centrepompidou.fr/media/picture/4d/1a/4d1a29fa1553d2a724e53b79e0b02f0f/thumb_large.jpg",
+     "kind": "og",
+     "credit": "© Centre Pompidou",
+     "licence": "© Centre Pompidou, from the project page",
+     "source": "https://www.centrepompidou.fr/en/ressources/oeuvre/cGb5Gp"
     }
-   }
+   ],
+   "verified": "page, wikipedia 2026-12-21"
   },
   {
    "id": "ambasz-1972-italy-new-domestic-landscape",
@@ -105,7 +106,7 @@
    "idea_zh": "MoMA 的意大利激进设计与反设计展，用一系列“环境”提出别样的生活方式。",
    "status": "other",
    "images": [],
-   "verified": "page(bot-wall) 2026-12-18",
+   "verified": "page(bot-wall) 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -121,7 +122,7 @@
    "sub": "precursors",
    "kind": "project",
    "venue": "Kunstmuseum Den Haag",
-   "source_url": "https://www.kunstmuseum.nl/en/collection/new-babylon",
+   "source_url": "https://www.centrepompidou.fr/en/ressources/oeuvre/cL9X6pj",
    "idea_en": "A situationist city for a future of automation and play, drawn and modelled for nearly twenty years.",
    "idea_zh": "为自动化与游戏的未来设计的情境主义城市，被绘制与建模了近二十年。",
    "lenses": [
@@ -129,13 +130,16 @@
     "play"
    ],
    "status": "other",
-   "images": [],
-   "verified": "page 2026-12-18",
-   "_check": {
-    "page_title": "New Babylon | Kunstmuseum Den Haag",
-    "ol": null,
-    "wiki": null
-   }
+   "images": [
+    {
+     "url": "https://www.centrepompidou.fr/media/picture/94/1e/941ec34c71e4e1f8ff736a9707f13bc8/thumb_large.jpg",
+     "kind": "og",
+     "credit": "© Centre Pompidou",
+     "licence": "© Centre Pompidou, from the project page",
+     "source": "https://www.centrepompidou.fr/en/ressources/oeuvre/cL9X6pj"
+    }
+   ],
+   "verified": "page 2026-12-21"
   },
   {
    "id": "price-1961-fun-palace",
@@ -163,7 +167,7 @@
      "source": "https://www.cca.qc.ca/en/articles/issues/2/what-the-future-looked-like/32737/1964-fun-palace"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "papanek-1971-design-real-world-human",
@@ -193,7 +197,7 @@
      "source": "https://openlibrary.org/works/OL8366020W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "fuller-1969-operating-manual-spaceship-earth",
@@ -225,7 +229,7 @@
      "source": "https://openlibrary.org/works/OL4109899W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "dunne-2001-placebo-project",
@@ -252,7 +256,7 @@
      "source": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/70/0"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "auger-2001-audio-tooth-implant",
@@ -279,7 +283,7 @@
      "source": "https://web.archive.org/web/20220926052845/http://www.auger-loizeau.com/projects/toothimplant"
     }
    ],
-   "verified": "wayback, page 2026-12-18",
+   "verified": "wayback, page 2026-12-21",
    "_check": {
     "page_title": "Auger Loizeau: Audio Tooth Implant",
     "ol": null,
@@ -312,7 +316,7 @@
      "source": "https://collections.vam.ac.uk/item/O63805/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "dunne-1998-weeds-aliens-other-stories",
@@ -339,7 +343,7 @@
      "source": "https://collections.vam.ac.uk/item/O79195/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "dunne-2002-bioland",
@@ -366,7 +370,7 @@
      "source": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/403/0"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "dunne-2004-is-this-your-future",
@@ -393,7 +397,7 @@
      "source": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/68/0"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "dunne-2004-designs-fragile-personalities-anxious",
@@ -420,7 +424,7 @@
      "source": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/71/0"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "dunne-2007-technological-dreams-series-no",
@@ -450,7 +454,7 @@
      "source": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/10/0"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "dunne-2009-designs-overpopulated-planet-foragers",
@@ -477,7 +481,7 @@
      "source": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/510/0"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "dunne-2013-united-micro-kingdoms-design",
@@ -510,7 +514,7 @@
      "source": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/666/0"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "auger-2009-afterlife",
@@ -534,7 +538,7 @@
      "source": "https://web.archive.org/web/20220926064139/http://www.auger-loizeau.com/projects/afterlife"
     }
    ],
-   "verified": "wayback, page 2026-12-18",
+   "verified": "wayback, page 2026-12-21",
    "_check": {
     "page_title": "Auger Loizeau: Afterlife",
     "ol": null,
@@ -566,7 +570,7 @@
      "source": "https://sputniko.com/Menstruation-Machine"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "haines-2013-transfigurations",
@@ -590,7 +594,7 @@
      "source": "https://www.agihaines.com/transfigurations"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "burton-2010-algaculture",
@@ -617,7 +621,7 @@
      "source": "http://www.burtonnitta.co.uk/Algaculture.html"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "dunne-2005-evidence-dolls",
@@ -645,7 +649,7 @@
      "source": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/69/0"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "dunne-2007-spymaker-em-sniffer-dog",
@@ -669,7 +673,7 @@
      "source": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/73/0"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "dunne-2007-do-you-want-replace",
@@ -696,7 +700,7 @@
      "source": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/75/0"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "dunne-2009-what-if",
@@ -723,7 +727,7 @@
      "source": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/512/0"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "gaver-1999-presence-project",
@@ -753,7 +757,7 @@
      "source": "https://research.gold.ac.uk/id/eprint/33227/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "gaver-2000-alternatives-exploring-information-appliances",
@@ -780,7 +784,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -816,7 +820,7 @@
      "source": "https://research.gold.ac.uk/id/eprint/5526/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "boucher-2004-history-tablecloth",
@@ -843,7 +847,7 @@
      "source": "https://research.gold.ac.uk/id/eprint/5527/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "bishop-1992-marble-answer-machine",
@@ -880,7 +884,7 @@
      "source": "https://durrellbishop.com/ideasresearch"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "wodiczko-1992-alien-staff-xenobacul",
@@ -911,7 +915,7 @@
      "source": "https://www.gsd.harvard.edu/offices-and-facilities/communications/exhibitions-office/interrogative-design-upcoming-spotlight-schedule/krzysztof-wodiczko-alien-staff/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "wodiczko-1993-mouthpiece-porte-parole",
@@ -939,7 +943,7 @@
      "source": "https://old.rhizome.org/editorial/2010/jan/26/porte-parole-mouthpiece-1996-krzysztof-wodiczko-an/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "wodiczko-1999-critical-vehicles-writings-projects",
@@ -967,7 +971,7 @@
      "source": "https://openlibrary.org/works/OL1847560W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "technology-1996-suicide-box",
@@ -998,7 +1002,7 @@
      "source": "https://www.bureauit.org/sbox/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "jeremijenko-1998-onetrees",
@@ -1018,7 +1022,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "OneTrees",
     "ol": null,
@@ -1058,7 +1062,7 @@
      "source": "https://www.droog.com/projects/do-create-by-droog-design-x-kesselskramer/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "bey-1999-tree-trunk-bench",
@@ -1085,7 +1089,7 @@
      "source": "https://www.droog.com/projects/tree-trunk-bench-by-jurgen-bey/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "jones-2002-social-mobiles",
@@ -1116,7 +1120,7 @@
      "source": "http://web.archive.org/web/20101114005814/http://www.ideo.com:80/work/social-mobiles/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "ensemble-1997-flesh-machine",
@@ -1146,7 +1150,7 @@
      "source": "http://critical-art.net/flesh-machine-1997-98/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "ensemble-2001-genterra",
@@ -1174,7 +1178,7 @@
      "source": "http://critical-art.net/genterra/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "catts-2000-semi-living-worry-dolls",
@@ -1204,7 +1208,7 @@
      "source": "https://tcaproject.net/portfolio/worry-dolls/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "catts-2004-victimless-leather",
@@ -1231,7 +1235,7 @@
      "source": "https://tcaproject.net/portfolio/victimless-leather/"
     }
    ],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "Victimless Leather – The Tissue Culture & Art Project",
     "ol": null,
@@ -1266,7 +1270,7 @@
      "source": "https://www.ekac.org/gfpbunny.html"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "kac-1999-genesis",
@@ -1293,7 +1297,7 @@
      "source": "https://www.ekac.org/geninfo.html"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "men-2004-dow-does-right-thing",
@@ -1316,7 +1320,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "Dow does the right thing | The Yes Men",
     "ol": null,
@@ -1341,7 +1345,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "Halliburton's corporate solution to climate change | The Yes Men",
     "ol": null,
@@ -1374,7 +1378,7 @@
      "source": "https://web.archive.org/web/20250817194507/https://www.barbieliberation.org/"
     }
    ],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "Barbie Liberation Organization",
     "ol": null,
@@ -1407,7 +1411,7 @@
      "source": "http://web.archive.org/web/20070103025155/http://www.appliedautonomy.com:80/isee.html"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "etoy-1999-toywar",
@@ -1435,7 +1439,7 @@
      "source": "https://etoy.com/projects/toywar/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "manzini-1995-solid-side-search-consistency",
@@ -1463,7 +1467,7 @@
      "source": "https://archinect.com/Sharp-Newton/project/the-solid-side"
     }
    ],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "THE SOLID SIDE | Erin Sharp Newton | Archinect",
     "ol": null,
@@ -1492,7 +1496,7 @@
      "source": "http://noamtoran.com/NT2009/projects/object-for-lonely-men"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "borland-2002-suited-subversion",
@@ -1512,7 +1516,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "page(bot-wall) 2026-12-18",
+   "verified": "page(bot-wall) 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1554,7 +1558,7 @@
      "source": "https://www.michaelrakowitz.com/parasite"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "kerridge-2006-biojewellery",
@@ -1581,7 +1585,7 @@
      "source": "https://research.gold.ac.uk/id/eprint/2317/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "z33-2007-designing-critical-design",
@@ -1608,7 +1612,7 @@
      "source": "https://www.e-flux.com/announcements/40479/no-15-designing-critical-design"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "dunne-2010-impact",
@@ -1632,7 +1636,7 @@
      "source": "https://researchonline.rca.ac.uk/390/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "antonelli-2011-talk-me-design-communication",
@@ -1654,11 +1658,15 @@
     "classic"
    ],
    "images": [],
-   "verified": "page(bot-wall) 2026-12-18",
+   "verified": "page(bot-wall), wikipedia 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
-    "wiki": null
+    "wiki": {
+     "title": "Talk to Me (exhibition)",
+     "year": 2011,
+     "description": "2011 exhibition at Museum of Modern Art"
+    }
    }
   },
   {
@@ -1686,7 +1694,7 @@
      "source": "https://researchonline.rca.ac.uk/710/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "ginsberg-2013-grow-your-own-life",
@@ -1713,7 +1721,7 @@
      "source": "https://daisyginsberg.com/work/grow-your-own"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "boelen-2014-bio-50-3-2",
@@ -1737,7 +1745,7 @@
      "source": "https://www.mg-lj.si/en/exhibitions/857/bio-50-3-2-1-test/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "jeremijenko-2007-environmental-health-clinic",
@@ -1768,7 +1776,7 @@
      "source": "https://en.wikipedia.org/wiki/File:RaftmobileOffice.jpg"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "oliver-2011-newstweek",
@@ -1792,7 +1800,7 @@
      "source": "https://julianoliver.com/projects/newstweek/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "bridle-2012-drone-shadow-002",
@@ -1823,7 +1831,7 @@
      "source": "https://jamesbridle.com/works/drone-shadow-002"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "bridle-2012-dronestagram",
@@ -1850,7 +1858,7 @@
      "source": "https://jamesbridle.com/works/dronestagram"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "metahaven-2011-facestate",
@@ -1877,7 +1885,7 @@
      "source": "https://www.walkerart.org/reader/metahavens-facestate/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "metahaven-2015-black-transparency-right-know",
@@ -1905,7 +1913,7 @@
      "source": "https://www.sternberg-press.com/product/black-transparency-the-right-to-know-in-the-age-of-mass-surveillance/"
     }
    ],
-   "verified": "page, openlibrary 2026-12-18"
+   "verified": "page, openlibrary 2026-12-21"
   },
   {
    "id": "division-2015-rare-earthenware",
@@ -1928,7 +1936,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "Rare Earthenware | V&A Explore The Collections",
     "ol": null,
@@ -1963,7 +1971,7 @@
      "source": "https://nextnature.org/en/mission/projects/nano-supermarket"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "vanmensvoort-2014-vitro-meat-cookbook",
@@ -1983,7 +1991,7 @@
    "status": "other",
    "isbn": "9789063693589",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2016,7 +2024,7 @@
      "source": "https://www.the-incredible-shrinking-man.net/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "lee-2011-infinity-burial-project",
@@ -2044,7 +2052,7 @@
      "source": "https://creative-capital.org/projects/infinity-burial-project/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "deweyhagborg-2012-stranger-visions",
@@ -2074,7 +2082,7 @@
      "source": "https://deweyhagborg.com/projects/stranger-visions"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "harvey-2010-cv-dazzle",
@@ -2104,7 +2112,7 @@
      "source": "https://adam.harvey.studio/cvdazzle/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "harvey-2013-stealth-wear",
@@ -2131,7 +2139,7 @@
      "source": "https://adam.harvey.studio/stealth-wear/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "blas-2012-facial-weaponization-suite",
@@ -2162,7 +2170,7 @@
      "source": "https://zachblas.info/works/facial-weaponization-suite/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "rebaudengo-2012-addicted-products",
@@ -2192,7 +2200,7 @@
      "source": "https://web.archive.org/web/20141231102536/http://www.simonerebaudengo.com:80/addictedproducts/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "cherubini-2015-ethical-things",
@@ -2223,7 +2231,7 @@
      "source": "https://web.archive.org/web/20170204123742/http://mchrbn.net/ethical-things/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "fukuhara-2002-biopresence",
@@ -2242,7 +2250,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "bcl",
     "ol": null,
@@ -2274,7 +2282,7 @@
      "source": "https://web.archive.org/web/20110627175146/http://common-flowers.org/"
     }
    ],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "",
     "ol": null,
@@ -2307,7 +2315,7 @@
      "source": "https://www.takram.com/projects/shenu-hydrolemic-system"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "vanlieshout-2005-slavecity",
@@ -2329,7 +2337,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "SlaveCity - Atelier Van Lieshout",
     "ol": null,
@@ -2362,12 +2370,7 @@
      "source": "https://www.e-flux.com/announcements/186438/pinar-yoldasan-ecosystem-of-excess"
     }
    ],
-   "verified": "page 2026-12-18",
-   "_check": {
-    "page_title": "Pinar YoldasAn Ecosystem of Excess - Announcements - e-flux",
-    "ol": null,
-    "wiki": null
-   }
+   "verified": "page, wikipedia 2026-12-21"
   },
   {
    "id": "auger-2009-carnivorous-domestic-entertainment-robots",
@@ -2398,7 +2401,7 @@
      "source": "https://web.archive.org/web/20190724084108/http://www.auger-loizeau.com/projects/robots"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "auger-2009-smell",
@@ -2425,7 +2428,7 @@
      "source": "https://web.archive.org/web/20190724084117/http://www.auger-loizeau.com/projects/smell"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "auger-2010-happylife",
@@ -2452,7 +2455,7 @@
      "source": "https://web.archive.org/web/20190724091852/http://www.auger-loizeau.com/projects/happylife"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "auger-2015-real-prediction-machines",
@@ -2479,7 +2482,7 @@
      "source": "https://web.archive.org/web/20190709164504/http://www.auger-loizeau.com/projects/real-prediction-machines"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "cohen-2008-life-support",
@@ -2509,7 +2512,7 @@
      "source": "https://www.cohenvanbalen.com/work/life-support"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "vanbalen-2010-pigeon-d",
@@ -2540,7 +2543,7 @@
      "source": "https://www.cohenvanbalen.com/work/pigeon-dor"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "cohen-2012-immortal",
@@ -2567,7 +2570,7 @@
      "source": "https://www.cohenvanbalen.com/work/the-immortal"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "cohen-2013-75-watt",
@@ -2598,7 +2601,7 @@
      "source": "https://www.cohenvanbalen.com/work/75-watt"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "cohen-2014-sterile",
@@ -2625,7 +2628,7 @@
      "source": "https://www.cohenvanbalen.com/work/sterile"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "ginsberg-2009-synthetic-kingdom-natural-history",
@@ -2652,7 +2655,7 @@
      "source": "https://www.daisyginsberg.com/work/synthetic-kingdom"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "ginsberg-2009-e-chromi",
@@ -2682,7 +2685,7 @@
      "source": "https://www.daisyginsberg.com/work/echromi-living-colour-from-bacteria"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "ginsberg-2009-growth-assembly",
@@ -2710,7 +2713,7 @@
      "source": "https://www.daisyginsberg.com/work/growth-assembly"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "ginsberg-2013-designing-sixth-extinction",
@@ -2738,7 +2741,7 @@
      "source": "https://www.daisyginsberg.com/work/designing-for-the-sixth-extinction"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "ginsberg-2014-synthetic-aesthetics-investigating-synthetic",
@@ -2766,7 +2769,7 @@
      "source": "https://www.daisyginsberg.com/work/synthetic-aesthetics-book"
     }
    ],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "ALEXANDRA DAISY GINSBERG",
     "ol": null,
@@ -2798,7 +2801,7 @@
      "source": "https://sputniko.com/Crowbot-Jenny"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "sputniko-2013-moonwalk-machine-selena-s",
@@ -2826,7 +2829,7 @@
      "source": "https://sputniko.com/The-Moonwalk-Machine"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "sputniko-2015-tranceflora-amy-s-glowing",
@@ -2846,7 +2849,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "Tranceflora | Kushino, Masaya | Sputniko! | V&A Explore The Collections",
     "ol": null,
@@ -2882,7 +2885,7 @@
      "source": "https://www.thomasthwaites.com/the-toaster-project/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "thwaites-2010-policing-genes",
@@ -2910,7 +2913,7 @@
      "source": "https://www.thomasthwaites.com/policing-genes/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "superflux-2010-5th-dimensional-camera",
@@ -2937,7 +2940,7 @@
      "source": "https://superflux.in/work/5th-dimensional-camera/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "superflux-2011-song-machine",
@@ -2970,7 +2973,7 @@
      "source": "https://superflux.in/work/song-of-the-machine/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "superflux-2013-open-informant",
@@ -3000,7 +3003,7 @@
      "source": "https://superflux.in/work/open-informant/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "superflux-2015-drone-aviary",
@@ -3035,7 +3038,7 @@
      "source": "https://superflux.in/work/drones/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "burton-2011-republic-salivation",
@@ -3066,7 +3069,7 @@
      "source": "http://www.burtonnitta.co.uk/RepublicOfSalivation.html"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "soares-2007-bee-s",
@@ -3096,7 +3099,7 @@
      "source": "http://www.susanasoares.com/index.php?id=52"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "soares-2010-pathogen-hunter",
@@ -3123,7 +3126,7 @@
      "source": "http://www.susanasoares.com/index.php?id=41"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "soares-2011-insects-au-gratin",
@@ -3150,7 +3153,7 @@
      "source": "http://www.susanasoares.com/index.php?id=79"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "beaver-2009-material-beliefs",
@@ -3173,7 +3176,7 @@
    "status": "other",
    "isbn": "1904158951",
    "images": [],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "Material Beliefs",
     "ol": null,
@@ -3205,7 +3208,7 @@
      "source": "http://noamtoran.com/NT2009/projects/desire-management"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "toran-2008-macguffin-library",
@@ -3229,7 +3232,7 @@
      "source": "http://noamtoran.com/NT2009/projects/the-macguffin-library"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "toran-2010-i-cling-virtue",
@@ -3253,7 +3256,7 @@
      "source": "http://noamtoran.com/NT2009/projects/i-cling-to-virtue"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "urbonas-2010-euthanasia-coaster",
@@ -3280,7 +3283,7 @@
      "source": "https://www.julijonasurbonas.lt/projects/euthanasia-coaster"
     }
    ],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "",
     "ol": null,
@@ -3312,7 +3315,7 @@
      "source": "https://margueritehumeau.com/exhibitions/the-opera-of-prehistoric-creatures/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "hasegawa-2013-i-wanna-deliver-dolphin",
@@ -3344,7 +3347,7 @@
      "source": "https://web.archive.org/web/20260124183627/https://aihasegawa.info/i-wanna-deliver-a-dolphin"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "hasegawa-2015-im-possible-baby-case",
@@ -3372,7 +3375,7 @@
      "source": "https://web.archive.org/web/20251211030836/https://aihasegawa.info/impossible-baby-case-01-asako-moriga"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "paik-2012-when-we-all-live",
@@ -3399,7 +3402,7 @@
      "source": "https://web.archive.org/web/20121001015048/http://www.design-interactions.rca.ac.uk/jaemin-paik/when-we-all-live-150"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "papadopoulou-2009-cloud-project",
@@ -3427,7 +3430,7 @@
      "source": "https://web.archive.org/web/20120719062358/http://www.design-interactions.rca.ac.uk/zoe-papadopoulou/cloud-project-collaboration-cathrine-kramer"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "gastronomy-2010-glowing-sushi",
@@ -3457,7 +3460,7 @@
      "source": "https://genomicgastronomy.com/work/2010-2/glowing-sushi/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "revell-2012-88-7-stories-from",
@@ -3484,7 +3487,7 @@
      "source": "https://tobiasrevell.com/88-7-Stories-From-The-First-Transnational-Traders-2012-07"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "revell-2012-new-mumbai",
@@ -3512,7 +3515,7 @@
      "source": "https://tobiasrevell.com/New-Mumbai-2012-07"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "hayoun-2009-soyuz-chair",
@@ -3543,12 +3546,7 @@
      "source": "https://web.archive.org/web/20120715015622/http://www.nellyben.com/projects/the-soyuz-chair-2/"
     }
    ],
-   "verified": "curator 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": null,
-    "wiki": null
-   }
+   "verified": "page 2026-12-21"
   },
   {
    "id": "hayoun-2009-super-k-sonic-booooum",
@@ -3566,13 +3564,16 @@
     "play"
    ],
    "status": "other",
-   "images": [],
-   "verified": "curator 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": null,
-    "wiki": null
-   }
+   "images": [
+    {
+     "url": "https://web.archive.org/web/20111028214415im_/http://www.nellyben.com/wp-content/uploads/2011/10/3-Super-K-Sonic-BOOOum-by-Nelly-Ben-Hayouncredit-photo-Nick-Ballon-Low-res-940x468.jpg",
+     "kind": "og",
+     "credit": "© nellyben.com:80",
+     "licence": "© nellyben.com:80, from the project page (archived)",
+     "source": "https://web.archive.org/web/20111028214415/http://www.nellyben.com:80/projects/super-k-sonic-booooum/"
+    }
+   ],
+   "verified": "page 2026-12-21"
   },
   {
    "id": "hayoun-2010-other-volcano",
@@ -3600,12 +3601,7 @@
      "source": "https://web.archive.org/web/20111121114223/http://www.nellyben.com/projects/the-other-volcano/"
     }
    ],
-   "verified": "curator 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": null,
-    "wiki": null
-   }
+   "verified": "page 2026-12-21"
   },
   {
    "id": "hayoun-2012-international-space-orchestra",
@@ -3638,7 +3634,7 @@
      "source": "https://ualresearchonline.arts.ac.uk/id/eprint/9535/"
     }
    ],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "International Space Orchestra - UAL Research Online",
     "ol": null,
@@ -3671,7 +3667,7 @@
      "source": "https://filmsandfestivals.britishcouncil.org/projects/disaster-playground"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "benque-2010-acoustic-botany",
@@ -3701,7 +3697,7 @@
      "source": "https://davidbenque.com/projects/acoustic-botany/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "benque-2010-fabulous-fabbers",
@@ -3729,7 +3725,7 @@
      "source": "https://davidbenque.com/projects/fabulous-fabbers/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "benque-2014-new-weathermen",
@@ -3758,7 +3754,7 @@
      "source": "https://davidbenque.com/projects/the-new-weathermen/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "benque-2014-blueprints-unknown",
@@ -3785,7 +3781,7 @@
      "source": "https://davidbenque.com/projects/blueprints-for-the-unknown/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "pohflepp-2009-golden-institute",
@@ -3816,12 +3812,7 @@
      "source": "https://web.archive.org/web/2013/http://www.pohflepp.com/?q=goldeninstitute"
     }
    ],
-   "verified": "curator 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": null,
-    "wiki": null
-   }
+   "verified": "page 2026-12-21"
   },
   {
    "id": "pohflepp-2006-buttons",
@@ -3851,12 +3842,7 @@
      "source": "https://web.archive.org/web/2013/http://www.pohflepp.com/?q=blinksandbuttons"
     }
    ],
-   "verified": "curator 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": null,
-    "wiki": null
-   }
+   "verified": "page 2026-12-21"
   },
   {
    "id": "pohflepp-2011-yesterday-s-today",
@@ -3874,13 +3860,16 @@
     "ecology"
    ],
    "status": "other",
-   "images": [],
-   "verified": "curator 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": null,
-    "wiki": null
-   }
+   "images": [
+    {
+     "url": "https://web.archive.org/web/20131215030446im_/http://www.pohflepp.com/sites/default/files/images/yesterdaystoday4_0.jpg",
+     "kind": "og",
+     "credit": "© pohflepp.com",
+     "licence": "© pohflepp.com, from the project page (archived)",
+     "source": "https://web.archive.org/web/20131215030446/http://www.pohflepp.com/?q=yesterdaystoday"
+    }
+   ],
+   "verified": "page 2026-12-21"
   },
   {
    "id": "woebken-2007-animal-superpowers",
@@ -3911,7 +3900,7 @@
      "source": "https://chriswoebken.com/Animal-Superpowers"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "woebken-2007-new-sensual-interfaces",
@@ -3938,7 +3927,7 @@
      "source": "https://chriswoebken.com/New-Sensual-Interfaces"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "jeremijenko-2008-bat-billboard",
@@ -3966,7 +3955,7 @@
      "source": "https://chriswoebken.com/Bat-Billboard"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "gaynor-2011-everything-ends-chaos",
@@ -3990,13 +3979,16 @@
    "video": {
     "url": "https://vimeo.com/25480554"
    },
-   "images": [],
-   "verified": "curator 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": null,
-    "wiki": null
-   }
+   "images": [
+    {
+     "url": "https://web.archive.org/web/20170211214812im_/http://www.ilonagaynor.co.uk/Everything_Ends_In_Chaos/i/EEIC11.jpg",
+     "kind": "og",
+     "credit": "© ilonagaynor.co.uk:80",
+     "licence": "© ilonagaynor.co.uk:80, from the project page (archived)",
+     "source": "https://web.archive.org/web/20170211214812/http://www.ilonagaynor.co.uk:80/Everything_Ends_In_Chaos/"
+    }
+   ],
+   "verified": "page 2026-12-21"
   },
   {
    "id": "grennan-2011-smell-control-fear-focus",
@@ -4016,9 +4008,9 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
-    "page_title": null,
+    "page_title": "The Smell of Control: Fear, Focus, Trust « Kevin Grennan : : Design & Life",
     "ol": null,
     "wiki": null
    }
@@ -4042,13 +4034,16 @@
    "video": {
     "url": "https://vimeo.com/25238189"
    },
-   "images": [],
-   "verified": "curator 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": null,
-    "wiki": null
-   }
+   "images": [
+    {
+     "url": "https://web.archive.org/web/20130513051940im_/http://www.kevingrennan.com/wp-content/uploads/2011/06/1A.jpg",
+     "kind": "og",
+     "credit": "© kevingrennan.com",
+     "licence": "© kevingrennan.com, from the project page (archived)",
+     "source": "https://web.archive.org/web/20130513051940/http://www.kevingrennan.com/android-birthday/"
+    }
+   ],
+   "verified": "page 2026-12-21"
   },
   {
    "id": "schmeer-2014-bioplastic-fantastic",
@@ -4075,12 +4070,1183 @@
      "source": "https://web.archive.org/web/20170309102135/http://johannaschmeer.com:80/bioplasticfantastic"
     }
    ],
-   "verified": "curator 2026-12-18",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "santelia-1914-la-citta-nuova-new",
+   "title": "La Città Nuova (The New City)",
+   "year": 1914,
+   "authors": "Antonio Sant'Elia",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Nuove Tendenze exhibition, Famiglia Artistica, Milan",
+   "source_url": "https://en.wikipedia.org/wiki/Antonio_Sant%27Elia",
+   "idea_en": "Drawings of a city of stepped towers, power stations and stations stacked with lifts and roads: the Futurist image of the machine metropolis.",
+   "idea_zh": "由阶梯式高楼、发电站与多层交通站组成的城市图景：未来主义的机器都市原型。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Stazione_Sant%27Elia.jpg",
+     "kind": "photo",
+     "credit": "Antonio Sant'Elia, Stazione d'aeroplani e treni, 1914",
+     "licence": "Public Domain Mark 1.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Stazione_Sant%27Elia.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Antonio_Sant%27Elia.jpg",
+     "kind": "og",
+     "credit": "© en.wikipedia.org",
+     "licence": "© en.wikipedia.org, from the project page",
+     "source": "https://en.wikipedia.org/wiki/Antonio_Sant%27Elia"
+    }
+   ],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "Antonio Sant'Elia - Wikipedia",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "taut-1919-alpine-architektur",
+   "title": "Alpine Architektur",
+   "year": 1919,
+   "authors": "Bruno Taut",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "book",
+   "venue": "Folkwang-Verlag, Hagen",
+   "source_url": "https://openlibrary.org/works/OL32016172W",
+   "idea_en": "Thirty plates that crown the Alps with glass and crystal buildings: Expressionist utopia as an answer to the First World War.",
+   "idea_zh": "三十幅图版用玻璃与水晶建筑覆盖阿尔卑斯山：以表现主义乌托邦回应第一次世界大战。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "openlibrary 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Alpine Architektur",
+     "authors": [
+      "Bruno Taut"
+     ],
+     "year": 1919,
+     "url": "https://openlibrary.org/works/OL32016172W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "corbusier-1925-plan-voisin",
+   "title": "Plan Voisin",
+   "year": 1925,
+   "authors": "Le Corbusier",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Paris",
+   "source_url": "",
+   "idea_en": "A plan to raze central Paris north of the Seine for eighteen cruciform towers in a park: the modernist tabula rasa at its most literal.",
+   "idea_zh": "拆除塞纳河以北的巴黎市中心，代之以公园中的十八座十字形高楼：最字面意义上的现代主义白板。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
     "wiki": null
    }
+  },
+  {
+   "id": "ferriss-1929-metropolis-tomorrow",
+   "title": "The Metropolis of Tomorrow",
+   "year": 1929,
+   "authors": "Hugh Ferriss",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "book",
+   "venue": "Ives Washburn, New York",
+   "source_url": "https://openlibrary.org/works/OL1820981W",
+   "idea_en": "Charcoal visions of setback skyscrapers in fog and floodlight that gave the American city of the future its look for decades.",
+   "idea_zh": "以炭笔描绘雾气与泛光中的退台式摩天楼，此后数十年的美国未来城市都长这个样子。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/702562-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Metropolis of Tomorrow (1929)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1820981W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "The metropolis of tomorrow",
+     "authors": [
+      "Hugh Ferriss"
+     ],
+     "year": 1929,
+     "url": "https://openlibrary.org/works/OL1820981W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "wright-1932-broadacre-city",
+   "title": "Broadacre City",
+   "year": 1932,
+   "authors": "Frank Lloyd Wright",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "The Disappearing City (W. F. Payson)",
+   "source_url": "",
+   "idea_en": "Wright's decentralised America, an acre per family linked by cars and aerotors: the dispersed suburb imagined as democracy.",
+   "idea_zh": "Wright 设想的去中心化美国：每户一英亩，由汽车与飞行器相连，把分散的郊区想象为民主。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "geddes-1932-horizons",
+   "title": "Horizons",
+   "year": 1932,
+   "authors": "Norman Bel Geddes",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "book",
+   "venue": "Little, Brown, Boston",
+   "source_url": "https://openlibrary.org/works/OL5081291W",
+   "idea_en": "Teardrop cars, airliners and ocean liners redesigned for speed: the book that sold streamlining as the shape of the future.",
+   "idea_zh": "为速度重新设计的水滴形汽车、客机与远洋轮：这本书把流线型推销为未来的形状。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/5768707-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Horizons (1930)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL5081291W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "fuller-1933-dymaxion-car",
+   "title": "Dymaxion car",
+   "year": 1933,
+   "authors": "Buckminster Fuller, Starling Burgess",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "artefact",
+   "venue": "Bridgeport, Connecticut",
+   "source_url": "https://en.wikipedia.org/wiki/Dymaxion_car",
+   "idea_en": "A three-wheeled, teardrop-shaped car built as a step towards a vehicle that could fly: Fuller's prototype for mobile living.",
+   "idea_zh": "三轮水滴形汽车，被视为通往可飞行载具的一步：Fuller 关于移动生活的原型。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Dynamixion_car_by_Buckminster_Fuller_1933_%28side_views%29.jpg",
+     "kind": "photo",
+     "credit": "Starysatyr",
+     "licence": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Dynamixion_car_by_Buckminster_Fuller_1933_(side_views).jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Dymaxion car",
+     "year": 1950,
+     "description": "Vehicle designed by Buckminster Fuller"
+    }
+   }
+  },
+  {
+   "id": "chernikhov-1933-arkhitekturnye-fantazii-101-kompozitsiia",
+   "title": "Arkhitekturnye fantazii: 101 kompozitsiia (Architectural Fantasies: 101 Compositions)",
+   "year": 1933,
+   "authors": "Yakov Chernikhov",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "book",
+   "venue": "Leningrad",
+   "source_url": "",
+   "idea_en": "A hundred and one coloured plates of impossible industrial cities: the last great book of Soviet constructivist fantasy.",
+   "idea_zh": "一百零一幅彩色图版描绘不可能的工业城市：苏联构成主义幻想的最后一部大书。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia(Yakov Chernikhov) 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kiesler-1950-endless-house",
+   "title": "Endless House",
+   "year": 1950,
+   "authors": "Frederick Kiesler",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Museum of Modern Art, New York",
+   "source_url": "https://www.moma.org/collection/works/118",
+   "idea_en": "A continuous shell-like dwelling without corners or separate rooms, developed for decades and never built: architecture as an organism.",
+   "idea_zh": "没有转角与隔间、连续如壳的住所，构思数十年而从未建成：作为有机体的建筑。",
+   "status": "other",
+   "images": [],
+   "verified": "page(bot-wall), wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Endless House",
+     "year": null,
+     "description": "Work of conceptual architecture by Frederick Kiesler"
+    }
+   }
+  },
+  {
+   "id": "smithson-1956-house-future",
+   "title": "House of the Future",
+   "year": 1956,
+   "authors": "Alison Smithson, Peter Smithson",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Daily Mail Ideal Home Exhibition, London",
+   "source_url": "https://www.cca.qc.ca/en/articles/issues/2/what-the-future-looked-like/32734/1956-house-of-the-future",
+   "idea_en": "A moulded plastic house for 1980, with self-cleaning bath and remote controls, built as a full-size exhibit for the public.",
+   "idea_zh": "为 1980 年设计的模压塑料住宅，配有自清洁浴缸与遥控装置，以足尺展品呈现给公众。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.cca.qc.ca/img/Nl6qhfgdjPHsaxkFJhNNy8K9GpM=/1920x0/8970/7902/DR1995_0042.jpg",
+     "kind": "og",
+     "credit": "© cca.qc.ca",
+     "licence": "© cca.qc.ca, from the project page",
+     "source": "https://www.cca.qc.ca/en/articles/issues/2/what-the-future-looked-like/32734/1956-house-of-the-future"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "friedman-1958-la-ville-spatiale-spatial",
+   "title": "La Ville spatiale (Spatial City)",
+   "year": 1958,
+   "authors": "Yona Friedman",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Centre Pompidou",
+   "source_url": "https://www.centrepompidou.fr/en/ressources/oeuvre/c9nXXB9",
+   "idea_en": "A space-frame raised over existing cities, its voids filled by homes the inhabitants design themselves: the founding image of mobile architecture.",
+   "idea_zh": "架在既有城市上方的空间网架，空隙由居民自行设计的住所填充：移动建筑的奠基图像。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://www.centrepompidou.fr/media/picture/49/24/4924a630f207b1f7176df7c3b0de9747/thumb_large.jpg",
+     "kind": "og",
+     "credit": "© Centre Pompidou",
+     "licence": "© Centre Pompidou, from the project page",
+     "source": "https://www.centrepompidou.fr/en/ressources/oeuvre/c9nXXB9"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "kikutake-1958-marine-city",
+   "title": "Marine City",
+   "year": 1958,
+   "authors": "Kiyonori Kikutake",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Centre Pompidou",
+   "source_url": "https://www.centrepompidou.fr/en/ressources/oeuvre/cAeLz4",
+   "idea_en": "A floating city of cylindrical towers set free from land and nation: the Metabolists' first answer to Japan's lack of ground.",
+   "idea_zh": "由圆柱形塔楼组成、脱离土地与国家的漂浮城市：新陈代谢派对日本土地匮乏的第一个回答。",
+   "lenses": [
+    "city",
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.centrepompidou.fr/media/picture/7b/22/7b22f8db1037f48b3d4e742caca78515/thumb_large.jpg",
+     "kind": "og",
+     "credit": "© Centre Pompidou",
+     "licence": "© Centre Pompidou, from the project page",
+     "source": "https://www.centrepompidou.fr/en/ressources/oeuvre/cAeLz4"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "fuller-1959-dome-over-manhattan",
+   "title": "Dome over Manhattan",
+   "year": 1959,
+   "authors": "Buckminster Fuller, Thomas C. Howard",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Synergetics, Inc.",
+   "source_url": "https://en.wikipedia.org/wiki/Dome_over_Manhattan",
+   "idea_en": "A three-kilometre geodesic dome over Midtown to regulate climate and save energy: a whole city treated as one controlled environment.",
+   "idea_zh": "在曼哈顿中城上方架起直径三公里的网格穹顶，调节气候、节约能源：把整座城市当作一个受控环境。",
+   "lenses": [
+    "city",
+    "ecology"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Dome over Manhattan",
+     "year": 1960,
+     "description": "1959 architectural proposal"
+    }
+   }
+  },
+  {
+   "id": "kikutake-1960-metabolism-1960-proposals-new",
+   "title": "Metabolism 1960: The Proposals for New Urbanism",
+   "year": 1960,
+   "authors": "Kiyonori Kikutake, Kisho Kurokawa, Fumihiko Maki, Masato Otaka, Noboru Kawazoe",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "essay",
+   "venue": "World Design Conference, Tokyo",
+   "source_url": "",
+   "idea_en": "The Metabolist manifesto: cities that grow and renew like organisms, with permanent megastructures and replaceable capsules.",
+   "idea_zh": "新陈代谢派宣言：城市应像有机体一样生长与更新，由永久的巨构与可替换的单元组成。",
+   "lenses": [
+    "city"
+   ],
+   "concept": "Metabolism",
+   "concept_zh": "新陈代谢派",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kurokawa-1961-helix-city",
+   "title": "Helix City",
+   "year": 1961,
+   "authors": "Kisho Kurokawa",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Centre Pompidou",
+   "source_url": "https://www.centrepompidou.fr/en/ressources/oeuvre/c79gjR",
+   "idea_en": "Double-helix towers modelled on DNA, spreading across Tokyo Bay: biology borrowed as the growth pattern for a city.",
+   "idea_zh": "以 DNA 双螺旋为模型、向东京湾蔓延的塔楼：把生物学借来作为城市的生长方式。",
+   "lenses": [
+    "city",
+    "bio"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.centrepompidou.fr/media/picture/90/be/90be7db0bbde44ba6fa882efb9300597/thumb_large.jpg",
+     "kind": "og",
+     "credit": "© Centre Pompidou",
+     "licence": "© Centre Pompidou, from the project page",
+     "source": "https://www.centrepompidou.fr/en/ressources/oeuvre/c79gjR"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "isozaki-1962-clusters-air",
+   "title": "Clusters in the Air",
+   "year": 1962,
+   "authors": "Arata Isozaki",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Centre Pompidou",
+   "source_url": "https://www.centrepompidou.fr/en/ressources/oeuvre/cxgGAn",
+   "idea_en": "Tree-like towers branching into housing units above old Tokyo: a city in the air that Isozaki also pictured as a future ruin.",
+   "idea_zh": "如树般分枝、把住宅单元悬于旧东京上空的塔楼：矶崎新也把这座空中城市想象成未来的废墟。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.centrepompidou.fr/media/picture/a8/50/a850a97966f37c32d2a7fc449ae03712/thumb_large.jpg",
+     "kind": "og",
+     "credit": "© Centre Pompidou",
+     "licence": "© Centre Pompidou, from the project page",
+     "source": "https://www.centrepompidou.fr/en/ressources/oeuvre/cxgGAn"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "hollein-1964-aircraft-carrier-city-landscape",
+   "title": "Aircraft Carrier City in Landscape",
+   "year": 1964,
+   "authors": "Hans Hollein",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Transformations series",
+   "source_url": "https://www.centrepompidou.fr/en/ressources/oeuvre/cnyL7g",
+   "idea_en": "An aircraft carrier set down in open country as a whole city: a photomontage that turned found industrial objects into architecture.",
+   "idea_zh": "把一艘航空母舰放进旷野充当整座城市：以现成工业物件为建筑的照片拼贴。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.centrepompidou.fr/media/picture/0d/fc/0dfcba4bf0f6cebfaa85f38154a1827f/thumb_large.jpg",
+     "kind": "og",
+     "credit": "© Centre Pompidou",
+     "licence": "© Centre Pompidou, from the project page",
+     "source": "https://www.centrepompidou.fr/en/ressources/oeuvre/cnyL7g"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "cook-1964-plug-city",
+   "title": "Plug-in City",
+   "year": 1964,
+   "authors": "Peter Cook (Archigram)",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Archigram",
+   "source_url": "https://www.centrepompidou.fr/en/ressources/oeuvre/cMaqqM",
+   "idea_en": "A permanent framework into which cranes plug and replace housing, shops and services as they wear out: obsolescence designed into the city.",
+   "idea_zh": "一座永久性框架，由吊车把住宅、商店与设施插入并在磨损后替换：把淘汰设计进城市。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://www.centrepompidou.fr/fileadmin/_processed_/f/6/csm_banniere_39261a8a7c.jpg",
+     "kind": "og",
+     "credit": "© Centre Pompidou",
+     "licence": "© Centre Pompidou, from the project page",
+     "source": "https://www.centrepompidou.fr/en/ressources/oeuvre/cMaqqM"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "price-1966-potteries-thinkbelt",
+   "title": "Potteries Thinkbelt",
+   "year": 1966,
+   "authors": "Cedric Price",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Canadian Centre for Architecture, Cedric Price fonds",
+   "source_url": "https://www.cca.qc.ca/en/archives/380477/cedric-price-fonds/396839/projects/402011/potteries-thinkbelt",
+   "idea_en": "A mobile university on the disused railways of the Staffordshire potteries: education as infrastructure for a post-industrial region.",
+   "idea_zh": "利用斯塔福德郡陶瓷区废弃铁路的移动大学：把教育当作后工业地区的基础设施。",
+   "lenses": [
+    "city",
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.cca.qc.ca/img-collection/N1WlTFCxLFHlIzjktH02_M87fQ4=/1400x1808/307778.jpg",
+     "kind": "photo",
+     "credit": "Cedric Price fonds, Canadian Centre for Architecture",
+     "licence": "© Canadian Centre for Architecture, from the collection page",
+     "source": "https://www.cca.qc.ca/en/search/details/collection/object/307778"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "hausruckerco-1967-mind-expander-1",
+   "title": "Mind Expander 1",
+   "year": 1967,
+   "authors": "Haus-Rucker-Co",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "artefact",
+   "venue": "Centre Pompidou",
+   "source_url": "https://www.centrepompidou.fr/en/ressources/oeuvre/ck47oX7",
+   "idea_en": "A two-seat chair under an inflatable helmet that altered sight and sound: architecture as a device for changing perception.",
+   "idea_zh": "双人座椅罩上可充气的头盔，改变视觉与听觉：作为改变知觉之装置的建筑。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.centrepompidou.fr/media/picture/e1/d2/e1d2474cd525284db1346e68c374915f/thumb_large.jpg",
+     "kind": "og",
+     "credit": "© Centre Pompidou",
+     "licence": "© Centre Pompidou, from the project page",
+     "source": "https://www.centrepompidou.fr/en/ressources/oeuvre/ck47oX7"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "herron-1969-instant-city",
+   "title": "Instant City",
+   "year": 1969,
+   "authors": "Ron Herron (Archigram)",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Archigram",
+   "source_url": "https://www.centrepompidou.fr/en/ressources/oeuvre/c7rn4M",
+   "idea_en": "A travelling metropolis of airships, tents and screens that visits a small town and leaves it changed: the city as an event.",
+   "idea_zh": "由飞艇、帐篷与屏幕组成的巡回都市，造访小镇后离开，留下改变：作为事件的城市。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.centrepompidou.fr/fileadmin/_processed_/f/6/csm_banniere_39261a8a7c.jpg",
+     "kind": "og",
+     "credit": "© Centre Pompidou",
+     "licence": "© Centre Pompidou, from the project page",
+     "source": "https://www.centrepompidou.fr/en/ressources/oeuvre/c7rn4M"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "hollein-1969-mobile-office",
+   "title": "Mobile Office",
+   "year": 1969,
+   "authors": "Hans Hollein",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "artefact",
+   "venue": "Centre Pompidou",
+   "source_url": "https://www.centrepompidou.fr/en/ressources/oeuvre/cdqakaG",
+   "idea_en": "An inflatable bubble Hollein unpacked from a case and worked inside, phone and drawing board included: the office as a portable membrane.",
+   "idea_zh": "从箱子里取出充气的透明气泡，Hollein 在其中打电话、画图：便携薄膜就是办公室。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.centrepompidou.fr/media/picture/c8/27/c8279e0c9ebea8c26beb1e3201133547/thumb_large.jpg",
+     "kind": "og",
+     "credit": "© Centre Pompidou",
+     "licence": "© Centre Pompidou, from the project page",
+     "source": "https://www.centrepompidou.fr/en/ressources/oeuvre/cdqakaG"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "soleri-1969-arcology-city-image-man",
+   "title": "Arcology: The City in the Image of Man",
+   "year": 1969,
+   "authors": "Paolo Soleri",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "book",
+   "venue": "MIT Press",
+   "source_url": "https://openlibrary.org/works/OL5102802W",
+   "idea_en": "Soleri's drawings of dense, vertical city-structures meant to end sprawl: the book that coined arcology, architecture plus ecology.",
+   "idea_zh": "Soleri 描绘高密度垂直城市结构以终结蔓延：此书创造了 arcology（建筑生态学）一词。",
+   "lenses": [
+    "city",
+    "ecology"
+   ],
+   "concept": "arcology",
+   "concept_zh": "建筑生态学",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/6252617-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Arcology: The City in the Image of Man (1969)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL5102802W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Arcology: the city in the image of man",
+     "authors": [
+      "Paolo Soleri"
+     ],
+     "year": 1969,
+     "url": "https://openlibrary.org/works/OL5102802W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "soleri-1970-arcosanti",
+   "title": "Arcosanti",
+   "year": 1970,
+   "authors": "Paolo Soleri",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Yavapai County, Arizona",
+   "source_url": "https://www.arcosanti.org/",
+   "idea_en": "An arcology prototype under construction in the Arizona desert since 1970, built largely by volunteers and still unfinished.",
+   "idea_zh": "自 1970 年起在亚利桑那沙漠中由志愿者建造的建筑生态城原型，至今仍未完工。",
+   "lenses": [
+    "city",
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://arcosanti.org/wp-content/uploads/2026/04/hamburger-white.png",
+     "kind": "og",
+     "credit": "© arcosanti.org",
+     "licence": "© arcosanti.org, from the project page",
+     "source": "https://arcosanti.org/"
+    }
+   ],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "Arcosanti",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "brand-1968-whole-earth-catalog",
+   "title": "Whole Earth Catalog",
+   "year": 1968,
+   "authors": "Stewart Brand (ed.)",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "journal",
+   "venue": "Portola Institute, Menlo Park",
+   "source_url": "https://www.wholeearth.info/p/whole-earth-catalog-fall-1968",
+   "idea_en": "A catalogue of tools, books and ideas for 'access to tools': the counterculture's manual for building its own world, and a seed of tech utopianism.",
+   "idea_zh": "“获取工具”的目录，汇集工具、书籍与想法：反文化自建世界的手册，也是技术乌托邦的源头之一。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://archive.org/download/wholeearthcatalo00unse_8/page/cover_w500.jpg",
+     "kind": "og",
+     "credit": "© Whole Earth Index",
+     "licence": "© Whole Earth Index, from the project page",
+     "source": "https://www.wholeearth.info/p/whole-earth-catalog-fall-1968"
+    }
+   ],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "Whole Earth Index | Whole Earth Catalog, Fall 1968",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "superstudio-1971-le-dodici-citta-ideali",
+   "title": "Le dodici città ideali (Twelve Ideal Cities)",
+   "year": 1971,
+   "authors": "Superstudio",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Centre Pompidou",
+   "source_url": "https://www.centrepompidou.fr/en/ressources/oeuvre/cKbdzo",
+   "idea_en": "Twelve perfect cities described as cautionary tales, each a utopia whose logic becomes a prison: anti-architecture written as fiction.",
+   "idea_zh": "十二座完美城市以寓言写成，每一座乌托邦的逻辑都变成牢笼：以小说写成的反建筑。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.centrepompidou.fr/media/picture/42/f6/42f6ee6d65265c22bfdcd4205b9f27ee/thumb_large.jpg",
+     "kind": "og",
+     "credit": "© Centre Pompidou",
+     "licence": "© Centre Pompidou, from the project page",
+     "source": "https://www.centrepompidou.fr/en/ressources/oeuvre/cKbdzo"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "superstudio-1972-supersuperficie-supersurface",
+   "title": "Supersuperficie (Supersurface)",
+   "year": 1972,
+   "authors": "Superstudio",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Italy: The New Domestic Landscape, MoMA",
+   "source_url": "https://www.centrepompidou.fr/en/ressources/oeuvre/cAnbB8G",
+   "idea_en": "An endless gridded surface supplying energy and information anywhere, so people could live without objects or buildings.",
+   "idea_zh": "一张无尽的网格表面，随处提供能源与信息，让人无需物件与建筑而生活。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://www.centrepompidou.fr/media/picture/f9/2d/f92d77e4fbb0b93f9ae9832d2073b3a6/thumb_large.jpg",
+     "kind": "og",
+     "credit": "© Centre Pompidou",
+     "licence": "© Centre Pompidou, from the project page",
+     "source": "https://www.centrepompidou.fr/en/ressources/oeuvre/cAnbB8G"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "sottsass-1972-il-pianeta-come-festival",
+   "title": "Il pianeta come festival (The Planet as Festival)",
+   "year": 1972,
+   "authors": "Ettore Sottsass",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Centre Pompidou",
+   "source_url": "https://www.centrepompidou.fr/en/ressources/oeuvre/c9jXLrp",
+   "idea_en": "Drawings of rafts for chamber music, stadiums for stargazing and roofs to talk under: a planet freed from work and given to pleasure.",
+   "idea_zh": "用来听室内乐的木筏、看星星的体育场、可以在下面讨论的屋顶：一个从劳动中解放、交给享乐的星球。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.centrepompidou.fr/media/picture/a0/93/a093e50d503fdfad18379a06cab55d1b/thumb_large.jpg",
+     "kind": "og",
+     "credit": "© Centre Pompidou",
+     "licence": "© Centre Pompidou, from the project page",
+     "source": "https://www.centrepompidou.fr/en/ressources/oeuvre/c9jXLrp"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "koolhaas-1972-exodus-voluntary-prisoners-architecture",
+   "title": "Exodus, or the Voluntary Prisoners of Architecture",
+   "year": 1972,
+   "authors": "Rem Koolhaas, Elia Zenghelis, Madelon Vriesendorp, Zoe Zenghelis",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Architectural Association, London",
+   "source_url": "https://www.moma.org/collection/works/392",
+   "idea_en": "A walled strip cut through London that people choose to enter: a storyboard, after the Berlin Wall, about architecture's power to seduce and confine.",
+   "idea_zh": "一条穿过伦敦、人们自愿进入的围墙地带：以柏林墙为原型的故事板，讲建筑诱惑与禁锢的力量。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "page(bot-wall) 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kurokawa-1972-nakagin-capsule-tower",
+   "title": "Nakagin Capsule Tower",
+   "year": 1972,
+   "authors": "Kisho Kurokawa",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Ginza, Tokyo",
+   "source_url": "",
+   "idea_en": "Hundred-and-forty prefabricated capsules bolted to two concrete cores: the one Metabolist megastructure that was built, and later demolished.",
+   "idea_zh": "一百四十个预制舱体栓接在两座混凝土核心筒上：唯一建成、后又被拆除的新陈代谢派巨构。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "farm-1975-media-burn",
+   "title": "Media Burn",
+   "year": 1975,
+   "authors": "Ant Farm (Chip Lord, Doug Michels, Curtis Schreier)",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Cow Palace, San Francisco",
+   "source_url": "https://www.centrepompidou.fr/en/ressources/oeuvre/cdaM8d",
+   "idea_en": "A customised Cadillac driven through a wall of burning television sets on the Fourth of July: a staged attack on the image culture.",
+   "idea_zh": "七月四日，一辆改装凯迪拉克冲过燃烧的电视机墙：一场针对影像文化的表演式攻击。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.centrepompidou.fr/media/picture/15/47/15472e055ce9c4ea5fc594bac6f4dc1a/thumb_large.jpg",
+     "kind": "og",
+     "credit": "© Centre Pompidou",
+     "licence": "© Centre Pompidou, from the project page",
+     "source": "https://www.centrepompidou.fr/en/ressources/oeuvre/cdaM8d"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "maldonado-1972-design-nature-revolution-toward",
+   "title": "Design, Nature, and Revolution: Toward a Critical Ecology",
+   "year": 1972,
+   "authors": "Tomás Maldonado",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "book",
+   "venue": "Harper & Row, New York",
+   "source_url": "https://openlibrary.org/works/OL20514699W",
+   "idea_en": "The Ulm theorist's case that design must face the environmental crisis without retreating into utopia or despair.",
+   "idea_zh": "乌尔姆设计学院理论家主张：设计必须直面环境危机，不退回乌托邦，也不陷入绝望。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9165504-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Design, Nature, and Revolution: Toward a Critical Ecology (2019)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20514699W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Design, Nature, and Revolution",
+     "authors": [
+      "Tomás Maldonado"
+     ],
+     "year": 2019,
+     "url": "https://openlibrary.org/works/OL20514699W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "papanek-1973-nomadic-furniture",
+   "title": "Nomadic Furniture",
+   "year": 1973,
+   "authors": "Victor Papanek, James Hennessey",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "book",
+   "venue": "Pantheon Books, New York",
+   "source_url": "https://openlibrary.org/works/OL34669325W",
+   "idea_en": "Plans for furniture that folds, knocks down or is thrown away, for people who move: do-it-yourself design against consumer clutter.",
+   "idea_zh": "为常搬家的人设计可折叠、可拆装或可丢弃的家具：以自己动手对抗消费主义的堆积。",
+   "status": "other",
+   "images": [],
+   "verified": "openlibrary 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Nomadic Furniture",
+     "authors": [
+      "Papanek, Victor, Hennessey, James"
+     ],
+     "year": 1974,
+     "url": "https://openlibrary.org/works/OL34669325W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "mari-1974-autoprogettazione",
+   "title": "Autoprogettazione",
+   "year": 1974,
+   "authors": "Enzo Mari",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "book",
+   "venue": "Milan",
+   "source_url": "https://openlibrary.org/works/OL43818045W",
+   "idea_en": "Free plans for nineteen pieces of furniture built from boards and nails: self-design as a lesson against the market's objects.",
+   "idea_zh": "用木板与钉子自制十九件家具的免费图纸：以自我设计对抗市场化的物。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/15110645-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Autoprogettazione (2002)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL43818045W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia(Enzo Mari) 2026-12-21"
+  },
+  {
+   "id": "banham-1976-megastructure-urban-futures-recent",
+   "title": "Megastructure: Urban Futures of the Recent Past",
+   "year": 1976,
+   "authors": "Reyner Banham",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "book",
+   "venue": "Thames and Hudson, London",
+   "source_url": "https://openlibrary.org/works/OL3170717W",
+   "idea_en": "Banham's history and obituary of the megastructure, from Metabolism to Archigram, written just as the dream had passed.",
+   "idea_zh": "Banham 为巨构写的历史与讣告，从新陈代谢派到 Archigram，写于这个梦想刚刚过去之时。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/13028415-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Megastructure: Urban Futures of the Recent Past (1976)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL3170717W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "abraham-1976-seven-gates-eden",
+   "title": "Seven Gates to Eden",
+   "year": 1976,
+   "authors": "Raimund Abraham",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Centre Pompidou",
+   "source_url": "https://www.centrepompidou.fr/en/ressources/oeuvre/c6joBq",
+   "idea_en": "Seven models and drawings of gates (separation, illumination, isolation...) that treat architecture as a poetic, unbuildable ritual.",
+   "idea_zh": "七组门的模型与图纸（分离、照亮、隔绝……）：把建筑当作诗性的、无法建造的仪式。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.centrepompidou.fr/media/picture/e6/ea/e6ea9b5b6bf193a795ec4ab332634b7c/thumb_large.jpg",
+     "kind": "og",
+     "credit": "© Centre Pompidou",
+     "licence": "© Centre Pompidou, from the project page",
+     "source": "https://www.centrepompidou.fr/en/ressources/oeuvre/c6joBq"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "koolhaas-1978-delirious-new-york-retroactive",
+   "title": "Delirious New York: A Retroactive Manifesto for Manhattan",
+   "year": 1978,
+   "authors": "Rem Koolhaas",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "book",
+   "venue": "Oxford University Press, New York",
+   "source_url": "https://openlibrary.org/works/OL121058W",
+   "idea_en": "Manhattan read as the unwritten manifesto of a 'culture of congestion', from Coney Island to the Downtown Athletic Club.",
+   "idea_zh": "把曼哈顿读作一份未写出的“拥挤文化”宣言，从科尼岛到市中心体育俱乐部。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/932358-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Delirious New York: A Retroactive Manifesto for Manhattan (1978)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL121058W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Delirious New York",
+     "authors": [
+      "Rem Koolhaas"
+     ],
+     "year": 1978,
+     "url": "https://openlibrary.org/works/OL121058W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "branzi-1984-hot-house-italian-new",
+   "title": "The Hot House: Italian New Wave Design",
+   "year": 1984,
+   "authors": "Andrea Branzi",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "book",
+   "venue": "Thames and Hudson / MIT Press",
+   "source_url": "https://openlibrary.org/works/OL2443373W",
+   "idea_en": "An insider's history of Italian radical design, from Archizoom and Global Tools to Alchimia and Memphis.",
+   "idea_zh": "局内人写的意大利激进设计史，从 Archizoom、Global Tools 到 Alchimia 与 Memphis。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/12993429-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Hot House: Italian New Wave Design (1984)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL2443373W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "sadler-2005-archigram-architecture-without-architecture",
+   "title": "Archigram: Architecture without Architecture",
+   "year": 2005,
+   "authors": "Simon Sadler",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "book",
+   "venue": "MIT Press",
+   "source_url": "https://openlibrary.org/works/OL2705928W",
+   "idea_en": "The standard history of Archigram: how a London magazine of comics, capsules and walking cities tried to dissolve architecture into technology.",
+   "idea_zh": "Archigram 的标准史：一本伦敦杂志如何用漫画、舱体与行走城市试图把建筑溶解进技术。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/152551-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Archigram: Architecture without Architecture (2005)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL2705928W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "scott-2007-architecture-techno-utopia-politics",
+   "title": "Architecture or Techno-Utopia: Politics after Modernism",
+   "year": 2007,
+   "authors": "Felicity D. Scott",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "book",
+   "venue": "MIT Press",
+   "source_url": "https://openlibrary.org/works/OL9359320W",
+   "idea_en": "How the radical architects of the 1960s and 70s, from Ant Farm to Superstudio, turned to media and environment to escape building.",
+   "idea_zh": "六七十年代的激进建筑师（从 Ant Farm 到 Superstudio）如何转向媒介与环境以逃离建造。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/2342061-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Architecture or Techno-Utopia: Politics after Modernism (2007)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL9359320W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "busbea-2007-topologies-urban-utopia-france",
+   "title": "Topologies: The Urban Utopia in France, 1960–1970",
+   "year": 2007,
+   "authors": "Larry Busbea",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "book",
+   "venue": "MIT Press",
+   "source_url": "https://openlibrary.org/works/OL9252088W",
+   "idea_en": "The French spatial urbanists of the 1960s (Friedman, Maymont, Chanéac, Häusermann) and their topological dream of a flexible city.",
+   "idea_zh": "1960 年代法国空间城市主义者（Friedman、Maymont、Chanéac 等）及其弹性城市的拓扑之梦。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/149567-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Topologies: The Urban Utopia in France, 1960–1970 (2007)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL9252088W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
   }
  ],
  "people": [
@@ -4100,7 +5266,7 @@
    ],
    "description": "Designer who named critical design in Hertzian Tales and, with Fiona Raby, led the RCA's Design Interactions programme (2005–2015).",
    "description_zh": "设计师，在《赫兹故事》中提出“批判设计”，并与 Fiona Raby 一起主持皇家艺术学院 Design Interactions 专业（2005–2015）。",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "fiona-raby",
@@ -4118,7 +5284,7 @@
    ],
    "description": "Designer and educator, partner of Dunne & Raby and co-author of Design Noir and Speculative Everything.",
    "description_zh": "设计师与教育者，Dunne & Raby 的合伙人，《设计黑色》与《思辨一切》的合著者。",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "bill-gaver",
@@ -4135,7 +5301,7 @@
    ],
    "description": "Design researcher who co-devised Cultural Probes at the RCA and led the Interaction Research Studio's playful, open-ended devices for the home.",
    "description_zh": "设计研究者，在皇家艺术学院参与创立“文化探针”，并主持交互研究工作室为家庭制作开放而有趣的设备。",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "gillian-crampton-smith",
@@ -4161,7 +5327,7 @@
     "licence": "CC BY 2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Gillian_Crampton_Smith_-_Frontiers_2017_(cropped).jpg"
    },
-   "verified": "wikipedia 2026-12-18"
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "durrell-bishop",
@@ -4178,7 +5344,7 @@
    "description": "Interaction designer whose Marble Answer Machine, made in Computer Related Design at the RCA, became a founding image of tangible interfaces.",
    "description_zh": "交互设计师，他在皇家艺术学院计算机相关设计专业做的“弹珠答录机”成为可触界面的奠基图像。",
    "url": "https://durrellbishop.com/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "michael-anastassiades",
@@ -4195,7 +5361,7 @@
    "description": "London designer who collaborated with Dunne & Raby on critical objects before becoming known for his lighting.",
    "description_zh": "伦敦设计师，早年与 Dunne & Raby 合作批判性物件，后以灯具设计闻名。",
    "url": "https://michaelanastassiades.com/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "krzysztof-wodiczko",
@@ -4212,7 +5378,7 @@
    ],
    "description": "Artist whose vehicles and instruments for homeless people and immigrants turned design into a means of public speech.",
    "description_zh": "艺术家，他为无家可归者与移民设计的载具和“乐器”，把设计变成公共发声的手段。",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "natalie-jeremijenko",
@@ -4230,7 +5396,16 @@
    ],
    "description": "Artist-engineer, with the Bureau of Inverse Technology and alone, who builds devices and public experiments that measure social and environmental facts.",
    "description_zh": "艺术家兼工程师，独立或以“逆向技术局”之名制作装置与公共实验，测量社会与环境事实。",
-   "verified": "curator 2026-12-18"
+   "wiki": "https://en.wikipedia.org/wiki/Natalie_Jeremijenko",
+   "qid": "Q6968182",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Natalie_Jeremijenko.jpg/1280px-Natalie_Jeremijenko.jpg",
+    "kind": "portrait",
+    "credit": "Natalie Jeremijenko, photo: afromusing",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Natalie_Jeremijenko.jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "elio-caccavale",
@@ -4247,7 +5422,7 @@
    "description": "Designer from the RCA's Design Products course whose objects for xenotransplant pigs and children's biotech toys bring bioethics into the home.",
    "description_zh": "出身皇家艺术学院设计产品专业的设计师，为异种移植猪设计物件、制作儿童生物技术玩具，把生命伦理带进家庭。",
    "url": "https://radar.gsa.ac.uk/6510/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "tobie-kerridge",
@@ -4264,7 +5439,7 @@
    "description": "Design researcher behind Biojewellery and Material Beliefs, projects that bring designers, scientists and publics together around biotechnology.",
    "description_zh": "设计研究者，主导 Biojewellery 与 Material Beliefs，让设计师、科学家与公众共议生物技术。",
    "url": "https://www.gold.ac.uk/design/people/kerridge/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "oron-catts",
@@ -4280,7 +5455,7 @@
    ],
    "description": "Artist who co-founded the Tissue Culture & Art Project and SymbioticA, growing semi-living sculptures to question how we treat life.",
    "description_zh": "艺术家，共同创立组织培养与艺术项目和 SymbioticA，培育“半活体”雕塑，追问人类如何对待生命。",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "ionat-zurr",
@@ -4297,7 +5472,7 @@
    ],
    "description": "Artist and researcher who co-founded the Tissue Culture & Art Project, making tissue-engineered works on the ethics of manipulating life.",
    "description_zh": "艺术家与研究者，共同创立组织培养与艺术项目，以组织工程作品探讨操控生命的伦理。",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "eduardo-kac",
@@ -4313,7 +5488,7 @@
    ],
    "description": "Artist who coined 'transgenic art' with works such as Genesis and the fluorescent rabbit Alba.",
    "description_zh": "艺术家，以《创世纪》和荧光兔 Alba 等作品提出“转基因艺术”。",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "crispin-jones",
@@ -4331,7 +5506,7 @@
    "description": "Designer who made the Social Mobiles with IDEO, working phones that correct their owners' behaviour.",
    "description_zh": "设计师，与 IDEO 合作制作 Social Mobiles，一组会纠正主人行为的可用手机。",
    "url": "https://webarchive.ars.electronica.art/en/archives/center_projekt_ausgabe.asp%3FiProjectID=12296.html",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "michael-rakowitz",
@@ -4347,7 +5522,7 @@
    ],
    "description": "Artist whose paraSITE shelters and later works on Iraq turn designed objects into acts of hospitality and memory.",
    "description_zh": "艺术家，他的 paraSITE 庇护所及后来关于伊拉克的作品，把设计物件变成款待与记忆的行动。",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "ralph-borland",
@@ -4366,7 +5541,7 @@
    "description": "Cape Town artist and designer whose protest suit Suited for Subversion entered MoMA's collection.",
    "description_zh": "开普敦艺术家与设计师，其抗议服 Suited for Subversion 被 MoMA 收藏。",
    "url": "http://www.ralphborland.net/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "noam-toran",
@@ -4385,7 +5560,7 @@
    "description": "Designer and filmmaker from the RCA whose objects and films about lonely men and cinema treat products as props for fantasy.",
    "description_zh": "出身皇家艺术学院的设计师与电影人，以关于孤独男人与电影的物件和影片，把产品当作幻想的道具。",
    "url": "http://noamtoran.com/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "james-bridle",
@@ -4402,7 +5577,16 @@
    ],
    "description": "British artist and writer whose drone works and essays made the infrastructures of computation and war visible.",
    "description_zh": "英国艺术家、作家，其无人机作品与写作让计算与战争的基础设施变得可见。",
-   "verified": "curator 2026-12-18"
+   "wiki": "https://en.wikipedia.org/wiki/James_Bridle",
+   "qid": "Q20683898",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Re_publica_2015_-_Tag_1_%2817379378221%29.jpg/1280px-Re_publica_2015_-_Tag_1_%2817379378221%29.jpg",
+    "kind": "portrait",
+    "credit": "James Bridle, photo: re:publica from Germany",
+    "licence": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Re_publica_2015_-_Tag_1_(17379378221).jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "koert-van-mensvoort",
@@ -4420,7 +5604,16 @@
    ],
    "description": "Dutch artist and philosopher who founded Next Nature Network and the idea that technology becomes a nature of its own.",
    "description_zh": "荷兰艺术家、哲学家，创办 Next Nature Network，提出技术本身会成为一种新的自然。",
-   "verified": "curator 2026-12-18"
+   "wiki": "https://en.wikipedia.org/wiki/Koert_van_Mensvoort",
+   "qid": "Q6425637",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Natuurtop_2015_%2815833572204%29.jpg/1280px-Natuurtop_2015_%2815833572204%29.jpg",
+    "kind": "portrait",
+    "credit": "Koert van Mensvoort, photo: Sebastiaan ter Burg from Utrecht, The Netherlands",
+    "licence": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Natuurtop_2015_(15833572204).jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "paola-antonelli",
@@ -4437,7 +5630,16 @@
    ],
    "description": "MoMA design curator whose shows Design and the Elastic Mind and Talk to Me brought speculative design into the museum.",
    "description_zh": "MoMA 设计策展人，以 Talk to Me 等大展把思辨设计带进美术馆。",
-   "verified": "curator 2026-12-18"
+   "wiki": "https://en.wikipedia.org/wiki/Paola_Antonelli",
+   "qid": "Q440493",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Paola_Antonelli_in_2008.jpg",
+    "kind": "portrait",
+    "credit": "Paola Antonelli, photo: Jean-Baptiste LABRUNE from Cambridge, MA, USA",
+    "licence": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Paola_Antonelli_in_2008.jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "heather-dewey-hagborg",
@@ -4453,7 +5655,16 @@
    ],
    "description": "American artist and biohacker whose DNA portraits made genetic surveillance a public question.",
    "description_zh": "美国艺术家、生物黑客，以 DNA 肖像把基因监控变成公共议题。",
-   "verified": "curator 2026-12-18"
+   "wiki": "https://en.wikipedia.org/wiki/Heather_Dewey-Hagborg",
+   "qid": "Q16728530",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Heather_Dewey-Hagborg%2C_July_6%2C_2012_%28cropped%29.jpg/1280px-Heather_Dewey-Hagborg%2C_July_6%2C_2012_%28cropped%29.jpg",
+    "kind": "portrait",
+    "credit": "Heather Dewey-Hagborg, photo: Dan Phiffer",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Heather_Dewey-Hagborg,_July_6,_2012_(cropped).jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "adam-harvey",
@@ -4470,7 +5681,7 @@
    ],
    "description": "American artist and researcher in Berlin who designs counter-surveillance looks and garments and audits face-recognition datasets.",
    "description_zh": "常驻柏林的美国艺术家、研究者，设计反监控的妆容与服装，并审查人脸识别数据集。",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "zach-blas",
@@ -4487,7 +5698,7 @@
    ],
    "description": "Artist and writer whose masks and films confront biometrics, AI and the politics of queer opacity.",
    "description_zh": "艺术家、作家，以面具与影像对抗生物识别、人工智能，并提出酷儿的不透明政治。",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "julian-oliver",
@@ -4505,7 +5716,7 @@
    "description": "New Zealand critical engineer whose network interventions expose the infrastructure we depend on but cannot see.",
    "description_zh": "新西兰“批判工程师”，以网络介入揭露我们依赖却看不见的基础设施。",
    "url": "https://julianoliver.com/about/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "arne-hendriks",
@@ -4523,7 +5734,7 @@
    "description": "Dutch artist and researcher whose Incredible Shrinking Man asks how humans might shrink to fit the planet.",
    "description_zh": "荷兰艺术家、研究者，以 The Incredible Shrinking Man 追问人类如何缩小以适应地球。",
    "url": "https://arnehendriks.net/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "jae-rhim-lee",
@@ -4540,7 +5751,7 @@
    ],
    "description": "Korean-born American artist whose mushroom burial suit proposes a death that cleans and feeds the soil.",
    "description_zh": "韩裔美国艺术家，以蘑菇寿衣提出一种净化并滋养土壤的死亡方式。",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "simone-rebaudengo",
@@ -4557,7 +5768,7 @@
    "description": "Italian interaction designer whose toasters and fans imagine connected objects with their own desires and ethics.",
    "description_zh": "意大利交互设计师，以烤面包机和电扇想象拥有自身欲望与伦理的联网之物。",
    "url": "https://web.archive.org/web/20160105161448/http://www.simonerebaudengo.com/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "pinar-yoldas",
@@ -4574,7 +5785,7 @@
    ],
    "description": "Turkish-American artist and architect who designs speculative organisms for a plastic-saturated, post-human ecology.",
    "description_zh": "土耳其裔美国艺术家、建筑师，为充满塑料的后人类生态设计思辨性的生物。",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "james-auger",
@@ -4592,7 +5803,7 @@
    "description": "Designer and researcher, half of Auger-Loizeau, whose work and writing on 'perceptual bridges' shaped how speculative designs are made believable.",
    "description_zh": "设计师与研究者，Auger-Loizeau 成员之一，他关于“知觉桥梁”的作品与写作影响了思辨设计如何让人信服。",
    "url": "https://www.rmit.edu.au/profiles/a/james-auger2",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "jimmy-loizeau",
@@ -4609,7 +5820,7 @@
    "description": "Designer and Goldsmiths lecturer, half of Auger-Loizeau, known for Audio Tooth Implant, Afterlife and the carnivorous robots.",
    "description_zh": "设计师、Goldsmiths 讲师，Auger-Loizeau 成员之一，代表作有 Audio Tooth Implant、Afterlife 与食肉机器人。",
    "url": "https://www.gold.ac.uk/design/people/loizeau/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "revital-cohen",
@@ -4627,7 +5838,7 @@
    "description": "Artist who began with Life Support at the RCA and, with Tuur Van Balen, makes work on bodies, animals and production.",
    "description_zh": "艺术家，在皇家艺术学院以 Life Support 起步，后与 Tuur Van Balen 合作，创作关于身体、动物与生产的作品。",
    "url": "https://www.cohenvanbalen.com/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "tuur-van-balen",
@@ -4645,7 +5856,7 @@
    "description": "Belgian artist whose Pigeon d'Or brought DIY synthetic biology into design; works with Revital Cohen as Cohen Van Balen.",
    "description_zh": "比利时艺术家，Pigeon d'Or 把 DIY 合成生物学带入设计；与 Revital Cohen 以 Cohen Van Balen 名义合作。",
    "url": "https://www.cohenvanbalen.com/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "alexandra-daisy-ginsberg",
@@ -4663,7 +5874,7 @@
    ],
    "description": "Artist who works with synthetic biology and ecology, from E. chromi and Synthetic Aesthetics to Designing for the Sixth Extinction.",
    "description_zh": "以合成生物学与生态为题的艺术家，作品从 E. chromi、Synthetic Aesthetics 到 Designing for the Sixth Extinction。",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "sputniko",
@@ -4681,12 +5892,21 @@
    "description": "Japanese-British artist (Hiromi Ozaki) whose pop music videos and devices, from Menstruation Machine on, put gender and technology on screen.",
    "description_zh": "日英艺术家（尾崎ヒロミ），从 Menstruation Machine 开始，以流行音乐影像和装置呈现性别与技术。",
    "zh": "スプツニ子!",
-   "verified": "curator 2026-12-18"
+   "wiki": "https://en.wikipedia.org/wiki/Sputniko!",
+   "qid": "Q15893839",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Hiromi_Ozaki_by_Joi_Ito.jpg/1280px-Hiromi_Ozaki_by_Joi_Ito.jpg",
+    "kind": "portrait",
+    "credit": "Sputniko!, photo: Joi Ito",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hiromi_Ozaki_by_Joi_Ito.jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "thomas-thwaites",
    "name": "Thomas Thwaites",
-   "born": null,
+   "born": 1980,
    "died": null,
    "country": "United Kingdom",
    "roles": [
@@ -4697,7 +5917,16 @@
    ],
    "description": "British designer who built a toaster from scratch and later lived as a goat, testing big systems through one person's body.",
    "description_zh": "英国设计师，从零造出一台烤面包机，后来又尝试“当一只山羊”，用一个人的身体去检验庞大的系统。",
-   "verified": "curator 2026-12-18"
+   "wiki": "https://en.wikipedia.org/wiki/Thomas_Thwaites_(designer)",
+   "qid": "Q23784804",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Thomas_Thwaites_-_PopTech_2011_-_Camden_Maine_USA_%286267267862%29.jpg/1280px-Thomas_Thwaites_-_PopTech_2011_-_Camden_Maine_USA_%286267267862%29.jpg",
+    "kind": "portrait",
+    "credit": "Thomas Thwaites (designer), photo: PopTech from Camden, Maine and Brooklyn, NY, USA",
+    "licence": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Thomas_Thwaites_-_PopTech_2011_-_Camden_Maine_USA_(6267267862).jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "anab-jain",
@@ -4715,7 +5944,7 @@
    "description": "Co-founder of Superflux with Jon Ardern, an RCA Design Interactions graduate who turns futures research into films, objects and installations.",
    "description_zh": "与 Jon Ardern 共同创立 Superflux，皇家艺术学院 Design Interactions 毕业，把未来研究做成影片、物件与装置。",
    "url": "https://superflux.in/about/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "jon-ardern",
@@ -4732,7 +5961,7 @@
    "description": "Co-founder of Superflux, who leads the making of its prototypes, from the 5th Dimensional Camera to Drone Aviary.",
    "description_zh": "Superflux 联合创始人，负责其原型制作，从 5th Dimensional Camera 到 Drone Aviary。",
    "url": "https://superflux.in/about/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "michael-burton",
@@ -4750,7 +5979,7 @@
    "description": "British designer who, alone and then with Michiko Nitta as Burton Nitta, imagines bodies remade by food, microbes and nanotechnology.",
    "description_zh": "英国设计师，先独立创作，后与 Michiko Nitta 组成 Burton Nitta，设想被食物、微生物与纳米技术重塑的身体。",
    "url": "http://www.burtonnitta.co.uk/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "michiko-nitta",
@@ -4768,7 +5997,7 @@
    "description": "Japanese designer, half of Burton Nitta, whose work on food and the body runs from Algaculture to Republic of Salivation.",
    "description_zh": "日本设计师，Burton Nitta 成员之一，关注食物与身体，作品从 Algaculture 到 Republic of Salivation。",
    "url": "http://www.burtonnitta.co.uk/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "susana-soares",
@@ -4785,7 +6014,7 @@
    "description": "Portuguese designer who works with scientists on the senses, insects and food, from Bee's to Insects au Gratin.",
    "description_zh": "葡萄牙设计师，与科学家合作研究感官、昆虫与食物，作品从 Bee's 到 Insects au Gratin。",
    "url": "http://www.susanasoares.com/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "onkar-kular",
@@ -4802,7 +6031,7 @@
    "description": "British designer and RCA tutor who made The MacGuffin Library and I Cling to Virtue with Noam Toran and Keith R. Jones.",
    "description_zh": "英国设计师、皇家艺术学院导师，与 Noam Toran、Keith R. Jones 合作 The MacGuffin Library 和 I Cling to Virtue。",
    "url": "http://onkarkular.com/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "marguerite-humeau",
@@ -4818,7 +6047,9 @@
    ],
    "description": "French artist who began at the RCA by reconstructing the voices of extinct creatures and now builds large speculative installations.",
    "description_zh": "法国艺术家，在皇家艺术学院以重建灭绝生物的声音起步，如今创作大型思辨装置。",
-   "verified": "curator 2026-12-18"
+   "wiki": "https://en.wikipedia.org/wiki/Marguerite_Humeau",
+   "qid": "Q25324799",
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "ai-hasegawa",
@@ -4837,7 +6068,7 @@
    "description_zh": "日本艺术家，以生育为题的思辨作品从“生下海豚”到 (Im)possible Baby，追问谁能、以何种方式拥有孩子。",
    "zh": "长谷川爱",
    "url": "https://web.archive.org/web/20250216015532/https://aihasegawa.info/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "agi-haines",
@@ -4855,7 +6086,7 @@
    "description": "British designer whose hyperreal sculptures of modified babies and organs ask how far medicine may reshape the body.",
    "description_zh": "英国设计师，以经改造的婴儿与器官的超写实雕塑，追问医学可以把身体重塑到何种程度。",
    "url": "https://www.agihaines.com/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "zoe-papadopoulou",
@@ -4872,7 +6103,7 @@
    "description": "Design Interactions graduate who, with Cathrine Kramer, made The Cloud Project and an ice-cream van for public talks on science.",
    "description_zh": "Design Interactions 毕业生，与 Cathrine Kramer 合作 The Cloud Project 和一辆用于科学对话的冰淇淋车。",
    "url": "https://web.archive.org/web/20131030135930/http://www.design-interactions.rca.ac.uk/zoe-papadopoulou",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "cathrine-kramer",
@@ -4889,7 +6120,7 @@
    "description": "Artist and co-founder, with Zack Denfeld, of the Center for Genomic Gastronomy, which studies the biotechnologies of food.",
    "description_zh": "艺术家，与 Zack Denfeld 共同创立 Center for Genomic Gastronomy，研究食物系统中的生物技术。",
    "url": "https://genomicgastronomy.com/about/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "julijonas-urbonas",
@@ -4907,7 +6138,7 @@
    "description": "Lithuanian artist and former amusement-park director who designs for gravity and the body, from the Euthanasia Coaster to the Lithuanian Space Agency.",
    "description_zh": "立陶宛艺术家、前游乐园负责人，围绕重力与身体创作，从 Euthanasia Coaster 到立陶宛太空署。",
    "url": "https://www.julijonasurbonas.lt/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "tobias-revell",
@@ -4925,7 +6156,7 @@
    "description": "London designer and researcher, co-founder of Haunted Machines, whose RCA films imagined finance and synthetic biology in future cities.",
    "description_zh": "伦敦设计师与研究者，Haunted Machines 联合发起人，在皇家艺术学院以影片设想未来城市中的金融与合成生物学。",
    "url": "https://tobiasrevell.com/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "jaemin-paik",
@@ -4942,7 +6173,7 @@
    "description": "Korean designer whose RCA project When We All Live To 150 imagined family life as renewable contracts.",
    "description_zh": "韩国设计师，皇家艺术学院项目 When We All Live To 150 设想以可续签合同维系的家庭生活。",
    "url": "https://web.archive.org/web/20131010035424/http://www.design-interactions.rca.ac.uk/jaemin-paik",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "nelly-ben-hayoun",
@@ -4959,7 +6190,7 @@
    ],
    "description": "French designer of experiences who stages science as spectacle, from the Soyuz Chair to the International Space Orchestra.",
    "description_zh": "法国体验设计师，把科学变成奇观式体验，作品从联盟号座椅到国际太空乐团。",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "david-benque",
@@ -4976,7 +6207,7 @@
    "description": "Designer and researcher, a Design Interactions graduate, whose speculative work turned from synthetic biology to algorithms and prediction.",
    "description_zh": "设计师与研究者，毕业于 Design Interactions，思辨作品从合成生物学转向算法与预测。",
    "url": "https://davidbenque.com/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "sascha-pohflepp",
@@ -4993,7 +6224,16 @@
    ],
    "description": "German artist and designer whose work on energy, synthetic biology and space asked how some imagined worlds come true and others are discarded.",
    "description_zh": "德国艺术家与设计师，围绕能源、合成生物学与太空创作，追问哪些想象的世界成真、哪些被舍弃。",
-   "verified": "curator 2026-12-18"
+   "wiki": "https://en.wikipedia.org/wiki/Sascha_Pohflepp",
+   "qid": "Q16734595",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Lift_Asia_2009_-_Sascha_Pohflepp_%283937061970%29.jpg",
+    "kind": "portrait",
+    "credit": "Sascha Pohflepp, photo: liftconferencephotos from Geneva, Switzerland",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lift_Asia_2009_-_Sascha_Pohflepp_(3937061970).jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "chris-woebken",
@@ -5010,7 +6250,7 @@
    "description": "Designer whose work, from Animal Superpowers to The Extrapolation Factory, uses play and participation to imagine other senses and futures.",
    "description_zh": "设计师，从“动物超能力”到 Extrapolation Factory，以游戏与参与想象别样的感官与未来。",
    "url": "https://chriswoebken.com/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "ilona-gaynor",
@@ -5028,7 +6268,7 @@
    "description": "British designer who builds precise fictions about finance, crime and the law, from a designed black swan to reconstructed bank heists.",
    "description_zh": "英国设计师，以精确的虚构处理金融、犯罪与法律，从设计“黑天鹅”到重构银行劫案。",
    "url": "https://web.archive.org/web/20170211214812/http://www.ilonagaynor.co.uk:80/Everything_Ends_In_Chaos/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "kevin-grennan",
@@ -5045,7 +6285,7 @@
    "description": "Irish designer whose Design Interactions work questioned anthropomorphism in human–robot relations.",
    "description_zh": "爱尔兰设计师，在 Design Interactions 期间的作品质疑人机关系中的拟人化。",
    "url": "https://web.archive.org/web/20130513053424/http://www.kevingrennan.com/the-smell-of-control-fear-focus-trust/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "johanna-schmeer",
@@ -5062,10 +6302,531 @@
    "description": "German designer working on speculative products from biotechnology and nanotechnology, trained in Berlin and at the RCA's Design Interactions.",
    "description_zh": "德国设计师，关注生物与纳米技术带来的思辨产品，曾在柏林艺术大学与皇家艺术学院 Design Interactions 学习。",
    "url": "https://web.archive.org/web/20170309102135/http://johannaschmeer.com:80/bioplasticfantastic",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "buckminster-fuller",
+   "name": "Buckminster Fuller",
+   "born": 1895,
+   "died": 1983,
+   "country": "United States",
+   "roles": [
+    "architect",
+    "designer",
+    "futurist"
+   ],
+   "fields": [
+    "speculative",
+    "utopia"
+   ],
+   "description": "American designer of geodesic domes and the Dymaxion house and car, who argued for a comprehensive design science for 'Spaceship Earth'.",
+   "description_zh": "美国设计师，网格穹顶与 Dymaxion 住宅、汽车的设计者，倡导为“地球号太空船”建立综合设计科学。",
+   "zh": "巴克敏斯特·富勒",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "constant-nieuwenhuys",
+   "name": "Constant Nieuwenhuys",
+   "born": 1920,
+   "died": 2005,
+   "country": "Netherlands",
+   "roles": [
+    "artist",
+    "architect"
+   ],
+   "fields": [
+    "speculative",
+    "utopia"
+   ],
+   "description": "Dutch painter of CoBrA and the Situationists who spent nearly twenty years drawing and modelling New Babylon, a city for homo ludens.",
+   "description_zh": "荷兰画家，CoBrA 与情境主义国际成员，用近二十年绘制与建模为“游戏的人”设计的新巴比伦。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "yona-friedman",
+   "name": "Yona Friedman",
+   "born": 1923,
+   "died": 2020,
+   "country": "Hungary / France",
+   "roles": [
+    "architect",
+    "theorist"
+   ],
+   "fields": [
+    "speculative",
+    "utopia"
+   ],
+   "description": "Hungarian-born French architect whose mobile architecture and Spatial City gave inhabitants the right to design their own homes.",
+   "description_zh": "匈牙利出生的法国建筑师，以“移动建筑”与“空间城市”主张居民有权设计自己的住所。",
+   "wiki": "https://en.wikipedia.org/wiki/Yona_Friedman",
+   "qid": "Q542741",
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "cedric-price",
+   "name": "Cedric Price",
+   "born": 1934,
+   "died": 2003,
+   "country": "United Kingdom",
+   "roles": [
+    "architect"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "English architect of the Fun Palace and Potteries Thinkbelt, who treated buildings as temporary, changeable services rather than monuments.",
+   "description_zh": "英国建筑师，设计“欢乐宫”与“陶瓷带思想带”，把建筑当作临时、可变的服务而非纪念碑。",
+   "wiki": "https://en.wikipedia.org/wiki/Cedric_Price",
+   "qid": "Q555640",
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "peter-cook",
+   "name": "Peter Cook",
+   "born": 1936,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "architect"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Founding member of Archigram and author of Plug-in City, later a teacher at the AA and the Bartlett.",
+   "description_zh": "Archigram 创始成员、Plug-in City 的作者，后任教于建筑联盟学院与巴特雷特建筑学院。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "ron-herron",
+   "name": "Ron Herron",
+   "born": 1930,
+   "died": 1994,
+   "country": "United Kingdom",
+   "roles": [
+    "architect"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Archigram member who drew the Walking City and Instant City.",
+   "description_zh": "Archigram 成员，绘制了“行走城市”与“瞬间城市”。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "adolfo-natalini",
+   "name": "Adolfo Natalini",
+   "born": 1941,
+   "died": 2020,
+   "country": "Italy",
+   "roles": [
+    "architect"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Co-founder of Superstudio in Florence in 1966, later an architect of buildings in historic European cities.",
+   "description_zh": "1966 年在佛罗伦萨共同创立 Superstudio，后在欧洲历史城市中设计建筑。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "andrea-branzi",
+   "name": "Andrea Branzi",
+   "born": 1938,
+   "died": 2023,
+   "country": "Italy",
+   "roles": [
+    "architect",
+    "designer",
+    "theorist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Co-founder of Archizoom and author of No-Stop City, later a historian and theorist of Italian radical design.",
+   "description_zh": "Archizoom 创始成员、No-Stop City 的作者，后成为意大利激进设计的史家与理论家。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "ettore-sottsass",
+   "name": "Ettore Sottsass",
+   "born": 1917,
+   "died": 2007,
+   "country": "Italy",
+   "roles": [
+    "designer",
+    "architect"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Italian designer of Olivetti machines who drew The Planet as Festival, joined Global Tools and founded Memphis in 1981.",
+   "description_zh": "意大利设计师，设计 Olivetti 机器，绘制《作为节日的星球》，参与 Global Tools，并于 1981 年创立 Memphis。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "kenzo-tange",
+   "name": "Kenzō Tange",
+   "born": 1913,
+   "died": 2005,
+   "country": "Japan",
+   "roles": [
+    "architect"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Japanese architect whose 1960 Plan for Tokyo stretched the city across Tokyo Bay, and mentor of the Metabolists.",
+   "description_zh": "日本建筑师，1960 年的东京规划把城市延伸到东京湾上，也是新陈代谢派的导师。",
+   "zh": "丹下健三",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "kisho-kurokawa",
+   "name": "Kisho Kurokawa",
+   "born": 1934,
+   "died": 2007,
+   "country": "Japan",
+   "roles": [
+    "architect"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Metabolist architect of Helix City and the Nakagin Capsule Tower.",
+   "description_zh": "新陈代谢派建筑师，设计了螺旋城市与中银胶囊塔。",
+   "zh": "黑川纪章",
+   "wiki": "https://en.wikipedia.org/wiki/Kisho_Kurokawa",
+   "qid": "Q358502",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/%E9%BB%92%E5%B7%9D%E7%B4%80%E7%AB%A0.jpg",
+    "kind": "portrait",
+    "credit": "Kisho Kurokawa, photo: 文部科学省大臣官房人事課栄典班",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E9%BB%92%E5%B7%9D%E7%B4%80%E7%AB%A0.jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "kiyonori-kikutake",
+   "name": "Kiyonori Kikutake",
+   "born": 1928,
+   "died": 2011,
+   "country": "Japan",
+   "roles": [
+    "architect"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Metabolist architect of Marine City and other floating and tower cities.",
+   "description_zh": "新陈代谢派建筑师，设计了海上城市及其他漂浮城市与塔状城市。",
+   "zh": "菊竹清训",
+   "wiki": "https://en.wikipedia.org/wiki/Kiyonori_Kikutake",
+   "qid": "Q1352623",
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "arata-isozaki",
+   "name": "Arata Isozaki",
+   "born": 1931,
+   "died": 2022,
+   "country": "Japan",
+   "roles": [
+    "architect"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Japanese architect, trained under Tange, whose Clusters in the Air and Re-ruined Hiroshima paired future cities with ruins.",
+   "description_zh": "日本建筑师，师从丹下健三，其“空中城市”与“再度废墟化的广岛”把未来城市与废墟并置。",
+   "zh": "矶崎新",
+   "wiki": "https://en.wikipedia.org/wiki/Arata_Isozaki",
+   "qid": "Q317135",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/ARATA_ISOZAKI%2C_ARCHITECT_01.jpg",
+    "kind": "portrait",
+    "credit": "Arata Isozaki, photo: Manel Armengol / Archivo",
+    "licence": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ARATA_ISOZAKI,_ARCHITECT_01.jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "paolo-soleri",
+   "name": "Paolo Soleri",
+   "born": 1919,
+   "died": 2013,
+   "country": "Italy / United States",
+   "roles": [
+    "architect"
+   ],
+   "fields": [
+    "speculative",
+    "utopia"
+   ],
+   "description": "Italian-American architect who coined arcology and began building Arcosanti in the Arizona desert in 1970.",
+   "description_zh": "意大利裔美国建筑师，创造“建筑生态学”一词，1970 年起在亚利桑那沙漠建造 Arcosanti。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "victor-papanek",
+   "name": "Victor Papanek",
+   "born": 1923,
+   "died": 1998,
+   "country": "Austria / United States",
+   "roles": [
+    "designer",
+    "theorist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Austrian-American designer whose Design for the Real World attacked consumer design and called for design responsible to people and planet.",
+   "description_zh": "奥地利裔美国设计师，《为真实的世界设计》抨击消费主义设计，呼吁对人与地球负责。",
+   "zh": "维克多·帕帕奈克",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "norman-bel-geddes",
+   "name": "Norman Bel Geddes",
+   "born": 1893,
+   "died": 1958,
+   "country": "United States",
+   "roles": [
+    "designer"
+   ],
+   "fields": [
+    "speculative",
+    "experiential"
+   ],
+   "description": "American stage and industrial designer whose book Horizons and the Futurama at the 1939 World's Fair sold streamlined futures to the public.",
+   "description_zh": "美国舞台与工业设计师，其著作《地平线》与 1939 年世博会的 Futurama 向公众推销了流线型的未来。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "joe-colombo",
+   "name": "Joe Colombo",
+   "born": 1930,
+   "died": 1971,
+   "country": "Italy",
+   "roles": [
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Italian designer of total living machines, the Visiona 1969 living room of the future and the Total Furnishing Unit shown at MoMA in 1972.",
+   "description_zh": "意大利设计师，设计“生活机器”、1969 年 Visiona 的未来起居室及 1972 年在 MoMA 展出的整体家具单元。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "lebbeus-woods",
+   "name": "Lebbeus Woods",
+   "born": 1940,
+   "died": 2012,
+   "country": "United States",
+   "roles": [
+    "architect",
+    "artist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "American architect who drew unbuilt, often unbuildable architectures of conflict and crisis, from Berlin to Sarajevo.",
+   "description_zh": "美国建筑师，绘制未建成、常常无法建造的冲突与危机建筑，从柏林到萨拉热窝。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "rem-koolhaas",
+   "name": "Rem Koolhaas",
+   "born": 1944,
+   "died": null,
+   "country": "Netherlands",
+   "roles": [
+    "architect",
+    "theorist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Dutch architect, co-author of Exodus and author of Delirious New York, co-founder of the Office for Metropolitan Architecture.",
+   "description_zh": "荷兰建筑师，《出走》的合作者、《癫狂的纽约》作者，大都会建筑事务所（OMA）联合创始人。",
+   "zh": "雷姆·库哈斯",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "madelon-vriesendorp",
+   "name": "Madelon Vriesendorp",
+   "born": 1945,
+   "died": null,
+   "country": "Netherlands",
+   "roles": [
+    "artist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Dutch artist, co-founder of OMA, whose paintings, including Flagrant Délit on the cover of Delirious New York, gave its ideas their images.",
+   "description_zh": "荷兰艺术家，OMA 联合创始人，她的画作（包括《癫狂的纽约》封面 Flagrant Délit）为其理念赋予图像。",
+   "wiki": "https://en.wikipedia.org/wiki/Madelon_Vriesendorp",
+   "qid": "Q2316264",
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "hans-hollein",
+   "name": "Hans Hollein",
+   "born": 1934,
+   "died": 2014,
+   "country": "Austria",
+   "roles": [
+    "architect",
+    "artist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Austrian architect who declared 'everything is architecture' and made the Aircraft Carrier City photomontages and the inflatable Mobile Office.",
+   "description_zh": "奥地利建筑师，宣称“一切都是建筑”，创作“航空母舰城市”照片拼贴与充气的“移动办公室”。",
+   "wiki": "https://en.wikipedia.org/wiki/Hans_Hollein",
+   "qid": "Q78884",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Hans_Hollein%2C_Architect%2C_Designer.jpg",
+    "kind": "portrait",
+    "credit": "Hans Hollein, photo: Unknown authorUnknown author",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Hans_Hollein,_Architect,_Designer.jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
   }
  ],
- "events": [],
+ "events": [
+  {
+   "id": "1960-metabolism-manifesto-launched-at-world",
+   "year": 1960,
+   "en": "Metabolism manifesto launched at the World Design Conference, Tokyo",
+   "zh": "新陈代谢派宣言在东京世界设计会议上发表",
+   "text_en": "Kikutake, Kurokawa, Maki, Otaka and Kawazoe present Metabolism 1960, proposing cities that grow and change like organisms.",
+   "text_zh": "菊竹清训、黑川纪章、槙文彦、大高正人与川添登发表《新陈代谢 1960》，提出像生物一样生长与更替的城市。",
+   "kind": "publication",
+   "fields": [
+    "speculative"
+   ],
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "1961-first-issue-archigram",
+   "year": 1961,
+   "en": "First issue of Archigram",
+   "zh": "《Archigram》第一期出版",
+   "text_en": "Peter Cook, David Greene and friends publish the broadsheet that gives the London group its name and its pop, technological futures.",
+   "text_zh": "Peter Cook、David Greene 等人出版这份单页刊物，伦敦这一团体由此得名，并开始其波普式的技术未来图景。",
+   "kind": "publication",
+   "fields": [
+    "speculative"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Archigram",
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "1966-superstudio-archizoom-founded-florence",
+   "year": 1966,
+   "en": "Superstudio and Archizoom founded in Florence",
+   "zh": "Superstudio 与 Archizoom 在佛罗伦萨成立",
+   "text_en": "Two groups of young Florentine architects start Italian radical design with the Superarchitettura exhibition in Pistoia.",
+   "text_zh": "两组佛罗伦萨青年建筑师以皮斯托亚的“超级建筑”展开启意大利激进设计。",
+   "kind": "founding",
+   "fields": [
+    "speculative"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Superstudio",
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "1972-italy-new-domestic-landscape-opens",
+   "year": 1972,
+   "en": "Italy: The New Domestic Landscape opens at MoMA",
+   "zh": "“意大利：新的家居景观”在 MoMA 开幕",
+   "text_en": "Emilio Ambasz's exhibition sets Italian design products beside commissioned environments and counter-design proposals.",
+   "text_zh": "Emilio Ambasz 策划的展览把意大利设计产品与委托制作的“环境”和反设计方案并置。",
+   "kind": "event",
+   "fields": [
+    "speculative"
+   ],
+   "work": "ambasz-1972-italy-new-domestic-landscape",
+   "verified": "work 2026-12-21"
+  },
+  {
+   "id": "1999-hertzian-tales-names-critical-design",
+   "year": 1999,
+   "en": "Hertzian Tales names 'critical design'",
+   "zh": "《赫兹故事》提出“批判设计”",
+   "text_en": "Anthony Dunne's book, from his RCA doctorate, calls for electronic objects that provoke reflection instead of affirming the status quo.",
+   "text_zh": "Anthony Dunne 由其皇家艺术学院博士论文写成的书，呼吁电子物件引发反思，而不是肯定现状。",
+   "kind": "coinage",
+   "fields": [
+    "speculative"
+   ],
+   "work": "dunne-1999-hertzian-tales-electronic-products",
+   "verified": "work 2026-12-21"
+  },
+  {
+   "id": "2005-design-interactions-programme-opens-at",
+   "year": 2005,
+   "en": "Design Interactions programme opens at the Royal College of Art",
+   "zh": "皇家艺术学院 Design Interactions 专业开设",
+   "text_en": "Anthony Dunne becomes head of the RCA's Design Interactions programme, which trains a decade of speculative designers.",
+   "text_zh": "Anthony Dunne 出任该专业负责人，此后十年培养了一代思辨设计师。",
+   "kind": "founding",
+   "fields": [
+    "speculative"
+   ],
+   "url": "https://web.archive.org/web/20121223121503/http://www.design-interactions.rca.ac.uk:80/",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "2008-design-elastic-mind-at-moma",
+   "year": 2008,
+   "en": "Design and the Elastic Mind at MoMA",
+   "zh": "MoMA“设计与弹性思维”展",
+   "text_en": "Paola Antonelli's exhibition brings RCA speculative projects into a major museum beside science and engineering.",
+   "text_zh": "Paola Antonelli 策划的展览把皇家艺术学院的思辨设计项目与科学、工程一起带进大型博物馆。",
+   "kind": "event",
+   "fields": [
+    "speculative",
+    "experiential"
+   ],
+   "work": "antonelli-2008-design-elastic-mind",
+   "verified": "work 2026-12-21"
+  },
+  {
+   "id": "2009-what-if-at-science-gallery",
+   "year": 2009,
+   "en": "What If... at Science Gallery Dublin",
+   "zh": "都柏林科学画廊“如果……”展",
+   "text_en": "Dunne & Raby gather hypothetical products by Design Interactions graduates for a public science venue.",
+   "text_zh": "Dunne 与 Raby 在面向公众的科学场馆展出 Design Interactions 毕业生的假想产品。",
+   "kind": "event",
+   "fields": [
+    "speculative"
+   ],
+   "work": "dunne-2009-what-if",
+   "verified": "work 2026-12-21"
+  },
+  {
+   "id": "2013-speculative-everything-published",
+   "year": 2013,
+   "en": "Speculative Everything published",
+   "zh": "《思辨一切》出版",
+   "text_en": "Dunne and Raby's MIT Press book becomes the standard account of speculative design and its A/B manifesto.",
+   "text_zh": "Dunne 与 Raby 在 MIT 出版社出版的这本书成为思辨设计及其 A/B 宣言的标准论述。",
+   "kind": "publication",
+   "fields": [
+    "speculative"
+   ],
+   "work": "dunne-2013-speculative-everything-design-fiction",
+   "verified": "work 2026-12-21"
+  }
+ ],
  "concepts": [],
  "distinctions": [],
  "models": [],
@@ -5256,6 +7017,82 @@
   {
    "title": "New Survivalism (Jessica Charlesworth & Tim Parsons)",
    "why": "Not checked: web search budget exhausted."
+  },
+  {
+   "title": "Coop Himmelb(l)au, Villa Rosa",
+   "why": "Studio page (coop-himmelblau.at/projects/villa-rosa, has images) gives no year; Wikipedia lists 1966–1970, the seed says 1968. Not drafted until the year is settled."
+  },
+  {
+   "title": "Archigram / David Greene, Living Pod (1966)",
+   "why": "Pompidou record confirms 1966, project by David Greene, but no image online (MoMA bot wall); dropped to keep images."
+  },
+  {
+   "title": "Archigram magazine (1961–1974)",
+   "why": "Covered by the Archigram group record; no page with issue dates and image reachable (Archigram Archival Project redirects to a repository stub)."
+  },
+  {
+   "title": "El Lissitzky, Wolkenbügel (1924–25)",
+   "why": "No en Wikipedia page under that title; Commons search was rate-limited; not verified."
+  },
+  {
+   "title": "Georgy Krutikov, Flying City (1928)",
+   "why": "Only the person page found (lead image is his portrait); no source page with an image of the work."
+  },
+  {
+   "title": "Guy Debord / Asger Jorn, The Naked City (1957)",
+   "why": "No Wikipedia page and no museum page reached (web search budget exhausted)."
+  },
+  {
+   "title": "Kenzo Tange, A Plan for Tokyo 1960",
+   "why": "No museum page found (Pompidou has no record; MoMA blocked); the Wikipedia image is a local non-free file. Facts are in Wikipedia Metabolism (Tokyo Bay plan, presented on NHK Jan 1961)."
+  },
+  {
+   "title": "Buckminster Fuller, Dymaxion House (1929)",
+   "why": "Wikipedia gives no first-showing year (says completed 1930 after two years' work); MoMA pages blocked. Dymaxion car drafted instead."
+  },
+  {
+   "title": "Haus-Rucker-Co, Oase Nr. 7 (1972, documenta 5)",
+   "why": "Facts confirmed on de.wikipedia, but no page with an image reached; Mind Expander 1 drafted instead."
+  },
+  {
+   "title": "Ant Farm, Inflatocookbook / House of the Century / Dolphin Embassy",
+   "why": "Inflatocookbook year conflicts (Wikipedia 1971, Open Library 1970); Dolphin Embassy not in Wikipedia; Media Burn drafted instead."
+  },
+  {
+   "title": "Lebbeus Woods, Centricity (1987)",
+   "why": "Not found on his blog search; no other source reached."
+  },
+  {
+   "title": "Reyner Banham and François Dallegret, 'A Home Is Not a House' (Art in America, 1965)",
+   "why": "No DOI or publisher/repository page reached to confirm issue and date."
+  },
+  {
+   "title": "Banham, NER group, The Ideal Communist City (1968 It. / 1971 Eng.)",
+   "why": "Not in Open Library; no Wikipedia page for the NER group; unverified."
+  },
+  {
+   "title": "Alexander Brodsky and Ilya Utkin, paper architecture",
+   "why": "Pompidou has 'Tortue errante dans le labyrinthe d'une grande ville' (1984), but no reproduction online; dropped for lack of image."
+  },
+  {
+   "title": "Krzysztof Wodiczko, Homeless Vehicle (1988)",
+   "why": "Wikipedia gives 1987–89 / 1988–89; no project or museum page with an image reached."
+  },
+  {
+   "title": "Joe Colombo, Total Furnishing Unit (1972) / Verner Panton, Visiona 2 (1970)",
+   "why": "Wikipedia (Joe Colombo (designer)) confirms the MoMA 1972 showing but gives no own page or image; not drafted."
+  },
+  {
+   "title": "Global Tools (1973)",
+   "why": "No Wikipedia page; no source page reached for founding date and members, so no O record drafted."
+  },
+  {
+   "title": "Studio Alchimia / Memphis first collection (1981) as works",
+   "why": "Drafted only as group records."
+  },
+  {
+   "title": "Gruppo 9999, UFO, Gianni Pettena",
+   "why": "Pompidou records exist (9999 'Los Angeles Megastructtura' 1966; UFO 'Villaggio ANAS' 1970; Pettena 'Grass Architecture' 1971) with images; left for a later pass."
   }
  ],
  "dropped": []

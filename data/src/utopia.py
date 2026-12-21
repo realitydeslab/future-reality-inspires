@@ -487,7 +487,7 @@ WORKS = [
    "莫哈韦沙漠中的社会主义移民地，女性主义建筑师 Alice Constance Austin 为它设计了无厨房住宅；1917 年迁往路易斯安那。",
    wiki="Llano del Rio"),
  W("built", "project", 1918, "新しき村 (Atarashiki-mura, New Village)", "武者小路実篤 (Mushanokōji Saneatsu)", "Miyazaki, later Saitama, Japan", "",
-   "A Tolstoyan commune of shared labour and leisure; 周作人 (Zhou Zuoren) visited it in 1919 and launched China's New Village movement.",
+   "A Tolstoyan commune of shared labour and leisure; Zhou Zuoren visited it in 1919 and launched China's New Village movement.",
    "一个托尔斯泰式、共同劳动与共享闲暇的公社；周作人 1919 年到访后，在中国发起了“新村运动”。",
    lenses=['chinese'], wiki="Atarashiki-mura"),
  W("built", "project", 1928, "Fordlândia", "Henry Ford", "Pará, Brazil", "",

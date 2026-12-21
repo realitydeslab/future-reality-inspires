@@ -634,7 +634,7 @@ def write_split(data: dict, gloss: dict) -> None:
     counts = {"concepts": len(gloss["concepts"]), "distinctions": len(gloss["distinctions"]), "models": len(gloss["models"]),
               "methods": len(gloss.get("methods") or []), "qualities": len(gloss.get("qualities") or [])}
     core = {"generated": data["generated"], "taxonomy": data["taxonomy"], "updates": data["updates"], "counts": counts, "works": core_w,
-            "orgs": orgs_core, "people": people_core, "events": events_core, "eras": data["eras"], "meta": data["meta"], "aliases": data.get("aliases", {}),
+            "orgs": orgs_core, "people": people_core, "events": events_core, "eras": data["eras"], "meta": data["meta"], "aliases": data.get("aliases", {}), "highlights": data.get("highlights", []),
             "details": f"data/details.json?v={stamp}", "glossary": f"data/glossary.json?v={stamp}"}
     (D / "entries.js").write_text("window.NRI = " + json.dumps(core, ensure_ascii=False, separators=(",", ":")) + ";\n")
     (D / "details.json").write_text(json.dumps({"works": det, "orgs": data["orgs"], "people": data["people"], "events": data["events"]}, ensure_ascii=False, separators=(",", ":")))
@@ -737,6 +737,16 @@ def main() -> None:
         p.pop("batch", None)
     data = {"generated": date.today().isoformat(), "taxonomy": tax, "updates": updates, "works": kept, "orgs": orgs, "people": people,
             "events": evs, "eras": eras, "meta": meta}
+    # Highlights / 精选: hand-picked sections of classics (data/src/highlights.py); ids that are not on the site are dropped
+    if (SRC / "highlights.py").exists():
+        hl, kid = load_src("highlights"), {w["id"] for w in kept}
+        data["highlights"] = []
+        for sec in getattr(hl, "SECTIONS", []):
+            ws = [ALIAS.get(x, x) for x in sec.get("works", [])]
+            miss = [x for x in ws if x not in kid]
+            if miss:
+                log.info("  highlights %s: not on the site: %s", sec["id"], miss[:8])
+            data["highlights"].append({**sec, "works": [x for x in dict.fromkeys(ws) if x in kid]})
     prev = {w["id"] for w in json.loads((D / "entries.json").read_text())["works"]} if (D / "entries.json").exists() else set()
     by_title = {_tnorm(w.get("title")): w["id"] for w in kept}
     for old in prev - ids - set(ALIAS):  # an id that changed while the title stayed: keep old links working

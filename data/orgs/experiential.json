@@ -1,0 +1,366 @@
+{
+ "batch": "experiential",
+ "orgs": [
+  {
+   "id": "situation-lab",
+   "name": "Situation Lab",
+   "type": "lab",
+   "fields": [
+    "experiential"
+   ],
+   "based": "OCAD University, Toronto, and Carnegie Mellon University, Pittsburgh",
+   "based_zh": "多伦多 OCAD 大学与匹兹堡卡内基梅隆大学",
+   "url": "https://situationlab.org/",
+   "description": "Stuart Candy and Jeff Watson's lab for experiential futures and games; publisher of The Thing From The Future.",
+   "description_zh": "Stuart Candy 与 Jeff Watson 的体验式未来与游戏实验室；《未来之物》卡牌游戏的出品方。",
+   "people": [
+    "Stuart Candy",
+    "Jeff Watson"
+   ]
+  },
+  {
+   "id": "the-mission-business",
+   "name": "The Mission Business",
+   "type": "studio",
+   "fields": [
+    "experiential"
+   ],
+   "based": "Toronto",
+   "based_zh": "多伦多",
+   "url": "https://themissionbusiness.com/",
+   "description": "Toronto collective for pervasive transmedia futures, makers of ZED.TO (2012).",
+   "description_zh": "多伦多的泛在跨媒体未来团体，ZED.TO（2012）的创作者。",
+   "people": [
+    "Trevor Haldenby",
+    "Elenna Mosoff"
+   ]
+  },
+  {
+   "id": "foam",
+   "name": "FoAM",
+   "type": "lab",
+   "fields": [
+    "experiential"
+   ],
+   "based": "Brussels and other nodes",
+   "based_zh": "布鲁塞尔及其他节点",
+   "url": "https://fo.am/",
+   "description": "Transdisciplinary network of labs working at the edges of art, science, nature and everyday life, known for its futures prehearsals.",
+   "description_zh": "跨学科实验室网络，工作于艺术、科学、自然与日常生活的边缘，以未来“预演”著称。",
+   "people": [
+    "Maja Kuzmanović",
+    "Nik Gaffney"
+   ]
+  },
+  {
+   "id": "wbi",
+   "name": "World Building Institute",
+   "type": "institute",
+   "fields": [
+    "experiential",
+    "screen"
+   ],
+   "based": "Los Angeles",
+   "based_zh": "洛杉矶",
+   "url": "https://web.archive.org/web/20260714132710/https://worldbuilding.institute/",
+   "description": "Alex McDowell's institute for world building as a design practice, grown out of Minority Report.",
+   "description_zh": "Alex McDowell 创办的机构，把“世界构建”作为一种设计实践，源于《少数派报告》。",
+   "people": [
+    "Alex McDowell"
+   ]
+  },
+  {
+   "id": "blast-theory",
+   "name": "Blast Theory",
+   "type": "studio",
+   "fields": [
+    "experiential"
+   ],
+   "based": "Brighton",
+   "based_zh": "布莱顿",
+   "url": "https://www.blasttheory.co.uk/",
+   "description": "Artists' group making interactive performance, games and apps in which audiences act inside the work.",
+   "description_zh": "艺术团体，创作让观众在作品内部行动的互动表演、游戏与应用。",
+   "founded": 1991
+  },
+  {
+   "id": "rimini-protokoll",
+   "name": "Rimini Protokoll",
+   "type": "studio",
+   "fields": [
+    "experiential"
+   ],
+   "based": "Berlin",
+   "based_zh": "柏林",
+   "url": "https://www.rimini-protokoll.de/website/en",
+   "description": "Theatre collective of Helgard Haug, Stefan Kaegi and Daniel Wetzel, staging 'experts of the everyday' and simulations such as a world climate conference.",
+   "description_zh": "Helgard Haug、Stefan Kaegi 与 Daniel Wetzel 的剧场团体，以“日常专家”和世界气候大会等模拟著称。",
+   "people": [
+    "Helgard Haug",
+    "Stefan Kaegi",
+    "Daniel Wetzel"
+   ]
+  },
+  {
+   "id": "coney",
+   "name": "Coney",
+   "type": "studio",
+   "fields": [
+    "experiential"
+   ],
+   "based": "London",
+   "based_zh": "伦敦",
+   "url": "https://coneyhq.org/",
+   "description": "Interactive theatre company whose audiences make choices that change the story, as in A Small Town Anywhere.",
+   "description_zh": "互动戏剧团体，观众的选择会改变故事，如《A Small Town Anywhere》。",
+   "image": {
+    "url": "https://coneyhq.org/wp-content/uploads/2022/09/large-pink-rabbit.png",
+    "kind": "lab",
+    "credit": "© Coney",
+    "licence": "© Coney, from their site",
+    "source": "https://coneyhq.org/"
+   }
+  },
+  {
+   "id": "climate-interactive",
+   "name": "Climate Interactive",
+   "type": "institute",
+   "fields": [
+    "experiential",
+    "planetary"
+   ],
+   "based": "Washington, DC",
+   "based_zh": "华盛顿",
+   "url": "https://www.climateinteractive.org/",
+   "description": "Non-profit that builds climate simulations for policy and teaching, among them C-ROADS, En-ROADS and the World Climate role-play.",
+   "description_zh": "为政策与教学构建气候模拟的非营利机构，作品有 C-ROADS、En-ROADS 与“世界气候”角色扮演。"
+  },
+  {
+   "id": "ocad-sfi",
+   "name": "OCAD University Strategic Foresight and Innovation",
+   "type": "lab",
+   "fields": [
+    "experiential",
+    "methods"
+   ],
+   "based": "Toronto",
+   "based_zh": "多伦多",
+   "url": "https://www.ocadu.ca/academics/graduate-studies/strategic-foresight-and-innovation",
+   "description": "Graduate programme in foresight and design whose students' major research projects include ZED.TO and ethnographic experiential futures.",
+   "description_zh": "前瞻与设计研究生项目，学生的研究项目包括 ZED.TO 与民族志体验式未来。"
+  },
+  {
+   "id": "dff",
+   "name": "Dubai Future Foundation / Museum of the Future",
+   "type": "museum",
+   "fields": [
+    "experiential",
+    "institutions"
+   ],
+   "based": "Dubai",
+   "based_zh": "迪拜",
+   "url": "https://museumofthefuture.ae/",
+   "description": "Government foundation running the Museum of the Future, opened in 2022.",
+   "description_zh": "运营 2022 年开幕的未来博物馆的政府基金会。",
+   "image": {
+    "url": "https://motf-p-16570672ab7e.imgix.net/f21d4a68-c003-4ce6-82c9-167f74b1a452/MOTF_Default_Social1.jpeg",
+    "kind": "lab",
+    "credit": "© Museum of the Future",
+    "licence": "© Museum of the Future, from their site",
+    "source": "https://museumofthefuture.ae/en"
+   }
+  },
+  {
+   "id": "futurium",
+   "name": "Futurium",
+   "type": "museum",
+   "fields": [
+    "experiential"
+   ],
+   "based": "Berlin",
+   "based_zh": "柏林",
+   "url": "https://futurium.de/en",
+   "description": "A house of futures in Berlin with an exhibition, lab and forum, opened 2019.",
+   "description_zh": "柏林的“未来之家”，设有展览、实验室与论坛，2019 年开放。",
+   "founded": 2019,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Mitte_Kapelle-Ufer_Futurium-001.jpg/1280px-Mitte_Kapelle-Ufer_Futurium-001.jpg",
+    "kind": "photo",
+    "credit": "Fridolin freudenfett",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mitte_Kapelle-Ufer_Futurium-001.jpg"
+   }
+  },
+  {
+   "id": "museu-do-amanha",
+   "name": "Museu do Amanhã (Museum of Tomorrow)",
+   "type": "museum",
+   "fields": [
+    "experiential"
+   ],
+   "based": "Rio de Janeiro",
+   "based_zh": "里约热内卢",
+   "url": "https://museudoamanha.org.br/en",
+   "description": "Science museum on Rio's waterfront, opened 2015, built around the question of what tomorrow we want.",
+   "description_zh": "里约海滨的科学博物馆，2015 年开放，围绕“我们想要怎样的明天”而建。",
+   "founded": 2015,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Museu_do_Amanh%C3%A3_rio.jpg/1280px-Museu_do_Amanh%C3%A3_rio.jpg",
+    "kind": "photo",
+    "credit": "Arne Müseler",
+    "licence": "CC BY-SA 3.0 de",
+    "source": "https://commons.wikimedia.org/wiki/File:Museu_do_Amanh%C3%A3_rio.jpg"
+   }
+  },
+  {
+   "id": "miraikan",
+   "name": "Miraikan (National Museum of Emerging Science and Innovation)",
+   "type": "museum",
+   "fields": [
+    "experiential"
+   ],
+   "based": "Odaiba, Tokyo",
+   "based_zh": "东京台场",
+   "url": "https://www.miraikan.jst.go.jp/en/",
+   "description": "Japan's national museum of emerging science and innovation, opened 2001.",
+   "description_zh": "日本国立的新兴科学与创新博物馆，2001 年开放。",
+   "founded": 2001,
+   "image": {
+    "url": "https://www.miraikan.jst.go.jp/images/20220927top_ogp.jpg",
+    "kind": "lab",
+    "credit": "© Miraikan – The National Museum of Emerging Science and Innovation",
+    "licence": "© Miraikan – The National Museum of Emerging Science and Innovation, from their site",
+    "source": "https://www.miraikan.jst.go.jp/en/"
+   }
+  },
+  {
+   "id": "ars-electronica",
+   "name": "Ars Electronica",
+   "type": "museum",
+   "fields": [
+    "experiential"
+   ],
+   "based": "Linz, Austria",
+   "based_zh": "奥地利林茨",
+   "url": "https://ars.electronica.art/",
+   "description": "Festival (1979), prize, Futurelab and the Ars Electronica Center, the 'museum of the future' opened in 1996.",
+   "description_zh": "艺术节（1979）、奖项、未来实验室，以及 1996 年开放的“未来博物馆”电子艺术中心。",
+   "founded": 1979,
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/ARS_Electronica_Linz_Austria_%283822117769%29.jpg",
+    "kind": "photo",
+    "credit": "Yusuke Kawasaki from Tokyo, Japan",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ARS_Electronica_Linz_Austria_(3822117769).jpg"
+   }
+  },
+  {
+   "id": "science-gallery",
+   "name": "Science Gallery",
+   "type": "museum",
+   "fields": [
+    "experiential"
+   ],
+   "based": "Dublin (founded 2008) and partner universities",
+   "based_zh": "都柏林（2008 年成立）及合作大学",
+   "url": "https://sciencegallery.org/",
+   "description": "Network of university galleries that began at Trinity College Dublin, staging art-science shows on near futures.",
+   "description_zh": "始于都柏林圣三一学院的大学画廊网络，举办关于近未来的艺术与科学展。",
+   "founded": 2008,
+   "image": {
+    "url": "http://static1.squarespace.com/static/5d569899bdf59100013c8a11/t/5d56a7dbb08c720001675552/1776410974636/logo-square.png?format=1500w",
+    "kind": "lab",
+    "credit": "© The Science Gallery Network",
+    "licence": "© The Science Gallery Network, from their site",
+    "source": "https://sciencegallery.org/"
+   }
+  },
+  {
+   "id": "wdi",
+   "name": "Walt Disney Imagineering",
+   "type": "company",
+   "fields": [
+    "experiential"
+   ],
+   "based": "Glendale, California",
+   "based_zh": "加州格伦代尔",
+   "url": "https://sites.disney.com/waltdisneyimagineering/",
+   "description": "Disney's design and engineering arm, founded as WED Enterprises in 1952: Tomorrowland, the Carousel of Progress, EPCOT.",
+   "description_zh": "迪士尼的设计与工程部门，1952 年以 WED Enterprises 成立：明日世界、进步之旋转木马、EPCOT。",
+   "founded": 1952,
+   "image": {
+    "url": "https://sites.disney.com/app/uploads/sites/55/2019/11/Featured-image1200x630.png",
+    "kind": "lab",
+    "credit": "© Walt Disney Imagineering",
+    "licence": "© Walt Disney Imagineering, from their site",
+    "source": "https://sites.disney.com/waltdisneyimagineering/"
+   }
+  },
+  {
+   "id": "bie",
+   "name": "Bureau International des Expositions",
+   "type": "government",
+   "fields": [
+    "experiential"
+   ],
+   "based": "Paris",
+   "based_zh": "巴黎",
+   "url": "https://www.bie-paris.org/site/en/",
+   "description": "Intergovernmental body, set up by the 1928 Paris convention, that oversees world's fairs.",
+   "description_zh": "依 1928 年巴黎公约设立、负责监管世博会的政府间组织。",
+   "founded": 1928,
+   "image": {
+    "url": "https://www.bie-paris.org/site/images/news_default.jpg",
+    "kind": "lab",
+    "credit": "© Bureau International des Expositions (BIE)",
+    "licence": "© Bureau International des Expositions (BIE), from their site",
+    "source": "https://www.bie-paris.org/site/en/"
+   }
+  },
+  {
+   "id": "eat",
+   "name": "Experiments in Art and Technology (E.A.T.)",
+   "type": "community",
+   "fields": [
+    "experiential"
+   ],
+   "based": "New York",
+   "based_zh": "纽约",
+   "url": "",
+   "description": "Non-profit founded in 1967 by Billy Klüver, Fred Waldhauer, Robert Rauschenberg and Robert Whitman to pair artists with engineers; it built the Pepsi Pavilion.",
+   "description_zh": "1967 年由 Klüver、Waldhauer、Rauschenberg 与 Whitman 创立、让艺术家与工程师合作的非营利组织；建造了百事馆。",
+   "people": [
+    "Billy Klüver",
+    "Robert Rauschenberg",
+    "Robert Whitman"
+   ],
+   "founded": 1967
+  },
+  {
+   "id": "reality-design-lab",
+   "name": "Reality Design Lab",
+   "type": "lab",
+   "fields": [
+    "speculative",
+    "ai",
+    "experiential"
+   ],
+   "based": "",
+   "based_zh": "",
+   "url": "https://reality.design/",
+   "description": "Botao Amber Hu's lab for speculative and protocol design; its papers on Protocol Futuring and speculative agents appear in this survey, and the site's four modes of futuring are her lens.",
+   "description_zh": "Botao Amber Hu 的思辨设计与协议设计实验室；其 Protocol Futuring 与思辨智能体研究收录于本综述，本站的“四种未来化模式”也出自她的视角。",
+   "people": [
+    "Botao Amber Hu"
+   ],
+   "amber": true,
+   "image": {
+    "url": "https://reality.design/static/images/twitter-card.png",
+    "kind": "lab",
+    "credit": "© reality design lab",
+    "licence": "© reality design lab, from their site",
+    "source": "https://reality.design/"
+   }
+  }
+ ]
+}

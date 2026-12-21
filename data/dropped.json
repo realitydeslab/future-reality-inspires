@@ -1,5 +1,14 @@
 {
- "build_dropped": [],
+ "build_dropped": [
+  {
+   "id": "lewis-2000-too-many-notes-computers",
+   "why": "paper could not be verified"
+  },
+  {
+   "id": "miller-2018-discipline-anticipation-foundations-futures",
+   "why": "paper could not be verified"
+  }
+ ],
  "media_problems": [
   {
    "id": "ramesh-2022-dalle-2",
@@ -9,9 +18,39 @@
    "title": "DALL·E 2"
   },
   {
+   "id": "melies-1902-trip-moon-le-voyage",
+   "what": "video",
+   "url": "https://www.youtube.com/watch?v=gXOKKY7oUK4",
+   "error": "HTTPError: HTTP Error 401: Unauthorized"
+  },
+  {
+   "id": "nascimento-2018-blockchain4eu-blockchain-industrial-transformations",
+   "what": "doi",
+   "key": "doi:10.2760/204920",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
    "id": "rivera-1997-why-cybraceros",
    "what": "video",
    "url": "https://vimeo.com/574948774",
+   "error": null
+  },
+  {
+   "id": "truffaut-1966-fahrenheit-451",
+   "what": "video",
+   "url": "https://www.youtube.com/watch?v=r6VUExA5UKA",
+   "error": "HTTPError: HTTP Error 401: Unauthorized"
+  },
+  {
+   "id": "oxman-2018-aguahoja",
+   "what": "video",
+   "url": "https://vimeo.com/295480427",
+   "error": null
+  },
+  {
+   "id": "jeyifous-2021-frozen-neighborhoods",
+   "what": "video",
+   "url": "https://vimeo.com/552194217",
    "error": null
   },
   {
@@ -36,89 +75,21 @@
    "title": "Towards an AI co-scientist"
   },
   {
+   "id": "vesnicalujevic-2019-future-government-2030-citizen",
+   "what": "doi",
+   "key": "doi:10.2760/145751",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "id": "maze-2019-politics-designing-visions-future",
+   "what": "doi",
+   "key": "doi:10.6531/jfs.201903_23(3).0003",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
    "id": "anticipation-discipline",
    "what": "concept-source",
    "missing": "miller-2018-discipline-anticipation-foundations-futures"
-  },
-  {
-   "id": "post-scarcity",
-   "what": "concept-source",
-   "missing": "bookchin-1971-post-scarcity-anarchism"
-  },
-  {
-   "id": "reflective-design",
-   "what": "concept-source",
-   "missing": "sengers-2005-reflective-design"
-  },
-  {
-   "id": "value-fiction",
-   "what": "concept-source",
-   "missing": "dunne-1997-pillow-artist-designers-digital"
-  },
-  {
-   "id": "design-futuring",
-   "what": "concept-source",
-   "missing": "fry-2009-design-futuring-sustainability-ethics"
-  },
-  {
-   "id": "ontological-design",
-   "what": "concept-source",
-   "missing": "willis-2006-ontological-designing"
-  },
-  {
-   "id": "more-than-human-design",
-   "what": "concept-source",
-   "missing": "wakkary-2021-things-we-could-design"
-  },
-  {
-   "id": "steampunk",
-   "what": "concept-source",
-   "missing": "jeter-1987-letter-locus-coining-steampunk"
-  },
-  {
-   "id": "space-age",
-   "what": "concept-source",
-   "missing": "hine-1986-populuxe"
-  },
-  {
-   "id": "transhumanism",
-   "what": "concept-source",
-   "missing": "huxley-1957-transhumanism"
-  },
-  {
-   "id": "extropianism",
-   "what": "concept-source",
-   "missing": "more-1988-extropy-journal-transhumanist-thought"
-  },
-  {
-   "id": "kardashev-scale",
-   "what": "concept-source",
-   "missing": "kardashev-1964-transmission-information-by-extraterrestrial"
-  },
-  {
-   "id": "dyson-sphere",
-   "what": "concept-source",
-   "missing": "dyson-1960-search-artificial-stellar-sources"
-  },
-  {
-   "id": "oneill-cylinder",
-   "what": "concept-source",
-   "missing": "oneill-1974-colonization-space"
-  },
-  {
-   "id": "overview-effect",
-   "what": "concept-source",
-   "missing": "white-1987-overview-effect-space-exploration"
-  },
-  {
-   "id": "solarpunk",
-   "what": "concept-source",
-   "missing": "bees-2008-from-steampunk-solarpunk"
-  },
-  {
-   "id": "design",
-   "what": "concept-source",
-   "missing": "simon-1969-sciences-artificial"
   }
  ],
  "research_dropped": [

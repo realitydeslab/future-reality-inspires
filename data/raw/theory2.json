@@ -1,0 +1,1845 @@
+{
+ "batch": "theory2",
+ "works": [
+  {
+   "id": "hippo-400-confessions-book-xi",
+   "title": "Confessions (Book XI)",
+   "year": 400,
+   "authors": "Augustine of Hippo",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "written 397–400",
+   "source_url": "",
+   "idea_en": "Past and future exist only in the mind's present: the future is 'expectation', a present stretching of the soul towards what is not yet.",
+   "idea_zh": "过去与未来只存在于心灵的当下：未来是“期待”，是灵魂向尚未存在之物的当下伸展。",
+   "concept": "distentio animi",
+   "concept_zh": "心灵的伸展",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kierkegaard-1844-concept-anxiety",
+   "title": "The Concept of Anxiety",
+   "year": 1844,
+   "authors": "Søren Kierkegaard (as Vigilius Haufniensis)",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "C. A. Reitzel, Copenhagen (Begrebet Angest)",
+   "source_url": "https://openlibrary.org/works/OL19708587W",
+   "idea_en": "Anxiety is 'the dizziness of freedom': the self's relation to the possible, which for Kierkegaard is the future.",
+   "idea_zh": "焦虑是“自由的眩晕”：自我与可能性的关系，而在克尔凯郭尔看来，可能性就是未来。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/12196222-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Concept of Anxiety (1844)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19708587W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "The concept of anxiety",
+     "authors": [
+      "Søren Kierkegaard"
+     ],
+     "year": 1844,
+     "url": "https://openlibrary.org/works/OL19708587W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "nietzsche-1883-thus-spoke-zarathustra",
+   "title": "Thus Spoke Zarathustra",
+   "year": 1883,
+   "authors": "Friedrich Nietzsche",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "Ernst Schmeitzner, Chemnitz (Also sprach Zarathustra), 1883–1885",
+   "source_url": "https://openlibrary.org/works/OL24528372W",
+   "idea_en": "Humanity is a rope over an abyss towards the Übermensch; eternal recurrence asks whether one could will every moment again.",
+   "idea_zh": "人是一根悬在深渊上、通向“超人”的绳索；永恒轮回追问：你能否愿意每一刻都再来一次。",
+   "concept": "eternal recurrence",
+   "concept_zh": "永恒轮回",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Also_sprach_Zarathustra_%281883%29.gif",
+     "kind": "photo",
+     "credit": "Friedrich Nietzsche",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Also_sprach_Zarathustra_(1883).gif"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/11161281-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Thus Spoke Zarathustra (2016)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL24528372W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-21"
+  },
+  {
+   "id": "bergson-1889-time-free-will-essay",
+   "title": "Time and Free Will: An Essay on the Immediate Data of Consciousness",
+   "year": 1889,
+   "authors": "Henri Bergson",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "Félix Alcan, Paris (Essai sur les données immédiates de la conscience)",
+   "source_url": "https://openlibrary.org/works/OL76679W",
+   "idea_en": "Lived duration is not spatialised clock time; because each moment is new, free acts cannot be predicted from prior states.",
+   "idea_zh": "亲历的绵延不是被空间化的钟表时间；每一刻都是新的，所以自由行动无法从先前状态推算出来。",
+   "concept": "durée",
+   "concept_zh": "绵延",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/313249-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Time and Free Will: An Essay on the Immediate Data of Consciousness (1889)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL76679W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-21"
+  },
+  {
+   "id": "mctaggart-1908-unreality-time",
+   "title": "The Unreality of Time",
+   "year": 1908,
+   "authors": "J. M. E. McTaggart",
+   "field": "theory",
+   "sub": "time",
+   "kind": "paper",
+   "venue": "Mind 17(68)",
+   "source_url": "",
+   "idea_en": "Separates the A-series (past, present, future) from the B-series (earlier, later) and argues the A-series, and so time, is contradictory.",
+   "idea_zh": "区分 A 序列（过去、现在、未来）与 B 序列（早于、晚于），论证 A 序列——因而时间本身——自相矛盾。",
+   "concept": "A-series and B-series",
+   "concept_zh": "A 序列与 B 序列",
+   "paper": {
+    "doi": "10.1093/mind/XVII.4.457",
+    "arxiv": "",
+    "venue": "Mind 17(68)",
+    "title": "The Unreality of Time",
+    "url": "https://doi.org/10.1093/mind/XVII.4.457"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "whitehead-1929-process-reality",
+   "title": "Process and Reality",
+   "year": 1929,
+   "authors": "Alfred North Whitehead",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "Macmillan, New York",
+   "source_url": "https://openlibrary.org/works/OL1133700W",
+   "idea_en": "Reality is a creative advance of events into novelty; each occasion inherits the past and is lured by possibilities not yet actual.",
+   "idea_zh": "实在是事件不断迈向新颖的创造性推进；每个场合继承过去，又受尚未实现之可能性的牵引。",
+   "concept": "creative advance into novelty",
+   "concept_zh": "向新颖的创造性推进",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Process_and_Reality.jpg",
+     "kind": "photo",
+     "credit": "Alfred North Whitehead",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Process_and_Reality.jpg"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/4421829-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Process and Reality (1929)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1133700W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-21"
+  },
+  {
+   "id": "sartre-1943-being-nothingness",
+   "title": "Being and Nothingness",
+   "year": 1943,
+   "authors": "Jean-Paul Sartre",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "Gallimard, Paris (L'Être et le néant)",
+   "source_url": "https://openlibrary.org/works/OL38060433W",
+   "idea_en": "Consciousness is a project: we are what we are not yet, defined by the future we throw ourselves towards.",
+   "idea_zh": "意识是一种筹划：我们是尚未是的东西，由我们投身其中的未来所界定。",
+   "concept": "project",
+   "concept_zh": "筹划",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Cover_Das_Sein_und_das_Nichts.jpg",
+     "kind": "photo",
+     "credit": "Olynth",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Cover_Das_Sein_und_das_Nichts.jpg"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-21"
+  },
+  {
+   "id": "levinas-1948-time-other",
+   "title": "Time and the Other",
+   "year": 1948,
+   "authors": "Emmanuel Levinas",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "lectures 1946–47; in Le Choix, le Monde, l'Existence (Arthaud, 1948)",
+   "source_url": "https://openlibrary.org/works/OL1808445W",
+   "idea_en": "The future is not what I anticipate or grasp; it arrives as the other, beyond my power, as in death and in the child.",
+   "idea_zh": "未来不是我所能预期或把握之物；它作为他者到来，超出我的能力，正如死亡与孩子。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/4116819-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Time and the Other (1987)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1808445W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "arendt-1958-human-condition",
+   "title": "The Human Condition",
+   "year": 1958,
+   "authors": "Hannah Arendt",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "University of Chicago Press",
+   "source_url": "https://openlibrary.org/works/OL10460638W",
+   "idea_en": "Natality, the capacity to begin something new, makes action unpredictable; promising is the one human tool for binding an uncertain future.",
+   "idea_zh": "诞生性——开端启新的能力——使行动不可预测；许诺是人类约束不确定未来的唯一工具。",
+   "concept": "natality",
+   "concept_zh": "诞生性",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/5746840-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Human Condition (1958)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL10460638W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-21"
+  },
+  {
+   "id": "arendt-1961-between-past-future-six",
+   "title": "Between Past and Future: Six Exercises in Political Thought",
+   "year": 1961,
+   "authors": "Hannah Arendt",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "Viking Press",
+   "source_url": "https://openlibrary.org/works/OL1386646W",
+   "idea_en": "Thinking happens in the gap between past and future that opens when tradition breaks and the present must be held by people themselves.",
+   "idea_zh": "当传统断裂、当下须由人自己担起之时，思考就发生在过去与未来之间的裂隙中。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9307077-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Between Past and Future: Six Exercises in Political Thought (1961)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1386646W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-21"
+  },
+  {
+   "id": "berlin-1954-historical-inevitability",
+   "title": "Historical Inevitability",
+   "year": 1954,
+   "authors": "Isaiah Berlin",
+   "field": "theory",
+   "sub": "time",
+   "kind": "essay",
+   "venue": "Auguste Comte Memorial Lecture, LSE; Oxford University Press",
+   "source_url": "",
+   "idea_en": "Theories that history follows inevitable laws deny human choice and responsibility; the future is not already written.",
+   "idea_zh": "认为历史遵循必然规律的理论否认了人的选择与责任；未来并非早已写定。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "shackle-1961-decision-order-time-human",
+   "title": "Decision, Order and Time in Human Affairs",
+   "year": 1961,
+   "authors": "G. L. S. Shackle",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "Cambridge University Press",
+   "source_url": "https://openlibrary.org/works/OL4077552W",
+   "idea_en": "Decisions are made about a future that does not yet exist; they are imaginative choices among 'possible' outcomes, not calculations of probability.",
+   "idea_zh": "决策关乎一个尚不存在的未来；它是在各种“可能”结果之间做出的想象性选择，而非概率计算。",
+   "concept": "potential surprise",
+   "concept_zh": "潜在惊奇",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/10034160-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Decision, Order and Time in Human Affairs (1961)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL4077552W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "moltmann-1964-theology-hope",
+   "title": "Theology of Hope",
+   "year": 1964,
+   "authors": "Jürgen Moltmann",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "Chr. Kaiser, Munich (Theologie der Hoffnung)",
+   "source_url": "https://openlibrary.org/works/OL275454W",
+   "idea_en": "Christian faith is hope oriented to God's promised future, which contradicts the present and calls for changing it.",
+   "idea_zh": "基督教信仰是朝向上帝所应许之未来的盼望，这一未来与当下相抵触，并召唤人去改变当下。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/13514920-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Theology of Hope (1969)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL275454W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "thompson-1967-time-work-discipline-industrial",
+   "title": "Time, Work-Discipline, and Industrial Capitalism",
+   "year": 1967,
+   "authors": "E. P. Thompson",
+   "field": "theory",
+   "sub": "time",
+   "kind": "paper",
+   "venue": "Past and Present 38",
+   "source_url": "",
+   "idea_en": "Industrial capitalism replaced task time with clock time, teaching workers to treat time as money to be spent.",
+   "idea_zh": "工业资本主义以钟表时间取代了按任务计算的时间，教会工人把时间当作可以花费的金钱。",
+   "paper": {
+    "doi": "10.1093/past/38.1.56",
+    "arxiv": "",
+    "venue": "Past and Present 38",
+    "title": "Time, Work-Discipline, and Industrial Capitalism",
+    "url": "https://doi.org/10.1093/past/38.1.56"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "derrida-1967-grammatology",
+   "title": "Of Grammatology",
+   "year": 1967,
+   "authors": "Jacques Derrida",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "Les Éditions de Minuit, Paris (De la grammatologie)",
+   "source_url": "https://openlibrary.org/works/OL18455779W",
+   "idea_en": "'The future can only be anticipated in the form of an absolute danger': what is truly to come breaks with all constituted normality.",
+   "idea_zh": "“未来只能以绝对危险的形式被预期”：真正的将来与一切既定的常态断裂。",
+   "concept": "l'avenir",
+   "concept_zh": "将来",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/12191607-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Of Grammatology (1976)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL18455779W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-21"
+  },
+  {
+   "id": "deleuze-1968-difference-repetition",
+   "title": "Difference and Repetition",
+   "year": 1968,
+   "authors": "Gilles Deleuze",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "Presses Universitaires de France (Différence et répétition)",
+   "source_url": "https://openlibrary.org/works/OL36018217W",
+   "idea_en": "The third synthesis of time is the future as eternal return of difference: only the new returns, never the same.",
+   "idea_zh": "时间的第三综合是作为差异之永恒回归的未来：回归的只有新异，从不是同一。",
+   "concept": "third synthesis of time",
+   "concept_zh": "时间的第三综合",
+   "status": "other",
+   "images": [],
+   "verified": "openlibrary 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Difference and Repetition",
+     "authors": [
+      "Gilles Deleuze",
+      "Paul Patton"
+     ],
+     "year": 2004,
+     "url": "https://openlibrary.org/works/OL36018217W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "habermas-1981-modernity-versus-postmodernity",
+   "title": "Modernity versus Postmodernity",
+   "year": 1981,
+   "authors": "Jürgen Habermas",
+   "field": "theory",
+   "sub": "time",
+   "kind": "paper",
+   "venue": "New German Critique 22 (Adorno Prize speech, 1980)",
+   "source_url": "",
+   "idea_en": "Modernity is an 'incomplete project': its orientation to an open future should be corrected, not abandoned for postmodern resignation.",
+   "idea_zh": "现代性是一项“未完成的方案”：它面向开放未来的取向应当被修正，而非让位于后现代的放弃。",
+   "concept": "incomplete project of modernity",
+   "concept_zh": "未完成的现代性方案",
+   "paper": {
+    "doi": "10.2307/487859",
+    "arxiv": "",
+    "venue": "New German Critique 22 (Adorno Prize speech, 1980)",
+    "title": "Modernity versus Postmodernity",
+    "url": "https://doi.org/10.2307/487859"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "berman-1982-all-that-is-solid",
+   "title": "All That Is Solid Melts into Air: The Experience of Modernity",
+   "year": 1982,
+   "authors": "Marshall Berman",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "Simon & Schuster",
+   "source_url": "https://openlibrary.org/works/OL9446723W",
+   "idea_en": "To be modern is to live in an environment that promises adventure and transformation while threatening to destroy everything we have.",
+   "idea_zh": "成为现代人，就是生活在一个既许诺冒险与转变、又威胁要摧毁我们所拥有之一切的环境里。",
+   "status": "other",
+   "images": [],
+   "verified": "openlibrary 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "All that is solid melts into air Introduction pp15-36",
+     "authors": [
+      "M. Berman"
+     ],
+     "year": 1981,
+     "url": "https://openlibrary.org/works/OL9446723W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "ricur-1983-time-narrative",
+   "title": "Time and Narrative",
+   "year": 1983,
+   "authors": "Paul Ricœur",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "Seuil, Paris (Temps et récit), 3 vols. 1983–1985",
+   "source_url": "https://openlibrary.org/works/OL8018184W",
+   "idea_en": "Narrative makes time human: plots join memory, attention and expectation, and let us refigure the horizon of what may come.",
+   "idea_zh": "叙事使时间成为人的时间：情节把记忆、注意与期待连在一起，让我们重塑对将来之事的视域。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/142681-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Time and Narrative (1988)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL8018184W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "derrida-1984-no-apocalypse-not-now",
+   "title": "No Apocalypse, Not Now (Full Speed Ahead, Seven Missiles, Seven Missives)",
+   "year": 1984,
+   "authors": "Jacques Derrida",
+   "field": "theory",
+   "sub": "time",
+   "kind": "paper",
+   "venue": "Diacritics 14(2)",
+   "source_url": "",
+   "idea_en": "Total nuclear war is a 'fabulously textual' event that exists only in discourse, and its anticipation already shapes politics and literature.",
+   "idea_zh": "全面核战争是一个只存在于话语中的“极度文本化”事件，而对它的预期已经塑造着政治与文学。",
+   "paper": {
+    "doi": "10.2307/464756",
+    "arxiv": "",
+    "venue": "Diacritics 14(2)",
+    "title": "No Apocalypse, Not Now (Full Speed Ahead, Seven Missiles, Seven Missives)",
+    "url": "https://doi.org/10.2307/464756"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "badiou-1988-being-event",
+   "title": "Being and Event",
+   "year": 1988,
+   "authors": "Alain Badiou",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "Seuil, Paris (L'Être et l'événement)",
+   "source_url": "",
+   "idea_en": "An event breaks with what the situation counts as possible; the future is made by subjects who stay faithful to it.",
+   "idea_zh": "事件与情势所计为可能之物断裂；未来由忠实于事件的主体所造就。",
+   "concept": "event and fidelity",
+   "concept_zh": "事件与忠实",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "morson-1994-narrative-freedom-shadows-time",
+   "title": "Narrative and Freedom: The Shadows of Time",
+   "year": 1994,
+   "authors": "Gary Saul Morson",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "Yale University Press",
+   "source_url": "https://openlibrary.org/works/OL3463638W",
+   "idea_en": "Against foreshadowing, Morson's 'sideshadowing' shows the other things that might have happened, keeping time open in narrative.",
+   "idea_zh": "与“伏笔”相对，Morson 的“旁影”呈现本可能发生的其他事，让叙事中的时间保持开放。",
+   "concept": "sideshadowing",
+   "concept_zh": "旁影",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/160354-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Narrative and Freedom: The Shadows of Time (1994)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL3463638W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "osborne-1995-politics-time-modernity-avant",
+   "title": "The Politics of Time: Modernity and Avant-Garde",
+   "year": 1995,
+   "authors": "Peter Osborne",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "Verso",
+   "source_url": "https://openlibrary.org/works/OL2942371W",
+   "idea_en": "Modernity, postmodernity and the avant-garde are competing ways of totalising history from the standpoint of the present and its future.",
+   "idea_zh": "现代性、后现代性与先锋派，是从当下及其未来出发总体化历史的几种相互竞争的方式。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8542961-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Politics of Time: Modernity and Avant-Garde (1995)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL2942371W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "malabou-1996-future-hegel-plasticity-temporality",
+   "title": "The Future of Hegel: Plasticity, Temporality and Dialectic",
+   "year": 1996,
+   "authors": "Catherine Malabou",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "Vrin, Paris (L'Avenir de Hegel); Routledge 2005",
+   "source_url": "https://openlibrary.org/works/OL25215348W",
+   "idea_en": "Reading Hegel, Malabou finds a 'plastic' future: subjects 'see (what is) coming', both receiving and giving form to what is to come.",
+   "idea_zh": "Malabou 在 Hegel 中读出一种“可塑”的未来：主体“看见（将要）到来的”，既接受也赋予将来之事以形式。",
+   "concept": "plasticity",
+   "concept_zh": "可塑性",
+   "status": "other",
+   "images": [],
+   "verified": "openlibrary 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Future of Hegel",
+     "authors": [
+      "Catherine Malabou"
+     ],
+     "year": 2004,
+     "url": "https://openlibrary.org/works/OL25215348W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "prigogine-1996-end-certainty-time-chaos",
+   "title": "The End of Certainty: Time, Chaos, and the New Laws of Nature",
+   "year": 1996,
+   "authors": "Ilya Prigogine (with Isabelle Stengers)",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "Odile Jacob, Paris (La Fin des certitudes); Free Press 1997",
+   "source_url": "https://openlibrary.org/works/OL1358322W",
+   "idea_en": "Irreversibility and instability make nature itself open: the future is not given, and physics must speak in possibilities.",
+   "idea_zh": "不可逆性与不稳定性使自然本身是开放的：未来并非既定，物理学必须用可能性来言说。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/426621-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The End of Certainty: Time, Chaos, and the New Laws of Nature (1997)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1358322W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "adam-1998-timescapes-modernity-environment-invisible",
+   "title": "Timescapes of Modernity: The Environment and Invisible Hazards",
+   "year": 1998,
+   "authors": "Barbara Adam",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "Routledge",
+   "source_url": "https://openlibrary.org/works/OL2684170W",
+   "idea_en": "Environmental hazards with long latencies cannot be grasped in clock time; Adam calls for 'timescapes' that take the futures we produce seriously.",
+   "idea_zh": "潜伏期漫长的环境危害无法用钟表时间把握；Adam 主张用“时间景观”认真对待我们所生产的未来。",
+   "concept": "timescape",
+   "concept_zh": "时间景观",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/1207504-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Timescapes of Modernity: The Environment and Invisible Hazards (1998)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL2684170W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "agamben-2000-time-that-remains-commentary",
+   "title": "The Time That Remains: A Commentary on the Letter to the Romans",
+   "year": 2000,
+   "authors": "Giorgio Agamben",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "Bollati Boringhieri, Turin (Il tempo che resta)",
+   "source_url": "https://openlibrary.org/works/OL18307972W",
+   "idea_en": "Messianic time is not the end of time but 'the time that time takes to come to an end', a contracted present.",
+   "idea_zh": "弥赛亚时间不是时间的终结，而是“时间走向终结所需的时间”，一种被收紧的当下。",
+   "concept": "messianic time",
+   "concept_zh": "弥赛亚时间",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/577957-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Time That Remains: A Commentary on the Letter to the Romans (2005)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL18307972W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "halberstam-2005-queer-time-place-transgender",
+   "title": "In a Queer Time and Place: Transgender Bodies, Subcultural Lives",
+   "year": 2005,
+   "authors": "J. Jack Halberstam",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "New York University Press",
+   "source_url": "https://openlibrary.org/works/OL1882713W",
+   "idea_en": "Queer lives step out of 'reproductive time' (marriage, children, inheritance) and imagine futures outside its schedule.",
+   "idea_zh": "酷儿生活走出“生殖时间”（婚姻、子女、继承），在其时间表之外想象未来。",
+   "lenses": [
+    "feminist"
+   ],
+   "concept": "queer time",
+   "concept_zh": "酷儿时间",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/612051-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of In a Queer Time and Place: Transgender Bodies, Subcultural Lives (2004)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1882713W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "agamben-2008-what-is-contemporary",
+   "title": "What Is the Contemporary?",
+   "year": 2008,
+   "authors": "Giorgio Agamben",
+   "field": "theory",
+   "sub": "time",
+   "kind": "essay",
+   "venue": "nottetempo, Rome (Che cos'è il contemporaneo?); in What Is an Apparatus? (Stanford UP, 2009)",
+   "source_url": "",
+   "idea_en": "The contemporary is one who keeps a distance from their time, perceiving its darkness as a light that has not yet reached us.",
+   "idea_zh": "同时代人与其时代保持距离，把时代的黑暗感知为一束尚未抵达我们的光。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "hagglund-2008-radical-atheism-derrida-time",
+   "title": "Radical Atheism: Derrida and the Time of Life",
+   "year": 2008,
+   "authors": "Martin Hägglund",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "Stanford University Press",
+   "source_url": "https://openlibrary.org/works/OL11946057W",
+   "idea_en": "Derrida's 'to come' is not a promise of salvation: everything desirable is mortal, exposed to an unpredictable future.",
+   "idea_zh": "Derrida 的“将来”并非救赎的许诺：一切值得欲求之物都是会死的，暴露于不可预测的未来。",
+   "concept": "chronolibido",
+   "concept_zh": "时间力比多",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/10055419-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Radical Atheism: Derrida and the Time of Life (2008)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL11946057W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "han-2009-scent-time-philosophical-essay",
+   "title": "The Scent of Time: A Philosophical Essay on the Art of Lingering",
+   "year": 2009,
+   "authors": "Byung-Chul Han",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "transcript, Bielefeld (Duft der Zeit); Polity 2017",
+   "source_url": "https://openlibrary.org/works/OL17279083W",
+   "idea_en": "Time today does not accelerate but scatters into disconnected points; without duration there is neither narrative nor future.",
+   "idea_zh": "今天的时间并非加速，而是散裂为互不相连的点；没有绵延，就既没有叙事也没有未来。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/10136556-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Scent of Time: A Philosophical Essay on the Art of Lingering (2015)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL17279083W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "groys-2009-comrades-time",
+   "title": "Comrades of Time",
+   "year": 2009,
+   "authors": "Boris Groys",
+   "field": "theory",
+   "sub": "time",
+   "kind": "essay",
+   "venue": "e-flux journal 11",
+   "source_url": "https://www.e-flux.com/journal/11/61345/comrades-of-time/",
+   "idea_en": "Contemporary art no longer builds the future; it shares and documents the present's wasted, unproductive time.",
+   "idea_zh": "当代艺术不再建造未来，而是分享并记录当下那些被浪费、无产出的时间。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://images.e-flux.com/test/27eacce7-a5a0-46e4-982e-c1289fd5d8a0?width=1200&height=630",
+     "kind": "og",
+     "credit": "© e-flux.com",
+     "licence": "© e-flux.com, from the project page",
+     "source": "https://www.e-flux.com/journal/11/61345/comrades-of-time"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "freeman-2010-time-binds-queer-temporalities",
+   "title": "Time Binds: Queer Temporalities, Queer Histories",
+   "year": 2010,
+   "authors": "Elizabeth Freeman",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "Duke University Press",
+   "source_url": "https://openlibrary.org/works/OL15998174W",
+   "idea_en": "'Chrononormativity' binds bodies to productive schedules; queer 'temporal drag' pulls unrealised pasts into the present as resources for other futures.",
+   "idea_zh": "“时间规范性”把身体捆绑在生产性的时间表上；酷儿的“时间拖曳”把未实现的过去拉进当下，作为另类未来的资源。",
+   "lenses": [
+    "feminist"
+   ],
+   "concept": "chrononormativity",
+   "concept_zh": "时间规范性",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8790697-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Time Binds: Queer Temporalities, Queer Histories (2010)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL15998174W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "gumbrecht-2014-our-broad-present-time",
+   "title": "Our Broad Present: Time and Contemporary Culture",
+   "year": 2014,
+   "authors": "Hans Ulrich Gumbrecht",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "Columbia University Press",
+   "source_url": "https://openlibrary.org/works/OL17439112W",
+   "idea_en": "The historicist chronotope has given way to a 'broad present' flooded by pasts and closed to a future felt mainly as threat.",
+   "idea_zh": "历史主义的时空体让位于一个“宽广的当下”：它被过去淹没，而对未来则主要感到威胁、无从进入。",
+   "concept": "broad present",
+   "concept_zh": "宽广的当下",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/7580525-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Our Broad Present: Time and Contemporary Culture (2014)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL17439112W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "rovelli-2017-order-time",
+   "title": "The Order of Time",
+   "year": 2017,
+   "authors": "Carlo Rovelli",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "Adelphi, Milan (L'ordine del tempo); Allen Lane 2018",
+   "source_url": "",
+   "idea_en": "Physics finds no universal now and no flow from past to future; the arrow of time comes from entropy and our blurred view.",
+   "idea_zh": "物理学找不到普遍的“现在”，也没有从过去流向未来的时间；时间之箭来自熵与我们模糊的视角。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "hagglund-2019-this-life-secular-faith",
+   "title": "This Life: Secular Faith and Spiritual Freedom",
+   "year": 2019,
+   "authors": "Martin Hägglund",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "Pantheon",
+   "source_url": "https://openlibrary.org/works/OL20148765W",
+   "idea_en": "Because life is finite, how we spend our time is the central question; Hägglund argues for democratic socialism as freedom over our time.",
+   "idea_zh": "因为生命有限，如何度过时间才是核心问题；Hägglund 主张以民主社会主义实现对自身时间的自由支配。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8792972-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of This Life: Secular Faith and Spiritual Freedom (2019)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20148765W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "keeling-2019-queer-times-black-futures",
+   "title": "Queer Times, Black Futures",
+   "year": 2019,
+   "authors": "Kara Keeling",
+   "field": "theory",
+   "sub": "time",
+   "kind": "book",
+   "venue": "New York University Press",
+   "source_url": "https://openlibrary.org/works/OL20151657W",
+   "idea_en": "Black and queer futures appear as 'poetry from the future' in film and music, unruly to the financialised time of capital.",
+   "idea_zh": "黑人与酷儿的未来作为“来自未来的诗”出现在电影与音乐中，不服从资本的金融化时间。",
+   "lenses": [
+    "black",
+    "feminist"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8796107-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Queer Times, Black Futures (2019)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20151657W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "freire-1992-pedagogy-hope-reliving-pedagogy",
+   "title": "Pedagogy of Hope: Reliving Pedagogy of the Oppressed",
+   "year": 1992,
+   "authors": "Paulo Freire",
+   "field": "theory",
+   "sub": "anticipation",
+   "kind": "book",
+   "venue": "Paz e Terra, São Paulo (Pedagogia da esperança)",
+   "source_url": "https://openlibrary.org/works/OL1870548W",
+   "idea_en": "Hope is an ontological need, but it must be educated into critical, collective practice or it decays into despair.",
+   "idea_zh": "希望是一种存在论意义上的需要，但它必须被教育成批判的、集体的实践，否则会堕为绝望。",
+   "lenses": [
+    "decolonial"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/629886-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Pedagogy of Hope: Reliving Pedagogy of the Oppressed (1994)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1870548W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Pedagogy of hope",
+     "authors": [
+      "Paulo Freire"
+     ],
+     "year": 1994,
+     "url": "https://openlibrary.org/works/OL1870548W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "miyazaki-2004-method-hope-anthropology-philosophy",
+   "title": "The Method of Hope: Anthropology, Philosophy, and Fijian Knowledge",
+   "year": 2004,
+   "authors": "Hirokazu Miyazaki",
+   "field": "theory",
+   "sub": "anticipation",
+   "kind": "book",
+   "venue": "Stanford University Press",
+   "source_url": "https://openlibrary.org/works/OL8444238W",
+   "idea_en": "Hope is a method of knowledge: Fijian petitioners and scholars alike reorient knowledge towards a not-yet that keeps inquiry open.",
+   "idea_zh": "希望是一种认识方法：斐济的请愿者与学者都把知识重新导向“尚未”，使探究保持开放。",
+   "concept": "method of hope",
+   "concept_zh": "希望的方法",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/1518759-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Method of Hope: Anthropology, Philosophy, and Fijian Knowledge (2004)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL8444238W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "crapanzano-2004-imaginative-horizons-essay-literary",
+   "title": "Imaginative Horizons: An Essay in Literary-Philosophical Anthropology",
+   "year": 2004,
+   "authors": "Vincent Crapanzano",
+   "field": "theory",
+   "sub": "anticipation",
+   "kind": "book",
+   "venue": "University of Chicago Press",
+   "source_url": "https://openlibrary.org/works/OL4086556W",
+   "idea_en": "Hope, desire and expectation set the 'horizons' beyond which people imagine; anthropology should study these imaginative edges.",
+   "idea_zh": "希望、欲望与期待划定了人们想象的“视域”；人类学应当研究这些想象的边缘。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/5314387-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Imaginative Horizons: An Essay in Literary-Philosophical Anthropology (2003)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL4086556W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "ahmed-2010-promise-happiness",
+   "title": "The Promise of Happiness",
+   "year": 2010,
+   "authors": "Sara Ahmed",
+   "field": "theory",
+   "sub": "anticipation",
+   "kind": "book",
+   "venue": "Duke University Press",
+   "source_url": "https://openlibrary.org/works/OL18762244W",
+   "idea_en": "Happiness works as a promise that directs us towards certain objects and life paths; feminist killjoys and melancholic migrants refuse it.",
+   "idea_zh": "幸福作为一种许诺，把我们引向特定的对象与人生道路；女性主义“扫兴者”与忧郁的移民拒绝了它。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/13266520-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Promise of Happiness (2010)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL18762244W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "pels-2015-modern-times-seven-steps",
+   "title": "Modern Times: Seven Steps toward an Anthropology of the Future",
+   "year": 2015,
+   "authors": "Peter Pels",
+   "field": "theory",
+   "sub": "anticipation",
+   "kind": "paper",
+   "venue": "Current Anthropology 56(6)",
+   "source_url": "",
+   "idea_en": "Modernity is a way of 'futuring'; anthropology should study how futures are made through technologies, plans and material things.",
+   "idea_zh": "现代性是一种“制造未来”的方式；人类学应当研究未来如何经由技术、规划与物而被造就。",
+   "paper": {
+    "doi": "10.1086/684047",
+    "arxiv": "",
+    "venue": "Current Anthropology 56(6)",
+    "title": "Modern Times: Seven Steps toward an Anthropology of the Future",
+    "url": "https://doi.org/10.1086/684047"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "clark-2016-surfing-uncertainty-prediction-action",
+   "title": "Surfing Uncertainty: Prediction, Action, and the Embodied Mind",
+   "year": 2016,
+   "authors": "Andy Clark",
+   "field": "theory",
+   "sub": "anticipation",
+   "kind": "book",
+   "venue": "Oxford University Press",
+   "source_url": "https://openlibrary.org/works/OL17725476W",
+   "idea_en": "The brain is a prediction machine that constantly anticipates its sensory input; perception and action minimise prediction error.",
+   "idea_zh": "大脑是一台预测机器，不断预期其感官输入；知觉与行动都在使预测误差最小化。",
+   "concept": "predictive processing",
+   "concept_zh": "预测加工",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8002618-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Surfing Uncertainty: Prediction, Action, and the Embodied Mind (2016)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL17725476W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "nordmann-2007-if-then-critique-speculative",
+   "title": "If and Then: A Critique of Speculative NanoEthics",
+   "year": 2007,
+   "authors": "Alfred Nordmann",
+   "field": "theory",
+   "sub": "expectations",
+   "kind": "paper",
+   "venue": "NanoEthics 1(1)",
+   "source_url": "",
+   "idea_en": "Ethics that debates 'if' scenarios of far-future technology lends them credibility and squanders attention the present needs.",
+   "idea_zh": "围绕远未来技术“如果……那么”情景展开的伦理讨论，赋予了这些情景可信度，也浪费了当下所需的注意力。",
+   "concept": "speculative ethics",
+   "concept_zh": "推测性伦理",
+   "paper": {
+    "doi": "10.1007/s11569-007-0007-6",
+    "arxiv": "",
+    "venue": "NanoEthics 1(1)",
+    "title": "If and Then: A Critique of Speculative NanoEthics",
+    "url": "https://doi.org/10.1007/s11569-007-0007-6"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "mitchell-2014-economentality-how-future-entered",
+   "title": "Economentality: How the Future Entered Government",
+   "year": 2014,
+   "authors": "Timothy Mitchell",
+   "field": "theory",
+   "sub": "expectations",
+   "kind": "paper",
+   "venue": "Critical Inquiry 40(4)",
+   "source_url": "",
+   "idea_en": "Postwar governments learned to rule through 'the economy' and its projected growth, making an infinite future the object of politics.",
+   "idea_zh": "战后政府学会通过“经济”及其预测增长来治理，使一个无限的未来成为政治的对象。",
+   "paper": {
+    "doi": "10.1086/676417",
+    "arxiv": "",
+    "venue": "Critical Inquiry 40(4)",
+    "title": "Economentality: How the Future Entered Government",
+    "url": "https://doi.org/10.1086/676417"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "streeck-2016-how-will-capitalism-end",
+   "title": "How Will Capitalism End? Essays on a Failing System",
+   "year": 2016,
+   "authors": "Wolfgang Streeck",
+   "field": "theory",
+   "sub": "expectations",
+   "kind": "book",
+   "venue": "Verso",
+   "source_url": "https://openlibrary.org/works/OL25707735W",
+   "idea_en": "Capitalism will not be replaced by a planned successor but will decay into a long 'interregnum' of disorder.",
+   "idea_zh": "资本主义不会被某种规划好的继任者取代，而会衰败为一段漫长而失序的“空位期”。",
+   "concept": "interregnum",
+   "concept_zh": "空位期",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/13294237-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of How Will Capitalism End? Essays on a Failing System (2017)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL25707735W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "dechardin-1955-phenomenon-man",
+   "title": "The Phenomenon of Man",
+   "year": 1955,
+   "authors": "Pierre Teilhard de Chardin",
+   "field": "theory",
+   "sub": "imaginaries",
+   "kind": "book",
+   "venue": "Seuil, Paris (Le Phénomène humain)",
+   "source_url": "https://openlibrary.org/works/OL459280W",
+   "idea_en": "Evolution converges through a thinking layer, the noosphere, towards an Omega Point of unified consciousness.",
+   "idea_zh": "进化经由思想圈（智慧圈）汇聚，走向意识统一的“欧米伽点”。",
+   "concept": "Omega Point",
+   "concept_zh": "欧米伽点",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/39673-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Phenomenon of Man (1955)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL459280W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "The Phenomenon of Man",
+     "authors": [
+      "Pierre Teilhard de Chardin",
+      "Pierre Teilhard de Chardin"
+     ],
+     "year": 1955,
+     "url": "https://openlibrary.org/works/OL459280W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "williams-1983-towards-2000",
+   "title": "Towards 2000",
+   "year": 1983,
+   "authors": "Raymond Williams",
+   "field": "theory",
+   "sub": "imaginaries",
+   "kind": "book",
+   "venue": "Chatto & Windus",
+   "source_url": "https://openlibrary.org/works/OL10489596W",
+   "idea_en": "Williams revisits The Long Revolution to ask what socialist, ecological and democratic futures remain possible under 'Plan X' politics.",
+   "idea_zh": "Williams 回到《漫长的革命》，追问在“X 计划”式政治之下，还有哪些社会主义、生态与民主的未来可能。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/11340535-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Towards 2000 (1983)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL10489596W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "baudrillard-1992-illusion-end",
+   "title": "The Illusion of the End",
+   "year": 1992,
+   "authors": "Jean Baudrillard",
+   "field": "theory",
+   "sub": "imaginaries",
+   "kind": "book",
+   "venue": "Galilée, Paris (L'Illusion de la fin)",
+   "source_url": "https://openlibrary.org/works/OL11695730W",
+   "idea_en": "History has not ended but is running backwards; in the accelerated circulation of media the year 2000 will not take place.",
+   "idea_zh": "历史并未终结，而是在倒流；在媒介的加速流通中，2000 年将不会发生。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/3890505-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Illusion of the End (1994)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL11695730W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "zizek-2010-living-end-times",
+   "title": "Living in the End Times",
+   "year": 2010,
+   "authors": "Slavoj Žižek",
+   "field": "theory",
+   "sub": "imaginaries",
+   "kind": "book",
+   "venue": "Verso",
+   "source_url": "https://openlibrary.org/works/OL15588946W",
+   "idea_en": "Ecological crisis, biogenetics, inequality and exclusion are the 'four riders' of a capitalist apocalypse met with denial, anger and bargaining.",
+   "idea_zh": "生态危机、生物遗传学、不平等与排斥，是资本主义启示录的“四骑士”，人们以否认、愤怒与讨价还价回应。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/6684621-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Living in the End Times (2010)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL15588946W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Living in the end times",
+     "authors": [
+      "Slavoj Žižek"
+     ],
+     "year": 2010,
+     "url": "https://openlibrary.org/works/OL15588946W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "mignolo-2011-darker-side-western-modernity",
+   "title": "The Darker Side of Western Modernity: Global Futures, Decolonial Options",
+   "year": 2011,
+   "authors": "Walter D. Mignolo",
+   "field": "theory",
+   "sub": "imaginaries",
+   "kind": "book",
+   "venue": "Duke University Press",
+   "source_url": "https://openlibrary.org/works/OL16517947W",
+   "idea_en": "Modernity's promise of the future has coloniality as its hidden side; decolonial options open futures beyond Western universals.",
+   "idea_zh": "现代性对未来的许诺以殖民性为其隐蔽的另一面；去殖民的选项打开西方普遍主义之外的未来。",
+   "lenses": [
+    "decolonial"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/14377918-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Darker Side of Western Modernity: Global Futures, Decolonial Options (2011)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL16517947W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "santos-2014-epistemologies-south-justice-against",
+   "title": "Epistemologies of the South: Justice Against Epistemicide",
+   "year": 2014,
+   "authors": "Boaventura de Sousa Santos",
+   "field": "theory",
+   "sub": "imaginaries",
+   "kind": "book",
+   "venue": "Paradigm Publishers",
+   "source_url": "https://openlibrary.org/works/OL29048163W",
+   "idea_en": "A 'sociology of emergences' expands the present by taking seriously the not-yet in movements and knowledges the North ignores.",
+   "idea_zh": "“涌现社会学”认真对待北方所忽视的运动与知识中的“尚未”，以此扩展当下。",
+   "lenses": [
+    "decolonial"
+   ],
+   "concept": "sociology of absences and emergences",
+   "concept_zh": "缺席社会学与涌现社会学",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/13899374-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Epistemologies of the South: Justice Against Epistemicide (2023)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL29048163W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Law and the Epistemologies of the South",
+     "authors": [
+      "Boaventura de Sousa Santos"
+     ],
+     "year": 2023,
+     "url": "https://openlibrary.org/works/OL29048163W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "stiegler-2018-neganthropocene",
+   "title": "The Neganthropocene",
+   "year": 2018,
+   "authors": "Bernard Stiegler",
+   "field": "theory",
+   "sub": "imaginaries",
+   "kind": "book",
+   "venue": "Open Humanities Press",
+   "source_url": "https://openlibrary.org/works/OL20930438W",
+   "idea_en": "Against the entropic Anthropocene, Stiegler calls for a 'Neganthropocene' that cultivates knowledge and care to make a future again.",
+   "idea_zh": "针对熵增的人类世，Stiegler 呼吁一个培育知识与关怀、重新造就未来的“负人类世”。",
+   "lenses": [
+    "ecology"
+   ],
+   "concept": "Neganthropocene",
+   "concept_zh": "负人类世",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/13852135-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Neganthropocene (2018)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20930438W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "graeber-2021-dawn-everything-new-history",
+   "title": "The Dawn of Everything: A New History of Humanity",
+   "year": 2021,
+   "authors": "David Graeber, David Wengrow",
+   "field": "theory",
+   "sub": "imaginaries",
+   "kind": "book",
+   "venue": "Farrar, Straus and Giroux",
+   "source_url": "https://openlibrary.org/works/OL24663287W",
+   "idea_en": "Early societies experimented freely with social forms; if the past was open, so is the future, and we are 'stuck' only by habit.",
+   "idea_zh": "早期社会曾自由地试验各种社会形式；如果过去是开放的，未来亦然，我们只是被习惯“卡住”了。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/11359192-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Dawn of Everything: A New History of Humanity (2021)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL24663287W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "The Dawn of Everything",
+     "authors": [
+      "David Graeber",
+      "David Wengrow"
+     ],
+     "year": 2021,
+     "url": "https://openlibrary.org/works/OL24663287W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "ellul-1954-technological-society",
+   "title": "The Technological Society",
+   "year": 1954,
+   "authors": "Jacques Ellul",
+   "field": "theory",
+   "sub": "risk",
+   "kind": "book",
+   "venue": "Armand Colin, Paris (La Technique ou l'enjeu du siècle); Knopf 1964",
+   "source_url": "https://openlibrary.org/works/OL164882W",
+   "idea_en": "Technique has become autonomous: efficiency drives every domain, and humans adapt to a future it decides.",
+   "idea_zh": "技术已经自主化：效率驱动着每一个领域，人只能适应由它决定的未来。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/254052-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Technological Society (1964)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL164882W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "hacking-1990-taming-chance",
+   "title": "The Taming of Chance",
+   "year": 1990,
+   "authors": "Ian Hacking",
+   "field": "theory",
+   "sub": "risk",
+   "kind": "book",
+   "venue": "Cambridge University Press",
+   "source_url": "https://openlibrary.org/works/OL1888382W",
+   "idea_en": "Nineteenth-century statistics turned chance into law-like regularities, making populations and their futures governable.",
+   "idea_zh": "十九世纪的统计学把偶然变成类似定律的规律，使人口及其未来变得可治理。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/336275-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Taming of Chance (1990)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1888382W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-21"
+  },
+  {
+   "id": "bernstein-1996-against-gods-remarkable-story",
+   "title": "Against the Gods: The Remarkable Story of Risk",
+   "year": 1996,
+   "authors": "Peter L. Bernstein",
+   "field": "theory",
+   "sub": "risk",
+   "kind": "book",
+   "venue": "John Wiley & Sons",
+   "source_url": "https://openlibrary.org/works/OL3294011W",
+   "idea_en": "The modern age began when people learned to measure risk: probability let the future be priced rather than left to the gods.",
+   "idea_zh": "当人们学会度量风险，现代便开始了：概率让未来可以被定价，而不再交给神明。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/300823-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Against the Gods: The Remarkable Story of Risk (1996)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL3294011W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "jasanoff-2003-technologies-humility-citizen-participation",
+   "title": "Technologies of Humility: Citizen Participation in Governing Science",
+   "year": 2003,
+   "authors": "Sheila Jasanoff",
+   "field": "theory",
+   "sub": "risk",
+   "kind": "paper",
+   "venue": "Minerva 41(3)",
+   "source_url": "",
+   "idea_en": "Beside 'technologies of hubris' such as risk assessment, governance needs technologies of humility that admit uncertainty and include citizens.",
+   "idea_zh": "在风险评估这类“傲慢的技术”之外，治理还需要承认不确定性、纳入公民的“谦逊的技术”。",
+   "concept": "technologies of humility",
+   "concept_zh": "谦逊的技术",
+   "paper": {
+    "doi": "10.1023/A:1025557512320",
+    "arxiv": "",
+    "venue": "Minerva 41(3)",
+    "title": "Technologies of Humility: Citizen Participation in Governing Science",
+    "url": "https://doi.org/10.1023/A:1025557512320"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "chakrabarty-2009-climate-history-four-theses",
+   "title": "The Climate of History: Four Theses",
+   "year": 2009,
+   "authors": "Dipesh Chakrabarty",
+   "field": "theory",
+   "sub": "risk",
+   "kind": "paper",
+   "venue": "Critical Inquiry 35(2)",
+   "source_url": "",
+   "idea_en": "Anthropogenic climate change collapses human and natural history; thinking the future now requires the deep time of the species.",
+   "idea_zh": "人为气候变化使人类史与自然史坍缩在一起；如今思考未来需要物种的深时间。",
+   "lenses": [
+    "ecology"
+   ],
+   "paper": {
+    "doi": "10.1086/596640",
+    "arxiv": "",
+    "venue": "Critical Inquiry 35(2)",
+    "title": "The Climate of History: Four Theses",
+    "url": "https://doi.org/10.1086/596640"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "stengers-2009-catastrophic-times-resisting-coming",
+   "title": "In Catastrophic Times: Resisting the Coming Barbarism",
+   "year": 2009,
+   "authors": "Isabelle Stengers",
+   "field": "theory",
+   "sub": "risk",
+   "kind": "book",
+   "venue": "La Découverte, Paris (Au temps des catastrophes); Open Humanities Press 2015",
+   "source_url": "",
+   "idea_en": "Gaia's 'intrusion' ends the promise of progress; facing it requires resisting the barbarism of states and markets that leave us helpless.",
+   "idea_zh": "盖娅的“闯入”终结了进步的许诺；直面它，需要抵抗让我们无能为力的国家与市场的野蛮。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "nixon-2011-slow-violence-environmentalism-poor",
+   "title": "Slow Violence and the Environmentalism of the Poor",
+   "year": 2011,
+   "authors": "Rob Nixon",
+   "field": "theory",
+   "sub": "risk",
+   "kind": "book",
+   "venue": "Harvard University Press",
+   "source_url": "https://openlibrary.org/works/OL16189146W",
+   "idea_en": "Environmental harm unfolds as 'slow violence', delayed and dispersed over years, so it escapes the spectacle-driven media and politics.",
+   "idea_zh": "环境伤害以“缓慢暴力”的方式展开，延迟并分散在多年之中，因此逃过了追逐奇观的媒体与政治。",
+   "lenses": [
+    "ecology",
+    "decolonial"
+   ],
+   "concept": "slow violence",
+   "concept_zh": "缓慢暴力",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9454872-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Slow Violence and the Environmentalism of the Poor (2011)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL16189146W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "morton-2013-hyperobjects-philosophy-ecology-after",
+   "title": "Hyperobjects: Philosophy and Ecology after the End of the World",
+   "year": 2013,
+   "authors": "Timothy Morton",
+   "field": "theory",
+   "sub": "risk",
+   "kind": "book",
+   "venue": "University of Minnesota Press",
+   "source_url": "https://openlibrary.org/works/OL16815752W",
+   "idea_en": "Global warming and plutonium are 'hyperobjects' spread across vast time; the world as a stable background has already ended.",
+   "idea_zh": "全球变暖与钚是横跨漫长时间的“超物体”；作为稳定背景的“世界”已经终结。",
+   "lenses": [
+    "ecology"
+   ],
+   "concept": "hyperobject",
+   "concept_zh": "超物体",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/7276179-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Hyperobjects: Philosophy and Ecology after the End of the World (2013)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL16815752W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "yusoff-2018-billion-black-anthropocenes-none",
+   "title": "A Billion Black Anthropocenes or None",
+   "year": 2018,
+   "authors": "Kathryn Yusoff",
+   "field": "theory",
+   "sub": "risk",
+   "kind": "book",
+   "venue": "University of Minnesota Press",
+   "source_url": "https://openlibrary.org/works/OL20577936W",
+   "idea_en": "The Anthropocene's geology was built on Black and Brown bodies; its futures of catastrophe have long been the present for many.",
+   "idea_zh": "人类世的地质学建立在黑人与有色人种的身体之上；它所预言的灾难未来，对许多人来说早已是当下。",
+   "lenses": [
+    "black",
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9219706-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of A Billion Black Anthropocenes or None (2018)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20577936W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "yurchak-2005-everything-was-forever-until",
+   "title": "Everything Was Forever, Until It Was No More: The Last Soviet Generation",
+   "year": 2005,
+   "authors": "Alexei Yurchak",
+   "field": "theory",
+   "sub": "lost",
+   "kind": "book",
+   "venue": "Princeton University Press",
+   "source_url": "https://openlibrary.org/works/OL5725786W",
+   "idea_en": "Late Soviet citizens experienced the system as eternal and its collapse as sudden yet expected; the communist future had quietly emptied.",
+   "idea_zh": "晚期苏联公民把体制经验为永恒，又把它的崩溃经验为突然却在意料之中；共产主义的未来已被悄然掏空。",
+   "concept": "hypernormalisation",
+   "concept_zh": "超常态化",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/443834-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Everything Was Forever, Until It Was No More: The Last Soviet Generation (2005)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL5725786W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "hatherley-2009-militant-modernism",
+   "title": "Militant Modernism",
+   "year": 2009,
+   "authors": "Owen Hatherley",
+   "field": "theory",
+   "sub": "lost",
+   "kind": "book",
+   "venue": "Zero Books",
+   "source_url": "https://openlibrary.org/works/OL15324152W",
+   "idea_en": "Hatherley digs through brutalist housing, constructivism and modernist ruins for the egalitarian futures they once promised.",
+   "idea_zh": "Hatherley 在粗野主义住宅、构成主义与现代主义废墟中，发掘它们曾许诺的平等主义未来。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/6437372-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Militant Modernism (2008)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL15324152W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "giddens-1991-modernity-self-identity-self",
+   "title": "Modernity and Self-Identity: Self and Society in the Late Modern Age",
+   "year": 1991,
+   "authors": "Anthony Giddens",
+   "field": "theory",
+   "sub": "risk",
+   "kind": "book",
+   "venue": "Polity",
+   "source_url": "https://openlibrary.org/works/OL38071W",
+   "idea_en": "Late-modern individuals 'colonise the future', planning their lives as reflexive projects against calculated risks.",
+   "idea_zh": "晚期现代的个人“殖民未来”，把人生当作反思性的筹划，对照被计算的风险来规划。",
+   "concept": "colonisation of the future",
+   "concept_zh": "对未来的殖民",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/577333-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Modernity and Self-Identity: Self and Society in the Late Modern Age (1991)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL38071W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  }
+ ],
+ "people": [],
+ "events": [],
+ "concepts": [],
+ "distinctions": [],
+ "models": [],
+ "methods": [],
+ "qualities": [],
+ "meta": {},
+ "leads": [],
+ "dropped": []
+}

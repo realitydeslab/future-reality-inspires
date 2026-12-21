@@ -1,0 +1,148 @@
+{
+ "batch": "theory",
+ "orgs": [
+  {
+   "id": "unesco-fl",
+   "name": "UNESCO Futures Literacy",
+   "type": "government",
+   "fields": [
+    "theory",
+    "futures"
+   ],
+   "based": "UNESCO, Paris",
+   "based_zh": "巴黎，联合国教科文组织",
+   "url": "https://www.unesco.org/en/futures-literacy",
+   "description": "UNESCO's programme that promotes futures literacy and runs Futures Literacy Laboratories with governments, schools and communities.",
+   "description_zh": "联合国教科文组织推广未来素养的项目，与政府、学校和社区合办“未来素养实验室”。",
+   "people": [
+    "Riel Miller"
+   ],
+   "known_for": [
+    "Futures Literacy Laboratories"
+   ],
+   "image": {
+    "url": "https://www.unesco.org/sites/default/files/styles/best_image/public/2026-02/FLF%20visual%20identity%20%28hero%20image%29%20%2813%29.png.webp?itok=2O1wVhmC",
+    "kind": "lab",
+    "credit": "© UNESCO Futures Literacy",
+    "licence": "© UNESCO Futures Literacy, from their site",
+    "source": "https://www.unesco.org/en/futures-literacy"
+   }
+  },
+  {
+   "id": "cspo-asu",
+   "name": "Consortium for Science, Policy & Outcomes",
+   "type": "institute",
+   "fields": [
+    "theory",
+    "institutions"
+   ],
+   "based": "Arizona State University, Tempe and Washington, D.C.",
+   "based_zh": "亚利桑那州立大学（坦佩与华盛顿）",
+   "url": "https://cspo.org/",
+   "description": "Research centre on science policy where anticipatory governance and real-time technology assessment were developed.",
+   "description_zh": "科学政策研究中心，“预期治理”与“实时技术评估”在此发展起来。",
+   "people": [
+    "Michael Crow",
+    "Daniel Sarewitz",
+    "David Guston"
+   ]
+  },
+  {
+   "id": "harvard-sts-imaginaries",
+   "name": "Sociotechnical Imaginaries project, Harvard STS Program",
+   "type": "lab",
+   "fields": [
+    "theory"
+   ],
+   "based": "Harvard Kennedy School, Cambridge, Massachusetts",
+   "based_zh": "马萨诸塞州剑桥，哈佛肯尼迪学院",
+   "url": "https://sts.hks.harvard.edu/research/platforms/imaginaries/",
+   "description": "The research platform where Jasanoff and colleagues collect the concept, methods and cases of sociotechnical imaginaries.",
+   "description_zh": "Jasanoff 与同事整理社会技术想象的概念、方法与案例的研究平台。",
+   "people": [
+    "Sheila Jasanoff",
+    "Sang-Hyun Kim"
+   ]
+  },
+  {
+   "id": "prospective-psychology",
+   "name": "Prospective Psychology project",
+   "type": "lab",
+   "fields": [
+    "theory"
+   ],
+   "based": "University of Pennsylvania, Philadelphia",
+   "based_zh": "费城，宾夕法尼亚大学",
+   "url": "https://www.prospectivepsych.org/",
+   "description": "A research project on prospection, the mental simulation of the future, led by Martin Seligman with support from the Templeton Foundation.",
+   "description_zh": "研究“前瞻”（对未来的心理模拟）的项目，由 Martin Seligman 主持，获邓普顿基金会资助。",
+   "people": [
+    "Martin Seligman",
+    "Peter Railton",
+    "Roy Baumeister",
+    "Chandra Sripada"
+   ]
+  },
+  {
+   "id": "mpifg",
+   "name": "Max Planck Institute for the Study of Societies",
+   "type": "institute",
+   "fields": [
+    "theory"
+   ],
+   "based": "Cologne, Germany",
+   "based_zh": "德国科隆",
+   "url": "https://www.mpifg.de/",
+   "description": "Research institute in economic sociology where Jens Beckert developed the study of fictional expectations and imagined futures.",
+   "description_zh": "经济社会学研究所，Jens Beckert 在此发展了对虚构预期与想象未来的研究。",
+   "people": [
+    "Jens Beckert"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/MPIfG-Gebaeude.jpg",
+    "kind": "photo",
+    "credit": "No machine-readable author provided. Schommertz assumed (based on copyright claims).",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:MPIfG-Gebaeude.jpg"
+   }
+  },
+  {
+   "id": "time-society",
+   "name": "Time & Society",
+   "type": "journal",
+   "fields": [
+    "theory"
+   ],
+   "based": "SAGE, London (founded 1992)",
+   "based_zh": "伦敦 SAGE（1992 年创刊）",
+   "url": "https://journals.sagepub.com/home/tas",
+   "description": "The journal of the social study of time, founded by Barbara Adam in 1992.",
+   "description_zh": "研究时间之社会维度的期刊，由 Barbara Adam 于 1992 年创办。",
+   "people": [
+    "Barbara Adam"
+   ],
+   "founded": 1992
+  },
+  {
+   "id": "sra",
+   "name": "Society for Risk Analysis",
+   "type": "community",
+   "fields": [
+    "theory"
+   ],
+   "based": "Herndon, Virginia (founded 1980)",
+   "based_zh": "弗吉尼亚州（1980 年成立）",
+   "url": "https://www.sra.org/",
+   "description": "The international society for risk assessment, perception, communication and policy; publishes the journal Risk Analysis.",
+   "description_zh": "关于风险评估、感知、沟通与政策的国际学会，出版《风险分析》期刊。",
+   "founded": 1980,
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/SRA_logo.png",
+    "kind": "photo",
+    "credit": "Society for risk analysis",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:SRA_logo.png"
+   }
+  }
+ ]
+}

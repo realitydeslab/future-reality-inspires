@@ -284,7 +284,14 @@
    "based_zh": "比利时哈瑟尔特",
    "url": "https://www.z33.be/",
    "description": "Hasselt house for contemporary art, design and architecture whose 2007 Designing Critical Design gave critical design its first institutional show.",
-   "description_zh": "哈瑟尔特的艺术、设计与建筑中心，2007 年办了批判性设计的首个机构展。"
+   "description_zh": "哈瑟尔特的艺术、设计与建筑中心，2007 年办了批判性设计的首个机构展。",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Z33_1.jpg/1280px-Z33_1.jpg",
+    "kind": "photo",
+    "credit": "Nolde16",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Z33_1.jpg"
+   }
   },
   {
    "id": "bcl",
@@ -310,8 +317,8 @@
    "fields": [
     "speculative"
    ],
-   "based": "Tokyo",
-   "based_zh": "东京",
+   "based": "Tokyo and London",
+   "based_zh": "东京与伦敦",
    "url": "https://www.takram.com/",
    "description": "Tokyo design-engineering firm whose speculative pieces, such as the Shenu artificial organs, sit beside its commercial product and service work.",
    "description_zh": "东京的设计工程公司，Shenu 人工器官等思辨作品与其商业产品和服务设计并行。",
@@ -324,6 +331,319 @@
     "credit": "© Takram",
     "licence": "© Takram, from their site",
     "source": "https://www.takram.com/"
+   }
+  },
+  {
+   "id": "auger-loizeau",
+   "name": "Auger-Loizeau",
+   "type": "studio",
+   "fields": [
+    "speculative"
+   ],
+   "based": "London",
+   "based_zh": "伦敦",
+   "url": "https://web.archive.org/web/20190720063251/http://www.auger-loizeau.com/projects",
+   "description": "James Auger and Jimmy Loizeau's speculative design partnership: Audio Tooth Implant, Afterlife, Carnivorous Domestic Entertainment Robots, Happylife.",
+   "description_zh": "James Auger 与 Jimmy Loizeau 的思辨设计搭档：Audio Tooth Implant、Afterlife、Carnivorous Domestic Entertainment Robots、Happylife。",
+   "note": "Their old domain is no longer theirs; the link goes to an archived copy of their site.",
+   "note_zh": "其旧域名已不归他们所有，链接指向其网站的存档。",
+   "people": [
+    "James Auger",
+    "Jimmy Loizeau"
+   ]
+  },
+  {
+   "id": "cohen-van-balen",
+   "name": "Cohen Van Balen",
+   "type": "studio",
+   "fields": [
+    "speculative"
+   ],
+   "based": "London",
+   "based_zh": "伦敦",
+   "url": "https://www.cohenvanbalen.com/",
+   "description": "Revital Cohen and Tuur Van Balen's practice, moving from RCA speculative design to art about bodies, animals and production: The Immortal, 75 Watt, Sterile.",
+   "description_zh": "Revital Cohen 与 Tuur Van Balen 的工作室，从皇家艺术学院的思辨设计走向关于身体、动物与生产的艺术：The Immortal、75 Watt、Sterile。",
+   "people": [
+    "Revital Cohen",
+    "Tuur Van Balen"
+   ]
+  },
+  {
+   "id": "burton-nitta",
+   "name": "Burton Nitta",
+   "type": "studio",
+   "fields": [
+    "speculative"
+   ],
+   "based": "London",
+   "based_zh": "伦敦",
+   "url": "http://www.burtonnitta.co.uk/",
+   "description": "Michael Burton and Michiko Nitta's studio for speculative work on food, the body and other species: Algaculture, Republic of Salivation, New Organs of Creation.",
+   "description_zh": "Michael Burton 与 Michiko Nitta 的工作室，以食物、身体与其他物种为题：Algaculture、Republic of Salivation、New Organs of Creation。",
+   "people": [
+    "Michael Burton",
+    "Michiko Nitta"
+   ],
+   "founded": 2010
+  },
+  {
+   "id": "genomic-gastronomy",
+   "name": "Center for Genomic Gastronomy",
+   "type": "lab",
+   "fields": [
+    "speculative"
+   ],
+   "based": "Dublin and elsewhere",
+   "based_zh": "都柏林等地",
+   "url": "https://genomicgastronomy.com/",
+   "description": "Artist-led research group that studies the biotechnologies and biodiversity of human food systems through meals, exhibitions and publications.",
+   "description_zh": "由艺术家主导的研究团体，以餐食、展览和出版研究人类食物系统中的生物技术与生物多样性。",
+   "people": [
+    "Zack Denfeld",
+    "Cathrine Kramer"
+   ],
+   "founded": 2010
+  },
+  {
+   "id": "material-beliefs",
+   "name": "Material Beliefs",
+   "type": "lab",
+   "fields": [
+    "speculative"
+   ],
+   "based": "Goldsmiths, University of London",
+   "based_zh": "伦敦大学金史密斯学院",
+   "url": "https://research.gold.ac.uk/id/eprint/2316/",
+   "description": "EPSRC-funded project at Goldsmiths that put designers in bioengineering labs to make prototypes for public debate, led by Tobie Kerridge.",
+   "description_zh": "金史密斯学院由 EPSRC 资助的项目，由 Tobie Kerridge 主持，让设计师进入生物工程实验室，为公共讨论制作原型。",
+   "people": [
+    "Tobie Kerridge",
+    "Jacob Beaver",
+    "Sarah Pennington",
+    "James Auger",
+    "Jimmy Loizeau"
+   ]
+  },
+  {
+   "id": "rca-di",
+   "name": "Royal College of Art Design Interactions",
+   "type": "institute",
+   "fields": [
+    "speculative"
+   ],
+   "based": "London (2005–2015)",
+   "based_zh": "伦敦（2005–2015）",
+   "url": "https://web.archive.org/web/20121223121503/http://www.design-interactions.rca.ac.uk:80/",
+   "description": "The RCA master's programme led by Anthony Dunne from 2005 to 2015, where critical and speculative design was taught and a generation of its practitioners trained.",
+   "description_zh": "Anthony Dunne 于 2005–2015 年主持的皇家艺术学院硕士专业，教授批判与思辨设计，培养了这一领域的一代实践者。",
+   "people": [
+    "Anthony Dunne",
+    "Fiona Raby",
+    "James Auger",
+    "Noam Toran",
+    "Tobie Kerridge",
+    "Nina Pope"
+   ],
+   "founded": 2005
+  },
+  {
+   "id": "archigram",
+   "name": "Archigram",
+   "type": "studio",
+   "fields": [
+    "speculative"
+   ],
+   "based": "London (1961–1974)",
+   "based_zh": "伦敦（1961–1974）",
+   "url": "https://en.wikipedia.org/wiki/Archigram",
+   "description": "London group of six architects whose magazine and drawings (Plug-in City, Walking City, Instant City) imagined a technological, disposable architecture.",
+   "description_zh": "伦敦的六人建筑团体，其杂志与图纸（插入城市、行走城市、瞬间城市）构想了一种技术化、可抛弃的建筑。",
+   "people": [
+    "Peter Cook",
+    "Warren Chalk",
+    "Dennis Crompton",
+    "David Greene",
+    "Ron Herron",
+    "Michael Webb"
+   ],
+   "founded": 1961
+  },
+  {
+   "id": "superstudio",
+   "name": "Superstudio",
+   "type": "studio",
+   "fields": [
+    "speculative"
+   ],
+   "based": "Florence (1966–1978)",
+   "based_zh": "佛罗伦萨（1966–1978）",
+   "url": "https://en.wikipedia.org/wiki/Superstudio",
+   "description": "Florentine radical architecture group whose Continuous Monument, Twelve Ideal Cities and Supersurface used utopian images to criticise architecture.",
+   "description_zh": "佛罗伦萨的激进建筑团体，以“连续纪念碑”“十二座理想城市”“超级表面”等乌托邦图像批判建筑本身。",
+   "people": [
+    "Adolfo Natalini",
+    "Cristiano Toraldo di Francia",
+    "Gian Piero Frassinelli",
+    "Alessandro Magris",
+    "Roberto Magris",
+    "Alessandro Poli"
+   ],
+   "founded": 1966
+  },
+  {
+   "id": "archizoom",
+   "name": "Archizoom Associati",
+   "type": "studio",
+   "fields": [
+    "speculative"
+   ],
+   "based": "Florence (1966–1974)",
+   "based_zh": "佛罗伦萨（1966–1974）",
+   "url": "https://en.wikipedia.org/wiki/Archizoom_Associati",
+   "description": "Florentine radical design group behind No-Stop City and the Superonda sofa, which pushed consumer society's logic to absurdity.",
+   "description_zh": "佛罗伦萨的激进设计团体，No-Stop City 与 Superonda 沙发的作者，把消费社会的逻辑推向荒诞。",
+   "people": [
+    "Andrea Branzi",
+    "Gilberto Corretti",
+    "Paolo Deganello",
+    "Massimo Morozzi",
+    "Dario Bartolini",
+    "Lucia Bartolini"
+   ],
+   "founded": 1966
+  },
+  {
+   "id": "ant-farm",
+   "name": "Ant Farm",
+   "type": "studio",
+   "fields": [
+    "speculative"
+   ],
+   "based": "San Francisco (1968–1978)",
+   "based_zh": "旧金山（1968–1978）",
+   "url": "https://en.wikipedia.org/wiki/Ant_Farm_(group)",
+   "description": "San Francisco art and architecture collective of inflatables, Cadillac Ranch and Media Burn, mixing counterculture, media and design.",
+   "description_zh": "旧金山的艺术与建筑团体，以充气结构、凯迪拉克牧场与 Media Burn 混合反文化、媒介与设计。",
+   "people": [
+    "Chip Lord",
+    "Doug Michels",
+    "Curtis Schreier",
+    "Hudson Marquez"
+   ],
+   "founded": 1968,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Ant_Farm%27s_Cadillac_Ranch.jpg/1280px-Ant_Farm%27s_Cadillac_Ranch.jpg",
+    "kind": "lab",
+    "credit": "© Ant Farm",
+    "licence": "© Ant Farm, from their site",
+    "source": "https://en.wikipedia.org/wiki/Ant_Farm_(group)"
+   }
+  },
+  {
+   "id": "haus-rucker-co",
+   "name": "Haus-Rucker-Co",
+   "type": "studio",
+   "fields": [
+    "speculative"
+   ],
+   "based": "Vienna (founded 1967)",
+   "based_zh": "维也纳（1967 年成立）",
+   "url": "https://de.wikipedia.org/wiki/Haus-Rucker-Co",
+   "description": "Viennese group of pneumatic environments and perception devices, from the Mind Expander (1967) to Oase Nr. 7 at documenta 5 (1972).",
+   "description_zh": "维也纳团体，创作充气环境与改变知觉的装置，从 Mind Expander（1967）到 documenta 5 的 Oase Nr. 7（1972）。",
+   "people": [
+    "Laurids Ortner",
+    "Günter Zamp Kelp",
+    "Klaus Pinter",
+    "Manfred Ortner"
+   ],
+   "founded": 1967,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Rahmenbau_Komplettansicht_documenta6.jpg/1280px-Rahmenbau_Komplettansicht_documenta6.jpg",
+    "kind": "lab",
+    "credit": "© Haus-Rucker-Co",
+    "licence": "© Haus-Rucker-Co, from their site",
+    "source": "https://de.wikipedia.org/wiki/Haus-Rucker-Co"
+   }
+  },
+  {
+   "id": "metabolism",
+   "name": "Metabolism (Metabolist group)",
+   "type": "community",
+   "fields": [
+    "speculative"
+   ],
+   "based": "Tokyo (1960)",
+   "based_zh": "东京（1960）",
+   "url": "https://en.wikipedia.org/wiki/Metabolism_(architecture)",
+   "description": "Japanese architects who launched Metabolism at the 1960 World Design Conference: megastructures and replaceable capsules for cities that grow like organisms.",
+   "description_zh": "在 1960 年世界设计大会上发起新陈代谢派的日本建筑师：以巨构与可替换舱体建造像有机体一样生长的城市。",
+   "people": [
+    "Kiyonori Kikutake",
+    "Kisho Kurokawa",
+    "Fumihiko Maki",
+    "Masato Otaka",
+    "Noboru Kawazoe"
+   ],
+   "founded": 1960,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/2018_Nakagin_Capsule_Tower_02.jpg/960px-2018_Nakagin_Capsule_Tower_02.jpg",
+    "kind": "lab",
+    "credit": "© Metabolism (Metabolist group)",
+    "licence": "© Metabolism (Metabolist group), from their site",
+    "source": "https://en.wikipedia.org/wiki/Metabolism_(architecture)"
+   }
+  },
+  {
+   "id": "studio-alchimia",
+   "name": "Studio Alchimia",
+   "type": "studio",
+   "fields": [
+    "speculative"
+   ],
+   "based": "Milan (founded 1976)",
+   "based_zh": "米兰（1976 年成立）",
+   "url": "https://en.wikipedia.org/wiki/Studio_Alchimia",
+   "description": "Milan post-radical design group around Alessandro Mendini whose 'banal' and redesigned objects mocked good taste.",
+   "description_zh": "米兰的后激进设计团体，围绕 Alessandro Mendini，以“平庸”与“再设计”的物件嘲讽好品味。",
+   "people": [
+    "Alessandro Guerriero",
+    "Alessandro Mendini",
+    "Ettore Sottsass",
+    "Andrea Branzi",
+    "Michele De Lucchi"
+   ],
+   "founded": 1976
+  },
+  {
+   "id": "memphis",
+   "name": "Memphis Group",
+   "type": "studio",
+   "fields": [
+    "speculative"
+   ],
+   "based": "Milan (1981–1987)",
+   "based_zh": "米兰（1981–1987）",
+   "url": "https://en.wikipedia.org/wiki/Memphis_Group",
+   "description": "Ettore Sottsass's Milan collective whose 1981 collection of laminated, patterned furniture broke with modernist good form.",
+   "description_zh": "Ettore Sottsass 在米兰创立的团体，1981 年的层压板图案家具系列与现代主义的“好形式”决裂。",
+   "people": [
+    "Ettore Sottsass",
+    "Michele De Lucchi",
+    "Nathalie Du Pasquier",
+    "George Sowden",
+    "Martine Bedin",
+    "Matteo Thun",
+    "Shiro Kuramata"
+   ],
+   "founded": 1981,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Memphis-Milano_Movement.jpg/1280px-Memphis-Milano_Movement.jpg",
+    "kind": "lab",
+    "credit": "© Memphis Group",
+    "licence": "© Memphis Group, from their site",
+    "source": "https://en.wikipedia.org/wiki/Memphis_Group"
    }
   }
  ]

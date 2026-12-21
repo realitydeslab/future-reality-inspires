@@ -15,7 +15,7 @@
 (() => {
   const me = document.currentScript;
   const v = (me && me.src.split("?v=")[1]) || "";
-  const mods = ["core", "cards", "views-home", "views-works", "views-history", "views-glossary", "views-methods", "views-lineage", "views-meta", "views-quality", "views-people", "dialog", "main"];
+  const mods = ["core", "cards", "views-home", "views-works", "views-history", "views-glossary", "views-methods", "views-lineage", "views-highlights", "views-meta", "views-quality", "views-people", "dialog", "main"];
   for (const m of mods) {
     const s = document.createElement("script");
     s.src = `assets/js/${m}.js${v ? "?v=" + v : ""}`;

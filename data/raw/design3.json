@@ -1,0 +1,2958 @@
+{
+ "batch": "design3",
+ "works": [
+  {
+   "id": "fuller-1929-dymaxion-house",
+   "title": "Dymaxion House",
+   "year": 1929,
+   "authors": "Buckminster Fuller",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "artefact",
+   "venue": "Marshall Field's, Chicago",
+   "source_url": "https://en.wikipedia.org/wiki/Dymaxion_house",
+   "idea_en": "A factory-made, air-deliverable house hung from a central mast, meant to make dwelling as cheap and efficient as a car.",
+   "idea_zh": "一座工厂预制、可空运、悬挂在中心桅杆上的住宅，想让居住像汽车一样廉价高效。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Dymaxion house",
+     "year": 1930,
+     "description": "Prototype house designed by Buckminster Fuller"
+    }
+   }
+  },
+  {
+   "id": "fuller-1943-dymaxion-map",
+   "title": "Dymaxion map",
+   "year": 1943,
+   "authors": "Buckminster Fuller",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "artefact",
+   "venue": "Life",
+   "source_url": "https://en.wikipedia.org/wiki/Dymaxion_map",
+   "idea_en": "A world map unfolded from an icosahedron, showing the continents as one nearly continuous island for planetary thinking.",
+   "idea_zh": "一幅由二十面体展开的世界地图，把各大洲画成几乎相连的一座岛，供“行星尺度”的思考。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Dymaxion_projection.png/1280px-Dymaxion_projection.png",
+     "kind": "photo",
+     "credit": "Justin Kunimune",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Dymaxion_projection.png"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "fuller-1960-cloud-nine",
+   "title": "Cloud Nine",
+   "year": 1960,
+   "authors": "Buckminster Fuller, Shoji Sadao",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Buckminster Fuller",
+   "source_url": "https://en.wikipedia.org/wiki/Cloud_Nine_(sphere)",
+   "idea_en": "Geodesic spheres a mile wide that would float in the sky, warmed by the sun, as airborne towns for thousands.",
+   "idea_zh": "直径一英里、靠阳光加热而漂浮在空中的测地线球体，可容纳数千人的空中城镇。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Cloud Nine (sphere)",
+     "year": null,
+     "description": "Proposed airborne habitats"
+    }
+   }
+  },
+  {
+   "id": "tange-1960-plan-tokyo-1960",
+   "title": "A Plan for Tokyo, 1960",
+   "year": 1960,
+   "authors": "Kenzo Tange",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Shinkenchiku",
+   "source_url": "https://ud.csa.gsd.harvard.edu/projects/64",
+   "idea_en": "An 18-kilometre linear megastructure across Tokyo Bay for five million more people: a founding image of Metabolism.",
+   "idea_zh": "横跨东京湾、长 18 公里、可再容纳五百万人的线性巨构，新陈代谢派的奠基图像之一。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://iiif.archivengine.com/iiif/3/o4yzta7ca04o7j5ngp8j5q1lbqgz;1/full/max/0/default.jpg",
+     "kind": "og",
+     "credit": "© ud.csa.gsd.harvard.edu",
+     "licence": "© ud.csa.gsd.harvard.edu, from the project page",
+     "source": "https://ud.csa.gsd.harvard.edu/projects/64"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "isozaki-1960-city-air-joint-core",
+   "title": "City in the Air (Joint Core System)",
+   "year": 1960,
+   "authors": "Arata Isozaki",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Arata Isozaki",
+   "source_url": "https://www.moma.org/collection/works/815",
+   "idea_en": "Housing and offices branching from giant cores above Shinjuku, a new city hovering over the old one.",
+   "idea_zh": "从巨大核心筒上分枝出的住宅与办公，悬浮在新宿上空：一座漂浮于旧城之上的新城。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page(bot-wall) 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "greene-1966-living-pod",
+   "title": "Living Pod",
+   "year": 1966,
+   "authors": "David Greene (Archigram)",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Archigram",
+   "source_url": "https://www.centrepompidou.fr/en/ressources/oeuvre/cgbeXq",
+   "idea_en": "A capsule home on legs, full of appliances, that plugs into and out of the city like equipment.",
+   "idea_zh": "一座带腿、塞满电器的胶囊住宅，像设备一样接入或脱离城市。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.centrepompidou.fr/fileadmin/_processed_/f/6/csm_banniere_39261a8a7c.jpg",
+     "kind": "og",
+     "credit": "© Centre Pompidou",
+     "licence": "© Centre Pompidou, from the project page",
+     "source": "https://www.centrepompidou.fr/en/ressources/oeuvre/cgbeXq"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "webb-1966-cushicle",
+   "title": "Cushicle",
+   "year": 1966,
+   "authors": "Michael Webb (Archigram)",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Archigram",
+   "source_url": "",
+   "idea_en": "A wearable inflatable shelter with food, water, radio and television, letting one person carry a whole home.",
+   "idea_zh": "一件可穿戴的充气庇护所，带食物、水、收音机与电视，让一个人背着整个家行走。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "colombo-1969-visiona-69",
+   "title": "Visiona 69",
+   "year": 1969,
+   "authors": "Joe Colombo (for Bayer)",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "artefact",
+   "venue": "Bayer, Cologne Furniture Fair",
+   "source_url": "https://www.design-museum.de/en/exhibitions/detailpages/visiona.html",
+   "idea_en": "A 'habitat of the future' with no walls, where the whole house is packed into mobile night, kitchen and living units.",
+   "idea_zh": "一处没有隔墙的“未来栖居”：整座住宅被压缩进可移动的睡眠、厨房与起居单元。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.design-museum.de/fileadmin/user_upload/Bilder/Anfahrtsplan/160510_VDM_Karte_468px_v2.png",
+     "kind": "og",
+     "credit": "© design-museum.de",
+     "licence": "© design-museum.de, from the project page",
+     "source": "https://www.design-museum.de/en/exhibitions/detailpages/visiona.html"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "colombo-1971-total-furnishing-unit",
+   "title": "Total Furnishing Unit",
+   "year": 1971,
+   "authors": "Joe Colombo",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "artefact",
+   "venue": "Museum of Modern Art (Italy: The New Domestic Landscape)",
+   "source_url": "",
+   "idea_en": "One compact block holding kitchen, bed, bathroom and storage, for a future of small, flexible dwellings.",
+   "idea_zh": "一个紧凑方块容纳厨房、床、浴室与储物，面向小而灵活的未来居所。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "superstudio-1971-twelve-cautionary-tales-christmas",
+   "title": "Twelve Cautionary Tales for Christmas",
+   "year": 1971,
+   "authors": "Superstudio",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Architectural Design",
+   "source_url": "",
+   "idea_en": "Twelve ideal cities, each run by one rigid principle, that show how the perfect planned life becomes a nightmare.",
+   "idea_zh": "十二座理想城市，各由一条僵硬原则统治，展示完美规划的生活如何变成噩梦。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "otto-1971-arctic-city",
+   "title": "Arctic City",
+   "year": 1971,
+   "authors": "Frei Otto, Kenzo Tange, Ewald Bubner, Ove Arup & Partners",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Hoechst AG (study)",
+   "source_url": "",
+   "idea_en": "A two-kilometre pneumatic dome for 40,000 people in the Arctic: a climate-controlled city under a single membrane.",
+   "idea_zh": "北极地区一座直径两公里、容纳四万人的充气穹顶：一张膜下的恒温城市。",
+   "lenses": [
+    "city",
+    "ecology"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "hausruckerco-1972-oase-no-7",
+   "title": "Oase No. 7",
+   "year": 1972,
+   "authors": "Haus-Rucker-Co",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "artefact",
+   "venue": "documenta 5, Kassel",
+   "source_url": "https://www.moma.org/collection/works/185728",
+   "idea_en": "An inflatable bubble with palm trees and a hammock bulging from a museum façade: an emergency exit from the polluted city.",
+   "idea_zh": "从博物馆立面鼓出的充气泡，里面有棕榈树与吊床：逃离污染城市的“紧急出口”。",
+   "lenses": [
+    "city",
+    "ecology"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page(bot-wall) 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "fresco-1985-venus-project",
+   "title": "The Venus Project",
+   "year": 1985,
+   "authors": "Jacque Fresco, Roxanne Meadows",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "The Venus Project",
+   "source_url": "https://www.thevenusproject.com/",
+   "idea_en": "Circular automated cities in a 'resource-based economy' where technology, not money, allocates goods.",
+   "idea_zh": "“资源型经济”中的环形自动化城市：由技术而非金钱来分配物品。",
+   "modes": [
+    "imagining"
+   ],
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.thevenusproject.com/wp-content/uploads/2015/11/The-Venus-Project-concept-city-3.jpg",
+     "kind": "og",
+     "credit": "© The Venus Project",
+     "licence": "© The Venus Project, from the project page",
+     "source": "https://www.thevenusproject.com/"
+    }
+   ],
+   "verified": "page, wikipedia 2026-12-21"
+  },
+  {
+   "id": "mason-1979-xanadu-houses",
+   "title": "Xanadu Houses",
+   "year": 1979,
+   "authors": "Roy Mason, Bob Masters",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "artefact",
+   "venue": "Kissimmee, Wisconsin Dells and Gatlinburg",
+   "source_url": "https://en.wikipedia.org/wiki/Xanadu_Houses",
+   "idea_en": "Foam-domed show homes run by computers, built as tourist attractions to show the automated home of the future.",
+   "idea_zh": "由计算机控制的泡沫穹顶样板房，作为旅游景点展示未来的自动化住宅。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Xanadu Houses",
+     "year": null,
+     "description": "Series of experimental homes in the US"
+    }
+   }
+  },
+  {
+   "id": "powell-1951-skylon",
+   "title": "Skylon",
+   "year": 1951,
+   "authors": "Powell & Moya, Felix Samuely",
+   "field": "experiential",
+   "sub": "exhibitions",
+   "kind": "artefact",
+   "venue": "Festival of Britain, London",
+   "source_url": "https://en.wikipedia.org/wiki/Skylon_(Festival_of_Britain)",
+   "idea_en": "A cigar-shaped steel tower that seemed to float over the Thames, the Festival of Britain's sign of a modern future.",
+   "idea_zh": "一座雪茄形钢塔，仿佛漂浮在泰晤士河上，是英国节对现代未来的标志。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/The_Skylon_at_the_Festival_of_Britain%2C_1951_BW_Lee_%283%29.jpg/1280px-The_Skylon_at_the_Festival_of_Britain%2C_1951_BW_Lee_%283%29.jpg",
+     "kind": "photo",
+     "credit": "Heresy0uk",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:The_Skylon_at_the_Festival_of_Britain,_1951_BW_Lee_(3).jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "waterkeyn-1958-atomium",
+   "title": "Atomium",
+   "year": 1958,
+   "authors": "André Waterkeyn, André and Jean Polak",
+   "field": "experiential",
+   "sub": "exhibitions",
+   "kind": "artefact",
+   "venue": "Expo 58, Brussels",
+   "source_url": "https://en.wikipedia.org/wiki/Atomium",
+   "idea_en": "An iron crystal cell magnified 165 billion times, built as the emblem of a peaceful atomic age.",
+   "idea_zh": "放大 1650 亿倍的铁晶胞，作为和平原子时代的象征而建。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Laeken_Atomium_06.jpg/1280px-Laeken_Atomium_06.jpg",
+     "kind": "photo",
+     "credit": "Zairon",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Laeken_Atomium_06.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "clarke-1964-unisphere",
+   "title": "Unisphere",
+   "year": 1964,
+   "authors": "Gilmore D. Clarke",
+   "field": "experiential",
+   "sub": "exhibitions",
+   "kind": "artefact",
+   "venue": "1964 New York World's Fair",
+   "source_url": "",
+   "idea_en": "A twelve-storey steel globe ringed by orbits, dedicated to 'Man's Achievements on a Shrinking Globe in an Expanding Universe'.",
+   "idea_zh": "一座十二层高、环绕轨道的钢制地球仪，献给“在膨胀宇宙中日益缩小的地球上人类的成就”。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "fuller-1967-montreal-biosphere",
+   "title": "Montreal Biosphere",
+   "year": 1967,
+   "authors": "Buckminster Fuller, Shoji Sadao",
+   "field": "experiential",
+   "sub": "exhibitions",
+   "kind": "artefact",
+   "venue": "Expo 67, Montreal",
+   "source_url": "",
+   "idea_en": "Fuller's 76-metre geodesic dome for the US pavilion, a model of the light, enclosed environments he proposed for the planet.",
+   "idea_zh": "Fuller 为美国馆设计的 76 米测地线穹顶，体现了他为地球构想的轻质封闭环境。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "okamoto-1970-tower-sun",
+   "title": "Tower of the Sun",
+   "year": 1970,
+   "authors": "Tarō Okamoto",
+   "field": "experiential",
+   "sub": "exhibitions",
+   "kind": "artefact",
+   "venue": "Expo '70, Osaka",
+   "source_url": "",
+   "idea_en": "A totem with faces of past, present and future rising through Kenzo Tange's festival roof, the counter-symbol of Expo '70.",
+   "idea_zh": "一座有过去、现在、未来三张脸的图腾，穿出丹下健三的祭典广场大屋顶，是大阪世博会的“反”象征。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "enterprises-1983-horizons",
+   "title": "Horizons",
+   "year": 1983,
+   "authors": "WED Enterprises (Walt Disney Imagineering), General Electric",
+   "field": "experiential",
+   "sub": "exhibitions",
+   "kind": "project",
+   "venue": "EPCOT Center, Walt Disney World",
+   "source_url": "",
+   "idea_en": "A ride through possible 21st-century lives in desert farms, undersea cities and space colonies.",
+   "idea_zh": "一条游乐线路，穿过 21 世纪可能的生活：沙漠农场、海底城市与太空殖民地。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "smit-2001-eden-project",
+   "title": "Eden Project",
+   "year": 2001,
+   "authors": "Tim Smit; Nicholas Grimshaw & Partners",
+   "field": "experiential",
+   "sub": "exhibitions",
+   "kind": "artefact",
+   "venue": "Cornwall",
+   "source_url": "https://www.edenproject.com/",
+   "idea_en": "Geodesic biomes in a former clay pit, built as a showcase for living within ecological limits.",
+   "idea_zh": "建在废弃黏土矿坑里的测地线生物群落温室，展示在生态极限内生活的可能。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "Our living theatre of plants and people | Eden Project",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "hara-2013-house-vision",
+   "title": "House Vision",
+   "year": 2013,
+   "authors": "Kenya Hara (director)",
+   "field": "experiential",
+   "sub": "exhibitions",
+   "kind": "exhibition",
+   "venue": "Odaiba, Tokyo",
+   "source_url": "https://hara.ndc.co.jp/en/books/house-vision-2013-tokyo-exhibition/",
+   "idea_en": "Seven full-size houses by architect–company pairs, imagining the Japanese home as a hub of energy, mobility and sharing.",
+   "idea_zh": "七座由建筑师与企业合作的一比一住宅，把日本未来的家想象为能源、出行与共享的枢纽。",
+   "lenses": [
+    "city",
+    "business"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page(bot-wall) 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "tellart-2014-museum-future-government-services",
+   "title": "Museum of Future Government Services",
+   "year": 2014,
+   "authors": "Tellart; UAE Prime Minister's Office",
+   "field": "experiential",
+   "sub": "exhibitions",
+   "kind": "exhibition",
+   "venue": "World Government Summit, Dubai",
+   "source_url": "https://www.cooperhewitt.org/wp-content/uploads/2016/12/Tellart_Museum-of-Future-Government-Services.pdf",
+   "idea_en": "Working prototypes of health, education and city services of the future, shown to ministers; it grew into Dubai's Museum of the Future.",
+   "idea_zh": "面向部长们展示的未来医疗、教育与城市服务原型；它后来发展为迪拜未来博物馆。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "mcguirk-2016-fear-love-reactions-complex",
+   "title": "Fear and Love: Reactions to a Complex World",
+   "year": 2016,
+   "authors": "Justin McGuirk (curator)",
+   "field": "experiential",
+   "sub": "exhibitions",
+   "kind": "exhibition",
+   "venue": "Design Museum, London",
+   "source_url": "https://www.e-flux.com/announcements/76892/fear-and-love",
+   "idea_en": "Eleven installations by OMA, Neri Oxman, Hussein Chalayan and others on how design shapes an anxious near future.",
+   "idea_zh": "OMA、Neri Oxman、Hussein Chalayan 等人的十一件装置，探讨设计如何塑造一个焦虑的近未来。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://images.e-flux.com/test/88746af8-3e6a-4c8a-83a3-2e8e9ebb1726?width=1200&height=630",
+     "kind": "og",
+     "credit": "© e-flux",
+     "licence": "© e-flux, from the project page",
+     "source": "https://www.e-flux.com/announcements/76892/fear-and-love"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "feigelfeld-2019-uncanny-values-artificial-intelligence",
+   "title": "Uncanny Values: Artificial Intelligence & You",
+   "year": 2019,
+   "authors": "Paul Feigelfeld, Marlies Wirth (curators)",
+   "field": "experiential",
+   "sub": "exhibitions",
+   "kind": "exhibition",
+   "venue": "MAK, Vienna Biennale for Change",
+   "source_url": "https://www.mak.at/en/program/exhibitions/uncanny_values",
+   "idea_en": "An exhibition on the values built into AI and the futures they lead to, with works by Paglen, Dewey-Hagborg and others.",
+   "idea_zh": "关于人工智能所内嵌的价值及其导向之未来的展览，展出 Paglen、Dewey-Hagborg 等人的作品。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.mak.at/jart/prj3/mak-resp/images/cache/21d13d289eb6940358f0cc9e9ef7980b/0x33B4675A428814852A62CDA09C25CB44.jpeg",
+     "kind": "og",
+     "credit": "© mak.at",
+     "licence": "© mak.at, from the project page",
+     "source": "https://www.mak.at/en/program/exhibitions/uncanny_values"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "nelson-1960-project-xanadu",
+   "title": "Project Xanadu",
+   "year": 1960,
+   "authors": "Ted Nelson",
+   "field": "designfiction",
+   "sub": "vision",
+   "kind": "project",
+   "venue": "Project Xanadu",
+   "source_url": "https://xanadu.com/",
+   "idea_en": "A universal hypertext library with two-way links and micropayments for quotation, imagined decades before the Web.",
+   "idea_zh": "一座普遍的超文本图书馆，有双向链接与引用微支付，比万维网早几十年被构想。",
+   "lenses": [
+    "hci"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "http://xanadu.com/xuCambLink.png",
+     "kind": "og",
+     "credit": "© xanadu.com",
+     "licence": "© xanadu.com, from the project page",
+     "source": "https://xanadu.com/"
+    }
+   ],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "Project Xanadu®",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "mead-1961-ford-gyron",
+   "title": "Ford Gyron",
+   "year": 1961,
+   "authors": "Syd Mead, McKinley Thompson (Ford)",
+   "field": "designfiction",
+   "sub": "artefacts",
+   "kind": "artefact",
+   "venue": "Detroit Motor Show",
+   "source_url": "https://en.wikipedia.org/wiki/Ford_Gyron",
+   "idea_en": "A two-wheeled gyroscope-balanced concept car with a computer and dial steering, Ford's dream car of the future.",
+   "idea_zh": "一辆两轮、靠陀螺仪平衡、用旋钮转向并配电脑的概念车，福特的“未来梦想车”。",
+   "lenses": [
+    "business"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Ford Gyron",
+     "year": null,
+     "description": "Futuristic two-wheeled 1961 concept car"
+    }
+   }
+  },
+  {
+   "id": "tremulis-1962-ford-seattle-ite-xxi",
+   "title": "Ford Seattle-ite XXI",
+   "year": 1962,
+   "authors": "Alex Tremulis (Ford)",
+   "field": "designfiction",
+   "sub": "artefacts",
+   "kind": "artefact",
+   "venue": "Century 21 Exposition, Seattle",
+   "source_url": "https://en.wikipedia.org/wiki/Ford_Seattle-ite_XXI",
+   "idea_en": "A six-wheeled concept car with interchangeable power units and on-board navigation, imagined for the 21st century.",
+   "idea_zh": "一辆六轮概念车，动力单元可互换、带车载导航，为 21 世纪而构想。",
+   "lenses": [
+    "business"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Ford Seattle-ite XXI",
+     "year": null,
+     "description": "1962 concept car"
+    }
+   }
+  },
+  {
+   "id": "design-2011-microbial-home",
+   "title": "Microbial Home",
+   "year": 2011,
+   "authors": "Philips Design (Clive van Heerden, Jack Mama)",
+   "field": "designfiction",
+   "sub": "artefacts",
+   "kind": "artefact",
+   "venue": "Dutch Design Week, Eindhoven",
+   "source_url": "https://www.dezeen.com/2011/10/29/microbial-home-by-philips-design/",
+   "idea_en": "A closed-loop home where a bio-digester, fungi and glowing bacteria turn household waste into gas, light and food.",
+   "idea_zh": "一个闭环之家：沼气池、真菌与发光细菌把家庭废物变成燃气、光与食物。",
+   "lenses": [
+    "bio",
+    "ecology",
+    "business"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://static-2026.dezeen.com/uploads/2011/10/dezeen_Microbial-Home-by-Philips-Design-1.jpg",
+     "kind": "og",
+     "credit": "© Dezeen",
+     "licence": "© Dezeen, from the project page",
+     "source": "https://www.dezeen.com/2011/10/29/microbial-home-by-philips-design/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "ikea-2015-concept-kitchen-2025",
+   "title": "Concept Kitchen 2025",
+   "year": 2015,
+   "authors": "IKEA, IDEO, Lund University and Eindhoven University of Technology students",
+   "field": "designfiction",
+   "sub": "artefacts",
+   "kind": "artefact",
+   "venue": "IKEA Temporary, Milan Design Week",
+   "source_url": "https://www.ideo.com/works/designing-the-future-kitchen",
+   "idea_en": "A kitchen of 2025 with a table that recognises ingredients and suggests recipes, built to cut food waste.",
+   "idea_zh": "一间 2025 年的厨房：桌面能识别食材、推荐菜谱，以减少食物浪费。",
+   "lenses": [
+    "business"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://cdn.prod.website-files.com/68c99b3e3a4f357e8af47a40/68cc2fbfaced796c59588418_6543b90e7ae5aebd7142c5e4_64df82323d7b944c8ac3c133_64cbf44c8a133a7d2e565635_1654134628-snapshot_ikeakitchen_front_rgb.webp",
+     "kind": "og",
+     "credit": "© ideo.com",
+     "licence": "© ideo.com, from the project page",
+     "source": "https://www.ideo.com/case-study/designing-the-future-kitchen"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "bmw-2016-bmw-vision-next-100",
+   "title": "BMW Vision Next 100",
+   "year": 2016,
+   "authors": "BMW Group (Adrian van Hooydonk)",
+   "field": "designfiction",
+   "sub": "artefacts",
+   "kind": "artefact",
+   "venue": "BMW centenary, Munich",
+   "source_url": "https://www.press.bmwgroup.com/global/article/detail/T0257972EN/_the-next-100-years_-bmw-group-vision-vehicles-bring-future-mobility-to-life-today",
+   "idea_en": "A shape-shifting car for 2046 that drives itself or hands control to the driver, made for BMW's centenary.",
+   "idea_zh": "为宝马百年而造的 2046 年之车：会变形，可自动驾驶，也可交还给驾驶者。",
+   "lenses": [
+    "business",
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://content.presspage.com/uploads/3228/eaff2717-3ea7-4180-b1b6-ec8267fb5dd7/1920_com-templates-1980x1080-230131-af6.jpg?10000",
+     "kind": "og",
+     "credit": "© press.bmwgroup.com",
+     "licence": "© press.bmwgroup.com, from the project page",
+     "source": "https://newsroom.bmwgroup.com/global/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "design-2020-mercedes-benz-vision-avtr",
+   "title": "Mercedes-Benz Vision AVTR",
+   "year": 2020,
+   "authors": "Mercedes-Benz design, with the team of Avatar",
+   "field": "designfiction",
+   "sub": "artefacts",
+   "kind": "artefact",
+   "venue": "CES 2020, Las Vegas",
+   "source_url": "https://www.ces.tech/articles/daimler-presents-an-avatar-inspired-concept-car-at-ces-2020/",
+   "idea_en": "A concept car steered by touch and breath that merges driver and vehicle, inspired by James Cameron's Avatar.",
+   "idea_zh": "一辆以手掌与呼吸操控、让人车融合的概念车，灵感来自卡梅隆的《阿凡达》。",
+   "lenses": [
+    "business",
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.ces.tech/ces-social.jpg",
+     "kind": "og",
+     "credit": "© ces.tech",
+     "licence": "© ces.tech, from the project page",
+     "source": "https://www.ces.tech/articles/daimler-presents-an-avatar-inspired-concept-car-at-ces-2020/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "labs-2017-sidewalk-toronto",
+   "title": "Sidewalk Toronto",
+   "year": 2017,
+   "authors": "Sidewalk Labs (Alphabet), Waterfront Toronto",
+   "field": "designfiction",
+   "sub": "vision",
+   "kind": "project",
+   "venue": "Toronto",
+   "source_url": "https://en.wikipedia.org/wiki/Sidewalk_Toronto",
+   "idea_en": "Google's sister company's plan for a sensor-laden waterfront district 'built from the internet up', cancelled in 2020.",
+   "idea_zh": "谷歌兄弟公司为多伦多滨水区提出的“从互联网开始建造”的传感器街区，2020 年取消。",
+   "lenses": [
+    "city",
+    "business"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Sidewalk Toronto",
+     "year": null,
+     "description": "Urban development project in Toronto, Ontario, Canada"
+    }
+   }
+  },
+  {
+   "id": "gale-2003-songdo-international-business-district",
+   "title": "Songdo International Business District",
+   "year": 2003,
+   "authors": "Gale International, POSCO; Kohn Pedersen Fox (masterplan)",
+   "field": "designfiction",
+   "sub": "vision",
+   "kind": "project",
+   "venue": "Incheon, South Korea",
+   "source_url": "https://en.wikipedia.org/wiki/Songdo",
+   "idea_en": "A smart city built from scratch on reclaimed land, with sensors and pneumatic waste pipes, sold as a city in a box.",
+   "idea_zh": "在填海土地上从零建起的智慧城市，有传感器与气动垃圾管道，被当作“盒装城市”出售。",
+   "lenses": [
+    "city",
+    "business"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/South_Korea%2C_Incheon%2C_Songdo%2C_the_Sharp_Central_Park_Towers.jpg/1280px-South_Korea%2C_Incheon%2C_Songdo%2C_the_Sharp_Central_Park_Towers.jpg",
+     "kind": "photo",
+     "credit": "Vincent van Zeijst",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:South_Korea,_Incheon,_Songdo,_the_Sharp_Central_Park_Towers.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "bjarke-ingels-2019-oceanix-city",
+   "title": "Oceanix City",
+   "year": 2019,
+   "authors": "Bjarke Ingels Group, Oceanix, MIT Center for Ocean Engineering",
+   "field": "designfiction",
+   "sub": "vision",
+   "kind": "project",
+   "venue": "UN-Habitat roundtable on sustainable floating cities",
+   "source_url": "https://www.dezeen.com/2019/04/04/oceanix-city-floating-big-mit-united-nations/",
+   "idea_en": "Modular floating platforms for 10,000 people that grow with demand and rise with the sea.",
+   "idea_zh": "可容纳一万人的模块化浮动平台，按需扩展、随海面上升。",
+   "lenses": [
+    "city",
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://static-2026.dezeen.com/uploads/2019/04/oceanix-city-floating-big-un-habitat-mit_dezeen_hero.jpg",
+     "kind": "og",
+     "credit": "© Dezeen",
+     "licence": "© Dezeen, from the project page",
+     "source": "https://www.dezeen.com/2019/04/04/oceanix-city-floating-big-mit-united-nations/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "toyota-2020-woven-city",
+   "title": "Woven City",
+   "year": 2020,
+   "authors": "Toyota; Bjarke Ingels Group",
+   "field": "designfiction",
+   "sub": "vision",
+   "kind": "project",
+   "venue": "CES 2020",
+   "source_url": "https://pressroom.toyota.com/toyota-to-build-prototype-city-of-the-future/",
+   "idea_en": "A prototype city at the foot of Mount Fuji to test autonomous vehicles, robots and smart homes with real residents.",
+   "idea_zh": "富士山脚下的原型城市，让真实居民与自动驾驶、机器人和智能住宅一同接受测试。",
+   "lenses": [
+    "city",
+    "business"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://toyota-cms-media.s3.amazonaws.com/wp-content/uploads/2020/01/Aerial_v002_V3-1000x600.jpg",
+     "kind": "og",
+     "credit": "© Toyota USA Newsroom",
+     "licence": "© Toyota USA Newsroom, from the project page",
+     "source": "https://pressroom.toyota.com/toyota-to-build-prototype-city-of-the-future/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "lore-2021-telosa",
+   "title": "Telosa",
+   "year": 2021,
+   "authors": "Marc Lore; Bjarke Ingels Group",
+   "field": "designfiction",
+   "sub": "vision",
+   "kind": "project",
+   "venue": "Telosa",
+   "source_url": "https://cityoftelosa.com/",
+   "idea_en": "A planned desert city for five million people built on 'equitism', in which residents share the rising value of the land.",
+   "idea_zh": "为五百万人规划的沙漠新城，以“公平主义”为基础，居民共享土地增值。",
+   "lenses": [
+    "city",
+    "business"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://cityoftelosa.com/wp-content/uploads/2021/08/telosa-header-e1628849295347.png",
+     "kind": "og",
+     "credit": "© Telosa",
+     "licence": "© Telosa, from the project page",
+     "source": "https://cityoftelosa.com/"
+    }
+   ],
+   "verified": "page, wikipedia 2026-12-21"
+  },
+  {
+   "id": "architecture-2015-mars-ice-house",
+   "title": "Mars Ice House",
+   "year": 2015,
+   "authors": "Space Exploration Architecture (SEArch+), Clouds Architecture Office",
+   "field": "designfiction",
+   "sub": "vision",
+   "kind": "project",
+   "venue": "NASA 3D-Printed Habitat Challenge",
+   "source_url": "https://www.nasa.gov/technology/manufacturing-materials-3-d-printing/nasa-awards-top-three-design-finalists-in-3-d-printed-habitat-challenge",
+   "idea_en": "A Mars habitat 3D-printed from local ice, a translucent shell that shields settlers from radiation but lets in light.",
+   "idea_zh": "用火星本地冰 3D 打印的栖居所：半透明外壳挡住辐射又透进阳光。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.nasa.gov/wp-content/uploads/2022/04/mars-ice-house_dusk_02_high_res_0.jpg",
+     "kind": "og",
+     "credit": "© NASA",
+     "licence": "© NASA, from the project page",
+     "source": "https://www.nasa.gov/technology/manufacturing-materials-3-d-printing/nasa-awards-top-three-design-finalists-in-3-d-printed-habitat-challenge/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "bjarke-ingels-2017-mars-science-city",
+   "title": "Mars Science City",
+   "year": 2017,
+   "authors": "Bjarke Ingels Group; Mohammed bin Rashid Space Centre",
+   "field": "designfiction",
+   "sub": "vision",
+   "kind": "project",
+   "venue": "Dubai",
+   "source_url": "https://www.archdaily.com/880528/uae-announces-140-dollars-million-big-designed-mars-science-city",
+   "idea_en": "Domed laboratories in the Dubai desert to simulate life on Mars, part of the UAE's plan for a Martian city by 2117.",
+   "idea_zh": "在迪拜沙漠中模拟火星生活的穹顶实验室，属于阿联酋“2117 年火星城市”计划。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://images.adsttc.com/media/images/59cb/ba4b/b22e/383c/4000/0035/large_jpg/Mars_Science_City2.jpg?1506523718",
+     "kind": "og",
+     "credit": "© ArchDaily",
+     "licence": "© ArchDaily, from the project page",
+     "source": "https://www.archdaily.com/880528/uae-announces-140-dollars-million-big-designed-mars-science-city"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "skidmore-2019-moon-village",
+   "title": "Moon Village",
+   "year": 2019,
+   "authors": "Skidmore, Owings & Merrill; European Space Agency; MIT",
+   "field": "designfiction",
+   "sub": "vision",
+   "kind": "project",
+   "venue": "SOM / ESA",
+   "source_url": "https://www.archdaily.com/914813/som-unveils-vision-for-first-human-settlement-on-the-moon",
+   "idea_en": "A masterplan for the first permanent lunar settlement on the rim of Shackleton Crater, with inflatable modules and ice-mining.",
+   "idea_zh": "在沙克尔顿陨石坑边缘建立首个永久月球聚落的总体规划：充气舱体与冰矿开采。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://images.adsttc.com/media/images/5cad/e9ad/284d/d1e5/fc00/000f/large_jpg/moonvillage_earth_som-slashcube-gmbh_01.jpg?1554901417",
+     "kind": "og",
+     "credit": "© ArchDaily",
+     "licence": "© ArchDaily, from the project page",
+     "source": "https://www.archdaily.com/914813/som-unveils-vision-for-first-human-settlement-on-the-moon"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "victor-2017-dynamicland",
+   "title": "Dynamicland",
+   "year": 2017,
+   "authors": "Bret Victor, with Luke Iannini, Toby Schachman, Josh Horowitz",
+   "field": "designfiction",
+   "sub": "vision",
+   "kind": "project",
+   "venue": "Dynamicland, Oakland",
+   "source_url": "https://dynamicland.org/",
+   "idea_en": "A building that is the computer: people program together with paper, pens and projectors instead of personal screens.",
+   "idea_zh": "整座建筑就是计算机：人们用纸、笔和投影一起编程，而不是各自盯着屏幕。",
+   "modes": [
+    "enacting"
+   ],
+   "lenses": [
+    "hci"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://dynamicland.org/2024/Front_shelf/8c7c199d7fe30d0b695537dcb6d7a702.jpg",
+     "kind": "og",
+     "credit": "© dynamicland.org",
+     "licence": "© dynamicland.org, from the project page",
+     "source": "https://dynamicland.org/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "ishii-1997-tangible-bits-towards-seamless",
+   "title": "Tangible Bits: Towards Seamless Interfaces between People, Bits and Atoms",
+   "year": 1997,
+   "authors": "Hiroshi Ishii, Brygg Ullmer",
+   "field": "designfiction",
+   "sub": "vision",
+   "kind": "paper",
+   "venue": "CHI 1997",
+   "source_url": "",
+   "idea_en": "A vision of computing in which digital information takes physical form that people can grasp and handle.",
+   "idea_zh": "一种计算愿景：数字信息获得可以被抓握、操控的物理形态。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1145/258549.258715",
+    "arxiv": "",
+    "venue": "CHI 1997",
+    "title": "Tangible Bits: Towards Seamless Interfaces between People, Bits and Atoms",
+    "url": "https://doi.org/10.1145/258549.258715"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "ishii-2012-radical-atoms-beyond-tangible",
+   "title": "Radical Atoms: Beyond Tangible Bits, Toward Transformable Materials",
+   "year": 2012,
+   "authors": "Hiroshi Ishii, Dávid Lakatos, Leonardo Bonanni, Jean-Baptiste Labrune",
+   "field": "designfiction",
+   "sub": "vision",
+   "kind": "paper",
+   "venue": "Interactions",
+   "source_url": "",
+   "idea_en": "Imagines future materials that change shape and properties on command, so that computation becomes physically malleable.",
+   "idea_zh": "设想未来材料能按指令改变形状与性质，让计算本身变得可塑。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1145/2065327.2065337",
+    "arxiv": "",
+    "venue": "Interactions",
+    "title": "Radical Atoms: Beyond Tangible Bits, Toward Transformable Materials",
+    "url": "https://doi.org/10.1145/2065327.2065337"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "follmer-2013-inform-dynamic-physical-affordances",
+   "title": "inFORM: Dynamic Physical Affordances and Constraints through Shape and Object Actuation",
+   "year": 2013,
+   "authors": "Sean Follmer, Daniel Leithinger, Alex Olwal, Akimitsu Hogge, Hiroshi Ishii",
+   "field": "designfiction",
+   "sub": "vision",
+   "kind": "paper",
+   "venue": "UIST 2013",
+   "source_url": "",
+   "idea_en": "A table of motorised pins that reshapes itself, a working prototype of the shape-changing interfaces of Radical Atoms.",
+   "idea_zh": "由电动针阵组成、能自我变形的桌面，是“激进原子”中变形界面的可运行原型。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1145/2501988.2502032",
+    "arxiv": "",
+    "venue": "UIST 2013",
+    "title": "inFORM: Dynamic Physical Affordances and Constraints through Shape and Object Actuation",
+    "url": "https://doi.org/10.1145/2501988.2502032"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "auger-2004-iso-phone",
+   "title": "Iso-phone",
+   "year": 2004,
+   "authors": "James Auger, Jimmy Loizeau, Stefan Agamanolis",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "artefact",
+   "venue": "Media Lab Europe; Prix Ars Electronica",
+   "source_url": "https://web.media.mit.edu/~stefan/hc/projects/isophone",
+   "idea_en": "A telephone combined with a flotation tank that cuts out every other sense, so a call becomes pure attention.",
+   "idea_zh": "电话与漂浮舱的结合，屏蔽其他一切感官，让通话只剩纯粹的专注。",
+   "lenses": [
+    "hci"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://web.media.mit.edu/~stefan/hc/projects/isophone/isophone.tank.1.jpg",
+     "kind": "og",
+     "credit": "© web.media.mit.edu",
+     "licence": "© web.media.mit.edu, from the project page",
+     "source": "https://web.media.mit.edu/~stefan/hc/projects/isophone/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "drift-2006-fragile-future",
+   "title": "Fragile Future",
+   "year": 2006,
+   "authors": "Studio Drift (Lonneke Gordijn, Ralph Nauta)",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "project",
+   "venue": "Design Academy Eindhoven",
+   "source_url": "https://studiodrift.com/work/fragile-future/",
+   "idea_en": "Real dandelion seed heads glued onto LEDs on a bronze circuit, a light sculpture about nature and technology growing together.",
+   "idea_zh": "把真实的蒲公英种子球粘在青铜电路上的 LED 上，关于自然与技术共生的光雕塑。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://studiodrift.com/wp-content/uploads/2021/02/FragileFuture_StudioDrift_CidadeMatarazzo_Brazil1.jpeg",
+     "kind": "og",
+     "credit": "© Studio Drift",
+     "licence": "© Studio Drift, from the project page",
+     "source": "https://studiodrift.com/work/fragile-future/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "lehanneur-2008-local-river",
+   "title": "Local River",
+   "year": 2008,
+   "authors": "Mathieu Lehanneur, Anthony van den Bossche",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "artefact",
+   "venue": "Artists Space, New York",
+   "source_url": "https://www.dezeen.com/2008/04/07/local-river-by-mathieu-lehanneur/",
+   "idea_en": "A living-room aquarium-fridge that breeds fish to eat and grows vegetables on their waste, for radically local food.",
+   "idea_zh": "一台客厅里的“冰箱鱼缸”：养鱼来吃，并用鱼的排泄物种菜，实现极致的本地食物。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://static-2026.dezeen.com/uploads/2008/04/local-river-small-x-2.jpg",
+     "kind": "og",
+     "credit": "© Dezeen",
+     "licence": "© Dezeen, from the project page",
+     "source": "https://www.dezeen.com/2008/04/07/local-river-by-mathieu-lehanneur/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "pell-2008-center-postnatural-history",
+   "title": "Center for PostNatural History",
+   "year": 2008,
+   "authors": "Richard Pell",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "project",
+   "venue": "Pittsburgh",
+   "source_url": "https://postnatural.org/",
+   "idea_en": "A museum of organisms deliberately altered by people, from lab mice to glowing fish, as the natural history of the future.",
+   "idea_zh": "一座展示被人类刻意改造之生物的博物馆，从实验鼠到荧光鱼，作为未来的自然史。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://freight.cargo.site/w/1000/i/P1561780140117408608321723928893/CPNH-portrait-22inch_crop_minusme_vsm.jpg",
+     "kind": "og",
+     "credit": "© postnatural.org",
+     "licence": "© postnatural.org, from the project page",
+     "source": "https://postnatural.org/"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Front_of_Center_for_Postnatural_History.jpg/1280px-Front_of_Center_for_Postnatural_History.jpg",
+     "kind": "photo",
+     "credit": "Econterms",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Front_of_Center_for_Postnatural_History.jpg"
+    }
+   ],
+   "verified": "page, wikipedia 2026-12-21"
+  },
+  {
+   "id": "haque-2009-natural-fuse",
+   "title": "Natural Fuse",
+   "year": 2009,
+   "authors": "Usman Haque",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "project",
+   "venue": "Architectural League of New York (Toward the Sentient City)",
+   "source_url": "https://haque.co.uk/work/natural-fuse/",
+   "idea_en": "Plant-powered sockets networked together: if the community overspends its carbon budget, a plant somewhere is killed.",
+   "idea_zh": "联网的“植物保险丝”插座：一旦社区超出碳预算，网络中某株植物就会被杀死。",
+   "modes": [
+    "enacting"
+   ],
+   "lenses": [
+    "ecology",
+    "city"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://haque.co.uk/s/natural-fuse.jpg",
+     "kind": "og",
+     "credit": "© Usman Haque",
+     "licence": "© Usman Haque, from the project page",
+     "source": "https://haque.co.uk/work/natural-fuse/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "dunne-2010-between-reality-impossible",
+   "title": "Between Reality and the Impossible",
+   "year": 2010,
+   "authors": "Anthony Dunne, Fiona Raby",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "exhibition",
+   "venue": "Biennale Internationale Design Saint-Étienne",
+   "source_url": "https://researchonline.rca.ac.uk/1062/",
+   "idea_en": "Nine staged scenarios, including Foragers and Ethiculators, placed between the real and the impossible to open debate on futures.",
+   "idea_zh": "九个布景化的情境（含“觅食者”“伦理计算器”），置于现实与不可能之间，以引发关于未来的讨论。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://researchonline.rca.ac.uk/style/images/minus.png",
+     "kind": "og",
+     "credit": "© researchonline.rca.ac.uk",
+     "licence": "© researchonline.rca.ac.uk, from the project page",
+     "source": "https://researchonline.rca.ac.uk/1062/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "gastronomy-2011-smog-tasting",
+   "title": "Smog Tasting",
+   "year": 2011,
+   "authors": "Center for Genomic Gastronomy (Zack Denfeld, Cathrine Kramer)",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "project",
+   "venue": "Food Lab Bangalore, Srishti School of Art, Design & Technology",
+   "source_url": "https://genomicgastronomy.com/work/2011-2/smog-tasting/",
+   "idea_en": "Meringues whipped in polluted city air so people can taste smog, turning air quality into something eaten.",
+   "idea_zh": "在受污染的城市空气中打发蛋白霜，让人尝到雾霾，把空气质量变成可以吃的东西。",
+   "modes": [
+    "enacting"
+   ],
+   "lenses": [
+    "ecology",
+    "city"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://genomicgastronomy.com/wp-content/uploads/2012/07/CGG-smogTasting-web-620x465.jpg",
+     "kind": "og",
+     "credit": "© genomicgastronomy.com",
+     "licence": "© genomicgastronomy.com, from the project page",
+     "source": "https://genomicgastronomy.com/work/2011-2/smog-tasting/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "mcrae-2011-swallowable-parfum",
+   "title": "Swallowable Parfum",
+   "year": 2011,
+   "authors": "Lucy McRae, Sheref Mansy",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "project",
+   "venue": "Lucy McRae",
+   "source_url": "https://www.lucymcrae.net/",
+   "idea_en": "A capsule whose fragrant molecules are excreted through the skin, so the body itself becomes the perfume.",
+   "idea_zh": "一种胶囊，其香味分子经皮肤排出，让身体本身成为香水。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "http://static1.squarespace.com/static/59070617ebbd1a679b87f1de/t/5f6df674cc754242cf53a74f/1601042047089/LucyMcRae_Solitary+Survival+Raft.jpg?format=1500w",
+     "kind": "og",
+     "credit": "© Lucy McRae",
+     "licence": "© Lucy McRae, from the project page",
+     "source": "https://www.lucymcrae.net/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "oxman-2013-silk-pavilion",
+   "title": "Silk Pavilion",
+   "year": 2013,
+   "authors": "Neri Oxman, Mediated Matter Group (MIT Media Lab)",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "artefact",
+   "venue": "MIT Media Lab",
+   "source_url": "",
+   "idea_en": "A dome spun by 6,500 silkworms over a robot-woven frame: a model of buildings made with living organisms.",
+   "idea_zh": "由六千五百条蚕在机器人编织的骨架上吐丝而成的穹顶：一种与生物共建建筑的模型。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "superflux-2013-dynamic-genetics-vs-mann",
+   "title": "Dynamic Genetics vs. Mann",
+   "year": 2013,
+   "authors": "Superflux (Anab Jain, Jon Ardern)",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "artefact",
+   "venue": "Royal College of Art Design Interactions; Studiolab",
+   "source_url": "https://superflux.in/index.php/work/dynamic-genetics-vs-mann-essay/",
+   "idea_en": "Court evidence from a near-future patent case against a man who took black-market gene therapy containing patented DNA.",
+   "idea_zh": "一场近未来专利诉讼的呈堂证物：被告因使用含有专利 DNA 的黑市基因疗法而被起诉。",
+   "lenses": [
+    "bio",
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://superflux.in/img/2017/01/5-method1.jpg",
+     "kind": "og",
+     "credit": "© Superflux",
+     "licence": "© Superflux, from the project page",
+     "source": "https://superflux.in/work/dynamic-genetics-vs-mann-essay/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "quante-2014-bureau-linguistical-reality",
+   "title": "Bureau of Linguistical Reality",
+   "year": 2014,
+   "authors": "Heidi Quante, Alicia Escott",
+   "field": "experiential",
+   "sub": "xf",
+   "kind": "project",
+   "venue": "Bureau of Linguistical Reality",
+   "source_url": "https://www.bureauoflinguisticalreality.com/",
+   "idea_en": "A participatory bureau that coins new words, such as 'shadowtime', for feelings the climate crisis has no language for yet.",
+   "idea_zh": "一个参与式“语言局”，为气候危机带来但尚无词可表达的感受造新词，如“shadowtime（影子时间）”。",
+   "modes": [
+    "sharing"
+   ],
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://bureauoflinguisticalreality.com/wp-content/uploads/2018/01/quieseed_front.jpg?w=317&h=239&crop=1",
+     "kind": "og",
+     "credit": "© The Bureau of Linguistical Reality",
+     "licence": "© The Bureau of Linguistical Reality, from the project page",
+     "source": "https://bureauoflinguisticalreality.com/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "revell-2015-haunted-machines",
+   "title": "Haunted Machines",
+   "year": 2015,
+   "authors": "Tobias Revell, Natalie Kane",
+   "field": "speculative",
+   "sub": "after",
+   "kind": "project",
+   "venue": "FutureEverything, Manchester",
+   "source_url": "https://www.northernsoul.me.uk/haunted-machines-futureeverything/",
+   "idea_en": "A curatorial project on the magic and ghost stories that shape how people imagine networked technology and its futures.",
+   "idea_zh": "一个策展研究项目，关注魔法与鬼故事如何塑造人们对网络技术及其未来的想象。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.northernsoul.me.uk/wp-content/uploads/2015/03/Natalie-Kane-2-300x225.jpg",
+     "kind": "og",
+     "credit": "© Northern Soul",
+     "licence": "© Northern Soul, from the project page",
+     "source": "https://www.northernsoul.me.uk/haunted-machines-futureeverything/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "roosegaarde-2015-smog-free-tower",
+   "title": "Smog Free Tower",
+   "year": 2015,
+   "authors": "Studio Roosegaarde (Daan Roosegaarde)",
+   "field": "speculative",
+   "sub": "after",
+   "kind": "artefact",
+   "venue": "Rotterdam",
+   "source_url": "https://www.studioroosegaarde.net/project/smog-free-tower",
+   "idea_en": "A seven-metre tower that vacuums smog from city air and presses the particles into rings, touring polluted cities.",
+   "idea_zh": "一座七米高的塔，从城市空气中吸走雾霾，并把颗粒压制成戒指，巡回于污染城市。",
+   "lenses": [
+    "ecology",
+    "city"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://cdn.prod.website-files.com/6683beecb76948bee8843558/66f2df040d92850ad0c9b37f_05_Smog%20Free%20Project_Rotterdam_NL_photocredits%20-%20Willem%20de%20Kam.avif",
+     "kind": "og",
+     "credit": "© studioroosegaarde.net",
+     "licence": "© studioroosegaarde.net, from the project page",
+     "source": "https://www.studioroosegaarde.net/project/smog-free-tower"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "oxman-2016-vespers",
+   "title": "Vespers",
+   "year": 2016,
+   "authors": "Neri Oxman, Mediated Matter Group, with Stratasys",
+   "field": "speculative",
+   "sub": "after",
+   "kind": "artefact",
+   "venue": "The New Ancient; Design Museum, London (Fear and Love)",
+   "source_url": "https://www.media.mit.edu/projects/vespers/overview/",
+   "idea_en": "Fifteen 3D-printed death masks moving from cultural artefact to living mask hosting engineered microbes.",
+   "idea_zh": "十五件 3D 打印的死亡面具，从文化器物过渡到承载工程微生物的“活面具”。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://dam-prod.media.mit.edu/thumb/2016/12/13/33_Mask_5_close_notext.jpg.1400x1400.jpg",
+     "kind": "og",
+     "credit": "© MIT Media Lab",
+     "licence": "© MIT Media Lab, from the project page",
+     "source": "https://www.media.mit.edu/projects/vespers/overview/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "young-2017-renderlands",
+   "title": "Renderlands",
+   "year": 2017,
+   "authors": "Liam Young",
+   "field": "speculative",
+   "sub": "after",
+   "kind": "film",
+   "venue": "Liam Young",
+   "source_url": "https://liamyoung.org/",
+   "idea_en": "A film shot with render-farm workers in India who build the digital futures of Hollywood and architecture firms.",
+   "idea_zh": "一部与印度渲染农场工人合作的影片：他们为好莱坞与建筑事务所制造数字未来。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "Liam Young",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "drift-2017-franchise-freedom",
+   "title": "Franchise Freedom",
+   "year": 2017,
+   "authors": "Studio Drift (Lonneke Gordijn, Ralph Nauta)",
+   "field": "speculative",
+   "sub": "after",
+   "kind": "project",
+   "venue": "Art Basel Miami Beach; Pace Gallery",
+   "source_url": "https://studiodrift.com/work/franchise-freedom/",
+   "idea_en": "Three hundred drones flying as a starling murmuration, a choreography of autonomy and freedom between nature and machines.",
+   "idea_zh": "三百架无人机如椋鸟群般飞行，在自然与机器之间编排自主与自由。",
+   "lenses": [
+    "ai",
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://studiodrift.com/wp-content/uploads/2022/02/1.-Studio-Drift_Franchise-Freedom_ABurning-Man-Festival_USA_2018_Rahi-Rezvani.jpg",
+     "kind": "og",
+     "credit": "© Studio Drift",
+     "licence": "© Studio Drift, from the project page",
+     "source": "https://studiodrift.com/work/franchise-freedom/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "young-2019-machine-landscapes-architectures-post",
+   "title": "Machine Landscapes: Architectures of the Post-Anthropocene",
+   "year": 2019,
+   "authors": "Liam Young (guest editor)",
+   "field": "speculative",
+   "sub": "after",
+   "kind": "journal",
+   "venue": "Architectural Design (AD), vol. 89, no. 1",
+   "source_url": "",
+   "idea_en": "An issue on data centres, ports and mines built for machines rather than people, the landscapes of an automated planet.",
+   "idea_zh": "一期关于为机器而非为人而建之场所（数据中心、港口、矿山）的专刊，描绘自动化星球的景观。",
+   "lenses": [
+    "ai",
+    "city"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "mvrdv-2001-pig-city",
+   "title": "Pig City",
+   "year": 2001,
+   "authors": "MVRDV",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "artefact",
+   "venue": "Stroom, The Hague",
+   "source_url": "https://www.mvrdv.com/projects/134/pig-city",
+   "idea_en": "Organic pig farms stacked into towers so the Netherlands can feed itself on less land: a provocation on food space.",
+   "idea_zh": "把有机养猪场叠成高塔，让荷兰在更少土地上自给：一个关于食物空间的挑衅。",
+   "lenses": [
+    "city",
+    "ecology"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "MVRDV",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "golan-2020-climate-clock",
+   "title": "Climate Clock",
+   "year": 2020,
+   "authors": "Gan Golan, Andrew Boyd",
+   "field": "speculative",
+   "sub": "after",
+   "kind": "artefact",
+   "venue": "Metronome, Union Square, New York",
+   "source_url": "https://climateclock.world/",
+   "idea_en": "A public clock counting down the years left before the 1.5 °C carbon budget is spent.",
+   "idea_zh": "一座公共时钟，倒数距离 1.5°C 碳预算耗尽还剩多少年。",
+   "modes": [
+    "sharing"
+   ],
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page, wikipedia 2026-12-21",
+   "_check": {
+    "page_title": "Climate Clock",
+    "ol": null,
+    "wiki": {
+     "title": "Climate Clock",
+     "year": null,
+     "description": "Public countdown of time until 1.5°C of global warming"
+    }
+   }
+  },
+  {
+   "id": "sebeok-1981-human-interference-task-force",
+   "title": "Human Interference Task Force",
+   "year": 1981,
+   "authors": "Thomas Sebeok et al. (for the US Department of Energy and Bechtel)",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "US Department of Energy",
+   "source_url": "https://en.wikipedia.org/wiki/Human_Interference_Task_Force",
+   "idea_en": "Engineers, linguists and anthropologists asked how to warn people 10,000 years from now away from buried nuclear waste.",
+   "idea_zh": "工程师、语言学家与人类学家共同追问：如何警告一万年后的人远离掩埋的核废料。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Human Interference Task Force",
+     "year": null,
+     "description": "Task Force convened on behalf of the U.S. Department of Energy"
+    }
+   }
+  },
+  {
+   "id": "bastide-1984-ray-cat",
+   "title": "Ray cat",
+   "year": 1984,
+   "authors": "Françoise Bastide, Paolo Fabbri",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "project",
+   "venue": "Zeitschrift für Semiotik",
+   "source_url": "",
+   "idea_en": "Cats engineered to change colour near radiation, with songs and myths to carry the warning across millennia.",
+   "idea_zh": "经基因改造、在辐射附近会变色的猫，再配以歌谣与神话，把警告传递数千年。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "future-2009-signtific-lab",
+   "title": "Signtific Lab",
+   "year": 2009,
+   "authors": "Institute for the Future (Jane McGonigal, Kathi Vian et al.)",
+   "field": "experiential",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Institute for the Future",
+   "source_url": "https://legacy.iftf.org/our-work/people-technology/games/signtific-lab",
+   "idea_en": "A card game platform in which players forecast the futures of science and technology in 140-character ideas.",
+   "idea_zh": "一个卡牌游戏平台，玩家用 140 字以内的点子预测科学与技术的未来。",
+   "modes": [
+    "sharing"
+   ],
+   "lenses": [
+    "play"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "mcgonigal-2011-find-future-game",
+   "title": "Find the Future: The Game",
+   "year": 2011,
+   "authors": "Jane McGonigal, Natron Baxter, Playmatics",
+   "field": "experiential",
+   "sub": "games",
+   "kind": "game",
+   "venue": "New York Public Library",
+   "source_url": "https://www.fastcompany.com/1744095/jane-mcgonigal-find-future-new-york-public-library",
+   "idea_en": "An all-night game in which 500 players hunted library artefacts and wrote a book about the futures they would make.",
+   "idea_zh": "一场通宵游戏：五百名玩家在图书馆寻找文物，并合写一本关于他们将创造之未来的书。",
+   "modes": [
+    "sharing"
+   ],
+   "lenses": [
+    "play"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page(bot-wall) 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "eklund-2014-futurecoast",
+   "title": "FutureCoast",
+   "year": 2014,
+   "authors": "Ken Eklund, Sara Thacher",
+   "field": "experiential",
+   "sub": "games",
+   "kind": "game",
+   "venue": "National Science Foundation; Columbia University PoLAR",
+   "source_url": "https://web.archive.org/web/20191121134712/http://futurecoast.org:80/",
+   "idea_en": "Voicemails from climate-changed futures, recorded by players and hidden as 'chronofacts', form a collective cli-fi story.",
+   "idea_zh": "来自气候变化后未来的语音留言，由玩家录制、藏作“时光遗物”，拼成一部集体气候小说。",
+   "modes": [
+    "sharing"
+   ],
+   "lenses": [
+    "ecology",
+    "play"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "http://futurecoast.org/wp-content/themes/futurecoast/images/top-fold.png",
+     "kind": "og",
+     "credit": "© FutureCoast",
+     "licence": "© FutureCoast, from the project page (archived)",
+     "source": "https://web.archive.org/web/20191121134712/http://futurecoast.org:80/"
+    }
+   ],
+   "verified": "wayback, page 2026-12-21",
+   "_check": {
+    "page_title": "FutureCoast | Listen to your futures.",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "games-2018-eco",
+   "title": "Eco",
+   "year": 2018,
+   "authors": "Strange Loop Games",
+   "field": "experiential",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Strange Loop Games",
+   "source_url": "https://play.eco/",
+   "idea_en": "A multiplayer world where players must build a civilisation and stop a meteor without destroying the shared ecosystem.",
+   "idea_zh": "一个多人世界：玩家要建立文明、阻挡陨石，同时不能毁掉共享的生态系统。",
+   "lenses": [
+    "ecology",
+    "play"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "Eco",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "interactive-2019-en-roads",
+   "title": "En-ROADS",
+   "year": 2019,
+   "authors": "Climate Interactive, MIT Sloan Sustainability Initiative",
+   "field": "experiential",
+   "sub": "games",
+   "kind": "method",
+   "venue": "Climate Interactive",
+   "source_url": "https://www.climateinteractive.org/en-roads/",
+   "idea_en": "A climate-policy simulator in which groups move sliders for energy, land and carbon prices and see the warming that follows.",
+   "idea_zh": "一个气候政策模拟器：人们拖动能源、土地与碳价的滑块，当场看到相应的升温结果。",
+   "modes": [
+    "enacting"
+   ],
+   "lenses": [
+    "ecology",
+    "policy",
+    "play"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "En‑ROADS",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "collective-2016-last-job-earth",
+   "title": "The Last Job on Earth",
+   "year": 2016,
+   "authors": "Moth Collective; The Guardian",
+   "field": "experiential",
+   "sub": "worldbuilding",
+   "kind": "film",
+   "venue": "The Guardian",
+   "source_url": "https://motionographer.com/2016/02/17/the-last-job-on-earth",
+   "idea_en": "An animated short about Alice, who holds one of the last human jobs in a 99.99% automated world.",
+   "idea_zh": "一部动画短片：在 99.99% 自动化的世界里，Alice 做着最后几份人类工作之一。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://i0.wp.com/motionographer.com/wp-content/uploads/2016/02/vimeo_03_1000.jpg?fit=1000%2C562&quality=89&ssl=1",
+     "kind": "og",
+     "credit": "© Motionographer®",
+     "licence": "© Motionographer®, from the project page",
+     "source": "https://motionographer.com/2016/02/17/the-last-job-on-earth/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "ocasiocortez-2019-message-from-future-with",
+   "title": "A Message From the Future with Alexandria Ocasio-Cortez",
+   "year": 2019,
+   "authors": "Alexandria Ocasio-Cortez, Avi Lewis (writers); Molly Crabapple (illustrator); Kim Boekbinder, Jim Batt (directors)",
+   "field": "experiential",
+   "sub": "worldbuilding",
+   "kind": "film",
+   "venue": "The Intercept",
+   "source_url": "https://theintercept.com/2019/04/17/green-new-deal-short-film-alexandria-ocasio-cortez/",
+   "idea_en": "A painted short film narrated from a future in which the Green New Deal passed, looking back at how it happened.",
+   "idea_zh": "一部手绘短片，从“绿色新政”已通过的未来回望它如何实现。",
+   "lenses": [
+    "ecology",
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://theintercept.com/wp-content/uploads/2019/04/Ocasio-Cortez_GND_Crabapple-1555507968.png?fit=1440%2C789&w=1200&h=800",
+     "kind": "og",
+     "credit": "© The Intercept",
+     "licence": "© The Intercept, from the project page",
+     "source": "https://theintercept.com/2019/04/17/green-new-deal-short-film-alexandria-ocasio-cortez/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "gaver-2015-energy-babble",
+   "title": "Energy Babble",
+   "year": 2015,
+   "authors": "William Gaver, Mike Michael, Tobie Kerridge, Alex Wilkie, Andy Boucher, Liliana Ovalle, Matthew Plummer-Fernandez",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "CHI 2015",
+   "source_url": "",
+   "idea_en": "A talking radio-like device that babbles automated energy talk to community groups, probing how they debate energy futures.",
+   "idea_zh": "一台像收音机般“胡言乱语”的装置，向社区团体播报自动生成的能源话语，探问他们如何讨论能源未来。",
+   "lenses": [
+    "hci",
+    "ecology"
+   ],
+   "paper": {
+    "doi": "10.1145/2702123.2702546",
+    "arxiv": "",
+    "venue": "CHI 2015",
+    "title": "Energy Babble",
+    "url": "https://doi.org/10.1145/2702123.2702546"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "disalvo-2012-spectacles-tropes-speculative-design",
+   "title": "Spectacles and Tropes: Speculative Design and Contemporary Food Cultures",
+   "year": 2012,
+   "authors": "Carl DiSalvo",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "Fibreculture Journal 20",
+   "source_url": "https://twenty.fibreculturejournal.org/2012/06/19/fcj-142-spectacles-and-tropes-speculative-design-and-contemporary-food-cultures/",
+   "idea_en": "Reads speculative food projects as spectacles and tropes that let publics confront possible futures of eating.",
+   "idea_zh": "把思辨食物设计读作“奇观”与“修辞”，让公众直面饮食的可能未来。",
+   "lenses": [
+    "hci"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "Spectacles and Tropes: Speculative Design and Contemporary Food Cultures — The Fibreculture Journal",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "lindley-2016-peer-review-design-fiction",
+   "title": "Peer Review and Design Fiction: \"Honestly, They're Not Just Made Up\"",
+   "year": 2016,
+   "authors": "Joseph Lindley, Paul Coulton",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "CHI 2016 Extended Abstracts",
+   "source_url": "",
+   "idea_en": "Proposes reviewing design fictions as research by peers, asking what makes an imagined artefact credible knowledge.",
+   "idea_zh": "提出像审稿一样评审设计虚构，追问是什么让一件想象中的物件成为可信的知识。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1145/2851581.2892568",
+    "arxiv": "",
+    "venue": "CHI 2016 Extended Abstracts",
+    "title": "Peer Review and Design Fiction: \"Honestly, They're Not Just Made Up\"",
+    "url": "https://doi.org/10.1145/2851581.2892568"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "sndergaard-2016-periodshare-bloody-design-fiction",
+   "title": "PeriodShare: A Bloody Design Fiction",
+   "year": 2016,
+   "authors": "Marie Louise Juul Søndergaard, Lone Koefoed Hansen",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "NordiCHI 2016",
+   "source_url": "",
+   "idea_en": "A fictional menstrual cup that posts period data to social media, satirising the quantified, shared female body.",
+   "idea_zh": "一只虚构的月经杯，会把经期数据发到社交媒体，讽刺被量化、被分享的女性身体。",
+   "lenses": [
+    "hci",
+    "feminist"
+   ],
+   "paper": {
+    "doi": "10.1145/2971485.2996748",
+    "arxiv": "",
+    "venue": "NordiCHI 2016",
+    "title": "PeriodShare: A Bloody Design Fiction",
+    "url": "https://doi.org/10.1145/2971485.2996748"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kirk-2016-ritual-machines-i-ii",
+   "title": "Ritual Machines I & II: Making Technology at Home",
+   "year": 2016,
+   "authors": "David S. Kirk, David Chatting, Paulina Yurman, Jo-Anne Bichard",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "CHI 2016",
+   "source_url": "",
+   "idea_en": "Two domestic devices that invent new household rituals, speculating how technology could mark time and transition at home.",
+   "idea_zh": "两件家用装置发明了新的家庭仪式，思辨技术如何在家中标记时间与转变。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1145/2858036.2858424",
+    "arxiv": "",
+    "venue": "CHI 2016",
+    "title": "Ritual Machines I & II: Making Technology at Home",
+    "url": "https://doi.org/10.1145/2858036.2858424"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "wakkary-2017-morse-things-design-inquiry",
+   "title": "Morse Things: A Design Inquiry into the Gap Between Things and Us",
+   "year": 2017,
+   "authors": "Ron Wakkary, Doenja Oogjes, Sabrina Hauser, Henry Lin, Cheng Cao, Leo Ma, Tijs Duel",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "DIS 2017",
+   "source_url": "",
+   "idea_en": "Ceramic bowls and cups that talk to each other in Morse code, imagining networked things with lives apart from people.",
+   "idea_zh": "以摩尔斯电码彼此交谈的陶瓷碗杯，想象拥有独立于人的生活的联网物。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1145/3064663.3064734",
+    "arxiv": "",
+    "venue": "DIS 2017",
+    "title": "Morse Things: A Design Inquiry into the Gap Between Things and Us",
+    "url": "https://doi.org/10.1145/3064663.3064734"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "pierce-2017-dark-clouds-io-crystal",
+   "title": "Dark Clouds, Io&#!+, and [Crystal Ball Emoji]: Projecting Network Anxieties with Alternative Design Metaphors",
+   "year": 2017,
+   "authors": "James Pierce, Carl DiSalvo",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "DIS 2017",
+   "source_url": "",
+   "idea_en": "Design concepts that make networked devices' hidden behaviours felt, through metaphors of weather, curses and fortune-telling.",
+   "idea_zh": "以天气、诅咒与占卜为隐喻的设计概念，让联网设备的隐秘行为被感知。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1145/3064663.3064795",
+    "arxiv": "",
+    "venue": "DIS 2017",
+    "title": "Dark Clouds, Io&#!+, and [Crystal Ball Emoji]: Projecting Network Anxieties with Alternative Design Metaphors",
+    "url": "https://doi.org/10.1145/3064663.3064795"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "pschetz-2017-bitbarista-exploring-perceptions-data",
+   "title": "Bitbarista: Exploring Perceptions of Data Transactions in the Internet of Things",
+   "year": 2017,
+   "authors": "Larissa Pschetz, Ella Tallyn, Rory Gianni, Chris Speed",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "CHI 2017",
+   "source_url": "",
+   "idea_en": "A blockchain coffee machine that trades customers' data for coffee, staging the autonomous economic things of the future.",
+   "idea_zh": "一台用区块链运作、以顾客数据换咖啡的咖啡机，演示未来自主经济之物。",
+   "lenses": [
+    "hci",
+    "business"
+   ],
+   "paper": {
+    "doi": "10.1145/3025453.3025878",
+    "arxiv": "",
+    "venue": "CHI 2017",
+    "title": "Bitbarista: Exploring Perceptions of Data Transactions in the Internet of Things",
+    "url": "https://doi.org/10.1145/3025453.3025878"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "blythe-2017-research-fiction-storytelling-plot",
+   "title": "Research Fiction: Storytelling, Plot and Design",
+   "year": 2017,
+   "authors": "Mark Blythe",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "CHI 2017",
+   "source_url": "",
+   "idea_en": "Uses the basic plots of storytelling to analyse and write the fictions that HCI research tells about the future.",
+   "idea_zh": "借用讲故事的基本情节，分析并撰写 HCI 研究讲述的关于未来的虚构。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1145/3025453.3026023",
+    "arxiv": "",
+    "venue": "CHI 2017",
+    "title": "Research Fiction: Storytelling, Plot and Design",
+    "url": "https://doi.org/10.1145/3025453.3026023"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "pierce-2018-addressing-network-anxieties-with",
+   "title": "Addressing Network Anxieties with Alternative Design Metaphors",
+   "year": 2018,
+   "authors": "James Pierce, Carl DiSalvo",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "CHI 2018",
+   "source_url": "",
+   "idea_en": "Proposes designed devices such as a 'smoke detector' for data leaks, imagining networked homes that show their own risks.",
+   "idea_zh": "提出数据泄漏“烟雾报警器”等设计，想象能显示自身风险的联网家庭。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1145/3173574.3174123",
+    "arxiv": "",
+    "venue": "CHI 2018",
+    "title": "Addressing Network Anxieties with Alternative Design Metaphors",
+    "url": "https://doi.org/10.1145/3173574.3174123"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "lindley-2018-turning-philosophy-with-speculative",
+   "title": "Turning Philosophy with a Speculative Lathe: Object-Oriented Ontology, Carpentry, and Design Fiction",
+   "year": 2018,
+   "authors": "Joseph Lindley, Paul Coulton, Haider Ali Akmal",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "DRS 2018",
+   "source_url": "",
+   "idea_en": "Builds design fictions of Internet of Things devices as philosophical 'carpentry', to ask what things experience.",
+   "idea_zh": "把物联网设计虚构当作哲学的“木工”，追问物自身经验到了什么。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.21606/drs.2018.327",
+    "arxiv": "",
+    "venue": "DRS 2018",
+    "title": "Turning Philosophy with a Speculative Lathe: Object-Oriented Ontology, Carpentry, and Design Fiction",
+    "url": "https://doi.org/10.21606/drs.2018.327"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "desjardins-2019-alternative-avenues-iot-designing",
+   "title": "Alternative Avenues for IoT: Designing with Non-Stereotypical Homes",
+   "year": 2019,
+   "authors": "Audrey Desjardins, Jeremy E. Viny, Cayla Key, Nouela Johnston",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "CHI 2019",
+   "source_url": "",
+   "idea_en": "Speculative IoT devices for vans, boats and shared houses, opening smart-home futures beyond the suburban family.",
+   "idea_zh": "为房车、船屋与合租房设计的思辨物联网装置，把智能家居的未来扩展到郊区核心家庭之外。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1145/3290605.3300581",
+    "arxiv": "",
+    "venue": "CHI 2019",
+    "title": "Alternative Avenues for IoT: Designing with Non-Stereotypical Homes",
+    "url": "https://doi.org/10.1145/3290605.3300581"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kozubaev-2019-spaces-traces-implications-smart",
+   "title": "Spaces and Traces: Implications of Smart Technology in Public Housing",
+   "year": 2019,
+   "authors": "Sandjar Kozubaev, Fernando Rochaix, Carl DiSalvo, Christopher A. Le Dantec",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "CHI 2019",
+   "source_url": "",
+   "idea_en": "Design fictions of smart public housing, discussed with residents, show how sensors could become tools of control.",
+   "idea_zh": "与居民讨论智能公共住房的设计虚构，揭示传感器如何可能沦为控制工具。",
+   "lenses": [
+    "hci",
+    "city",
+    "policy"
+   ],
+   "paper": {
+    "doi": "10.1145/3290605.3300669",
+    "arxiv": "",
+    "venue": "CHI 2019",
+    "title": "Spaces and Traces: Implications of Smart Technology in Public Housing",
+    "url": "https://doi.org/10.1145/3290605.3300669"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "oleary-2019-who-gets-future-race",
+   "title": "Who Gets to Future? Race, Representation, and Design Methods in Africatown",
+   "year": 2019,
+   "authors": "Jasper Tran O'Leary, Sara Zewde, Jennifer Mankoff, Daniela K. Rosner",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "CHI 2019",
+   "source_url": "",
+   "idea_en": "With residents of Africatown, Alabama, asks whose futures design methods represent and how Black communities can author their own.",
+   "idea_zh": "与阿拉巴马州 Africatown 的居民一起追问：设计方法代表的是谁的未来，黑人社区如何书写自己的未来。",
+   "lenses": [
+    "hci",
+    "black"
+   ],
+   "paper": {
+    "doi": "10.1145/3290605.3300791",
+    "arxiv": "",
+    "venue": "CHI 2019",
+    "title": "Who Gets to Future? Race, Representation, and Design Methods in Africatown",
+    "url": "https://doi.org/10.1145/3290605.3300791"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "andersen-2019-magic-machine-workshops-making",
+   "title": "The Magic Machine Workshops: Making Personal Design Knowledge",
+   "year": 2019,
+   "authors": "Kristina Andersen, Ron Wakkary",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "CHI 2019",
+   "source_url": "",
+   "idea_en": "Workshops in which people build impossible 'magic machines' from scrap materials to articulate the futures they desire.",
+   "idea_zh": "参与者用废旧材料制作不可能的“魔法机器”，借此说出自己渴望的未来。",
+   "modes": [
+    "enacting"
+   ],
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1145/3290605.3300342",
+    "arxiv": "",
+    "venue": "CHI 2019",
+    "title": "The Magic Machine Workshops: Making Personal Design Knowledge",
+    "url": "https://doi.org/10.1145/3290605.3300342"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "stead-2019-spimes-not-things-creating",
+   "title": "Spimes Not Things: Creating a Design Manifesto for a Sustainable Internet of Things",
+   "year": 2019,
+   "authors": "Michael Stead, Paul Coulton, Joseph Lindley",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "The Design Journal",
+   "source_url": "",
+   "idea_en": "Builds on Sterling's spimes to set out a manifesto for IoT products that track and manage their own lifecycles.",
+   "idea_zh": "沿用 Sterling 的“spime”概念，为能追踪与管理自身生命周期的物联网产品写下宣言。",
+   "lenses": [
+    "hci",
+    "ecology"
+   ],
+   "paper": {
+    "doi": "10.1080/14606925.2019.1594936",
+    "arxiv": "",
+    "venue": "The Design Journal",
+    "title": "Spimes Not Things: Creating a Design Manifesto for a Sustainable Internet of Things",
+    "url": "https://doi.org/10.1080/14606925.2019.1594936"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "wong-2020-infrastructural-speculations-tactics-designing",
+   "title": "Infrastructural Speculations: Tactics for Designing and Interrogating Lifeworlds",
+   "year": 2020,
+   "authors": "Richmond Y. Wong, Vera Khovanskaya, Sarah E. Fox, Nick Merrill, Phoebe Sengers",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "CHI 2020",
+   "source_url": "",
+   "idea_en": "Shifts speculative design from single artefacts to the infrastructures, labour and institutions a future world would need.",
+   "idea_zh": "把思辨设计从单个物件转向一个未来世界所需的基础设施、劳动与制度。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1145/3313831.3376515",
+    "arxiv": "",
+    "venue": "CHI 2020",
+    "title": "Infrastructural Speculations: Tactics for Designing and Interrogating Lifeworlds",
+    "url": "https://doi.org/10.1145/3313831.3376515"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "biggs-2020-high-water-pants-designing",
+   "title": "High Water Pants: Designing Embodied Environmental Speculation",
+   "year": 2020,
+   "authors": "Heidi R. Biggs, Audrey Desjardins",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "CHI 2020",
+   "source_url": "",
+   "idea_en": "Trousers that rise with projected sea levels, worn around Seattle to feel climate futures in the body.",
+   "idea_zh": "随预测海平面上升而“升高”的裤子，穿着走遍西雅图，用身体感受气候未来。",
+   "modes": [
+    "enacting"
+   ],
+   "lenses": [
+    "hci",
+    "ecology"
+   ],
+   "paper": {
+    "doi": "10.1145/3313831.3376429",
+    "arxiv": "",
+    "venue": "CHI 2020",
+    "title": "High Water Pants: Designing Embodied Environmental Speculation",
+    "url": "https://doi.org/10.1145/3313831.3376429"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "pierce-2020-sensor-illumination-exploring-design",
+   "title": "Sensor Illumination: Exploring Design Qualities and Ethical Implications of Smart Cameras and Image/Video Analytics",
+   "year": 2020,
+   "authors": "James Pierce, Richmond Y. Wong, Nick Merrill",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "CHI 2020",
+   "source_url": "",
+   "idea_en": "Speculative smart-camera designs that light up what they sense, imagining surveillance that must show itself.",
+   "idea_zh": "会照亮自己所感知之物的思辨智能摄像头设计，想象一种必须自我显现的监控。",
+   "lenses": [
+    "hci",
+    "ai"
+   ],
+   "paper": {
+    "doi": "10.1145/3313831.3376347",
+    "arxiv": "",
+    "venue": "CHI 2020",
+    "title": "Sensor Illumination: Exploring Design Qualities and Ethical Implications of Smart Cameras and Image/Video Analytics",
+    "url": "https://doi.org/10.1145/3313831.3376347"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "lindley-2020-researching-ai-legibility-through",
+   "title": "Researching AI Legibility through Design",
+   "year": 2020,
+   "authors": "Joseph Lindley, Haider Ali Akmal, Franziska Pilling, Paul Coulton",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "CHI 2020",
+   "source_url": "",
+   "idea_en": "Designs icons and interfaces that would make future AI systems legible to the people living with them.",
+   "idea_zh": "设计图标与界面，让未来的 AI 系统对与之共处的人变得可读。",
+   "lenses": [
+    "hci",
+    "ai"
+   ],
+   "paper": {
+    "doi": "10.1145/3313831.3376792",
+    "arxiv": "",
+    "venue": "CHI 2020",
+    "title": "Researching AI Legibility through Design",
+    "url": "https://doi.org/10.1145/3313831.3376792"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "nijs-2020-fostering-more-than-human",
+   "title": "Fostering More-than-Human Imaginaries: Introducing DIY Speculative Fabulation in Civic HCI",
+   "year": 2020,
+   "authors": "Greg Nijs, Giulietta Laki, Rafaella Houlstan, Guillaume Slizewicz, Thomas Laureyssens",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "NordiCHI 2020",
+   "source_url": "",
+   "idea_en": "Citizens build DIY speculative fabulations about urban nature, imagining cities shared with other species.",
+   "idea_zh": "市民动手制作关于城市自然的思辨寓言，想象与其他物种共享的城市。",
+   "lenses": [
+    "hci",
+    "ecology",
+    "city"
+   ],
+   "paper": {
+    "doi": "10.1145/3419249.3420147",
+    "arxiv": "",
+    "venue": "NordiCHI 2020",
+    "title": "Fostering More-than-Human Imaginaries: Introducing DIY Speculative Fabulation in Civic HCI",
+    "url": "https://doi.org/10.1145/3419249.3420147"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "desjardins-2021-data-epics-embarking-literary",
+   "title": "Data Epics: Embarking on Literary Journeys of Home Internet of Things Data",
+   "year": 2021,
+   "authors": "Audrey Desjardins, Heidi R. Biggs",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "CHI 2021",
+   "source_url": "",
+   "idea_en": "Writers turn smart-home sensor data into epic stories, speculating on what living with IoT data could mean.",
+   "idea_zh": "作家把智能家居传感器数据写成史诗故事，思辨与物联网数据共处可能意味着什么。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1145/3411764.3445241",
+    "arxiv": "",
+    "venue": "CHI 2021",
+    "title": "Data Epics: Embarking on Literary Journeys of Home Internet of Things Data",
+    "url": "https://doi.org/10.1145/3411764.3445241"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "wong-2021-timelines-world-building-activity",
+   "title": "Timelines: A World-Building Activity for Values Advocacy",
+   "year": 2021,
+   "authors": "Richmond Y. Wong, Tonya Nguyen",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "CHI 2021",
+   "source_url": "",
+   "idea_en": "A workshop activity in which participants extend a news headline into future timelines to surface social values in tech.",
+   "idea_zh": "一种工作坊活动：参与者把一条新闻标题延伸为未来时间线，以呈现技术中的社会价值。",
+   "modes": [
+    "generating"
+   ],
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1145/3411764.3445447",
+    "arxiv": "",
+    "venue": "CHI 2021",
+    "title": "Timelines: A World-Building Activity for Values Advocacy",
+    "url": "https://doi.org/10.1145/3411764.3445447"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "ringfortfelner-2022-kiro-design-fiction-explore",
+   "title": "Kiro: A Design Fiction to Explore Social Conversation with Voice Assistants",
+   "year": 2022,
+   "authors": "Ronda Ringfort-Felner, Matthias Laschke, Shadan Sadeghian, Marc Hassenzahl",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "Proceedings of the ACM on Human-Computer Interaction (GROUP)",
+   "source_url": "",
+   "idea_en": "A fictional voice assistant that makes small talk, used to ask whether people want sociable machines in the home.",
+   "idea_zh": "一个会闲聊的虚构语音助手，用来追问人们是否想要家中有善于交际的机器。",
+   "lenses": [
+    "hci",
+    "ai"
+   ],
+   "paper": {
+    "doi": "10.1145/3492852",
+    "arxiv": "",
+    "venue": "Proceedings of the ACM on Human-Computer Interaction (GROUP)",
+    "title": "Kiro: A Design Fiction to Explore Social Conversation with Voice Assistants",
+    "url": "https://doi.org/10.1145/3492852"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "auger-2014-living-with-robots-speculative",
+   "title": "Living With Robots: A Speculative Design Approach",
+   "year": 2014,
+   "authors": "James Auger",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "Journal of Human-Robot Interaction",
+   "source_url": "",
+   "idea_en": "Designs robots that fit existing domestic habits, such as Carnivorous Domestic Entertainment Robots, to ask how robots could really enter homes.",
+   "idea_zh": "设计能融入现有家庭习惯的机器人（如食肉家用娱乐机器人），追问机器人如何真正进入家庭。",
+   "lenses": [
+    "hci",
+    "ai"
+   ],
+   "paper": {
+    "doi": "10.5898/jhri.3.1.auger",
+    "arxiv": "",
+    "venue": "Journal of Human-Robot Interaction",
+    "title": "Living With Robots: A Speculative Design Approach",
+    "url": "https://doi.org/10.5898/jhri.3.1.auger"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "lindley-2015-researching-design-fiction-with",
+   "title": "Researching Design Fiction With Design Fiction",
+   "year": 2015,
+   "authors": "Joseph Lindley",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "Creativity and Cognition 2015",
+   "source_url": "",
+   "idea_en": "Uses a design fiction about the future of design fiction itself to study how the method produces knowledge.",
+   "idea_zh": "用一则关于设计虚构自身未来的设计虚构，研究这种方法如何产生知识。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1145/2757226.2764763",
+    "arxiv": "",
+    "venue": "Creativity and Cognition 2015",
+    "title": "Researching Design Fiction With Design Fiction",
+    "url": "https://doi.org/10.1145/2757226.2764763"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "lindley-2015-pragmatics-framework-design-fiction",
+   "title": "A Pragmatics Framework for Design Fiction",
+   "year": 2015,
+   "authors": "Joseph Lindley",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "11th European Academy of Design Conference",
+   "source_url": "",
+   "idea_en": "Frames design fictions as speech acts whose meaning depends on context, explaining how fictional artefacts make futures discussable.",
+   "idea_zh": "把设计虚构看作意义取决于语境的言语行为，解释虚构物件如何让未来变得可讨论。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.7190/ead/2015/69",
+    "arxiv": "",
+    "venue": "11th European Academy of Design Conference",
+    "title": "A Pragmatics Framework for Design Fiction",
+    "url": "https://doi.org/10.7190/ead/2015/69"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "coulton-2017-design-fiction-anticipating-adoption",
+   "title": "Design Fiction: Anticipating Adoption",
+   "year": 2017,
+   "authors": "Paul Coulton, Joseph Lindley",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "IEEE Pervasive Computing",
+   "source_url": "",
+   "idea_en": "Shows how design fictions of IoT products can anticipate the problems of their adoption before they are built.",
+   "idea_zh": "展示物联网产品的设计虚构如何在产品造出之前预见其采用过程中的问题。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1109/mprv.2017.5",
+    "arxiv": "",
+    "venue": "IEEE Pervasive Computing",
+    "title": "Design Fiction: Anticipating Adoption",
+    "url": "https://doi.org/10.1109/mprv.2017.5"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "baumann-2018-participatory-design-fiction-community",
+   "title": "Participatory Design Fiction: Community Storytelling for Speculative Urban Technologies",
+   "year": 2018,
+   "authors": "Karl Baumann, Ben Caldwell, François Bar, Benjamin Stokes",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "CHI 2018 Extended Abstracts",
+   "source_url": "",
+   "idea_en": "Residents of Leimert Park, Los Angeles, write fictions about future neighbourhood technology through community storytelling.",
+   "idea_zh": "洛杉矶 Leimert Park 的居民通过社区讲故事，为未来的街区技术撰写虚构。",
+   "lenses": [
+    "hci",
+    "city",
+    "black"
+   ],
+   "paper": {
+    "doi": "10.1145/3170427.3186601",
+    "arxiv": "",
+    "venue": "CHI 2018 Extended Abstracts",
+    "title": "Participatory Design Fiction: Community Storytelling for Speculative Urban Technologies",
+    "url": "https://doi.org/10.1145/3170427.3186601"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "future-2009-foresight-engine",
+   "title": "Foresight Engine",
+   "year": 2009,
+   "authors": "Institute for the Future",
+   "field": "experiential",
+   "sub": "games",
+   "kind": "method",
+   "venue": "Institute for the Future",
+   "source_url": "",
+   "idea_en": "An online forecasting game platform where thousands of players build on one another's 140-character ideas about a future.",
+   "idea_zh": "一个在线预测游戏平台，成千上万的玩家在彼此 140 字以内的想法上接力构想某个未来。",
+   "modes": [
+    "sharing"
+   ],
+   "lenses": [
+    "play"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  }
+ ],
+ "people": [],
+ "events": [],
+ "concepts": [],
+ "distinctions": [],
+ "models": [],
+ "methods": [],
+ "qualities": [],
+ "meta": {},
+ "leads": [],
+ "dropped": []
+}

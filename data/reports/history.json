@@ -1,34 +1,4 @@
 {
- "anonymous-1882-i-ching-book-changes": [
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "title": "I Ching"
-  },
-  {
-   "what": "no-visual"
-  }
- ],
- "cicero-1923-de-divinatione-divination": [
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "title": "De Divinatione"
-  },
-  {
-   "what": "no-visual"
-  }
- ],
- "hippo-426-de-civitate-dei-city": [
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "title": "The City of God"
-  },
-  {
-   "what": "no-visual"
-  }
- ],
  "anonymous-1885-li-ki-li-yun": [
   {
    "what": "wiki",
@@ -71,11 +41,6 @@
  ],
  "fiore-1200-liber-figurarum": [
   {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "title": "Liber Figurarum"
-  },
-  {
    "what": "no-visual"
   }
  ],
@@ -89,47 +54,12 @@
    "what": "no-visual"
   }
  ],
- "nostradamus-1555-les-propheties": [
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "title": "Les Prophéties"
-  },
-  {
-   "what": "no-visual"
-  }
- ],
  "shipton-1641-prophesie-mother-shipton": [
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "title": "Mother Shipton"
-  },
   {
    "what": "no-visual"
   }
  ],
  "halley-1693-estimate-degrees-mortality-mankind": [
-  {
-   "what": "no-visual"
-  }
- ],
- "moore-1697-old-moore-s-almanack": [
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "title": "Old Moore's Almanack"
-  },
-  {
-   "what": "no-visual"
-  }
- ],
- "bernoulli-1713-ars-conjectandi": [
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "title": "Ars Conjectandi"
-  },
   {
    "what": "no-visual"
   }
@@ -204,27 +134,7 @@
    "what": "no-visual"
   }
  ],
- "marx-1848-manifest-der-kommunistischen-partei": [
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "title": "The Communist Manifesto"
-  },
-  {
-   "what": "no-visual"
-  }
- ],
  "spencer-1857-progress-its-law-cause": [
-  {
-   "what": "no-visual"
-  }
- ],
- "jevons-1865-coal-question": [
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "title": "The Coal Question"
-  },
   {
    "what": "no-visual"
   }
@@ -284,16 +194,6 @@
    "what": "no-visual"
   }
  ],
- "spengler-1918-der-untergang-des-abendlandes": [
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "title": "The Decline of the West"
-  },
-  {
-   "what": "no-visual"
-  }
- ],
  "adams-1918-education-henry-adams": [
   {
    "what": "wiki",
@@ -324,25 +224,12 @@
    "what": "no-visual"
   }
  ],
- "yatsen-1922-international-development-china": [
-  {
-   "what": "year",
-   "mine": 1922,
-   "openlibrary": 1920,
-   "ol": "https://openlibrary.org/works/OL1231596W"
-  }
- ],
  "bernal-1929-world-flesh-devil-enquiry": [
   {
    "what": "no-visual"
   }
  ],
  "keynes-1930-economic-possibilities-our-grandchildren": [
-  {
-   "what": "page-unrelated",
-   "url": "http://www.econ.yale.edu/smith/econ116a/keynes1.pdf",
-   "got": ""
-  },
   {
    "what": "no-visual"
   }
@@ -377,27 +264,990 @@
    "what": "no-visual"
   }
  ],
- "vernadsky-1945-biosphere-noosphere": [
-  {
-   "what": "crossref",
-   "error": "no Crossref match",
-   "candidates": [
-    [
-     "The Transition From the Biosphere To the Noösphere",
-     "10.1162/anti.5czd"
-    ],
-    [
-     "Living Matter in the Biosphere",
-     "10.1007/978-1-4612-1750-3_4"
-    ],
-    [
-     "The Limits of Life in the Biosphere",
-     "10.1007/978-1-4612-1750-3_11"
-    ]
-   ]
-  },
+ "cohn-1957-pursuit-millennium": [
   {
    "what": "no-visual"
+  }
+ ],
+ "clarke-1966-voices-prophesying-war-17631984": [
+  {
+   "what": "year",
+   "mine": 1966,
+   "openlibrary": 1992,
+   "ol": "https://openlibrary.org/works/OL4280942W"
+  }
+ ],
+ "cazes-1986-histoire-des-futurs-les": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "samuel-2009-future-recent-history": [
+  {
+   "what": "year",
+   "mine": 2009,
+   "openlibrary": 1877,
+   "ol": "https://openlibrary.org/works/OL253996W"
+  }
+ ],
+ "engerman-2012-introduction-histories-future-futures": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "andersson-2012-great-future-debate-struggle": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "connelly-2012-general-i-have-fought": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "tolon-2012-futures-studies-new-social": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "andersson-2015-struggle-long-term-transnational": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "son-2015-history-western-futures-studies": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "schultz-2015-brief-history-futures": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "saintamour-2015-tense-future-modernism-total": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bowler-2017-history-future-prophets-progress": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "andersson-2018-future-world-futurology-futurists": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "simon-2021-historical-futures": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "andersson-2021-futures": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "white-2024-long-run-future-as": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "person:shao-yong": [
+  {
+   "what": "person-wiki",
+   "title": "Shao Yong",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:jacob-bernoulli": [
+  {
+   "what": "person-wiki",
+   "title": "Jacob Bernoulli",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:louis-sebastien-mercier": [
+  {
+   "what": "person-wiki",
+   "title": "Louis-Sébastien Mercier",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:nicolas-de-condorcet": [
+  {
+   "what": "person-wiki",
+   "title": "Nicolas de Condorcet",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:pierre-simon-laplace": [
+  {
+   "what": "person-wiki",
+   "title": "Pierre-Simon Laplace",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:thomas-robert-malthus": [
+  {
+   "what": "person-wiki",
+   "title": "Thomas Robert Malthus",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:auguste-comte": [
+  {
+   "what": "person-wiki",
+   "title": "Auguste Comte",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:sun-yat-sen": [
+  {
+   "what": "person-wiki",
+   "title": "Sun Yat-sen",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:liang-qichao": [
+  {
+   "what": "person-wiki",
+   "title": "Liang Qichao",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:john-maynard-keynes": [
+  {
+   "what": "person-wiki",
+   "title": "John Maynard Keynes",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:william-fielding-ogburn": [
+  {
+   "what": "person-wiki",
+   "title": "William Fielding Ogburn",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:nikolai-kondratiev": [
+  {
+   "what": "person-wiki",
+   "title": "Nikolai Kondratiev",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:j-d-bernal": [
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:ossip-k-flechtheim": [
+  {
+   "what": "person-wiki",
+   "title": "Ossip K. Flechtheim",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:i-f-clarke": [
+  {
+   "what": "person-wiki",
+   "title": "I. F. Clarke",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:lucian-holscher": [
+  {
+   "what": "person-wiki",
+   "title": "de:Lucian Hölscher",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:jill-lepore": [
+  {
+   "what": "person-wiki",
+   "title": "Jill Lepore",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:susan-buck-morss": [
+  {
+   "what": "person-wiki",
+   "title": "Susan Buck-Morss",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:elke-seefried": [
+  {
+   "what": "person-wiki",
+   "title": "de:Elke Seefried",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "event:-800-oracle-apollo-at-delphi": [
+  {
+   "what": "wiki",
+   "title": "Pythia",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1654-pascal-fermat-found-probability": [
+  {
+   "what": "wiki",
+   "title": "Problem of points",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1662-graunt-s-bills-mortality": [
+  {
+   "what": "wiki",
+   "title": "John Graunt",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1733-madden-s-memoirs-twentieth-century": [
+  {
+   "what": "wiki",
+   "title": "Memoirs of the Twentieth Century",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1750-turgot-s-discourse-progress": [
+  {
+   "what": "wiki",
+   "title": "Anne Robert Jacques Turgot",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1771-mercier-s-l-2440": [
+  {
+   "what": "wiki",
+   "title": "The Year 2440",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1843-ada-lovelace-s-notes-analytical": [
+  {
+   "what": "wiki",
+   "title": "Ada Lovelace",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1851-great-exhibition-london": [
+  {
+   "what": "wiki",
+   "title": "Great Exhibition",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1859-darwin-s-origin-species": [
+  {
+   "what": "wiki",
+   "title": "On the Origin of Species",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1861-fitzroy-s-first-public-weather": [
+  {
+   "what": "wiki",
+   "title": "Robert FitzRoy",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1898-bloch-s-future-war": [
+  {
+   "what": "wiki",
+   "title": "Jan Gotlib Bloch",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1903-tsiolkovsky-s-rocket-equation": [
+  {
+   "what": "wiki",
+   "title": "Konstantin Tsiolkovsky",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1929-gernsback-names-science-fiction": [
+  {
+   "what": "wiki",
+   "title": "Wonder Stories",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1933-technocracy-movement": [
+  {
+   "what": "wiki",
+   "title": "Technocracy movement",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1938-india-s-national-planning-committee": [
+  {
+   "what": "wiki",
+   "title": "Planning Commission (India)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1942-asimov-s-three-laws-robotics": [
+  {
+   "what": "wiki",
+   "title": "Three Laws of Robotics",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1945-hiroshima-nagasaki": [
+  {
+   "what": "wiki",
+   "title": "Atomic bombings of Hiroshima and Nagasaki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1945-vannevar-bush-s-as-we": [
+  {
+   "what": "wiki",
+   "title": "As We May Think",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1945-project-rand": [
+  {
+   "what": "wiki",
+   "title": "RAND Corporation",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1947-doomsday-clock": [
+  {
+   "what": "wiki",
+   "title": "Doomsday Clock",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1948-merton-names-self-fulfilling-prophecy": [
+  {
+   "what": "wiki",
+   "title": "Self-fulfilling prophecy",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1948-wiener-s-cybernetics": [
+  {
+   "what": "wiki",
+   "title": "Cybernetics: Or Control and Communication in the Animal and the Machine",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1950-turing-s-computing-machinery-intelligence": [
+  {
+   "what": "wiki",
+   "title": "Computing Machinery and Intelligence",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1957-gaston-berger-founds-la-prospective": [
+  {
+   "what": "wiki",
+   "title": "Gaston Berger",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1957-sputnik-1": [
+  {
+   "what": "wiki",
+   "title": "Sputnik 1",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1958-china-s-great-leap-forward": [
+  {
+   "what": "wiki",
+   "title": "Great Leap Forward",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1960-metabolism-at-world-design-conference": [
+  {
+   "what": "wiki",
+   "title": "Metabolism (architecture)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1960-kahn-s-thermonuclear-war": [
+  {
+   "what": "wiki",
+   "title": "On Thermonuclear War",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1961-hudson-institute": [
+  {
+   "what": "wiki",
+   "title": "Hudson Institute",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1961-soviet-programme-building-communism": [
+  {
+   "what": "wiki",
+   "title": "Third Program of the CPSU",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1962-rachel-carson-s-silent-spring": [
+  {
+   "what": "wiki",
+   "title": "Silent Spring",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1963-gabor-s-inventing-future": [
+  {
+   "what": "wiki",
+   "title": "Dennis Gabor",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1963-delphi-published": [
+  {
+   "what": "wiki",
+   "title": "Delphi method",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1964-lem-s-summa-technologiae": [
+  {
+   "what": "wiki",
+   "title": "Summa Technologiae",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1967-de-jouvenel-s-art-conjecture": [
+  {
+   "what": "wiki",
+   "title": "Bertrand de Jouvenel",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1968-2001-space-odyssey": [
+  {
+   "what": "wiki",
+   "title": "2001: A Space Odyssey",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1968-whole-earth-catalog": [
+  {
+   "what": "wiki",
+   "title": "Whole Earth Catalog",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1969-apollo-11": [
+  {
+   "what": "wiki",
+   "title": "Apollo 11",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1970-kyoto-international-future-research-conference": [
+  {
+   "what": "wiki",
+   "title": "ja:日本未来学会",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1971-project-cybersyn-chile": [
+  {
+   "what": "wiki",
+   "title": "Project Cybersyn",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1972-limits-growth": [
+  {
+   "what": "wiki",
+   "title": "The Limits to Growth",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1980-global-2000-report-president": [
+  {
+   "what": "wiki",
+   "title": "The Global 2000 Report to the President",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1982-japan-s-fifth-generation-computer": [
+  {
+   "what": "wiki",
+   "title": "Fifth Generation Computer Systems",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1982-naisbitt-s-megatrends": [
+  {
+   "what": "wiki",
+   "title": "Megatrend",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1983-nuclear-winter": [
+  {
+   "what": "wiki",
+   "title": "Nuclear winter",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1985-rosen-s-anticipatory-systems": [
+  {
+   "what": "wiki",
+   "title": "Robert Rosen (biologist)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1986-chernobyl-risk-society": [
+  {
+   "what": "wiki",
+   "title": "Risk society",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1993-vinge-s-technological-singularity": [
+  {
+   "what": "wiki",
+   "title": "Technological singularity",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1993-dery-names-afrofuturism": [
+  {
+   "what": "wiki",
+   "title": "Afrofuturism",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1994-uk-foresight-programme": [
+  {
+   "what": "wiki",
+   "title": "Government Office for Science",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1995-gartner-s-hype-cycle": [
+  {
+   "what": "wiki",
+   "title": "Gartner hype cycle",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1996-long-now-foundation": [
+  {
+   "what": "wiki",
+   "title": "Long Now Foundation",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1997-kyoto-protocol": [
+  {
+   "what": "wiki",
+   "title": "Kyoto Protocol",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:2007-taleb-s-black-swan": [
+  {
+   "what": "wiki",
+   "title": "The Black Swan: The Impact of the Highly Improbable",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:2008-svalbard-global-seed-vault": [
+  {
+   "what": "wiki",
+   "title": "Svalbard Global Seed Vault",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:2009-planetary-boundaries": [
+  {
+   "what": "wiki",
+   "title": "Planetary boundaries",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:2010-expo-2010-shanghai": [
+  {
+   "what": "wiki",
+   "title": "Expo 2010",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:2011-good-judgment-project": [
+  {
+   "what": "wiki",
+   "title": "The Good Judgment Project",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:2012-chinese-dream": [
+  {
+   "what": "wiki",
+   "title": "Chinese Dream",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:2014-future-library-oslo": [
+  {
+   "what": "wiki",
+   "title": "Future Library",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:2015-paris-agreement": [
+  {
+   "what": "wiki",
+   "title": "Paris Agreement",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:2015-sustainable-development-goals": [
+  {
+   "what": "wiki",
+   "title": "Sustainable Development Goals",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:2015-wales-s-well-being-future": [
+  {
+   "what": "wiki",
+   "title": "Well-being of Future Generations (Wales) Act 2015",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:2016-alphago-defeats-lee-sedol": [
+  {
+   "what": "wiki",
+   "title": "AlphaGo versus Lee Sedol",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:2016-saudi-vision-2030": [
+  {
+   "what": "wiki",
+   "title": "Saudi Vision 2030",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:2021-our-common-agenda": [
+  {
+   "what": "wiki",
+   "title": "Our Common Agenda",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:2021-torment-nexus": [
+  {
+   "what": "wiki",
+   "title": "Torment Nexus",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:2022-chatgpt": [
+  {
+   "what": "wiki",
+   "title": "ChatGPT",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:2022-effective-accelerationism": [
+  {
+   "what": "wiki",
+   "title": "Effective accelerationism",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:2023-pause-giant-ai-experiments": [
+  {
+   "what": "wiki",
+   "title": "Pause Giant AI Experiments: An Open Letter",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:2024-un-summit-future": [
+  {
+   "what": "wiki",
+   "title": "Pact for the Future",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
   }
  ]
 }

@@ -1,5 +1,225 @@
 [
  {
+  "title": "Noah Raford, 'From Design Fiction to Experiential Futures' (2012)",
+  "why": "Cited as a chapter in The Future of Futures (APF, ed. Andrew Curry, 2012); no loadable copy or publisher page found.",
+  "batch": "experiential"
+ },
+ {
+  "title": "Brandt & Grunnet, 'Evoking the future: drama and props in user centered design' (PDC 2000)",
+  "why": "Known paper, but no DOI on Crossref and no stable proceedings URL found.",
+  "batch": "experiential"
+ },
+ {
+  "title": "Candy, 'Gaming futures literacy: The Thing From The Future' (in Miller (ed.), Transforming the Future, 2018)",
+  "why": "The open-access book has DOI 10.4324/9781351048002 but the chapter DOI could not be confirmed; the game itself is in the list.",
+  "batch": "experiential"
+ },
+ {
+  "title": "Inayatullah, 'Using gaming to understand the patterns of the future: the Sarkar Game in action' (JFS, 2013)",
+  "why": "Not found in the JFS 2013 issue pages; the Sarkar Game is covered by Hayward & Voros 2006.",
+  "batch": "experiential"
+ },
+ {
+  "title": "Stephen Head, 'Forward Theatre' (Futures 2011 / JFS 2012)",
+  "why": "Not found on Crossref; Head's verified 2012 article 'Futures Theatre' (NJ) is listed instead.",
+  "batch": "experiential"
+ },
+ {
+  "title": "IFTF Foresight Engine games (Signtific, Catalysts for Change, Face the Future)",
+  "why": "IFTF pages return 404/403; no dated description found.",
+  "batch": "experiential"
+ },
+ {
+  "title": "IMPACT: A Foresight Game (Idea Couture, 2016)",
+  "why": "ideacouture.com now redirects to Cognizant; no source found.",
+  "batch": "experiential"
+ },
+ {
+  "title": "Instant Archetypes (Superflux, 2018)",
+  "why": "Superflux project URLs return 404; could not verify year and credits.",
+  "batch": "experiential"
+ },
+ {
+  "title": "The Oracle for Transfeminist Technologies (Coding Rights, 2019)",
+  "why": "The site loads but names no creators or year on the pages checked.",
+  "batch": "experiential"
+ },
+ {
+  "title": "Survive the Century (2021)",
+  "why": "Makers confirmed on the site (Sam Beckbessinger, Simon Nicholson, Christopher Trisos), release year not stated.",
+  "batch": "experiential"
+ },
+ {
+  "title": "En-ROADS (Climate Interactive & MIT Sloan)",
+  "why": "Launch year not found on the maker's page.",
+  "batch": "experiential"
+ },
+ {
+  "title": "Fishbanks (Dennis Meadows)",
+  "why": "MIT Sloan page names the makers but gives no year.",
+  "batch": "experiential"
+ },
+ {
+  "title": "Watch the Skies (megagame, Jim Wallman, 2014)",
+  "why": "Megagame Makers site did not resolve; no Wikipedia page for the game.",
+  "batch": "experiential"
+ },
+ {
+  "title": "The Climate Game (Financial Times, 2022)",
+  "why": "JavaScript page; year and credits not confirmed.",
+  "batch": "experiential"
+ },
+ {
+  "title": "Kingdom (Ben Robbins)",
+  "why": "Maker page gives no year.",
+  "batch": "experiential"
+ },
+ {
+  "title": "Ian Cheng, BOB (Bag of Beliefs) (2018)",
+  "why": "Artist page has no text and the Serpentine page returned 403.",
+  "batch": "experiential"
+ },
+ {
+  "title": "Alex McDowell, Rilao (USC World Building Media Lab)",
+  "why": "No reachable USC or project page.",
+  "batch": "experiential"
+ },
+ {
+  "title": "九州 (Jiuzhou) shared fantasy world",
+  "why": "zh.wikipedia '九州 (虚构世界)' names the founders but gives no founding year.",
+  "batch": "experiential"
+ },
+ {
+  "title": "N. K. Jemisin, worldbuilding workshop 'Growing Your Iceberg'",
+  "why": "No such post found on her site.",
+  "batch": "experiential"
+ },
+ {
+  "title": "Shared Worlds (Wofford College)",
+  "why": "Founders confirmed (Jeremy L. C. Jones, Jeff VanderMeer) but no founding year stated.",
+  "batch": "experiential"
+ },
+ {
+  "title": "《流浪地球》 worldbuilding chronicle by Guo Fan's team",
+  "why": "No primary source found.",
+  "batch": "experiential"
+ },
+ {
+  "title": "Just a Little Lovin' (larp, Norway 2011)",
+  "why": "Only secondary sources; Wikipedia's page of that title is an album.",
+  "batch": "experiential"
+ },
+ {
+  "title": "Public Movement, pre-enactments (2006–)",
+  "why": "Group confirmed on Wikipedia, but no single pre-enactment work sourced.",
+  "batch": "experiential"
+ },
+ {
+  "title": "Hildesheim 'Performing the Future'",
+  "why": "Not found.",
+  "batch": "experiential"
+ },
+ {
+  "title": "Extrapolation Factory: Junk Mail Machine; Pawned Futures",
+  "why": "Not on the studio's site; no other source checked.",
+  "batch": "experiential"
+ },
+ {
+  "title": "Arup / UNDP 'Time Machine' format; UNDP Accelerator Labs",
+  "why": "Seed marked 'sourced only'; nothing sourced.",
+  "batch": "experiential"
+ },
+ {
+  "title": "Democracity (Henry Dreyfuss, 1939) as a separate entry",
+  "why": "Folded into the 1939 fair; Dreyfuss's authorship not confirmed in the source read.",
+  "batch": "experiential"
+ },
+ {
+  "title": "Future of Today 今日之未来 (Today Art Museum), first edition",
+  "why": "Only the 2023 fourth edition is sourced.",
+  "batch": "experiential"
+ },
+ {
+  "title": "Chinese futures games, 剧本杀 / immersive theatre for futures education; Shenzhen Science & Technology Museum",
+  "why": "Seed marked 'sourced only'; no source found in this round.",
+  "batch": "experiential"
+ },
+ {
+  "title": "Milestone: Commission on the Year 2000, American Academy of Arts and Sciences (1965)",
+  "why": "No page reachable in this session confirms the 1965 date (Wikipedia's Daniel Bell article does not mention the Commission).",
+  "batch": "history"
+ },
+ {
+  "title": "Milestone: Mankind 2000 conference, Oslo (1967)",
+  "why": "The WFSF, Robert Jungk and Johan Galtung Wikipedia pages do not mention it; the book Mankind 2000 (1969) is in futures.py.",
+  "batch": "history"
+ },
+ {
+  "title": "Milestone: China in the Year 2000 (2000年的中国) State Council study (1983–85)",
+  "why": "No Wikipedia page (zh) and no official source found in this session.",
+  "batch": "history"
+ },
+ {
+  "title": "Milestone: Mont Fleur scenarios, South Africa (1991–92)",
+  "why": "No Wikipedia page; no primary source checked.",
+  "batch": "history"
+ },
+ {
+  "title": "Milestone: Journal of Futures Studies founded at Tamkang University (1996)",
+  "why": "The journal's site does not state the founding year on its home or about page.",
+  "batch": "history"
+ },
+ {
+  "title": "Milestone: UNESCO Futures Literacy Laboratories (c. 2012)",
+  "why": "UNESCO's page gives no start date; no Wikipedia page.",
+  "batch": "history"
+ },
+ {
+  "title": "Milestone: Dubai Future Foundation (2016)",
+  "why": "No Wikipedia page; the foundation's site shows only a copyright year. institutions.py holds the group with founded=2016.",
+  "batch": "history"
+ },
+ {
+  "title": "Milestone: Finland's Committee for the Future (1993)",
+  "why": "No en Wikipedia page; the Eduskunta page does not give the year. institutions.py has this milestone with its own source.",
+  "batch": "history"
+ },
+ {
+  "title": "Milestone: Commission/Conference 'Hawaii 2000' (1970)",
+  "why": "Only the 1971 founding of the Hawaii Research Center could be sourced.",
+  "batch": "history"
+ },
+ {
+  "title": "Work: Vernadsky, 'The Biosphere and the Noösphere', American Scientist 33(1), 1945",
+  "why": "No DOI on Crossref and no repository page checked; web search budget ran out.",
+  "batch": "history"
+ },
+ {
+  "title": "Work: H. G. Wells, 'Wanted: Professors of Foresight!' (BBC, 19 November 1932)",
+  "why": "No reachable primary text or publisher page; named in the people and era texts only.",
+  "batch": "history"
+ },
+ {
+  "title": "Work: Polybius, Histories VI (anacyclosis); Sibylline Oracles",
+  "why": "Dropped for want of a datable edition to link; Hesiod and Daniel cover the same ground.",
+  "batch": "history"
+ },
+ {
+  "title": "Work: Shao Yong, 皇极经世书 (Huangji Jingshi)",
+  "why": "zh Wikipedia page 皇极经世书 exists but was not checked (rate limits); Shao Yong is in PEOPLE.",
+  "batch": "history"
+ },
+ {
+  "title": "Work: Teilhard de Chardin, The Phenomenon of Man (1955)",
+  "why": "First published 1955, outside the 'early' period; belongs nearer planetary or theory.",
+  "batch": "history"
+ },
+ {
+  "title": "Work: a history of futures research in China, Japan, Korea or the socialist bloc",
+  "why": "Found Morris-Suzuki's Beyond Computopia (Japan, added); no verifiable monograph on Chinese or Korean futures research found in this session.",
+  "batch": "history"
+ },
+ {
   "title": "Sadie Plant & Nick Land, 'Cyberpositive' (1994)",
   "why": "Said to appear in Matthew Fuller (ed.), Unnatural: Techno-theory for a Contaminated Culture (Underground, 1994); no publisher or catalogue record found.",
   "batch": "hyperstition"
@@ -138,6 +358,166 @@
   "title": "Warren Ziegler, imaging workshops 'A Mindbook for Imaging/Inventing a World Without Weapons' (1982)",
   "why": "Could not confirm title and year in a catalogue; the imaging workshop is entered through Boulding (1988).",
   "batch": "methods"
+ },
+ {
+  "title": "小太阳 (Little Sun, 1963)",
+  "why": "Seed item; no film of this title and year could be confirmed on Wikipedia (en/zh) or elsewhere within this session.",
+  "batch": "screen"
+ },
+ {
+  "title": "Kalai Arasi (1963)",
+  "why": "Tamil film with an alien abduction plot, often called India's first SF film; YouTube has only unofficial full uploads and I could not confirm the facts from a source I trust here.",
+  "batch": "screen"
+ },
+ {
+  "title": "上海堡垒 (Shanghai Fortress, 2019)",
+  "why": "Seed item ('famous failure'); dropped for now: no official trailer upload found and the standing of the film rests on box-office commentary I did not verify.",
+  "batch": "screen"
+ },
+ {
+  "title": "被光抓走的人 (Lost in the Stars / The Light, 2019)",
+  "why": "Seed item; a romance with a fantastic premise rather than a future, and only unofficial trailer uploads; left out.",
+  "batch": "screen"
+ },
+ {
+  "title": "胶囊计划 (Capsules, bilibili)",
+  "why": "Seed item; season numbering and first-release year could not be confirmed from Wikipedia; only re-uploads of the trailer found.",
+  "batch": "screen"
+ },
+ {
+  "title": "魔方大厦 (Magic Cube Mansion, 1990)",
+  "why": "Seed item; Shanghai Animation Film Studio short from Zheng Yuanjie; year and its future theme not confirmed from a source in this session.",
+  "batch": "screen"
+ },
+ {
+  "title": "赵恩哲 (Zhao Enzhe), Hugo Award for Best Professional Artist, Chengdu 2023",
+  "why": "Recalled, not verified this session (web search unavailable, Wikipedia rate-limited); needs the 2023 Hugo results page and a page for the artist.",
+  "batch": "screen2"
+ },
+ {
+  "title": "《流浪地球》电影美术设定集 (The Wandering Earth art book)",
+  "why": "Could not confirm title, publisher and year of a published art book.",
+  "batch": "screen2"
+ },
+ {
+  "title": "Howie Lee, Mù Chè Shān Chū (Do Hits, 2015)",
+  "why": "No label or Bandcamp page confirmed; year and label from memory only.",
+  "batch": "screen2"
+ },
+ {
+  "title": "Perfume and Rhizomatiks, live performances (2010s)",
+  "why": "A strong case for screen futures, but no single dated work with a stable official page identified.",
+  "batch": "screen2"
+ },
+ {
+  "title": "Jayse Hansen, GMUNK, Mark Coleran, Ash Thorp, Cantina Creative, Perception (FUI designers)",
+  "why": "Screen-graphics designers named in the seed list; no Wikipedia pages or verified portfolios checked this session.",
+  "batch": "screen2"
+ },
+ {
+  "title": "Feng Zhu, Craig Mullins (game concept art)",
+  "why": "Not verified this session; add as people with their own sites.",
+  "batch": "screen2"
+ },
+ {
+  "title": "Kit FUI (kitfui.com)",
+  "why": "Site did not respond (connection failed).",
+  "batch": "screen2"
+ },
+ {
+  "title": "Dune: Part One, The Art and Soul of Dune (Tanya Lapointe, 2021)",
+  "why": "Publisher and year from memory; not checked.",
+  "batch": "screen2"
+ },
+ {
+  "title": "Isao Tomita, The Planets (1976)",
+  "why": "Exact Wikipedia title and label not confirmed.",
+  "batch": "screen2"
+ },
+ {
+  "title": "Hussein Chalayan, Afterwords (2000); Iris van Herpen, Crystallization (2010)",
+  "why": "Need a museum or studio page with an image; the designers are listed as people.",
+  "batch": "screen2"
+ },
+ {
+  "title": "科幻春晚 (SF Spring Festival Gala), 未来事务管理局, 2016–",
+  "why": "No official or news page could be reached to confirm the first year and format; Wikipedia and web search were rate-limited during this run.",
+  "batch": "sfmethod"
+ },
+ {
+  "title": "冷湖科幻文学奖 (Lenghu Science Fiction Literature Award), 2018–",
+  "why": "Official site did not resolve; could not confirm founding year and organisers from a primary page.",
+  "batch": "sfmethod"
+ },
+ {
+  "title": "国家电影局、中国科协《关于促进科幻电影发展的若干意见》（“科幻十条”, 2020）",
+  "why": "The gov.cn page could not be located without web search; add as kind policy with the gov.cn url once found.",
+  "batch": "sfmethod"
+ },
+ {
+  "title": "中国科协 / 南方科技大学《中国科幻产业报告》(2016–)",
+  "why": "Annual report presented at the 中国科幻大会; no primary page reached to confirm first year and publisher.",
+  "batch": "sfmethod"
+ },
+ {
+  "title": "宮本道人 (監修)『SFプロトタイピング』(早川書房, 2021); 藤本敦也・宮本道人・関根秀真『SF思考』(ダイヤモンド社, 2021)",
+  "why": "Japanese SF prototyping books named in concepts_d.py; not in Open Library and the publisher pages were not reached.",
+  "batch": "sfmethod"
+ },
+ {
+  "title": "Karl Schroeder, Crisis in Zefra (2005), written for the Canadian Army",
+  "why": "Schroeder's site confirms he wrote it for an institutional client but not the year or the commissioning body.",
+  "batch": "sfmethod"
+ },
+ {
+  "title": "Marine Corps Warfighting Lab, Science Fiction Futures (2016); NATO ACT, Visions of Warfare 2036 (2016); Dstl, Stories from Tomorrow (2023)",
+  "why": "Military useful-fiction anthologies; no reachable official page found without web search.",
+  "batch": "sfmethod"
+ },
+ {
+  "title": "Army Cyber Institute / Threatcasting Lab graphic novellas (e.g. Silent Ruin, 2018)",
+  "why": "cyber.army.mil refuses automated access; the Threatcasting Lab page links them but titles and years were not confirmed.",
+  "batch": "sfmethod"
+ },
+ {
+  "title": "Useful Fiction / FICINT: the coinage by P. W. Singer and August Cole",
+  "why": "Could not confirm the first published use and date of 'FICINT'; the concept tag was therefore not attached to Ghost Fleet.",
+  "batch": "sfmethod"
+ },
+ {
+  "title": "MIT Media Lab course 'Sci Fab: Science Fiction-Inspired Prototyping' (Novy, Brueckner, 2013–)",
+  "why": "Course page not found at the expected Media Lab addresses.",
+  "batch": "sfmethod"
+ },
+ {
+  "title": "The Verge, Better Worlds (2019); The Economist, The World If (2015–); New Scientist, Arc (2012–14); Motherboard, Terraform (2014–)",
+  "why": "Publisher pages refuse automated checks (403) or could not be dated from the page; add with trusted=True after a manual check.",
+  "batch": "sfmethod"
+ },
+ {
+  "title": "IFTF, An Aura of Familiarity: Visions from the Coming Age of Networked Matter (2013)",
+  "why": "The IFTF project URL returned 404.",
+  "batch": "sfmethod"
+ },
+ {
+  "title": "XPRIZE, Seat 14C (2017) as a separate record",
+  "why": "seat14c.com now redirects to an unrelated XPRIZE page; the council record mentions it.",
+  "batch": "sfmethod"
+ },
+ {
+  "title": "Brian Merchant, 'Nike and Boeing Are Paying Sci-Fi Writers to Predict Their Futures' (2018)",
+  "why": "Article URL not found without web search.",
+  "batch": "sfmethod"
+ },
+ {
+  "title": "Gary Klein, 'Performing a project premortem' (Harvard Business Review, 2007)",
+  "why": "A method essay, not an experiment; left to methods. Mitchell, Russo & Pennington (1989) is the experiment behind it and is included.",
+  "batch": "sfmethod"
+ },
+ {
+  "title": "Kidd & Castano, 'Reading literary fiction improves theory of mind' (Science, 2013) and its failed replications",
+  "why": "Verified (doi 10.1126/science.1239918) but about literary fiction in general, not about futures; left out to keep the sub-field to futures and future technologies.",
+  "batch": "sfmethod"
  },
  {
   "title": "吴岩《科幻文学论纲》 (An Outline of Science Fiction Literature)",
@@ -443,5 +823,240 @@
   "title": "New Survivalism (Jessica Charlesworth & Tim Parsons)",
   "why": "Not checked: web search budget exhausted.",
   "batch": "speculative"
+ },
+ {
+  "title": "Coop Himmelb(l)au, Villa Rosa",
+  "why": "Studio page (coop-himmelblau.at/projects/villa-rosa, has images) gives no year; Wikipedia lists 1966–1970, the seed says 1968. Not drafted until the year is settled.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Archigram / David Greene, Living Pod (1966)",
+  "why": "Pompidou record confirms 1966, project by David Greene, but no image online (MoMA bot wall); dropped to keep images.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Archigram magazine (1961–1974)",
+  "why": "Covered by the Archigram group record; no page with issue dates and image reachable (Archigram Archival Project redirects to a repository stub).",
+  "batch": "speculative"
+ },
+ {
+  "title": "El Lissitzky, Wolkenbügel (1924–25)",
+  "why": "No en Wikipedia page under that title; Commons search was rate-limited; not verified.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Georgy Krutikov, Flying City (1928)",
+  "why": "Only the person page found (lead image is his portrait); no source page with an image of the work.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Guy Debord / Asger Jorn, The Naked City (1957)",
+  "why": "No Wikipedia page and no museum page reached (web search budget exhausted).",
+  "batch": "speculative"
+ },
+ {
+  "title": "Kenzo Tange, A Plan for Tokyo 1960",
+  "why": "No museum page found (Pompidou has no record; MoMA blocked); the Wikipedia image is a local non-free file. Facts are in Wikipedia Metabolism (Tokyo Bay plan, presented on NHK Jan 1961).",
+  "batch": "speculative"
+ },
+ {
+  "title": "Buckminster Fuller, Dymaxion House (1929)",
+  "why": "Wikipedia gives no first-showing year (says completed 1930 after two years' work); MoMA pages blocked. Dymaxion car drafted instead.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Haus-Rucker-Co, Oase Nr. 7 (1972, documenta 5)",
+  "why": "Facts confirmed on de.wikipedia, but no page with an image reached; Mind Expander 1 drafted instead.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Ant Farm, Inflatocookbook / House of the Century / Dolphin Embassy",
+  "why": "Inflatocookbook year conflicts (Wikipedia 1971, Open Library 1970); Dolphin Embassy not in Wikipedia; Media Burn drafted instead.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Lebbeus Woods, Centricity (1987)",
+  "why": "Not found on his blog search; no other source reached.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Reyner Banham and François Dallegret, 'A Home Is Not a House' (Art in America, 1965)",
+  "why": "No DOI or publisher/repository page reached to confirm issue and date.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Banham, NER group, The Ideal Communist City (1968 It. / 1971 Eng.)",
+  "why": "Not in Open Library; no Wikipedia page for the NER group; unverified.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Alexander Brodsky and Ilya Utkin, paper architecture",
+  "why": "Pompidou has 'Tortue errante dans le labyrinthe d'une grande ville' (1984), but no reproduction online; dropped for lack of image.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Krzysztof Wodiczko, Homeless Vehicle (1988)",
+  "why": "Wikipedia gives 1987–89 / 1988–89; no project or museum page with an image reached.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Joe Colombo, Total Furnishing Unit (1972) / Verner Panton, Visiona 2 (1970)",
+  "why": "Wikipedia (Joe Colombo (designer)) confirms the MoMA 1972 showing but gives no own page or image; not drafted.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Global Tools (1973)",
+  "why": "No Wikipedia page; no source page reached for founding date and members, so no O record drafted.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Studio Alchimia / Memphis first collection (1981) as works",
+  "why": "Drafted only as group records.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Gruppo 9999, UFO, Gianni Pettena",
+  "why": "Pompidou records exist (9999 'Los Angeles Megastructtura' 1966; UFO 'Villaggio ANAS' 1970; Pettena 'Grass Architecture' 1971) with images; left for a later pass.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Cameron Tonkinwise, 'Just Design: Being Dogmatic about Defining Speculative Critical Design Future Fiction' (Medium, 2015)",
+  "why": "Medium blocks automated fetching and the web-search budget ran out; the article URL could not be confirmed.",
+  "batch": "speculative2"
+ },
+ {
+  "title": "Cameron Tonkinwise, 'Design Fictions about Critical Design' (2014)",
+  "why": "No verifiable URL or venue found.",
+  "batch": "speculative2"
+ },
+ {
+  "title": "Luiza Prado & Pedro Oliveira, 'Futuristic Gizmos, Conservative Ideals: On (Speculative) Anachronistic Design' (2015)",
+  "why": "Not in the A Parede Medium feed; URL not confirmed.",
+  "batch": "speculative2"
+ },
+ {
+  "title": "Paola Antonelli, 'States of Design 04: Critical Design' (Domus, 2011)",
+  "why": "Guessed Domus URL returns 404; the right page could not be found without search.",
+  "batch": "speculative2"
+ },
+ {
+  "title": "Matt Ward, 'Critical about Critical and Speculative Design' (2019)",
+  "why": "Venue and URL not found (Crossref has his 2022 chapter 'The life and death of critical and speculative design' in Critical by Design?, a possible substitute).",
+  "batch": "speculative2"
+ },
+ {
+  "title": "Ramia Mazé & Johan Redström, 'Difficult Forms: Critical Practices of Design and Research' (International Journal of Design / Research Design Journal, 2009)",
+  "why": "No DOI on Crossref; the IJD article page id could not be confirmed.",
+  "batch": "speculative2"
+ },
+ {
+  "title": "Bill Gaver, 'Designing for Homo Ludens' (i3 Magazine, 2002): introduced ludic design",
+  "why": "No DOI or stable URL found.",
+  "batch": "speculative2"
+ },
+ {
+  "title": "Tobie Kerridge, Designing Debate (PhD, Goldsmiths, 2015); Alexandra Daisy Ginsberg, Better (PhD, RCA, 2017); James Auger, Why Robot? (PhD, RCA, 2012)",
+  "why": "Repository records not found without search.",
+  "batch": "speculative2"
+ },
+ {
+  "title": "Lucy Kimbell, Applying Design Approaches to Policy Making: Discovering Policy Lab (University of Brighton, 2015)",
+  "why": "Repository URL not found.",
+  "batch": "speculative2"
+ },
+ {
+  "title": "Ivica Mitrović, Introduction to Speculative Design Practice (2015)",
+  "why": "No stable URL found.",
+  "batch": "speculative2"
+ },
+ {
+  "title": "Lesley-Ann Noel, The Designer's Critical Alphabet (2020)",
+  "why": "criticalalphabet.com has expired; no publisher page found.",
+  "batch": "speculative2"
+ },
+ {
+  "title": "Kuang-Yi Ku (顧廣毅), Tiger Penis Project (2018?)",
+  "why": "Artist's site does not resolve; year and page unverified. Ku appears via Provocative Futures (2020).",
+  "batch": "speculative2"
+ },
+ {
+  "title": "Yi-Fei Chen, Tear Gun (2016)",
+  "why": "Artist's site does not resolve.",
+  "batch": "speculative2"
+ },
+ {
+  "title": "Jenna Sutela, nimiia cétiï (2018)",
+  "why": "Studio page has no content; Serpentine pages blocked.",
+  "batch": "speculative2"
+ },
+ {
+  "title": "Chinese-language speculative design: 《思辨一切》 (Chinese translation of Speculative Everything) and Chinese review papers on 思辨设计 (e.g. in 《装饰》)",
+  "why": "Not in Open Library or Crossref; CNKI/Douban not reachable and the web-search budget ran out. Needs a sourced pass.",
+  "batch": "speculative2"
+ },
+ {
+  "title": "Chinese institutions teaching speculative design (CAFA, Tongji D&I, Jiangnan, Design Society Shenzhen)",
+  "why": "No project pages found.",
+  "batch": "speculative2"
+ },
+ {
+  "title": "Superflux, Trigger Warning (2019 film)",
+  "why": "Only Anab Jain's Medium post found; no studio project page confirmed.",
+  "batch": "speculative2"
+ },
+ {
+  "title": "Jonas Staal, Interplanetary Species Society (2019); Sissel Tolaas; Ginkgo Bioworks creative residency",
+  "why": "Not checked for lack of search budget.",
+  "batch": "speculative2"
+ },
+ {
+  "title": "Neri Oxman, Vespers (2016) and Silk Pavilion II (2020)",
+  "why": "Not checked; Aguahoja kept as the one Oxman work.",
+  "batch": "speculative2"
+ },
+ {
+  "title": "Ahmed Ansari, 'Politics & Method' (design futures in the Global South)",
+  "why": "Exact title and venue not found.",
+  "batch": "speculative2"
+ },
+ {
+  "title": "Ruha Benjamin, 'Discriminatory Design, Liberating Imagination' (Captivating Technology, Duke, 2019)",
+  "why": "Chapter DOI not found.",
+  "batch": "speculative2"
+ },
+ {
+  "title": "UNESCO Chair in Anticipatory Systems, University of Trento (Roberto Poli)",
+  "why": "The chair exists in the literature, but its own web page could not be found (projectanticipation.org returns 404); left out of ORGS until a live page is found.",
+  "batch": "theory"
+ },
+ {
+  "title": "Barben, Fisher, Selin & Guston, 'Anticipatory governance of nanotechnology: foresight, engagement, and integration' (Handbook of STS, 3rd ed., 2008)",
+  "why": "Book chapter with no DOI found on Crossref or OpenAlex; Guston 2014 covers the concept.",
+  "batch": "theory"
+ },
+ {
+  "title": "Konrad, van Lente, Groves & Selin, 'Performing and governing the future in science and technology' (Handbook of STS, 4th ed., 2017)",
+  "why": "Book chapter with no DOI found; could not confirm a stable page.",
+  "batch": "theory"
+ },
+ {
+  "title": "McNeil, Arribas-Ayllon, Haran, Mackenzie & Tutton, 'Conceptualizing imaginaries of science, technology, and society' (Handbook of STS, 2017)",
+  "why": "Book chapter with no DOI found; could not confirm a stable page.",
+  "batch": "theory"
+ },
+ {
+  "title": "Tulving, 'Chronesthesia: conscious awareness of subjective time' (2002)",
+  "why": "Chapter in Principles of Frontal Lobe Function; not confirmed. Tulving 1985 and Episodic memory (2002) cover the idea.",
+  "batch": "theory"
+ },
+ {
+  "title": "Günther Anders, 'Theses for the Atomic Age' (Massachusetts Review, 1962)",
+  "why": "No DOI or JSTOR record could be confirmed through the open APIs; the 1956 book is in the list instead.",
+  "batch": "theory"
+ },
+ {
+  "title": "A Chinese-language or East Asian study of sociotechnical imaginaries of AI or smart cities",
+  "why": "Only Bareis & Katzenbach (2021), which includes China's AI strategy, could be verified in time; a dedicated Chinese case is still missing.",
+  "batch": "theory"
  }
 ]

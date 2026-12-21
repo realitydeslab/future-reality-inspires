@@ -1,4 +1,152 @@
 {
  "batch": "sflit2",
- "orgs": []
+ "orgs": [
+  {
+   "id": "future-affairs-administration",
+   "name": "未来事务管理局 (Future Affairs Administration)",
+   "type": "company",
+   "fields": [
+    "sflit"
+   ],
+   "based": "Beijing",
+   "based_zh": "北京",
+   "url": "",
+   "description": "Beijing SF company founded in 2016 by Ji Shaoting; runs the online magazine 不存在科幻 and workshops for new writers.",
+   "description_zh": "姬少亭于 2016 年在北京创办的科幻公司，运营“不存在科幻”，并举办新人写作营。",
+   "people": [
+    "Ji Shaoting"
+   ]
+  },
+  {
+   "id": "storycom",
+   "name": "微像文化 (Storycom)",
+   "type": "company",
+   "fields": [
+    "sflit"
+   ],
+   "based": "Beijing",
+   "based_zh": "北京",
+   "url": "https://www.storycom.cn/",
+   "description": "Beijing agency for Chinese SF copyrights that develops novels into film and TV and has partnered with English-language magazines on translation.",
+   "description_zh": "北京的中国科幻版权与改编公司，推动小说影视化，并与英语刊物合作推出翻译作品。"
+  },
+  {
+   "id": "sfwj",
+   "name": "日本SF作家クラブ (Science Fiction and Fantasy Writers of Japan)",
+   "type": "community",
+   "fields": [
+    "sflit"
+   ],
+   "based": "Tokyo (founded 1963)",
+   "based_zh": "东京（1963 年成立）",
+   "url": "https://www.sfwj.jp/",
+   "description": "The association of Japanese SF writers, founded in 1963; it gives the Nihon SF Taisho award.",
+   "description_zh": "日本科幻作家的协会，1963 年成立，颁发日本 SF 大赏。",
+   "founded": 1963,
+   "image": {
+    "url": "https://sfwj.jp/wp/wp-content/uploads/2023/02/circlar-logo.png",
+    "kind": "lab",
+    "credit": "© 日本SF作家クラブ公式Webサイト",
+    "licence": "© 日本SF作家クラブ公式Webサイト, from their site",
+    "source": "https://sfwj.jp/"
+   }
+  },
+  {
+   "id": "haikasoru",
+   "name": "Haikasoru",
+   "type": "company",
+   "fields": [
+    "sflit"
+   ],
+   "based": "San Francisco (VIZ Media)",
+   "based_zh": "旧金山（VIZ Media）",
+   "url": "https://www.haikasoru.com/",
+   "description": "VIZ Media's imprint of Japanese SF in English translation, from Project Itoh to Toh EnJoe.",
+   "description_zh": "VIZ Media 旗下专出日本科幻英译本的品牌，从伊藤计划到円城塔。"
+  },
+  {
+   "id": "future-fiction",
+   "name": "Future Fiction",
+   "type": "company",
+   "fields": [
+    "sflit"
+   ],
+   "based": "Rome",
+   "based_zh": "罗马",
+   "url": "https://futurefiction.org/",
+   "description": "Italian publisher of world SF in translation, founded by Francesco Verso, including Chinese authors.",
+   "description_zh": "Francesco Verso 创办的意大利出版社，翻译出版世界科幻，书目中包括中国作家。",
+   "people": [
+    "Francesco Verso"
+   ],
+   "image": {
+    "url": "https://www.futurefiction.org/wp-content/uploads/2021/08/futurefiction_logo_tshirt_bianca-scaled.jpg",
+    "kind": "lab",
+    "credit": "© Future Fiction",
+    "licence": "© Future Fiction, from their site",
+    "source": "https://www.futurefiction.org/"
+   }
+  },
+  {
+   "id": "asfs",
+   "name": "African Speculative Fiction Society",
+   "type": "community",
+   "fields": [
+    "sflit",
+    "futurisms"
+   ],
+   "based": "Online",
+   "based_zh": "线上",
+   "url": "https://www.africansfs.com/",
+   "description": "Society of African writers of speculative fiction; it gives the Nommo Awards.",
+   "description_zh": "非洲幻想小说作家的协会，颁发 Nommo 奖。",
+   "image": {
+    "url": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQelDSJJuu9woERjpji2ZMPWwxpxddgujG6uWuWnz6HPmF8XlASQnpkgghBc0TN3ZMM_-dBJrhqTouPQJU0PAp3j0OrEKZJ8Y-6jP_SQjtInaEVMt-qlUSGkKEPWZzWdL_VNBNRnhI6eRSCizXgucuqL7mhNFyeuD1XV4nE-16RAGfsddDeMBh94qAYr=w16383",
+    "kind": "lab",
+    "credit": "© African Speculative Fiction Society",
+    "licence": "© African Speculative Fiction Society, from their site",
+    "source": "https://www.africansfs.com/"
+   }
+  },
+  {
+   "id": "mithila-review",
+   "name": "Mithila Review",
+   "type": "journal",
+   "fields": [
+    "sflit"
+   ],
+   "based": "India (online)",
+   "based_zh": "印度（线上）",
+   "url": "https://www.mithilareview.com/",
+   "description": "Indian magazine of hopeful science fiction and science communication.",
+   "description_zh": "印度的“希望科幻”与科学传播杂志。",
+   "image": {
+    "url": "https://mithilareview.com/assets/og/site.png",
+    "kind": "lab",
+    "credit": "© Mithila Review",
+    "licence": "© Mithila Review, from their site",
+    "source": "https://mithilareview.com/"
+   }
+  },
+  {
+   "id": "samovar",
+   "name": "Samovar",
+   "type": "journal",
+   "fields": [
+    "sflit"
+   ],
+   "based": "Online (Strange Horizons)",
+   "based_zh": "线上（Strange Horizons）",
+   "url": "https://samovar.strangehorizons.com/",
+   "description": "Strange Horizons' magazine of speculative fiction in translation, printing each story with its original.",
+   "description_zh": "Strange Horizons 旗下的翻译幻想小说杂志，每篇译文都与原文对照刊出。",
+   "image": {
+    "url": "https://strangehorizons.com/wordpress/wp-content/themes/strangehorizons/images/icons/social_media_icon.jpg",
+    "kind": "lab",
+    "credit": "© Samovar",
+    "licence": "© Samovar, from their site",
+    "source": "https://samovar.strangehorizons.com/"
+   }
+  }
+ ]
 }

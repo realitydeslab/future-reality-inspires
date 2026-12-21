@@ -1,0 +1,917 @@
+{
+ "koselleck-1979-futures-past-semantics-historical": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "luhmann-1976-future-cannot-begin-temporal": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "schutz-1959-tiresias-our-knowledge-future": [
+  {
+   "what": "dead-link",
+   "url": "https://doi.org/10.1007/978-94-017-6854-2_13",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "husserl-1928-lectures-phenomenology-inner-time": [
+  {
+   "what": "wiki",
+   "error": "no such Wikipedia page",
+   "title": "Lectures on the Phenomenology of Inner Time-Consciousness"
+  }
+ ],
+ "emirbayer-1998-what-is-agency": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "mische-2009-projects-possibilities-researching-futures": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "rosa-2005-social-acceleration-new-theory": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "munn-1992-cultural-anthropology-time-critical": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "wang-2015-future-modern-chinese-thought": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "guyer-2007-prophecy-near-future-thoughts": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "appadurai-2004-capacity-aspire-culture-terms": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "urry-2016-what-is-future": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "stiegler-1994-technics-time-1-fault": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "poli-2010-many-aspects-anticipation": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "miller-2007-futures-literacy-hybrid-strategic": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "miller-2018-discipline-anticipation-foundations-futures": [
+  {
+   "what": "crossref",
+   "error": "no Crossref match",
+   "candidates": [
+    [
+     "Liberating the human imagination: futures literacy and the diversification of an",
+     "10.4337/9781035301607.00015"
+    ],
+    [
+     "Futures Literacy: The Capacity to Diversify Conscious Human Anticipation",
+     "10.1007/978-3-319-31737-3_77-1"
+    ],
+    [
+     "Futures Literacy: The Capacity to Diversify Conscious Human Anticipation",
+     "10.1007/978-3-319-91554-8_77"
+    ]
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "nadin-2010-anticipation-dynamics-rosen-s": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ingvar-1985-memory-future-essay-temporal": [
+  {
+   "what": "page-unrelated",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3905726/",
+   "got": "pubmed.ncbi.nlm.nih.gov"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "tulving-1985-memory-consciousness": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "suddendorf-1997-mental-time-travel-evolution": [
+  {
+   "what": "page-unrelated",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9204544/",
+   "got": "pubmed.ncbi.nlm.nih.gov"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "atance-2001-episodic-future-thinking": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "gilbert-2007-prospection-experiencing-future": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "schacter-2007-remembering-past-imagine-future": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "suddendorf-2007-evolution-foresight-what-is": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "seligman-2013-navigating-into-future-driven": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "markus-1986-possible-selves": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "zimbardo-1999-putting-time-perspective-valid": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "snyder-2002-hope-theory-rainbows-mind": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "hershfield-2011-increasing-saving-behavior-through": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "clark-2013-whatever-next-predictive-brains": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "friston-2010-free-energy-principle-unified": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "adams-2009-anticipation-technoscience-life-affect": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "tavory-2013-coordinating-futures-toward-theory": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "guston-2014-understanding-anticipatory-governance": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "stilgoe-2013-developing-framework-responsible-innovation": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "facer-2011-learning-futures-education-technology": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "amsler-2017-contesting-anticipatory-regimes-education": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "keynes-1936-general-theory-employment-interest": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The General Theory of Employment, Interest and Money"
+  }
+ ],
+ "muth-1961-rational-expectations-theory-price": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "vanlente-1993-promising-technology-dynamics-expectations": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "geels-2000-failed-technology-futures-pitfalls": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "brown-2003-sociology-expectations-retrospecting-prospects": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "borup-2006-sociology-expectations-science-technology": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "selin-2007-expectations-emergence-nanotechnology": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "selin-2008-sociology-future-tracing-stories": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "pollock-2010-business-expectations-how-promissory": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "vanlente-2012-navigating-foresight-sea-expectations": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "dedehayir-2016-hype-cycle-model-review": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "michael-2017-enacting-big-futures-little": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "beckert-2016-imagined-futures-fictional-expectations": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "beckert-2018-uncertain-futures-imaginaries-narratives": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "shiller-2000-irrational-exuberance": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Irrational Exuberance (book)"
+  }
+ ],
+ "vinsel-2021-you-re-doing-it": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "hong-2022-predictions-without-futures": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "castoriadis-1975-imaginary-institution-society": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "anderson-1983-imagined-communities": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Imagined Communities"
+  }
+ ],
+ "jasanoff-2009-containing-atom-sociotechnical-imaginaries": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "jasanoff-2015-future-imperfect-science-technology": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "benjamin-2016-racial-fictions-biological-facts": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "milkoreit-2017-imaginary-politics-climate-change": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bucher-2017-algorithmic-imaginary-exploring-ordinary": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "benjamin-2019-race-after-technology-abolitionist": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Race After Technology"
+  }
+ ],
+ "geiger-2020-silicon-valley-disruption-end": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "mager-2021-future-imaginaries-making-governing": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bareis-2021-talking-ai-into-being": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "perrow-1984-normal-accidents-living-with": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Normal Accidents"
+  }
+ ],
+ "giddens-1990-consequences-modernity": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Consequences of Modernity"
+  }
+ ],
+ "environment-1992-rio-declaration-environment-development": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "funtowicz-1993-science-post-normal-age": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "european-environment-2001-late-lessons-from-early": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ewald-2002-return-descartes-s-malicious": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "grusin-2004-premediation": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "cooper-2006-pre-empting-emergence-biological": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "massumi-2007-potential-politics-primacy-preemption": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "lakoff-2007-preparing-next-emergency": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "aradau-2007-governing-terrorism-through-risk": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "stirling-2007-risk-precaution-science-towards": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "degoede-2008-beyond-risk-premediation-post": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "anderson-2010-preemption-precaution-preparedness-anticipatory": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "massumi-2010-future-birth-affective-fact": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "stirling-2010-keep-it-complex": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "aradau-2011-politics-catastrophe-genealogies-unknown": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "amoore-2011-data-derivatives-emergence-security": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "jameson-2003-future-city": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "fisher-2012-what-is-hauntology": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "danowski-2017-ends-world": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "latour-2017-facing-gaia-eight-lectures": [
+  {
+   "what": "wiki",
+   "error": "no such Wikipedia page",
+   "title": "Facing Gaia"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "person:reinhart-koselleck": [
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:ernst-bloch": [
+  {
+   "what": "person-wiki",
+   "title": "Ernst Bloch",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:niklas-luhmann": [
+  {
+   "what": "person-wiki",
+   "title": "Niklas Luhmann",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:alfred-schutz": [
+  {
+   "what": "person-wiki",
+   "title": "Alfred Schütz",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:barbara-adam": [
+  {
+   "what": "person-wiki",
+   "title": "Barbara Adam",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:helga-nowotny": [
+  {
+   "what": "person-wiki",
+   "title": "Helga Nowotny",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:francois-hartog": [
+  {
+   "what": "person-wiki",
+   "title": "François Hartog",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:robert-rosen": [
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:roberto-poli": [
+  {
+   "what": "person-wiki",
+   "title": "Roberto Poli",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:riel-miller": [
+  {
+   "what": "person-wiki",
+   "title": "Riel Miller",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:mihai-nadin": [
+  {
+   "what": "person-wiki",
+   "title": "Mihai Nadin",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:endel-tulving": [
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:thomas-suddendorf": [
+  {
+   "what": "person-wiki",
+   "title": "Thomas Suddendorf",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:daniel-schacter": [
+  {
+   "what": "person-wiki",
+   "title": "Daniel Schacter",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:daniel-gilbert": [
+  {
+   "what": "person-wiki",
+   "title": "Daniel Gilbert (psychologist)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:martin-seligman": [
+  {
+   "what": "person-wiki",
+   "title": "Martin Seligman",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:david-guston": [
+  {
+   "what": "person-wiki",
+   "title": "David Guston",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:keri-facer": [
+  {
+   "what": "person-wiki",
+   "title": "Keri Facer",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:harro-van-lente": [
+  {
+   "what": "person-wiki",
+   "title": "Harro van Lente",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:nik-brown": [
+  {
+   "what": "person-wiki",
+   "title": "Nik Brown",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:cynthia-selin": [
+  {
+   "what": "person-wiki",
+   "title": "Cynthia Selin",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "dead-link",
+   "url": "https://search.asu.edu/profile/1016556",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:cornelius-castoriadis": [
+  {
+   "what": "person-wiki",
+   "title": "Cornelius Castoriadis",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:charles-taylor": [
+  {
+   "what": "person-wiki",
+   "title": "Charles Taylor (philosopher)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:sheila-jasanoff": [
+  {
+   "what": "person-wiki",
+   "title": "Sheila Jasanoff",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:sang-hyun-kim": [
+  {
+   "what": "not-a-person",
+   "asked": "Sang-Hyun Kim",
+   "got": "Kim Sang-hyun",
+   "description": "Topics referred to by the same term"
+  },
+  {
+   "what": "person-wiki",
+   "title": "Sang-Hyun Kim",
+   "error": "not a person page"
+  },
+  {
+   "what": "dead-link",
+   "url": "https://www.jasanoff.org/sociotechnical-imaginaries",
+   "error": "HTTPError: HTTP Error 525: <none>"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:ulrich-beck": [
+  {
+   "what": "person-wiki",
+   "title": "Ulrich Beck",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:ben-anderson-geographer": [
+  {
+   "what": "person-wiki",
+   "title": "Ben Anderson",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:brian-massumi": [
+  {
+   "what": "person-wiki",
+   "title": "Brian Massumi",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:richard-grusin": [
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:andrew-lakoff": [
+  {
+   "what": "person-wiki",
+   "title": "Andrew Lakoff",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "dead-link",
+   "url": "https://dornsife.usc.edu/profile/andrew-lakoff/",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:marieke-de-goede": [
+  {
+   "what": "person-wiki",
+   "title": "Marieke de Goede",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:claudia-aradau": [
+  {
+   "what": "person-wiki",
+   "title": "Claudia Aradau",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "dead-link",
+   "url": "https://www.kcl.ac.uk/people/professor-claudia-aradau",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:andy-stirling": [
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:david-collingridge": [
+  {
+   "what": "person-wiki",
+   "title": "David Collingridge",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:jean-pierre-dupuy": [
+  {
+   "what": "person-wiki",
+   "title": "Jean-Pierre Dupuy",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:jacques-derrida": [
+  {
+   "what": "person-wiki",
+   "title": "Jacques Derrida",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:mark-fisher": [
+  {
+   "what": "person-wiki",
+   "title": "Mark Fisher",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:franco-berardi": [
+  {
+   "what": "person-wiki",
+   "title": "Franco Berardi",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:svetlana-boym": [
+  {
+   "what": "person-wiki",
+   "title": "Svetlana Boym",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:lee-edelman": [
+  {
+   "what": "person-wiki",
+   "title": "Lee Edelman",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:lauren-berlant": [
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "org:mpifg": [
+  {
+   "what": "org-dead-link",
+   "url": "https://www.mpifg.de/",
+   "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+  }
+ ]
+}

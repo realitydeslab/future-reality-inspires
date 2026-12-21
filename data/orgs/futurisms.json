@@ -2,6 +2,352 @@
  "batch": "futurisms",
  "orgs": [
   {
+   "id": "italian-futurism",
+   "name": "Italian Futurism (movement)",
+   "type": "community",
+   "fields": [
+    "futurisms"
+   ],
+   "based": "Milan (from 1909)",
+   "based_zh": "米兰（1909 年起）",
+   "url": "",
+   "description": "The movement Marinetti launched in 1909: painters, poets, architects and musicians who glorified speed and war; much of it later served Fascism.",
+   "description_zh": "Marinetti 于 1909 年发起的运动：歌颂速度与战争的画家、诗人、建筑师与音乐家；其中许多人后来服务于法西斯主义。",
+   "people": [
+    "Filippo Tommaso Marinetti",
+    "Umberto Boccioni",
+    "Giacomo Balla",
+    "Luigi Russolo",
+    "Carlo Carrà",
+    "Gino Severini",
+    "Antonio Sant'Elia",
+    "Fortunato Depero",
+    "Benedetta Cappa"
+   ],
+   "founded": 1909,
+   "closed": 1944
+  },
+  {
+   "id": "unovis",
+   "name": "UNOVIS (Champions of the New Art)",
+   "type": "community",
+   "fields": [
+    "futurisms"
+   ],
+   "based": "Vitebsk (1920–1922)",
+   "based_zh": "维捷布斯克（1920–1922）",
+   "url": "",
+   "description": "Malevich's Suprematist collective at the Vitebsk art school, with El Lissitzky, Ilya Chashnik and Nikolai Suetin.",
+   "description_zh": "Malevich 在维捷布斯克美术学校的至上主义团体，成员有 El Lissitzky、Ilya Chashnik、Nikolai Suetin。",
+   "people": [
+    "Kazimir Malevich",
+    "El Lissitzky",
+    "Vera Ermolaeva",
+    "Ilya Chashnik",
+    "Nikolai Suetin"
+   ],
+   "founded": 1920,
+   "closed": 1922
+  },
+  {
+   "id": "lef",
+   "name": "LEF (Left Front of the Arts)",
+   "type": "journal",
+   "fields": [
+    "futurisms"
+   ],
+   "based": "Moscow (1923–1925; Novyi LEF 1927–1929)",
+   "based_zh": "莫斯科（1923–1925；《新 LEF》1927–1929）",
+   "url": "",
+   "description": "Mayakovsky's journal and group of Futurists and Constructivists, for an art of production and 'social command'.",
+   "description_zh": "Mayakovsky 的杂志与团体，聚集未来主义者与构成主义者，主张生产艺术与“社会订货”。",
+   "people": [
+    "Vladimir Mayakovsky",
+    "Osip Brik",
+    "Sergei Tretyakov",
+    "Alexander Rodchenko",
+    "Varvara Stepanova"
+   ],
+   "founded": 1923
+  },
+  {
+   "id": "cit-moscow",
+   "name": "Central Institute of Labour",
+   "type": "institute",
+   "fields": [
+    "futurisms"
+   ],
+   "based": "Moscow (1920–1940)",
+   "based_zh": "莫斯科（1920–1940）",
+   "url": "",
+   "description": "Aleksei Gastev's institute for the scientific organisation of labour, training workers' movements like machine parts.",
+   "description_zh": "Aleksei Gastev 创办的劳动科学组织研究所，像训练机器零件一样训练工人的动作。",
+   "people": [
+    "Aleksei Gastev"
+   ],
+   "founded": 1920
+  },
+  {
+   "id": "bauhaus",
+   "name": "Bauhaus",
+   "type": "institute",
+   "fields": [
+    "futurisms",
+    "speculative"
+   ],
+   "based": "Weimar, Dessau and Berlin (1919–1933)",
+   "based_zh": "魏玛、德绍与柏林（1919–1933）",
+   "url": "",
+   "description": "The German art and design school that joined craft, industry and the stage to design a new everyday life; closed under Nazi pressure in 1933.",
+   "description_zh": "德国艺术与设计学校，把手工艺、工业与舞台结合起来设计新的日常生活；1933 年在纳粹压力下关闭。",
+   "people": [
+    "Walter Gropius",
+    "László Moholy-Nagy",
+    "Oskar Schlemmer",
+    "Marianne Brandt",
+    "Anni Albers"
+   ],
+   "founded": 1919,
+   "closed": 1933
+  },
+  {
+   "id": "mavo",
+   "name": "Mavo",
+   "type": "community",
+   "fields": [
+    "futurisms"
+   ],
+   "based": "Tokyo (1923–1925)",
+   "based_zh": "东京（1923–1925）",
+   "url": "",
+   "description": "Murayama Tomoyoshi's anarchic avant-garde group, which mixed Futurism, Dada and Constructivism in performance, magazine and architecture.",
+   "description_zh": "村山知义的无政府式先锋团体，在表演、杂志与建筑中混合未来主义、达达与构成主义。",
+   "people": [
+    "Murayama Tomoyoshi"
+   ],
+   "founded": 1923
+  },
+  {
+   "id": "devetsil",
+   "name": "Devětsil",
+   "type": "community",
+   "fields": [
+    "futurisms"
+   ],
+   "based": "Prague and Brno (1920–1930)",
+   "based_zh": "布拉格与布尔诺（1920–1930）",
+   "url": "",
+   "description": "The Czech avant-garde union of Karel Teige, poets and architects, whose 'Poetism' joined Constructivism with play.",
+   "description_zh": "Karel Teige 与诗人、建筑师组成的捷克先锋联盟，其“诗意主义”把构成主义与游戏结合。",
+   "people": [
+    "Karel Teige",
+    "Jaroslav Seifert",
+    "Vítězslav Nezval",
+    "Toyen"
+   ],
+   "founded": 1920
+  },
+  {
+   "id": "humanity-plus",
+   "name": "Humanity+ (World Transhumanist Association)",
+   "type": "community",
+   "fields": [
+    "futurisms"
+   ],
+   "based": "founded 1998 as the World Transhumanist Association",
+   "based_zh": "1998 年以世界超人类主义协会之名成立",
+   "url": "https://www.humanityplus.org/",
+   "description": "The main international transhumanist organisation, founded by Nick Bostrom and David Pearce; renamed Humanity+ in 2008.",
+   "description_zh": "主要的国际超人类主义组织，由 Nick Bostrom 与 David Pearce 创立；2008 年更名为 Humanity+。",
+   "people": [
+    "Nick Bostrom",
+    "David Pearce",
+    "Natasha Vita-More",
+    "James Hughes"
+   ],
+   "founded": 1998,
+   "image": {
+    "url": "http://static1.squarespace.com/static/6109b761f3da84428b79da5c/t/68b87b5a5cb9043ceed2dcc4/1756920666116/humanityplusemail.png?format=1500w",
+    "kind": "lab",
+    "credit": "© Humanity+",
+    "licence": "© Humanity+, from their site",
+    "source": "https://www.humanityplus.org/"
+   }
+  },
+  {
+   "id": "extropy-institute",
+   "name": "Extropy Institute",
+   "type": "institute",
+   "fields": [
+    "futurisms"
+   ],
+   "based": "Los Angeles and Austin (1988–2006)",
+   "based_zh": "洛杉矶与奥斯汀（1988–2006）",
+   "url": "https://www.extropy.org/",
+   "description": "Max More and Tom Morrow's institute and mailing list, the hub of 1990s transhumanism; closed in 2006.",
+   "description_zh": "Max More 与 Tom Morrow 的研究所与邮件列表，1990 年代超人类主义的中心；2006 年关闭。",
+   "people": [
+    "Max More",
+    "Tom Morrow",
+    "Natasha Vita-More"
+   ]
+  },
+  {
+   "id": "alcor",
+   "name": "Alcor Life Extension Foundation",
+   "type": "institute",
+   "fields": [
+    "futurisms"
+   ],
+   "based": "Scottsdale, Arizona (founded 1972)",
+   "based_zh": "亚利桑那州斯科茨代尔（1972 年成立）",
+   "url": "https://www.alcor.org/",
+   "description": "The largest cryonics organisation, which stores its members' bodies or heads in liquid nitrogen for future revival.",
+   "description_zh": "最大的人体冷冻组织，把会员的身体或头部存放在液氮中，等待未来复苏。",
+   "founded": 1972
+  },
+  {
+   "id": "foresight-institute",
+   "name": "Foresight Institute",
+   "type": "institute",
+   "fields": [
+    "futurisms"
+   ],
+   "based": "San Francisco (founded 1986)",
+   "based_zh": "旧金山（1986 年成立）",
+   "url": "https://foresight.org/",
+   "description": "Founded by Eric Drexler and Christine Peterson to prepare for nanotechnology; now funds molecular machines, longevity and 'existential hope'.",
+   "description_zh": "由 Eric Drexler 与 Christine Peterson 创立，为纳米技术做准备；现在资助分子机器、长寿与“生存希望”研究。",
+   "people": [
+    "K. Eric Drexler",
+    "Christine Peterson"
+   ],
+   "founded": 1986,
+   "image": {
+    "url": "https://foresight.org/wp-content/uploads/2026/02/mainthumb.jpg",
+    "kind": "lab",
+    "credit": "© Foresight Institute",
+    "licence": "© Foresight Institute, from their site",
+    "source": "https://foresight.org/"
+   }
+  },
+  {
+   "id": "ieet",
+   "name": "Institute for Ethics and Emerging Technologies",
+   "type": "institute",
+   "fields": [
+    "futurisms"
+   ],
+   "based": "founded 2004",
+   "based_zh": "2004 年成立",
+   "url": "https://ieet.org/",
+   "description": "A 'technoprogressive' think tank founded by Nick Bostrom and James Hughes.",
+   "description_zh": "由 Nick Bostrom 与 James Hughes 创立的“技术进步主义”智库。",
+   "people": [
+    "James Hughes",
+    "Nick Bostrom"
+   ],
+   "founded": 2004,
+   "image": {
+    "url": "https://ieet.org/wp-content/uploads/2020/11/2n-600x403.png",
+    "kind": "lab",
+    "credit": "© IEET",
+    "licence": "© IEET, from their site",
+    "source": "https://ieet.org/"
+   }
+  },
+  {
+   "id": "cyborg-foundation",
+   "name": "Cyborg Foundation",
+   "type": "community",
+   "fields": [
+    "futurisms"
+   ],
+   "based": "Barcelona (founded 2010)",
+   "based_zh": "巴塞罗那（2010 年成立）",
+   "url": "https://www.fundacioncyborg.org/",
+   "description": "Neil Harbisson and Moon Ribas's foundation that defends cyborg rights and helps people extend their senses.",
+   "description_zh": "Neil Harbisson 与 Moon Ribas 的基金会，捍卫赛博格权利，帮助人们扩展感官。",
+   "people": [
+    "Neil Harbisson",
+    "Moon Ribas"
+   ],
+   "founded": 2010
+  },
+  {
+   "id": "sens",
+   "name": "SENS Research Foundation",
+   "type": "institute",
+   "fields": [
+    "futurisms"
+   ],
+   "based": "Mountain View, California (founded 2009)",
+   "based_zh": "加州山景城（2009 年成立）",
+   "url": "",
+   "description": "Aubrey de Grey's foundation for research to repair the damage of ageing.",
+   "description_zh": "Aubrey de Grey 创办的基金会，研究如何修复衰老造成的损伤。",
+   "people": [
+    "Aubrey de Grey"
+   ],
+   "founded": 2009
+  },
+  {
+   "id": "nss",
+   "name": "National Space Society (L5 Society)",
+   "type": "community",
+   "fields": [
+    "futurisms"
+   ],
+   "based": "Washington, DC (L5 Society founded 1975)",
+   "based_zh": "华盛顿（L5 协会 1975 年成立）",
+   "url": "https://nss.org/",
+   "description": "Space-settlement advocates, born as the L5 Society to promote O'Neill's colonies and merged into the National Space Society in 1987.",
+   "description_zh": "太空定居倡导者，起初是推广奥尼尔殖民地的 L5 协会，1987 年并入国家太空学会。",
+   "people": [
+    "Gerard K. O'Neill",
+    "Carolyn Henson",
+    "Keith Henson"
+   ],
+   "founded": 1975,
+   "image": {
+    "url": "https://nss.org/wp-content/uploads/NSS-Logo-White_no-text.png",
+    "kind": "lab",
+    "credit": "© NSS - The National Space Society",
+    "licence": "© NSS - The National Space Society, from their site",
+    "source": "https://nss.org/"
+   }
+  },
+  {
+   "id": "mars-society",
+   "name": "The Mars Society",
+   "type": "community",
+   "fields": [
+    "futurisms"
+   ],
+   "based": "Lakewood, Colorado (founded 1998)",
+   "based_zh": "科罗拉多州莱克伍德（1998 年成立）",
+   "url": "https://www.marssociety.org/",
+   "description": "Robert Zubrin's society for the human exploration and settlement of Mars, which runs Mars analogue research stations.",
+   "description_zh": "Robert Zubrin 创立的学会，推动人类探索与定居火星，运营火星模拟研究站。",
+   "people": [
+    "Robert Zubrin"
+   ],
+   "founded": 1998
+  },
+  {
+   "id": "cari",
+   "name": "Consumer Aesthetics Research Institute (CARI)",
+   "type": "community",
+   "fields": [
+    "futurisms"
+   ],
+   "based": "online",
+   "based_zh": "线上",
+   "url": "https://cari.institute/",
+   "description": "An online collective that names and archives consumer aesthetics such as Frutiger Aero and Y2K.",
+   "description_zh": "一个线上团体，为 Frutiger Aero、Y2K 等消费美学命名并建档。"
+  },
+  {
    "id": "metagov",
    "name": "Metagov",
    "type": "community",

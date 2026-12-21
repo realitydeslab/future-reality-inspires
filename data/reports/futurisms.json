@@ -2,7 +2,7 @@
  "boccioni-1910-manifesto-futurist-painters": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "no such Wikipedia page",
    "title": "Manifesto of the Futurist Painters"
   },
   {
@@ -12,39 +12,14 @@
  "marinetti-1909-mafarka-le-futuriste-mafarka": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "no such Wikipedia page",
    "title": "Mafarka the Futurist"
   },
   {
    "what": "no-visual"
   }
  ],
- "marinetti-1914-zang-tumb-tuuum": [
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
-   "title": "Zang Tumb Tumb"
-  },
-  {
-   "what": "no-visual"
-  }
- ],
- "boccioni-1910-city-rises": [
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
-   "title": "The City Rises"
-  },
-  {
-   "what": "no-visual"
-  }
- ],
  "balla-1912-dynamism-dog-leash": [
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
-   "title": "Dynamism of a Dog on a Leash"
-  },
   {
    "what": "no-visual"
   }
@@ -62,7 +37,7 @@
  "russolo-1913-l-arte-dei-rumori": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "The Art of Noises"
   },
   {
@@ -82,7 +57,7 @@
  "desaintpoint-1912-manifeste-de-la-femme": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "Valentine de Saint-Point"
   },
   {
@@ -92,7 +67,7 @@
  "loy-1914-feminist-manifesto": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "Feminist Manifesto"
   },
   {
@@ -102,7 +77,7 @@
  "santelia-1914-manifesto-futurist-architecture": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "it:Manifesto dell'architettura futurista"
   },
   {
@@ -112,7 +87,7 @@
  "balla-1915-ricostruzione-futurista-dell-universo": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "it:Ricostruzione futurista dell'universo"
   },
   {
@@ -122,7 +97,7 @@
  "bragaglia-1913-fotodinamismo-futurista-futurist-photodynamism": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "Anton Giulio Bragaglia"
   },
   {
@@ -142,7 +117,7 @@
  "balla-1929-manifesto-dell-aeropittura-manifesto": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "Aeropittura"
   },
   {
@@ -150,20 +125,6 @@
   }
  ],
  "marinetti-1932-la-cucina-futurista-futurist": [
-  {
-   "what": "openlibrary",
-   "error": "no Open Library match",
-   "candidates": [
-    [
-     "Cocina Futurista, La - Una Comida Que Evito El Suicidio",
-     [
-      "Filippo Tommaso Marinetti",
-      "Fillìa"
-     ],
-     1932
-    ]
-   ]
-  },
   {
    "what": "wiki",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
@@ -174,16 +135,6 @@
   }
  ],
  "burliuk-1912-slap-face-public-taste": [
-  {
-   "what": "wiki-mismatch",
-   "asked": "A Slap in the Face of Public Taste",
-   "got": "Russian Futurism"
-  },
-  {
-   "what": "wiki",
-   "error": null,
-   "title": "A Slap in the Face of Public Taste"
-  },
   {
    "what": "no-visual"
   }
@@ -201,7 +152,7 @@
  "malevich-1915-black-square": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "Black Square"
   },
   {
@@ -221,7 +172,7 @@
  "tatlin-1920-monument-third-international-tatlin": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "Tatlin's Tower"
   },
   {
@@ -241,7 +192,7 @@
  "gabo-1920-realistic-manifesto": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "Realistic Manifesto"
   },
   {
@@ -260,25 +211,9 @@
  ],
  "mayakovsky-1929-bedbug": [
   {
-   "what": "year",
-   "mine": 1929,
-   "openlibrary": 1960,
-   "ol": "https://openlibrary.org/works/OL2141393W"
-  },
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
-   "title": "The Bedbug"
-  }
- ],
- "vertov-1929-man-with-movie-camera": [
-  {
    "what": "wiki",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "title": "Man with a Movie Camera"
-  },
-  {
-   "what": "no-visual"
+   "title": "The Bedbug"
   }
  ],
  "fedorov-1906-philosophy-common-task": [
@@ -288,18 +223,13 @@
  ],
  "tsiolkovsky-1903-exploration-cosmic-space-by": [
   {
-   "what": "wiki",
-   "error": "no such Wikipedia page",
-   "title": "ru:Исследование мировых пространств реактивными приборами"
-  },
-  {
    "what": "no-visual"
   }
  ],
  "lewis-1914-blast": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "Blast (magazine)"
   },
   {
@@ -309,7 +239,7 @@
  "arce-1921-actual-no-1-hoja": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "Estridentismo"
   },
   {
@@ -319,7 +249,7 @@
  "schlemmer-1922-triadisches-ballett-triadic-ballet": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "Triadic Ballet"
   },
   {
@@ -329,7 +259,7 @@
  "corbusier-1923-vers-une-architecture-toward": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "Toward an Architecture"
   }
  ],
@@ -356,7 +286,7 @@
  "deandrade-1928-manifesto-antropofago-cannibalist-manifesto": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "Manifesto Antropófago"
   },
   {
@@ -366,7 +296,7 @@
  "moholynagy-1930-light-prop-electric-stage": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "Light-Space Modulator"
   },
   {
@@ -376,19 +306,211 @@
  "vidokle-2014-immortality-all-film-trilogy": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "Anton Vidokle"
   },
   {
    "what": "no-visual"
   }
  ],
- "cote-1910-en-l-2000-france": [
+ "pereira-1961-theme-building-los-angeles": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Theme Building"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "saarinen-1962-twa-flight-center": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "TWA Flight Center"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "graham-1962-space-needle": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Space Needle"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "aerospatiale-1969-concorde": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Concorde"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "moore-1961-bell-rocket-belt": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Bell Rocket Belt"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "molniya-1988-buran": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Buran (spacecraft)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "radebaugh-1958-closer-than-we-think": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Closer Than We Think"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "editors-1933-tekhnika-molodezhi": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Tekhnika Molodezhi"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "guffey-2014-retrofuturism-steampunk": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "loewy-1938-pennsylvania-railroad-class-s1": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Pennsylvania Railroad class S1"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "chrysler-1963-chrysler-turbine-car": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Chrysler Turbine Car"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "chaubin-2011-cccp-cosmic-communist-constructions": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "stevens-1982-rocketeer": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Rocketeer"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "conran-2004-sky-captain-world-tomorrow": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Sky Captain and the World of Tomorrow"
+  }
+ ],
+ "gullichsen-1991-bonk-business": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Bonk Business"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "killjoy-2007-steampunk-magazine": [
+  {
+   "what": "archived",
+   "url": "http://www.steampunkmagazine.com/",
+   "archive": "https://web.archive.org/web/20261017204502/https://steampunkmagazine.com/"
+  },
+  {
+   "what": "page-unrelated",
+   "url": "https://web.archive.org/web/20261017204502/https://steampunkmagazine.com/",
+   "got": "KILAT77 - Slot Gacor & Togel Online Terpercaya Anti Lag Modal Minim"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "consumer-aesthetics-2017-frutiger-aero": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Frutiger Aero"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "jeter-1987-letter-locus-coining-steampunk": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Steampunk"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "liu-2015-grace-kings": [
   {
    "what": "year",
-   "mine": 1910,
-   "wikidata": 1900,
-   "wiki": "https://en.wikipedia.org/wiki/En_L%27An_2000"
+   "mine": 2015,
+   "openlibrary": 2001,
+   "ol": "https://openlibrary.org/works/OL19831623W"
+  },
+  {
+   "what": "wiki-mismatch",
+   "asked": "The Grace of Kings",
+   "got": "Ken Liu"
+  },
+  {
+   "what": "wiki",
+   "error": null,
+   "title": "The Grace of Kings"
   }
  ],
  "kelly-2011-protopia": [
@@ -404,6 +526,1096 @@
  "rowland-2017-hopepunk": [
   {
    "what": "no-visual"
+  }
+ ],
+ "rupprecht-2021-multispecies-cities-solarpunk-urban": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "boeri-2014-bosco-verticale": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "williams-2019-this-shining-confluence-magic": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "cottonbarratt-2015-existential-risk-existential-hope": [
+  {
+   "what": "archived",
+   "url": "https://www.fhi.ox.ac.uk/Existential-risk-and-existential-hope.pdf",
+   "archive": "https://web.archive.org/web/20250717120313/https://www.fhi.ox.ac.uk/Existential-risk-and-existential-hope.pdf"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "deutsch-2011-beginning-infinity-explanations-that": [
+  {
+   "what": "year",
+   "mine": 2011,
+   "openlibrary": 2008,
+   "ol": "https://openlibrary.org/works/OL4325174W"
+  }
+ ],
+ "roser-2011-our-world-data": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "pinker-2018-enlightenment-now-case-reason": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Enlightenment Now"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "rosling-2018-factfulness-ten-reasons-we": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Factfulness"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "collison-2019-we-need-new-science": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "klein-2025-abundance": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Abundance (Klein and Thompson book)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "figueres-2020-future-we-choose-surviving": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ritchie-2024-not-end-world-how": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ulibarri-2020-glass-gardens-solarpunk-winters": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bird-2015-tomorrowland": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Tomorrowland (film)"
+  }
+ ],
+ "huxley-1957-transhumanism": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Transhumanism"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "harrison-2015-history-transhumanism": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ettinger-1962-prospect-immortality": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Prospect of Immortality"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "fm2030-1973-up-wingers-futurist-manifesto": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "fm2030-1989-are-you-transhuman": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "more-1988-extropy-journal-transhumanist-thought": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "drexler-1986-engines-creation-coming-era": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "pearce-1995-hedonistic-imperative": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bostrom-2005-history-transhumanist-thought": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bostrom-2005-fable-dragon-tyrant": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "hughes-2004-citizen-cyborg-why-democratic": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "degrey-2007-ending-aging-rejuvenation-breakthroughs": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "sandberg-2008-whole-brain-emulation-roadmap": [
+  {
+   "what": "archived",
+   "url": "https://www.fhi.ox.ac.uk/brain-emulation-roadmap-report.pdf",
+   "archive": "https://web.archive.org/web/20250808153200/https://www.fhi.ox.ac.uk/brain-emulation-roadmap-report.pdf"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "robotics-2010-bina48": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "rothblatt-2014-virtually-human-promiseand-perilof": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "warwick-1998-project-cyborg": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "hanson-2016-age-em-work-love": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Age of Em"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "fukuyama-2002-our-posthuman-future-consequences": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Our Posthuman Future"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "fukuyama-2004-transhumanism": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "habermas-2001-die-zukunft-der-menschlichen": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "sandel-2007-case-against-perfection-ethics": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "wolfe-2010-what-is-posthumanism": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "braidotti-2013-posthuman": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "fuller-2011-humanity-2-0-what": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "oconnell-2017-be-machine-adventures-among": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "To Be a Machine"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bohan-2022-future-superhuman-our-transhuman": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "gebru-2024-tescreal-bundle-eugenics-promise": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "oberth-1923-die-rakete-zu-den": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Die Rakete zu den Planetenräumen"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "vonbraun-1952-das-marsprojekt-mars-project": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Mars Project"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "dyson-1960-search-artificial-stellar-sources": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kardashev-1964-transmission-information-by-extraterrestrial": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "nations-1967-outer-space-treaty": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Outer Space Treaty"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "oneill-1974-colonization-space": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "oneill-1976-high-frontier-human-colonies": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "white-1987-overview-effect-space-exploration": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Overview effect"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "zubrin-1996-case-mars-plan-settle": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Case for Mars"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "initiatives-2016-breakthrough-starshot": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Breakthrough Starshot"
+  }
+ ],
+ "musk-2017-making-humans-multi-planetary": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "nasa-2020-artemis-accords": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Artemis Accords"
+  }
+ ],
+ "centre-2020-emirates-mars-mission-hope": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Emirates Mars Mission"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "deudney-2020-dark-skies-space-expansionism": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "rubenstein-2022-astrotopia-dangerous-religion-corporate": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "weinersmith-2023-city-mars-can-we": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "A City on Mars"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "person:umberto-boccioni": [
+  {
+   "what": "person-wiki",
+   "title": "Umberto Boccioni",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:giacomo-balla": [
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:antonio-sant-elia": [
+  {
+   "what": "person-wiki",
+   "title": "Antonio Sant'Elia",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:fortunato-depero": [
+  {
+   "what": "person-wiki",
+   "title": "Fortunato Depero",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:valentine-de-saint-point": [
+  {
+   "what": "person-wiki",
+   "title": "Valentine de Saint-Point",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:mina-loy": [
+  {
+   "what": "person-wiki",
+   "title": "Mina Loy",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:benedetta-cappa": [
+  {
+   "what": "person-wiki",
+   "title": "Benedetta Cappa",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:velimir-khlebnikov": [
+  {
+   "what": "person-wiki",
+   "title": "Velimir Khlebnikov",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:vladimir-mayakovsky": [
+  {
+   "what": "person-wiki",
+   "title": "Vladimir Mayakovsky",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:kazimir-malevich": [
+  {
+   "what": "person-wiki",
+   "title": "Kazimir Malevich",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:vladimir-tatlin": [
+  {
+   "what": "person-wiki",
+   "title": "Vladimir Tatlin",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:el-lissitzky": [
+  {
+   "what": "person-wiki",
+   "title": "El Lissitzky",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:varvara-stepanova": [
+  {
+   "what": "person-wiki",
+   "title": "Varvara Stepanova",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:lyubov-popova": [
+  {
+   "what": "person-wiki",
+   "title": "Lyubov Popova",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:natalia-goncharova": [
+  {
+   "what": "person-wiki",
+   "title": "Natalia Goncharova",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:dziga-vertov": [
+  {
+   "what": "person-wiki",
+   "title": "Dziga Vertov",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:aleksei-gastev": [
+  {
+   "what": "person-wiki",
+   "title": "Aleksei Gastev",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:nikolai-fedorov": [
+  {
+   "what": "person-wiki",
+   "title": "Nikolai Fyodorov (philosopher)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:konstantin-tsiolkovsky": [
+  {
+   "what": "person-wiki",
+   "title": "Konstantin Tsiolkovsky",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:boris-groys": [
+  {
+   "what": "person-wiki",
+   "title": "Boris Groys",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:oswald-de-andrade": [
+  {
+   "what": "person-wiki",
+   "title": "Oswald de Andrade",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:manuel-maples-arce": [
+  {
+   "what": "person-wiki",
+   "title": "Manuel Maples Arce",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:laszlo-moholy-nagy": [
+  {
+   "what": "person-wiki",
+   "title": "László Moholy-Nagy",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:arthur-radebaugh": [
+  {
+   "what": "person-wiki",
+   "title": "Arthur Radebaugh",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:raymond-loewy": [
+  {
+   "what": "person-wiki",
+   "title": "Raymond Loewy",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:andre-courreges": [
+  {
+   "what": "person-wiki",
+   "title": "André Courrèges",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:matti-suuronen": [
+  {
+   "what": "person-wiki",
+   "title": "Matti Suuronen",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:elizabeth-guffey": [
+  {
+   "what": "person-wiki",
+   "title": "Elizabeth Guffey",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:matt-novak": [
+  {
+   "what": "person-wiki",
+   "title": "Matt Novak",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:alexandra-rowland": [
+  {
+   "what": "person-wiki",
+   "title": "Alexandra Rowland",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:julian-huxley": [
+  {
+   "what": "person-wiki",
+   "title": "Julian Huxley",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:robert-ettinger": [
+  {
+   "what": "person-wiki",
+   "title": "Robert Ettinger",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:fm-2030": [
+  {
+   "what": "person-wiki",
+   "title": "FM-2030",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:max-more": [
+  {
+   "what": "person-wiki",
+   "title": "Max More",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:natasha-vita-more": [
+  {
+   "what": "person-wiki",
+   "title": "Natasha Vita-More",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:k-eric-drexler": [
+  {
+   "what": "person-wiki",
+   "title": "K. Eric Drexler",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:david-pearce": [
+  {
+   "what": "person-wiki",
+   "title": "David Pearce (philosopher)",
+   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:aubrey-de-grey": [
+  {
+   "what": "person-wiki",
+   "title": "Aubrey de Grey",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:james-hughes": [
+  {
+   "what": "person-wiki",
+   "title": "James Hughes (sociologist)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:martine-rothblatt": [
+  {
+   "what": "person-wiki",
+   "title": "Martine Rothblatt",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:anders-sandberg": [
+  {
+   "what": "person-wiki",
+   "title": "Anders Sandberg",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:kevin-warwick": [
+  {
+   "what": "person-wiki",
+   "title": "Kevin Warwick",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:neil-harbisson": [
+  {
+   "what": "born",
+   "mine": 1982,
+   "wikidata": 1984,
+   "wiki": "https://en.wikipedia.org/wiki/Neil_Harbisson"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:francis-fukuyama": [
+  {
+   "what": "person-wiki",
+   "title": "Francis Fukuyama",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:meghan-o-gieblyn": [
+  {
+   "what": "person-wiki",
+   "title": "Meghan O'Gieblyn",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:emile-p-torres": [
+  {
+   "what": "person-wiki",
+   "title": "Émile P. Torres",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:hermann-oberth": [
+  {
+   "what": "person-wiki",
+   "title": "Hermann Oberth",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:wernher-von-braun": [
+  {
+   "what": "person-wiki",
+   "title": "Wernher von Braun",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "event:1909-mori-ogai-translates-futurist-manifesto": [
+  {
+   "what": "wiki",
+   "title": "ja:未来派",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1918-marinetti-founds-futurist-political-party": [
+  {
+   "what": "wiki",
+   "title": "Futurist Political Party",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1919-fascist-manifesto-co-written-by": [
+  {
+   "what": "wiki",
+   "title": "Fascist Manifesto",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1920-fumon-gyo-founds-futurist-art": [
+  {
+   "what": "wiki",
+   "title": "ja:未来派",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1923-mavo-founded-tokyo": [
+  {
+   "what": "wiki",
+   "title": "Mavo",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:1972-alcor-life-extension-foundation-founded": [
+  {
+   "what": "wiki",
+   "title": "Alcor Life Extension Foundation",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:2003-concorde-makes-its-last-commercial": [
+  {
+   "what": "wiki",
+   "title": "Concorde",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:2018-he-jiankui-announces-gene-edited": [
+  {
+   "what": "wiki",
+   "title": "He Jiankui affair",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
+  }
+ ],
+ "event:2024-neuralink-s-first-human-brain": [
+  {
+   "what": "wiki",
+   "title": "Neuralink",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
   }
  ]
 }

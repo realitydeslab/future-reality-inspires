@@ -29,13 +29,16 @@
     "start",
     "classic"
    ],
-   "images": [],
-   "verified": "curator 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": null,
-    "wiki": null
-   }
+   "images": [
+    {
+     "url": "https://media.springernature.com/w316/springer-static/cover-hires/book/978-3-031-01796-4",
+     "kind": "cover",
+     "credit": "© Springer Nature",
+     "licence": "© Springer Nature, from the publisher page",
+     "source": "https://doi.org/10.1007/978-3-031-01796-4"
+    }
+   ],
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "johnson-2009-science-fiction-prototypes-how",
@@ -61,7 +64,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -100,7 +103,7 @@
      "source": "https://openlibrary.org/works/OL33802606W"
     }
    ],
-   "verified": "page, openlibrary 2026-12-18"
+   "verified": "page, openlibrary 2026-12-21"
   },
   {
    "id": "johnson-2021-threatcasting",
@@ -130,13 +133,16 @@
    "collections": [
     "classic"
    ],
-   "images": [],
-   "verified": "curator 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": null,
-    "wiki": null
-   }
+   "images": [
+    {
+     "url": "https://media.springernature.com/w316/springer-static/cover-hires/book/978-3-031-02575-4",
+     "kind": "cover",
+     "credit": "© Springer Nature",
+     "licence": "© Springer Nature, from the publisher page",
+     "source": "https://doi.org/10.1007/978-3-031-02575-4"
+    }
+   ],
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "singer-2015-ghost-fleet-novel-next",
@@ -167,7 +173,7 @@
      "source": "https://openlibrary.org/works/OL20003047W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -207,7 +213,7 @@
      "source": "https://openlibrary.org/works/OL20756725W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "french-defence-2019-red-team-defense",
@@ -231,16 +237,71 @@
    "collections": [
     "classic"
    ],
-   "images": [
-    {
-     "url": "https://uploads-ssl.webflow.com/60d09de3baf2e05caf4db64c/60d1d4540a602a08a85bdccf_Plan%20de%20travail%201-100.jpg",
-     "kind": "og",
-     "credit": "© redteamdefense.org",
-     "licence": "© redteamdefense.org, from the project page",
-     "source": "https://redteamdefense.org/"
-    }
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Ro_wCGb9iM4",
+    "credit": "Red Team Défense (video embedded on redteamdefense.org)"
+   },
+   "images": [],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "vanatta-2019-threatcasting-framework-process-model",
+   "title": "Threatcasting: a framework and process to model future operating environments",
+   "year": 2019,
+   "authors": "Natalie Vanatta, Brian David Johnson",
+   "field": "sfmethod",
+   "sub": "prototyping",
+   "kind": "paper",
+   "venue": "Journal of Defense Modeling and Simulation 16(1): 79–88",
+   "source_url": "",
+   "idea_en": "The method paper for threatcasting as used with the US Army Cyber Institute: research inputs, SF-prototype futures ten years out, and backcast flags and actions.",
+   "idea_zh": "威胁推演的方法论文（与美国陆军网络研究所合作）：研究输入、十年后的科幻原型未来，以及倒推出的预警信号与行动。",
+   "lenses": [
+    "policy"
    ],
-   "verified": "page 2026-12-18"
+   "paper": {
+    "doi": "10.1177/1548512918806385",
+    "arxiv": "",
+    "venue": "Journal of Defense Modeling and Simulation 16(1): 79–88",
+    "title": "Threatcasting: a framework and process to model future operating environments",
+    "url": "https://doi.org/10.1177/1548512918806385"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "zhang-2014-using-science-fiction-prototyping",
+   "title": "Using Science-Fiction Prototyping as a Means to Motivate Learning of STEM Topics and Foreign Languages",
+   "year": 2014,
+   "authors": "Wenyun Zhang, Vic Callaghan",
+   "field": "sfmethod",
+   "sub": "prototyping",
+   "kind": "paper",
+   "venue": "Intelligent Environments 2014",
+   "source_url": "",
+   "idea_en": "A classroom study from the Creative Science circle: students write SF prototypes to motivate learning of science, engineering and a foreign language.",
+   "idea_zh": "来自 Creative Science 圈子的课堂研究：学生写科幻原型，以激发学习理工科与外语的兴趣。",
+   "paper": {
+    "doi": "10.1109/IE.2014.76",
+    "arxiv": "",
+    "venue": "Intelligent Environments 2014",
+    "title": "Using Science-Fiction Prototyping as a Means to Motivate Learning of STEM Topics and Foreign Languages",
+    "url": "https://doi.org/10.1109/IE.2014.76"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
   },
   {
    "id": "graham-2013-exploring-business-visions-using",
@@ -266,7 +327,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -294,7 +355,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -322,7 +383,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -353,7 +414,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -384,7 +445,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -416,7 +477,7 @@
      "source": "https://openlibrary.org/works/OL28736239W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "jordan-2018-exploring-referral-usage-science",
@@ -442,7 +503,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -474,7 +535,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -505,7 +566,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -536,7 +597,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -567,7 +628,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -598,7 +659,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -614,17 +675,25 @@
    "sub": "prototyping",
    "kind": "book",
    "venue": "Sternberg Press",
-   "source_url": "",
+   "source_url": "https://www.sternberg-press.com/product/fiction-as-method/",
    "idea_en": "Essays by artists and theorists on fiction as a way of acting on the world, from hyperstition to art that invents institutions.",
    "idea_zh": "艺术家与理论家的文集：把虚构当作作用于世界的方式，从超信到虚构机构的艺术。",
    "also": [
     "hyperstition"
    ],
    "status": "other",
-   "images": [],
-   "verified": "curator 2026-12-18",
+   "images": [
+    {
+     "url": "https://www.sternberg-press.com/wp-content/uploads/2019/03/Fiction-as-Method-Cover-364.jpg",
+     "kind": "cover",
+     "credit": "© Sternberg Press",
+     "licence": "© Sternberg Press, from the publisher page",
+     "source": "https://www.sternberg-press.com/product/fiction-as-method/"
+    }
+   ],
+   "verified": "page 2026-12-21",
    "_check": {
-    "page_title": null,
+    "page_title": "Fiction as Method – Sternberg Press",
     "ol": null,
     "wiki": null
    }
@@ -652,14 +721,14 @@
    ],
    "images": [
     {
-     "url": "https://pubads.g.doubleclick.net/gampad/ad?iu=/285/nature.com/article-list&sz=728x90&pos=top;type=article-list;path=/nature/articles",
+     "url": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2F46906/MediaObjects/41586_1999_Article_BF46906_Figa_HTML.gif",
      "kind": "og",
-     "credit": "© nature.com",
-     "licence": "© nature.com, from the project page",
-     "source": "https://www.nature.com/nature/articles?type=futures"
+     "credit": "© Nature (illustration for the first Futures story, 1999)",
+     "licence": "© Nature, from the article page",
+     "source": "https://www.nature.com/articles/46906"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "clarke-1999-improving-neighbourhood",
@@ -690,7 +759,7 @@
      "source": "https://www.nature.com/articles/46906"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "chiang-2005-what-s-expected-us",
@@ -724,7 +793,7 @@
      "source": "https://www.nature.com/articles/436150a"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "doctorow-2006-printcrime",
@@ -755,7 +824,7 @@
      "source": "https://www.nature.com/articles/439242a"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "gee-2008-futures-from-nature",
@@ -779,7 +848,7 @@
      "source": "https://openlibrary.org/works/OL8061819W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "mit-technology-2011-trsf-twelve-tomorrows",
@@ -806,7 +875,7 @@
      "source": "https://openlibrary.org/works/OL19655928W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "finn-2014-hieroglyph-stories-visions-better",
@@ -846,7 +915,7 @@
      "source": "https://openlibrary.org/works/OL24519649W"
     }
    ],
-   "verified": "page, openlibrary 2026-12-18"
+   "verified": "page, openlibrary 2026-12-21"
   },
   {
    "id": "finn-2014-center-science-imagination",
@@ -873,7 +942,7 @@
      "source": "https://csi.asu.edu/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "slate-2017-future-tense-fiction",
@@ -891,16 +960,13 @@
     "future-tense"
    ],
    "status": "other",
-   "images": [
-    {
-     "url": "https://dot.cdnslate.com/static/media/sites/slate-com/icon.400x400.09ec623.png",
-     "kind": "og",
-     "credit": "© Slate Magazine",
-     "licence": "© Slate Magazine, from the project page",
-     "source": "https://slate.com/technology/future-tense"
-    }
-   ],
-   "verified": "page 2026-12-18"
+   "images": [],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "Future Tense",
+    "ol": null,
+    "wiki": null
+   }
   },
   {
    "id": "berg-2019-future-tense-fiction-stories",
@@ -927,7 +993,7 @@
      "source": "https://csi.asu.edu/books/ftf/"
     }
    ],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "Future Tense Fiction: Stories of Tomorrow - Center for Science and the Imagination",
     "ol": null,
@@ -962,7 +1028,7 @@
      "source": "https://csi.asu.edu/books/vvev/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "science-2019-weight-light-collection-solar",
@@ -992,7 +1058,7 @@
      "source": "https://csi.asu.edu/books/weight/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "hannah-2019-year-without-winter",
@@ -1029,7 +1095,7 @@
      "source": "https://openlibrary.org/works/OL20179350W"
     }
    ],
-   "verified": "page, openlibrary 2026-12-18"
+   "verified": "page, openlibrary 2026-12-21"
   },
   {
    "id": "science-2021-cities-light-collection-solar",
@@ -1060,7 +1126,7 @@
      "source": "https://csi.asu.edu/books/cities-of-light/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "eschrich-2025-climate-imagination-dispatches-from",
@@ -1090,7 +1156,7 @@
      "source": "https://csi.asu.edu/books/climate-imagination/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "microsoft-2015-microsoft-future-visions",
@@ -1099,7 +1165,7 @@
    "authors": "Microsoft Research",
    "field": "sfmethod",
    "sub": "commissions",
-   "kind": "project",
+   "kind": "book",
    "venue": "Microsoft",
    "source_url": "https://news.microsoft.com/futurevisions/",
    "idea_en": "Original SF by Greg Bear, Nancy Kress, Elizabeth Bear and others, written after visits to Microsoft Research labs.",
@@ -1108,16 +1174,20 @@
     "business"
    ],
    "status": "other",
-   "images": [
-    {
-     "url": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
-     "kind": "og",
-     "credit": "© news.microsoft.com",
-     "licence": "© news.microsoft.com, from the project page",
-     "source": "https://news.microsoft.com/futurevisions/"
-    }
-   ],
-   "verified": "page 2026-12-18"
+   "images": [],
+   "verified": "page, openlibrary 2026-12-21",
+   "_check": {
+    "page_title": "Where fact and fiction collide",
+    "ol": {
+     "title": "Future Vision",
+     "authors": [
+      "Research Alert"
+     ],
+     "year": 1990,
+     "url": "https://openlibrary.org/works/OL8745928W"
+    },
+    "wiki": null
+   }
   },
   {
    "id": "xprize-2017-xprize-science-fiction-advisory",
@@ -1133,7 +1203,7 @@
    "idea_zh": "约 60 位科幻作家为奖金基金会提供咨询，并写了以 2037 年为背景的小说集 Seat 14C。",
    "status": "other",
    "images": [],
-   "verified": "wikipedia 2026-12-18",
+   "verified": "wikipedia 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1180,7 +1250,7 @@
      "source": "https://openlibrary.org/works/OL20739729W"
     }
    ],
-   "verified": "page, openlibrary 2026-12-18"
+   "verified": "page, openlibrary 2026-12-21"
   },
   {
    "id": "ghalayini-2019-palestine-100-stories-from",
@@ -1218,21 +1288,7 @@
      "source": "https://openlibrary.org/works/OL24530859W"
     }
    ],
-   "verified": "page, openlibrary 2026-12-18",
-   "_check": {
-    "page_title": "Palestine + 100 - Stories from a Century after the Nakba | Comma Press - Stories from a Century after the Nakba | Comma Press",
-    "ol": {
-     "title": "Palestine +100",
-     "authors": [
-      "Basma Ghalayini",
-      "Mazen Maarouf",
-      "Selma Dabbagh"
-     ],
-     "year": 2021,
-     "url": "https://openlibrary.org/works/OL24530859W"
-    },
-    "wiki": null
-   }
+   "verified": "page, openlibrary 2026-12-21"
   },
   {
    "id": "casagrande-2023-kurdistan-100-stories-from",
@@ -1263,7 +1319,7 @@
      "source": "https://commapress.co.uk/books/kurdistan-100"
     }
    ],
-   "verified": "page, openlibrary 2026-12-18"
+   "verified": "page, openlibrary 2026-12-21"
   },
   {
    "id": "page-2015-beta-life-stories-from",
@@ -1302,7 +1358,98 @@
      "source": "https://openlibrary.org/works/OL19267534W"
     }
    ],
-   "verified": "page, openlibrary 2026-12-18"
+   "verified": "page, openlibrary 2026-12-21"
+  },
+  {
+   "id": "arigbabu-2013-lagos-2060",
+   "title": "Lagos_2060",
+   "year": 2013,
+   "authors": "Ayodele Arigbabu (ed.)",
+   "field": "sfmethod",
+   "sub": "commissions",
+   "kind": "book",
+   "venue": "DADA Books",
+   "source_url": "https://openlibrary.org/works/OL33277058W",
+   "idea_en": "Nigerian writers imagine Lagos in 2060, a century after independence; an early anthology of Nigerian SF.",
+   "idea_zh": "尼日利亚作家想象独立百年后的 2060 年的拉各斯；一本早期的尼日利亚科幻选集。",
+   "also": [
+    "futurisms"
+   ],
+   "lenses": [
+    "city",
+    "decolonial"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/13123120-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Lagos_2060 (2013)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL33277058W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "science-2016-everything-change-anthology-climate",
+   "title": "Everything Change: An Anthology of Climate Fiction",
+   "year": 2016,
+   "authors": "ASU Center for Science and the Imagination",
+   "field": "sfmethod",
+   "sub": "commissions",
+   "kind": "book",
+   "venue": "ASU Center for Science and the Imagination",
+   "source_url": "https://csi.asu.edu/books/everything-change/",
+   "idea_en": "Twelve stories from ASU's 2016 climate-fiction contest, judged by Kim Stanley Robinson; free to download.",
+   "idea_zh": "亚利桑那州立大学 2016 年气候小说比赛的十二篇作品，由 Kim Stanley Robinson 评审；可免费下载。",
+   "lenses": [
+    "ecology"
+   ],
+   "groups": [
+    "asu-csi"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://csi.asu.edu/wp-content/uploads/2016/09/Cli-Fi-illustrations-21.jpg",
+     "kind": "cover",
+     "credit": "© Center for Science and the Imagination",
+     "licence": "© Center for Science and the Imagination, from the publisher page",
+     "source": "https://csi.asu.edu/books/everything-change/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "bennett-2017-overview-stories-stratosphere",
+   "title": "Overview: Stories in the Stratosphere",
+   "year": 2017,
+   "authors": "Michael G. Bennett, Joey Eschrich, Ed Finn (eds.)",
+   "field": "sfmethod",
+   "sub": "commissions",
+   "kind": "book",
+   "venue": "ASU Center for Science and the Imagination",
+   "source_url": "https://csi.asu.edu/books/overview/",
+   "idea_en": "Stories, art and speculative timelines about the near future of the stratosphere, between airliners and orbit.",
+   "idea_zh": "关于平流层近未来的小说、图像与推想时间线：介于客机与轨道之间的空间。",
+   "lenses": [
+    "space"
+   ],
+   "groups": [
+    "asu-csi"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://csi.asu.edu/wp-content/uploads/2017/07/stratsphere-cover-bright-01.png",
+     "kind": "cover",
+     "credit": "© Center for Science and the Imagination",
+     "licence": "© Center for Science and the Imagination, from the publisher page",
+     "source": "https://csi.asu.edu/books/overview/"
+    }
+   ],
+   "verified": "page 2026-12-21"
   },
   {
    "id": "nasa-jet-2016-visions-future",
@@ -1324,12 +1471,12 @@
     {
      "url": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/visions-promo.jpg",
      "kind": "og",
-     "credit": "© NASA Jet Propulsion Laboratory (JPL)",
-     "licence": "© NASA Jet Propulsion Laboratory (JPL), from the project page",
+     "credit": "NASA/JPL-Caltech",
+     "licence": "Free to download and use with credit, per JPL's image use policy",
      "source": "https://www.jpl.nasa.gov/galleries/visions-of-the-future/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "chengdu-science-2023-81st-world-science-fiction",
@@ -1356,7 +1503,7 @@
      "source": "https://commons.wikimedia.org/wiki/File:81st_Worldcon_night_view.jpg"
     }
    ],
-   "verified": "wikipedia 2026-12-18"
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "rahwan-2025-science-fiction-science-method",
@@ -1382,7 +1529,7 @@
    "description_zh": "这篇 Perspective 于 2025 年 8 月 6 日在线发表。作者指出，未来研究一向依赖叙事方法，而实验科学因效度难题回避未来；他们主张用情景短文、虚拟现实、“绿野仙踪”式装置与沉浸环境模拟未来技术，并给出判断哪些技术适合这类实验的标准。",
    "paper": {
     "doi": "10.1038/s41586-025-09194-6",
-    "arxiv": "",
+    "arxiv": "2508.03430",
     "venue": "Nature 644(8075): 51–58",
     "title": "The science fiction science method",
     "url": "https://doi.org/10.1038/s41586-025-09194-6"
@@ -1394,7 +1541,7 @@
    ],
    "date": "2025-08",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1430,7 +1577,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1461,7 +1608,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1495,7 +1642,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1526,7 +1673,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1563,7 +1710,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1590,16 +1737,12 @@
     "scalable-cooperation"
    ],
    "status": "other",
-   "images": [
-    {
-     "url": "http://moralmachine.mit.edu/images/teaser.jpg",
-     "kind": "og",
-     "credit": "© Moral Machine",
-     "licence": "© Moral Machine, from the project page",
-     "source": "https://www.moralmachine.net/"
-    }
-   ],
-   "verified": "page 2026-12-18"
+   "video": {
+    "url": "https://www.youtube.com/watch?v=XCO8ET66xE4",
+    "credit": "Scalable Cooperation"
+   },
+   "images": [],
+   "verified": "page 2026-12-21"
   },
   {
    "id": "awad-2020-drivers-are-blamed-more",
@@ -1625,7 +1768,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1660,7 +1803,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1691,7 +1834,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1727,7 +1870,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1760,7 +1903,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1791,7 +1934,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1822,7 +1965,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1853,7 +1996,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1884,7 +2027,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1915,7 +2058,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1946,7 +2089,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1977,7 +2120,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2008,7 +2151,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2039,7 +2182,7 @@
    },
    "status": "preprint",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2070,7 +2213,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2103,7 +2246,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2131,7 +2274,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2159,7 +2302,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2187,38 +2330,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": null,
-    "wiki": null
-   }
-  },
-  {
-   "id": "ahn-2014-short-long-term-effects",
-   "title": "Short- and long-term effects of embodied experiences in immersive virtual environments on environmental locus of control and behavior",
-   "year": 2014,
-   "authors": "Sun Joo (Grace) Ahn, Jeremy N. Bailenson, Dooyeon Park",
-   "field": "sfmethod",
-   "sub": "sfscience",
-   "kind": "paper",
-   "venue": "Computers in Human Behavior 39: 235–245",
-   "source_url": "",
-   "idea_en": "Cutting down a virtual tree led people to use less paper afterwards than reading or watching a video about deforestation did.",
-   "idea_zh": "在虚拟现实中亲手砍倒一棵树后，人们随后用纸更少，效果强于阅读或观看关于砍伐森林的视频。",
-   "lenses": [
-    "ecology"
-   ],
-   "paper": {
-    "doi": "10.1016/j.chb.2014.07.025",
-    "arxiv": "",
-    "venue": "Computers in Human Behavior 39: 235–245",
-    "title": "Short- and long-term effects of embodied experiences in immersive virtual environments on environmental locus of control and behavior",
-    "url": "https://doi.org/10.1016/j.chb.2014.07.025"
-   },
-   "status": "peer-reviewed",
-   "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2246,38 +2358,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": null,
-    "wiki": null
-   }
-  },
-  {
-   "id": "markowitz-2018-immersive-virtual-reality-field",
-   "title": "Immersive Virtual Reality Field Trips Facilitate Learning About Climate Change",
-   "year": 2018,
-   "authors": "David M. Markowitz, Rob Laha, Brian P. Perone, Roy D. Pea, Jeremy N. Bailenson",
-   "field": "sfmethod",
-   "sub": "sfscience",
-   "kind": "paper",
-   "venue": "Frontiers in Psychology 9: 2364",
-   "source_url": "",
-   "idea_en": "A VR dive into an acidifying ocean improved students' and adults' knowledge of climate change, more so for those who explored more.",
-   "idea_zh": "一场潜入酸化海洋的虚拟现实之旅提高了学生与成人对气候变化的认识，探索越多收获越大。",
-   "lenses": [
-    "ecology"
-   ],
-   "paper": {
-    "doi": "10.3389/fpsyg.2018.02364",
-    "arxiv": "",
-    "venue": "Frontiers in Psychology 9: 2364",
-    "title": "Immersive Virtual Reality Field Trips Facilitate Learning About Climate Change",
-    "url": "https://doi.org/10.3389/fpsyg.2018.02364"
-   },
-   "status": "peer-reviewed",
-   "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2307,7 +2388,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2335,7 +2416,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2363,7 +2444,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2391,7 +2472,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2422,7 +2503,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2453,7 +2534,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2486,7 +2567,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2517,7 +2598,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2548,7 +2629,7 @@
    },
    "status": "preprint",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2579,7 +2660,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2612,7 +2693,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2645,7 +2726,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2679,7 +2760,7 @@
    },
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2707,14 +2788,14 @@
    "status": "other",
    "images": [
     {
-     "url": "http://static1.squarespace.com/static/6039d612b17d055cac14070f/t/603f9466321b9674cdfaa728/1628787522222/social+share.png?format=1500w",
-     "kind": "og",
+     "url": "https://images.squarespace-cdn.com/content/v1/6039d612b17d055cac14070f/1614477220667-74KIK56XV9WVT28BFE8H/Stockton-Economic-Empowerment-Demonstration-51.jpg",
+     "kind": "photo",
      "credit": "© SEED",
      "licence": "© SEED, from the project page",
      "source": "https://www.stocktondemonstration.org/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "givedirectly-2017-universal-basic-income-study",
@@ -2737,14 +2818,14 @@
    "status": "other",
    "images": [
     {
-     "url": "https://donate.givedirectly.org/uploads/pages/imported/2020/04/cropped-cropped-cropped-cropped-Share-Preview.png",
-     "kind": "og",
+     "url": "https://donate.givedirectly.org/uploads/pages/imported/2023/05/Jackline-O.-_-Kenya-UBI-Phone-1024x683.png",
+     "kind": "photo",
      "credit": "© GiveDirectly",
      "licence": "© GiveDirectly, from the project page",
      "source": "https://www.givedirectly.org/ubi"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "global-2022-4-day-week-uk",
@@ -2766,7 +2847,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "The 4 Day Week UK Pilot Programme Results — 4 Day Week Global",
     "ol": null,
@@ -2799,7 +2880,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2833,7 +2914,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2864,7 +2945,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2894,7 +2975,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2925,7 +3006,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2956,7 +3037,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2989,7 +3070,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -3020,7 +3101,7 @@
    },
    "status": "peer-reviewed",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -3045,7 +3126,7 @@
    "description": "Intel's first futurist, who named science fiction prototyping and co-founded threatcasting at Arizona State University.",
    "description_zh": "英特尔首位未来学家，提出“科幻原型”，并在亚利桑那州立大学共同创立威胁推演。",
    "url": "https://threatcasting.asu.edu/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "p-w-singer",
@@ -3062,7 +3143,7 @@
    ],
    "description": "Defence analyst who with August Cole wrote Ghost Fleet and Burn-In, novels footnoted like reports, and promotes 'useful fiction'.",
    "description_zh": "国防分析家，与 August Cole 合写《幽灵舰队》与 Burn-In 这类像报告一样加脚注的小说，倡导“有用的虚构”。",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "august-cole",
@@ -3080,7 +3161,7 @@
    "description": "Writer of fiction for military foresight, co-author of Ghost Fleet and Burn-In with P. W. Singer.",
    "description_zh": "为军事前瞻写小说的作者，与 P. W. Singer 合著《幽灵舰队》与 Burn-In。",
    "url": "https://www.augustcole.com/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "ed-finn",
@@ -3097,7 +3178,7 @@
    ],
    "description": "Founding director of ASU's Center for Science and the Imagination; co-editor of Hieroglyph and author of What Algorithms Want.",
    "description_zh": "亚利桑那州立大学科学与想象中心的创始主任，Hieroglyph 的合编者，著有 What Algorithms Want。",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "henry-gee",
@@ -3115,7 +3196,7 @@
    ],
    "description": "Nature editor and palaeontologist who launched the journal's Futures page of short science fiction in 1999.",
    "description_zh": "《自然》编辑、古生物学者，1999 年创办该刊的 Futures 短篇科幻栏目。",
-   "verified": "curator 2026-12-18"
+   "verified": "curator 2026-12-21"
   },
   {
    "id": "karl-schroeder",
@@ -3133,7 +3214,16 @@
    ],
    "description": "Canadian SF novelist and foresight consultant who writes fiction for institutional clients and contributed to ASU's space and climate anthologies.",
    "description_zh": "加拿大科幻小说家与前瞻顾问，为机构客户写作小说，也参与亚利桑那州立大学的太空与气候选集。",
-   "verified": "curator 2026-12-18"
+   "wiki": "https://en.wikipedia.org/wiki/Karl_Schroeder",
+   "qid": "Q3193467",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/ConFusion2008-GlutenFreeFantasy.jpg/1280px-ConFusion2008-GlutenFreeFantasy.jpg",
+    "kind": "portrait",
+    "credit": "Karl Schroeder, photo: Dave Hogg",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ConFusion2008-GlutenFreeFantasy.jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "madeline-ashby",
@@ -3151,12 +3241,14 @@
    ],
    "description": "SF novelist (Company Town) and foresight consultant who writes scenario fiction for companies and governments.",
    "description_zh": "科幻小说家（Company Town）与前瞻顾问，为企业和政府写情景小说。",
-   "verified": "curator 2026-12-18"
+   "wiki": "https://en.wikipedia.org/wiki/Madeline_Ashby",
+   "qid": "Q28606000",
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "arlan-andrews",
    "name": "Arlan Andrews",
-   "born": null,
+   "born": 1940,
    "died": null,
    "country": "United States",
    "roles": [
@@ -3169,12 +3261,14 @@
    ],
    "description": "Engineer and SF writer who founded SIGMA, a group of SF authors offering futurism to the US government.",
    "description_zh": "工程师与科幻作家，创立 SIGMA：一个为美国政府提供未来研判的科幻作家团体。",
-   "verified": "curator 2026-12-18"
+   "wiki": "https://en.wikipedia.org/wiki/Arlan_Andrews",
+   "qid": "Q104626375",
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "iyad-rahwan",
    "name": "Iyad Rahwan",
-   "born": null,
+   "born": 1978,
    "died": null,
    "country": "Syria / Australia",
    "roles": [
@@ -3186,7 +3280,16 @@
    ],
    "description": "Computational social scientist behind the Moral Machine, machine behaviour and the science fiction science method; directs the Center for Humans and Machines in Berlin.",
    "description_zh": "计算社会科学家，Moral Machine、机器行为学与“科幻科学”方法的提出者之一，主持柏林的人与机器中心。",
-   "verified": "curator 2026-12-18"
+   "wiki": "https://en.wikipedia.org/wiki/Iyad_Rahwan",
+   "qid": "Q29453267",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Iyad_Rahwan_%2824346536449%29.jpg",
+    "kind": "portrait",
+    "credit": "Iyad Rahwan, photo: Joi Ito from Cambridge, MA, USA",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Iyad_Rahwan_(24346536449).jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "jean-francois-bonnefon",
@@ -3203,7 +3306,7 @@
    "description": "Toulouse psychologist of moral judgement, co-author of the social dilemma of autonomous vehicles, the Moral Machine and the science fiction science method.",
    "description_zh": "图卢兹的道德判断心理学家，“自动驾驶的社会困境”、Moral Machine 与“科幻科学”方法的合著者。",
    "url": "https://www.tse-fr.eu/people/jean-francois-bonnefon",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "azim-shariff",
@@ -3220,7 +3323,7 @@
    "description": "Social psychologist at the University of British Columbia, co-author of the autonomous-vehicle dilemma studies and the science fiction science method.",
    "description_zh": "不列颠哥伦比亚大学社会心理学家，自动驾驶两难研究与“科幻科学”方法的合著者。",
    "url": "https://psych.ubc.ca/profile/azim-shariff/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "nils-kobis",
@@ -3237,7 +3340,7 @@
    "description": "Behavioural scientist who tests experimentally how delegating to AI changes honesty and trust.",
    "description_zh": "行为科学家，用实验检验把事情交给 AI 会如何改变诚实与信任。",
    "url": "https://www.mpib-berlin.mpg.de/chm",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "jeremy-bailenson",
@@ -3254,7 +3357,7 @@
    "description": "Founding director of Stanford's Virtual Human Interaction Lab; co-discoverer of the Proteus effect.",
    "description_zh": "斯坦福虚拟人类互动实验室的创始主任，“普罗透斯效应”的共同发现者。",
    "url": "https://vhil.stanford.edu/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "vic-callaghan",
@@ -3272,7 +3375,7 @@
    "description": "Essex computer scientist who co-founded the Creative Science Foundation and its science fiction prototyping workshops.",
    "description_zh": "埃塞克斯大学的计算机科学家，共同创立创意科学基金会及其科幻原型工作坊。",
    "url": "https://creative-science.org/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   }
  ],
  "events": [
@@ -3288,7 +3391,7 @@
     "sfmethod"
    ],
    "work": "nature-1999-futures-nature-s-science",
-   "verified": "work 2026-12-18"
+   "verified": "work 2026-12-21"
   },
   {
    "id": "2009-brian-david-johnson-names-science",
@@ -3302,7 +3405,7 @@
     "sfmethod"
    ],
    "work": "johnson-2009-science-fiction-prototypes-how",
-   "verified": "work 2026-12-18"
+   "verified": "work 2026-12-21"
   },
   {
    "id": "2010-first-creative-science-workshop-science",
@@ -3316,7 +3419,7 @@
     "sfmethod"
    ],
    "url": "https://creative-science.org/",
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "2016-bonnefon-shariff-rahwan-s-social",
@@ -3330,7 +3433,7 @@
     "sfmethod"
    ],
    "work": "bonnefon-2016-social-dilemma-autonomous-vehicles",
-   "verified": "work 2026-12-18"
+   "verified": "work 2026-12-21"
   },
   {
    "id": "2017-finland-starts-two-year-basic",
@@ -3344,7 +3447,7 @@
     "sfmethod"
    ],
    "work": "kangas-2021-experimenting-with-unconditional-basic",
-   "verified": "work 2026-12-18"
+   "verified": "work 2026-12-21"
   },
   {
    "id": "2018-moral-machine-experiment-is-published",
@@ -3358,7 +3461,7 @@
     "sfmethod"
    ],
    "work": "awad-2018-moral-machine-experiment",
-   "verified": "work 2026-12-18"
+   "verified": "work 2026-12-21"
   },
   {
    "id": "2019-france-s-defence-ministry-recruits",
@@ -3372,7 +3475,7 @@
     "sfmethod"
    ],
    "work": "french-defence-2019-red-team-defense",
-   "verified": "work 2026-12-18"
+   "verified": "work 2026-12-21"
   },
   {
    "id": "2022-uk-four-day-week-pilot",
@@ -3386,7 +3489,7 @@
     "sfmethod"
    ],
    "work": "global-2022-4-day-week-uk",
-   "verified": "work 2026-12-18"
+   "verified": "work 2026-12-21"
   },
   {
    "id": "2025-science-fiction-science-is-named",
@@ -3400,7 +3503,7 @@
     "sfmethod"
    ],
    "work": "rahwan-2025-science-fiction-science-method",
-   "verified": "work 2026-12-18"
+   "verified": "work 2026-12-21"
   }
  ],
  "concepts": [],
@@ -3409,6 +3512,71 @@
  "methods": [],
  "qualities": [],
  "meta": {},
- "leads": [],
+ "leads": [
+  {
+   "title": "科幻春晚 (SF Spring Festival Gala), 未来事务管理局, 2016–",
+   "why": "No official or news page could be reached to confirm the first year and format; Wikipedia and web search were rate-limited during this run."
+  },
+  {
+   "title": "冷湖科幻文学奖 (Lenghu Science Fiction Literature Award), 2018–",
+   "why": "Official site did not resolve; could not confirm founding year and organisers from a primary page."
+  },
+  {
+   "title": "国家电影局、中国科协《关于促进科幻电影发展的若干意见》（“科幻十条”, 2020）",
+   "why": "The gov.cn page could not be located without web search; add as kind policy with the gov.cn url once found."
+  },
+  {
+   "title": "中国科协 / 南方科技大学《中国科幻产业报告》(2016–)",
+   "why": "Annual report presented at the 中国科幻大会; no primary page reached to confirm first year and publisher."
+  },
+  {
+   "title": "宮本道人 (監修)『SFプロトタイピング』(早川書房, 2021); 藤本敦也・宮本道人・関根秀真『SF思考』(ダイヤモンド社, 2021)",
+   "why": "Japanese SF prototyping books named in concepts_d.py; not in Open Library and the publisher pages were not reached."
+  },
+  {
+   "title": "Karl Schroeder, Crisis in Zefra (2005), written for the Canadian Army",
+   "why": "Schroeder's site confirms he wrote it for an institutional client but not the year or the commissioning body."
+  },
+  {
+   "title": "Marine Corps Warfighting Lab, Science Fiction Futures (2016); NATO ACT, Visions of Warfare 2036 (2016); Dstl, Stories from Tomorrow (2023)",
+   "why": "Military useful-fiction anthologies; no reachable official page found without web search."
+  },
+  {
+   "title": "Army Cyber Institute / Threatcasting Lab graphic novellas (e.g. Silent Ruin, 2018)",
+   "why": "cyber.army.mil refuses automated access; the Threatcasting Lab page links them but titles and years were not confirmed."
+  },
+  {
+   "title": "Useful Fiction / FICINT: the coinage by P. W. Singer and August Cole",
+   "why": "Could not confirm the first published use and date of 'FICINT'; the concept tag was therefore not attached to Ghost Fleet."
+  },
+  {
+   "title": "MIT Media Lab course 'Sci Fab: Science Fiction-Inspired Prototyping' (Novy, Brueckner, 2013–)",
+   "why": "Course page not found at the expected Media Lab addresses."
+  },
+  {
+   "title": "The Verge, Better Worlds (2019); The Economist, The World If (2015–); New Scientist, Arc (2012–14); Motherboard, Terraform (2014–)",
+   "why": "Publisher pages refuse automated checks (403) or could not be dated from the page; add with trusted=True after a manual check."
+  },
+  {
+   "title": "IFTF, An Aura of Familiarity: Visions from the Coming Age of Networked Matter (2013)",
+   "why": "The IFTF project URL returned 404."
+  },
+  {
+   "title": "XPRIZE, Seat 14C (2017) as a separate record",
+   "why": "seat14c.com now redirects to an unrelated XPRIZE page; the council record mentions it."
+  },
+  {
+   "title": "Brian Merchant, 'Nike and Boeing Are Paying Sci-Fi Writers to Predict Their Futures' (2018)",
+   "why": "Article URL not found without web search."
+  },
+  {
+   "title": "Gary Klein, 'Performing a project premortem' (Harvard Business Review, 2007)",
+   "why": "A method essay, not an experiment; left to methods. Mitchell, Russo & Pennington (1989) is the experiment behind it and is included."
+  },
+  {
+   "title": "Kidd & Castano, 'Reading literary fiction improves theory of mind' (Science, 2013) and its failed replications",
+   "why": "Verified (doi 10.1126/science.1239918) but about literary fiction in general, not about futures; left out to keep the sub-field to futures and future technologies."
+  }
+ ],
  "dropped": []
 }

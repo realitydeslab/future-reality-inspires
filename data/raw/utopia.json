@@ -21,7 +21,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "wikipedia 2026-12-18",
+   "verified": "wikipedia 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -61,7 +61,7 @@
      "source": "https://openlibrary.org/works/OL69415W"
     }
    ],
-   "verified": "openlibrary, wikipedia 2026-12-18"
+   "verified": "openlibrary, wikipedia 2026-12-21"
   },
   {
    "id": "bellamy-1888-looking-backward-20001887",
@@ -92,7 +92,7 @@
      "source": "https://openlibrary.org/works/OL2981506W"
     }
    ],
-   "verified": "openlibrary, wikipedia 2026-12-18"
+   "verified": "openlibrary, wikipedia 2026-12-21"
   },
   {
    "id": "morris-1890-news-from-nowhere",
@@ -123,7 +123,7 @@
      "source": "https://openlibrary.org/works/OL47721W"
     }
    ],
-   "verified": "openlibrary, wikipedia 2026-12-18"
+   "verified": "openlibrary, wikipedia 2026-12-21"
   },
   {
    "id": "hossain-1905-sultana-s-dream",
@@ -154,7 +154,7 @@
      "source": "https://openlibrary.org/works/OL10247572W"
     }
    ],
-   "verified": "openlibrary, wikipedia 2026-12-18"
+   "verified": "openlibrary, wikipedia 2026-12-21"
   },
   {
    "id": "gilman-1915-herland",
@@ -181,7 +181,7 @@
      "source": "https://openlibrary.org/works/OL2771987W"
     }
    ],
-   "verified": "openlibrary, wikipedia 2026-12-18"
+   "verified": "openlibrary, wikipedia 2026-12-21"
   },
   {
    "id": "more-1516-utopia",
@@ -220,7 +220,7 @@
      "source": "https://openlibrary.org/works/OL15366912W"
     }
    ],
-   "verified": "openlibrary, wikipedia 2026-12-18"
+   "verified": "openlibrary, wikipedia 2026-12-21"
   },
   {
    "id": "plato-1871-republic",
@@ -239,7 +239,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -271,7 +271,7 @@
      "source": "https://openlibrary.org/works/OL752625W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -318,7 +318,7 @@
      "source": "https://openlibrary.org/works/OL1112440W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -341,20 +341,23 @@
    "sub": "utopias",
    "kind": "book",
    "venue": "Paris (manuscript)",
-   "source_url": "",
+   "source_url": "https://en.wikipedia.org/wiki/The_Book_of_the_City_of_Ladies",
    "idea_en": "Reason, Rectitude and Justice help the author build an allegorical city out of the lives of famous women: a feminist answer to misogynist learning.",
    "idea_zh": "理性、正直与正义三位女神帮助作者用历代杰出女性的生平建起一座寓言之城：对厌女学问的女性主义回应。",
    "lenses": [
     "feminist"
    ],
    "status": "other",
-   "images": [],
-   "verified": "curator 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": null,
-    "wiki": null
-   }
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Meister_der_%27Cit%C3%A9_des_Dames%27_002.jpg/1280px-Meister_der_%27Cit%C3%A9_des_Dames%27_002.jpg",
+     "kind": "photo",
+     "credit": "Master of the City of Ladies",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Meister_der_%27Cit%C3%A9_des_Dames%27_002.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "mercier-1771-l-2440-reve-s",
@@ -376,7 +379,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -405,19 +408,7 @@
      "source": "https://openlibrary.org/works/OL13119428W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": {
-     "title": "Théorie des quatre mouvements et des destinées générales: Prospectus et ..",
-     "authors": [
-      "Charles Fourier"
-     ],
-     "year": 1841,
-     "url": "https://openlibrary.org/works/OL13119428W"
-    },
-    "wiki": null
-   }
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "owen-1813-new-view-society",
@@ -444,19 +435,7 @@
      "source": "https://openlibrary.org/works/OL1130192W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": {
-     "title": "A new view of society",
-     "authors": [
-      "Robert Owen"
-     ],
-     "year": 1816,
-     "url": "https://openlibrary.org/works/OL1130192W"
-    },
-    "wiki": null
-   }
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "cabet-1840-voyage-en-icarie",
@@ -473,6 +452,13 @@
    "status": "other",
    "images": [
     {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Voyage-en-Icarie-1848.jpg/1280px-Voyage-en-Icarie-1848.jpg",
+     "kind": "photo",
+     "credit": "Etienne Cabet (1788-1856)",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Voyage-en-Icarie-1848.jpg"
+    },
+    {
      "url": "https://covers.openlibrary.org/b/id/5966789-L.jpg",
      "kind": "cover",
      "credit": "Cover of Voyage en Icarie (1848)",
@@ -480,19 +466,7 @@
      "source": "https://openlibrary.org/works/OL5301219W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": {
-     "title": "Voyage en Icarie",
-     "authors": [
-      "Etienne Cabet"
-     ],
-     "year": 1848,
-     "url": "https://openlibrary.org/works/OL5301219W"
-    },
-    "wiki": null
-   }
+   "verified": "openlibrary, wikipedia 2026-12-21"
   },
   {
    "id": "butler-1872-erewhon",
@@ -515,6 +489,13 @@
    ],
    "images": [
     {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Erewhon-1872-001.jpg/1280px-Erewhon-1872-001.jpg",
+     "kind": "photo",
+     "credit": "Samuel Butler",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Erewhon-1872-001.jpg"
+    },
+    {
      "url": "https://covers.openlibrary.org/b/id/825789-L.jpg",
      "kind": "cover",
      "credit": "Cover of Erewhon (1708)",
@@ -522,19 +503,7 @@
      "source": "https://openlibrary.org/works/OL22364W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": {
-     "title": "Erewhon",
-     "authors": [
-      "Samuel Butler"
-     ],
-     "year": 1708,
-     "url": "https://openlibrary.org/works/OL22364W"
-    },
-    "wiki": null
-   }
+   "verified": "openlibrary, wikipedia 2026-12-21"
   },
   {
    "id": "bulwerlytton-1871-coming-race",
@@ -545,17 +514,20 @@
    "sub": "utopias",
    "kind": "fiction",
    "venue": "William Blackwood and Sons",
-   "source_url": "",
+   "source_url": "https://en.wikipedia.org/wiki/Vril",
    "idea_en": "Beneath the earth lives a race whose mastery of the energy 'vril' has made them peaceful and superior, and a danger to the surface.",
    "idea_zh": "地下居住着一个掌握“维利”能量的种族，他们因此和平而优越，也对地面世界构成威胁。",
    "status": "other",
-   "images": [],
-   "verified": "curator 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": null,
-    "wiki": null
-   }
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/The_Coming_Race_%281871%29.png",
+     "kind": "photo",
+     "credit": "Edward Bulwer-Lytton",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:The_Coming_Race_(1871).png"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "hertzka-1890-freiland-ein-sociales-zukunftsbild",
@@ -579,19 +551,7 @@
      "source": "https://openlibrary.org/works/OL25071949W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": {
-     "title": "Freeland",
-     "authors": [
-      "Theodor Hertzka"
-     ],
-     "year": 2015,
-     "url": "https://openlibrary.org/works/OL25071949W"
-    },
-    "wiki": null
-   }
+   "verified": "openlibrary, wikipedia(Theodor Hertzka) 2026-12-21"
   },
   {
    "id": "herzl-1902-altneuland-old-new-land",
@@ -615,7 +575,7 @@
      "source": "https://openlibrary.org/works/OL1573588W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -646,7 +606,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -678,7 +638,7 @@
      "source": "https://openlibrary.org/works/OL469079W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -717,7 +677,7 @@
      "source": "https://openlibrary.org/works/OL52256W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -753,7 +713,7 @@
      "source": "https://openlibrary.org/works/OL52237W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -789,7 +749,7 @@
      "source": "https://openlibrary.org/works/OL52246W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -812,7 +772,7 @@
    "sub": "utopias",
    "kind": "book",
    "venue": "中华书局, Shanghai",
-   "source_url": "",
+   "source_url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%90%8C%E6%9B%B8",
    "idea_en": "Kang's blueprint for a world without nations, classes, families or borders between the sexes; drafted around 1901–02, printed in full only in 1935.",
    "idea_zh": "康有为设想一个没有国家、阶级、家庭与男女之界的世界；约 1901–02 年成稿，1935 年才全书出版。",
    "lenses": [
@@ -824,13 +784,16 @@
    "collections": [
     "classic"
    ],
-   "images": [],
-   "verified": "curator 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": null,
-    "wiki": null
-   }
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Guangdong_Sheng_Bowuguan_2012.11.18_11-44-39.jpg/1280px-Guangdong_Sheng_Bowuguan_2012.11.18_11-44-39.jpg",
+     "kind": "photo",
+     "credit": "Zhangzhugang",
+     "licence": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Guangdong_Sheng_Bowuguan_2012.11.18_11-44-39.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "wu-1905-new-story-stone",
@@ -841,7 +804,7 @@
    "sub": "utopias",
    "kind": "fiction",
    "venue": "南方报 (serial); 改良小说社, 1908",
-   "source_url": "",
+   "source_url": "https://zh.wikipedia.org/wiki/%E6%96%B0%E7%9F%B3%E9%A0%AD%E8%A8%98",
    "idea_en": "Jia Baoyu of Dream of the Red Chamber wakes in late-Qing Shanghai and finds a scientifically advanced 'civilised realm' in China.",
    "idea_zh": "《红楼梦》的贾宝玉在晚清上海醒来，又在中国发现一个科学昌明的“文明境界”。",
    "lenses": [
@@ -849,11 +812,15 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "wikipedia 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
-    "wiki": null
+    "wiki": {
+     "title": "新石頭記",
+     "year": null,
+     "description": ""
+    }
    }
   },
   {
@@ -865,7 +832,7 @@
    "sub": "utopias",
    "kind": "fiction",
    "venue": "改良小说社, Shanghai",
-   "source_url": "",
+   "source_url": "https://zh.wikipedia.org/wiki/%E9%99%86%E5%A3%AB%E8%B0%94",
    "idea_en": "A dream of Shanghai forty years after a constitution, hosting a world's fair in 1951: the late-Qing novel often cited after Expo 2010.",
    "idea_zh": "梦见立宪四十年后的上海，1951 年在此举办万国博览会：2010 年世博会前后常被重提的晚清小说。",
    "lenses": [
@@ -873,11 +840,15 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "wikipedia 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
-    "wiki": null
+    "wiki": {
+     "title": "陆士谔",
+     "year": null,
+     "description": ""
+    }
    }
   },
   {
@@ -889,7 +860,7 @@
    "sub": "utopias",
    "kind": "fiction",
    "venue": "小说林社, Shanghai",
-   "source_url": "",
+   "source_url": "https://zh.wikipedia.org/wiki/%E6%96%B0%E7%B4%80%E5%85%83_(%E5%B0%8F%E8%AA%AA)",
    "idea_en": "Set in 1999, a constitutional Chinese empire defeats a white coalition with scientific weapons: a late-Qing future war of national revival.",
    "idea_zh": "故事设在 1999 年：实行君主立宪的中国用科学武器击败白人联军，一部晚清“民族复兴”式的未来战争小说。",
    "lenses": [
@@ -897,11 +868,15 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "wikipedia 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
-    "wiki": null
+    "wiki": {
+     "title": "新紀元 (小說)",
+     "year": null,
+     "description": ""
+    }
    }
   },
   {
@@ -924,8 +899,16 @@
    "collections": [
     "classic"
    ],
-   "images": [],
-   "verified": "curator 2026-12-18",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/7365739-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Flowers in the Mirror (tr. Lin Tai-yi, 1965)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL5522422W"
+    }
+   ],
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -941,12 +924,20 @@
    "sub": "utopias",
    "kind": "book",
    "venue": "Clarendon Press, Oxford",
-   "source_url": "",
+   "source_url": "https://openlibrary.org/works/OL824493W",
    "idea_en": "Written in the tenth century (dated here by Walzer's 1985 edition): the virtuous city, ordered like a body under a philosopher-prophet ruler.",
    "idea_zh": "写于十世纪（此处按 Walzer 1985 年校译本系年）：德性之城像身体一样有序，由哲人兼先知的统治者领导。",
    "status": "other",
-   "images": [],
-   "verified": "curator 2026-12-18",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/921478-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of On the Perfect State (Walzer edition, reissue)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL824486W"
+    }
+   ],
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -967,7 +958,7 @@
    "idea_zh": "写于十二世纪的安达卢斯（此处按 Pococke 1671 年拉丁文本系年）：孤岛上的孩子凭理性独自走向真理。",
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1002,23 +993,7 @@
      "source": "https://openlibrary.org/works/OL8078406W"
     }
    ],
-   "verified": "openlibrary, wikipedia 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": {
-     "title": "Imperium in Imperio",
-     "authors": [
-      "Sutton E. Griggs"
-     ],
-     "year": 1999,
-     "url": "https://openlibrary.org/works/OL8078406W"
-    },
-    "wiki": {
-     "title": "Imperium in Imperio",
-     "year": 1899,
-     "description": "1899 novel by Sutton E. Griggs"
-    }
-   }
+   "verified": "openlibrary, wikipedia 2026-12-21"
   },
   {
    "id": "hilton-1933-lost-horizon",
@@ -1042,7 +1017,7 @@
      "source": "https://openlibrary.org/works/OL2455093W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -1078,7 +1053,7 @@
      "source": "https://openlibrary.org/works/OL6210268W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -1109,7 +1084,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1138,7 +1113,7 @@
      "source": "https://openlibrary.org/works/OL69042W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -1161,14 +1136,14 @@
    "sub": "utopias",
    "kind": "book",
    "venue": "Lazarus Zetzner, Strasbourg",
-   "source_url": "",
+   "source_url": "https://archive.org/details/reipublicaechris00andr",
    "idea_en": "A Lutheran pastor's walled city of craftsmen, laboratories and learning, organised as a Christian community of science.",
    "idea_zh": "一位路德宗牧师笔下的城墙之城：工匠、实验室与学问，组织成一个基督教的科学共同体。",
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "page, wikipedia(Johannes Valentinus Andreae) 2026-12-21",
    "_check": {
-    "page_title": null,
+    "page_title": "Reipublicae Christianopolitanae descriptio : Andreä, Johann Valentin, 1586-1654 : Free Download, Borrow, and Streaming : Internet Archive",
     "ol": null,
     "wiki": null
    }
@@ -1188,6 +1163,13 @@
    "status": "other",
    "images": [
     {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Lord_of_the_World_book_cover_1907.jpg",
+     "kind": "photo",
+     "credit": "Unknown authorUnknown author",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Lord_of_the_World_book_cover_1907.jpg"
+    },
+    {
      "url": "https://covers.openlibrary.org/b/id/2114295-L.jpg",
      "kind": "cover",
      "credit": "Cover of Lord of the World (1907)",
@@ -1195,20 +1177,7 @@
      "source": "https://openlibrary.org/works/OL50103W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": {
-     "title": "Lord of the World",
-     "authors": [
-      "Robert Hugh Benson",
-      "Simon Vance"
-     ],
-     "year": 1907,
-     "url": "https://openlibrary.org/works/OL50103W"
-    },
-    "wiki": null
-   }
+   "verified": "openlibrary, wikipedia 2026-12-21"
   },
   {
    "id": "zamyatin-1924-we",
@@ -1244,7 +1213,7 @@
      "source": "https://openlibrary.org/works/OL46877482W"
     }
    ],
-   "verified": "openlibrary, wikipedia 2026-12-18"
+   "verified": "openlibrary, wikipedia 2026-12-21"
   },
   {
    "id": "huxley-1932-brave-new-world",
@@ -1278,7 +1247,7 @@
      "source": "https://openlibrary.org/works/OL64365W"
     }
    ],
-   "verified": "openlibrary, wikipedia 2026-12-18"
+   "verified": "openlibrary, wikipedia 2026-12-21"
   },
   {
    "id": "orwell-1949-nineteen-eighty-four",
@@ -1312,7 +1281,7 @@
      "source": "https://openlibrary.org/works/OL1167981W"
     }
    ],
-   "verified": "openlibrary, wikipedia 2026-12-18"
+   "verified": "openlibrary, wikipedia 2026-12-21"
   },
   {
    "id": "atwood-1985-handmaid-s-tale",
@@ -1339,7 +1308,7 @@
      "source": "https://openlibrary.org/works/OL675783W"
     }
    ],
-   "verified": "openlibrary, wikipedia 2026-12-18"
+   "verified": "openlibrary, wikipedia 2026-12-21"
   },
   {
    "id": "forster-1909-machine-stops",
@@ -1366,7 +1335,7 @@
      "source": "https://openlibrary.org/works/OL88800W"
     }
    ],
-   "verified": "openlibrary, wikipedia 2026-12-18"
+   "verified": "openlibrary, wikipedia 2026-12-21"
   },
   {
    "id": "lao-1932-cat-country",
@@ -1384,17 +1353,16 @@
     "chinese"
    ],
    "status": "other",
-   "images": [],
-   "verified": "wikipedia 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": null,
-    "wiki": {
-     "title": "Cat Country",
-     "year": 1932,
-     "description": "1933 novel by Lao She"
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8776803-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Cat Country (tr. William A. Lyell, 2015)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20122820W"
     }
-   }
+   ],
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "bradbury-1953-fahrenheit-451",
@@ -1428,7 +1396,7 @@
      "source": "https://openlibrary.org/works/OL103123W"
     }
    ],
-   "verified": "openlibrary, wikipedia 2026-12-18"
+   "verified": "openlibrary, wikipedia 2026-12-21"
   },
   {
    "id": "vonnegut-1952-player-piano",
@@ -1455,7 +1423,7 @@
      "source": "https://openlibrary.org/works/OL98484W"
     }
    ],
-   "verified": "openlibrary, wikipedia 2026-12-18"
+   "verified": "openlibrary, wikipedia 2026-12-21"
   },
   {
    "id": "donnelly-1890-caesar-s-column-story",
@@ -1479,7 +1447,7 @@
      "source": "https://openlibrary.org/works/OL12033988W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -1518,7 +1486,7 @@
      "source": "https://openlibrary.org/works/OL74502W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -1559,7 +1527,7 @@
      "source": "https://openlibrary.org/works/OL3928956W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -1598,7 +1566,7 @@
      "source": "https://openlibrary.org/works/OL1265023W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -1636,7 +1604,7 @@
      "source": "https://openlibrary.org/works/OL51145W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -1672,7 +1640,7 @@
      "source": "https://openlibrary.org/works/OL731737W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -1708,7 +1676,7 @@
      "source": "https://openlibrary.org/works/OL174425W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "vonnegut-1961-harrison-bergeron",
@@ -1719,17 +1687,20 @@
    "sub": "dystopias",
    "kind": "fiction",
    "venue": "The Magazine of Fantasy and Science Fiction",
-   "source_url": "",
+   "source_url": "https://en.wikipedia.org/wiki/Harrison_Bergeron",
    "idea_en": "In 2081 a Handicapper General weighs down the strong and deafens the clever to make everyone equal.",
    "idea_zh": "2081 年，“障碍总监”给强壮者加负重、给聪明人塞噪音，好让人人平等。",
    "status": "other",
-   "images": [],
-   "verified": "curator 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": null,
-    "wiki": null
-   }
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/15239263-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Harrison Bergeron",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20662152W"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "burgess-1962-clockwork-orange",
@@ -1756,19 +1727,7 @@
      "source": "https://openlibrary.org/works/OL261794W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": {
-     "title": "A Clockwork Orange",
-     "authors": [
-      "Anthony Burgess"
-     ],
-     "year": 1962,
-     "url": "https://openlibrary.org/works/OL261794W"
-    },
-    "wiki": null
-   }
+   "verified": "openlibrary, wikipedia 2026-12-21"
   },
   {
    "id": "young-1958-rise-meritocracy-18702033",
@@ -1800,19 +1759,7 @@
      "source": "https://openlibrary.org/works/OL257408W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": {
-     "title": "The Rise of the Meritocracy 1870-2033",
-     "authors": [
-      "Michael Dunlop Young"
-     ],
-     "year": 1958,
-     "url": "https://openlibrary.org/works/OL257408W"
-    },
-    "wiki": null
-   }
+   "verified": "openlibrary, wikipedia 2026-12-21"
   },
   {
    "id": "huxley-1958-brave-new-world-revisited",
@@ -1836,7 +1783,7 @@
      "source": "https://openlibrary.org/works/OL64448W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "james-1992-children-men",
@@ -1860,19 +1807,7 @@
      "source": "https://openlibrary.org/works/OL510890W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": {
-     "title": "The Children of Men",
-     "authors": [
-      "P. D. James"
-     ],
-     "year": 1992,
-     "url": "https://openlibrary.org/works/OL510890W"
-    },
-    "wiki": null
-   }
+   "verified": "openlibrary, wikipedia 2026-12-21"
   },
   {
    "id": "ishiguro-2005-never-let-me-go",
@@ -1899,7 +1834,7 @@
      "source": "https://openlibrary.org/works/OL59038W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -1935,7 +1870,7 @@
      "source": "https://openlibrary.org/works/OL1846076W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -1971,7 +1906,7 @@
      "source": "https://openlibrary.org/works/OL5735363W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -2010,7 +1945,7 @@
      "source": "https://openlibrary.org/works/OL40873W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -2049,7 +1984,7 @@
      "source": "https://openlibrary.org/works/OL17202418W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -2088,7 +2023,7 @@
      "source": "https://openlibrary.org/works/OL16808654W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -2124,21 +2059,7 @@
      "source": "https://openlibrary.org/works/OL15326463W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": {
-     "title": "Super sad true love story",
-     "authors": [
-      "Gary Shteyngart",
-      "Adam Grupper",
-      "Ali Ahn"
-     ],
-     "year": 2001,
-     "url": "https://openlibrary.org/works/OL15326463W"
-    },
-    "wiki": null
-   }
+   "verified": "openlibrary, wikipedia 2026-12-21"
   },
   {
    "id": "sorokin-2006-day-oprichnik",
@@ -2149,16 +2070,20 @@
    "sub": "dystopias",
    "kind": "fiction",
    "venue": "Zakharov, Moscow",
-   "source_url": "",
+   "source_url": "https://en.wikipedia.org/wiki/Day_of_the_Oprichnik",
    "idea_en": "One day in the life of a secret policeman in a Russia of 2027 that has walled itself off and restored Ivan the Terrible's terror.",
    "idea_zh": "2027 年一个筑墙自闭、恢复伊凡雷帝恐怖统治的俄罗斯里，一名秘密警察的一天。",
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "wikipedia 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
-    "wiki": null
+    "wiki": {
+     "title": "Day of the Oprichnik",
+     "year": 2006,
+     "description": "2006 novel by Vladimir Sorokin"
+    }
    }
   },
   {
@@ -2174,13 +2099,16 @@
    "idea_en": "Two centuries after 'the Blast', a mutated Moscow copies old books by hand without understanding them.",
    "idea_zh": "“大爆炸”两百年后，变异的莫斯科人手抄旧书，却并不理解它们。",
    "status": "other",
-   "images": [],
-   "verified": "curator 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": null,
-    "wiki": null
-   }
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/393374-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Slynx (tr. Jamey Gambrell, 2003)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL985265W"
+    }
+   ],
+   "verified": "wikipedia(Tatyana Tolstaya) 2026-12-21"
   },
   {
    "id": "platonov-1930-foundation-pit",
@@ -2191,7 +2119,7 @@
    "sub": "dystopias",
    "kind": "fiction",
    "venue": "",
-   "source_url": "",
+   "source_url": "https://en.wikipedia.org/wiki/The_Foundation_Pit",
    "idea_en": "Workers dig the foundation of a 'common proletarian home' that is never built: the first Five-Year Plan as a grave.",
    "idea_zh": "工人们为一座永远建不起来的“全体无产阶级之家”挖地基：第一个五年计划成了墓穴。",
    "note": "Written 1929–30; suppressed in the USSR and first published decades later.",
@@ -2200,13 +2128,23 @@
    "collections": [
     "classic"
    ],
-   "images": [],
-   "verified": "curator 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": null,
-    "wiki": null
-   }
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/914682-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Foundation Pit",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL8313681W"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/The_Foundation_Pit_1973.jpg",
+     "kind": "photo",
+     "credit": "Ardis",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:The_Foundation_Pit_1973.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "platonov-1928-chevengur",
@@ -2217,18 +2155,37 @@
    "sub": "dystopias",
    "kind": "fiction",
    "venue": "",
-   "source_url": "",
+   "source_url": "https://en.wikipedia.org/wiki/Chevengur",
    "idea_en": "A steppe town tries to bring about communism at once by expelling everyone else: the utopia of the Civil War turned to ruin.",
    "idea_zh": "一座草原小镇试图通过驱逐所有“外人”立刻实现共产主义：内战年代的乌托邦化为废墟。",
    "note": "Written 1926–28; published in full only decades later.",
    "note_zh": "写于 1926–28 年；数十年后才得以全本出版。",
    "status": "other",
-   "images": [],
-   "verified": "curator 2026-12-18",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8558953-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Chevengur",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL489840W"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Chevengur_1930.jpg",
+     "kind": "photo",
+     "credit": "Изд. \"Молодая гвардия\" (титульный лист), А. Платонов (дарственная надпись)",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Chevengur_1930.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
-    "wiki": null
+    "wiki": {
+     "title": "Chevengur",
+     "year": 1988,
+     "description": "Novel by Andrei Platonov"
+    }
    }
   },
   {
@@ -2244,8 +2201,16 @@
    "idea_en": "On an island where things vanish one by one, and with them the memory of them, the Memory Police hunt those who still remember.",
    "idea_zh": "在一个东西逐一消失、记忆也随之消失的岛上，“记忆警察”追捕那些仍然记得的人。",
    "status": "other",
-   "images": [],
-   "verified": "curator 2026-12-18",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/15223719-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Memory Police (tr. Stephen Snyder)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL45560574W"
+    }
+   ],
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2267,8 +2232,16 @@
    "note": "Published in English as The Emissary (US) and The Last Children of Tokyo (UK), 2018.",
    "note_zh": "英译本 2018 年出版，美版名 The Emissary，英版名 The Last Children of Tokyo。",
    "status": "other",
-   "images": [],
-   "verified": "curator 2026-12-18",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8740787-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Emissary (tr. Margaret Mitsutani, 2018)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19734800W"
+    }
+   ],
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2297,7 +2270,7 @@
      "source": "https://openlibrary.org/works/OL27420W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -2336,20 +2309,7 @@
      "source": "https://openlibrary.org/works/OL21498507W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": {
-     "title": "And Still the Earth",
-     "authors": [
-      "Ignacio de Loyola Brandao",
-      "Ellen Watson"
-     ],
-     "year": 1985,
-     "url": "https://openlibrary.org/works/OL21498507W"
-    },
-    "wiki": null
-   }
+   "verified": "openlibrary, wikipedia(Ignacio de Loyola Brandão) 2026-12-21"
   },
   {
    "id": "alderman-2016-power",
@@ -2376,7 +2336,7 @@
      "source": "https://openlibrary.org/works/OL17607742W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -2399,7 +2359,7 @@
    "sub": "dystopias",
    "kind": "fiction",
    "venue": "Merit, Cairo",
-   "source_url": "https://openlibrary.org/works/OL20131278W",
+   "source_url": "",
    "idea_en": "In 2023 Egypt's rich live in a gated coast colony called Utopia and hunt the poor outside for sport.",
    "idea_zh": "2023 年，埃及富人住在名为“乌托邦”的海滨封闭社区，以猎杀外面的穷人取乐。",
    "note": "English translation by Chip Rossetti, Bloomsbury Qatar Foundation Publishing, 2011.",
@@ -2407,24 +2367,17 @@
    "status": "other",
    "images": [
     {
-     "url": "https://covers.openlibrary.org/b/id/8782569-L.jpg",
+     "url": "https://covers.openlibrary.org/b/id/8536705-L.jpg",
      "kind": "cover",
-     "credit": "Cover of يوتوبيا (Utopia) (2010)",
+     "credit": "Cover of Utopia (tr. Chip Rossetti)",
      "licence": "© the publisher; cover via Open Library",
-     "source": "https://openlibrary.org/works/OL20131278W"
+     "source": "https://openlibrary.org/works/OL19623208W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
-    "ol": {
-     "title": "Utopia (Arabic)",
-     "authors": [
-      "Ahmed Khaled Towfik"
-     ],
-     "year": 2010,
-     "url": "https://openlibrary.org/works/OL20131278W"
-    },
+    "ol": null,
     "wiki": null
    }
   },
@@ -2450,7 +2403,7 @@
      "source": "https://openlibrary.org/works/OL20032707W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -2486,20 +2439,7 @@
      "source": "https://openlibrary.org/works/OL21130968W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": {
-     "title": "Otared",
-     "authors": [
-      "Mohammed Rabie",
-      "Robin Moger"
-     ],
-     "year": 2016,
-     "url": "https://openlibrary.org/works/OL21130968W"
-    },
-    "wiki": null
-   }
+   "verified": "openlibrary, wikipedia(Mohammad Rabie) 2026-12-21"
   },
   {
    "id": "chan-2009-fat-years",
@@ -2510,7 +2450,7 @@
    "sub": "dystopias",
    "kind": "fiction",
    "venue": "Oxford University Press, Hong Kong",
-   "source_url": "",
+   "source_url": "https://en.wikipedia.org/wiki/The_Fat_Years",
    "idea_en": "In a prosperous China of 2013 everyone is content except a few who notice that a whole month has vanished from memory.",
    "idea_zh": "2013 年繁荣的中国，人人心满意足，只有少数人发现整整一个月从集体记忆中消失了。",
    "lenses": [
@@ -2520,13 +2460,16 @@
    "collections": [
     "classic"
    ],
-   "images": [],
-   "verified": "curator 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": null,
-    "wiki": null
-   }
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9046040-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Fat Years (tr. Michael S. Duke)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20378479W"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "akbar-2017-leila",
@@ -2550,19 +2493,7 @@
      "source": "https://openlibrary.org/works/OL20598520W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": {
-     "title": "Leila",
-     "authors": [
-      "Prayaag Akbar"
-     ],
-     "year": 2016,
-     "url": "https://openlibrary.org/works/OL20598520W"
-    },
-    "wiki": null
-   }
+   "verified": "openlibrary, wikipedia 2026-12-21"
   },
   {
    "id": "padmanabhan-1997-harvest",
@@ -2590,7 +2521,7 @@
      "source": "https://openlibrary.org/works/OL2313834W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -2626,7 +2557,7 @@
      "source": "https://openlibrary.org/works/OL2897797W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -2669,7 +2600,7 @@
      "source": "https://openlibrary.org/works/OL1811933W"
     }
    ],
-   "verified": "openlibrary, wikipedia 2026-12-18"
+   "verified": "openlibrary, wikipedia 2026-12-21"
   },
   {
    "id": "leguin-1974-dispossessed",
@@ -2699,7 +2630,7 @@
      "source": "https://openlibrary.org/works/OL59863W"
     }
    ],
-   "verified": "openlibrary, wikipedia 2026-12-18"
+   "verified": "openlibrary, wikipedia 2026-12-21"
   },
   {
    "id": "russ-1975-female-man",
@@ -2726,7 +2657,7 @@
      "source": "https://openlibrary.org/works/OL3332541W"
     }
    ],
-   "verified": "openlibrary, wikipedia 2026-12-18"
+   "verified": "openlibrary, wikipedia 2026-12-21"
   },
   {
    "id": "piercy-1976-woman-edge-time",
@@ -2746,7 +2677,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "wikipedia 2026-12-18",
+   "verified": "wikipedia 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -2783,7 +2714,1671 @@
      "source": "https://openlibrary.org/works/OL59846W"
     }
    ],
-   "verified": "openlibrary, wikipedia 2026-12-18"
+   "verified": "openlibrary, wikipedia 2026-12-21"
+  },
+  {
+   "id": "skinner-1948-walden-two",
+   "title": "Walden Two",
+   "year": 1948,
+   "authors": "B. F. Skinner",
+   "field": "utopia",
+   "sub": "critical",
+   "kind": "fiction",
+   "venue": "Macmillan, New York",
+   "source_url": "",
+   "idea_en": "A behaviourist designs a community of a thousand people run by positive reinforcement; it inspired real communes such as Twin Oaks.",
+   "idea_zh": "一位行为主义者用正强化来管理一个千人社区；这本书启发了 Twin Oaks 等真实公社。",
+   "note": "A classic utopia placed here by date (after 1945); it is a blueprint rather than a critical utopia.",
+   "note_zh": "按年代（1945 年后）归于此类；它更像蓝图，而非批判乌托邦。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "huxley-1962-island",
+   "title": "Island",
+   "year": 1962,
+   "authors": "Aldous Huxley",
+   "field": "utopia",
+   "sub": "critical",
+   "kind": "fiction",
+   "venue": "Chatto & Windus, London",
+   "source_url": "",
+   "idea_en": "Huxley's late answer to Brave New World: Pala, an island society of Buddhist mindfulness, ecology and psychedelic medicine, overrun by an oil-hungry neighbour.",
+   "idea_zh": "Huxley 晚年对《美丽新世界》的回答：帕拉岛融合佛教正念、生态与致幻药物，最终被觊觎石油的邻国吞并。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "yefremov-1957-andromeda-space-age-tale",
+   "title": "Туманность Андромеды (Andromeda: A Space-Age Tale)",
+   "year": 1957,
+   "authors": "Ivan Yefremov",
+   "field": "utopia",
+   "sub": "critical",
+   "kind": "fiction",
+   "venue": "Molodaya Gvardiya, Moscow",
+   "source_url": "",
+   "idea_en": "A communist Earth of the far future joined to a Great Ring of galactic civilisations: the Soviet thaw's model utopia.",
+   "idea_zh": "遥远未来的共产主义地球加入了银河文明的“大环”：苏联解冻时期的模范乌托邦。",
+   "also": [
+    "sflit"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "strugatsky-1962-xxii-noon-22nd-century",
+   "title": "Полдень, XXII век (Noon: 22nd Century)",
+   "year": 1962,
+   "authors": "Arkady Strugatsky, Boris Strugatsky",
+   "field": "utopia",
+   "sub": "critical",
+   "kind": "fiction",
+   "venue": "Detskaya Literatura, Moscow",
+   "source_url": "",
+   "idea_en": "Linked stories of a kind, curious and unhurried communist future, the 'World of Noon' that the Strugatskys later put under strain.",
+   "idea_zh": "一组相连的故事，描绘善良、好奇、从容的共产主义未来“正午世界”，斯特鲁伽茨基兄弟后来又让它承受考验。",
+   "also": [
+    "sflit"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "leguin-1973-ones-who-walk-away",
+   "title": "The Ones Who Walk Away from Omelas",
+   "year": 1973,
+   "authors": "Ursula K. Le Guin",
+   "field": "utopia",
+   "sub": "critical",
+   "kind": "fiction",
+   "venue": "New Dimensions 3",
+   "source_url": "https://en.wikipedia.org/wiki/The_Ones_Who_Walk_Away_from_Omelas",
+   "idea_en": "A city's happiness depends on one child kept in misery; a few citizens leave: the shortest test of what a utopia may cost.",
+   "idea_zh": "一座城的幸福取决于一个被关在苦难中的孩子；少数人选择离开：对乌托邦代价最简短的考验。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "The Ones Who Walk Away from Omelas",
+     "year": 1973,
+     "description": "1973 short story by Ursula K. Le Guin"
+    }
+   }
+  },
+  {
+   "id": "delany-1976-trouble-triton-ambiguous-heterotopia",
+   "title": "Trouble on Triton: An Ambiguous Heterotopia",
+   "year": 1976,
+   "authors": "Samuel R. Delany",
+   "field": "utopia",
+   "sub": "critical",
+   "kind": "fiction",
+   "venue": "Bantam, New York",
+   "source_url": "https://en.wikipedia.org/wiki/Triton_(novel)",
+   "idea_en": "A man unhappy in a moon society that lets everyone choose sex, desire and community: Delany's reply to The Dispossessed.",
+   "idea_zh": "一个人在可以随意选择性别、欲望与社群的卫星社会里却过得不快乐：Delany 对《一无所有》的回应。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Triton (novel)",
+     "year": 1976,
+     "description": "1976 novel by Samuel R. Delany"
+    }
+   }
+  },
+  {
+   "id": "wittig-1969-les-guerilleres",
+   "title": "Les Guérillères",
+   "year": 1969,
+   "authors": "Monique Wittig",
+   "field": "utopia",
+   "sub": "critical",
+   "kind": "fiction",
+   "venue": "Éditions de Minuit, Paris",
+   "source_url": "https://en.wikipedia.org/wiki/Les_Gu%C3%A9rill%C3%A8res",
+   "idea_en": "A collective of women at war with men, told in fragments and lists: a lesbian-feminist epic of a new language and world.",
+   "idea_zh": "一个与男人作战的女性集体，以片段与名单写成：关于新语言与新世界的女同性恋女性主义史诗。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Les Guérillères",
+     "year": 1969,
+     "description": "1969 novel by Monique Wittig"
+    }
+   }
+  },
+  {
+   "id": "charnas-1978-motherlines",
+   "title": "Motherlines",
+   "year": 1978,
+   "authors": "Suzy McKee Charnas",
+   "field": "utopia",
+   "sub": "critical",
+   "kind": "fiction",
+   "venue": "Berkley Putnam, New York",
+   "source_url": "",
+   "idea_en": "Escaped slave women join tribes of horse-riding women who reproduce without men, beyond the brutal Holdfast.",
+   "idea_zh": "逃出残暴的 Holdfast 的女奴，加入了无需男性即可繁衍的骑马女性部落。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "gearhart-1979-wanderground-stories-hill-women",
+   "title": "The Wanderground: Stories of the Hill Women",
+   "year": 1979,
+   "authors": "Sally Miller Gearhart",
+   "field": "utopia",
+   "sub": "critical",
+   "kind": "fiction",
+   "venue": "Persephone Press, Watertown",
+   "source_url": "",
+   "idea_en": "Women who fled patriarchal cities live in the hills in telepathic kinship with the earth: a separatist ecofeminist utopia.",
+   "idea_zh": "逃离父权城市的女性住在山中，与大地心灵相通：一部分离主义的生态女性主义乌托邦。",
+   "lenses": [
+    "feminist",
+    "ecology"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "lessing-1980-marriages-between-zones-three",
+   "title": "The Marriages Between Zones Three, Four and Five",
+   "year": 1980,
+   "authors": "Doris Lessing",
+   "field": "utopia",
+   "sub": "critical",
+   "kind": "fiction",
+   "venue": "Jonathan Cape, London",
+   "source_url": "",
+   "idea_en": "A peaceful matriarchal realm and a warlike patriarchal one are ordered to marry their rulers, and both are changed.",
+   "idea_zh": "和平的母系国度与好战的父系国度奉命让各自的统治者联姻，双方都因此改变。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "robinson-1990-pacific-edge",
+   "title": "Pacific Edge",
+   "year": 1990,
+   "authors": "Kim Stanley Robinson",
+   "field": "utopia",
+   "sub": "critical",
+   "kind": "fiction",
+   "venue": "Tor Books, New York",
+   "source_url": "",
+   "idea_en": "Small-town Californian politics over water and land in an ecotopian 2065; the hopeful third of Robinson's Three Californias.",
+   "idea_zh": "生态乌托邦式的 2065 年加州小镇，为水与土地进行的地方政治；Robinson“三个加州”中充满希望的一部。",
+   "also": [
+    "sflit"
+   ],
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "piercy-1991-he-she-it",
+   "title": "He, She and It",
+   "year": 1991,
+   "authors": "Marge Piercy",
+   "field": "utopia",
+   "sub": "critical",
+   "kind": "fiction",
+   "venue": "Alfred A. Knopf, New York",
+   "source_url": "",
+   "idea_en": "A cyborg built to defend a free Jewish town against corporate enclaves, braided with the legend of the golem of Prague.",
+   "idea_zh": "一个为保护自由犹太小镇、对抗企业飞地而造的赛博格，与布拉格魔像的传说交织。",
+   "lenses": [
+    "feminist",
+    "ai"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "starhawk-1993-fifth-sacred-thing",
+   "title": "The Fifth Sacred Thing",
+   "year": 1993,
+   "authors": "Starhawk",
+   "field": "utopia",
+   "sub": "critical",
+   "kind": "fiction",
+   "venue": "Bantam, New York",
+   "source_url": "",
+   "idea_en": "An ecological, pagan San Francisco of 2048 meets an invading army with nonviolent resistance.",
+   "idea_zh": "2048 年生态与异教的旧金山，以非暴力抵抗迎击入侵的军队。",
+   "lenses": [
+    "ecology",
+    "feminist"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "banks-1994-few-notes-culture",
+   "title": "A Few Notes on the Culture",
+   "year": 1994,
+   "authors": "Iain M. Banks",
+   "field": "utopia",
+   "sub": "critical",
+   "kind": "essay",
+   "venue": "rec.arts.sf.written (Usenet)",
+   "source_url": "http://www.vavatch.co.uk/books/banks/cultnote.htm",
+   "idea_en": "Banks explains his post-scarcity Culture: anarchist, run by benevolent AI Minds, with no money, no laws and no need to work.",
+   "idea_zh": "Banks 解释他的后稀缺“文明”：无政府、由仁慈的 AI“心智”运行，没有货币、法律，也无需劳动。",
+   "also": [
+    "sflit"
+   ],
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "A Few Notes on the Culture, by Iain M Banks",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "butler-1998-parable-talents",
+   "title": "Parable of the Talents",
+   "year": 1998,
+   "authors": "Octavia E. Butler",
+   "field": "utopia",
+   "sub": "critical",
+   "kind": "fiction",
+   "venue": "Seven Stories Press, New York",
+   "source_url": "",
+   "idea_en": "Lauren Olamina's Earthseed community is destroyed by a theocratic regime, yet its aim to 'take root among the stars' survives.",
+   "idea_zh": "Lauren Olamina 的“地之种”社区被神权政权摧毁，但“在群星间扎根”的目标存活下来。",
+   "also": [
+    "sflit",
+    "futurisms"
+   ],
+   "lenses": [
+    "black",
+    "feminist"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "doctorow-2003-down-out-magic-kingdom",
+   "title": "Down and Out in the Magic Kingdom",
+   "year": 2003,
+   "authors": "Cory Doctorow",
+   "field": "utopia",
+   "sub": "critical",
+   "kind": "fiction",
+   "venue": "Tor Books, New York",
+   "source_url": "https://en.wikipedia.org/wiki/Down_and_Out_in_the_Magic_Kingdom",
+   "idea_en": "In a post-scarcity future where death is cured, people compete for reputation, 'Whuffie', over who runs Disney World.",
+   "idea_zh": "在死亡已被治愈的后稀缺未来，人们为争夺迪士尼乐园的经营权而比拼声誉货币“Whuffie”。",
+   "concept": "Whuffie",
+   "concept_zh": "Whuffie 声誉币",
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Down and Out in the Magic Kingdom",
+     "year": 2003,
+     "description": "2003 science fiction book by Cory Doctorow"
+    }
+   }
+  },
+  {
+   "id": "doctorow-2017-walkaway",
+   "title": "Walkaway",
+   "year": 2017,
+   "authors": "Cory Doctorow",
+   "field": "utopia",
+   "sub": "critical",
+   "kind": "fiction",
+   "venue": "Tor Books, New York",
+   "source_url": "https://en.wikipedia.org/wiki/Walkaway_(Doctorow_novel)",
+   "idea_en": "People walk away from a rentier society to build gift economies with 3D printers, and the rich respond with force.",
+   "idea_zh": "人们离开食利社会，用 3D 打印机建立礼物经济，富人则以武力回应。",
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Walkaway (Doctorow novel)",
+     "year": 2017,
+     "description": "2017 novel by Cory Doctorow"
+    }
+   }
+  },
+  {
+   "id": "palmer-2016-too-like-lightning",
+   "title": "Too Like the Lightning",
+   "year": 2016,
+   "authors": "Ada Palmer",
+   "field": "utopia",
+   "sub": "critical",
+   "kind": "fiction",
+   "venue": "Tor Books, New York",
+   "source_url": "",
+   "idea_en": "A 25th century of flying cars, abolished nations and banned public religion, narrated by a convict in Enlightenment style.",
+   "idea_zh": "25 世纪：飞行汽车遍地，民族国家已废，公开宗教被禁，由一名罪犯以启蒙时代文风讲述。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "older-2016-infomocracy",
+   "title": "Infomocracy",
+   "year": 2016,
+   "authors": "Malka Older",
+   "field": "utopia",
+   "sub": "critical",
+   "kind": "fiction",
+   "venue": "Tor.com Publishing, New York",
+   "source_url": "",
+   "idea_en": "World government by 'micro-democracy': every 100,000 people pick their own government, all watched by a global Information monopoly.",
+   "idea_zh": "“微民主”的世界治理：每十万人选择自己的政府，而一切都在全球信息垄断机构的注视下。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "bookchin-1971-post-scarcity-anarchism",
+   "title": "Post-Scarcity Anarchism",
+   "year": 1971,
+   "authors": "Murray Bookchin",
+   "field": "utopia",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "Ramparts Press, Berkeley",
+   "source_url": "",
+   "idea_en": "Essays arguing that technology has made scarcity obsolete, so a decentralised, ecological and stateless society is now possible.",
+   "idea_zh": "论文集主张技术已经让稀缺过时，因此分散的、生态的、无国家的社会如今已经可能。",
+   "lenses": [
+    "ecology"
+   ],
+   "concept": "post-scarcity",
+   "concept_zh": "后稀缺",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "gorz-1983-les-chemins-du-paradis",
+   "title": "Les Chemins du paradis (Paths to Paradise: On the Liberation from Work)",
+   "year": 1983,
+   "authors": "André Gorz",
+   "field": "utopia",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "Galilée, Paris",
+   "source_url": "",
+   "idea_en": "Automation could free most of life from work, if income is decoupled from employment and time becomes the measure of wealth.",
+   "idea_zh": "自动化本可让大部分人生摆脱劳动，前提是收入与就业脱钩，时间成为衡量财富的尺度。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/13801272-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Les Chemins du paradis",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1390045W"
+    }
+   ],
+   "verified": "wikipedia(André Gorz) 2026-12-21"
+  },
+  {
+   "id": "p-1983-bolo-bolo",
+   "title": "bolo'bolo",
+   "year": 1983,
+   "authors": "P.M. (Hans Widmer)",
+   "field": "utopia",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "Paranoia City Verlag, Zürich",
+   "source_url": "",
+   "idea_en": "A plan to replace the 'Planetary Work-Machine' with a patchwork of self-sufficient communities of about 500 people, the bolos.",
+   "idea_zh": "以约五百人一组、自给自足的“bolo”拼成的网络，取代“全球劳动机器”。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "bregman-2016-utopia-realists",
+   "title": "Utopia for Realists",
+   "year": 2016,
+   "authors": "Rutger Bregman",
+   "field": "utopia",
+   "sub": "critical",
+   "kind": "book",
+   "venue": "The Correspondent, Amsterdam",
+   "source_url": "",
+   "idea_en": "The case for universal basic income, a fifteen-hour work week and open borders, argued as realism rather than dream.",
+   "idea_zh": "主张全民基本收入、每周十五小时工作与开放边界，并把它们当作现实主义而非梦想来论证。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "varoufakis-2020-another-now-dispatches-from",
+   "title": "Another Now: Dispatches from an Alternative Present",
+   "year": 2020,
+   "authors": "Yanis Varoufakis",
+   "field": "utopia",
+   "sub": "critical",
+   "kind": "fiction",
+   "venue": "The Bodley Head, London",
+   "source_url": "",
+   "idea_en": "Letters from a parallel 2025 where a 2008 revolution produced market socialism without capitalism: one share per worker, one vote.",
+   "idea_zh": "来自平行 2025 年的书信：2008 年的一场革命带来了没有资本主义的市场社会主义，一人一股、一人一票。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "obrien-2022-everything-everyone-oral-history",
+   "title": "Everything for Everyone: An Oral History of the New York Commune, 2052–2072",
+   "year": 2022,
+   "authors": "M. E. O'Brien, Eman Abdelhadi",
+   "field": "utopia",
+   "sub": "critical",
+   "kind": "fiction",
+   "venue": "Common Notions, Brooklyn",
+   "source_url": "https://www.commonnotions.org/everything-for-everyone",
+   "idea_en": "Invented oral histories of a revolution that turns New York into self-governing communes after climate and economic collapse.",
+   "idea_zh": "虚构的口述史：气候与经济崩溃之后，一场革命把纽约变成了自治公社。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "http://static1.squarespace.com/static/53f742fee4b017241942bdbe/53f74970e4b009642c5b2b3f/62717e91444da17513175281/1651605142167/9781942173588_FC.jpg?format=1500w",
+     "kind": "cover",
+     "credit": "© Common Notions Press",
+     "licence": "© Common Notions Press, from the publisher page",
+     "source": "https://www.commonnotions.org/buy/everything-for-everyone"
+    }
+   ],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "Everything for Everyone: An Oral History of the New York Commune, 2052–2072 — Common Notions Press",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "owen-1800-new-lanark",
+   "title": "New Lanark",
+   "year": 1800,
+   "authors": "Robert Owen",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "Lanarkshire, Scotland",
+   "source_url": "",
+   "idea_en": "A cotton-mill village where Owen added schools, shorter hours and an Institute for the Formation of Character: the first showcase of designed community.",
+   "idea_zh": "Owen 在这座棉纺厂村庄里增设学校、缩短工时、建立“性格养成学院”：第一个“设计出来的社区”样板。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "owen-1825-new-harmony",
+   "title": "New Harmony",
+   "year": 1825,
+   "authors": "Robert Owen",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "Indiana, United States",
+   "source_url": "https://en.wikipedia.org/wiki/New_Harmony,_Indiana",
+   "idea_en": "Owen bought a whole town from the Harmonist sect to found a community of equality and education; it broke up within about two years.",
+   "idea_zh": "Owen 从和谐派手里买下整座小镇，想建立平等与教育的社区；大约两年后便解体。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Downtown_new_harmony_indiana.jpg/1280px-Downtown_new_harmony_indiana.jpg",
+     "kind": "photo",
+     "credit": "Timothy K Hamilton Creativity+ Photography",
+     "licence": "CC BY 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Downtown_new_harmony_indiana.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "craig-1831-ralahine-commune",
+   "title": "Ralahine Commune",
+   "year": 1831,
+   "authors": "Edward Thomas Craig, John Scott Vandeleur",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "County Clare, Ireland",
+   "source_url": "https://en.wikipedia.org/wiki/Ralahine",
+   "idea_en": "An Owenite co-operative of Irish farm labourers that ran for two years until its landlord lost the estate gambling.",
+   "idea_zh": "一个由爱尔兰农工组成的欧文主义合作社，运行两年，直到地主赌博输掉了庄园。",
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Ralahine",
+     "year": null,
+     "description": "Co-operative commune in County Clare, Ireland"
+    }
+   }
+  },
+  {
+   "id": "ripley-1841-brook-farm",
+   "title": "Brook Farm",
+   "year": 1841,
+   "authors": "George Ripley, Sophia Ripley",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "West Roxbury, Massachusetts",
+   "source_url": "",
+   "idea_en": "A Transcendentalist farm community of writers and teachers that later turned Fourierist phalanx; Hawthorne's Blithedale Romance satirised it.",
+   "idea_zh": "一个由作家与教师组成的超验主义农场社区，后来改为傅立叶式“方阵”；霍桑的《福谷传奇》讽刺了它。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "noyes-1848-oneida-community",
+   "title": "Oneida Community",
+   "year": 1848,
+   "authors": "John Humphrey Noyes",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "Oneida, New York",
+   "source_url": "",
+   "idea_en": "A Perfectionist commune of shared property and 'complex marriage' that lasted until 1881 and survives as a silverware company.",
+   "idea_zh": "一个财产共有、实行“复合婚姻”的至善论公社，延续到 1881 年，后来以一家银器公司的形式存续。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "cabet-1848-icarian-communities",
+   "title": "Icarian communities",
+   "year": 1848,
+   "authors": "Étienne Cabet and followers",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "Texas, Illinois, Iowa, California",
+   "source_url": "",
+   "idea_en": "Readers of Voyage en Icarie emigrated to build Cabet's egalitarian commune in America; the last Icarian community dissolved in 1898.",
+   "idea_zh": "《伊加利亚旅行记》的读者移民美国，建设 Cabet 设想的平等公社；最后一个伊加利亚社区于 1898 年解散。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "godin-1859-familistere-de-guise",
+   "title": "Familistère de Guise",
+   "year": 1859,
+   "authors": "Jean-Baptiste André Godin",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "Guise, France",
+   "source_url": "",
+   "idea_en": "A stove maker's 'social palace' for his workers, with glass-roofed courtyards, a school, a theatre and a pool, run as a co-operative until 1968.",
+   "idea_zh": "一位火炉制造商为工人建的“社会宫殿”：玻璃顶中庭、学校、剧院与泳池，以合作社形式运营到 1968 年。",
+   "concept": "phalanstery",
+   "concept_zh": "法伦斯泰尔",
+   "note": "Godin adapted Fourier's phalanstère, the communal palace Fourier designed but never built.",
+   "note_zh": "Godin 改造了 Fourier 设想却从未建成的公共宫殿“法伦斯泰尔”。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "howard-1898-morrow-peaceful-path-real",
+   "title": "To-morrow: A Peaceful Path to Real Reform (Garden Cities of To-morrow)",
+   "year": 1898,
+   "authors": "Ebenezer Howard",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "book",
+   "venue": "Swan Sonnenschein, London",
+   "source_url": "",
+   "idea_en": "Howard's diagram of the 'three magnets' and a ring of garden cities joined by rail; renamed Garden Cities of To-morrow in 1902.",
+   "idea_zh": "Howard 画出“三块磁铁”和以铁路相连的田园城市环；1902 年再版改名为《明日的田园城市》。",
+   "lenses": [
+    "city"
+   ],
+   "concept": "garden city",
+   "concept_zh": "田园城市",
+   "description": "A shorthand clerk's proposal to combine the advantages of town and country in planned, self-governing cities of about 32,000 people on land held in common. Letchworth (1903) and Welwyn (1920) were built on it, and the idea shaped new towns from Britain to Shenzhen.",
+   "description_zh": "一位速记员提出：在共有土地上建设约三万二千人、自治的规划城市，兼得城与乡之利。Letchworth（1903）与 Welwyn（1920）据此建成，这一构想此后影响了从英国到深圳的新城建设。",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "howard-1903-letchworth-garden-city",
+   "title": "Letchworth Garden City",
+   "year": 1903,
+   "authors": "Ebenezer Howard, Barry Parker, Raymond Unwin",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "Hertfordshire, England",
+   "source_url": "",
+   "idea_en": "The first garden city, planned by Parker and Unwin on Howard's model with a green belt and land owned by the community.",
+   "idea_zh": "第一座田园城市，由 Parker 与 Unwin 按 Howard 的模式规划，有绿带，土地归社区所有。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "pioneers-1910-degania",
+   "title": "Degania",
+   "year": 1910,
+   "authors": "Labor Zionist pioneers",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "Sea of Galilee, then Ottoman Palestine",
+   "source_url": "https://en.wikipedia.org/wiki/Degania_Alef",
+   "idea_en": "Usually counted as the first kibbutz: a collective farm without private property or wages, the model of Israel's kibbutz movement.",
+   "idea_zh": "通常被视为第一个基布兹：没有私有财产与工资的集体农场，以色列基布兹运动的原型。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Deganya_Israel.jpg/1280px-Deganya_Israel.jpg",
+     "kind": "photo",
+     "credit": "Ben Herzberg",
+     "licence": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Deganya_Israel.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "harriman-1914-llano-del-rio-colony",
+   "title": "Llano del Rio Colony",
+   "year": 1914,
+   "authors": "Job Harriman",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "Antelope Valley, California",
+   "source_url": "https://en.wikipedia.org/wiki/Llano_del_Rio",
+   "idea_en": "A socialist colony in the Mojave desert whose feminist architect Alice Constance Austin designed kitchenless houses; it moved to Louisiana in 1917.",
+   "idea_zh": "莫哈韦沙漠中的社会主义移民地，女性主义建筑师 Alice Constance Austin 为它设计了无厨房住宅；1917 年迁往路易斯安那。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/LlanoDelRio1.jpg",
+     "kind": "photo",
+     "credit": "Binksternet",
+     "licence": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:LlanoDelRio1.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "mushanokoji-1918-atarashiki-mura-new-village",
+   "title": "新しき村 (Atarashiki-mura, New Village)",
+   "year": 1918,
+   "authors": "武者小路実篤 (Mushanokōji Saneatsu)",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "Miyazaki, later Saitama, Japan",
+   "source_url": "https://en.wikipedia.org/wiki/Atarashiki-mura",
+   "idea_en": "A Tolstoyan commune of shared labour and leisure; 周作人 (Zhou Zuoren) visited it in 1919 and launched China's New Village movement.",
+   "idea_zh": "一个托尔斯泰式、共同劳动与共享闲暇的公社；周作人 1919 年到访后，在中国发起了“新村运动”。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Atarashiki-mura",
+     "year": null,
+     "description": "Village community in Kantō, Japan"
+    }
+   }
+  },
+  {
+   "id": "ford-1928-fordlandia",
+   "title": "Fordlândia",
+   "year": 1928,
+   "authors": "Henry Ford",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "Pará, Brazil",
+   "source_url": "https://en.wikipedia.org/wiki/Fordl%C3%A2ndia",
+   "idea_en": "Ford's rubber plantation town in the Amazon, with Midwestern houses, square dances and Prohibition: an imported utopia that failed.",
+   "idea_zh": "Ford 在亚马孙建的橡胶种植园小镇：美国中西部式住宅、方块舞与禁酒令，一个失败的输入型乌托邦。",
+   "lenses": [
+    "business"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Fordlandia.JPG/1280px-Fordlandia.JPG",
+     "kind": "photo",
+     "credit": "Amit Evron - User: (WT-shared) Amitevron at  wts wikivoyage",
+     "licence": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Fordlandia.JPG"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "state-1929-magnitogorsk",
+   "title": "Magnitogorsk",
+   "year": 1929,
+   "authors": "Soviet state, First Five-Year Plan",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "Chelyabinsk Oblast, Russia",
+   "source_url": "https://en.wikipedia.org/wiki/Magnitogorsk",
+   "idea_en": "A steel city built from nothing at the iron mountain of the Urals, planned as a socialist city (sotsgorod) of the new Soviet person.",
+   "idea_zh": "在乌拉尔铁矿山下从零建起的钢铁城，按“社会主义城市”（sotsgorod）为新苏维埃人规划。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Magnitogorsk_-_%D0%9F%D1%80%D0%B0%D0%B2%D0%BE%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%BD%D1%8B%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD.jpg/1280px-Magnitogorsk_-_%D0%9F%D1%80%D0%B0%D0%B2%D0%BE%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%BD%D1%8B%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD.jpg",
+     "kind": "photo",
+     "credit": "Pesotsky",
+     "licence": "CC BY 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Magnitogorsk_-_%D0%9F%D1%80%D0%B0%D0%B2%D0%BE%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%BD%D1%8B%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "corbusier-1953-chandigarh",
+   "title": "Chandigarh",
+   "year": 1953,
+   "authors": "Le Corbusier, Pierre Jeanneret, Maxwell Fry, Jane Drew",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "Punjab and Haryana, India",
+   "source_url": "",
+   "idea_en": "Nehru's new capital for Punjab after Partition, planned by Le Corbusier's team in sectors around a monumental Capitol Complex.",
+   "idea_zh": "印巴分治后尼赫鲁为旁遮普建的新首都，由 Le Corbusier 团队以“扇区”围绕宏伟的行政中心规划。",
+   "lenses": [
+    "city",
+    "decolonial"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "lavrentyev-1957-akademgorodok",
+   "title": "Akademgorodok",
+   "year": 1957,
+   "authors": "Mikhail Lavrentyev, Academy of Sciences of the USSR",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "Novosibirsk, Russia",
+   "source_url": "",
+   "idea_en": "A Soviet 'science town' in the Siberian forest, founded to give scientists freedom, housing and one another.",
+   "idea_zh": "西伯利亚森林里的苏联“科学城”，为给科学家自由、住所与彼此的陪伴而建。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "communist-1958-people-s-communes",
+   "title": "人民公社 (People's Communes)",
+   "year": 1958,
+   "authors": "中国共产党 (Communist Party of China)",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "Rural China",
+   "source_url": "",
+   "idea_en": "Merged collectives of the Great Leap Forward with communal canteens, meant to hasten communism; linked to the famine of 1959–61 and dissolved in 1983–84.",
+   "idea_zh": "大跃进中合并而成的集体组织，设公共食堂，意在加速进入共产主义；与 1959–61 年大饥荒相关联，1983–84 年撤销。",
+   "lenses": [
+    "chinese",
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "costa-1960-brasilia",
+   "title": "Brasília",
+   "year": 1960,
+   "authors": "Lúcio Costa, Oscar Niemeyer",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "Federal District, Brazil",
+   "source_url": "",
+   "idea_en": "A capital built in under four years on the central plateau to Costa's airplane-shaped plan and Niemeyer's buildings: modernism's largest utopia.",
+   "idea_zh": "在中部高原上不到四年建成的首都，按 Costa 的飞机形平面与 Niemeyer 的建筑：现代主义最大的乌托邦。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "caddy-1962-findhorn-foundation",
+   "title": "Findhorn Foundation",
+   "year": 1962,
+   "authors": "Peter Caddy, Eileen Caddy, Dorothy Maclean",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "Moray, Scotland",
+   "source_url": "",
+   "idea_en": "A spiritual community that grew from a caravan park garden into an ecovillage and a centre of the New Age movement.",
+   "idea_zh": "一个从房车营地菜园发展起来的灵性社区，后来成为生态村与新时代运动的中心。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "chen-1964-dazhai",
+   "title": "大寨 (Dazhai)",
+   "year": 1964,
+   "authors": "陈永贵 (Chen Yonggui)",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "Xiyang County, Shanxi",
+   "source_url": "",
+   "idea_en": "A terraced mountain village in Shanxi that Mao's call 'In agriculture, learn from Dazhai' turned into the model for all of rural China.",
+   "idea_zh": "毛泽东一句“农业学大寨”，让这座山西梯田山村成了全国农村的样板。",
+   "lenses": [
+    "chinese",
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "bernofsky-1965-drop-city",
+   "title": "Drop City",
+   "year": 1965,
+   "authors": "Gene Bernofsky, JoAnn Bernofsky, Richard Kallweit, Clark Richert",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "Trinidad, Colorado",
+   "source_url": "",
+   "idea_en": "An artists' commune of geodesic domes built from car roofs, after Buckminster Fuller: the first rural hippie commune.",
+   "idea_zh": "仿 Buckminster Fuller、用汽车顶棚搭建测地线穹顶的艺术家公社：第一个乡村嬉皮公社。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "disney-1966-epcot-experimental-prototype-community",
+   "title": "EPCOT (Experimental Prototype Community of Tomorrow)",
+   "year": 1966,
+   "authors": "Walt Disney",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "Walt Disney Productions, Florida",
+   "source_url": "",
+   "idea_en": "Disney's last plan: a domed city of 20,000 residents with radial transit, always testing new corporate technology; it became a theme park instead.",
+   "idea_zh": "Disney 最后的规划：一座两万居民、放射状交通、不断试用企业新技术的穹顶城市；最终变成了主题公园。",
+   "also": [
+    "experiential"
+   ],
+   "lenses": [
+    "city",
+    "business"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kinkade-1967-twin-oaks-community",
+   "title": "Twin Oaks Community",
+   "year": 1967,
+   "authors": "Kathleen Kinkade and others",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "Louisa County, Virginia",
+   "source_url": "",
+   "idea_en": "An income-sharing commune founded on Walden Two's ideas that dropped the behaviourism and still runs on labour credits.",
+   "idea_zh": "按《瓦尔登湖第二》理念建立的收入共享公社，后来放弃了行为主义，至今仍以劳动积分运转。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "alfassa-1968-auroville",
+   "title": "Auroville",
+   "year": 1968,
+   "authors": "Mirra Alfassa (the Mother), Roger Anger",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "Tamil Nadu, India",
+   "source_url": "",
+   "idea_en": "A 'universal town' for 50,000 people around the golden Matrimandir, still growing slowly toward Anger's galaxy plan.",
+   "idea_zh": "以金色的 Matrimandir 为中心、为五万人设计的“世界之城”，仍在缓慢地朝 Anger 的星系平面生长。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "squatters-1971-freetown-christiania",
+   "title": "Freetown Christiania",
+   "year": 1971,
+   "authors": "squatters and activists",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "Copenhagen, Denmark",
+   "source_url": "",
+   "idea_en": "Squatters took over a disused army base and declared a self-governing free town, tolerated by the Danish state for half a century.",
+   "idea_zh": "占屋者接管一处废弃军营，宣布成立自治的“自由城”，丹麦政府容忍了它半个世纪。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "gaskin-1971-farm",
+   "title": "The Farm",
+   "year": 1971,
+   "authors": "Stephen Gaskin",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "Summertown, Tennessee",
+   "source_url": "",
+   "idea_en": "A commune founded by 300 people from Haight-Ashbury; it became a centre of vegan cooking and home midwifery.",
+   "idea_zh": "由来自海特-阿什伯里的三百人建立的公社，后来成了素食烹饪与居家助产的中心。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "biophysics-1972-bios-3",
+   "title": "BIOS-3",
+   "year": 1972,
+   "authors": "Institute of Biophysics, Krasnoyarsk",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "Krasnoyarsk, USSR",
+   "source_url": "https://en.wikipedia.org/wiki/BIOS-3",
+   "idea_en": "A sealed habitat where crews lived for months on air, water and food recycled by algae and crops: a closed ecology for space.",
+   "idea_zh": "一个封闭舱，乘员靠藻类与作物循环的空气、水与食物生活数月：为太空准备的封闭生态。",
+   "lenses": [
+    "space",
+    "ecology"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "BIOS-3",
+     "year": 1972,
+     "description": "Closed ecosystem at the Institute of Biophysics in Krasnoyarsk, Russia"
+    }
+   }
+  },
+  {
+   "id": "gordillo-1979-marinaleda",
+   "title": "Marinaleda",
+   "year": 1979,
+   "authors": "Juan Manuel Sánchez Gordillo",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "Andalusia, Spain",
+   "source_url": "https://en.wikipedia.org/wiki/Marinaleda",
+   "idea_en": "An Andalusian village run by assembly since 1979, with a co-operative farm won by land occupations and self-built houses at low rent.",
+   "idea_zh": "一个自 1979 年起由全体大会治理的安达卢西亚村庄：通过占地斗争得来的合作农场，以及低租金的自建住房。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Polideportivo_Che_Guevara.jpg",
+     "kind": "photo",
+     "credit": "Comisión de Audiovisuales Acampada Zaragoza",
+     "licence": "CC BY-SA 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Polideportivo_Che_Guevara.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "ventures-1991-biosphere-2",
+   "title": "Biosphere 2",
+   "year": 1991,
+   "authors": "Space Biospheres Ventures (John P. Allen, Ed Bass)",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "Oracle, Arizona",
+   "source_url": "https://en.wikipedia.org/wiki/Biosphere_2",
+   "idea_en": "Eight people sealed for two years in a glass world of rainforest, ocean and farm; oxygen fell and the experiment became a lesson in limits.",
+   "idea_zh": "八个人在一个有雨林、海洋与农田的玻璃世界里封闭两年；氧气下降，这次实验成了关于极限的一课。",
+   "lenses": [
+    "ecology",
+    "space"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Biosphere_2_Habitat_%26_Lung_2009-05-10.jpg",
+     "kind": "photo",
+     "credit": "DrStarbuck at Flickr",
+     "licence": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Biosphere_2_Habitat_%26_Lung_2009-05-10.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "company-1994-celebration-florida",
+   "title": "Celebration, Florida",
+   "year": 1994,
+   "authors": "The Walt Disney Company",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "Osceola County, Florida",
+   "source_url": "https://en.wikipedia.org/wiki/Celebration,_Florida",
+   "idea_en": "Disney's master-planned New Urbanist town of porches and picket fences, near Walt Disney World: the company's own version of a community of tomorrow.",
+   "idea_zh": "迪士尼在迪士尼世界附近按新城市主义总体规划的小镇，门廊与白色栅栏：公司自己版本的“明日社区”。",
+   "lenses": [
+    "city",
+    "business"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/022306-CelebrationFL01_crop.jpg",
+     "kind": "photo",
+     "credit": "Author: Bobak Ha'Eri from en.wikipedia. Uploaded on 28 February 2006.",
+     "licence": "CC BY-SA 2.5",
+     "source": "https://commons.wikimedia.org/wiki/File:022306-CelebrationFL01_crop.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "duhm-1995-tamera",
+   "title": "Tamera",
+   "year": 1995,
+   "authors": "Dieter Duhm, Sabine Lichtenfels, Rainer Ehrenpreis",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "Alentejo, Portugal",
+   "source_url": "https://en.wikipedia.org/wiki/Tamera",
+   "idea_en": "A 'healing biotope' in Portugal that experiments with water retention landscapes, a solar village and non-possessive love.",
+   "idea_zh": "葡萄牙的一处“疗愈生境”，试验保水景观、太阳能村与非占有式的爱。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Tamera_Waterretentionlandscape.jpg/1280px-Tamera_Waterretentionlandscape.jpg",
+     "kind": "photo",
+     "credit": "Simon du Vinage",
+     "licence": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Tamera_Waterretentionlandscape.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "nacional-2003-caracoles-zapatista-territories",
+   "title": "Caracoles of the Zapatista territories",
+   "year": 2003,
+   "authors": "Ejército Zapatista de Liberación Nacional (EZLN)",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "Chiapas, Mexico",
+   "source_url": "https://en.wikipedia.org/wiki/Zapatista_territories",
+   "idea_en": "In 2003 Zapatista communities organised their self-government into regional caracoles with Good Government Councils, outside the Mexican state.",
+   "idea_zh": "2003 年，萨帕塔社区把自治组织为若干地区“蜗牛”（caracol）与“善政委员会”，独立于墨西哥国家之外。",
+   "lenses": [
+    "indigenous",
+    "decolonial"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Zapatista territories",
+     "year": 1994,
+     "description": "Autonomous region in Chiapas, Mexico"
+    }
+   }
+  },
+  {
+   "id": "defendre-2009-zad-de-notre-dame",
+   "title": "ZAD de Notre-Dame-des-Landes",
+   "year": 2009,
+   "authors": "occupiers of the zone à défendre",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "near Nantes, France",
+   "source_url": "",
+   "idea_en": "Farmland occupied against a planned airport became a self-organised commune; the airport was cancelled in 2018.",
+   "idea_zh": "为反对兴建机场而被占领的农田变成了自组织公社；机场计划于 2018 年取消。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "movement-2011-occupy-wall-street",
+   "title": "Occupy Wall Street",
+   "year": 2011,
+   "authors": "Occupy movement",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "Zuccotti Park, New York",
+   "source_url": "",
+   "idea_en": "A protest camp run by general assemblies, a library and a kitchen: prefigurative politics, living now as the world one demands.",
+   "idea_zh": "以全体大会、图书馆与厨房运转的抗议营地：预示政治，即现在就按自己所要求的世界去生活。",
+   "lenses": [
+    "policy"
+   ],
+   "concept": "prefigurative politics",
+   "concept_zh": "预示政治",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "ocalan-2012-democratic-confederalism-north-east",
+   "title": "Democratic confederalism in North and East Syria (Rojava)",
+   "year": 2012,
+   "authors": "Kurdish-led movements after Abdullah Öcalan",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "North and East Syria",
+   "source_url": "",
+   "idea_en": "Self-governing councils with co-chairs of both sexes, built on Öcalan's democratic confederalism; supporters see a feminist commune, critics one-party rule.",
+   "idea_zh": "按 Öcalan“民主邦联主义”建立的自治议会，每个职位男女共同担任；支持者视之为女性主义公社，批评者则说是一党统治。",
+   "lenses": [
+    "feminist",
+    "policy"
+   ],
+   "note": "Described, not endorsed. The administration controlled the region from 2012 until 2026.",
+   "note_zh": "此处只作描述，不表示认可。该自治当局从 2012 年起控制该地区，直至 2026 年。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "lansdorp-2012-mars-one",
+   "title": "Mars One",
+   "year": 2012,
+   "authors": "Bas Lansdorp",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "Amersfoort, Netherlands",
+   "source_url": "",
+   "idea_en": "A foundation that promised one-way trips to a Mars colony funded by reality television; it went bankrupt in 2019 without launching anything.",
+   "idea_zh": "一个基金会承诺以真人秀资助单程火星殖民，2019 年破产，什么也没有发射。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "beihang-2014-yuegong-1-lunar-palace",
+   "title": "月宫一号 (Yuegong-1, Lunar Palace 1)",
+   "year": 2014,
+   "authors": "北京航空航天大学 (Beihang University)",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "Beijing",
+   "source_url": "",
+   "idea_en": "A sealed bioregenerative habitat where student crews lived for up to a year on plants and recycled waste, rehearsing a lunar base.",
+   "idea_zh": "一个封闭的生物再生生命保障舱，学生乘组靠植物与循环废物生活长达一年，演练月球基地。",
+   "lenses": [
+    "space",
+    "chinese"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "prospera-2020-prospera",
+   "title": "Próspera",
+   "year": 2020,
+   "authors": "Próspera Inc. (Erick Brimen)",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "project",
+   "venue": "Roatán, Honduras",
+   "source_url": "https://www.prospera.co/",
+   "idea_en": "A privately governed charter city under Honduras's ZEDE law; the government has since tried to abolish such zones, and nearby Garifuna communities oppose it.",
+   "idea_zh": "依据洪都拉斯 ZEDE 法设立、由私人治理的特许城市；政府此后试图废除此类特区，附近的加里富纳社区也反对它。",
+   "lenses": [
+    "policy",
+    "business"
+   ],
+   "note": "Described, not endorsed.",
+   "note_zh": "此处只作描述，不表示认可。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://prospera.co/images/opengraph-image.jpg",
+     "kind": "og",
+     "credit": "© Próspera®",
+     "licence": "© Próspera®, from the project page",
+     "source": "https://www.prospera.co/en"
+    }
+   ],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "Próspera® | A governance platform where entrepreneurs are Free to Build",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "srinivasan-2022-network-state-how-start",
+   "title": "The Network State: How to Start a New Country",
+   "year": 2022,
+   "authors": "Balaji Srinivasan",
+   "field": "utopia",
+   "sub": "built",
+   "kind": "book",
+   "venue": "self-published",
+   "source_url": "https://thenetworkstate.com/",
+   "idea_en": "A plan to found new countries as online communities that crowdfund territory and seek diplomatic recognition; critics read it as tech-elite exit from democracy.",
+   "idea_zh": "设想新国家先作为网络社群形成，再众筹领土并寻求外交承认；批评者认为这是科技精英对民主的“退出”。",
+   "lenses": [
+    "policy",
+    "business"
+   ],
+   "note": "Described, not endorsed.",
+   "note_zh": "此处只作描述，不表示认可。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://imagedelivery.net/E1AdzC8YVX5JGTLxmM6tPg/1349595a-0788-4650-cd83-cf6cefc20e00/public",
+     "kind": "cover",
+     "credit": "© thenetworkstate.com",
+     "licence": "© thenetworkstate.com, from the publisher page",
+     "source": "https://thenetworkstate.com/"
+    }
+   ],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "The Network State",
+    "ol": null,
+    "wiki": null
+   }
   },
   {
    "id": "bloch-1954-principle-hope",
@@ -2815,16 +4410,9 @@
      "credit": "Cover of The Principle of Hope (1982)",
      "licence": "© the publisher; cover via Open Library",
      "source": "https://openlibrary.org/works/OL8443962W"
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Bundesarchiv_Bild_183-35545-0009%2C_Berlin%2C_Ernst_Bloch_auf_15._Schriftstellerkongress.jpg",
-     "kind": "portrait",
-     "credit": "Ernst Bloch, photo: Krueger",
-     "licence": "CC BY-SA 3.0 de",
-     "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-35545-0009,_Berlin,_Ernst_Bloch_auf_15._Schriftstellerkongress.jpg"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "mannheim-1929-ideology-utopia",
@@ -2848,7 +4436,7 @@
      "source": "https://openlibrary.org/works/OL24390325W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "moylan-1986-demand-impossible-science-fiction",
@@ -2874,7 +4462,7 @@
      "source": "https://openlibrary.org/works/OL5264295W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "levitas-2013-utopia-as-method-imaginary",
@@ -2898,7 +4486,7 @@
      "source": "https://openlibrary.org/works/OL20676945W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "wright-2010-envisioning-real-utopias",
@@ -2925,7 +4513,7 @@
      "source": "https://openlibrary.org/works/OL15464473W"
     }
    ],
-   "verified": "page(bot-wall), openlibrary 2026-12-18"
+   "verified": "page(bot-wall), openlibrary 2026-12-21"
   },
   {
    "id": "baccolini-2003-dark-horizons-science-fiction",
@@ -2951,7 +4539,7 @@
      "source": "https://openlibrary.org/works/OL19270048W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "munoz-2009-cruising-utopia-then-there",
@@ -2980,7 +4568,767 @@
      "source": "https://openlibrary.org/works/OL13786323W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "bloch-1918-geist-der-utopie-spirit",
+   "title": "Geist der Utopie (The Spirit of Utopia)",
+   "year": 1918,
+   "authors": "Ernst Bloch",
+   "field": "utopia",
+   "sub": "studies",
+   "kind": "book",
+   "venue": "Duncker & Humblot, Munich",
+   "source_url": "",
+   "idea_en": "Bloch's expressionist first book, written during the war: utopia as the not-yet-conscious longing found in music, objects and the self.",
+   "idea_zh": "Bloch 战时写下的表现主义处女作：乌托邦是在音乐、器物与自我中找到的“尚未意识到”的渴望。",
+   "also": [
+    "theory"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "mumford-1922-story-utopias",
+   "title": "The Story of Utopias",
+   "year": 1922,
+   "authors": "Lewis Mumford",
+   "field": "utopia",
+   "sub": "studies",
+   "kind": "book",
+   "venue": "Boni and Liveright, New York",
+   "source_url": "",
+   "idea_en": "Mumford's first book surveys utopias from Plato to Wells and separates utopias of escape from utopias of reconstruction.",
+   "idea_zh": "Mumford 的第一本书，从柏拉图到 Wells 梳理乌托邦，并区分“逃避的乌托邦”与“重建的乌托邦”。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "popper-1945-open-society-its-enemies",
+   "title": "The Open Society and Its Enemies",
+   "year": 1945,
+   "authors": "Karl Popper",
+   "field": "utopia",
+   "sub": "studies",
+   "kind": "book",
+   "venue": "Routledge, London",
+   "source_url": "",
+   "idea_en": "Popper traces totalitarianism to Plato, Hegel and Marx and opposes 'utopian engineering' with piecemeal social reform.",
+   "idea_zh": "Popper 把极权主义追溯到柏拉图、黑格尔与马克思，以“零星社会工程”反对“乌托邦工程”。",
+   "lenses": [
+    "policy"
+   ],
+   "concept": "piecemeal social engineering",
+   "concept_zh": "零星社会工程",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "buber-1949-paths-utopia",
+   "title": "Paths in Utopia",
+   "year": 1949,
+   "authors": "Martin Buber",
+   "field": "utopia",
+   "sub": "studies",
+   "kind": "book",
+   "venue": "Routledge & Kegan Paul, London",
+   "source_url": "",
+   "idea_en": "Buber defends the 'utopian socialists' and the kibbutz against Marxist scorn: community has to be built from cells now.",
+   "idea_zh": "Buber 为“空想社会主义者”与基布兹辩护，反驳马克思主义者的轻视：共同体必须从现在的细胞做起。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "marcuse-1967-end-utopia",
+   "title": "The End of Utopia",
+   "year": 1967,
+   "authors": "Herbert Marcuse",
+   "field": "utopia",
+   "sub": "studies",
+   "kind": "essay",
+   "venue": "Free University of Berlin (lecture); Five Lectures, Beacon Press, 1970",
+   "source_url": "https://www.marxists.org/reference/archive/marcuse/works/1967/end-utopia.htm",
+   "idea_en": "To Berlin students: utopia has ended because the material means to abolish want and toil already exist; what is lacking is the will.",
+   "idea_zh": "对柏林学生的演讲：乌托邦已经终结，因为消除匮乏与苦役的物质手段已然具备，缺的只是意志。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "Frankfurt School: The End of Utopia by Herbert Marcuse 1967",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kanter-1972-commitment-community-communes-utopias",
+   "title": "Commitment and Community: Communes and Utopias in Sociological Perspective",
+   "year": 1972,
+   "authors": "Rosabeth Moss Kanter",
+   "field": "utopia",
+   "sub": "studies",
+   "kind": "book",
+   "venue": "Harvard University Press",
+   "source_url": "",
+   "idea_en": "Comparing 30 nineteenth-century American communes, Kanter shows that those demanding sacrifice and investment lasted longest.",
+   "idea_zh": "比较 30 个十九世纪美国公社，Kanter 发现要求成员付出牺牲与投入的公社存续最久。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "marin-1984-utopiques-jeux-d-espaces",
+   "title": "Utopiques: jeux d'espaces (Utopics: Spatial Play)",
+   "year": 1984,
+   "authors": "Louis Marin",
+   "field": "utopia",
+   "sub": "studies",
+   "kind": "book",
+   "venue": "Éditions de Minuit, Paris (1973)",
+   "source_url": "",
+   "idea_en": "A semiotic reading of More's Utopia as a 'neutral' figure that suspends the contradictions of its time instead of resolving them.",
+   "idea_zh": "以符号学解读 More 的《乌托邦》：它是一种“中性”形象，悬置而非解决其时代的矛盾。",
+   "note": "French original 1973; English translation 1984.",
+   "note_zh": "法文原版 1973 年；英译本 1984 年。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "hayden-1976-seven-american-utopias-architecture",
+   "title": "Seven American Utopias: The Architecture of Communitarian Socialism, 1790–1975",
+   "year": 1976,
+   "authors": "Dolores Hayden",
+   "field": "utopia",
+   "sub": "studies",
+   "kind": "book",
+   "venue": "MIT Press",
+   "source_url": "",
+   "idea_en": "How Shakers, Oneida, Llano del Rio and others built their ideals into plans, kitchens and dormitories.",
+   "idea_zh": "震颤派、Oneida、Llano del Rio 等如何把理想建进平面图、厨房与宿舍。",
+   "lenses": [
+    "feminist",
+    "city"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "fishman-1977-urban-utopias-twentieth-century",
+   "title": "Urban Utopias in the Twentieth Century: Ebenezer Howard, Frank Lloyd Wright and Le Corbusier",
+   "year": 1977,
+   "authors": "Robert Fishman",
+   "field": "utopia",
+   "sub": "studies",
+   "kind": "book",
+   "venue": "Basic Books, New York",
+   "source_url": "",
+   "idea_en": "Three ideal cities, the garden city, Broadacre City and the Radiant City, read as complete social programmes.",
+   "idea_zh": "三种理想城市，田园城市、广亩城市与光辉城市，被当作完整的社会纲领来解读。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "manuel-1979-utopian-thought-western-world",
+   "title": "Utopian Thought in the Western World",
+   "year": 1979,
+   "authors": "Frank E. Manuel, Fritzie P. Manuel",
+   "field": "utopia",
+   "sub": "studies",
+   "kind": "book",
+   "venue": "Belknap Press of Harvard University Press",
+   "source_url": "",
+   "idea_en": "The standard history, from the Greek golden age through More, the Pansophists and Marx to Freud and Marcuse.",
+   "idea_zh": "标准通史：从希腊黄金时代经 More、泛智论者与马克思，一直写到弗洛伊德与 Marcuse。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "ricoeur-1986-lectures-ideology-utopia",
+   "title": "Lectures on Ideology and Utopia",
+   "year": 1986,
+   "authors": "Paul Ricoeur",
+   "field": "utopia",
+   "sub": "studies",
+   "kind": "book",
+   "venue": "Columbia University Press",
+   "source_url": "",
+   "idea_en": "Ricoeur's 1975 Chicago lectures read ideology and utopia as two sides of the social imagination: one integrates, the other subverts.",
+   "idea_zh": "Ricoeur 1975 年芝加哥讲座：意识形态与乌托邦是社会想象的两面，一个整合，一个颠覆。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kumar-1987-utopia-anti-utopia-modern",
+   "title": "Utopia and Anti-Utopia in Modern Times",
+   "year": 1987,
+   "authors": "Krishan Kumar",
+   "field": "utopia",
+   "sub": "studies",
+   "kind": "book",
+   "venue": "Basil Blackwell, Oxford",
+   "source_url": "",
+   "idea_en": "Utopia as a modern Western form, from More to Bellamy and Wells, shadowed always by its anti-utopian double.",
+   "idea_zh": "乌托邦作为一种现代西方形式，从 More 到 Bellamy 与 Wells，始终伴随着它的反乌托邦孪生体。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "bloch-1988-utopian-function-art-literature",
+   "title": "The Utopian Function of Art and Literature: Selected Essays",
+   "year": 1988,
+   "authors": "Ernst Bloch",
+   "field": "utopia",
+   "sub": "studies",
+   "kind": "book",
+   "venue": "MIT Press",
+   "source_url": "",
+   "idea_en": "Bloch's essays in English, opening with 'Something's Missing', his 1964 radio conversation with Adorno on utopian longing.",
+   "idea_zh": "Bloch 论文英译选集，开篇是他与 Adorno 1964 年关于乌托邦渴望的广播对谈《缺了点什么》。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "holston-1989-modernist-city-anthropological-critique",
+   "title": "The Modernist City: An Anthropological Critique of Brasília",
+   "year": 1989,
+   "authors": "James Holston",
+   "field": "utopia",
+   "sub": "studies",
+   "kind": "book",
+   "venue": "University of Chicago Press",
+   "source_url": "",
+   "idea_en": "Fieldwork showing how Brasília's plan to erase class and street life was remade by the unplanned city of its builders.",
+   "idea_zh": "田野研究显示：巴西利亚要抹去阶级与街道生活的规划，如何被建造者们自发形成的城市改写。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "levitas-1990-concept-utopia",
+   "title": "The Concept of Utopia",
+   "year": 1990,
+   "authors": "Ruth Levitas",
+   "field": "utopia",
+   "sub": "studies",
+   "kind": "book",
+   "venue": "Philip Allan, Hemel Hempstead",
+   "source_url": "",
+   "idea_en": "Levitas defines utopia by function rather than form or content: the expression of the desire for a better way of being.",
+   "idea_zh": "Levitas 不按形式或内容、而按功能来界定乌托邦：对更好的存在方式的欲望的表达。",
+   "concept": "utopia as the desire for a better way of being",
+   "concept_zh": "乌托邦即对更好存在方式的欲望",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "sargent-1994-three-faces-utopianism-revisited",
+   "title": "The Three Faces of Utopianism Revisited",
+   "year": 1994,
+   "authors": "Lyman Tower Sargent",
+   "field": "utopia",
+   "sub": "studies",
+   "kind": "paper",
+   "venue": "Utopian Studies 5(1)",
+   "source_url": "https://www.jstor.org/stable/20719246",
+   "idea_en": "The field's working definitions: utopianism as social dreaming, with three faces (literature, communities, social theory) and the terms eutopia, dystopia and critical utopia.",
+   "idea_zh": "这一领域通用的定义：乌托邦主义即“社会梦想”，有文学、社区与社会理论三副面孔，并厘定优托邦、恶托邦、批判乌托邦等术语。",
+   "concept": "social dreaming",
+   "concept_zh": "社会梦想",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "Client Challenge",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "pitzer-1997-america-s-communal-utopias",
+   "title": "America's Communal Utopias",
+   "year": 1997,
+   "authors": "Donald E. Pitzer (ed.)",
+   "field": "utopia",
+   "sub": "studies",
+   "kind": "book",
+   "venue": "University of North Carolina Press",
+   "source_url": "",
+   "idea_en": "Essays on more than twenty communal movements, from the Shakers and Hutterites to the Owenites, framed by Pitzer's theory of developmental communalism.",
+   "idea_zh": "二十多个公社运动的研究，从震颤派、胡特尔派到欧文派，并以 Pitzer 的“发展性公社主义”理论统摄。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kotkin-1995-magnetic-mountain-stalinism-as",
+   "title": "Magnetic Mountain: Stalinism as a Civilization",
+   "year": 1995,
+   "authors": "Stephen Kotkin",
+   "field": "utopia",
+   "sub": "studies",
+   "kind": "book",
+   "venue": "University of California Press",
+   "source_url": "",
+   "idea_en": "A history of Magnitogorsk showing how workers learned to 'speak Bolshevik' as they built the socialist city.",
+   "idea_zh": "一部 Magnitogorsk 史：工人们一边建设社会主义城市，一边学会“说布尔什维克话”。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "jacoby-1999-end-utopia-politics-culture",
+   "title": "The End of Utopia: Politics and Culture in an Age of Apathy",
+   "year": 1999,
+   "authors": "Russell Jacoby",
+   "field": "utopia",
+   "sub": "studies",
+   "kind": "book",
+   "venue": "Basic Books, New York",
+   "source_url": "",
+   "idea_en": "After 1989 the left gave up imagining another society and settled for pluralism; Jacoby calls this a loss of nerve.",
+   "idea_zh": "1989 年后左翼放弃了想象另一种社会，满足于多元主义；Jacoby 称之为丧失勇气。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "moylan-2000-scraps-untainted-sky-science",
+   "title": "Scraps of the Untainted Sky: Science Fiction, Utopia, Dystopia",
+   "year": 2000,
+   "authors": "Tom Moylan",
+   "field": "utopia",
+   "sub": "studies",
+   "kind": "book",
+   "venue": "Westview Press, Boulder",
+   "source_url": "",
+   "idea_en": "Moylan's study of the critical dystopia, from Kim Stanley Robinson's Gold Coast to Octavia Butler's Parables.",
+   "idea_zh": "Moylan 关于批判恶托邦的研究，从 Kim Stanley Robinson 的《黄金海岸》到 Octavia Butler 的“寓言”两部曲。",
+   "also": [
+    "sfstudies"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "harvey-2000-spaces-hope",
+   "title": "Spaces of Hope",
+   "year": 2000,
+   "authors": "David Harvey",
+   "field": "utopia",
+   "sub": "studies",
+   "kind": "book",
+   "venue": "Edinburgh University Press",
+   "source_url": "",
+   "idea_en": "Harvey calls for a 'dialectical utopianism' that joins the utopias of spatial form with those of social process.",
+   "idea_zh": "Harvey 呼吁一种“辩证的乌托邦主义”，把空间形式的乌托邦与社会过程的乌托邦结合起来。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "longxi-2002-utopian-vision-east-west",
+   "title": "The Utopian Vision, East and West",
+   "year": 2002,
+   "authors": "Zhang Longxi",
+   "field": "utopia",
+   "sub": "studies",
+   "kind": "paper",
+   "venue": "Utopian Studies 13(1); repr. in Allegoresis, Cornell University Press, 2005",
+   "source_url": "",
+   "idea_en": "Against the claim that utopia is purely Western, Zhang reads Confucian datong and Tao Yuanming's Peach Blossom Spring as utopian thought.",
+   "idea_zh": "反驳“乌托邦纯属西方”的说法，张隆溪把儒家大同与陶渊明《桃花源记》读作乌托邦思想。",
+   "lenses": [
+    "chinese"
+   ],
+   "paper": {
+    "doi": "10.7591/9781501711299-005",
+    "arxiv": "",
+    "venue": "Utopian Studies 13(1); repr. in Allegoresis, Cornell University Press, 2005",
+    "title": "The Utopian Vision, East and West",
+    "url": "https://doi.org/10.7591/9781501711299-005"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "jameson-2004-politics-utopia",
+   "title": "The Politics of Utopia",
+   "year": 2004,
+   "authors": "Fredric Jameson",
+   "field": "utopia",
+   "sub": "studies",
+   "kind": "paper",
+   "venue": "New Left Review 25",
+   "source_url": "https://newleftreview.org/issues/ii25/articles/fredric-jameson-the-politics-of-utopia",
+   "idea_en": "Jameson argues that utopia's value lies in exposing what we cannot imagine, and calls for an 'anti-anti-utopianism'.",
+   "idea_zh": "Jameson 认为乌托邦的价值在于暴露我们无法想象之物，并主张一种“反反乌托邦主义”。",
+   "concept": "anti-anti-utopianism",
+   "concept_zh": "反反乌托邦主义",
+   "paper": {
+    "doi": "10.64590/puv",
+    "arxiv": "",
+    "venue": "New Left Review 25",
+    "title": "The Politics of Utopia",
+    "url": "https://doi.org/10.64590/puv"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "Fredric Jameson, The Politics of Utopia, NLR 25, January–February 2004",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "dolan-2005-utopia-performance-finding-hope",
+   "title": "Utopia in Performance: Finding Hope at the Theater",
+   "year": 2005,
+   "authors": "Jill Dolan",
+   "field": "utopia",
+   "sub": "studies",
+   "kind": "book",
+   "venue": "University of Michigan Press",
+   "source_url": "",
+   "idea_en": "'Utopian performatives': moments in a theatre audience that make a better world briefly felt, not just pictured.",
+   "idea_zh": "“乌托邦式表演”：剧场观众中那些让更好的世界被短暂感受到、而不只是被描绘出来的时刻。",
+   "lenses": [
+    "feminist"
+   ],
+   "concept": "utopian performative",
+   "concept_zh": "乌托邦式表演",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "sargent-2010-utopianism-very-short-introduction",
+   "title": "Utopianism: A Very Short Introduction",
+   "year": 2010,
+   "authors": "Lyman Tower Sargent",
+   "field": "utopia",
+   "sub": "studies",
+   "kind": "book",
+   "venue": "Oxford University Press",
+   "source_url": "",
+   "idea_en": "A short global map of utopianism, with chapters on utopias beyond the West, communities, colonialism and political theory.",
+   "idea_zh": "一幅简明的全球乌托邦主义地图，设有西方以外的乌托邦、社区、殖民主义与政治理论各章。",
+   "status": "other",
+   "collections": [
+    "start"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "claeys-2010-cambridge-companion-utopian-literature",
+   "title": "The Cambridge Companion to Utopian Literature",
+   "year": 2010,
+   "authors": "Gregory Claeys (ed.)",
+   "field": "utopia",
+   "sub": "studies",
+   "kind": "book",
+   "venue": "Cambridge University Press",
+   "source_url": "",
+   "idea_en": "Essays on utopian literature from antiquity to feminist, ecological and dystopian fiction, with a chapter on non-Western traditions.",
+   "idea_zh": "从古代到女性主义、生态与反乌托邦小说的乌托邦文学论文集，包括关于非西方传统的一章。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "gordin-2010-utopia-dystopia-conditions-historical",
+   "title": "Utopia/Dystopia: Conditions of Historical Possibility",
+   "year": 2010,
+   "authors": "Michael D. Gordin, Helen Tilley, Gyan Prakash (eds.)",
+   "field": "utopia",
+   "sub": "studies",
+   "kind": "book",
+   "venue": "Princeton University Press",
+   "source_url": "",
+   "idea_en": "Historians treat utopia and dystopia as categories of historical experience, from Soviet planning to colonial India and Africa.",
+   "idea_zh": "历史学家把乌托邦与恶托邦当作历史经验的范畴来研究，从苏联计划到殖民时期的印度与非洲。",
+   "lenses": [
+    "decolonial"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "fokkema-2011-perfect-worlds-utopian-fiction",
+   "title": "Perfect Worlds: Utopian Fiction in China and the West",
+   "year": 2011,
+   "authors": "Douwe Fokkema",
+   "field": "utopia",
+   "sub": "studies",
+   "kind": "book",
+   "venue": "Amsterdam University Press",
+   "source_url": "",
+   "idea_en": "A comparative history of utopian fiction from More and Tao Yuanming to late-Qing and contemporary Chinese writing.",
+   "idea_zh": "比较乌托邦小说史，从 More 与陶渊明写到晚清与当代中文写作。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "cooper-2014-everyday-utopias-conceptual-life",
+   "title": "Everyday Utopias: The Conceptual Life of Promising Spaces",
+   "year": 2014,
+   "authors": "Davina Cooper",
+   "field": "utopia",
+   "sub": "studies",
+   "kind": "book",
+   "venue": "Duke University Press",
+   "source_url": "",
+   "idea_en": "Utopia found in existing spaces, from a London bathhouse to a women's bathhouse in Toronto and a local exchange trading scheme.",
+   "idea_zh": "在已有空间里找到乌托邦，从伦敦的演讲角到多伦多的女性浴室与地方交换交易系统。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "claeys-2016-dystopia-natural-history",
+   "title": "Dystopia: A Natural History",
+   "year": 2016,
+   "authors": "Gregory Claeys",
+   "field": "utopia",
+   "sub": "studies",
+   "kind": "book",
+   "venue": "Oxford University Press",
+   "source_url": "",
+   "idea_en": "A history of dystopia as real group fear and terror, from monsters and despotism to totalitarian states and dystopian fiction.",
+   "idea_zh": "一部恶托邦史：作为真实群体恐惧与恐怖的恶托邦，从怪物、专制到极权国家与反乌托邦小说。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "jameson-2016-american-utopia-dual-power",
+   "title": "An American Utopia: Dual Power and the Universal Army",
+   "year": 2016,
+   "authors": "Fredric Jameson",
+   "field": "utopia",
+   "sub": "studies",
+   "kind": "book",
+   "venue": "Verso",
+   "source_url": "",
+   "idea_en": "Jameson's provocation: universal conscription as the institution that could carry the United States toward socialism.",
+   "idea_zh": "Jameson 的挑衅性提议：全民兵役可以作为把美国带向社会主义的制度。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
   }
  ],
  "people": [],

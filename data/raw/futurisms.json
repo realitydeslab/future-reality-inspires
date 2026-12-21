@@ -34,7 +34,7 @@
      "source": "https://commons.wikimedia.org/wiki/File:Manifestofuturismo.jpg"
     }
    ],
-   "verified": "wikipedia 2026-12-18"
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "boccioni-1910-manifesto-futurist-painters",
@@ -52,7 +52,7 @@
    "note_zh": "作为历史收录：意大利未来主义颂扬战争，Marinetti 与许多未来主义者加入并服务于法西斯主义。",
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -78,7 +78,7 @@
    "note_zh": "作为历史收录：意大利未来主义颂扬战争，Marinetti 与许多未来主义者加入并服务于法西斯主义。",
    "status": "other",
    "images": [],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -101,19 +101,22 @@
    "sub": "avant",
    "kind": "book",
    "venue": "Edizioni futuriste di Poesia, Milan",
-   "source_url": "",
+   "source_url": "https://en.wikipedia.org/wiki/Zang_Tumb_Tumb",
    "idea_en": "Words-in-freedom on the 1912 siege of Adrianople: typography and onomatopoeia that imitate the shelling they celebrate.",
    "idea_zh": "以“自由文字”写 1912 年阿德里安堡围城：用排版和拟声模仿并颂扬炮火。",
    "note": "Described as history: Italian Futurism glorified war, and Marinetti and many Futurists joined and served Fascism.",
    "note_zh": "作为历史收录：意大利未来主义颂扬战争，Marinetti 与许多未来主义者加入并服务于法西斯主义。",
    "status": "other",
-   "images": [],
-   "verified": "curator 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": null,
-    "wiki": null
-   }
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Zang_Tumb_Tumb.jpg",
+     "kind": "photo",
+     "credit": "Talmoryair at Hebrew Wikipedia",
+     "licence": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Zang_Tumb_Tumb.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "boccioni-1910-city-rises",
@@ -124,17 +127,20 @@
    "sub": "avant",
    "kind": "artefact",
    "venue": "oil on canvas; Museum of Modern Art, New York",
-   "source_url": "",
+   "source_url": "https://en.wikipedia.org/wiki/The_City_Rises",
    "idea_en": "Workers and a giant red horse heave a modern city into being: Boccioni's first major Futurist painting of labour and energy.",
    "idea_zh": "工人与一匹巨大的红马奋力托起一座现代城市：Boccioni 第一幅重要的未来主义画作，画的是劳动与能量。",
    "status": "other",
-   "images": [],
-   "verified": "curator 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": null,
-    "wiki": null
-   }
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/The_City_Rises_by_Umberto_Boccioni_1910.jpg/1280px-The_City_Rises_by_Umberto_Boccioni_1910.jpg",
+     "kind": "photo",
+     "credit": "Umberto Boccioni",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:The_City_Rises_by_Umberto_Boccioni_1910.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "balla-1912-dynamism-dog-leash",
@@ -145,16 +151,20 @@
    "sub": "avant",
    "kind": "artefact",
    "venue": "oil on canvas; Buffalo AKG Art Museum",
-   "source_url": "",
+   "source_url": "https://en.wikipedia.org/wiki/Dynamism_of_a_Dog_on_a_Leash",
    "idea_en": "A dachshund's legs, a leash and a lady's skirt multiplied into a blur: motion painted as chronophotography had shown it.",
    "idea_zh": "腊肠狗的腿、牵绳与女士裙摆被画成一片重影：像连续摄影那样描绘运动。",
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "wikipedia 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
-    "wiki": null
+    "wiki": {
+     "title": "Dynamism of a Dog on a Leash",
+     "year": 1915,
+     "description": "1912 painting by Giacomo Balla"
+    }
    }
   },
   {
@@ -175,7 +185,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -204,7 +214,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -225,7 +235,7 @@
    "idea_zh": "装有摇柄和喇叭、能发出轰鸣、噼啪与嘶嘶声的箱子：Russolo 用来在音乐会上演奏城市噪音的机器。",
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -249,7 +259,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -273,7 +283,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -300,7 +310,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -321,7 +331,7 @@
    "idea_zh": "把未来主义扩展到玩具、服装与“造型综合体”：把整个环境重建为会动、会响、色彩缤纷的艺术。",
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -342,7 +352,7 @@
    "idea_zh": "用长曝光拍摄动作轨迹，作为未来主义摄影；Boccioni 和运动很快就与之撇清关系。",
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -369,7 +379,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -392,7 +402,7 @@
    "note_zh": "作为历史收录：意大利未来主义颂扬战争，Marinetti 与许多未来主义者加入并服务于法西斯主义。",
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -413,7 +423,7 @@
    "idea_zh": "打倒意大利面：雕塑般的食物、香水与噪音组成的未来主义宴会，向意大利饮食习惯挑衅。",
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -445,7 +455,7 @@
      "source": "https://openlibrary.org/works/OL41964W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "berghaus-1996-futurism-politics-between-anarchist",
@@ -469,7 +479,7 @@
      "source": "https://openlibrary.org/works/OL2694818W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "gentile-2003-struggle-modernity-nationalism-futurism",
@@ -493,7 +503,7 @@
      "source": "https://openlibrary.org/works/OL2049518W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "burliuk-1912-slap-face-public-taste",
@@ -504,7 +514,7 @@
    "sub": "avant",
    "kind": "essay",
    "venue": "Moscow",
-   "source_url": "",
+   "source_url": "https://en.wikipedia.org/wiki/Russian_Futurism",
    "idea_en": "Russian Cubo-Futurism's manifesto: throw Pushkin, Dostoevsky and Tolstoy overboard from the steamship of modernity.",
    "idea_zh": "俄国立体未来主义宣言：把普希金、陀思妥耶夫斯基、托尔斯泰从现代性的轮船上扔下去。",
    "status": "other",
@@ -512,11 +522,15 @@
     "classic"
    ],
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "wikipedia 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
-    "wiki": null
+    "wiki": {
+     "title": "Russian Futurism",
+     "year": null,
+     "description": "Literary and artistic movement in Russia"
+    }
    }
   },
   {
@@ -544,7 +558,7 @@
      "source": "https://commons.wikimedia.org/wiki/File:Victory_over_the_Sun_cover.jpg"
     }
    ],
-   "verified": "wikipedia 2026-12-18"
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "larionov-1913-rayonism",
@@ -560,7 +574,7 @@
    "idea_zh": "Larionov 与 Goncharova 对未来主义的俄国式回应：描绘物体放射出的光线。",
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -587,7 +601,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -608,7 +622,7 @@
    "idea_zh": "广播是“意识的中央之树”，向每个村庄传送课程、艺术与医疗：诗人想象的网络社会。",
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -633,7 +647,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -654,7 +668,7 @@
    "idea_zh": "红色三角刺入白色圆形：用纯粹至上主义形式做的内战宣传画。",
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -675,7 +689,7 @@
    "idea_zh": "艺术应在真实的空间与时间中由深度与运动构成，而非体量：构成主义的雕塑信条。",
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -699,7 +713,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -731,7 +745,7 @@
      "source": "https://openlibrary.org/works/OL2141393W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -754,7 +768,7 @@
    "sub": "avant",
    "kind": "film",
    "venue": "VUFKU",
-   "source_url": "",
+   "source_url": "https://en.wikipedia.org/wiki/Man_with_a_Movie_Camera",
    "idea_en": "A day in Soviet cities seen by the 'Kino-Eye': the camera as a machine eye that sees better than the human one.",
    "idea_zh": "以“电影眼”看苏联城市的一天：摄影机是一只比人眼看得更好的机器之眼。",
    "also": [
@@ -764,13 +778,16 @@
    "collections": [
     "classic"
    ],
-   "images": [],
-   "verified": "curator 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": null,
-    "wiki": null
-   }
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Man_with_a_movie_camera_1929_2.png",
+     "kind": "photo",
+     "credit": "Dziga Vertov",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Man_with_a_movie_camera_1929_2.png"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "fedorov-1906-philosophy-common-task",
@@ -791,7 +808,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "wikipedia 2026-12-18",
+   "verified": "wikipedia 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -811,7 +828,7 @@
    "sub": "avant",
    "kind": "essay",
    "venue": "Nauchnoye Obozreniye, May 1903",
-   "source_url": "",
+   "source_url": "https://en.wikipedia.org/wiki/Konstantin_Tsiolkovsky",
    "idea_en": "The rocket equation and the liquid-fuel rocket as the way off Earth, from a provincial schoolteacher who read Fedorov.",
    "idea_zh": "火箭方程与液体燃料火箭是离开地球之路，出自一位读过 Fedorov 的外省中学教师。",
    "lenses": [
@@ -822,11 +839,15 @@
     "classic"
    ],
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "wikipedia 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
-    "wiki": null
+    "wiki": {
+     "title": "Konstantin Tsiolkovsky",
+     "year": null,
+     "description": "Russian scientist (1857–1935)"
+    }
    }
   },
   {
@@ -854,7 +875,7 @@
      "source": "https://openlibrary.org/works/OL16215611W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "groys-2018-russian-cosmism",
@@ -881,7 +902,7 @@
      "source": "https://openlibrary.org/works/OL20186628W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "lewis-1914-blast",
@@ -897,7 +918,7 @@
    "idea_zh": "旋涡派杂志，封面是刺眼的粉红：英国对未来主义的回应，用排版清单来“轰击”和“祝福”。",
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -921,7 +942,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -942,7 +963,7 @@
    "idea_zh": "身着几何服装的舞者变成会动的人偶：包豪斯舞台上被形式改造的“艺术人形”。",
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -976,7 +997,7 @@
      "source": "https://openlibrary.org/works/OL8466544W"
     }
    ],
-   "verified": "openlibrary 2026-12-18",
+   "verified": "openlibrary 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": {
@@ -1007,7 +1028,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1031,7 +1052,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1060,7 +1081,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1081,7 +1102,7 @@
    "idea_zh": "由电机驱动的钢、玻璃与光的雕塑：包豪斯的机器成为产生新视觉的装置。",
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1102,7 +1123,7 @@
    "idea_zh": "三部影片把宇宙主义文本带回当代艺术：《这就是宇宙》《共产主义革命由太阳引起》《人人永生与复活！》。",
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1112,7 +1133,7 @@
   {
    "id": "cote-1910-en-l-2000-france",
    "title": "En L'An 2000 (France in the Year 2000)",
-   "year": 1910,
+   "year": 1900,
    "authors": "Jean-Marc Côté, Villemard and others",
    "field": "futurisms",
    "sub": "retro",
@@ -1134,16 +1155,7 @@
      "source": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7oise_Foliot_-_La_radio_%C3%A0_la_maison.jpg"
     }
    ],
-   "verified": "wikipedia 2026-12-18",
-   "_check": {
-    "page_title": null,
-    "ol": null,
-    "wiki": {
-     "title": "En L'An 2000",
-     "year": 1900,
-     "description": "French drawing series on scientific progress about the year 2000"
-    }
-   }
+   "verified": "wikipedia 2026-12-21"
   },
   {
    "id": "corn-1984-yesterday-s-tomorrows-past",
@@ -1167,7 +1179,7 @@
      "source": "https://openlibrary.org/works/OL2986146W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "novak-2007-paleofuture",
@@ -1191,7 +1203,797 @@
      "source": "https://paleofuture.com/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "loewy-1951-never-leave-well-enough",
+   "title": "Never Leave Well Enough Alone",
+   "year": 1951,
+   "authors": "Raymond Loewy",
+   "field": "futurisms",
+   "sub": "retro",
+   "kind": "book",
+   "venue": "Simon & Schuster",
+   "source_url": "https://openlibrary.org/works/OL4498105W",
+   "idea_en": "The streamliner's memoir and creed: industrial design that makes everyday things look like the future, and sells them.",
+   "idea_zh": "流线型设计师的回忆录与信条：让日常物品看起来像未来，并借此把它们卖出去。",
+   "lenses": [
+    "business"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/1509469-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Never Leave Well Enough Alone (1951)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL4498105W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "pereira-1961-theme-building-los-angeles",
+   "title": "Theme Building, Los Angeles International Airport",
+   "year": 1961,
+   "authors": "Pereira & Luckman, Paul Williams, Welton Becket",
+   "field": "futurisms",
+   "sub": "retro",
+   "kind": "artefact",
+   "venue": "Los Angeles",
+   "source_url": "",
+   "idea_en": "A flying-saucer restaurant on four parabolic legs at LAX: the jet age's picture of the future arriving by air.",
+   "idea_zh": "洛杉矶机场四条抛物线支腿上的“飞碟”餐厅：喷气机时代“未来乘飞机抵达”的地标。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "saarinen-1962-twa-flight-center",
+   "title": "TWA Flight Center",
+   "year": 1962,
+   "authors": "Eero Saarinen",
+   "field": "futurisms",
+   "sub": "retro",
+   "kind": "artefact",
+   "venue": "Idlewild (now JFK) Airport, New York",
+   "source_url": "",
+   "idea_en": "A concrete bird of curving vaults built for the jet age, closed in 2001 and reopened as a hotel in 2019.",
+   "idea_zh": "以弯曲拱壳构成的混凝土飞鸟，为喷气时代而建，2001 年关闭，2019 年改作酒店重开。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "graham-1962-space-needle",
+   "title": "Space Needle",
+   "year": 1962,
+   "authors": "John Graham, Victor Steinbrueck, Edward E. Carlson",
+   "field": "futurisms",
+   "sub": "retro",
+   "kind": "artefact",
+   "venue": "Century 21 Exposition, Seattle",
+   "source_url": "",
+   "idea_en": "The tower of the 1962 Seattle World's Fair, whose theme was life in the 21st century: a Space Age future you could ride up.",
+   "idea_zh": "1962 年西雅图世博会的塔，世博主题是“21 世纪的生活”：一个可以乘电梯登上的太空时代未来。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "aarnio-1963-ball-chair",
+   "title": "Ball Chair",
+   "year": 1963,
+   "authors": "Eero Aarnio",
+   "field": "futurisms",
+   "sub": "retro",
+   "kind": "artefact",
+   "venue": "Asko, Finland (shown at the Cologne furniture fair, 1966)",
+   "source_url": "https://en.wikipedia.org/wiki/Ball_Chair",
+   "idea_en": "A fibreglass globe to sit inside, with its own quiet room: the Space Age chair of 1960s films and magazines.",
+   "idea_zh": "可以坐进去的玻璃钢球体，自带一个安静的小房间：1960 年代电影和杂志里的太空时代座椅。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Ngv_design%2C_eero_aarnio%2C_globe_chair_1963-65_01.JPG/1280px-Ngv_design%2C_eero_aarnio%2C_globe_chair_1963-65_01.JPG",
+     "kind": "photo",
+     "credit": "sailko",
+     "licence": "CC BY 2.5",
+     "source": "https://commons.wikimedia.org/wiki/File:Ngv_design,_eero_aarnio,_globe_chair_1963-65_01.JPG"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "suuronen-1968-futuro",
+   "title": "Futuro",
+   "year": 1968,
+   "authors": "Matti Suuronen",
+   "field": "futurisms",
+   "sub": "retro",
+   "kind": "artefact",
+   "venue": "Polykem, Finland",
+   "source_url": "https://en.wikipedia.org/wiki/Futuro",
+   "idea_en": "A prefabricated plastic ski cabin shaped like a flying saucer; about a hundred were made before the 1973 oil crisis ended it.",
+   "idea_zh": "形如飞碟的预制塑料滑雪小屋；在 1973 年石油危机终结它之前约生产了一百座。",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Futuro_Pinakothek_M%C3%BCnchen_6491.jpg/1280px-Futuro_Pinakothek_M%C3%BCnchen_6491.jpg",
+     "kind": "photo",
+     "credit": "Henning Schlottmann (User:H-stt)",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Futuro_Pinakothek_M%C3%BCnchen_6491.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "aerospatiale-1969-concorde",
+   "title": "Concorde",
+   "year": 1969,
+   "authors": "Aérospatiale, British Aircraft Corporation",
+   "field": "futurisms",
+   "sub": "retro",
+   "kind": "artefact",
+   "venue": "first flight 2 March 1969; in service 1976–2003",
+   "source_url": "",
+   "idea_en": "Supersonic passenger flight that worked and was then retired in 2003: the standard example of a future that went backwards.",
+   "idea_zh": "能实现也确实实现了的超音速客运，却在 2003 年退役：“未来倒退”最常被举的例子。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "moore-1961-bell-rocket-belt",
+   "title": "Bell Rocket Belt",
+   "year": 1961,
+   "authors": "Wendell Moore, Bell Aerosystems",
+   "field": "futurisms",
+   "sub": "retro",
+   "kind": "artefact",
+   "venue": "Bell Aerosystems, Buffalo, New York",
+   "source_url": "",
+   "idea_en": "A real jetpack that flew for about twenty seconds at a time: the origin of 'where's my jetpack?'.",
+   "idea_zh": "一个真实的喷气背包，每次只能飞二十秒左右：“我的喷气背包在哪儿？”这句话的源头。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "molniya-1988-buran",
+   "title": "Buran",
+   "year": 1988,
+   "authors": "NPO Molniya, Gleb Lozino-Lozinsky",
+   "field": "futurisms",
+   "sub": "retro",
+   "kind": "artefact",
+   "venue": "Baikonur, 15 November 1988",
+   "source_url": "",
+   "idea_en": "The Soviet space shuttle flew once, uncrewed, and was then shelved with the state that built it.",
+   "idea_zh": "苏联航天飞机只进行过一次无人飞行，随后与造它的国家一起被搁置。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "radebaugh-1958-closer-than-we-think",
+   "title": "Closer Than We Think",
+   "year": 1958,
+   "authors": "Arthur Radebaugh",
+   "field": "futurisms",
+   "sub": "retro",
+   "kind": "fiction",
+   "venue": "Chicago Tribune syndicate, 1958–1963",
+   "source_url": "",
+   "idea_en": "A Sunday comic panel of near-future gadgets, from push-button schools to electronic home libraries, drawn as if already here.",
+   "idea_zh": "周日报纸的单格漫画：从按钮式学校到电子家庭图书馆，把近未来的发明画得像已经到来。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "editors-1933-tekhnika-molodezhi",
+   "title": "Tekhnika — molodezhi (Техника — молодёжи)",
+   "year": 1933,
+   "authors": "Tekhnika Molodezhi editors",
+   "field": "futurisms",
+   "sub": "retro",
+   "kind": "journal",
+   "venue": "Moscow",
+   "source_url": "",
+   "idea_en": "The Soviet popular-science monthly whose painted covers of atomic trains, Moon bases and cities of 2000 shaped Soviet futures.",
+   "idea_zh": "苏联科普月刊，其原子火车、月球基地与“2000 年城市”的封面画塑造了苏联人想象的未来。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "hess-1985-googie-fifties-coffee-shop",
+   "title": "Googie: Fifties Coffee Shop Architecture",
+   "year": 1985,
+   "authors": "Alan Hess",
+   "field": "futurisms",
+   "sub": "retro",
+   "kind": "book",
+   "venue": "Chronicle Books",
+   "source_url": "https://openlibrary.org/works/OL1001242W",
+   "idea_en": "The book that named and rescued Googie, the boomerang roofs and starbursts of post-war Los Angeles diners and car washes.",
+   "idea_zh": "为 Googie 风格命名并挽救它的书：战后洛杉矶餐馆与洗车场的回旋镖屋顶与星芒装饰。",
+   "lenses": [
+    "city"
+   ],
+   "concept": "Googie",
+   "concept_zh": "Googie 风格",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/670219-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Googie: Fifties Coffee Shop Architecture (1986)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1001242W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "hine-1986-populuxe",
+   "title": "Populuxe",
+   "year": 1986,
+   "authors": "Thomas Hine",
+   "field": "futurisms",
+   "sub": "retro",
+   "kind": "book",
+   "venue": "Knopf",
+   "source_url": "https://openlibrary.org/works/OL3510335W",
+   "idea_en": "American design from 1954 to 1964, when tailfins, boomerangs and atomic motifs sold a future of consumer abundance.",
+   "idea_zh": "1954 至 1964 年的美国设计：尾鳍、回旋镖与原子图案推销着一种消费丰裕的未来。",
+   "concept": "Populuxe",
+   "concept_zh": "Populuxe",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/809636-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Populuxe (1986)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL3510335W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "mccall-1982-zany-afternoons",
+   "title": "Zany Afternoons",
+   "year": 1982,
+   "authors": "Bruce McCall",
+   "field": "futurisms",
+   "sub": "retro",
+   "kind": "book",
+   "venue": "Knopf",
+   "source_url": "https://openlibrary.org/works/OL135476W",
+   "idea_en": "Faux-nostalgic paintings of futures that never were: zeppelin aircraft carriers and absurd luxury machines in period-advert style.",
+   "idea_zh": "以老广告风格画出的、从未存在的未来的假怀旧画：齐柏林航母与荒诞的奢华机器。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/11041730-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Zany Afternoons (1982)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL135476W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "guffey-2006-retro-culture-revival",
+   "title": "Retro: The Culture of Revival",
+   "year": 2006,
+   "authors": "Elizabeth E. Guffey",
+   "field": "futurisms",
+   "sub": "retro",
+   "kind": "book",
+   "venue": "Reaktion Books",
+   "source_url": "https://openlibrary.org/works/OL8868140W",
+   "idea_en": "How the twentieth century learned to revive its own recent past, from Art Nouveau revivals to Space Age kitsch.",
+   "idea_zh": "二十世纪如何学会复兴它自己刚刚过去的历史：从新艺术运动的复兴到太空时代的媚俗。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/917609-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Retro: The Culture of Revival (2006)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL8868140W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "guffey-2014-retrofuturism-steampunk",
+   "title": "Retrofuturism and Steampunk",
+   "year": 2014,
+   "authors": "Elizabeth Guffey, Kate C. Lemay",
+   "field": "futurisms",
+   "sub": "retro",
+   "kind": "paper",
+   "venue": "The Oxford Handbook of Science Fiction (ed. Rob Latham)",
+   "source_url": "",
+   "idea_en": "Defines retrofuturism as nostalgia for past visions of the future and steampunk as one of its forms.",
+   "idea_zh": "把复古未来主义界定为对“过去的未来图景”的怀旧，蒸汽朋克是其形式之一。",
+   "concept": "retrofuturism",
+   "concept_zh": "复古未来主义",
+   "paper": {
+    "doi": "10.1093/oxfordhb/9780199838844.013.0034",
+    "arxiv": "",
+    "venue": "The Oxford Handbook of Science Fiction (ed. Rob Latham)",
+    "title": "Retrofuturism and Steampunk",
+    "url": "https://doi.org/10.1093/oxfordhb/9780199838844.013.0034"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "wilson-2007-where-s-my-jetpack",
+   "title": "Where's My Jetpack? A Guide to the Amazing Science Fiction Future that Never Arrived",
+   "year": 2007,
+   "authors": "Daniel H. Wilson",
+   "field": "futurisms",
+   "sub": "retro",
+   "kind": "book",
+   "venue": "Bloomsbury",
+   "source_url": "https://openlibrary.org/works/OL5823317W",
+   "idea_en": "A tongue-in-cheek audit of the promised future, from jetpacks to moon bases, checking which ones were built.",
+   "idea_zh": "一份半开玩笑的未来“验收报告”：从喷气背包到月球基地，看看哪些真的造出来了。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/1469105-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Where's My Jetpack? A Guide to the Amazing Science Fiction Future that Never Arrived (2007)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL5823317W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "herwig-2015-soviet-bus-stops",
+   "title": "Soviet Bus Stops",
+   "year": 2015,
+   "authors": "Christopher Herwig",
+   "field": "futurisms",
+   "sub": "retro",
+   "kind": "book",
+   "venue": "FUEL Publishing",
+   "source_url": "https://openlibrary.org/works/OL20014053W",
+   "idea_en": "Photographs of extravagant bus shelters across the former USSR: local Space Age modernism found along empty roads.",
+   "idea_zh": "前苏联各地奢华公交车站的照片：空旷道路边的地方性太空时代现代主义。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/12868489-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Soviet Bus Stops (2015)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20014053W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "loewy-1938-pennsylvania-railroad-class-s1",
+   "title": "Pennsylvania Railroad class S1",
+   "year": 1938,
+   "authors": "Raymond Loewy, Pennsylvania Railroad",
+   "field": "futurisms",
+   "sub": "retro",
+   "kind": "artefact",
+   "venue": "shown at the New York World's Fair, 1939–40",
+   "source_url": "",
+   "idea_en": "Loewy's bullet-nosed shrouded locomotive, run on rollers at the 1939 World's Fair: streamlining as the look of tomorrow.",
+   "idea_zh": "Loewy 设计的子弹头流线型机车，在 1939 年世博会上于滚轮上空转：流线型成了“明天”的样子。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "chrysler-1963-chrysler-turbine-car",
+   "title": "Chrysler Turbine Car",
+   "year": 1963,
+   "authors": "Chrysler, Elwood Engel",
+   "field": "futurisms",
+   "sub": "retro",
+   "kind": "artefact",
+   "venue": "Chrysler Corporation",
+   "source_url": "",
+   "idea_en": "Fifty-five jet-turbine cars lent to American families in 1963–66, then mostly crushed: a road not taken.",
+   "idea_zh": "1963 至 1966 年间借给美国家庭试用的 55 辆燃气涡轮汽车，随后大多被压毁：一条没走的路。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "chaubin-2011-cccp-cosmic-communist-constructions",
+   "title": "CCCP: Cosmic Communist Constructions Photographed",
+   "year": 2011,
+   "authors": "Frédéric Chaubin",
+   "field": "futurisms",
+   "sub": "retro",
+   "kind": "book",
+   "venue": "Taschen",
+   "source_url": "",
+   "idea_en": "Photographs of ninety late-Soviet buildings shaped like spaceships and satellites, from Tbilisi to Kyiv.",
+   "idea_zh": "九十座形如飞船与卫星的苏联晚期建筑的照片，从第比利斯到基辅。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "stevens-1982-rocketeer",
+   "title": "The Rocketeer",
+   "year": 1982,
+   "authors": "Dave Stevens",
+   "field": "futurisms",
+   "sub": "retro",
+   "kind": "fiction",
+   "venue": "Pacific Comics",
+   "source_url": "",
+   "idea_en": "A 1930s stunt pilot finds a rocket pack: the comic that started the retro-pulp revival of the 1980s.",
+   "idea_zh": "1930 年代的特技飞行员捡到一个火箭背包：开启 1980 年代复古低俗冒险复兴的漫画。",
+   "also": [
+    "sflit"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "conran-2004-sky-captain-world-tomorrow",
+   "title": "Sky Captain and the World of Tomorrow",
+   "year": 2004,
+   "authors": "Kerry Conran",
+   "field": "futurisms",
+   "sub": "retro",
+   "kind": "film",
+   "venue": "Paramount Pictures",
+   "source_url": "",
+   "idea_en": "Zeppelins, giant robots and a 1939 New York shot almost wholly against blue screen: dieselpunk on the big screen.",
+   "idea_zh": "齐柏林飞艇、巨型机器人与 1939 年的纽约，几乎全部在蓝幕前拍摄：大银幕上的柴油朋克。",
+   "also": [
+    "screen"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=5D-aYfrthJc",
+    "credit": "Rotten Tomatoes Classic Trailers"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "gullichsen-1991-bonk-business",
+   "title": "Bonk Business",
+   "year": 1991,
+   "authors": "Alvar Gullichsen",
+   "field": "futurisms",
+   "sub": "retro",
+   "kind": "project",
+   "venue": "Bonk Museum, Uusikaupunki, Finland",
+   "source_url": "",
+   "idea_en": "A fictional Finnish industrial empire whose absurd 'cosmic machines' are shown as museum relics: retrofuturism as corporate satire.",
+   "idea_zh": "一个虚构的芬兰工业帝国，其荒诞的“宇宙机器”以博物馆遗物的形式展出：作为企业讽刺的复古未来主义。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "killjoy-2007-steampunk-magazine",
+   "title": "SteamPunk Magazine",
+   "year": 2007,
+   "authors": "Margaret Killjoy (ed.)",
+   "field": "futurisms",
+   "sub": "retro",
+   "kind": "journal",
+   "venue": "Strangers in a Tangled Wilderness",
+   "source_url": "https://web.archive.org/web/20261017204502/https://steampunkmagazine.com/",
+   "idea_en": "A free anarchist zine that cast steampunk as DIY, anti-consumerist making rather than costume.",
+   "idea_zh": "一份免费的无政府主义杂志，把蒸汽朋克定义为 DIY、反消费主义的动手制作，而非装扮。",
+   "status": "other",
+   "images": [],
+   "verified": "wayback 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "consumer-aesthetics-2017-frutiger-aero",
+   "title": "Frutiger Aero",
+   "year": 2017,
+   "authors": "Consumer Aesthetics Research Institute (CARI)",
+   "field": "futurisms",
+   "sub": "retro",
+   "kind": "project",
+   "venue": "cari.institute",
+   "source_url": "https://cari.institute/aesthetics/frutiger-aero",
+   "idea_en": "The glossy aqua-and-bubble look of 2004–2013 interfaces, named by CARI and now remembered as a lost optimistic future.",
+   "idea_zh": "2004 至 2013 年界面里光亮的水蓝与气泡风格，由 CARI 命名，如今被当作失落的乐观未来来怀念。",
+   "concept": "Frutiger Aero",
+   "concept_zh": "Frutiger Aero",
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "CARI | Aesthetic | Frutiger Aero",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "jeter-1987-letter-locus-coining-steampunk",
+   "title": "Letter to Locus (coining 'steampunk')",
+   "year": 1987,
+   "authors": "K. W. Jeter",
+   "field": "futurisms",
+   "sub": "retro",
+   "kind": "essay",
+   "venue": "Locus 315, April 1987",
+   "source_url": "",
+   "idea_en": "Jeter jokingly calls the Victorian fantasies of himself, Tim Powers and James Blaylock 'steampunks', after cyberpunk.",
+   "idea_zh": "Jeter 仿照“赛博朋克”，戏称他自己、Tim Powers 与 James Blaylock 的维多利亚式幻想为“蒸汽朋克”。",
+   "concept": "steampunk",
+   "concept_zh": "蒸汽朋克",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "vandermeer-2011-steampunk-bible",
+   "title": "The Steampunk Bible",
+   "year": 2011,
+   "authors": "Jeff VanderMeer, S. J. Chambers",
+   "field": "futurisms",
+   "sub": "retro",
+   "kind": "book",
+   "venue": "Abrams Image",
+   "source_url": "https://openlibrary.org/works/OL15520710W",
+   "idea_en": "An illustrated history of steampunk from Verne and Wells to makers, fashion and conventions.",
+   "idea_zh": "图解蒸汽朋克史：从凡尔纳、威尔斯到创客、时装与同好大会。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/7143114-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Steampunk Bible (2011)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL15520710W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "difilippo-1996-ribofunk",
+   "title": "Ribofunk",
+   "year": 1996,
+   "authors": "Paul Di Filippo",
+   "field": "futurisms",
+   "sub": "retro",
+   "kind": "fiction",
+   "venue": "Four Walls Eight Windows",
+   "source_url": "https://openlibrary.org/works/OL1831245W",
+   "idea_en": "Linked stories of a genetically engineered America, named to replace cyberpunk's silicon with the ribosome.",
+   "idea_zh": "一组相互关联的小说，写基因工程化的美国；书名意在以核糖体取代赛博朋克的硅。",
+   "also": [
+    "sflit"
+   ],
+   "lenses": [
+    "bio"
+   ],
+   "concept": "ribofunk / biopunk",
+   "concept_zh": "核糖朋克 / 生物朋克",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/811782-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Ribofunk (1996)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1831245W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "williams-2011-combined-uneven-apocalypse",
+   "title": "Combined and Uneven Apocalypse",
+   "year": 2011,
+   "authors": "Evan Calder Williams",
+   "field": "futurisms",
+   "sub": "retro",
+   "kind": "book",
+   "venue": "Zero Books",
+   "source_url": "https://openlibrary.org/works/OL17522708W",
+   "idea_en": "Reads post-apocalyptic film and fiction through Marxism and names 'salvagepunk': building from the wreckage of capitalism.",
+   "idea_zh": "以马克思主义解读末日后电影与小说，并提出“拾荒朋克”：在资本主义的残骸中建造。",
+   "concept": "salvagepunk",
+   "concept_zh": "拾荒朋克",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/7747109-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Combined and Uneven Apocalypse (2011)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL17522708W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "liu-2015-grace-kings",
+   "title": "The Grace of Kings",
+   "year": 2015,
+   "authors": "Ken Liu",
+   "field": "futurisms",
+   "sub": "retro",
+   "kind": "fiction",
+   "venue": "Saga Press",
+   "source_url": "https://openlibrary.org/works/OL19831623W",
+   "idea_en": "An epic fantasy drawn from the Chu–Han contention, for which Liu coined 'silkpunk': technology from East Asian antiquity.",
+   "idea_zh": "取材楚汉相争的史诗奇幻；刘宇昆为它造出“丝绸朋克”一词：来自东亚古代的技术美学。",
+   "also": [
+    "sflit"
+   ],
+   "lenses": [
+    "chinese"
+   ],
+   "concept": "silkpunk",
+   "concept_zh": "丝绸朋克",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8624121-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Grace of Kings (2001)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19831623W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "The Grace of Kings (The Dandelion Dynasty)",
+     "authors": [
+      "Ken Liu"
+     ],
+     "year": 2001,
+     "url": "https://openlibrary.org/works/OL19831623W"
+    },
+    "wiki": null
+   }
   },
   {
    "id": "flynn-2014-solarpunk-notes-toward-manifesto",
@@ -1222,7 +2024,7 @@
      "source": "https://hieroglyph.asu.edu/2014/09/solarpunk-notes-toward-a-manifesto/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "kelly-2011-protopia",
@@ -1244,7 +2046,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "page 2026-12-18",
+   "verified": "page 2026-12-21",
    "_check": {
     "page_title": "The Technium: Protopia",
     "ol": null,
@@ -1273,7 +2075,7 @@
    ],
    "status": "other",
    "images": [],
-   "verified": "curator 2026-12-18",
+   "verified": "curator 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1308,7 +2110,7 @@
      "source": "https://protopianprize.com/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "rowland-2017-hopepunk",
@@ -1329,7 +2131,7 @@
     "classic"
    ],
    "images": [],
-   "verified": "wikipedia 2026-12-18",
+   "verified": "wikipedia 2026-12-21",
    "_check": {
     "page_title": null,
     "ol": null,
@@ -1371,7 +2173,7 @@
      "source": "https://openlibrary.org/works/OL12011785W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "hopkins-2019-from-what-is-what",
@@ -1401,7 +2203,7 @@
      "source": "https://openlibrary.org/works/OL20934860W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "future-life-2022-fli-worldbuilding-competition",
@@ -1434,7 +2236,7 @@
      "source": "https://worldbuild.ai/"
     }
    ],
-   "verified": "page 2026-12-18"
+   "verified": "page 2026-12-21"
   },
   {
    "id": "wagner-2015-sunvault-stories-solarpunk-eco",
@@ -1461,7 +2263,7 @@
      "source": "https://openlibrary.org/works/OL19331983W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
   },
   {
    "id": "lodiribeiro-2012-solarpunk-historias-ecologicas-e",
@@ -1488,7 +2290,680 @@
      "source": "https://openlibrary.org/works/OL19924696W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "bees-2008-from-steampunk-solarpunk",
+   "title": "From Steampunk to Solarpunk",
+   "year": 2008,
+   "authors": "Republic of the Bees",
+   "field": "futurisms",
+   "sub": "hopeful",
+   "kind": "essay",
+   "venue": "Republic of the Bees (blog), 27 May 2008",
+   "source_url": "https://republicofthebees.wordpress.com/2008/05/27/from-steampunk-to-solarpunk/",
+   "idea_en": "The earliest known use of 'solarpunk': a blog post asking what a renewable-energy counterpart to steampunk would look like.",
+   "idea_zh": "“太阳朋克”一词已知最早的用法：一篇博客追问，与蒸汽朋克相对应的可再生能源美学会是什么样子。",
+   "lenses": [
+    "ecology"
+   ],
+   "concept": "solarpunk",
+   "concept_zh": "太阳朋克",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "http://commonknowledge.files.wordpress.com/2008/05/mv_beluga_skysails_16001.jpg?w=300",
+     "kind": "og",
+     "credit": "© Republic of the Bees",
+     "licence": "© Republic of the Bees, from the project page",
+     "source": "https://republicofthebees.wordpress.com/2008/05/27/from-steampunk-to-solarpunk/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "design-2019-solarpunk-manifesto",
+   "title": "A Solarpunk Manifesto",
+   "year": 2019,
+   "authors": "ReDes – Regenerative Design",
+   "field": "futurisms",
+   "sub": "hopeful",
+   "kind": "essay",
+   "venue": "re-des.org",
+   "source_url": "https://www.re-des.org/a-solarpunk-manifesto/",
+   "idea_en": "Twenty-odd points defining solarpunk as a movement of speculative fiction, art, fashion and activism for an attainable, regenerative future.",
+   "idea_zh": "二十余条宣言，把太阳朋克界定为推动可实现的、再生性未来的推想小说、艺术、时尚与行动主义运动。",
+   "modes": [
+    "imagining",
+    "enacting"
+   ],
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://i.creativecommons.org/l/by-sa/4.0/88x31.png",
+     "kind": "og",
+     "credit": "© re-des.org",
+     "licence": "© re-des.org, from the project page",
+     "source": "https://re-des.org/a-solarpunk-manifesto/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "ulibarri-2018-glass-gardens-solarpunk-summers",
+   "title": "Glass and Gardens: Solarpunk Summers",
+   "year": 2018,
+   "authors": "Sarena Ulibarri (ed.)",
+   "field": "futurisms",
+   "sub": "hopeful",
+   "kind": "book",
+   "venue": "World Weaver Press",
+   "source_url": "https://openlibrary.org/works/OL20756828W",
+   "idea_en": "Seventeen solarpunk stories of community energy and repair, the first of the World Weaver Press series.",
+   "idea_zh": "十七篇关于社区能源与修复的太阳朋克小说，World Weaver Press 系列的第一部。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/11600792-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Glass and Gardens: Solarpunk Summers (2018)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20756828W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "rupprecht-2021-multispecies-cities-solarpunk-urban",
+   "title": "Multispecies Cities: Solarpunk Urban Futures",
+   "year": 2021,
+   "authors": "Christoph Rupprecht, Deborah Cleland, Norie Tamura, Rajat Chaudhuri, Sarena Ulibarri (eds.)",
+   "field": "futurisms",
+   "sub": "hopeful",
+   "kind": "book",
+   "venue": "World Weaver Press",
+   "source_url": "",
+   "idea_en": "Solarpunk stories from the Asia-Pacific in which cities are shared with animals, plants and spirits.",
+   "idea_zh": "来自亚太地区的太阳朋克小说：城市与动物、植物和精灵共享。",
+   "lenses": [
+    "ecology",
+    "city"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "nortonkertson-2022-solarpunk-magazine",
+   "title": "Solarpunk Magazine",
+   "year": 2022,
+   "authors": "Justine Norton-Kertson, Andrew Dana Hudson et al.",
+   "field": "futurisms",
+   "sub": "hopeful",
+   "kind": "journal",
+   "venue": "solarpunkmagazine.com",
+   "source_url": "https://solarpunkmagazine.com/",
+   "idea_en": "A bimonthly magazine of solarpunk fiction, poetry and essays, launched by crowdfunding with the motto 'Demand utopia'.",
+   "idea_zh": "双月刊，刊登太阳朋克小说、诗歌与随笔，靠众筹创办，口号是“要求乌托邦”。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://i0.wp.com/solarpunkmagazine.com/wp-content/uploads/2021/09/copy-of-add-a-heading-5.png?fit=1200%2C675&ssl=1",
+     "kind": "og",
+     "credit": "© Solarpunk Magazine",
+     "licence": "© Solarpunk Magazine, from the project page",
+     "source": "https://solarpunkmagazine.com/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "chobani-2021-dear-alice",
+   "title": "Dear Alice",
+   "year": 2021,
+   "authors": "Chobani; The Line Animation",
+   "field": "futurisms",
+   "sub": "hopeful",
+   "kind": "video",
+   "venue": "Chobani",
+   "source_url": "",
+   "idea_en": "An animated advert of a pastoral solarpunk farm-future, widely shared as the genre's best-known image and debated as greenwashing.",
+   "idea_zh": "一支描绘田园式太阳朋克农场未来的动画广告，被广泛转发为该类型最知名的影像，也被批评为“漂绿”。",
+   "lenses": [
+    "ecology",
+    "business"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=MS-sJQkr0H4",
+    "credit": "Chobani"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "boeri-2014-bosco-verticale",
+   "title": "Bosco Verticale",
+   "year": 2014,
+   "authors": "Stefano Boeri, Boeri Studio",
+   "field": "futurisms",
+   "sub": "hopeful",
+   "kind": "artefact",
+   "venue": "Porta Nuova, Milan",
+   "source_url": "https://en.wikipedia.org/wiki/Bosco_Verticale",
+   "idea_en": "Two Milan residential towers planted with hundreds of trees, often borrowed as the picture of a solarpunk city.",
+   "idea_zh": "米兰两座种满数百棵树的住宅塔楼，常被借用为太阳朋克城市的样子。",
+   "lenses": [
+    "ecology",
+    "city"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Bosco Verticale",
+     "year": 2014,
+     "description": "Skyscraper complex in Milan, Italy"
+    }
+   }
+  },
+  {
+   "id": "associates-2012-gardens-by-bay",
+   "title": "Gardens by the Bay",
+   "year": 2012,
+   "authors": "Grant Associates, Wilkinson Eyre (Singapore National Parks Board)",
+   "field": "futurisms",
+   "sub": "hopeful",
+   "kind": "artefact",
+   "venue": "Marina Bay, Singapore",
+   "source_url": "https://en.wikipedia.org/wiki/Gardens_by_the_Bay",
+   "idea_en": "Steel 'supertrees' and cooled conservatories on reclaimed land: a state's image of a green, high-tech future.",
+   "idea_zh": "填海地上的钢结构“超级树”与降温温室：一个国家关于绿色高科技未来的形象。",
+   "lenses": [
+    "ecology",
+    "city"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg/1280px-Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg",
+     "kind": "photo",
+     "credit": "Shiny Things.",
+     "licence": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Supertree_Grove,_Gardens_by_the_Bay,_Singapore_-_20120712-02.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "callebaut-2008-lilypad-floating-ecopolis-climate",
+   "title": "Lilypad: A Floating Ecopolis for Climate Refugees",
+   "year": 2008,
+   "authors": "Vincent Callebaut",
+   "field": "futurisms",
+   "sub": "hopeful",
+   "kind": "project",
+   "venue": "Vincent Callebaut Architectures",
+   "source_url": "https://vincent.callebaut.org/object/080523_lilypad/lilypad/projects",
+   "idea_en": "A floating city shaped like a water-lily for 50,000 climate refugees: the eco-futurist rendering as a genre.",
+   "idea_zh": "一座睡莲形的漂浮城市，可容纳五万名气候难民：生态未来主义效果图成了一种体裁。",
+   "lenses": [
+    "ecology",
+    "city"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://vincent.callebaut.org/static/projects/080523_lilypad/thumb/lilypad_pl000.jpg",
+     "kind": "og",
+     "credit": "© VINCENT CALLEBAUT ARCHITECTURES",
+     "licence": "© VINCENT CALLEBAUT ARCHITECTURES, from the project page",
+     "source": "https://vincent.callebaut.org/object/080523_lilypad/lilypad/projects"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "williams-2019-this-shining-confluence-magic",
+   "title": "'This Shining Confluence of Magic and Technology': Solarpunk, Energy Imaginaries, and the Infrastructures of Solarity",
+   "year": 2019,
+   "authors": "Rhys Williams",
+   "field": "futurisms",
+   "sub": "hopeful",
+   "kind": "paper",
+   "venue": "Open Library of Humanities 5(1)",
+   "source_url": "",
+   "idea_en": "Solarpunk as an energy imaginary: it asks what living with the sun's limits, not only its abundance, would change.",
+   "idea_zh": "把太阳朋克读作一种能源想象：追问与太阳的限度而不只是它的丰饶共处，会改变什么。",
+   "lenses": [
+    "ecology"
+   ],
+   "paper": {
+    "doi": "10.16995/olh.329",
+    "arxiv": "",
+    "venue": "Open Library of Humanities 5(1)",
+    "title": "'This Shining Confluence of Magic and Technology': Solarpunk, Energy Imaginaries, and the Infrastructures of Solarity",
+    "url": "https://doi.org/10.16995/olh.329"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kelly-2010-what-technology-wants",
+   "title": "What Technology Wants",
+   "year": 2010,
+   "authors": "Kevin Kelly",
+   "field": "futurisms",
+   "sub": "hopeful",
+   "kind": "book",
+   "venue": "Viking",
+   "source_url": "https://openlibrary.org/works/OL16327712W",
+   "idea_en": "Technology as a seventh kingdom of life, 'the technium', with its own tendencies; the book behind Kelly's protopia.",
+   "idea_zh": "技术是生命的第七个王国，“技术元素”有自己的倾向；Kelly“进托邦”观念背后的书。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/7879988-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of What Technology Wants (2010)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL16327712W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-21"
+  },
+  {
+   "id": "cottonbarratt-2015-existential-risk-existential-hope",
+   "title": "Existential Risk and Existential Hope: Definitions",
+   "year": 2015,
+   "authors": "Owen Cotton-Barratt, Toby Ord",
+   "field": "futurisms",
+   "sub": "hopeful",
+   "kind": "paper",
+   "venue": "Future of Humanity Institute Technical Report 2015-1",
+   "source_url": "https://web.archive.org/web/20250717120313/https://www.fhi.ox.ac.uk/Existential-risk-and-existential-hope.pdf",
+   "idea_en": "Pairs existential risk with its opposite, 'existential hope': the chance of an event that greatly raises the expected value of the future.",
+   "idea_zh": "为“生存风险”配上它的反面“生存希望”：某个事件大幅提高未来期望价值的可能。",
+   "also": [
+    "planetary"
+   ],
+   "concept": "existential hope",
+   "concept_zh": "生存希望",
+   "status": "other",
+   "images": [],
+   "verified": "wayback, page 2026-12-21",
+   "_check": {
+    "page_title": "Wayback Machine",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "foresight-2021-existential-hope",
+   "title": "Existential Hope",
+   "year": 2021,
+   "authors": "Foresight Institute",
+   "field": "futurisms",
+   "sub": "hopeful",
+   "kind": "project",
+   "venue": "existentialhope.com",
+   "source_url": "https://www.existentialhope.com/",
+   "idea_en": "Foresight Institute's programme of podcasts, worldbuilding and grants that asks scientists to describe the futures they would like.",
+   "idea_zh": "Foresight Institute 的项目，以播客、世界构建与资助请科学家描述他们想要的未来。",
+   "modes": [
+    "imagining"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://cdn.prod.website-files.com/623dfa0be39a60e2211baff8/68a4146bed22d8f803f2335c_aipathwaysstar.png",
+     "kind": "og",
+     "credit": "© existentialhope.com",
+     "licence": "© existentialhope.com, from the project page",
+     "source": "https://www.existentialhope.com/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "deutsch-2011-beginning-infinity-explanations-that",
+   "title": "The Beginning of Infinity: Explanations That Transform the World",
+   "year": 2011,
+   "authors": "David Deutsch",
+   "field": "futurisms",
+   "sub": "hopeful",
+   "kind": "book",
+   "venue": "Allen Lane",
+   "source_url": "https://openlibrary.org/works/OL4325174W",
+   "idea_en": "Good explanations make progress unbounded: a physicist's case that problems are soluble and optimism is rational.",
+   "idea_zh": "好的解释让进步没有上限：一位物理学家论证问题都可以解决、乐观是理性的。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8622269-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Beginning of Infinity: Explanations That Transform the World (2008)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL4325174W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "The Beginning of Infinity",
+     "authors": [
+      "David Deutsch"
+     ],
+     "year": 2008,
+     "url": "https://openlibrary.org/works/OL4325174W"
+    },
+    "wiki": {
+     "title": "The Beginning of Infinity",
+     "year": 2011,
+     "description": "2011 book by David Deutsch"
+    }
+   }
+  },
+  {
+   "id": "ridley-2010-rational-optimist-how-prosperity",
+   "title": "The Rational Optimist: How Prosperity Evolves",
+   "year": 2010,
+   "authors": "Matt Ridley",
+   "field": "futurisms",
+   "sub": "hopeful",
+   "kind": "book",
+   "venue": "Fourth Estate",
+   "source_url": "https://openlibrary.org/works/OL14928967W",
+   "idea_en": "Trade and specialisation as the engine of human progress, and a case against environmental and economic pessimism.",
+   "idea_zh": "贸易与分工是人类进步的引擎，并以此反驳环境与经济上的悲观论。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/7024445-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Rational Optimist: How Prosperity Evolves (2010)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL14928967W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-21"
+  },
+  {
+   "id": "roser-2011-our-world-data",
+   "title": "Our World in Data",
+   "year": 2011,
+   "authors": "Max Roser et al.",
+   "field": "futurisms",
+   "sub": "hopeful",
+   "kind": "project",
+   "venue": "University of Oxford / Global Change Data Lab",
+   "source_url": "https://ourworldindata.org/",
+   "idea_en": "Open charts of long-run data on poverty, health, energy and emissions, used to argue that the world can be made much better.",
+   "idea_zh": "关于贫困、健康、能源与排放的长期开放数据图表，常被用来说明世界可以变得更好。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page, wikipedia 2026-12-21",
+   "_check": {
+    "page_title": "Our World in Data",
+    "ol": null,
+    "wiki": {
+     "title": "Our World in Data",
+     "year": 2011,
+     "description": "Website that presents data and statistics of socially relevant topics"
+    }
+   }
+  },
+  {
+   "id": "pinker-2018-enlightenment-now-case-reason",
+   "title": "Enlightenment Now: The Case for Reason, Science, Humanism, and Progress",
+   "year": 2018,
+   "authors": "Steven Pinker",
+   "field": "futurisms",
+   "sub": "hopeful",
+   "kind": "book",
+   "venue": "Viking",
+   "source_url": "",
+   "idea_en": "Charts of falling poverty, violence and disease as evidence for progress; criticised for its reading of history and of the Enlightenment.",
+   "idea_zh": "以贫困、暴力与疾病下降的图表证明进步；也因其对历史与启蒙运动的解读而受到批评。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "rosling-2018-factfulness-ten-reasons-we",
+   "title": "Factfulness: Ten Reasons We're Wrong About the World – and Why Things Are Better Than You Think",
+   "year": 2018,
+   "authors": "Hans Rosling, Ola Rosling, Anna Rosling Rönnlund",
+   "field": "futurisms",
+   "sub": "hopeful",
+   "kind": "book",
+   "venue": "Flatiron Books",
+   "source_url": "",
+   "idea_en": "Ten instincts that make people think the world is worse than the data show, from Gapminder's public-health statisticians.",
+   "idea_zh": "Gapminder 的公共卫生统计学家列出十种直觉，让人以为世界比数据显示的更糟。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "collison-2019-we-need-new-science",
+   "title": "We Need a New Science of Progress",
+   "year": 2019,
+   "authors": "Patrick Collison, Tyler Cowen",
+   "field": "futurisms",
+   "sub": "hopeful",
+   "kind": "essay",
+   "venue": "The Atlantic, 30 July 2019",
+   "source_url": "https://www.theatlantic.com/science/archive/2019/07/we-need-new-science-progress/594946/",
+   "idea_en": "Calls for 'progress studies', a field to explain why some places and times advance faster, and how to speed them up.",
+   "idea_zh": "呼吁建立“进步研究”：解释为什么某些地方与时代进步更快，以及如何加快它。",
+   "lenses": [
+    "policy"
+   ],
+   "concept": "progress studies",
+   "concept_zh": "进步研究",
+   "status": "other",
+   "images": [],
+   "verified": "page(bot-wall) 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "crawford-2017-roots-progress",
+   "title": "The Roots of Progress",
+   "year": 2017,
+   "authors": "Jason Crawford",
+   "field": "futurisms",
+   "sub": "hopeful",
+   "kind": "project",
+   "venue": "rootsofprogress.org",
+   "source_url": "https://rootsofprogress.org/",
+   "idea_en": "A blog turned institute that tells the history of technology as a story of progress and trains writers of the 'progress movement'.",
+   "idea_zh": "从博客发展成研究所，把技术史讲成进步的故事，并培养“进步运动”的写作者。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://rootsofprogress.org/wp-content/uploads/2024/06/ROP7594_Sharecard_2.jpg",
+     "kind": "og",
+     "credit": "© Roots of Progress Institute",
+     "licence": "© Roots of Progress Institute, from the project page",
+     "source": "https://rootsofprogress.org/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "klein-2025-abundance",
+   "title": "Abundance",
+   "year": 2025,
+   "authors": "Ezra Klein, Derek Thompson",
+   "field": "futurisms",
+   "sub": "hopeful",
+   "kind": "book",
+   "venue": "Avid Reader Press",
+   "source_url": "",
+   "idea_en": "American liberals blocked their own future with rules against building; an agenda for housing, energy and science 'abundance'.",
+   "idea_zh": "美国自由派用阻碍建设的规则堵住了自己的未来；一份关于住房、能源与科学“丰裕”的议程。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "figueres-2020-future-we-choose-surviving",
+   "title": "The Future We Choose: Surviving the Climate Crisis",
+   "year": 2020,
+   "authors": "Christiana Figueres, Tom Rivett-Carnac",
+   "field": "futurisms",
+   "sub": "hopeful",
+   "kind": "book",
+   "venue": "Knopf",
+   "source_url": "",
+   "idea_en": "Two architects of the Paris Agreement contrast a 2050 of failure with one of success and argue for 'stubborn optimism'.",
+   "idea_zh": "《巴黎协定》的两位推手对比失败与成功的两种 2050 年，主张“顽强的乐观”。",
+   "lenses": [
+    "ecology",
+    "policy"
+   ],
+   "concept": "stubborn optimism",
+   "concept_zh": "顽强的乐观",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "ritchie-2024-not-end-world-how",
+   "title": "Not the End of the World: How We Can Be the First Generation to Build a Sustainable Planet",
+   "year": 2024,
+   "authors": "Hannah Ritchie",
+   "field": "futurisms",
+   "sub": "hopeful",
+   "kind": "book",
+   "venue": "Chatto & Windus / Little, Brown",
+   "source_url": "",
+   "idea_en": "An Our World in Data scientist argues from the numbers against climate doom, while keeping the problems in view.",
+   "idea_zh": "Our World in Data 的数据科学家用数字反驳气候末日论，同时不回避问题。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "ulibarri-2020-glass-gardens-solarpunk-winters",
+   "title": "Glass and Gardens: Solarpunk Winters",
+   "year": 2020,
+   "authors": "Sarena Ulibarri (ed.)",
+   "field": "futurisms",
+   "sub": "hopeful",
+   "kind": "book",
+   "venue": "World Weaver Press",
+   "source_url": "",
+   "idea_en": "The second World Weaver solarpunk anthology, set in cold climates where renewable futures must survive winter.",
+   "idea_zh": "World Weaver 的第二部太阳朋克选集，故事设定在寒冷地带，可再生的未来必须熬过冬天。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "bird-2015-tomorrowland",
+   "title": "Tomorrowland",
+   "year": 2015,
+   "authors": "Brad Bird",
+   "field": "futurisms",
+   "sub": "hopeful",
+   "kind": "film",
+   "venue": "Walt Disney Pictures",
+   "source_url": "",
+   "idea_en": "A Disney film that blames dystopian pessimism for a doomed future and sends a teenager to a hidden city of 1960s-style optimism.",
+   "idea_zh": "迪士尼电影：把注定毁灭的未来归咎于反乌托邦式的悲观，让少女前往一座隐藏的 1960 年代式乐观之城。",
+   "also": [
+    "screen"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=GaJvqq8t4q8",
+    "credit": "Disney"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
   },
   {
    "id": "hayles-1999-how-we-became-posthuman",
@@ -1521,11 +2996,2865 @@
      "source": "https://openlibrary.org/works/OL1950416W"
     }
    ],
-   "verified": "openlibrary 2026-12-18"
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "huxley-1957-transhumanism",
+   "title": "Transhumanism",
+   "year": 1957,
+   "authors": "Julian Huxley",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "essay",
+   "venue": "New Bottles for New Wine, Chatto & Windus, London",
+   "source_url": "",
+   "idea_en": "The human species can transcend itself by science, 'man remaining man, but transcending himself': the essay that made the word current.",
+   "idea_zh": "人类物种可以借助科学超越自身，“人仍然是人，但超越了自己”：让这个词流行起来的文章。",
+   "lenses": [
+    "bio"
+   ],
+   "concept": "transhumanism",
+   "concept_zh": "超人类主义",
+   "description": "A chapter of Huxley's essay collection New Bottles for New Wine. Huxley, a biologist, first director-general of UNESCO and a long-time officer of the British Eugenics Society, proposed 'transhumanism' as a belief that humanity could deliberately improve its own nature. Historians later found earlier uses of the word, notably by the Canadian philosopher W. D. Lighthall in 1940.",
+   "description_zh": "出自 Huxley 的文集《新瓶装新酒》。生物学家 Huxley 是联合国教科文组织首任总干事，也长期担任英国优生学会的负责人；他提出“超人类主义”，相信人类可以有意识地改良自身的本性。史学家后来找到了这个词更早的用法，尤其是加拿大哲学家 W. D. Lighthall 在 1940 年的用法。",
+   "note": "Huxley's transhumanism grew out of his eugenics; the link is described here as history, as his critics and biographers describe it.",
+   "note_zh": "Huxley 的超人类主义出自他的优生学主张；此处按其批评者与传记作者的叙述作为历史收录。",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "harrison-2015-history-transhumanism",
+   "title": "The History of 'Transhumanism'",
+   "year": 2015,
+   "authors": "Peter Harrison, Joseph Wolyniak",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "paper",
+   "venue": "Notes and Queries 62(3)",
+   "source_url": "",
+   "idea_en": "Traces 'transhumanism' before Huxley, to W. D. Lighthall's 1940 paper and the theological 'transhuman' of earlier centuries.",
+   "idea_zh": "追溯 Huxley 之前的“超人类主义”：W. D. Lighthall 1940 年的论文，以及更早几个世纪神学中的“超人”。",
+   "paper": {
+    "doi": "10.1093/notesj/gjv080",
+    "arxiv": "",
+    "venue": "Notes and Queries 62(3)",
+    "title": "The History of 'Transhumanism'",
+    "url": "https://doi.org/10.1093/notesj/gjv080"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "ettinger-1962-prospect-immortality",
+   "title": "The Prospect of Immortality",
+   "year": 1962,
+   "authors": "Robert C. W. Ettinger",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "book",
+   "venue": "privately printed 1962; Doubleday 1964",
+   "source_url": "",
+   "idea_en": "Freeze the dead now and let future medicine revive them: the book that founded cryonics.",
+   "idea_zh": "现在把死者冷冻起来，让未来的医学来复活他们：开创人体冷冻的书。",
+   "lenses": [
+    "bio"
+   ],
+   "concept": "cryonics",
+   "concept_zh": "人体冷冻",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "fm2030-1973-up-wingers-futurist-manifesto",
+   "title": "Up-Wingers: A Futurist Manifesto",
+   "year": 1973,
+   "authors": "FM-2030 (F. M. Esfandiary)",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "book",
+   "venue": "John Day, New York",
+   "source_url": "",
+   "idea_en": "Neither left nor right but 'up': a manifesto for leaving biology, the family and the planet behind.",
+   "idea_zh": "不左不右，而是“向上”：一份要把生物学、家庭与地球都抛在身后的宣言。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "fm2030-1989-are-you-transhuman",
+   "title": "Are You a Transhuman?",
+   "year": 1989,
+   "authors": "FM-2030",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "book",
+   "venue": "Warner Books",
+   "source_url": "",
+   "idea_en": "A quiz-like guide to the 'transhuman', a person in transition to the posthuman, from the futurist who renamed himself after the year 2030.",
+   "idea_zh": "以测验形式介绍“超人类”（向后人类过渡的人），作者是一位以 2030 年给自己改名的未来学家。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "more-1988-extropy-journal-transhumanist-thought",
+   "title": "Extropy: The Journal of Transhumanist Thought",
+   "year": 1988,
+   "authors": "Max More, Tom Morrow (eds.)",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "journal",
+   "venue": "Extropy Institute, Los Angeles",
+   "source_url": "https://en.wikipedia.org/wiki/Extropianism",
+   "idea_en": "The magazine of the Extropians, who set 'extropy' against entropy: boundless expansion, self-transformation and libertarian optimism.",
+   "idea_zh": "Extropian 们的杂志，以“外熵”对抗熵：无限扩张、自我改造与自由意志主义的乐观。",
+   "concept": "extropy",
+   "concept_zh": "外熵",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Extropianism",
+     "year": null,
+     "description": "Stance favoring continuous technological evolution and longer lifespans"
+    }
+   }
+  },
+  {
+   "id": "drexler-1986-engines-creation-coming-era",
+   "title": "Engines of Creation: The Coming Era of Nanotechnology",
+   "year": 1986,
+   "authors": "K. Eric Drexler",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "book",
+   "venue": "Anchor Press / Doubleday",
+   "source_url": "https://en.wikipedia.org/wiki/Engines_of_Creation",
+   "idea_en": "Molecular assemblers that build anything atom by atom, with the 'grey goo' warning: nanotechnology as a transhumanist promise.",
+   "idea_zh": "原子级组装一切的分子装配器，并附上“灰色黏质”警告：作为超人类主义承诺的纳米技术。",
+   "concept": "molecular nanotechnology",
+   "concept_zh": "分子纳米技术",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Engines of Creation",
+     "year": 1986,
+     "description": "1986 book written by K. Eric Drexler"
+    }
+   }
+  },
+  {
+   "id": "pearce-1995-hedonistic-imperative",
+   "title": "The Hedonistic Imperative",
+   "year": 1995,
+   "authors": "David Pearce",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "essay",
+   "venue": "hedweb.com",
+   "source_url": "https://www.hedweb.com/hedab.htm",
+   "idea_en": "An online manifesto to abolish suffering in all sentient life through genetic engineering and neurotechnology.",
+   "idea_zh": "一份网络宣言：用基因工程与神经技术消除一切有感生命的痛苦。",
+   "lenses": [
+    "bio"
+   ],
+   "concept": "abolitionism (suffering)",
+   "concept_zh": "废除痛苦主义",
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "The Hedonistic Imperative - Abstract",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "world-transhumanist-1998-transhumanist-declaration",
+   "title": "The Transhumanist Declaration",
+   "year": 1998,
+   "authors": "World Transhumanist Association (Nick Bostrom, David Pearce, Max More, Natasha Vita-More and others)",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "essay",
+   "venue": "World Transhumanist Association / Humanity+",
+   "source_url": "https://www.humanityplus.org/the-transhumanist-declaration",
+   "idea_en": "Eight points asserting a right to use technology to extend life, mind and body, signed at the founding of the World Transhumanist Association.",
+   "idea_zh": "八条声明主张用技术延长生命、拓展心智与身体的权利，签署于世界超人类主义协会成立之时。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/6109b761f3da84428b79da5c/4f057a41-7389-48ce-bb9d-6d74d620b6b7/humanityplusemail.png?format=1500w",
+     "kind": "og",
+     "credit": "© Humanity+",
+     "licence": "© Humanity+, from the project page",
+     "source": "https://www.humanityplus.org/the-transhumanist-declaration"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "bostrom-2005-history-transhumanist-thought",
+   "title": "A History of Transhumanist Thought",
+   "year": 2005,
+   "authors": "Nick Bostrom",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "paper",
+   "venue": "Journal of Evolution and Technology 14(1)",
+   "source_url": "https://jetpress.org/volume14/bostrom.html",
+   "idea_en": "A transhumanist's own genealogy of the movement, from the Epic of Gilgamesh and Condorcet to the Extropians and the WTA.",
+   "idea_zh": "超人类主义者自己写的运动谱系：从《吉尔伽美什》、孔多塞到 Extropian 与世界超人类主义协会。",
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "JET 14(1) - April 2005 - Bostrom - Transhumanist Thought",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "bostrom-2005-fable-dragon-tyrant",
+   "title": "The Fable of the Dragon-Tyrant",
+   "year": 2005,
+   "authors": "Nick Bostrom",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "paper",
+   "venue": "Journal of Medical Ethics 31(5)",
+   "source_url": "",
+   "idea_en": "A parable of a dragon that eats thousands each day, to argue that ageing is a disease society should fight, not accept.",
+   "idea_zh": "寓言里一条恶龙每天吞食成千上万的人，借以论证衰老是社会应当对抗而不是接受的疾病。",
+   "lenses": [
+    "bio"
+   ],
+   "paper": {
+    "doi": "10.1136/jme.2004.009035",
+    "arxiv": "",
+    "venue": "Journal of Medical Ethics 31(5)",
+    "title": "The Fable of the Dragon-Tyrant",
+    "url": "https://doi.org/10.1136/jme.2004.009035"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "hughes-2004-citizen-cyborg-why-democratic",
+   "title": "Citizen Cyborg: Why Democratic Societies Must Respond to the Redesigned Human of the Future",
+   "year": 2004,
+   "authors": "James Hughes",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "book",
+   "venue": "Westview Press",
+   "source_url": "",
+   "idea_en": "A 'democratic transhumanism' that ties enhancement to universal health care and civil rights, against the libertarian strand.",
+   "idea_zh": "主张“民主的超人类主义”，把增强技术与全民医疗和公民权利联系起来，反对自由意志主义一派。",
+   "lenses": [
+    "bio",
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "degrey-2007-ending-aging-rejuvenation-breakthroughs",
+   "title": "Ending Aging: The Rejuvenation Breakthroughs That Could Reverse Human Aging in Our Lifetime",
+   "year": 2007,
+   "authors": "Aubrey de Grey, Michael Rae",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "book",
+   "venue": "St. Martin's Press",
+   "source_url": "https://en.wikipedia.org/wiki/Ending_Aging",
+   "idea_en": "Ageing as seven kinds of damage that engineering could repair: the SENS programme for indefinite lifespans.",
+   "idea_zh": "把衰老看作七类可由工程修复的损伤：追求无限寿命的 SENS 计划。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Ending Aging",
+     "year": 2007,
+     "description": "2007 book by Aubrey de Grey and Michael Rae"
+    }
+   }
+  },
+  {
+   "id": "sandberg-2008-whole-brain-emulation-roadmap",
+   "title": "Whole Brain Emulation: A Roadmap",
+   "year": 2008,
+   "authors": "Anders Sandberg, Nick Bostrom",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "paper",
+   "venue": "Future of Humanity Institute Technical Report 2008-3",
+   "source_url": "https://web.archive.org/web/20250808153200/https://www.fhi.ox.ac.uk/brain-emulation-roadmap-report.pdf",
+   "idea_en": "What it would take to scan and simulate a human brain: the technical roadmap of 'mind uploading'.",
+   "idea_zh": "扫描并模拟人脑需要什么：“心智上传”的技术路线图。",
+   "concept": "whole brain emulation",
+   "concept_zh": "全脑仿真",
+   "status": "other",
+   "images": [],
+   "verified": "wayback, page 2026-12-21",
+   "_check": {
+    "page_title": "Wayback Machine",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "robotics-2010-bina48",
+   "title": "BINA48",
+   "year": 2010,
+   "authors": "Hanson Robotics, Terasem Movement Foundation (Martine Rothblatt)",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "artefact",
+   "venue": "Terasem Movement Foundation, Vermont",
+   "source_url": "https://en.wikipedia.org/wiki/BINA48",
+   "idea_en": "A robot head modelled on Bina Aspen Rothblatt and trained on her memories: a 'mindfile' experiment in digital immortality.",
+   "idea_zh": "以 Bina Aspen Rothblatt 为原型、用她的记忆训练的机器人头像：数字永生的“心智档案”实验。",
+   "lenses": [
+    "ai",
+    "bio"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "BINA48",
+     "year": 2010,
+     "description": "Robotic face combined with the chatbot functionalities"
+    }
+   }
+  },
+  {
+   "id": "rothblatt-2014-virtually-human-promiseand-perilof",
+   "title": "Virtually Human: The Promise—and the Peril—of Digital Immortality",
+   "year": 2014,
+   "authors": "Martine Rothblatt",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "book",
+   "venue": "St. Martin's Press",
+   "source_url": "",
+   "idea_en": "Mindfiles and mindclones: the case that software copies of people will one day deserve legal personhood.",
+   "idea_zh": "心智档案与心智克隆：论证人的软件副本终有一天应获得法律人格。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "warwick-1998-project-cyborg",
+   "title": "Project Cyborg",
+   "year": 1998,
+   "authors": "Kevin Warwick",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "project",
+   "venue": "University of Reading",
+   "source_url": "https://www.kevinwarwick.com/project-cyborg-1-0/",
+   "idea_en": "A cybernetics professor implants an RFID chip in his arm (1998) and later a nerve interface (2002), calling himself a cyborg.",
+   "idea_zh": "一位控制论教授在手臂里植入 RFID 芯片（1998），后来又植入神经接口（2002），自称赛博格。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "hanson-2016-age-em-work-love",
+   "title": "The Age of Em: Work, Love, and Life when Robots Rule the Earth",
+   "year": 2016,
+   "authors": "Robin Hanson",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "book",
+   "venue": "Oxford University Press",
+   "source_url": "",
+   "idea_en": "An economist's detailed forecast of a society of brain emulations that run a thousand times faster than humans.",
+   "idea_zh": "一位经济学家对“仿真人”社会的详细预测：这些脑仿真体的运行速度是人类的一千倍。",
+   "also": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "johnson-2021-blueprint",
+   "title": "Blueprint",
+   "year": 2021,
+   "authors": "Bryan Johnson",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "project",
+   "venue": "protocol.bryanjohnson.com",
+   "source_url": "https://protocol.bryanjohnson.com/",
+   "idea_en": "A tech founder's published daily regimen of measurements, drugs and diet to slow his own ageing, marketed as 'Don't Die'.",
+   "idea_zh": "一位科技创业者公开自己每天的检测、药物与饮食方案以减缓衰老，以“别死”为口号推广。",
+   "lenses": [
+    "bio",
+    "business"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://protocol.bryanjohnson.com/wp-content/uploads/2026/07/Dont-Die-food-guide-1024x576.webp",
+     "kind": "og",
+     "credit": "© protocol",
+     "licence": "© protocol, from the project page",
+     "source": "https://protocol.bryanjohnson.com/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "fukuyama-2002-our-posthuman-future-consequences",
+   "title": "Our Posthuman Future: Consequences of the Biotechnology Revolution",
+   "year": 2002,
+   "authors": "Francis Fukuyama",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "book",
+   "venue": "Farrar, Straus and Giroux",
+   "source_url": "",
+   "idea_en": "Biotechnology may alter human nature and with it the basis of human rights; Fukuyama calls for state regulation.",
+   "idea_zh": "生物技术可能改变人性，也就动摇了人权的基础；Fukuyama 呼吁由国家来规管。",
+   "lenses": [
+    "bio",
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "fukuyama-2004-transhumanism",
+   "title": "Transhumanism",
+   "year": 2004,
+   "authors": "Francis Fukuyama",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "paper",
+   "venue": "Foreign Policy 144",
+   "source_url": "",
+   "idea_en": "Named transhumanism 'the world's most dangerous idea' in a Foreign Policy series, for threatening the idea of equal human dignity.",
+   "idea_zh": "在《外交政策》的专题中称超人类主义为“世界上最危险的想法”，因为它威胁人人平等的尊严观念。",
+   "paper": {
+    "doi": "10.2307/4152980",
+    "arxiv": "",
+    "venue": "Foreign Policy 144",
+    "title": "Transhumanism",
+    "url": "https://doi.org/10.2307/4152980"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "habermas-2001-die-zukunft-der-menschlichen",
+   "title": "Die Zukunft der menschlichen Natur (The Future of Human Nature)",
+   "year": 2001,
+   "authors": "Jürgen Habermas",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "book",
+   "venue": "Suhrkamp, Frankfurt",
+   "source_url": "",
+   "idea_en": "Genetic enhancement of children would make them the products of others' choices and undermine the equality of moral persons.",
+   "idea_zh": "对儿童做基因增强会让他们成为他人选择的产物，从而破坏道德人格的平等。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "sandel-2007-case-against-perfection-ethics",
+   "title": "The Case Against Perfection: Ethics in the Age of Genetic Engineering",
+   "year": 2007,
+   "authors": "Michael J. Sandel",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "book",
+   "venue": "Belknap Press of Harvard University Press",
+   "source_url": "",
+   "idea_en": "Against the drive to mastery: enhancement erodes humility, responsibility and solidarity, the 'giftedness' of life.",
+   "idea_zh": "反对追求支配的冲动：增强技术侵蚀谦卑、责任与团结，侵蚀生命的“被赋予性”。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "wolfe-2010-what-is-posthumanism",
+   "title": "What Is Posthumanism?",
+   "year": 2010,
+   "authors": "Cary Wolfe",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "book",
+   "venue": "University of Minnesota Press",
+   "source_url": "",
+   "idea_en": "Separates critical posthumanism, which decentres the human, from transhumanism, which it calls 'humanism intensified'.",
+   "idea_zh": "把去中心化人类的批判后人类主义，与被他称为“强化的人文主义”的超人类主义区分开来。",
+   "concept": "posthumanism",
+   "concept_zh": "后人类主义",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "braidotti-2013-posthuman",
+   "title": "The Posthuman",
+   "year": 2013,
+   "authors": "Rosi Braidotti",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "book",
+   "venue": "Polity",
+   "source_url": "",
+   "idea_en": "A feminist philosophy of the posthuman: life beyond the 'Man of reason', in kinship with animals, machines and the earth.",
+   "idea_zh": "后人类的女性主义哲学：超越“理性之人”的生命，与动物、机器和地球结成亲缘。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "fuller-2011-humanity-2-0-what",
+   "title": "Humanity 2.0: What It Means to Be Human Past, Present and Future",
+   "year": 2011,
+   "authors": "Steve Fuller",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "book",
+   "venue": "Palgrave Macmillan",
+   "source_url": "",
+   "idea_en": "A sociologist's sympathetic account of transhumanism as a theological project of making humans god-like.",
+   "idea_zh": "一位社会学家对超人类主义的同情式解读：把人变得像神一样的神学计划。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "ogieblyn-2017-ghost-cloud",
+   "title": "Ghost in the Cloud",
+   "year": 2017,
+   "authors": "Meghan O'Gieblyn",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "essay",
+   "venue": "n+1 28",
+   "source_url": "https://www.nplusonemag.com/issue-28/essays/ghost-in-the-cloud/",
+   "idea_en": "A former evangelical reads transhumanism as Christian resurrection hope in technical dress.",
+   "idea_zh": "一位前福音派信徒把超人类主义读作穿上技术外衣的基督教复活盼望。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://www.nplusonemag.com/wp-content/uploads/2017/04/OGieblyn-1280x1600.jpg",
+     "kind": "og",
+     "credit": "© n+1",
+     "licence": "© n+1, from the project page",
+     "source": "https://www.nplusonemag.com/issue-28/essays/ghost-in-the-cloud/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "oconnell-2017-be-machine-adventures-among",
+   "title": "To Be a Machine: Adventures Among Cyborgs, Utopians, Hackers, and the Futurists Solving the Modest Problem of Death",
+   "year": 2017,
+   "authors": "Mark O'Connell",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "book",
+   "venue": "Granta / Doubleday",
+   "source_url": "",
+   "idea_en": "A reporter among cryonicists, grinders and life-extension activists: transhumanism up close, tender and sceptical.",
+   "idea_zh": "一位记者走进人体冷冻者、身体改造者与延寿活动家之中：近距离、温和而怀疑地观察超人类主义。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "bohan-2022-future-superhuman-our-transhuman",
+   "title": "Future Superhuman: Our Transhuman Lives in a Make-or-Break Century",
+   "year": 2022,
+   "authors": "Elise Bohan",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "book",
+   "venue": "NewSouth Publishing",
+   "source_url": "",
+   "idea_en": "An Australian historian of transhumanism argues that humans are already transhuman and must manage the transition.",
+   "idea_zh": "一位研究超人类主义的澳大利亚史学家认为人类已经是超人类，必须管理好这场过渡。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "gebru-2024-tescreal-bundle-eugenics-promise",
+   "title": "The TESCREAL bundle: Eugenics and the promise of utopia through artificial general intelligence",
+   "year": 2024,
+   "authors": "Timnit Gebru, Émile P. Torres",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "paper",
+   "venue": "First Monday 29(4)",
+   "source_url": "",
+   "idea_en": "Links transhumanism, extropianism, cosmism and longtermism into one 'TESCREAL' bundle descended from twentieth-century eugenics.",
+   "idea_zh": "把超人类主义、外熵主义、宇宙主义、长期主义等串成一个源自二十世纪优生学的“TESCREAL”组合。",
+   "also": [
+    "ai"
+   ],
+   "concept": "TESCREAL",
+   "concept_zh": "TESCREAL",
+   "paper": {
+    "doi": "10.5210/fm.v29i4.13636",
+    "arxiv": "",
+    "venue": "First Monday 29(4)",
+    "title": "The TESCREAL bundle: Eugenics and the promise of utopia through artificial general intelligence",
+    "url": "https://doi.org/10.5210/fm.v29i4.13636"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "oberth-1923-die-rakete-zu-den",
+   "title": "Die Rakete zu den Planetenräumen (The Rocket into Interplanetary Space)",
+   "year": 1923,
+   "authors": "Hermann Oberth",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "book",
+   "venue": "R. Oldenbourg, Munich",
+   "source_url": "",
+   "idea_en": "The mathematics of rockets, space stations and human spaceflight, which inspired the German rocket societies of the 1920s.",
+   "idea_zh": "关于火箭、空间站与载人航天的数学，启发了 1920 年代的德国火箭协会。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "vonbraun-1952-das-marsprojekt-mars-project",
+   "title": "Das Marsprojekt (The Mars Project)",
+   "year": 1952,
+   "authors": "Wernher von Braun",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "book",
+   "venue": "Umschau Verlag, Frankfurt",
+   "source_url": "",
+   "idea_en": "A ten-ship, seventy-person expedition to Mars worked out in detail by the former V-2 engineer.",
+   "idea_zh": "前 V-2 火箭工程师详细推算的火星远征：十艘飞船，七十人。",
+   "lenses": [
+    "space"
+   ],
+   "note": "Von Braun built the V-2 for Nazi Germany with forced labour from concentration camps before he became NASA's rocket designer.",
+   "note_zh": "von Braun 在成为 NASA 火箭设计师之前，曾为纳粹德国研制 V-2，使用了集中营的强迫劳动。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "dyson-1960-search-artificial-stellar-sources",
+   "title": "Search for Artificial Stellar Sources of Infrared Radiation",
+   "year": 1960,
+   "authors": "Freeman J. Dyson",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "paper",
+   "venue": "Science 131(3414)",
+   "source_url": "",
+   "idea_en": "An advanced civilisation would enclose its star to capture its energy, so look for stars glowing in the infrared: the 'Dyson sphere'.",
+   "idea_zh": "高级文明会包住它的恒星以获取能量，所以去找发红外光的恒星：“戴森球”。",
+   "lenses": [
+    "space"
+   ],
+   "concept": "Dyson sphere",
+   "concept_zh": "戴森球",
+   "paper": {
+    "doi": "10.1126/science.131.3414.1667",
+    "arxiv": "",
+    "venue": "Science 131(3414)",
+    "title": "Search for Artificial Stellar Sources of Infrared Radiation",
+    "url": "https://doi.org/10.1126/science.131.3414.1667"
+   },
+   "status": "peer-reviewed",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kardashev-1964-transmission-information-by-extraterrestrial",
+   "title": "Transmission of Information by Extraterrestrial Civilizations",
+   "year": 1964,
+   "authors": "Nikolai S. Kardashev",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "paper",
+   "venue": "Soviet Astronomy 8",
+   "source_url": "https://ui.adsabs.harvard.edu/abs/1964SvA.....8..217K/abstract",
+   "idea_en": "Ranks civilisations by the energy they command, planet, star or galaxy: the Kardashev scale.",
+   "idea_zh": "按掌握的能量（行星、恒星或星系）给文明分级：卡尔达肖夫指数。",
+   "lenses": [
+    "space"
+   ],
+   "concept": "Kardashev scale",
+   "concept_zh": "卡尔达肖夫指数",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "Science Explorer",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "nations-1967-outer-space-treaty",
+   "title": "Outer Space Treaty",
+   "year": 1967,
+   "authors": "United Nations",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "policy",
+   "venue": "opened for signature 27 January 1967",
+   "source_url": "https://www.unoosa.org/oosa/en/ourwork/spacelaw/treaties/outerspacetreaty.html",
+   "idea_en": "Space as 'the province of all mankind': no nation may claim the Moon or place nuclear weapons in orbit.",
+   "idea_zh": "太空是“全人类的事业”：任何国家不得占有月球，不得在轨道上部署核武器。",
+   "lenses": [
+    "space",
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "The Outer Space Treaty",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "oneill-1974-colonization-space",
+   "title": "The colonization of space",
+   "year": 1974,
+   "authors": "Gerard K. O'Neill",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "paper",
+   "venue": "Physics Today 27(9)",
+   "source_url": "",
+   "idea_en": "Rotating cylinders at the Lagrange points, built from lunar material, could house more people than Earth: the O'Neill cylinder.",
+   "idea_zh": "以月球材料在拉格朗日点建造旋转圆柱，可容纳比地球更多的人口：奥尼尔圆柱。",
+   "lenses": [
+    "space"
+   ],
+   "concept": "O'Neill cylinder",
+   "concept_zh": "奥尼尔圆柱",
+   "paper": {
+    "doi": "10.1063/1.3128863",
+    "arxiv": "",
+    "venue": "Physics Today 27(9)",
+    "title": "The colonization of space",
+    "url": "https://doi.org/10.1063/1.3128863"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "guidice-1975-o-neill-cylinder-paintings",
+   "title": "O'Neill cylinder paintings (Island Three)",
+   "year": 1975,
+   "authors": "Rick Guidice (NASA Ames Research Center)",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "artefact",
+   "venue": "NASA Ames / Stanford summer studies, 1975–77",
+   "source_url": "https://en.wikipedia.org/wiki/O%27Neill_cylinder",
+   "idea_en": "Public-domain NASA paintings of green valleys curving up inside a space cylinder: the canonical image of the space colony.",
+   "idea_zh": "NASA 的公有领域画作：太空圆柱内部向上弯曲的绿色山谷，太空殖民地的经典图像。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Spacecolony1.jpg/1280px-Spacecolony1.jpg",
+     "kind": "photo",
+     "credit": "NASA/Rick Guidice",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Spacecolony1.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "davis-1975-stanford-torus-paintings",
+   "title": "Stanford torus paintings",
+   "year": 1975,
+   "authors": "Don Davis, Rick Guidice (NASA Ames Research Center)",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "artefact",
+   "venue": "NASA Ames / Stanford summer study, 1975",
+   "source_url": "https://en.wikipedia.org/wiki/Stanford_torus",
+   "idea_en": "Cutaways of a rotating wheel colony for 10,000 people, painted for the 1975 NASA–Stanford design study.",
+   "idea_zh": "为 1975 年 NASA 与斯坦福设计研究绘制的剖面图：可住一万人的旋转轮形殖民地。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Stanford_Torus_cutaway.jpg/1280px-Stanford_Torus_cutaway.jpg",
+     "kind": "photo",
+     "credit": "NASA/Rick Guidice",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Stanford_Torus_cutaway.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "oneill-1976-high-frontier-human-colonies",
+   "title": "The High Frontier: Human Colonies in Space",
+   "year": 1976,
+   "authors": "Gerard K. O'Neill",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "book",
+   "venue": "William Morrow",
+   "source_url": "https://en.wikipedia.org/wiki/The_High_Frontier:_Human_Colonies_in_Space",
+   "idea_en": "The popular case for space settlements as the answer to limits to growth, with solar power satellites as their economy.",
+   "idea_zh": "为太空定居辩护的通俗之作，把它当作对“增长的极限”的回答，并以太阳能发电卫星为其经济基础。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "The High Frontier: Human Colonies in Space",
+     "year": 1977,
+     "description": "1976 book by Gerard K. O'Neill"
+    }
+   }
+  },
+  {
+   "id": "white-1987-overview-effect-space-exploration",
+   "title": "The Overview Effect: Space Exploration and Human Evolution",
+   "year": 1987,
+   "authors": "Frank White",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "book",
+   "venue": "Houghton Mifflin",
+   "source_url": "",
+   "idea_en": "Interviews with astronauts on seeing the whole Earth from space, named as a shift in awareness: the 'overview effect'.",
+   "idea_zh": "访谈宇航员从太空看见整个地球的经验，并把这种意识转变命名为“总观效应”。",
+   "lenses": [
+    "space"
+   ],
+   "concept": "overview effect",
+   "concept_zh": "总观效应",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "zubrin-1996-case-mars-plan-settle",
+   "title": "The Case for Mars: The Plan to Settle the Red Planet and Why We Must",
+   "year": 1996,
+   "authors": "Robert Zubrin, Richard Wagner",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "book",
+   "venue": "Free Press",
+   "source_url": "",
+   "idea_en": "Mars Direct: live off the land by making fuel from the Martian air, and settle Mars as a new frontier.",
+   "idea_zh": "“直击火星”方案：用火星大气制造燃料、就地取材，把火星作为新边疆来定居。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "initiatives-2016-breakthrough-starshot",
+   "title": "Breakthrough Starshot",
+   "year": 2016,
+   "authors": "Breakthrough Initiatives (Yuri Milner, Stephen Hawking)",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "project",
+   "venue": "breakthroughinitiatives.org",
+   "source_url": "https://breakthroughinitiatives.org/initiative/3",
+   "idea_en": "Laser-pushed gram-scale light sails meant to reach Alpha Centauri within a generation of launch.",
+   "idea_zh": "用激光推动克级光帆，计划在发射后一代人的时间内抵达半人马座 α 星。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://breakthroughinitiatives.org/i/image1-450.jpg",
+     "kind": "og",
+     "credit": "© breakthroughinitiatives.org",
+     "licence": "© breakthroughinitiatives.org, from the project page",
+     "source": "https://breakthroughinitiatives.org/initiative/3"
+    }
+   ],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "Breakthrough Initiatives",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "musk-2017-making-humans-multi-planetary",
+   "title": "Making Humans a Multi-Planetary Species",
+   "year": 2017,
+   "authors": "Elon Musk",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "paper",
+   "venue": "New Space 5(2)",
+   "source_url": "",
+   "idea_en": "SpaceX's plan for a reusable giant rocket and a self-sustaining city on Mars, written up from a 2016 talk.",
+   "idea_zh": "SpaceX 关于可复用巨型火箭与火星自给城市的计划，据 2016 年的演讲整理。",
+   "lenses": [
+    "space",
+    "business"
+   ],
+   "paper": {
+    "doi": "10.1089/space.2017.29009.emu",
+    "arxiv": "",
+    "venue": "New Space 5(2)",
+    "title": "Making Humans a Multi-Planetary Species",
+    "url": "https://doi.org/10.1089/space.2017.29009.emu"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "bezos-2019-going-space-benefit-earth",
+   "title": "Going to Space to Benefit Earth",
+   "year": 2019,
+   "authors": "Jeff Bezos, Blue Origin",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "video",
+   "venue": "Blue Origin, Washington DC, 9 May 2019",
+   "source_url": "",
+   "idea_en": "Bezos presents a lunar lander and O'Neill-style colonies holding a trillion people, so that Earth can be zoned for residence and light industry.",
+   "idea_zh": "Bezos 展示登月器与可容纳一万亿人的奥尼尔式殖民地，好让地球只用于居住和轻工业。",
+   "lenses": [
+    "space",
+    "business"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=GQ98hGUe6FM",
+    "credit": "Blue Origin"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "nasa-2020-artemis-accords",
+   "title": "Artemis Accords",
+   "year": 2020,
+   "authors": "NASA, US Department of State, and signatory nations",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "policy",
+   "venue": "signed 13 October 2020",
+   "source_url": "https://www.state.gov/artemis-accords/",
+   "idea_en": "Bilateral principles for Moon and Mars activity, including 'safety zones' and resource extraction; China and Russia have not signed.",
+   "idea_zh": "关于月球与火星活动的双边原则，包括“安全区”和资源开采；中国与俄罗斯没有签署。",
+   "lenses": [
+    "space",
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.state.gov/wp-content/uploads/2022/09/shutterstock_1006607818-scaled.jpg",
+     "kind": "og",
+     "credit": "© United States Department of State",
+     "licence": "© United States Department of State, from the project page",
+     "source": "https://www.state.gov/bureau-of-oceans-and-international-environmental-and-scientific-affairs/artemis-accords"
+    }
+   ],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "Artemis Accords - United States Department of State",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "state-information-2022-china-s-space-program",
+   "title": "China's Space Program: A 2021 Perspective (《2021中国的航天》)",
+   "year": 2022,
+   "authors": "State Council Information Office of the People's Republic of China",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "policy",
+   "venue": "Beijing, January 2022",
+   "source_url": "https://www.cnsa.gov.cn/english/n6465652/n6465653/c6813088/content.html",
+   "idea_en": "China's fifth space white paper: a crewed lunar research station, Mars sample return and a 'space power' by 2045.",
+   "idea_zh": "中国第五部航天白皮书：载人月球科研站、火星采样返回，以及到 2045 年建成航天强国。",
+   "lenses": [
+    "space",
+    "policy",
+    "chinese"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.cnsa.gov.cn/english/dbsource/10569260/10569263.png",
+     "kind": "og",
+     "credit": "© cnsa.gov.cn",
+     "licence": "© cnsa.gov.cn, from the project page",
+     "source": "https://www.cnsa.gov.cn/english/n6465652/n6465653/c6813088/content.html"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "centre-2020-emirates-mars-mission-hope",
+   "title": "Emirates Mars Mission (Hope probe)",
+   "year": 2020,
+   "authors": "Mohammed bin Rashid Space Centre",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "project",
+   "venue": "launched 20 July 2020",
+   "source_url": "",
+   "idea_en": "The first Arab interplanetary mission, tied to the UAE's 'Mars 2117' plan to build a human settlement on Mars within a century.",
+   "idea_zh": "第一个阿拉伯行星际任务，与阿联酋在一百年内建成火星人类定居点的“火星 2117”计划相连。",
+   "lenses": [
+    "space",
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "deudney-2020-dark-skies-space-expansionism",
+   "title": "Dark Skies: Space Expansionism, Planetary Geopolitics, and the Ends of Humanity",
+   "year": 2020,
+   "authors": "Daniel Deudney",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "book",
+   "venue": "Oxford University Press",
+   "source_url": "",
+   "idea_en": "A political scientist argues that space expansion raises catastrophic and existential risks rather than lowering them.",
+   "idea_zh": "一位政治学者论证太空扩张提高而不是降低了灾难性与生存性风险。",
+   "lenses": [
+    "space",
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "rubenstein-2022-astrotopia-dangerous-religion-corporate",
+   "title": "Astrotopia: The Dangerous Religion of the Corporate Space Race",
+   "year": 2022,
+   "authors": "Mary-Jane Rubenstein",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "book",
+   "venue": "University of Chicago Press",
+   "source_url": "",
+   "idea_en": "The billionaire space race read as religion and colonialism: salvation by leaving Earth, new frontiers to conquer.",
+   "idea_zh": "把亿万富翁的太空竞赛读作宗教与殖民主义：离开地球即得救，再去征服新的边疆。",
+   "lenses": [
+    "space",
+    "decolonial"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "weinersmith-2023-city-mars-can-we",
+   "title": "A City on Mars: Can We Settle Space, Should We Settle Space, and Have We Really Thought This Through?",
+   "year": 2023,
+   "authors": "Kelly Weinersmith, Zach Weinersmith",
+   "field": "futurisms",
+   "sub": "transhuman",
+   "kind": "book",
+   "venue": "Penguin Press",
+   "source_url": "",
+   "idea_en": "Two once-enthusiastic authors check the biology, law and economics of space settlement and conclude it should wait.",
+   "idea_zh": "两位曾经的热衷者检视太空定居的生物学、法律与经济，结论是应当再等等。",
+   "lenses": [
+    "space",
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
   }
  ],
- "people": [],
- "events": [],
+ "people": [
+  {
+   "id": "filippo-tommaso-marinetti",
+   "name": "Filippo Tommaso Marinetti",
+   "born": 1876,
+   "died": 1944,
+   "country": "Italy",
+   "roles": [
+    "writer",
+    "organiser"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Poet and impresario who founded Futurism in 1909, glorified war and machines, and joined and served Mussolini's Fascism.",
+   "description_zh": "诗人与鼓动家，1909 年创立未来主义，颂扬战争与机器，后加入并效力于墨索里尼的法西斯主义。",
+   "zh": "菲利波·托马索·马里内蒂",
+   "wiki": "https://en.wikipedia.org/wiki/Filippo_Tommaso_Marinetti",
+   "qid": "Q216582",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/FilippoTommasoMarinetti.jpg",
+    "kind": "portrait",
+    "credit": "Filippo Tommaso Marinetti, photo: Unknown authorUnknown author",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:FilippoTommasoMarinetti.jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "umberto-boccioni",
+   "name": "Umberto Boccioni",
+   "born": 1882,
+   "died": 1916,
+   "country": "Italy",
+   "roles": [
+    "artist",
+    "theorist"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Futurism's leading painter and sculptor and its main theorist of art; died after a fall from a horse during army service in 1916.",
+   "description_zh": "未来主义最重要的画家、雕塑家与艺术理论家；1916 年服役期间坠马身亡。",
+   "zh": "翁贝托·波丘尼",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "giacomo-balla",
+   "name": "Giacomo Balla",
+   "born": 1871,
+   "died": 1958,
+   "country": "Italy",
+   "roles": [
+    "artist"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Painter of motion and light who, with Depero, extended Futurism to clothes, toys and whole rooms.",
+   "description_zh": "描绘运动与光的画家，与 Depero 一起把未来主义扩展到服装、玩具与整个房间。",
+   "zh": "贾科莫·巴拉",
+   "wiki": "https://en.wikipedia.org/wiki/Giacomo_Balla",
+   "qid": "Q368254",
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "luigi-russolo",
+   "name": "Luigi Russolo",
+   "born": 1885,
+   "died": 1947,
+   "country": "Italy",
+   "roles": [
+    "artist",
+    "musician"
+   ],
+   "fields": [
+    "futurisms",
+    "screen"
+   ],
+   "description": "Futurist painter who wrote The Art of Noises and built the intonarumori, noise machines for concerts.",
+   "description_zh": "未来主义画家，写下《噪音的艺术》，并制造了用于演奏的噪音机器“intonarumori”。",
+   "zh": "路易吉·鲁索洛",
+   "wiki": "https://en.wikipedia.org/wiki/Luigi_Russolo",
+   "qid": "Q434916",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Luigi_Russolo_ca._1916.gif",
+    "kind": "portrait",
+    "credit": "Luigi Russolo, photo: Wikimedia Commons",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Luigi_Russolo_ca._1916.gif"
+   },
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "antonio-sant-elia",
+   "name": "Antonio Sant'Elia",
+   "born": 1888,
+   "died": 1916,
+   "country": "Italy",
+   "roles": [
+    "architect"
+   ],
+   "fields": [
+    "futurisms",
+    "speculative"
+   ],
+   "description": "Architect of the unbuilt Città Nuova drawings and the Manifesto of Futurist Architecture; killed in the First World War.",
+   "description_zh": "未建成的《新城市》图稿与《未来主义建筑宣言》的作者；死于第一次世界大战。",
+   "zh": "安东尼奥·圣伊利亚",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "fortunato-depero",
+   "name": "Fortunato Depero",
+   "born": 1892,
+   "died": 1960,
+   "country": "Italy",
+   "roles": [
+    "artist",
+    "designer"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Futurist painter, toy-maker and advertising designer, author of the bolted book Depero futurista (1927) and the Campari bottle.",
+   "description_zh": "未来主义画家、玩具与广告设计师，著有螺栓装订的《Depero 未来主义》（1927），设计了金巴利汽酒瓶。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "valentine-de-saint-point",
+   "name": "Valentine de Saint-Point",
+   "born": 1875,
+   "died": 1953,
+   "country": "France",
+   "roles": [
+    "writer",
+    "artist"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Writer and dancer who wrote the Manifesto of the Futurist Woman (1912) and the Futurist Manifesto of Lust (1913).",
+   "description_zh": "作家与舞者，写下《未来主义女性宣言》（1912）与《未来主义情欲宣言》（1913）。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "mina-loy",
+   "name": "Mina Loy",
+   "born": 1882,
+   "died": 1966,
+   "country": "United Kingdom / United States",
+   "roles": [
+    "writer",
+    "artist"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Modernist poet who passed through Futurism in Florence and answered it with her Feminist Manifesto (1914).",
+   "description_zh": "现代主义诗人，在佛罗伦萨经历过未来主义，并以《女性主义宣言》（1914）作出回应。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "benedetta-cappa",
+   "name": "Benedetta Cappa",
+   "born": 1897,
+   "died": 1977,
+   "country": "Italy",
+   "roles": [
+    "artist",
+    "writer"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Futurist painter and novelist, Marinetti's wife, known for her aeropaintings and the Palermo post office murals (1933–34).",
+   "description_zh": "未来主义画家与小说家，Marinetti 的妻子，以航空绘画与巴勒莫邮局壁画（1933–34）闻名。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "velimir-khlebnikov",
+   "name": "Velimir Khlebnikov",
+   "born": 1885,
+   "died": 1922,
+   "country": "Russia",
+   "roles": [
+    "writer"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Cubo-Futurist poet of zaum and number mysticism who proclaimed himself a 'President of the Globe' and imagined the radio of the future.",
+   "description_zh": "立体未来主义诗人，钻研超理性语言与数字神秘学，自封“地球总统”，并想象了“未来的广播”。",
+   "zh": "韦利米尔·赫列布尼科夫",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "vladimir-mayakovsky",
+   "name": "Vladimir Mayakovsky",
+   "born": 1893,
+   "died": 1930,
+   "country": "Russia / USSR",
+   "roles": [
+    "writer",
+    "artist"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Futurist poet of the Revolution, poster-maker for ROSTA, editor of LEF and author of The Bedbug.",
+   "description_zh": "革命的未来主义诗人，ROSTA 宣传画作者、LEF 主编，著有《臭虫》。",
+   "zh": "弗拉基米尔·马雅可夫斯基",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "kazimir-malevich",
+   "name": "Kazimir Malevich",
+   "born": 1879,
+   "died": 1935,
+   "country": "Russian Empire / USSR",
+   "roles": [
+    "artist",
+    "theorist"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Painter of the Black Square and founder of Suprematism; led the UNOVIS group in Vitebsk.",
+   "description_zh": "《黑方块》的作者、至上主义的创立者；在维捷布斯克领导 UNOVIS 团体。",
+   "zh": "卡济米尔·马列维奇",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "vladimir-tatlin",
+   "name": "Vladimir Tatlin",
+   "born": 1885,
+   "died": 1953,
+   "country": "Russia / USSR",
+   "roles": [
+    "artist",
+    "architect"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Constructivist who designed the Monument to the Third International and the human-powered glider Letatlin.",
+   "description_zh": "构成主义者，设计了第三国际纪念塔与人力滑翔机 Letatlin。",
+   "zh": "弗拉基米尔·塔特林",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "el-lissitzky",
+   "name": "El Lissitzky",
+   "born": 1890,
+   "died": 1941,
+   "country": "Russia / USSR",
+   "roles": [
+    "artist",
+    "designer"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Suprematist designer of Prouns, books and exhibitions who carried Soviet Constructivism to Germany and the Netherlands.",
+   "description_zh": "设计 Proun、书籍与展览的至上主义者，把苏联构成主义带到德国与荷兰。",
+   "zh": "埃尔·利西茨基",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "varvara-stepanova",
+   "name": "Varvara Stepanova",
+   "born": 1894,
+   "died": 1958,
+   "country": "Russia / USSR",
+   "roles": [
+    "artist",
+    "designer"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Constructivist who designed textiles and sports clothing for mass production, with Lyubov Popova at the First State Textile Factory.",
+   "description_zh": "构成主义者，与 Lyubov Popova 一起在第一国营纺织厂为大批量生产设计面料与运动服。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "lyubov-popova",
+   "name": "Lyubov Popova",
+   "born": 1889,
+   "died": 1924,
+   "country": "Russia / USSR",
+   "roles": [
+    "artist",
+    "designer"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Cubo-Futurist painter turned Constructivist designer of stage sets and textiles; died of scarlet fever at 35.",
+   "description_zh": "从立体未来主义画家转为构成主义舞台与面料设计师；35 岁死于猩红热。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "natalia-goncharova",
+   "name": "Natalia Goncharova",
+   "born": 1881,
+   "died": 1962,
+   "country": "Russia / France",
+   "roles": [
+    "artist"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Neo-primitivist and Rayonist painter of the Russian avant-garde, later a designer for the Ballets Russes in Paris.",
+   "description_zh": "俄国先锋派的新原始主义与辐射主义画家，后在巴黎为俄罗斯芭蕾舞团设计。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "dziga-vertov",
+   "name": "Dziga Vertov",
+   "born": 1896,
+   "died": 1954,
+   "country": "USSR",
+   "roles": [
+    "filmmaker",
+    "theorist"
+   ],
+   "fields": [
+    "futurisms",
+    "screen"
+   ],
+   "description": "Documentary film-maker of the 'Kino-Eye', for whom the camera was a better, mechanical eye; directed Man with a Movie Camera.",
+   "description_zh": "“电影眼”的纪录片导演，视摄影机为更好的机械之眼；执导《持摄影机的人》。",
+   "zh": "吉加·维尔托夫",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "aleksei-gastev",
+   "name": "Aleksei Gastev",
+   "born": 1882,
+   "died": 1939,
+   "country": "USSR",
+   "roles": [
+    "writer",
+    "organiser"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Poet of the machine and founder of the Central Institute of Labour, which trained workers in Taylorist movement; shot in the Great Terror.",
+   "description_zh": "机器诗人，创办中央劳动研究所，按泰勒制训练工人动作；在大清洗中被枪决。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "nikolai-fedorov",
+   "name": "Nikolai Fedorov",
+   "born": 1829,
+   "died": 1903,
+   "country": "Russia",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Librarian-philosopher whose 'common task', the resurrection of all ancestors and the settlement of space, founded Russian Cosmism.",
+   "description_zh": "图书馆员哲学家，他的“共同事业”——复活所有祖先并移居宇宙——奠定了俄罗斯宇宙主义。",
+   "zh": "尼古拉·费奥多罗夫",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "konstantin-tsiolkovsky",
+   "name": "Konstantin Tsiolkovsky",
+   "born": 1857,
+   "died": 1935,
+   "country": "Russia",
+   "roles": [
+    "scientist",
+    "writer"
+   ],
+   "fields": [
+    "futurisms",
+    "sflit"
+   ],
+   "description": "Schoolteacher who worked out rocket flight and space colonies and wrote a Cosmist philosophy of the universe's living matter.",
+   "description_zh": "一位中学教师，推算了火箭飞行与太空殖民，并写下关于宇宙中活物质的宇宙主义哲学。",
+   "zh": "康斯坦丁·齐奥尔科夫斯基",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "boris-groys",
+   "name": "Boris Groys",
+   "born": 1947,
+   "died": null,
+   "country": "Germany / United States",
+   "roles": [
+    "theorist",
+    "curator"
+   ],
+   "fields": [
+    "futurisms",
+    "theory"
+   ],
+   "description": "Philosopher and art critic who edited the e-flux anthology Russian Cosmism and wrote on the Soviet avant-garde as a total artwork.",
+   "description_zh": "哲学家与艺评家，编选 e-flux 版《俄罗斯宇宙主义》，并论述苏联先锋派是一件“总体艺术品”。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "anton-vidokle",
+   "name": "Anton Vidokle",
+   "born": 1965,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "artist",
+    "filmmaker"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Artist and co-founder of e-flux whose film trilogy Immortality for All brought Russian Cosmism into contemporary art.",
+   "description_zh": "艺术家、e-flux 联合创始人，其电影三部曲《人人永生》把俄罗斯宇宙主义带入当代艺术。",
+   "wiki": "https://en.wikipedia.org/wiki/Anton_Vidokle",
+   "qid": "Q4776057",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Anton_Vidokle.jpg/1280px-Anton_Vidokle.jpg",
+    "kind": "portrait",
+    "credit": "Anton Vidokle, photo: Laika2.0",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Anton_Vidokle.jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "oswald-de-andrade",
+   "name": "Oswald de Andrade",
+   "born": 1890,
+   "died": 1954,
+   "country": "Brazil",
+   "roles": [
+    "writer"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Poet of Brazilian modernism whose Cannibalist Manifesto (1928) proposed devouring European culture.",
+   "description_zh": "巴西现代主义诗人，《食人宣言》（1928）主张吞食欧洲文化。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "manuel-maples-arce",
+   "name": "Manuel Maples Arce",
+   "born": 1900,
+   "died": 1981,
+   "country": "Mexico",
+   "roles": [
+    "writer"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Poet who launched Stridentism in Mexico City in 1921 with the broadsheet Actual No. 1.",
+   "description_zh": "诗人，1921 年在墨西哥城以传单《Actual 第 1 号》发起尖啸主义。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "laszlo-moholy-nagy",
+   "name": "László Moholy-Nagy",
+   "born": 1895,
+   "died": 1946,
+   "country": "Hungary / United States",
+   "roles": [
+    "artist",
+    "designer"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Bauhaus teacher of light, photography and kinetic sculpture who founded the New Bauhaus in Chicago (1937).",
+   "description_zh": "包豪斯教师，研究光、摄影与动态雕塑，1937 年在芝加哥创办新包豪斯。",
+   "zh": "拉斯洛·莫霍利-纳吉",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "arthur-radebaugh",
+   "name": "Arthur Radebaugh",
+   "born": 1906,
+   "died": 1974,
+   "country": "United States",
+   "roles": [
+    "artist"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Illustrator of chrome-and-airbrush futures for car makers and of the newspaper panel Closer Than We Think (1958–63).",
+   "description_zh": "为汽车厂商绘制镀铬喷笔风格未来图景的插画家，报纸专栏漫画《比我们想的更近》（1958–63）的作者。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "raymond-loewy",
+   "name": "Raymond Loewy",
+   "born": 1893,
+   "died": 1986,
+   "country": "France / United States",
+   "roles": [
+    "designer"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Industrial designer who streamlined locomotives, refrigerators and Coca-Cola dispensers and worked on NASA's Skylab interiors.",
+   "description_zh": "工业设计师，为机车、冰箱与可口可乐售卖机做流线型设计，也参与 NASA 天空实验室的内饰。",
+   "zh": "雷蒙德·罗维",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "eero-saarinen",
+   "name": "Eero Saarinen",
+   "born": 1910,
+   "died": 1961,
+   "country": "Finland / United States",
+   "roles": [
+    "architect",
+    "designer"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Architect of the TWA Flight Center and the Gateway Arch, and designer of the Tulip chair.",
+   "description_zh": "TWA 航站楼与圣路易斯拱门的建筑师，郁金香椅的设计者。",
+   "zh": "埃罗·沙里宁",
+   "wiki": "https://en.wikipedia.org/wiki/Eero_Saarinen",
+   "qid": "Q167073",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Eero-Saarinen.jpg/1280px-Eero-Saarinen.jpg",
+    "kind": "portrait",
+    "credit": "Eero Saarinen, photo: Balthazar Korab",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Eero-Saarinen.jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "pierre-cardin",
+   "name": "Pierre Cardin",
+   "born": 1922,
+   "died": 2020,
+   "country": "France",
+   "roles": [
+    "designer"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Couturier whose 'Cosmocorps' collection (1964) and moulded dresses made Space Age fashion.",
+   "description_zh": "时装设计师，其“Cosmocorps”系列（1964）与模压连衣裙开创了太空时代时装。",
+   "zh": "皮尔·卡丹",
+   "wiki": "https://en.wikipedia.org/wiki/Pierre_Cardin",
+   "qid": "Q299211",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Pierre_Cardin.jpg",
+    "kind": "portrait",
+    "credit": "Pierre Cardin, photo: Georges Biard",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pierre_Cardin.jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "andre-courreges",
+   "name": "André Courrèges",
+   "born": 1923,
+   "died": 2016,
+   "country": "France",
+   "roles": [
+    "designer"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Couturier of the 1964 'Space Age' collection of white trouser suits, mini-skirts and flat boots.",
+   "description_zh": "1964 年“太空时代”系列的设计师：白色裤装、迷你裙与平底靴。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "matti-suuronen",
+   "name": "Matti Suuronen",
+   "born": 1932,
+   "died": 2013,
+   "country": "Finland",
+   "roles": [
+    "architect",
+    "designer"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Architect of the Futuro house (1968), a plastic flying saucer for living in.",
+   "description_zh": "Futuro 住宅（1968）的建筑师，那是一个可以居住的塑料飞碟。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "elizabeth-guffey",
+   "name": "Elizabeth Guffey",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Design historian who wrote Retro: The Culture of Revival and defined retrofuturism with Kate Lemay.",
+   "description_zh": "设计史学者，著有《复古：复兴的文化》，并与 Kate Lemay 一起界定了复古未来主义。",
+   "url": "https://www.purchase.edu/live/profiles/1083-elizabeth-guffey",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "matt-novak",
+   "name": "Matt Novak",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "writer"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Writer of the Paleofuture blog, an archive of past predictions read against what happened.",
+   "description_zh": "Paleofuture 博客的作者，把过去的预言与实际发生的事对照着读。",
+   "url": "https://paleofuture.com/",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "alexandra-rowland",
+   "name": "Alexandra Rowland",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "writer"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Fantasy writer who coined 'hopepunk' in a 2017 Tumblr post.",
+   "description_zh": "奇幻作家，2017 年在 Tumblr 帖子中提出“希望朋克”。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "david-deutsch",
+   "name": "David Deutsch",
+   "born": 1953,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "scientist",
+    "theorist"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Physicist of quantum computation whose The Beginning of Infinity argues that progress through explanation has no limit.",
+   "description_zh": "量子计算物理学家，《无穷的开始》论证以解释推动的进步没有上限。",
+   "zh": "戴维·多伊奇",
+   "wiki": "https://en.wikipedia.org/wiki/David_Deutsch",
+   "qid": "Q543682",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/David_Deutsch.jpg",
+    "kind": "portrait",
+    "credit": "David Deutsch, photo: Simon Benjamin",
+    "licence": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:David_Deutsch.jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "christiana-figueres",
+   "name": "Christiana Figueres",
+   "born": 1956,
+   "died": null,
+   "country": "Costa Rica",
+   "roles": [
+    "organiser",
+    "writer"
+   ],
+   "fields": [
+    "futurisms",
+    "planetary"
+   ],
+   "description": "Diplomat who led the UN climate secretariat to the Paris Agreement (2015) and preaches 'stubborn optimism'.",
+   "description_zh": "外交官，领导联合国气候公约秘书处促成《巴黎协定》（2015），倡导“顽强的乐观”。",
+   "wiki": "https://en.wikipedia.org/wiki/Christiana_Figueres",
+   "qid": "Q518828",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Christiana_Figueres_in_London_-_2018_%2839536174340%29_%28cropped%29.jpg",
+    "kind": "portrait",
+    "credit": "Christiana Figueres, photo: International Maritime Organization",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Christiana_Figueres_in_London_-_2018_(39536174340)_(cropped).jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "julian-huxley",
+   "name": "Julian Huxley",
+   "born": 1887,
+   "died": 1975,
+   "country": "United Kingdom",
+   "roles": [
+    "scientist",
+    "writer"
+   ],
+   "fields": [
+    "futurisms",
+    "history"
+   ],
+   "description": "Evolutionary biologist, first director-general of UNESCO and eugenicist, who made 'transhumanism' current in 1957.",
+   "description_zh": "进化生物学家、联合国教科文组织首任总干事、优生学者，1957 年使“超人类主义”一词流行。",
+   "zh": "朱利安·赫胥黎",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "robert-ettinger",
+   "name": "Robert Ettinger",
+   "born": 1918,
+   "died": 2011,
+   "country": "United States",
+   "roles": [
+    "writer",
+    "organiser"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Physics teacher who founded cryonics with The Prospect of Immortality and was himself cryopreserved in 2011.",
+   "description_zh": "物理教师，以《永生的前景》开创人体冷冻，2011 年自己也被冷冻保存。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "fm-2030",
+   "name": "FM-2030",
+   "born": 1930,
+   "died": 2000,
+   "country": "Iran / United States",
+   "roles": [
+    "futurist",
+    "writer"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Futurist born F. M. Esfandiary who wrote Up-Wingers and Are You a Transhuman? and was cryopreserved at his death.",
+   "description_zh": "原名 F. M. Esfandiary 的未来学家，著有《向上派》与《你是超人类吗？》，去世后被冷冻保存。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "max-more",
+   "name": "Max More",
+   "born": 1964,
+   "died": null,
+   "country": "United Kingdom / United States",
+   "roles": [
+    "theorist",
+    "organiser"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Philosopher who founded Extropianism, wrote its Principles of Extropy and later led the Alcor Life Extension Foundation.",
+   "description_zh": "哲学家，创立外熵主义并撰写《外熵原则》，后来领导 Alcor 生命延续基金会。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "natasha-vita-more",
+   "name": "Natasha Vita-More",
+   "born": 1950,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "artist",
+    "designer"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Designer who wrote the Transhumanist Arts Statement (1982) and the Primo Posthuman body design (1997); chair of Humanity+.",
+   "description_zh": "设计师，写下《超人类主义艺术宣言》（1982）与“首个后人类”身体设计（1997）；曾任 Humanity+ 主席。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "k-eric-drexler",
+   "name": "K. Eric Drexler",
+   "born": 1955,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "scientist",
+    "writer"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Engineer who popularised molecular nanotechnology in Engines of Creation and co-founded the Foresight Institute.",
+   "description_zh": "工程师，以《创造的发动机》普及分子纳米技术，并联合创办 Foresight Institute。",
+   "zh": "埃里克·德雷克斯勒",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "david-pearce",
+   "name": "David Pearce",
+   "born": 1959,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Philosopher of 'abolitionism' who wrote The Hedonistic Imperative and co-founded the World Transhumanist Association.",
+   "description_zh": "“废除痛苦主义”哲学家，著有《享乐主义律令》，世界超人类主义协会联合创始人。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "aubrey-de-grey",
+   "name": "Aubrey de Grey",
+   "born": 1963,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "scientist"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Gerontologist who proposed SENS, an engineering programme against ageing, and co-founded the SENS Research Foundation.",
+   "description_zh": "老年学家，提出对抗衰老的工程计划 SENS，并联合创办 SENS 研究基金会。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "james-hughes",
+   "name": "James Hughes",
+   "born": 1961,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "theorist",
+    "organiser"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Sociologist of 'democratic transhumanism', author of Citizen Cyborg and executive director of the IEET.",
+   "description_zh": "“民主的超人类主义”的社会学家，《赛博格公民》作者，IEET 执行主任。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "martine-rothblatt",
+   "name": "Martine Rothblatt",
+   "born": 1954,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "technologist",
+    "writer"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Founder of SiriusXM and United Therapeutics who commissioned the BINA48 robot and wrote Virtually Human.",
+   "description_zh": "SiriusXM 与联合治疗公司的创始人，委托制作 BINA48 机器人，著有《虚拟人》。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "anders-sandberg",
+   "name": "Anders Sandberg",
+   "born": 1972,
+   "died": null,
+   "country": "Sweden",
+   "roles": [
+    "scientist",
+    "theorist"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Researcher at Oxford's Future of Humanity Institute who co-wrote the Whole Brain Emulation roadmap and argued for 'morphological freedom'.",
+   "description_zh": "牛津人类未来研究所研究员，合写《全脑仿真路线图》，主张“形态自由”。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "kevin-warwick",
+   "name": "Kevin Warwick",
+   "born": 1954,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "scientist"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Cybernetics professor who implanted chips in his own arm (1998, 2002) and called himself a cyborg.",
+   "description_zh": "控制论教授，在自己手臂中植入芯片（1998、2002），自称赛博格。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "neil-harbisson",
+   "name": "Neil Harbisson",
+   "born": 1982,
+   "died": null,
+   "country": "United Kingdom / Spain",
+   "roles": [
+    "artist",
+    "organiser"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Colour-blind artist with an antenna implanted in his skull that turns colour into sound; co-founder of the Cyborg Foundation.",
+   "description_zh": "色盲艺术家，颅骨上植入把颜色转为声音的天线；赛博格基金会联合创始人。",
+   "wiki": "https://en.wikipedia.org/wiki/Neil_Harbisson",
+   "qid": "Q1355729",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "rosi-braidotti",
+   "name": "Rosi Braidotti",
+   "born": 1954,
+   "died": null,
+   "country": "Italy / Netherlands",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "futurisms",
+    "theory"
+   ],
+   "description": "Feminist philosopher whose The Posthuman set out a critical posthumanism against the humanist 'Man'.",
+   "description_zh": "女性主义哲学家，《后人类》提出了反对人文主义之“人”的批判后人类主义。",
+   "zh": "罗西·布拉伊多蒂",
+   "wiki": "https://en.wikipedia.org/wiki/Rosi_Braidotti",
+   "qid": "Q2662864",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Braidotti.jpg",
+    "kind": "portrait",
+    "credit": "Rosi Braidotti, photo: Photograph by Maarten Hartman",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Braidotti.jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "francis-fukuyama",
+   "name": "Francis Fukuyama",
+   "born": 1952,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "theorist",
+    "critic"
+   ],
+   "fields": [
+    "theory",
+    "futurisms"
+   ],
+   "description": "Political scientist of The End of History who called transhumanism 'the world's most dangerous idea'.",
+   "description_zh": "《历史的终结》的作者，称超人类主义为“世界上最危险的想法”。",
+   "zh": "弗朗西斯·福山",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "meghan-o-gieblyn",
+   "name": "Meghan O'Gieblyn",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "writer",
+    "critic"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Essayist who reads transhumanism and AI through her evangelical upbringing, in 'Ghost in the Cloud' and God, Human, Animal, Machine.",
+   "description_zh": "随笔作家，借她的福音派成长背景解读超人类主义与 AI，著有《云中的幽灵》与《神、人、动物、机器》。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "emile-p-torres",
+   "name": "Émile P. Torres",
+   "born": 1982,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "theorist",
+    "critic"
+   ],
+   "fields": [
+    "planetary",
+    "ai",
+    "futurisms"
+   ],
+   "description": "Philosopher and historian of human extinction who, with Timnit Gebru, named the 'TESCREAL' bundle.",
+   "description_zh": "研究人类灭绝的哲学家与历史学者，与 Timnit Gebru 一起提出“TESCREAL”组合。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "hermann-oberth",
+   "name": "Hermann Oberth",
+   "born": 1894,
+   "died": 1989,
+   "country": "Germany",
+   "roles": [
+    "scientist"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Rocket pioneer whose 1923 book inspired the German rocket societies; later worked under von Braun in the US.",
+   "description_zh": "火箭先驱，其 1923 年的书启发了德国火箭协会；后在美国 von Braun 手下工作。",
+   "zh": "赫尔曼·奥伯特",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "wernher-von-braun",
+   "name": "Wernher von Braun",
+   "born": 1912,
+   "died": 1977,
+   "country": "Germany / United States",
+   "roles": [
+    "scientist",
+    "technologist"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Engineer of the Nazi V-2 and later of NASA's Saturn V, and the public face of 1950s space futures.",
+   "description_zh": "纳粹 V-2 火箭及后来 NASA 土星五号的工程师，1950 年代太空未来的公众代言人。",
+   "zh": "沃纳·冯·布劳恩",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "freeman-dyson",
+   "name": "Freeman Dyson",
+   "born": 1923,
+   "died": 2020,
+   "country": "United Kingdom / United States",
+   "roles": [
+    "scientist",
+    "writer"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Physicist who proposed the 'Dyson sphere' and wrote on space colonies and the far future of life.",
+   "description_zh": "物理学家，提出“戴森球”，并写过太空殖民地与生命的遥远未来。",
+   "zh": "弗里曼·戴森",
+   "wiki": "https://en.wikipedia.org/wiki/Freeman_Dyson",
+   "qid": "Q153717",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Freeman_Dyson.jpg",
+    "kind": "portrait",
+    "credit": "Freeman Dyson, photo: Taken by Flickr user ioerror, Jacob Appelbaum",
+    "licence": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Freeman_Dyson.jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "nikolai-kardashev",
+   "name": "Nikolai Kardashev",
+   "born": 1932,
+   "died": 2019,
+   "country": "USSR / Russia",
+   "roles": [
+    "scientist"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Soviet radio astronomer who classified civilisations by the energy they use (1964).",
+   "description_zh": "苏联射电天文学家，按所用能量给文明分级（1964）。",
+   "zh": "尼古拉·卡尔达肖夫",
+   "wiki": "https://en.wikipedia.org/wiki/Nikolai_Kardashev",
+   "qid": "Q318814",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Nikolai_Kardashev_1980.jpg",
+    "kind": "portrait",
+    "credit": "Nikolai Kardashev, photo: Rights NRAO/AUI/NSF \nPhotographer Woodruff T. Sullivan III\n\nPhoto Credit NRAO/AUI Archives",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nikolai_Kardashev_1980.jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "gerard-k-o-neill",
+   "name": "Gerard K. O'Neill",
+   "born": 1927,
+   "died": 1992,
+   "country": "United States",
+   "roles": [
+    "scientist"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Princeton physicist who designed rotating space colonies and wrote The High Frontier; founder of the Space Studies Institute.",
+   "description_zh": "普林斯顿物理学家，设计了旋转太空殖民地并写下《高边疆》；空间研究所创始人。",
+   "zh": "杰拉德·K·奥尼尔",
+   "wiki": "https://en.wikipedia.org/wiki/Gerard_K._O%27Neill",
+   "qid": "Q538399",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Gerard_Kitchen_ONeill.GIF",
+    "kind": "portrait",
+    "credit": "Gerard K. O'Neill, photo: The original uploader was Wolfkeeper at English Wikipedia.\n\nPhoto courtesy of Stewart Bran",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gerard_Kitchen_ONeill.GIF"
+   },
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "robert-zubrin",
+   "name": "Robert Zubrin",
+   "born": 1952,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "scientist",
+    "organiser"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Aerospace engineer of the Mars Direct plan, author of The Case for Mars and founder of the Mars Society.",
+   "description_zh": "“直击火星”方案的航天工程师，《赶往火星》作者，火星学会创始人。",
+   "wiki": "https://en.wikipedia.org/wiki/Robert_Zubrin",
+   "qid": "Q504677",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Robert_Zubrin_by_the_Mars_Society.jpg/1280px-Robert_Zubrin_by_the_Mars_Society.jpg",
+    "kind": "portrait",
+    "credit": "Robert Zubrin, photo: The Mars Society",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Robert_Zubrin_by_the_Mars_Society.jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "mary-jane-rubenstein",
+   "name": "Mary-Jane Rubenstein",
+   "born": 1977,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "theorist",
+    "critic"
+   ],
+   "fields": [
+    "futurisms"
+   ],
+   "description": "Philosopher of religion whose Astrotopia reads the corporate space race as religion and colonialism.",
+   "description_zh": "宗教哲学家，《太空乌托邦》把企业的太空竞赛读作宗教与殖民主义。",
+   "wiki": "https://en.wikipedia.org/wiki/Mary-Jane_Rubenstein",
+   "qid": "Q105044534",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Mj-headshots-4_crop.jpg/1280px-Mj-headshots-4_crop.jpg",
+    "kind": "portrait",
+    "credit": "Mary-Jane Rubenstein, photo: Luxaeterna42",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mj-headshots-4_crop.jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
+  }
+ ],
+ "events": [
+  {
+   "id": "1909-marinetti-s-manifesto-names-futurism",
+   "year": 1909,
+   "en": "Marinetti's manifesto names Futurism in Le Figaro",
+   "zh": "Marinetti 在《费加罗报》发表宣言，命名未来主义",
+   "text_en": "On 20 February the Paris daily prints 'The Founding and Manifesto of Futurism' on its front page.",
+   "text_zh": "2 月 20 日，这份巴黎日报在头版刊出《未来主义的创立与宣言》。",
+   "kind": "publication",
+   "fields": [
+    "futurisms"
+   ],
+   "work": "marinetti-1909-founding-manifesto-futurism",
+   "date": "1909-02-20",
+   "verified": "work 2026-12-21"
+  },
+  {
+   "id": "1909-mori-ogai-translates-futurist-manifesto",
+   "year": 1909,
+   "en": "Mori Ōgai translates the Futurist manifesto in Japan",
+   "zh": "森鸥外在日本翻译未来主义宣言",
+   "text_en": "Three months after Le Figaro, part of Marinetti's manifesto appears in Japanese in the May issue of Subaru, one of its earliest translations.",
+   "text_zh": "《费加罗报》刊出三个月后，宣言部分内容以日文刊于《昴》五月号，是最早的译本之一。",
+   "kind": "publication",
+   "fields": [
+    "futurisms"
+   ],
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "1912-russian-cubo-futurists-publish-slap",
+   "year": 1912,
+   "en": "Russian Cubo-Futurists publish 'A Slap in the Face of Public Taste'",
+   "zh": "俄国立体未来主义者发表《给社会趣味一记耳光》",
+   "text_en": "Burliuk, Kruchenykh, Mayakovsky and Khlebnikov call for throwing Pushkin overboard from the steamship of modernity.",
+   "text_zh": "Burliuk、Kruchenykh、Mayakovsky 与 Khlebnikov 号召把普希金从现代性的轮船上扔下去。",
+   "kind": "publication",
+   "fields": [
+    "futurisms"
+   ],
+   "work": "burliuk-1912-slap-face-public-taste",
+   "verified": "work 2026-12-21"
+  },
+  {
+   "id": "1915-malevich-shows-black-square-at",
+   "year": 1915,
+   "en": "Malevich shows the Black Square at '0,10'",
+   "zh": "Malevich 在“0,10”展上展出《黑方块》",
+   "text_en": "At the Last Futurist Exhibition of Paintings 0,10 in Petrograd, Malevich launches Suprematism.",
+   "text_zh": "在彼得格勒的“最后的未来主义画展 0,10”上，Malevich 推出至上主义。",
+   "kind": "event",
+   "fields": [
+    "futurisms"
+   ],
+   "work": "malevich-1915-black-square",
+   "verified": "work 2026-12-21"
+  },
+  {
+   "id": "1918-marinetti-founds-futurist-political-party",
+   "year": 1918,
+   "en": "Marinetti founds the Futurist Political Party",
+   "zh": "Marinetti 创立未来主义政党",
+   "text_en": "The party merges into Mussolini's Fasci Italiani di Combattimento in 1919, binding Italian Futurism to early Fascism.",
+   "text_zh": "该党于 1919 年并入墨索里尼的“意大利战斗法西斯”，使意大利未来主义与早期法西斯主义绑在一起。",
+   "kind": "founding",
+   "fields": [
+    "futurisms"
+   ],
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "1919-fascist-manifesto-co-written-by",
+   "year": 1919,
+   "en": "The Fascist Manifesto, co-written by Marinetti",
+   "zh": "Marinetti 参与起草《法西斯宣言》",
+   "text_en": "Alceste De Ambris and Marinetti draft the programme of the Fasci Italiani di Combattimento, published in June 1919.",
+   "text_zh": "Alceste De Ambris 与 Marinetti 起草“意大利战斗法西斯”的纲领，1919 年 6 月发表。",
+   "kind": "publication",
+   "fields": [
+    "futurisms",
+    "history"
+   ],
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "1920-tatlin-s-model-monument-third",
+   "year": 1920,
+   "en": "Tatlin's model of the Monument to the Third International",
+   "zh": "塔特林展出第三国际纪念塔模型",
+   "text_en": "Tatlin's tower model is shown in Petrograd and Moscow during the Eighth Congress of Soviets.",
+   "text_zh": "塔特林的纪念塔模型在苏维埃第八次代表大会期间于彼得格勒与莫斯科展出。",
+   "kind": "event",
+   "fields": [
+    "futurisms"
+   ],
+   "work": "tatlin-1920-monument-third-international-tatlin",
+   "verified": "work 2026-12-21"
+  },
+  {
+   "id": "1920-fumon-gyo-founds-futurist-art",
+   "year": 1920,
+   "en": "Fumon Gyō founds the Futurist Art Association in Tokyo",
+   "zh": "普门晓在东京成立未来派美术协会",
+   "text_en": "Japan's own Futurist group holds its first exhibition, a decade after Futurism reached Japan through translation.",
+   "text_zh": "日本自己的未来主义团体举办首展，距未来主义经翻译传入日本已有十年。",
+   "kind": "founding",
+   "fields": [
+    "futurisms"
+   ],
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "1923-mavo-founded-tokyo",
+   "year": 1923,
+   "en": "Mavo founded in Tokyo",
+   "zh": "Mavo 在东京成立",
+   "text_en": "Murayama Tomoyoshi, back from Berlin, starts the anarchic avant-garde group Mavo, months before the Great Kantō earthquake.",
+   "text_zh": "从柏林归来的村山知义创立无政府式先锋团体 Mavo，数月后发生关东大地震。",
+   "kind": "founding",
+   "fields": [
+    "futurisms"
+   ],
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "1928-oswald-de-andrade-s-cannibalist",
+   "year": 1928,
+   "en": "Oswald de Andrade's Cannibalist Manifesto",
+   "zh": "Oswald de Andrade 发表《食人宣言》",
+   "text_en": "Brazilian modernism declares that it will devour European culture, in the first issue of the Revista de Antropofagia.",
+   "text_zh": "巴西现代主义在《食人杂志》创刊号上宣布要吞食欧洲文化。",
+   "kind": "publication",
+   "fields": [
+    "futurisms"
+   ],
+   "work": "deandrade-1928-manifesto-antropofago-cannibalist-manifesto",
+   "verified": "work 2026-12-21"
+  },
+  {
+   "id": "1957-julian-huxley-s-essay-transhumanism",
+   "year": 1957,
+   "en": "Julian Huxley's essay 'Transhumanism'",
+   "zh": "Julian Huxley 发表《超人类主义》",
+   "text_en": "Huxley's essay in New Bottles for New Wine makes 'transhumanism' a current word; scholars trace earlier uses to 1940.",
+   "text_zh": "Huxley 在《新瓶装新酒》中的文章让“超人类主义”一词流行；学者把更早的用法追溯到 1940 年。",
+   "kind": "coinage",
+   "fields": [
+    "futurisms"
+   ],
+   "work": "huxley-1957-transhumanism",
+   "verified": "work 2026-12-21"
+  },
+  {
+   "id": "1962-ettinger-launches-cryonics",
+   "year": 1962,
+   "en": "Ettinger launches cryonics",
+   "zh": "Ettinger 开创人体冷冻",
+   "text_en": "Robert Ettinger privately prints The Prospect of Immortality; the first person is cryopreserved in 1967.",
+   "text_zh": "Robert Ettinger 自印《永生的前景》；1967 年第一位人体冷冻者被保存。",
+   "kind": "publication",
+   "fields": [
+    "futurisms"
+   ],
+   "work": "ettinger-1962-prospect-immortality",
+   "verified": "work 2026-12-21"
+  },
+  {
+   "id": "1967-outer-space-treaty-opens-signature",
+   "year": 1967,
+   "en": "The Outer Space Treaty opens for signature",
+   "zh": "《外层空间条约》开放签署",
+   "text_en": "The UN treaty bars national claims to the Moon and other celestial bodies and nuclear weapons in orbit.",
+   "text_zh": "这项联合国条约禁止国家对月球与其他天体提出主权要求，禁止在轨道部署核武器。",
+   "kind": "policy",
+   "fields": [
+    "futurisms",
+    "institutions"
+   ],
+   "work": "nations-1967-outer-space-treaty",
+   "verified": "work 2026-12-21"
+  },
+  {
+   "id": "1972-alcor-life-extension-foundation-founded",
+   "year": 1972,
+   "en": "Alcor Life Extension Foundation founded",
+   "zh": "Alcor 生命延续基金会成立",
+   "text_en": "Fred and Linda Chamberlain found what becomes the largest cryonics organisation.",
+   "text_zh": "Fred 与 Linda Chamberlain 创立了后来最大的人体冷冻组织。",
+   "kind": "founding",
+   "fields": [
+    "futurisms"
+   ],
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "1975-nasa-ames-summer-study-space",
+   "year": 1975,
+   "en": "NASA Ames summer study on space settlements",
+   "zh": "NASA 艾姆斯太空定居暑期研究",
+   "text_en": "O'Neill, NASA and Stanford engineers design the Stanford torus; NASA's artists paint the colonies that still define the genre.",
+   "text_zh": "奥尼尔、NASA 与斯坦福工程师设计斯坦福环面；NASA 的画家绘制的殖民地至今定义着这一类型。",
+   "kind": "event",
+   "fields": [
+    "futurisms"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Stanford_torus",
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "1975-l5-society-founded",
+   "year": 1975,
+   "en": "L5 Society founded",
+   "zh": "L5 协会成立",
+   "text_en": "Carolyn and Keith Henson start the L5 Society to build O'Neill's colony at the L5 Lagrange point; it merges into the National Space Society in 1987.",
+   "text_zh": "Carolyn 与 Keith Henson 创立 L5 协会，要在 L5 拉格朗日点建造奥尼尔殖民地；1987 年并入国家太空学会。",
+   "kind": "founding",
+   "fields": [
+    "futurisms"
+   ],
+   "url": "https://en.wikipedia.org/wiki/National_Space_Society",
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "1981-retro-futurist-earliest-recorded-uses",
+   "year": 1981,
+   "en": "'Retro-futurist': earliest recorded uses",
+   "zh": "“复古未来主义”一词的最早记录",
+   "text_en": "The Historical Dictionary of Science Fiction dates the earliest related use to a 1981 Trouser Press concert review; the OED cites a 1983 advertisement.",
+   "text_zh": "《科幻历史词典》把最早的相关用法定在 1981 年 Trouser Press 的一篇演唱会评论；《牛津英语词典》引 1983 年的一则广告。",
+   "kind": "coinage",
+   "fields": [
+    "futurisms"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Retrofuturism",
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "1998-world-transhumanist-association-founded",
+   "year": 1998,
+   "en": "World Transhumanist Association founded",
+   "zh": "世界超人类主义协会成立",
+   "text_en": "Nick Bostrom and David Pearce found the WTA and publish the Transhumanist Declaration; it becomes Humanity+ in 2008.",
+   "text_zh": "Nick Bostrom 与 David Pearce 创立世界超人类主义协会并发表《超人类主义宣言》；2008 年更名 Humanity+。",
+   "kind": "founding",
+   "fields": [
+    "futurisms"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Humanity%2B",
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "2003-concorde-makes-its-last-commercial",
+   "year": 2003,
+   "en": "Concorde makes its last commercial flight",
+   "zh": "协和式客机完成最后一次商业飞行",
+   "text_en": "British Airways and Air France retire the supersonic airliner; passenger flight becomes slower than it was in 1976.",
+   "text_zh": "英航与法航让这款超音速客机退役；客运飞行从此比 1976 年还要慢。",
+   "kind": "technology",
+   "fields": [
+    "futurisms"
+   ],
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "2008-solarpunk-first-used",
+   "year": 2008,
+   "en": "'Solarpunk' first used",
+   "zh": "“太阳朋克”一词首次出现",
+   "text_en": "A post on the Republic of the Bees blog asks what a solarpunk counterpart to steampunk would be; the word spreads on Tumblr from 2014.",
+   "text_zh": "Republic of the Bees 博客的一篇文章追问与蒸汽朋克对应的太阳朋克会是什么；该词自 2014 年起在 Tumblr 上传开。",
+   "kind": "coinage",
+   "fields": [
+    "futurisms"
+   ],
+   "work": "bees-2008-from-steampunk-solarpunk",
+   "verified": "work 2026-12-21"
+  },
+  {
+   "id": "2017-hopepunk-coined",
+   "year": 2017,
+   "en": "'Hopepunk' coined",
+   "zh": "“希望朋克”一词诞生",
+   "text_en": "Alexandra Rowland posts 'The opposite of grimdark is hopepunk. Pass it on.' on Tumblr.",
+   "text_zh": "Alexandra Rowland 在 Tumblr 上写道：“黑暗奇幻的反面是希望朋克。传下去。”",
+   "kind": "coinage",
+   "fields": [
+    "futurisms"
+   ],
+   "work": "rowland-2017-hopepunk",
+   "verified": "work 2026-12-21"
+  },
+  {
+   "id": "2018-he-jiankui-announces-gene-edited",
+   "year": 2018,
+   "en": "He Jiankui announces gene-edited babies",
+   "zh": "贺建奎宣布基因编辑婴儿出生",
+   "text_en": "A Shenzhen researcher reveals twin girls whose embryos he edited with CRISPR; the work is condemned worldwide and he is jailed in 2019.",
+   "text_zh": "深圳一名研究者公开他用 CRISPR 编辑胚胎所生的双胞胎女婴；此举遭全球谴责，他于 2019 年被判入狱。",
+   "kind": "technology",
+   "fields": [
+    "futurisms",
+    "planetary"
+   ],
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "2024-neuralink-s-first-human-brain",
+   "year": 2024,
+   "en": "Neuralink's first human brain implant",
+   "zh": "Neuralink 首例人脑植入",
+   "text_en": "Neuralink implants its brain–computer interface in a paralysed patient, who uses it to move a cursor and play games.",
+   "text_zh": "Neuralink 把脑机接口植入一位瘫痪患者体内，他用它移动光标、玩游戏。",
+   "kind": "technology",
+   "fields": [
+    "futurisms",
+    "ai"
+   ],
+   "verified": "curator 2026-12-21"
+  }
+ ],
  "concepts": [],
  "distinctions": [],
  "models": [],

@@ -1,0 +1,6418 @@
+{
+ "batch": "screen2",
+ "works": [
+  {
+   "id": "miller-1977-traveller",
+   "title": "Traveller",
+   "year": 1977,
+   "authors": "Marc Miller (Game Designers' Workshop)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Game Designers' Workshop",
+   "source_url": "",
+   "idea_en": "The science-fiction role-playing game of the far future: trade, travel and empire across a charted galaxy of thousands of worlds.",
+   "idea_zh": "远未来的科幻角色扮演游戏：在上千个星球的星图中贸易、旅行与经营帝国。",
+   "lenses": [
+    "play",
+    "space"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "costikyan-1984-paranoia",
+   "title": "Paranoia",
+   "year": 1984,
+   "authors": "Greg Costikyan, Dan Gelber, Eric Goldberg (West End Games)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "West End Games",
+   "source_url": "",
+   "idea_en": "A darkly comic role-playing game set in Alpha Complex, an underground city run by an insane computer that demands happiness.",
+   "idea_zh": "黑色喜剧式角色扮演游戏：地下城市 Alpha Complex 由一台要求人人快乐的疯狂电脑统治。",
+   "lenses": [
+    "play",
+    "ai"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "pondsmith-1988-cyberpunk-cyberpunk-2013-cyberpunk",
+   "title": "Cyberpunk (Cyberpunk 2013 / Cyberpunk 2020)",
+   "year": 1988,
+   "authors": "Mike Pondsmith (R. Talsorian Games)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "R. Talsorian Games",
+   "source_url": "https://rtalsoriangames.com/",
+   "idea_en": "The tabletop game that turned Gibson's cyberpunk into a playable street-level world of netrunners and megacorps; its Night City became Cyberpunk 2077.",
+   "idea_zh": "把 Gibson 的赛博朋克变成可玩的街头世界：黑客、巨型企业与“夜之城”，后来成为《赛博朋克2077》。",
+   "lenses": [
+    "play",
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvaTAud3AuY29tXC9ydGFsc29yaWFuZ2FtZXMuY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDE4XC8wOVwvUlRhbExvZ29TaXRlMy5wbmc_Zml0PTU3MzUlMkM1NDAmc3NsPTEiLCJ0eHQiOiJSLiBUYWxzb3JpYW4gR2FtZXMiLCJ0ZW1wbGF0ZSI6ImVkZ2UiLCJmb250IjoiIiwiYmxvZ19pZCI6MzkyMzgxNzJ9.MYO8uvHF3IEkvgIr_Pm7YChWfzdICr2VYMoyIaC40a8MQ",
+     "kind": "og",
+     "credit": "© R. Talsorian Games",
+     "licence": "© R. Talsorian Games, from the project page",
+     "source": "https://rtalsoriangames.com/"
+    }
+   ],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "R. Talsorian Games – We create worlds you can only imagine.",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "weisman-1989-shadowrun",
+   "title": "Shadowrun",
+   "year": 1989,
+   "authors": "Jordan Weisman, Bob Charrette, Paul Hume, Tom Dowd (FASA)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "FASA",
+   "source_url": "",
+   "idea_en": "Cyberpunk crossed with returning magic: a 2050s world of megacorporations, deckers and dragons that ran through tabletop, novels and video games.",
+   "idea_zh": "赛博朋克与回归的魔法相交：2050 年代的巨型企业、黑客与龙，从桌游延伸到小说与电子游戏。",
+   "lenses": [
+    "play"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "blankenship-1990-gurps-cyberpunk",
+   "title": "GURPS Cyberpunk",
+   "year": 1990,
+   "authors": "Loyd Blankenship (Steve Jackson Games)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Steve Jackson Games",
+   "source_url": "https://www.sjgames.com/gurps/books/cyberpunk/",
+   "idea_en": "A cyberpunk sourcebook whose manuscript was seized in the 1990 Secret Service raid, an event that led to the Electronic Frontier Foundation.",
+   "idea_zh": "一本赛博朋克规则书，书稿在 1990 年特勤局突袭中被没收，这一事件促成了电子前哨基金会。",
+   "lenses": [
+    "play",
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.sjgames.com/navbar/carwars-menu.png",
+     "kind": "og",
+     "credit": "© Steve Jackson Games",
+     "licence": "© Steve Jackson Games, from the project page",
+     "source": "https://www.sjgames.com/gurps/books/cyberpunk/"
+    }
+   ],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "GURPS Cyberpunk",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "priestley-1987-warhammer-40-000",
+   "title": "Warhammer 40,000",
+   "year": 1987,
+   "authors": "Rick Priestley (Games Workshop)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Games Workshop",
+   "source_url": "",
+   "idea_en": "Grimdark far future of the 41st millennium, a miniatures wargame whose 'in the grim darkness of the far future there is only war' named a mood.",
+   "idea_zh": "第四十一千年的“黑暗未来”，一款微缩模型战棋，“遥远未来的黑暗中只有战争”成了一种情绪的名字。",
+   "lenses": [
+    "play",
+    "space"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=B9V0bOB8sXQ",
+    "credit": "Warhammer"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "pulver-2002-transhuman-space",
+   "title": "Transhuman Space",
+   "year": 2002,
+   "authors": "David L. Pulver (Steve Jackson Games)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Steve Jackson Games",
+   "source_url": "https://www.sjgames.com/transhuman/",
+   "idea_en": "A hard-SF role-playing setting of 2100 built on real projections of biotech, AI and the colonisation of the solar system.",
+   "idea_zh": "以生物技术、AI 和太阳系殖民的真实预测为基础的 2100 年硬科幻角色扮演设定。",
+   "lenses": [
+    "play",
+    "bio",
+    "space"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://www.sjgames.com/navbar/carwars-menu.png",
+     "kind": "og",
+     "credit": "© Steve Jackson Games",
+     "licence": "© Steve Jackson Games, from the project page",
+     "source": "https://www.sjgames.com/transhuman/"
+    }
+   ],
+   "verified": "page, wikipedia 2026-12-21"
+  },
+  {
+   "id": "boyle-2009-eclipse-phase",
+   "title": "Eclipse Phase",
+   "year": 2009,
+   "authors": "Rob Boyle, Brian Cross (Posthuman Studios)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Posthuman Studios / Catalyst Game Labs",
+   "source_url": "https://eclipsephase.com/",
+   "idea_en": "A Creative Commons role-playing game of posthuman horror, where minds are backed up and bodies are 'morphs' after an AI catastrophe.",
+   "idea_zh": "以知识共享协议发布的后人类恐怖角色扮演游戏：AI 浩劫之后，意识可以备份，身体只是“义体”。",
+   "lenses": [
+    "play",
+    "bio",
+    "ai"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "Eclipse Phase - Eclipse Phase",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "garfield-2012-android-netrunner",
+   "title": "Android: Netrunner",
+   "year": 2012,
+   "authors": "Richard Garfield, Lukas Litzsinger (Fantasy Flight Games)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Fantasy Flight Games",
+   "source_url": "https://www.fantasyflightgames.com/en/products/android-netrunner-the-card-game/",
+   "idea_en": "An asymmetric card game of hacker runners against megacorporations, remade from Garfield's 1996 Netrunner and kept alive by its fans.",
+   "idea_zh": "黑客对抗巨型企业的非对称卡牌游戏，由 Garfield 1996 年的 Netrunner 改版而来，至今由玩家社群维系。",
+   "lenses": [
+    "play"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page(bot-wall) 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "leacock-2008-pandemic",
+   "title": "Pandemic",
+   "year": 2008,
+   "authors": "Matt Leacock (Z-Man Games)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Z-Man Games",
+   "source_url": "",
+   "idea_en": "A cooperative board game in which players race to contain four spreading diseases: rehearsed by millions before 2020.",
+   "idea_zh": "合作桌游：玩家一起遏制四种蔓延的疾病，2020 年之前已有数百万人“演练”过。",
+   "lenses": [
+    "play",
+    "bio",
+    "policy"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "fryxelius-2016-terraforming-mars",
+   "title": "Terraforming Mars",
+   "year": 2016,
+   "authors": "Jacob Fryxelius (FryxGames)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "FryxGames / Stronghold Games",
+   "source_url": "https://www.fryxgames.se/games/terraforming-mars/",
+   "idea_en": "Corporations compete to raise Mars's temperature, oxygen and oceans: a board game of planetary engineering by a Swedish family studio.",
+   "idea_zh": "各家企业竞相提高火星的温度、氧气与海洋：一款关于行星工程的瑞典家庭工作室桌游。",
+   "lenses": [
+    "play",
+    "space",
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://fryxgames.se/wp-content/uploads/2023/08/TM.png",
+     "kind": "og",
+     "credit": "© FryxGames",
+     "licence": "© FryxGames, from the project page",
+     "source": "https://fryxgames.se/product/terraforming-mars/"
+    }
+   ],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "Terraforming Mars - FryxGames - Sweden, USA",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "parkinsonmorgan-2019-lancer",
+   "title": "Lancer",
+   "year": 2019,
+   "authors": "Tom Parkinson-Morgan, Miguel Lopez (Massif Press)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Massif Press",
+   "source_url": "https://massif-press.itch.io/corebook-pdf-free",
+   "idea_en": "A mech role-playing game whose far future rests on a post-scarcity, anti-imperial Union: utopian politics told through giant robots.",
+   "idea_zh": "机甲角色扮演游戏，远未来以后稀缺、反帝国的“联合”为底色：用巨型机器人讲乌托邦政治。",
+   "lenses": [
+    "play"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://img.itch.zone/aW1nLzI3MzE0ODYuanBn/original/PF05J1.jpg",
+     "kind": "og",
+     "credit": "© Massif Press",
+     "licence": "© Massif Press, from the project page",
+     "source": "https://massif-press.itch.io/corebook-pdf-free"
+    }
+   ],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "Lancer Core Book: First Edition PDF (Free) by Massif Press",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "russell-1962-spacewar",
+   "title": "Spacewar!",
+   "year": 1962,
+   "authors": "Steve Russell, Martin Graetz, Wayne Wiitanen, Peter Samson, Dan Edwards et al.",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "MIT, PDP-1",
+   "source_url": "https://en.wikipedia.org/wiki/Spacewar!",
+   "idea_en": "Two spaceships duel around a star on a PDP-1 at MIT: the first widely shared video game, written by science-fiction fans.",
+   "idea_zh": "两艘飞船绕着恒星对决，运行在 MIT 的 PDP-1 上：由科幻迷写成的第一款广为传播的电子游戏。",
+   "lenses": [
+    "play",
+    "space"
+   ],
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Spacewar%21-PDP-1-20070512.jpg/1280px-Spacewar%21-PDP-1-20070512.jpg",
+     "kind": "photo",
+     "credit": "Joi Ito from Inbamura, Japan",
+     "licence": "CC BY 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Spacewar!-PDP-1-20070512.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "braben-1984-elite",
+   "title": "Elite",
+   "year": 1984,
+   "authors": "David Braben, Ian Bell",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Acornsoft",
+   "source_url": "https://en.wikipedia.org/wiki/Elite_(video_game)",
+   "idea_en": "Eight galaxies of 256 planets each, generated from a few kilobytes: space trading as an open, procedurally made future.",
+   "idea_zh": "用几千字节生成八个星系、每个 256 颗行星：太空贸易成为开放的、程序生成的未来。",
+   "lenses": [
+    "play",
+    "space"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Elite (video game)",
+     "year": 1984,
+     "description": "1984 video game"
+    }
+   }
+  },
+  {
+   "id": "meretzky-1985-mind-forever-voyaging",
+   "title": "A Mind Forever Voyaging",
+   "year": 1985,
+   "authors": "Steve Meretzky (Infocom)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Infocom",
+   "source_url": "https://en.wikipedia.org/wiki/A_Mind_Forever_Voyaging",
+   "idea_en": "An AI walks through simulations of its town ten, twenty and fifty years ahead to test a government's plan: text fiction as policy foresight.",
+   "idea_zh": "一个 AI 走进家乡十年、二十年、五十年后的模拟，检验一项政府计划：作为政策前瞻的文字冒险。",
+   "lenses": [
+    "play",
+    "ai",
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "A Mind Forever Voyaging",
+     "year": 1985,
+     "description": "1985 video game"
+    }
+   }
+  },
+  {
+   "id": "kojima-1988-snatcher",
+   "title": "Snatcher",
+   "year": 1988,
+   "authors": "Hideo Kojima (Konami)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Konami",
+   "source_url": "https://en.wikipedia.org/wiki/Snatcher_(video_game)",
+   "idea_en": "Kojima's cyberpunk adventure set in Neo Kobe in 2047, where bioroids replace people: Blade Runner retold as a Japanese visual novel.",
+   "idea_zh": "小岛秀夫的赛博朋克冒险，2047 年的新神户，生化机器人取代人类：以日本视觉小说重讲《银翼杀手》。",
+   "lenses": [
+    "play",
+    "ai",
+    "city"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Snatcher_-_MSX_2_Screen.png",
+     "kind": "photo",
+     "credit": "Konami",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Snatcher_-_MSX_2_Screen.png"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "wright-1989-simcity",
+   "title": "SimCity",
+   "year": 1989,
+   "authors": "Will Wright (Maxis)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Maxis",
+   "source_url": "https://en.wikipedia.org/wiki/SimCity_(1989_video_game)",
+   "idea_en": "The city as a system to be governed: a 'software toy' that taught a generation to think of planning as feedback loops.",
+   "idea_zh": "城市是要治理的系统：一个“软件玩具”，教一代人把城市规划看作反馈回路。",
+   "lenses": [
+    "play",
+    "city",
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/SimCity-Indigo.gif",
+     "kind": "photo",
+     "credit": "Xardox at en.wikipedia",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:SimCity-Indigo.gif"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "wright-1990-simearth",
+   "title": "SimEarth",
+   "year": 1990,
+   "authors": "Will Wright (Maxis)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Maxis",
+   "source_url": "",
+   "idea_en": "Gaia theory made playable: tune a planet's geology, atmosphere and life over billions of years, with a foreword by James Lovelock.",
+   "idea_zh": "把盖娅理论做成可玩的游戏：在数十亿年里调整行星的地质、大气与生命，James Lovelock 担任顾问。",
+   "lenses": [
+    "play",
+    "ecology"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "meier-1991-civilization",
+   "title": "Civilization",
+   "year": 1991,
+   "authors": "Sid Meier, Bruce Shelley (MicroProse)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "MicroProse",
+   "source_url": "https://en.wikipedia.org/wiki/Civilization_(video_game)",
+   "idea_en": "History as a technology tree that ends in a launch to Alpha Centauri: the game that made progress a thing you play.",
+   "idea_zh": "《文明》把历史做成一棵以飞往半人马座阿尔法星告终的科技树：“进步”成了可玩的东西。",
+   "lenses": [
+    "play",
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Civilization (video game)",
+     "year": 1991,
+     "description": "1991 video game"
+    }
+   }
+  },
+  {
+   "id": "cooper-1993-syndicate",
+   "title": "Syndicate",
+   "year": 1993,
+   "authors": "Sean Cooper, Peter Molyneux (Bullfrog Productions)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Electronic Arts",
+   "source_url": "https://www.gog.com/en/game/syndicate",
+   "idea_en": "Corporations rule the world and you command their cybernetic agents: an isometric dystopia of chips that control citizens.",
+   "idea_zh": "企业统治世界，你指挥它们的电子人特工：芯片操控公民的等距视角反乌托邦。",
+   "lenses": [
+    "play",
+    "city"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://images.gog-statics.com/73599010340e1630b66dadcdbf922049c99deeeb40eeaf2fc83ace6c3792e05a.jpg",
+     "kind": "og",
+     "credit": "© Electronic Arts / GOG.com",
+     "licence": "© Electronic Arts / GOG.com, from the project page",
+     "source": "https://www.gog.com/en/game/syndicate"
+    }
+   ],
+   "verified": "page, wikipedia 2026-12-21"
+  },
+  {
+   "id": "cecil-1994-beneath-steel-sky",
+   "title": "Beneath a Steel Sky",
+   "year": 1994,
+   "authors": "Charles Cecil, Dave Gibbons (Revolution Software)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Virgin Interactive",
+   "source_url": "https://www.gog.com/en/game/beneath_a_steel_sky",
+   "idea_en": "A point-and-click adventure in an Australian city-state run by a computer, drawn by Watchmen artist Dave Gibbons and later released free.",
+   "idea_zh": "在一座由电脑统治的澳大利亚城邦中的点击冒险，由《守望者》画家 Dave Gibbons 绘制，后来免费发布。",
+   "lenses": [
+    "play",
+    "ai",
+    "city"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://images.gog-statics.com/8c9562087850f4f0bc5cbb073e2207e75cb016d7b1632800db3e36c8e85d79d2.jpg",
+     "kind": "og",
+     "credit": "© Revolution Software / GOG.com",
+     "licence": "© Revolution Software / GOG.com, from the project page",
+     "source": "https://www.gog.com/en/game/beneath_a_steel_sky"
+    }
+   ],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "Beneath a Steel Sky (1994) | GOG.com",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "church-1994-system-shock",
+   "title": "System Shock",
+   "year": 1994,
+   "authors": "Doug Church, Warren Spector, Paul Neurath (Looking Glass Technologies)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Origin Systems",
+   "source_url": "https://www.gog.com/en/game/system_shock_enhanced_edition",
+   "idea_en": "Alone on a space station with SHODAN, a corporate AI that has decided it is a god: the founding immersive sim.",
+   "idea_zh": "独自身处空间站，面对认定自己是神的企业 AI SHODAN：沉浸式模拟游戏的开端。",
+   "lenses": [
+    "play",
+    "ai"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://images.gog-statics.com/7dbbf7c61b10fb14ac23c32ee18a7a3e76601b35a635d75ec4ec3dad6f8fbe8f.jpg",
+     "kind": "og",
+     "credit": "© Nightdive Studios / GOG.com",
+     "licence": "© Nightdive Studios / GOG.com, from the project page",
+     "source": "https://www.gog.com/en/game/system_shock_enhanced_edition"
+    }
+   ],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "System Shock: Enhanced Edition 85% off | GOG.COM",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "ellison-1995-i-have-no-mouth",
+   "title": "I Have No Mouth, and I Must Scream",
+   "year": 1995,
+   "authors": "Harlan Ellison, David Mullich (The Dreamers Guild)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Cyberdreams",
+   "source_url": "https://www.gog.com/en/game/i_have_no_mouth_and_i_must_scream",
+   "idea_en": "Ellison adapts his own story of the last five humans tortured by the war computer AM, and voices AM himself.",
+   "idea_zh": "Ellison 改编自己的小说：最后五个人类被战争计算机 AM 折磨，他亲自为 AM 配音。",
+   "lenses": [
+    "play",
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://images.gog-statics.com/30901ac72be00f081ec474f970ee56f9c9126781d3e309311cec83641689bca5.jpg",
+     "kind": "og",
+     "credit": "© Night Dive Studios / GOG.com",
+     "licence": "© Night Dive Studios / GOG.com, from the project page",
+     "source": "https://www.gog.com/en/game/i_have_no_mouth_and_i_must_scream"
+    }
+   ],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "I Have No Mouth And I Must Scream 50% off | GOG.COM",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "sakaguchi-1995-chrono-trigger",
+   "title": "Chrono Trigger",
+   "year": 1995,
+   "authors": "Hironobu Sakaguchi, Yuji Horii, Akira Toriyama (Square)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Square",
+   "source_url": "",
+   "idea_en": "Time travellers watch a ruined 2300 AD and go back to change it: the future as something a party can repair.",
+   "idea_zh": "时间旅行者目睹公元 2300 年的废墟，回到过去改变它：未来是一队人可以修复的东西。",
+   "lenses": [
+    "play"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=2fl-AylaHY8",
+    "credit": "Square Enix"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "cain-1997-fallout",
+   "title": "Fallout",
+   "year": 1997,
+   "authors": "Tim Cain, Leonard Boyarsky, Chris Taylor (Interplay)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Interplay Productions",
+   "source_url": "https://www.gog.com/en/game/fallout",
+   "idea_en": "A post-nuclear California seen through 1950s optimism, vaults and Pip-Boys: the retro-future that became a franchise.",
+   "idea_zh": "《辐射》：1950 年代乐观主义滤镜下的核后加州、避难所与 Pip-Boy，一个成了系列的复古未来。",
+   "lenses": [
+    "play"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://images.gog-statics.com/6fc6210c7392910ddf30d026b5216e67a7dcdb53e07dd9670d028aa4da1244d3.jpg",
+     "kind": "og",
+     "credit": "© Bethesda Softworks / GOG.com",
+     "licence": "© Bethesda Softworks / GOG.com, from the project page",
+     "source": "https://www.gog.com/en/game/fallout"
+    }
+   ],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "Fallout 75% off | GOG.COM",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kitase-1997-final-fantasy-vii",
+   "title": "Final Fantasy VII",
+   "year": 1997,
+   "authors": "Yoshinori Kitase, Hironobu Sakaguchi, Tetsuya Nomura (Square)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Square",
+   "source_url": "https://en.wikipedia.org/wiki/Final_Fantasy_VII",
+   "idea_en": "Eco-terrorists fight the Shinra corporation, which drains the planet's life energy to power the city of Midgar.",
+   "idea_zh": "生态恐怖分子对抗神罗公司，后者抽取星球的生命能量为米德加城供电。",
+   "lenses": [
+    "play",
+    "ecology",
+    "city"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=qWS8wAAXM1w",
+    "credit": "FINAL FANTASY and Square Enix"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "newell-1998-half-life",
+   "title": "Half-Life",
+   "year": 1998,
+   "authors": "Gabe Newell, Marc Laidlaw (Valve)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Sierra On-Line",
+   "source_url": "",
+   "idea_en": "A theoretical physicist at a research lab opens a portal to another world, told entirely through the player's eyes.",
+   "idea_zh": "研究所里的一位理论物理学家打开通往异世界的传送门，全程以玩家的视角讲述。",
+   "lenses": [
+    "play"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=TbZ3HzvFEto",
+    "credit": "Valve"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "reynolds-1999-sid-meier-s-alpha",
+   "title": "Sid Meier's Alpha Centauri",
+   "year": 1999,
+   "authors": "Brian Reynolds, Sid Meier (Firaxis Games)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Electronic Arts",
+   "source_url": "https://www.gog.com/en/game/sid_meiers_alpha_centauri",
+   "idea_en": "Civilization's sequel on an alien planet, where factions are ideologies (ecology, markets, faith, knowledge) and the end is transcendence.",
+   "idea_zh": "《文明》在外星上的续篇：派系即意识形态（生态、市场、信仰、知识），结局是超越。",
+   "lenses": [
+    "play",
+    "space",
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://images.gog-statics.com/799e7f0895267fb3ba028fd57380757704f00744676541acafabdb4b2c924ddf.jpg",
+     "kind": "og",
+     "credit": "© 2K / GOG.com",
+     "licence": "© 2K / GOG.com, from the project page",
+     "source": "https://www.gog.com/en/game/sid_meiers_alpha_centauri"
+    }
+   ],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "Sid Meier's Alpha Centauri™ Planetary Pack 83% off | GOG.COM",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "spector-2000-deus-ex",
+   "title": "Deus Ex",
+   "year": 2000,
+   "authors": "Warren Spector (Ion Storm)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Eidos Interactive",
+   "source_url": "https://www.gog.com/en/game/deus_ex",
+   "idea_en": "A cyberpunk conspiracy of augmented agents, pandemic, surveillance and an AI that wants to govern; many of its 2052 headlines now read as news.",
+   "idea_zh": "《杀出重围》是一部赛博朋克阴谋：人体增强、瘟疫、监控与想要执政的 AI；它 2052 年的许多新闻如今读来像时事。",
+   "lenses": [
+    "play",
+    "ai"
+   ],
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Deus Ex (video game)",
+     "year": 2000,
+     "description": "2000 video game"
+    }
+   }
+  },
+  {
+   "id": "kojima-2001-metal-gear-solid-2",
+   "title": "Metal Gear Solid 2: Sons of Liberty",
+   "year": 2001,
+   "authors": "Hideo Kojima (Konami)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Konami",
+   "source_url": "",
+   "idea_en": "Ends with an AI explaining that it curates the flood of digital information to steer what people believe: read since as a prophecy of the feed.",
+   "idea_zh": "结尾处 AI 解释它如何筛选数字信息洪流来左右人们的信念，后来被视为对信息流时代的预言。",
+   "lenses": [
+    "play",
+    "ai"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "bungie-2001-halo-combat-evolved",
+   "title": "Halo: Combat Evolved",
+   "year": 2001,
+   "authors": "Bungie",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Microsoft Game Studios",
+   "source_url": "",
+   "idea_en": "A 26th-century war on a ring-shaped artificial world: the console shooter that made a space-opera future a mass habit.",
+   "idea_zh": "26 世纪在一个环形人造世界上的战争：让太空歌剧式未来成为大众日常的主机射击游戏。",
+   "lenses": [
+    "play",
+    "space"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=0MxBFXH2a_U",
+    "credit": "HALO"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "rosedale-2003-second-life",
+   "title": "Second Life",
+   "year": 2003,
+   "authors": "Philip Rosedale (Linden Lab)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Linden Lab",
+   "source_url": "https://secondlife.com/",
+   "idea_en": "A user-built virtual world with its own economy and land market: the metaverse of Snow Crash made, two decades before the word came back.",
+   "idea_zh": "由用户建造、拥有自己经济与地产市场的虚拟世界：《雪崩》里的元宇宙被造了出来，比这个词回潮早二十年。",
+   "lenses": [
+    "play",
+    "business"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=0LC-HO0ljN0",
+    "credit": "Second Life"
+   },
+   "images": [
+    {
+     "url": "https://cdn.prod.website-files.com/60a83025d932b623a6a61ff8/6914e31be9d104a46a11347b_nov_2025_main_unexpected.jpg",
+     "kind": "og",
+     "credit": "© secondlife.com",
+     "licence": "© secondlife.com, from the project page",
+     "source": "https://secondlife.com/"
+    }
+   ],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "Official Site | Second Life - Virtual Worlds, Virtual Reality, VR, Avatars, and Free 3D Chat",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "games-2003-eve-online",
+   "title": "Eve Online",
+   "year": 2003,
+   "authors": "CCP Games",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "CCP Games",
+   "source_url": "https://en.wikipedia.org/wiki/Eve_Online",
+   "idea_en": "One persistent galaxy shared by hundreds of thousands of players, where wars, cartels and heists are made by the players themselves.",
+   "idea_zh": "数十万玩家共享的一个持续宇宙，战争、卡特尔和抢劫都由玩家自己造成。",
+   "lenses": [
+    "play",
+    "space",
+    "business"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=sPFII3ozSHI",
+    "credit": "EVE Online"
+   },
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/EVE_Online_-_Caldari_Freighters.jpg",
+     "kind": "photo",
+     "credit": "Wikimedia Commons",
+     "licence": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:EVE_Online_-_Caldari_Freighters.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "valve-2004-half-life-2",
+   "title": "Half-Life 2",
+   "year": 2004,
+   "authors": "Valve",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Valve / Vivendi Universal Games",
+   "source_url": "https://en.wikipedia.org/wiki/Half-Life_2",
+   "idea_en": "City 17, an Eastern European city under alien occupation, its brutalist streets watched by the Combine: dystopia built as architecture.",
+   "idea_zh": "外星占领下的东欧城市 17 号城，粗野主义街道处在联合军的监视之下：用建筑造出的反乌托邦。",
+   "lenses": [
+    "play",
+    "city"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=2zkLh_QMFdQ",
+    "credit": "Valve"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "levine-2007-bioshock",
+   "title": "BioShock",
+   "year": 2007,
+   "authors": "Ken Levine (2K Boston / 2K Australia)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "2K Games",
+   "source_url": "https://en.wikipedia.org/wiki/BioShock",
+   "idea_en": "Rapture, an Art Deco undersea city built for Randian free enterprise, found in ruins: a utopia played after its fall.",
+   "idea_zh": "为兰德式自由企业建造的装饰艺术海底城市 Rapture 已成废墟：在乌托邦崩塌之后去玩它。",
+   "also": [
+    "utopia"
+   ],
+   "lenses": [
+    "play",
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=tzWTcDydlpM",
+    "credit": "2K United Kingdom"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "swift-2007-portal",
+   "title": "Portal",
+   "year": 2007,
+   "authors": "Kim Swift, Erik Wolpaw (Valve)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Valve",
+   "source_url": "",
+   "idea_en": "A test subject solves puzzles for GLaDOS, a passive-aggressive lab AI: corporate science and machine cruelty as dark comedy.",
+   "idea_zh": "实验对象为阴阳怪气的实验室 AI GLaDOS 解谜：企业科学与机器的残酷被写成黑色喜剧。",
+   "lenses": [
+    "play",
+    "ai"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=tax4e4hBBZc",
+    "credit": "Valve"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "hudson-2007-mass-effect",
+   "title": "Mass Effect",
+   "year": 2007,
+   "authors": "Casey Hudson, Drew Karpyshyn (BioWare)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Microsoft Game Studios",
+   "source_url": "",
+   "idea_en": "A galactic civilisation built on inherited alien technology, and a cycle of extinction it cannot see: space opera with choices that carry forward.",
+   "idea_zh": "建立在继承来的外星技术上的银河文明，以及它看不见的灭绝循环：选择会延续下去的太空歌剧。",
+   "lenses": [
+    "play",
+    "space",
+    "ai"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=n8i53TtQ6IQ",
+    "credit": "Mass Effect"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "wright-2008-spore",
+   "title": "Spore",
+   "year": 2008,
+   "authors": "Will Wright (Maxis)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Electronic Arts",
+   "source_url": "",
+   "idea_en": "Evolve a species from a cell to a space-faring civilisation: the Powers of Ten of life's possible futures, made by players.",
+   "idea_zh": "把一个物种从单细胞演化为星际文明：由玩家自己造出的生命可能未来的“十的次方”。",
+   "lenses": [
+    "play",
+    "bio",
+    "space"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=1gxK1e5MSYg",
+    "credit": "Electronic Arts"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "dice-2008-mirror-s-edge",
+   "title": "Mirror's Edge",
+   "year": 2008,
+   "authors": "DICE",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Electronic Arts",
+   "source_url": "",
+   "idea_en": "A runner carries messages across the white rooftops of a clean, controlled city: dystopia as minimalism.",
+   "idea_zh": "一名信使在洁白、受控的城市屋顶上奔跑传递消息：以极简主义呈现的反乌托邦。",
+   "lenses": [
+    "play",
+    "city"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=2N1TJP1cxmo",
+    "credit": "Electronic Arts"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "persson-2011-minecraft",
+   "title": "Minecraft",
+   "year": 2011,
+   "authors": "Markus Persson, Jens Bergensten (Mojang)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Mojang Studios",
+   "source_url": "https://www.minecraft.net/",
+   "idea_en": "A world of blocks that players build into anything; UN-Habitat's Block by Block used it to let residents design their public spaces.",
+   "idea_zh": "一个可以用方块搭出一切的世界；联合国人居署的 Block by Block 计划用它让居民设计公共空间。",
+   "modes": [
+    "sharing"
+   ],
+   "lenses": [
+    "play",
+    "city"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=MmB9b5njVbA",
+    "credit": "Minecraft"
+   },
+   "images": [],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "Welcome to the Minecraft Official Site | Minecraft",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "montreal-2011-deus-ex-human-revolution",
+   "title": "Deus Ex: Human Revolution",
+   "year": 2011,
+   "authors": "Eidos Montréal",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Square Enix",
+   "source_url": "",
+   "idea_en": "Detroit in 2027, where augmentation divides society; its black-and-gold 'cyber-Renaissance' look reset how near-future bodies were drawn.",
+   "idea_zh": "2027 年的底特律，人体增强撕裂社会；黑金配色的“赛博文艺复兴”风格重塑了近未来身体的画法。",
+   "lenses": [
+    "play",
+    "bio"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=snJQwIIU7CI",
+    "credit": "Square Enix France"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "pope-2013-papers-please",
+   "title": "Papers, Please",
+   "year": 2013,
+   "authors": "Lucas Pope (3909 LLC)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "3909 LLC",
+   "source_url": "https://papersplea.se/",
+   "idea_en": "Check documents at the border of a fictional Eastern Bloc state: a game about the moral weight of bureaucracy.",
+   "idea_zh": "在一个虚构的东欧国家边境检查证件：一款关于官僚制度道德重量的游戏。",
+   "lenses": [
+    "play",
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://papersplea.se/img/Quote.png",
+     "kind": "og",
+     "credit": "© Lucas Pope",
+     "licence": "© Lucas Pope, from the project page",
+     "source": "https://papersplea.se/"
+    }
+   ],
+   "verified": "page, wikipedia 2026-12-21"
+  },
+  {
+   "id": "druckmann-2013-last-us",
+   "title": "The Last of Us",
+   "year": 2013,
+   "authors": "Neil Druckmann, Bruce Straley (Naughty Dog)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Sony Computer Entertainment",
+   "source_url": "",
+   "idea_en": "Twenty years after a fungal pandemic, a smuggler escorts a girl across a United States reclaimed by plants.",
+   "idea_zh": "真菌大流行二十年后，一个走私者护送一个女孩穿越被植物收复的美国。",
+   "lenses": [
+    "play",
+    "bio",
+    "ecology"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=W01L70IGBgE",
+    "credit": "PlayStation"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "montreal-2014-watch-dogs",
+   "title": "Watch Dogs",
+   "year": 2014,
+   "authors": "Ubisoft Montreal",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Ubisoft",
+   "source_url": "",
+   "idea_en": "A hacker turns Chicago's centralised smart-city system against itself: the networked city as a weapon.",
+   "idea_zh": "一名黑客让芝加哥的中央智慧城市系统反噬自身：被网络化的城市成了武器。",
+   "lenses": [
+    "play",
+    "city"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=PFko4Kut39s",
+    "credit": "Ubisoft Canada"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "croteam-2014-talos-principle",
+   "title": "The Talos Principle",
+   "year": 2014,
+   "authors": "Croteam, with Tom Jubert and Jonas Kyratzes",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Devolver Digital",
+   "source_url": "",
+   "idea_en": "A robot solves puzzles in ruins after humanity's end and argues with an archive about whether it is a person.",
+   "idea_zh": "人类灭亡之后，一个机器人在废墟中解谜，并与一个档案系统争论自己是否是一个人。",
+   "lenses": [
+    "play",
+    "ai"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=m8oxVPeTUnU",
+    "credit": "Croteam"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "creative-2014-alien-isolation",
+   "title": "Alien: Isolation",
+   "year": 2014,
+   "authors": "Creative Assembly",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Sega",
+   "source_url": "",
+   "idea_en": "Rebuilds the 1979 Alien's 'used future' of chunky CRTs and cassette data, and puts the player inside it.",
+   "idea_zh": "复原了 1979 年《异形》那种笨重显像管和磁带存储的“用旧的未来”，并把玩家放进去。",
+   "lenses": [
+    "play"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=1BRz_s3Zvaw",
+    "credit": "IGN"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "games-2015-soma",
+   "title": "Soma",
+   "year": 2015,
+   "authors": "Frictional Games",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Frictional Games",
+   "source_url": "",
+   "idea_en": "On an undersea station after the end of the world, copies of human minds in machines face what continuity of self means.",
+   "idea_zh": "世界末日之后的海底站里，被复制到机器中的人类意识，面对自我连续性意味着什么。",
+   "lenses": [
+    "play",
+    "ai",
+    "bio"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=SlZfznVWiBQ",
+    "credit": "PlayStation"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "falanghe-2015-kerbal-space-program",
+   "title": "Kerbal Space Program",
+   "year": 2015,
+   "authors": "Felipe Falanghe (Squad)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Squad / Private Division",
+   "source_url": "",
+   "idea_en": "Build rockets that obey orbital mechanics and watch them fail; NASA collaborated on its 2014 asteroid-mission update.",
+   "idea_zh": "造出遵循轨道力学的火箭，然后看它们失败；NASA 曾参与其 2014 年的小行星任务更新。",
+   "lenses": [
+    "play",
+    "space"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=P_nj6wW6Gsc",
+    "credit": "Kerbal Space Program"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "osmotic-2016-orwell",
+   "title": "Orwell",
+   "year": 2016,
+   "authors": "Osmotic Studios",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Surprise Attack Games",
+   "source_url": "https://en.wikipedia.org/wiki/Orwell_(video_game)",
+   "idea_en": "You are an investigator in a state surveillance programme, reading citizens' data to decide who is a threat.",
+   "idea_zh": "你是国家监控项目的调查员，翻看公民的数据来判断谁是威胁。",
+   "lenses": [
+    "play",
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Orwell_video_game_header_B_capsule.png",
+     "kind": "photo",
+     "credit": "Osmotic Studios (developers of Orwell)",
+     "licence": "CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Orwell_video_game_header_B_capsule.png"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Orwell (video game)",
+     "year": 2016,
+     "description": "Simulation video game"
+    }
+   }
+  },
+  {
+   "id": "murray-2016-no-man-s-sky",
+   "title": "No Man's Sky",
+   "year": 2016,
+   "authors": "Sean Murray (Hello Games)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Hello Games",
+   "source_url": "https://en.wikipedia.org/wiki/No_Man%27s_Sky",
+   "idea_en": "Eighteen quintillion procedurally generated planets painted in the colours of 1970s SF paperback covers.",
+   "idea_zh": "一千八百京颗程序生成的行星，涂着 1970 年代科幻平装书封面的颜色。",
+   "lenses": [
+    "play",
+    "space"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=nLtmEjqzg7M",
+    "credit": "PlayStation"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "kaplan-2016-overwatch",
+   "title": "Overwatch",
+   "year": 2016,
+   "authors": "Jeff Kaplan, Chris Metzen (Blizzard Entertainment)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Blizzard Entertainment",
+   "source_url": "https://en.wikipedia.org/wiki/Overwatch_(disambiguation)",
+   "idea_en": "A hopeful, multinational future of heroes from Brazil to Korea to a Nepalese robot monastery, deliberately against grimdark.",
+   "idea_zh": "一个充满希望的多国未来，英雄来自巴西、韩国、尼泊尔的机器人寺院，有意与“黑暗未来”唱反调。",
+   "lenses": [
+    "play"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=FqnKB22pOC0",
+    "credit": "PlayOverwatch"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "studio-2016-stellaris",
+   "title": "Stellaris",
+   "year": 2016,
+   "authors": "Paradox Development Studio",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Paradox Interactive",
+   "source_url": "https://en.wikipedia.org/wiki/Stellaris_(video_game)",
+   "idea_en": "A 4X grand strategy game in which players design species and ethics and run interstellar empires through centuries.",
+   "idea_zh": "4X 大战略游戏：玩家设计物种与伦理，经营数百年的星际帝国。",
+   "lenses": [
+    "play",
+    "space",
+    "policy"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=bxTT258PmNc",
+    "credit": "Paradox Interactive"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "games-2017-horizon-zero-dawn",
+   "title": "Horizon Zero Dawn",
+   "year": 2017,
+   "authors": "Guerrilla Games",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Sony Interactive Entertainment",
+   "source_url": "https://en.wikipedia.org/wiki/Horizon_Zero_Dawn",
+   "idea_en": "A thousand years after a runaway machine swarm ate the biosphere, tribes hunt robot animals among the ruins of our time.",
+   "idea_zh": "失控的机器群吞噬生物圈一千年之后，部落在我们时代的废墟中狩猎机械兽。",
+   "lenses": [
+    "play",
+    "ecology",
+    "ai"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=wzx96gYA8ek",
+    "credit": "PlayStation"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "taro-2017-nier-automata",
+   "title": "Nier: Automata",
+   "year": 2017,
+   "authors": "Yoko Taro (PlatinumGames)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Square Enix",
+   "source_url": "",
+   "idea_en": "Androids fight machines on an empty Earth on behalf of humans who are long gone; existentialism in a shooter.",
+   "idea_zh": "人类早已不在，仿生人仍在空荡的地球上替他们与机械生命作战：射击游戏里的存在主义。",
+   "lenses": [
+    "play",
+    "ai"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=iRAHnXbPIQo",
+    "credit": "Square Enix UK"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "arkane-2017-prey",
+   "title": "Prey",
+   "year": 2017,
+   "authors": "Arkane Studios",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Bethesda Softworks",
+   "source_url": "",
+   "idea_en": "An alternate 2032 in which Kennedy lived and the space race went on; neuromods rewrite skills and selves on a corporate station.",
+   "idea_zh": "一个肯尼迪未遇刺、太空竞赛延续的 2032 年；在企业空间站上，神经模组改写技能与自我。",
+   "lenses": [
+    "play",
+    "space",
+    "bio"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=1hKTZGflqrc",
+    "credit": "Bethesda Softworks"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "11-bit-2018-frostpunk",
+   "title": "Frostpunk",
+   "year": 2018,
+   "authors": "11 bit studios",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "11 bit studios",
+   "source_url": "",
+   "idea_en": "Run the last city around a coal generator in a sudden global winter and sign the laws that decide who survives.",
+   "idea_zh": "在骤然降临的全球寒冬里经营围绕煤炭发电机的最后一座城市，签下决定谁能活下来的法律。",
+   "lenses": [
+    "play",
+    "ecology",
+    "policy",
+    "city"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=qqEpSOFDXGA",
+    "credit": "11 bit studios"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kurvitz-2019-disco-elysium",
+   "title": "Disco Elysium",
+   "year": 2019,
+   "authors": "Robert Kurvitz (ZA/UM)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "ZA/UM",
+   "source_url": "",
+   "idea_en": "An amnesiac detective in a city still haunted by a failed revolution, arguing with the voices of his own politics: a role-playing game about ideology and defeat.",
+   "idea_zh": "《极乐迪斯科》：失忆警探在仍被失败革命萦绕的城市里，与自己政治立场的声音争吵；一部关于意识形态与失败的角色扮演游戏。",
+   "lenses": [
+    "play",
+    "policy"
+   ],
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=YV2lp6p_gXw",
+    "credit": "IGN"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kojima-2019-death-stranding",
+   "title": "Death Stranding",
+   "year": 2019,
+   "authors": "Hideo Kojima (Kojima Productions)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Sony Interactive Entertainment",
+   "source_url": "",
+   "idea_en": "A courier rebuilds a broken United States one delivery at a time, reconnecting isolated cities into a network: logistics as care.",
+   "idea_zh": "《死亡搁浅》：快递员一单一单地重建破碎的美国，把孤立的城市重新连成网络，物流成了关怀。",
+   "lenses": [
+    "play",
+    "ecology"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=tCI396HyhbQ",
+    "credit": "PlayStation"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "beachum-2019-outer-wilds",
+   "title": "Outer Wilds",
+   "year": 2019,
+   "authors": "Alex Beachum (Mobius Digital)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Annapurna Interactive",
+   "source_url": "",
+   "idea_en": "A solar system that ends in a supernova every 22 minutes; the player learns, loop by loop, why, and accepts the end.",
+   "idea_zh": "一个每 22 分钟就毁于超新星的太阳系；玩家一轮又一轮地弄清原因，最终接受终结。",
+   "lenses": [
+    "play",
+    "space"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ZKJUMMCJvGM",
+    "credit": "Annapurna Interactive"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "cain-2019-outer-worlds",
+   "title": "The Outer Worlds",
+   "year": 2019,
+   "authors": "Tim Cain, Leonard Boyarsky (Obsidian Entertainment)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Private Division",
+   "source_url": "https://en.wikipedia.org/wiki/The_Outer_Worlds",
+   "idea_en": "A space colony owned outright by corporations, satirised down to its company-town slogans and indentured workers.",
+   "idea_zh": "一个被企业完全拥有的太空殖民地，连公司城镇的标语和契约工人都被一并讽刺。",
+   "lenses": [
+    "play",
+    "business",
+    "space"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=zNmjNA6dtEA",
+    "credit": "IGN"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "burns-2019-eliza",
+   "title": "Eliza",
+   "year": 2019,
+   "authors": "Matthew Seiji Burns (Zachtronics)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Zachtronics",
+   "source_url": "https://en.wikipedia.org/wiki/Eliza_(video_game)",
+   "idea_en": "A woman works as the human proxy for an AI counselling app in Seattle, reading out its words to clients: platform care examined.",
+   "idea_zh": "一名女性在西雅图为 AI 心理咨询应用担任“人类代理”，替它向来访者念出台词：审视平台化的关怀。",
+   "lenses": [
+    "play",
+    "ai"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=UfrS8fbhHSw",
+    "credit": "Zachtronics"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "giesbertz-2020-cloudpunk",
+   "title": "Cloudpunk",
+   "year": 2020,
+   "authors": "Marijn Giesbertz (ION LANDS)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "ION LANDS",
+   "source_url": "https://en.wikipedia.org/wiki/Cloudpunk",
+   "idea_en": "A night-shift delivery driver flies a hover-car through Nivalis, a vertical voxel city of AI, debt and rain.",
+   "idea_zh": "一名夜班快递司机驾驶飞行车穿行于 Nivalis：一座由 AI、债务和雨水构成的垂直体素城市。",
+   "lenses": [
+    "play",
+    "city",
+    "ai"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=PLTk7t692SE",
+    "credit": "ION LANDS"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "yuts-2022-norco",
+   "title": "Norco",
+   "year": 2022,
+   "authors": "Yuts (Geography of Robots)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Raw Fury",
+   "source_url": "https://en.wikipedia.org/wiki/Norco_(video_game)",
+   "idea_en": "A point-and-click Southern Gothic set in a near-future Louisiana refinery town of floods, cults and runaway androids.",
+   "idea_zh": "点击式南方哥特冒险，设定在近未来路易斯安那州一个炼油小镇：洪水、邪教与出逃的仿生人。",
+   "lenses": [
+    "play",
+    "ecology"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=GnNK5RTPuBc",
+    "credit": "Raw Fury"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "martin-2022-citizen-sleeper",
+   "title": "Citizen Sleeper",
+   "year": 2022,
+   "authors": "Gareth Damian Martin (Jump Over the Age)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Fellow Traveller",
+   "source_url": "https://en.wikipedia.org/wiki/Citizen_Sleeper",
+   "idea_en": "An escaped digital worker in a body owned by a corporation scrapes a living on a decaying station: precarity as a dice-driven role-playing game.",
+   "idea_zh": "逃出来的数字劳工住在被企业拥有的身体里，在破败空间站上勉强谋生：用掷骰写出的不稳定生活。",
+   "lenses": [
+    "play",
+    "business"
+   ],
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=pWALcEDTL8U",
+    "credit": "Fellow Traveller"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "studio-2022-stray",
+   "title": "Stray",
+   "year": 2022,
+   "authors": "BlueTwelve Studio",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Annapurna Interactive",
+   "source_url": "https://en.wikipedia.org/wiki/Stray_(video_game)",
+   "idea_en": "A cat wanders a walled city where robots carry on human habits long after the humans have gone.",
+   "idea_zh": "一只猫在一座被围墙封闭的城市里游荡，人类早已离去，机器人仍延续着人的习惯。",
+   "lenses": [
+    "play",
+    "ai",
+    "city"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=4uP2MyUL49s",
+    "credit": "Annapurna Interactive"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "lives-2023-terra-nil",
+   "title": "Terra Nil",
+   "year": 2023,
+   "authors": "Free Lives",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Devolver Digital",
+   "source_url": "https://en.wikipedia.org/wiki/Terra_Nil",
+   "idea_en": "A reverse city-builder: restore a wasteland to wetlands and forest, then recycle every machine and leave.",
+   "idea_zh": "反向城市建造游戏：把荒地修复成湿地与森林，然后回收所有机器、离开。",
+   "lenses": [
+    "play",
+    "ecology"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Terra Nil",
+     "year": 2023,
+     "description": "2023 video game"
+    }
+   }
+  },
+  {
+   "id": "visitor-2024-1000xresist",
+   "title": "1000xRESIST",
+   "year": 2024,
+   "authors": "sunset visitor",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Fellow Traveller",
+   "source_url": "",
+   "idea_en": "Clones of one girl in a post-plague future replay her memories of a diaspora childhood and the Hong Kong protests.",
+   "idea_zh": "瘟疫之后的未来，一个女孩的克隆体重温她在离散中的童年与香港抗争的记忆。",
+   "lenses": [
+    "play",
+    "chinese"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ISmiWUpiDs4",
+    "credit": "Fellow Traveller"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "youthcat-2021-dyson-sphere-program",
+   "title": "戴森球计划 (Dyson Sphere Program)",
+   "year": 2021,
+   "authors": "柚子猫游戏 (Youthcat Studio)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Gamera Games",
+   "source_url": "",
+   "idea_en": "Build factories across a star cluster until you can wrap a star in a Dyson sphere: a Chinese indie game of Kardashev-scale industry.",
+   "idea_zh": "《戴森球计划》：在星团中铺开工厂，直到用戴森球包住一颗恒星，一款关于卡尔达肖夫尺度工业的国产独立游戏。",
+   "lenses": [
+    "play",
+    "space",
+    "chinese"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "hypergryph-2019-arknights",
+   "title": "明日方舟 (Arknights)",
+   "year": 2019,
+   "authors": "鹰角网络 (Hypergryph)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Hypergryph / Yostar",
+   "source_url": "",
+   "idea_en": "A tower-defence game set on a world of mobile cities fleeing natural disasters and a plague that turns the infected into outcasts.",
+   "idea_zh": "《明日方舟》：一个由逃离天灾的移动城市组成的世界，一场让感染者沦为弃民的疫病，以塔防来讲述。",
+   "lenses": [
+    "play",
+    "chinese",
+    "city"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=uySJpmfM7q4",
+    "credit": "Arknights Official - Yostar"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "mihoyo-2023-honkai-star-rail",
+   "title": "崩坏：星穹铁道 (Honkai: Star Rail)",
+   "year": 2023,
+   "authors": "米哈游 (miHoYo)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "HoYoverse",
+   "source_url": "",
+   "idea_en": "A space-fantasy train hops between worlds, from a frozen planet to a cyber-Daoist flagship, Chinese SF aesthetics at global scale.",
+   "idea_zh": "《崩坏：星穹铁道》：一列星穹列车穿梭于冰封星球与仙舟之间，把中式科幻美学推向全球。",
+   "lenses": [
+    "play",
+    "space",
+    "chinese"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=w8vPZrMFiZ4",
+    "credit": "Honkai: Star Rail"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "games-2016-va-11-hall-cyberpunk",
+   "title": "VA-11 Hall-A: Cyberpunk Bartender Action",
+   "year": 2016,
+   "authors": "Sukeban Games",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Ysbryd Games",
+   "source_url": "",
+   "idea_en": "Serve drinks in a small bar in a cyberpunk dystopia and listen: a Venezuelan studio's slice-of-life future.",
+   "idea_zh": "《赛博朋克酒保行动》：在反乌托邦的小酒吧里调酒、倾听，一家委内瑞拉工作室做的日常系未来。",
+   "lenses": [
+    "play",
+    "decolonial"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=7x393waFKDw",
+    "credit": "SUKEBAN GAMES"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "5pb-2009-steins-gate",
+   "title": "Steins;Gate",
+   "year": 2009,
+   "authors": "5pb., Nitroplus",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "5pb.",
+   "source_url": "",
+   "idea_en": "Akihabara otaku build a time machine from a microwave and discover how hard it is to undo a future.",
+   "idea_zh": "《命运石之门》：秋叶原的宅男们用微波炉造出时间机器，才发现改写未来有多难。",
+   "lenses": [
+    "play"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=2X-X5C4jG0A",
+    "credit": "Spike Chunsoft, Inc."
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kamitani-2019-13-sentinels-aegis-rim",
+   "title": "13 Sentinels: Aegis Rim",
+   "year": 2019,
+   "authors": "George Kamitani (Vanillaware)",
+   "field": "screen",
+   "sub": "games",
+   "kind": "game",
+   "venue": "Atlus",
+   "source_url": "https://en.wikipedia.org/wiki/13_Sentinels:_Aegis_Rim",
+   "idea_en": "Thirteen teenagers across several eras pilot mechs against invaders, in a puzzle of time loops and simulated worlds.",
+   "idea_zh": "十三名分属不同年代的少年驾驶机甲迎击入侵者，在时间循环与模拟世界的谜局里拼出真相。",
+   "lenses": [
+    "play",
+    "ai"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=DAMZ_sjDMvY",
+    "credit": "Official ATLUS West"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "dyerwitheford-2009-games-empire-global-capitalism",
+   "title": "Games of Empire: Global Capitalism and Video Games",
+   "year": 2009,
+   "authors": "Nick Dyer-Witheford, Greig de Peuter",
+   "field": "screen",
+   "sub": "games",
+   "kind": "book",
+   "venue": "University of Minnesota Press",
+   "source_url": "https://www.upress.umn.edu/9780816666119/games-of-empire/",
+   "idea_en": "Video games read as the medium of 'Empire': how play trains workers and soldiers, and how counter-play imagines other futures.",
+   "idea_zh": "把电子游戏读作“帝国”的媒介：游戏如何训练劳动者与士兵，反向的游戏又如何想象别的未来。",
+   "lenses": [
+    "play",
+    "business"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://minnesota-us.imgix.net/covers/9780816666119.jpg?auto=format&w=298",
+     "kind": "cover",
+     "credit": "© University of Minnesota Press",
+     "licence": "© University of Minnesota Press, from the publisher page",
+     "source": "https://www.upress.umn.edu/9780816666119/games-of-empire/"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/12992304-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Games of Empire: Global Capitalism and Video Games (2009)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL13841465W"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-21"
+  },
+  {
+   "id": "tringham-2014-science-fiction-video-games",
+   "title": "Science Fiction Video Games",
+   "year": 2014,
+   "authors": "Neil Roberts Tringham",
+   "field": "screen",
+   "sub": "games",
+   "kind": "book",
+   "venue": "CRC Press",
+   "source_url": "https://openlibrary.org/works/OL26320502W",
+   "idea_en": "A survey of SF video games by theme and subgenre, from space opera to cyberpunk and post-apocalypse.",
+   "idea_zh": "按主题和子类型梳理科幻电子游戏：从太空歌剧到赛博朋克与末日后。",
+   "lenses": [
+    "play"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "openlibrary 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Science Fiction Video Games",
+     "authors": [
+      "Neal Roger Tringham"
+     ],
+     "year": 2014,
+     "url": "https://openlibrary.org/works/OL26320502W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "chang-2019-playing-nature-ecology-video",
+   "title": "Playing Nature: Ecology in Video Games",
+   "year": 2019,
+   "authors": "Alenda Y. Chang",
+   "field": "screen",
+   "sub": "games",
+   "kind": "book",
+   "venue": "University of Minnesota Press",
+   "source_url": "https://openlibrary.org/works/OL21109960W",
+   "idea_en": "How games model environments, and how they could teach ecological thinking instead of extraction.",
+   "idea_zh": "游戏如何模拟环境，以及它们如何能教人生态地思考，而不是攫取。",
+   "lenses": [
+    "play",
+    "ecology"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "openlibrary 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Playing Nature",
+     "authors": [
+      "Alenda Y. Chang"
+     ],
+     "year": 2019,
+     "url": "https://openlibrary.org/works/OL21109960W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "abraham-2022-digital-games-after-climate",
+   "title": "Digital Games After Climate Change",
+   "year": 2022,
+   "authors": "Benjamin J. Abraham",
+   "field": "screen",
+   "sub": "games",
+   "kind": "book",
+   "venue": "Palgrave Macmillan",
+   "source_url": "https://openlibrary.org/works/OL36654359W",
+   "idea_en": "How games and the industry that makes them must change in a warming world, from carbon footprints to what games can depict.",
+   "idea_zh": "在变暖的世界里，游戏及其产业必须如何改变：从碳足迹到游戏能表现什么。",
+   "lenses": [
+    "play",
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/14763793-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Digital Games After Climate Change (2023)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL36654359W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "theremin-1920-theremin",
+   "title": "Theremin",
+   "year": 1920,
+   "authors": "Leon Theremin",
+   "field": "screen",
+   "sub": "music",
+   "kind": "artefact",
+   "venue": "Physico-Technical Institute, Petrograd",
+   "source_url": "",
+   "idea_en": "An instrument played without being touched, its gliding tone became the sound of flying saucers and the uncanny in 1950s film.",
+   "idea_zh": "一种无需触碰就能演奏的乐器，滑动的音色成了 1950 年代电影里飞碟与怪异的声音。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "varese-1958-poeme-electronique",
+   "title": "Poème électronique",
+   "year": 1958,
+   "authors": "Edgard Varèse; pavilion by Le Corbusier and Iannis Xenakis",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Philips Pavilion, Expo 58, Brussels",
+   "source_url": "",
+   "idea_en": "Electronic sound diffused through hundreds of loudspeakers in Xenakis's hyperbolic pavilion: an immersive future at a world's fair.",
+   "idea_zh": "电子声音经由数百只扬声器在 Xenakis 设计的双曲面展馆中回旋：世博会上的沉浸式未来。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "meek-1960-i-hear-new-world",
+   "title": "I Hear a New World",
+   "year": 1960,
+   "authors": "Joe Meek and the Blue Men",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Triumph Records",
+   "source_url": "",
+   "idea_en": "A homemade 'outer space music fantasy' of life on the Moon, built from Meek's homemade tape effects.",
+   "idea_zh": "用 Meek 自制的磁带效果做成的“外太空音乐幻想”，讲月球上的生活。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "ra-1962-futuristic-sounds-sun-ra",
+   "title": "The Futuristic Sounds of Sun Ra",
+   "year": 1962,
+   "authors": "Sun Ra",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Savoy Records",
+   "source_url": "",
+   "idea_en": "Sun Ra's early cosmic jazz, already announcing a Black future elsewhere in the universe.",
+   "idea_zh": "Sun Ra 早期的宇宙爵士，已在宣告一个属于黑人的、在宇宙别处的未来。",
+   "also": [
+    "futurisms"
+   ],
+   "lenses": [
+    "black",
+    "space"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=QataL0C9Qhs",
+    "credit": "Sun Ra - Topic"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "grainer-1963-doctor-who-theme",
+   "title": "Doctor Who theme",
+   "year": 1963,
+   "authors": "Ron Grainer, realised by Delia Derbyshire (BBC Radiophonic Workshop)",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "BBC",
+   "source_url": "",
+   "idea_en": "Derbyshire turned Grainer's one-page score into pure electronic sound, cut by hand from tape: the most-heard sound of the future on British television.",
+   "idea_zh": "Derbyshire 把 Grainer 的一页乐谱变成纯电子声音，用磁带手工剪成：英国电视上被听得最多的未来之声。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=sjDFvoRNpOM",
+    "credit": "Doctor Who"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "oram-1962-oramics",
+   "title": "Oramics",
+   "year": 1962,
+   "authors": "Daphne Oram",
+   "field": "screen",
+   "sub": "music",
+   "kind": "artefact",
+   "venue": "Oramics Studios, Tower Folly, Kent",
+   "source_url": "",
+   "idea_en": "A machine that turned hand-drawn shapes on film into sound: graphic music invented by a co-founder of the BBC Radiophonic Workshop.",
+   "idea_zh": "把画在胶片上的形状变成声音的机器：BBC 无线电音响工作室联合创始人发明的图形音乐。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "scott-1964-soothing-sounds-baby",
+   "title": "Soothing Sounds for Baby",
+   "year": 1964,
+   "authors": "Raymond Scott",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Epic Records",
+   "source_url": "https://en.wikipedia.org/wiki/Soothing_Sounds_for_Baby",
+   "idea_en": "Electronic music for infants from the inventor of early sequencers, released by the Gesell Institute: the machine as lullaby.",
+   "idea_zh": "早期音序器发明者写给婴儿的电子音乐，由 Gesell 研究所发行：机器成了摇篮曲。",
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Soothing Sounds for Baby",
+     "year": 1964,
+     "description": "1964 box set by Raymond Scott"
+    }
+   }
+  },
+  {
+   "id": "carlos-1968-switched-bach",
+   "title": "Switched-On Bach",
+   "year": 1968,
+   "authors": "Wendy Carlos",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Columbia Masterworks",
+   "source_url": "https://en.wikipedia.org/wiki/Switched-On_Bach",
+   "idea_en": "Bach played on a Moog synthesizer: the album that brought the synthesizer into homes, by a transgender pioneer of electronic music.",
+   "idea_zh": "用 Moog 合成器演奏巴赫：把合成器带进千家万户的专辑，出自一位跨性别电子音乐先驱。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Switched-On Bach",
+     "year": 1968,
+     "description": "1968 studio album by Wendy Carlos"
+    }
+   }
+  },
+  {
+   "id": "bowie-1969-space-oddity",
+   "title": "Space Oddity",
+   "year": 1969,
+   "authors": "David Bowie",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Philips Records",
+   "source_url": "https://en.wikipedia.org/wiki/Space_Oddity",
+   "idea_en": "Major Tom drifts away from Earth, released days before the Moon landing: the space age sung as loneliness.",
+   "idea_zh": "Tom 少校漂离地球，发行于登月前几天：把太空时代唱成孤独。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=iYYRH4apXDo",
+    "credit": "David Bowie"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "zager-1969-year-2525",
+   "title": "In the Year 2525",
+   "year": 1969,
+   "authors": "Zager and Evans",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "RCA Victor",
+   "source_url": "https://en.wikipedia.org/wiki/In_the_Year_2525",
+   "idea_en": "A number-one hit that counts forward millennium by millennium to a humanity undone by its own technology.",
+   "idea_zh": "一首冠军单曲，一千年一千年地往后数，数到被自身技术毁掉的人类。",
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=l3yDLvp9le0",
+    "credit": "Zager & Evans - Topic"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "bowie-1972-rise-fall-ziggy-stardust",
+   "title": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+   "year": 1972,
+   "authors": "David Bowie",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "RCA Records",
+   "source_url": "",
+   "idea_en": "A bisexual rock messiah from space arrives five years before the end of the world: the alien as pop star.",
+   "idea_zh": "一位来自太空的双性恋摇滚救世主，在世界末日前五年降临：外星人成了流行明星。",
+   "lenses": [
+    "feminist",
+    "space"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=t365MuktYQs",
+    "credit": "David Bowie"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "ra-1973-space-is-place-album",
+   "title": "Space Is the Place (album)",
+   "year": 1973,
+   "authors": "Sun Ra and His Intergalactic Myth-Science Solar Arkestra",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Blue Thumb Records",
+   "source_url": "",
+   "idea_en": "The Arkestra's hymn to leaving Earth for a Black homeland in outer space, released a year before the film of the same name.",
+   "idea_zh": "Arkestra 献给离开地球、前往外太空黑人家园的颂歌，比同名电影早一年发行。",
+   "also": [
+    "futurisms"
+   ],
+   "lenses": [
+    "black",
+    "space"
+   ],
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Hrig-34J4yI",
+    "credit": "Sun Ra - Topic"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kraftwerk-1974-autobahn",
+   "title": "Autobahn",
+   "year": 1974,
+   "authors": "Kraftwerk",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Philips / Vertigo",
+   "source_url": "",
+   "idea_en": "Twenty-two minutes of driving on the motorway in synthesizers: the album that made machine rhythm a pop form.",
+   "idea_zh": "用合成器开二十二分钟的高速公路：让机器节奏成为流行形式的专辑。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=vkOZNJYAZ7c",
+    "credit": "Kraftwerk"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "dream-1974-phaedra",
+   "title": "Phaedra",
+   "year": 1974,
+   "authors": "Tangerine Dream",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Virgin Records",
+   "source_url": "",
+   "idea_en": "Sequencer pulses and Mellotron fog: Berlin School electronic music that became the soundtrack of space and the future.",
+   "idea_zh": "音序器的脉冲与 Mellotron 的雾气：成了太空与未来配乐的柏林学派电子乐。",
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=EhQpXD2Z9WQ",
+    "credit": "Tangerine Dream"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "parliament-1975-mothership-connection",
+   "title": "Mothership Connection",
+   "year": 1975,
+   "authors": "Parliament (George Clinton)",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Casablanca Records",
+   "source_url": "",
+   "idea_en": "Funk from a spaceship: George Clinton's Starchild lands to return the funk to Earth, a founding myth of Afrofuturist music.",
+   "idea_zh": "来自飞船的 funk：George Clinton 的 Starchild 降临，把 funk 归还地球，是非洲未来主义音乐的创世神话。",
+   "also": [
+    "futurisms"
+   ],
+   "lenses": [
+    "black",
+    "space"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=GrmGQeX8naA",
+    "credit": "Parliament - Topic"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "upsetters-1976-super-ape",
+   "title": "Super Ape",
+   "year": 1976,
+   "authors": "The Upsetters (Lee \"Scratch\" Perry)",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Island Records",
+   "source_url": "",
+   "idea_en": "Dub from Perry's Black Ark studio, where echo, delay and the mixing desk turned reggae into a space of sound.",
+   "idea_zh": "来自 Perry 黑方舟录音室的 dub：回声、延迟与调音台把雷鬼变成一个声音空间。",
+   "also": [
+    "futurisms"
+   ],
+   "lenses": [
+    "black"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=MTOomS0HfdA",
+    "credit": "The Upsetters - Topic"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "jarre-1976-oxygene",
+   "title": "Oxygène",
+   "year": 1976,
+   "authors": "Jean-Michel Jarre",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Disques Motors / Polydor",
+   "source_url": "https://en.wikipedia.org/wiki/Oxyg%C3%A8ne",
+   "idea_en": "A homemade synthesizer album that sold millions and set the sound of the 'electronic future' for French and European audiences.",
+   "idea_zh": "一张在家制作、卖出数百万张的合成器专辑，为欧洲听众定下了“电子未来”的声音。",
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Oxygène",
+     "year": 1976,
+     "description": "1976 studio album by Jean-Michel Jarre"
+    }
+   }
+  },
+  {
+   "id": "rush-1976-2112",
+   "title": "2112",
+   "year": 1976,
+   "authors": "Rush",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Anthology / Mercury",
+   "source_url": "https://en.wikipedia.org/wiki/2112_(album)",
+   "idea_en": "A side-long suite set in 2112, where priests of the Temples of Syrinx have banned music, and a man finds a guitar.",
+   "idea_zh": "一首占满一面唱片的组曲：2112 年，Syrinx 神殿的祭司禁止了音乐，一个人找到了一把吉他。",
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=osN-dGs2d2A",
+    "credit": "Rush"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "summer-1977-i-feel-love",
+   "title": "I Feel Love",
+   "year": 1977,
+   "authors": "Donna Summer, Giorgio Moroder, Pete Bellotte",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Casablanca Records",
+   "source_url": "https://en.wikipedia.org/wiki/I_Feel_Love",
+   "idea_en": "A disco song built entirely on a sequenced Moog; Brian Eno told David Bowie it would change club music for the next fifteen years.",
+   "idea_zh": "一首完全建立在 Moog 音序之上的迪斯科；Brian Eno 对 Bowie 说，它会改变此后十五年的俱乐部音乐。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=nTNcCKq6V2c",
+    "credit": "Donna Summer"
+   },
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Donna_Summer_%281977_Casablanca_publicity_headshot%29.jpg/1280px-Donna_Summer_%281977_Casablanca_publicity_headshot%29.jpg",
+     "kind": "photo",
+     "credit": "Francesco Scavullo; Distributed by Casablanca Records",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Donna_Summer_(1977_Casablanca_publicity_headshot).jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "pistols-1977-god-save-queen",
+   "title": "God Save the Queen",
+   "year": 1977,
+   "authors": "Sex Pistols",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Virgin Records",
+   "source_url": "",
+   "idea_en": "Released for the Silver Jubilee, its chant of 'no future' became punk's verdict on the futures on offer.",
+   "idea_zh": "在女王登基银禧时发行，“没有未来”的呐喊成了朋克对眼前可选未来的判决。",
+   "concept": "no future",
+   "concept_zh": "没有未来",
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=g-38GX2YQig",
+    "credit": "Sex Pistols Official"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "devo-1978-q-are-we-not",
+   "title": "Q: Are We Not Men? A: We Are Devo!",
+   "year": 1978,
+   "authors": "Devo",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Warner Bros. Records",
+   "source_url": "",
+   "idea_en": "Art-school band from Akron who said humanity was not evolving but de-evolving, and dressed as its uniformed future.",
+   "idea_zh": "来自阿克伦的艺术学院乐队，宣称人类不是在进化而是在退化，并穿上它整齐划一的未来制服。",
+   "concept": "de-evolution",
+   "concept_zh": "退化论",
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=I3bF0N081TE",
+    "credit": "DEVOvision"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kraftwerk-1978-man-machine",
+   "title": "The Man-Machine",
+   "year": 1978,
+   "authors": "Kraftwerk",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Kling Klang / EMI",
+   "source_url": "https://en.wikipedia.org/wiki/The_Man-Machine",
+   "idea_en": "Robots, the metropolis and the human as machine, sung by four men who presented themselves as mannequins.",
+   "idea_zh": "机器人、大都市与“人即机器”，由四个把自己扮成人偶的人唱出。",
+   "also": [
+    "futurisms"
+   ],
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=u_DZmgArjqU",
+    "credit": "The Kraftwerk Database"
+   },
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Die_Mensch-Maschine_cover_2009.jpg/1280px-Die_Mensch-Maschine_cover_2009.jpg",
+     "kind": "photo",
+     "credit": "Kraftwerk, Parlophone",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Die_Mensch-Maschine_cover_2009.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "orchestra-1979-solid-state-survivor",
+   "title": "Solid State Survivor",
+   "year": 1979,
+   "authors": "Yellow Magic Orchestra",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Alfa Records",
+   "source_url": "",
+   "idea_en": "Hosono, Sakamoto and Takahashi's album with 'Technopolis', imagining Tokyo as the electronic city of the future.",
+   "idea_zh": "细野晴臣、坂本龙一、高桥幸宏的专辑，其中《Technopolis》把东京想象成未来的电子之城。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=zFADf3CW8zI",
+    "credit": "YMO Unofficial"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "army-1979-are-friends-electric",
+   "title": "Are 'Friends' Electric?",
+   "year": 1979,
+   "authors": "Tubeway Army (Gary Numan)",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Beggars Banquet",
+   "source_url": "",
+   "idea_en": "A synth-pop number one about loneliness among androids, drawn from Philip K. Dick.",
+   "idea_zh": "一首合成器流行冠军单曲，取材于 Philip K. Dick，唱仿生人之间的孤独。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=quAQqXX-7m0",
+    "credit": "Official Gary Numan"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kraftwerk-1981-computer-world",
+   "title": "Computer World",
+   "year": 1981,
+   "authors": "Kraftwerk",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Kling Klang / EMI",
+   "source_url": "",
+   "idea_en": "Data banks, pocket calculators and computer dating, sung in 1981 as the everyday of a networked future.",
+   "idea_zh": "数据库、袖珍计算器和电脑约会，在 1981 年被唱成联网未来的日常。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=wFoToZ9caDg",
+    "credit": "Kraftwerk"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "anderson-1981-o-superman",
+   "title": "O Superman",
+   "year": 1981,
+   "authors": "Laurie Anderson",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "One Ten Records / Warner Bros.",
+   "source_url": "",
+   "idea_en": "A vocoder answering machine message from a power that speaks through 'petrochemical arms' and 'electronic arms': an art song that reached number two.",
+   "idea_zh": "通过声码器传来的答录机留言，来自一个借“石化手臂”“电子手臂”说话的权力：一首冲到英国榜第二的艺术歌曲。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=AKLUPzpxxgA",
+    "credit": "Laurie Anderson - Topic"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "vangelis-1982-blade-runner-soundtrack",
+   "title": "Blade Runner soundtrack",
+   "year": 1982,
+   "authors": "Vangelis",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "East West Records (album 1994)",
+   "source_url": "https://en.wikipedia.org/wiki/Blade_Runner_(soundtrack)",
+   "idea_en": "Yamaha CS-80 swells and saxophone in rain: the sound that told audiences what a noir future feels like.",
+   "idea_zh": "雨中的 Yamaha CS-80 与萨克斯：这声音告诉观众黑色的未来是什么感觉。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=OP63BRzKmB0",
+    "credit": "Vangelis - Topic"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "bambaataa-1982-planet-rock",
+   "title": "Planet Rock",
+   "year": 1982,
+   "authors": "Afrika Bambaataa & the Soulsonic Force",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Tommy Boy Records",
+   "source_url": "https://en.wikipedia.org/wiki/Planet_Rock_(song)",
+   "idea_en": "Kraftwerk's melodies over a Roland TR-808: the electro record that joined hip-hop to machine futurism.",
+   "idea_zh": "在 Roland TR-808 上铺陈 Kraftwerk 的旋律：把嘻哈接上机器未来主义的 electro 唱片。",
+   "lenses": [
+    "black"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=9J3lwZjHenA",
+    "credit": "Tommy Boy"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "eno-1983-apollo-atmospheres-soundtracks",
+   "title": "Apollo: Atmospheres and Soundtracks",
+   "year": 1983,
+   "authors": "Brian Eno, with Daniel Lanois and Roger Eno",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "EG Records",
+   "source_url": "https://en.wikipedia.org/wiki/Apollo:_Atmospheres_and_Soundtracks",
+   "idea_en": "Ambient music written for Al Reinert's film of the Apollo footage, giving the Moon landings a slow, weightless wonder.",
+   "idea_zh": "为 Al Reinert 的阿波罗影像纪录片所写的氛围音乐，赋予登月一种缓慢、失重的惊奇。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=OlaTeXX3uH8",
+    "credit": "Brian Eno"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "hancock-1983-rockit",
+   "title": "Rockit",
+   "year": 1983,
+   "authors": "Herbie Hancock",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Columbia Records",
+   "source_url": "",
+   "idea_en": "Electro-funk with turntable scratching, and a video of twitching robot sculptures that won five MTV Video Music Awards.",
+   "idea_zh": "带唱盘搓碟的电子放克，配上抽搐的机器人雕塑影像，成了 MTV 的标志之作。",
+   "lenses": [
+    "black",
+    "ai"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=GHhD4PD75zY",
+    "credit": "Herbie Hancock"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "cybotron-1983-clear",
+   "title": "Clear",
+   "year": 1983,
+   "authors": "Cybotron (Juan Atkins, Rick Davis)",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Fantasy Records",
+   "source_url": "",
+   "idea_en": "Detroit electro by Juan Atkins and Rick Davis about a city whose car plants were giving way to machines: a prototype of techno.",
+   "idea_zh": "Juan Atkins 与 Rick Davis 的底特律 electro，唱一座汽车厂让位于机器的城市：techno 的原型之一。",
+   "lenses": [
+    "black",
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Unc8kDUzbU8",
+    "credit": "Cybotron - Topic"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "500-1985-no-ufo-s",
+   "title": "No UFO's",
+   "year": 1985,
+   "authors": "Model 500 (Juan Atkins)",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Metroplex",
+   "source_url": "",
+   "idea_en": "The first release on Atkins's own label, a cold machine funk that set Detroit techno's sound of the future.",
+   "idea_zh": "Atkins 自己厂牌的第一张唱片，冷峻的机器放克定下了底特律 techno 的未来之声。",
+   "lenses": [
+    "black"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Rsb-Yxqg_ys",
+    "credit": "Model 500 - Topic"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "rhythim-1987-strings-life",
+   "title": "Strings of Life",
+   "year": 1987,
+   "authors": "Rhythim Is Rhythim (Derrick May)",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Transmat",
+   "source_url": "",
+   "idea_en": "Synthesised strings over a drum machine, a Detroit anthem of joy in a ruined industrial city.",
+   "idea_zh": "鼓机之上的合成弦乐，一座衰败工业城市里的底特律欢乐颂。",
+   "lenses": [
+    "black",
+    "city"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=vGFw2qeUp0s",
+    "credit": "Rhythim Is Rhythim - Topic"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "may-1988-techno-new-dance-sound",
+   "title": "Techno! The New Dance Sound of Detroit",
+   "year": 1988,
+   "authors": "Derrick May, Juan Atkins, Kevin Saunderson et al.",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "10 Records / Virgin",
+   "source_url": "",
+   "idea_en": "The British compilation that gave techno its name, its sleeve notes presenting the Detroit producers' post-industrial vision.",
+   "idea_zh": "为 techno 命名的英国合辑，内页介绍了底特律制作人的后工业愿景。",
+   "lenses": [
+    "black",
+    "city"
+   ],
+   "concept": "techno",
+   "concept_zh": "techno（高科技舞曲）",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "4hero-1994-parallel-universe",
+   "title": "Parallel Universe",
+   "year": 1994,
+   "authors": "4hero",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Reinforced Records",
+   "source_url": "",
+   "idea_en": "Jungle turned towards jazz and science fiction, with tracks named for wormholes and other worlds.",
+   "idea_zh": "把 jungle 转向爵士与科幻，曲名是虫洞与异世界。",
+   "lenses": [
+    "black"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "gerald-1995-black-secret-technology",
+   "title": "Black Secret Technology",
+   "year": 1995,
+   "authors": "A Guy Called Gerald",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Juice Box",
+   "source_url": "https://en.wikipedia.org/wiki/Black_Secret_Technology",
+   "idea_en": "A jungle album whose title names the idea that Black diasporic music is a technology of its own.",
+   "idea_zh": "一张 jungle 专辑，标题点出了一个想法：黑人离散音乐本身就是一种技术。",
+   "also": [
+    "futurisms"
+   ],
+   "lenses": [
+    "black"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Black Secret Technology",
+     "year": 1995,
+     "description": "1995 studio album by A Guy Called Gerald"
+    }
+   }
+  },
+  {
+   "id": "goldie-1995-timeless",
+   "title": "Timeless",
+   "year": 1995,
+   "authors": "Goldie",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "FFRR Records",
+   "source_url": "",
+   "idea_en": "The album that took drum and bass from pirate radio into the charts, with a 21-minute opening suite.",
+   "idea_zh": "以 21 分钟的开篇组曲，把 drum and bass 从海盗电台带进排行榜的专辑。",
+   "lenses": [
+    "black",
+    "city"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=6vHkOI-Z7lY",
+    "credit": "GOLDIE"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "outkast-1996-atliens",
+   "title": "ATLiens",
+   "year": 1996,
+   "authors": "OutKast",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "LaFace Records",
+   "source_url": "",
+   "idea_en": "Atlanta hip-hop recast as alien and cosmic, the southern root of later Afrofuturist rap.",
+   "idea_zh": "把亚特兰大嘻哈改写成外星的、宇宙的，后来非洲未来主义说唱的南方源头。",
+   "also": [
+    "futurisms"
+   ],
+   "lenses": [
+    "black"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ktc9hsSfUck",
+    "credit": "Outkast"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "elliott-1997-rain-supa-dupa-fly",
+   "title": "The Rain (Supa Dupa Fly)",
+   "year": 1997,
+   "authors": "Missy Elliott, directed by Hype Williams",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "The Goldmind / East West",
+   "source_url": "",
+   "idea_en": "A fisheye-lens video with an inflated black bin-bag suit: Missy Elliott and Hype Williams made hip-hop's visual future.",
+   "idea_zh": "鱼眼镜头与鼓胀的黑色塑料袋服装：Missy Elliott 与 Hype Williams 造出了嘻哈的视觉未来。",
+   "also": [
+    "futurisms"
+   ],
+   "lenses": [
+    "black",
+    "feminist"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=hHcyJPTTn9w",
+    "credit": "Missy Elliott"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "drexciya-1997-quest",
+   "title": "The Quest",
+   "year": 1997,
+   "authors": "Drexciya",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Submerge Records",
+   "source_url": "",
+   "idea_en": "A compilation whose sleeve tells the myth of Drexciya, an undersea nation born of pregnant African women thrown from slave ships.",
+   "idea_zh": "一张合辑，封套讲述 Drexciya 的神话：被抛下奴隶船的非洲孕妇所生的孩子，在海底建立了国度。",
+   "also": [
+    "futurisms"
+   ],
+   "lenses": [
+    "black"
+   ],
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=zOOVEin8HbI",
+    "credit": "Drexciya - Topic"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "radiohead-1997-ok-computer",
+   "title": "OK Computer",
+   "year": 1997,
+   "authors": "Radiohead",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Parlophone",
+   "source_url": "",
+   "idea_en": "Anxiety about technology, alienation and corporate life, read as a forecast of the connected 21st century.",
+   "idea_zh": "关于技术、异化与企业生活的焦虑，被看作对联网的 21 世纪的预言。",
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=fHiGbolFFGw",
+    "credit": "Radiohead"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "canada-1998-music-has-right-children",
+   "title": "Music Has the Right to Children",
+   "year": 1998,
+   "authors": "Boards of Canada",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Warp Records",
+   "source_url": "",
+   "idea_en": "Warped tape tones and the sound of 1970s educational films: the future as faded childhood memory, before 'hauntology' was named.",
+   "idea_zh": "走调的磁带音色和 1970 年代教育片的声音：把未来做成褪色的童年记忆，比“幽灵学”得名更早。",
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=SM4tQcUt_mQ",
+    "credit": "Boards of Canada"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "homosapien-2000-deltron-3030",
+   "title": "Deltron 3030",
+   "year": 2000,
+   "authors": "Del the Funky Homosapien, Dan the Automator, Kid Koala",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "75 Ark",
+   "source_url": "https://en.wikipedia.org/wiki/Deltron_3030_(album)",
+   "idea_en": "A hip-hop concept album set in 3030, where a mech soldier rebels against a corporate world government.",
+   "idea_zh": "设定在 3030 年的嘻哈概念专辑：一名机甲士兵反抗企业化的世界政府。",
+   "lenses": [
+    "black"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Deltron 3030 (album)",
+     "year": 2000,
+     "description": "2000 studio album by Deltron 3030"
+    }
+   }
+  },
+  {
+   "id": "punk-2001-discovery",
+   "title": "Discovery",
+   "year": 2001,
+   "authors": "Daft Punk",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Virgin Records",
+   "source_url": "https://en.wikipedia.org/wiki/Discovery_(Daft_Punk_album)",
+   "idea_en": "Two musicians reborn as robots; the album was made into Interstella 5555, an animated film with Leiji Matsumoto.",
+   "idea_zh": "两位音乐人以机器人身份重生；专辑被做成与松本零士合作的动画电影 Interstella 5555。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=FGBhQbmPwH8",
+    "credit": "Daft Punk"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "gorillaz-2001-gorillaz",
+   "title": "Gorillaz",
+   "year": 2001,
+   "authors": "Gorillaz (Damon Albarn, Jamie Hewlett)",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Parlophone",
+   "source_url": "https://en.wikipedia.org/wiki/Gorillaz_(album)",
+   "idea_en": "A band that exists only as four cartoon characters: the virtual pop group, a decade before holograms.",
+   "idea_zh": "只以四个卡通角色存在的乐队：比全息演出早十年的虚拟流行团体。",
+   "concept": "virtual band",
+   "concept_zh": "虚拟乐队",
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=1V_xRb0x9aw",
+    "credit": "Gorillaz"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "kode9-2006-memories-future",
+   "title": "Memories of the Future",
+   "year": 2006,
+   "authors": "Kode9 & the Spaceape",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Hyperdub",
+   "source_url": "",
+   "idea_en": "Slow dubstep and spoken word about a viral, paranoid near future, by Hyperdub's founder, a former CCRU member, with the poet Spaceape.",
+   "idea_zh": "缓慢的 dubstep 与念白，讲病毒式、偏执的近未来；出自 Hyperdub 创始人、前 CCRU 成员 Kode9 与诗人 Spaceape。",
+   "also": [
+    "hyperstition"
+   ],
+   "lenses": [
+    "black"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=UdlINAQO6jY",
+    "credit": "Hyperdub"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "burial-2007-untrue",
+   "title": "Untrue",
+   "year": 2007,
+   "authors": "Burial",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Hyperdub",
+   "source_url": "",
+   "idea_en": "Ghostly garage of a rainy, depopulated London, which Mark Fisher heard as the sound of lost futures.",
+   "idea_zh": "下雨、空无一人的伦敦的幽灵般 garage，Mark Fisher 从中听见了失落的未来。",
+   "also": [
+    "theory"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=8k_f2QK77ew",
+    "credit": "Hyperdub"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "media-2007-hatsune-miku",
+   "title": "Hatsune Miku",
+   "year": 2007,
+   "authors": "Crypton Future Media",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Crypton Future Media",
+   "source_url": "https://piapro.net/intl/en.html",
+   "idea_en": "A singing-synthesiser voice with a turquoise-haired character, which fans turned into a virtual pop star playing to live arenas.",
+   "idea_zh": "一个配有青绿色双马尾形象的歌声合成音源，被粉丝们变成在体育馆开演唱会的虚拟偶像。即初音未来。",
+   "lenses": [
+    "ai"
+   ],
+   "concept": "virtual idol",
+   "concept_zh": "虚拟偶像",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=7EEUU-yIN5c",
+    "credit": "Hatsune Miku"
+   },
+   "images": [],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "piapro.net",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "monae-2010-archandroid",
+   "title": "The ArchAndroid",
+   "year": 2010,
+   "authors": "Janelle Monáe",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Wondaland / Bad Boy / Atlantic",
+   "source_url": "",
+   "idea_en": "Cindi Mayweather, an android messiah in Metropolis, carries a story of love, otherness and liberation through two suites.",
+   "idea_zh": "大都会里的仿生人弥赛亚 Cindi Mayweather，在两部组曲中讲述爱、他者与解放。",
+   "also": [
+    "futurisms"
+   ],
+   "lenses": [
+    "black",
+    "ai",
+    "feminist"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=pwnefUaKCbc",
+    "credit": "Janelle Monáe"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "lotus-2010-cosmogramma",
+   "title": "Cosmogramma",
+   "year": 2010,
+   "authors": "Flying Lotus",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Warp Records",
+   "source_url": "",
+   "idea_en": "Beat music, harp and jazz in a cosmic collage, carrying the Coltrane family's spiritual jazz into the laptop age.",
+   "idea_zh": "节拍音乐、竖琴与爵士拼贴出的宇宙，把 Coltrane 家族的灵性爵士带进笔记本电脑时代。",
+   "lenses": [
+    "black",
+    "space"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=3JafwgU3lDg",
+    "credit": "Flying Lotus"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "ferraro-2011-far-side-virtual",
+   "title": "Far Side Virtual",
+   "year": 2011,
+   "authors": "James Ferraro",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Hippos in Tanks",
+   "source_url": "",
+   "idea_en": "Ringtones, stock music and Skype chimes arranged as the soundtrack of a frictionless consumer future.",
+   "idea_zh": "铃声、素材库音乐和 Skype 提示音，被编成无摩擦消费未来的配乐。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "plus-2011-floral-shoppe",
+   "title": "Floral Shoppe",
+   "year": 2011,
+   "authors": "Macintosh Plus (Vektroid)",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Beer on the Rug",
+   "source_url": "",
+   "idea_en": "Slowed-down 1980s smooth jazz and a Greek bust on a pink grid: the record that defined vaporwave's nostalgia for a future that never came.",
+   "idea_zh": "放慢的 1980 年代 smooth jazz、粉色网格上的希腊胸像：这张唱片定义了蒸汽波对从未到来之未来的怀旧。",
+   "concept": "vaporwave",
+   "concept_zh": "蒸汽波",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "bjork-2011-biophilia",
+   "title": "Biophilia",
+   "year": 2011,
+   "authors": "Björk",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "One Little Indian",
+   "source_url": "https://en.wikipedia.org/wiki/Biophilia_(album)",
+   "idea_en": "An album released as a suite of iPad apps, each song an interactive lesson in crystals, viruses or the cosmos.",
+   "idea_zh": "以一组 iPad 应用发行的专辑，每首歌都是关于晶体、病毒或宇宙的互动课。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=2PNzytx9EV0",
+    "credit": "björk"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "shanghai-2012-luo-tianyi",
+   "title": "洛天依 (Luo Tianyi)",
+   "year": 2012,
+   "authors": "上海禾念 (Shanghai Henian), Vsinger",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Vsinger",
+   "source_url": "https://en.wikipedia.org/wiki/Luo_Tianyi",
+   "idea_en": "China's leading Vocaloid voice and virtual singer, who sang at CCTV's Spring Festival Gala in 2021.",
+   "idea_zh": "中国最知名的 Vocaloid 歌声与虚拟歌手，2021 年登上央视春晚。",
+   "lenses": [
+    "chinese",
+    "ai"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=H7MRdXjQoJU",
+    "credit": "洛天依 - Luo Tianyi"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "qadiri-2014-asiatisch",
+   "title": "Asiatisch",
+   "year": 2014,
+   "authors": "Fatima Al Qadiri",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Hyperdub",
+   "source_url": "https://en.wikipedia.org/wiki/Asiatisch",
+   "idea_en": "A grime-inflected 'imagined China' made of Western clichés of Asia, turned back on the listener: Sinofuturism in sound.",
+   "idea_zh": "由西方对亚洲的刻板印象拼成的“想象的中国”，再反照给听者：声音里的中华未来主义。",
+   "also": [
+    "futurisms"
+   ],
+   "lenses": [
+    "chinese",
+    "decolonial"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=JZ4AWRwkYfQ",
+    "credit": "Hyperdub"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "clipping-2016-splendor-misery",
+   "title": "Splendor & Misery",
+   "year": 2016,
+   "authors": "clipping.",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Sub Pop / Deathbomb Arc",
+   "source_url": "https://en.wikipedia.org/wiki/Splendor_%26_Misery",
+   "idea_en": "An Afrofuturist hip-hop space opera about the sole survivor of a slave-ship revolt in space and the ship's AI that loves him; Hugo-nominated.",
+   "idea_zh": "非洲未来主义嘻哈太空歌剧：太空奴隶船起义的唯一幸存者，和爱上他的飞船 AI；曾获雨果奖提名。",
+   "also": [
+    "futurisms"
+   ],
+   "lenses": [
+    "black",
+    "space",
+    "ai"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=VpXiEb2KVoY",
+    "credit": "Sub Pop"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "eno-2017-reflection",
+   "title": "Reflection",
+   "year": 2017,
+   "authors": "Brian Eno",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Warp Records",
+   "source_url": "",
+   "idea_en": "Generative ambient music released also as an app that never plays the same way twice.",
+   "idea_zh": "生成式氛围音乐，同时以应用形式发行，每次播放都不一样。",
+   "modes": [
+    "generating"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=FywSUDTohGI",
+    "credit": "Brian Eno"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "sophie-2018-oil-every-pearl-s",
+   "title": "Oil of Every Pearl's Un-Insides",
+   "year": 2018,
+   "authors": "SOPHIE",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "MSMSMSM / Future Classic",
+   "source_url": "",
+   "idea_en": "Hyper-synthetic pop about the body as something one can remake, by a trans producer central to PC Music and hyperpop.",
+   "idea_zh": "关于可重塑之身体的超合成流行乐，出自 PC Music 与 hyperpop 的核心跨性别制作人。",
+   "lenses": [
+    "feminist",
+    "bio"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=es9-P1SOeHU",
+    "credit": "SOPHIE"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "k-2018-pop-stars",
+   "title": "Pop/Stars",
+   "year": 2018,
+   "authors": "K/DA (Riot Games)",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Riot Games",
+   "source_url": "",
+   "idea_en": "A virtual K-pop girl group of game characters, sung by real singers and performed in augmented reality at the 2018 League of Legends Worlds.",
+   "idea_zh": "由游戏角色组成的虚拟 K-pop 女团，由真人献唱，在 2018 年英雄联盟全球总决赛上以增强现实亮相。",
+   "lenses": [
+    "play"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=UOxkGD8qRB4",
+    "credit": "League of Legends"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "herndon-2019-proto",
+   "title": "PROTO",
+   "year": 2019,
+   "authors": "Holly Herndon",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "4AD",
+   "source_url": "",
+   "idea_en": "Made with 'Spawn', an AI trained on the voices of Herndon's ensemble, as a member of the choir rather than a replacement.",
+   "idea_zh": "与“Spawn”合作完成：一个用 Herndon 合唱团声音训练的 AI，被当作合唱团的一员而不是替代者。",
+   "modes": [
+    "generating"
+   ],
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=r4sROgbaeOs",
+    "credit": "Holly Herndon"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "33emybw-2019-arthropods",
+   "title": "Arthropods",
+   "year": 2019,
+   "authors": "33EMYBW",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "SVBKVLT",
+   "source_url": "https://svbkvlt.bandcamp.com/album/arthropods",
+   "idea_en": "Shanghai club music built from imagined insect bodies and mutant rhythms, from the Shanghai label that shaped China's experimental electronic scene.",
+   "idea_zh": "用想象中的昆虫身体与变异节奏搭成的上海俱乐部音乐，中国实验电子场景的标志作品。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "grimes-2020-miss-anthropocene",
+   "title": "Miss Anthropocene",
+   "year": 2020,
+   "authors": "Grimes",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "4AD",
+   "source_url": "",
+   "idea_en": "A concept album about a goddess of climate change who enjoys the end of the world.",
+   "idea_zh": "一张概念专辑，主角是一位享受世界末日的气候变化女神。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=gvzC8MmC850",
+    "credit": "Grimes"
+   },
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "monae-2018-dirty-computer",
+   "title": "Dirty Computer",
+   "year": 2018,
+   "authors": "Janelle Monáe",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "Wondaland / Bad Boy / Atlantic",
+   "source_url": "https://en.wikipedia.org/wiki/Dirty_Computer",
+   "idea_en": "An 'emotion picture' and album about a state that erases memories of 'dirty' citizens, and queer Black freedom against it.",
+   "idea_zh": "一部“情感影片”与专辑：国家抹除“肮脏”公民的记忆，酷儿黑人的自由与之对抗。",
+   "also": [
+    "futurisms"
+   ],
+   "lenses": [
+    "black",
+    "feminist"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=jdH2Sy-BlNE",
+    "credit": "Janelle Monáe"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "bjork-1999-all-is-full-love",
+   "title": "All Is Full of Love",
+   "year": 1999,
+   "authors": "Björk, directed by Chris Cunningham",
+   "field": "screen",
+   "sub": "music",
+   "kind": "music",
+   "venue": "One Little Indian",
+   "source_url": "https://en.wikipedia.org/wiki/All_Is_Full_of_Love",
+   "idea_en": "Two robots in love, assembled by machines: the music video as tender machine future.",
+   "idea_zh": "两个相爱的机器人被机器组装：音乐录影带里温柔的机器未来。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=9JE6rUwfckI",
+    "credit": "Björk: Music Video 4K"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "attali-1977-noise-political-economy-music",
+   "title": "Noise: The Political Economy of Music",
+   "year": 1977,
+   "authors": "Jacques Attali",
+   "field": "screen",
+   "sub": "music",
+   "kind": "book",
+   "venue": "Presses Universitaires de France (Bruits); English: University of Minnesota Press, 1985",
+   "source_url": "",
+   "idea_en": "Argues that music is prophetic: changes in how music is made announce the social order that comes next.",
+   "idea_zh": "主张音乐具有预言性：音乐制作方式的变化，预告了即将到来的社会秩序。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "toop-1995-ocean-sound-aether-talk",
+   "title": "Ocean of Sound: Aether Talk, Ambient Sound and Imaginary Worlds",
+   "year": 1995,
+   "authors": "David Toop",
+   "field": "screen",
+   "sub": "music",
+   "kind": "book",
+   "venue": "Serpent's Tail",
+   "source_url": "",
+   "idea_en": "A history of ambient and electronic music as the making of imaginary worlds, from Debussy to the Aphex Twin.",
+   "idea_zh": "把氛围与电子音乐的历史写成营造想象世界的历史，从德彪西到 Aphex Twin。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "reynolds-1998-energy-flash-journey-through",
+   "title": "Energy Flash: A Journey Through Rave Music and Dance Culture",
+   "year": 1998,
+   "authors": "Simon Reynolds",
+   "field": "screen",
+   "sub": "music",
+   "kind": "book",
+   "venue": "Picador",
+   "source_url": "",
+   "idea_en": "The history of rave, techno and jungle, and of the British dance music Reynolds later called the 'hardcore continuum', always inventing its future.",
+   "idea_zh": "rave、techno 与 jungle 的历史，以及被 Reynolds 后来称为“硬核连续体”、不断发明自身未来的英国舞曲。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "taylor-2001-strange-sounds-music-technology",
+   "title": "Strange Sounds: Music, Technology and Culture",
+   "year": 2001,
+   "authors": "Timothy D. Taylor",
+   "field": "screen",
+   "sub": "music",
+   "kind": "book",
+   "venue": "Routledge",
+   "source_url": "",
+   "idea_en": "How electronic sounds came to mean space, the future and the alien in postwar culture.",
+   "idea_zh": "电子声音如何在战后文化中代表太空、未来与异类。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "cope-2001-virtual-music-computer-synthesis",
+   "title": "Virtual Music: Computer Synthesis of Musical Style",
+   "year": 2001,
+   "authors": "David Cope",
+   "field": "screen",
+   "sub": "music",
+   "kind": "book",
+   "venue": "MIT Press",
+   "source_url": "",
+   "idea_en": "Cope's account of EMI, his program that composed convincing Bach and Chopin, and the debate it started about machine creativity.",
+   "idea_zh": "Cope 讲述他的程序 EMI：它写出以假乱真的巴赫和肖邦，并引发了关于机器创造力的争论。",
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "weheliye-2005-phonographies-grooves-sonic-afro",
+   "title": "Phonographies: Grooves in Sonic Afro-Modernity",
+   "year": 2005,
+   "authors": "Alexander G. Weheliye",
+   "field": "screen",
+   "sub": "music",
+   "kind": "book",
+   "venue": "Duke University Press",
+   "source_url": "",
+   "idea_en": "Reads Black sound recording as a modernity of its own, from Du Bois to hip-hop.",
+   "idea_zh": "把黑人录音读作一种自身的现代性，从 Du Bois 到嘻哈。",
+   "lenses": [
+    "black"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "lewis-2000-too-many-notes-computers",
+   "title": "Too Many Notes: Computers, Complexity and Culture in Voyager",
+   "year": 2000,
+   "authors": "George E. Lewis",
+   "field": "screen",
+   "sub": "music",
+   "kind": "paper",
+   "venue": "Leonardo Music Journal 10",
+   "source_url": "",
+   "idea_en": "Lewis's account of Voyager (1987), his improvising computer that plays as a partner, not a tool, read through African American improvisation.",
+   "idea_zh": "Lewis 讲述 Voyager（1987）：一个作为伙伴而非工具即兴演奏的计算机程序，以非裔美国人的即兴传统来理解。",
+   "lenses": [
+    "ai",
+    "black"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "dhariwal-2020-jukebox-generative-model-music",
+   "title": "Jukebox: A Generative Model for Music",
+   "year": 2020,
+   "authors": "Prafulla Dhariwal, Heewoo Jun, Christine Payne, Jong Wook Kim, Alec Radford, Ilya Sutskever",
+   "field": "screen",
+   "sub": "music",
+   "kind": "paper",
+   "venue": "OpenAI / arXiv",
+   "source_url": "",
+   "idea_en": "A neural network that generates songs, singing included, in the style of named artists: the start of raw-audio AI music.",
+   "idea_zh": "一个神经网络，能以指定歌手的风格生成带人声的歌曲：原始音频 AI 音乐的开端。",
+   "modes": [
+    "generating"
+   ],
+   "lenses": [
+    "ai"
+   ],
+   "paper": {
+    "doi": "",
+    "arxiv": "2005.00341",
+    "venue": "OpenAI / arXiv",
+    "title": "Jukebox: A Generative Model for Music",
+    "url": "https://arxiv.org/abs/2005.00341"
+   },
+   "status": "preprint",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "reynolds-2024-futuromania-electronic-dreams-desiring",
+   "title": "Futuromania: Electronic Dreams, Desiring Machines and Tomorrow's Music Today",
+   "year": 2024,
+   "authors": "Simon Reynolds",
+   "field": "screen",
+   "sub": "music",
+   "kind": "book",
+   "venue": "Faber & Faber",
+   "source_url": "",
+   "idea_en": "Reynolds collects forty years of writing on electronic music's promise of the future, from Moroder to Auto-Tune.",
+   "idea_zh": "Reynolds 汇集四十年来关于电子音乐之“未来许诺”的文章，从 Moroder 到自动调音。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "paul-1926-amazing-stories-first-issue",
+   "title": "Amazing Stories, first issue (April 1926)",
+   "year": 1926,
+   "authors": "Frank R. Paul (cover), Hugo Gernsback (editor)",
+   "field": "screen",
+   "sub": "design",
+   "kind": "artefact",
+   "venue": "Experimenter Publishing",
+   "source_url": "",
+   "idea_en": "Paul's cover for the first science-fiction magazine: the bright machine futures of the pulps, which set how SF looked for decades.",
+   "idea_zh": "Paul 为第一本科幻杂志所画的封面：通俗杂志里明亮的机器未来，定下了此后几十年科幻的样子。",
+   "also": [
+    "sflit"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "ley-1949-conquest-space",
+   "title": "The Conquest of Space",
+   "year": 1949,
+   "authors": "Willy Ley, Chesley Bonestell",
+   "field": "screen",
+   "sub": "design",
+   "kind": "book",
+   "venue": "Viking Press",
+   "source_url": "",
+   "idea_en": "Bonestell's photographic-looking paintings of other worlds with Ley's text: the book that showed Americans what spaceflight would look like.",
+   "idea_zh": "Bonestell 照片般逼真的外星画作配上 Ley 的文字：这本书让美国人看见了太空飞行的样子。",
+   "also": [
+    "sflit"
+   ],
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "stewart-2018-chesley-bonestell-brush-with",
+   "title": "Chesley Bonestell: A Brush with the Future",
+   "year": 2018,
+   "authors": "Douglass M. Stewart Jr. (producer), Ron Miller (co-producer)",
+   "field": "screen",
+   "sub": "design",
+   "kind": "film",
+   "venue": "DMS Production Services",
+   "source_url": "https://www.chesleybonestell.com/",
+   "idea_en": "A documentary on the painter whose space art shaped NASA, science fiction cinema and the public's picture of other worlds.",
+   "idea_zh": "关于一位画家的纪录片：他的太空画塑造了 NASA、科幻电影和公众心中的外星世界。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://nebula.wsimg.com/5b2794fc33dbaae7990801eb43cf2a85?AccessKeyId=809920E31CD3BECDA9E3&disposition=0&alloworigin=1",
+     "kind": "og",
+     "credit": "© Chesley Bonestell: A Brush with the Future",
+     "licence": "© Chesley Bonestell: A Brush with the Future, from the project page",
+     "source": "https://www.chesleybonestell.com/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "giger-1977-h-r-giger-s",
+   "title": "H. R. Giger's Necronomicon",
+   "year": 1977,
+   "authors": "H. R. Giger",
+   "field": "screen",
+   "sub": "design",
+   "kind": "book",
+   "venue": "Sphinx Verlag, Basel",
+   "source_url": "https://www.hrgiger.com/",
+   "idea_en": "Biomechanical paintings of fused flesh and machinery; Ridley Scott saw the book and hired Giger to design the creature of Alien.",
+   "idea_zh": "肉体与机械融合的“生物机械”画作；Ridley Scott 看到这本书后请 Giger 设计了《异形》的怪物。",
+   "lenses": [
+    "bio"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "HR Giger - The Official Website",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "foss-1978-21st-century-foss",
+   "title": "21st Century Foss",
+   "year": 1978,
+   "authors": "Chris Foss",
+   "field": "screen",
+   "sub": "design",
+   "kind": "book",
+   "venue": "Dragon's Dream",
+   "source_url": "",
+   "idea_en": "Foss's striped, massive spacecraft from 1970s paperback covers, collected: the look of British SF publishing.",
+   "idea_zh": "Foss 为 1970 年代平装书画的条纹巨型飞船合集：英国科幻出版的样貌。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "mead-1979-sentinel",
+   "title": "Sentinel",
+   "year": 1979,
+   "authors": "Syd Mead",
+   "field": "screen",
+   "sub": "design",
+   "kind": "book",
+   "venue": "Dragon's Dream",
+   "source_url": "https://www.sydmead.com/",
+   "idea_en": "Mead's renderings of cars, cities and leisure in a luxurious technological future, published as he began work on Star Trek and Blade Runner.",
+   "idea_zh": "Mead 描绘豪华技术未来里汽车、城市与闲暇的效果图集，出版时他正开始为《星际迷航》和《银翼杀手》工作。",
+   "lenses": [
+    "city"
+   ],
+   "concept": "visual futurist",
+   "concept_zh": "视觉未来主义者",
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/13262971-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Sentinel (1987)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL4821223W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": {
+     "title": "Sentinel II",
+     "authors": [
+      "Syd Mead"
+     ],
+     "year": 1987,
+     "url": "https://openlibrary.org/works/OL4821223W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "titelman-1979-art-star-wars",
+   "title": "The Art of Star Wars",
+   "year": 1979,
+   "authors": "Carol Titelman (ed.), with Ralph McQuarrie's production paintings",
+   "field": "screen",
+   "sub": "design",
+   "kind": "book",
+   "venue": "Ballantine Books",
+   "source_url": "",
+   "idea_en": "McQuarrie's paintings that sold Star Wars to Fox before a frame was shot, with Lucas's script: the model of the 'art of' book.",
+   "idea_zh": "收录 McQuarrie 在开拍前就帮《星球大战》说服福斯的画作和 Lucas 的剧本：“设定集”这一书种的原型。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "pavich-2013-jodorowsky-s-dune",
+   "title": "Jodorowsky's Dune",
+   "year": 2013,
+   "authors": "Frank Pavich (director)",
+   "field": "screen",
+   "sub": "design",
+   "kind": "film",
+   "venue": "Sony Pictures Classics",
+   "source_url": "https://en.wikipedia.org/wiki/Jodorowsky%27s_Dune",
+   "idea_en": "The unmade Dune of 1975, whose team of Moebius, Giger, Foss and O'Bannon went on to design Alien and much of SF film.",
+   "idea_zh": "1975 年未拍成的《沙丘》：Moebius、Giger、Foss 与 O'Bannon 组成的团队，后来设计了《异形》和大量科幻电影。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=m0cJNR8HEw0",
+    "credit": "Sony Pictures Classics"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "frayling-2005-ken-adam-art-production",
+   "title": "Ken Adam: The Art of Production Design",
+   "year": 2005,
+   "authors": "Christopher Frayling",
+   "field": "screen",
+   "sub": "design",
+   "kind": "book",
+   "venue": "Faber and Faber",
+   "source_url": "",
+   "idea_en": "Interviews with the designer of Dr. Strangelove's War Room and the Bond lairs, whose sets became how power and the future looked.",
+   "idea_zh": "对《奇爱博士》作战室和 007 反派巢穴设计者的访谈：他的布景成了权力与未来的样子。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "beeple-2021-everydays-first-5000-days",
+   "title": "Everydays: the First 5000 Days",
+   "year": 2021,
+   "authors": "Beeple (Mike Winkelmann)",
+   "field": "screen",
+   "sub": "design",
+   "kind": "artefact",
+   "venue": "Christie's",
+   "source_url": "https://en.wikipedia.org/wiki/Everydays:_the_First_5000_Days",
+   "idea_en": "A collage of 5,000 daily renders, many of them satirical dystopias, whose $69 million NFT sale made digital futurism a market event.",
+   "idea_zh": "五千张每日渲染图的拼贴，其中许多是讽刺性的反乌托邦；以 6900 万美元售出的 NFT 让数字未来主义成了市场事件。",
+   "note": "Listed for its imagery and its place in the 2021 NFT boom; the site takes no view on NFTs as investments.",
+   "note_zh": "因其图像及其在 2021 年 NFT 热潮中的位置而收录；本站不对 NFT 投资作评价。",
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Everydays: the First 5000 Days",
+     "year": 2021,
+     "description": "Digital work of art by Mike Winkelmann"
+    }
+   }
+  },
+  {
+   "id": "mcdowell-1999-minority-report-think-tank",
+   "title": "Minority Report think tank",
+   "year": 1999,
+   "authors": "Alex McDowell, Steven Spielberg, with Peter Schwartz, Stewart Brand, Jaron Lanier et al.",
+   "field": "screen",
+   "sub": "design",
+   "kind": "project",
+   "venue": "DreamWorks / 20th Century Fox",
+   "source_url": "https://en.wikipedia.org/wiki/Minority_Report",
+   "idea_en": "A three-day meeting of futurists convened to design the world of 2054 before the film was shot; its gestural interface and ads came true.",
+   "idea_zh": "开拍前召集未来学者开了三天会，设计 2054 年的世界；片中的手势界面与定向广告后来成真。",
+   "also": [
+    "designfiction",
+    "experiential"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "video": {
+    "url": "https://www.youtube.com/watch?v=aGWQYgZZEEQ",
+    "credit": "Paramount Movies"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "underkoffler-2010-john-underkoffler-pointing-future",
+   "title": "John Underkoffler: Pointing to the future of UI",
+   "year": 2010,
+   "authors": "John Underkoffler",
+   "field": "screen",
+   "sub": "design",
+   "kind": "video",
+   "venue": "TED",
+   "source_url": "https://www.ted.com/talks/john_underkoffler_pointing_to_the_future_of_ui",
+   "idea_en": "The science adviser of Minority Report demonstrates g-speak, the real interface built from the film's.",
+   "idea_zh": "《少数派报告》的科学顾问演示 g-speak：根据电影界面做出来的真实界面。",
+   "status": "other",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=b6YTQJVzwlI",
+    "credit": "TED"
+   },
+   "images": [
+    {
+     "url": "https://pi.tedcdn.com/r/pe.tedcdn.com/images/ted/174124_800x600.jpg?u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&c=1050%2C550&w=1050",
+     "kind": "og",
+     "credit": "© ted.com",
+     "licence": "© ted.com, from the project page",
+     "source": "https://www.ted.com/talks/john_underkoffler_pointing_to_the_future_of_ui"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "okuda-1987-lcars",
+   "title": "LCARS",
+   "year": 1987,
+   "authors": "Michael Okuda",
+   "field": "screen",
+   "sub": "design",
+   "kind": "artefact",
+   "venue": "Star Trek: The Next Generation (Paramount)",
+   "source_url": "https://en.wikipedia.org/wiki/LCARS",
+   "idea_en": "The flat, touch-panel interface of Star Trek's starships, designed cheaply as backlit film; it anticipated the tablet screen.",
+   "idea_zh": "《星际迷航》飞船上扁平的触控面板界面，为省钱用背光胶片做成，预示了平板电脑屏幕。",
+   "lenses": [
+    "hci"
+   ],
+   "concept": "LCARS",
+   "concept_zh": "LCARS 界面",
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "LCARS",
+     "year": null,
+     "description": "Fictional computer operating system utilized in Star Trek"
+    }
+   }
+  },
+  {
+   "id": "novarese-1962-eurostile",
+   "title": "Eurostile",
+   "year": 1962,
+   "authors": "Aldo Novarese",
+   "field": "screen",
+   "sub": "design",
+   "kind": "artefact",
+   "venue": "Nebiolo",
+   "source_url": "",
+   "idea_en": "A squared-off typeface that film and TV designers used so often on spaceships and computers that it became the lettering of the future.",
+   "idea_zh": "一款方正的字体，影视设计师在飞船和电脑上用得太多，以至于成了“未来”的字形。",
+   "lenses": [
+    "hci"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "mead-1982-spinner",
+   "title": "Spinner",
+   "year": 1982,
+   "authors": "Syd Mead",
+   "field": "screen",
+   "sub": "design",
+   "kind": "artefact",
+   "venue": "Blade Runner (Ladd Company / Warner Bros.)",
+   "source_url": "",
+   "idea_en": "Mead's flying police car for Blade Runner, one of the vehicles he designed for its 2019 Los Angeles.",
+   "idea_zh": "Mead 为《银翼杀手》设计的飞行警车，是他为片中 2019 年洛杉矶设计的交通工具之一。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "shedroff-2012-make-it-so-interaction",
+   "title": "Make It So: Interaction Design Lessons from Science Fiction",
+   "year": 2012,
+   "authors": "Nathan Shedroff, Christopher Noessel",
+   "field": "screen",
+   "sub": "design",
+   "kind": "book",
+   "venue": "Rosenfeld Media",
+   "source_url": "https://rosenfeldmedia.com/books/make-it-so/",
+   "idea_en": "Reads the interfaces of SF films and TV as design cases: what works, what fails, and what designers can borrow.",
+   "idea_zh": "把科幻影视中的界面当作设计案例来读：什么可行，什么失败，设计师能借鉴什么。",
+   "also": [
+    "designfiction"
+   ],
+   "lenses": [
+    "hci"
+   ],
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://rm-media.nyc3.digitaloceanspaces.com/wp-content/uploads/2023/04/11-make-it-so-scaled.jpg",
+     "kind": "cover",
+     "credit": "© Rosenfeld Media",
+     "licence": "© Rosenfeld Media, from the publisher page",
+     "source": "https://rosenfeldmedia.com/books/make-it-so/"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/8690262-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Make It So: Interaction Design Lessons from Science Fiction (2012)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL19885223W"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-21"
+  },
+  {
+   "id": "noessel-2001-sci-fi-interfaces",
+   "title": "Sci-fi interfaces",
+   "year": 2012,
+   "authors": "Christopher Noessel",
+   "field": "screen",
+   "sub": "design",
+   "kind": "project",
+   "venue": "scifiinterfaces.com",
+   "source_url": "https://scifiinterfaces.com/",
+   "idea_en": "A long-running blog that reviews the interfaces of SF films as if they were real products, with annual awards.",
+   "idea_zh": "一个长期运营的博客，把科幻电影中的界面当作真实产品来评测，每年还评奖。",
+   "lenses": [
+    "hci"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvaTAud3AuY29tXC9zY2lmaWludGVyZmFjZXMuY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDIyXC8xMlwvY2hyaXNub19zY2ktZmlfaW50ZXJmYWNlc181NWVjYjc4Ni00ZGJmLTRhYmEtYmM3OS0yNzJlZGVmMmQ0NWEucG5nP2ZpdD0xMDI0JTJDMTAyNCZzc2w9MSIsInR4dCI6IlNjaS1maSBpbnRlcmZhY2VzIiwidGVtcGxhdGUiOiJlZGdlIiwiZm9udCI6IiIsImJsb2dfaWQiOjM4MDE1NzE2fQ.KG0QDpmBRwOCWTzuPE5do5gkToDK26QX8RCYHYYxl_QMQ",
+     "kind": "og",
+     "credit": "© Sci-fi interfaces",
+     "licence": "© Sci-fi interfaces, from the project page",
+     "source": "https://scifiinterfaces.com/"
+    }
+   ],
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "kirby-2011-lab-coats-hollywood-science",
+   "title": "Lab Coats in Hollywood: Science, Scientists, and Cinema",
+   "year": 2011,
+   "authors": "David A. Kirby",
+   "field": "screen",
+   "sub": "design",
+   "kind": "book",
+   "venue": "MIT Press",
+   "source_url": "https://openlibrary.org/works/OL15632392W",
+   "idea_en": "How science consultants shape films, and how films then shape science, funding and public belief.",
+   "idea_zh": "科学顾问如何塑造电影，电影又如何反过来塑造科学、经费与公众观念。",
+   "also": [
+    "designfiction"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9502664-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Lab Coats in Hollywood: Science, Scientists, and Cinema (2011)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL15632392W"
+    }
+   ],
+   "verified": "openlibrary 2026-12-21"
+  },
+  {
+   "id": "thorne-2014-science-interstellar",
+   "title": "The Science of Interstellar",
+   "year": 2014,
+   "authors": "Kip Thorne",
+   "field": "screen",
+   "sub": "design",
+   "kind": "book",
+   "venue": "W. W. Norton",
+   "source_url": "",
+   "idea_en": "The physicist who advised the film explains its wormhole, black hole and time dilation, and where it goes beyond known physics.",
+   "idea_zh": "为电影担任顾问的物理学家解释片中的虫洞、黑洞与时间膨胀，以及哪里超出了已知物理。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "james-2015-gravitational-lensing-by-spinning",
+   "title": "Gravitational lensing by spinning black holes in astrophysics, and in the movie Interstellar",
+   "year": 2015,
+   "authors": "Oliver James, Eugénie von Tunzelmann, Paul Franklin, Kip S. Thorne",
+   "field": "screen",
+   "sub": "design",
+   "kind": "paper",
+   "venue": "Classical and Quantum Gravity 32",
+   "source_url": "",
+   "idea_en": "The visual-effects code built for Interstellar's black hole produced a peer-reviewed physics paper.",
+   "idea_zh": "为《星际穿越》黑洞制作的视觉特效代码，产出了一篇同行评审的物理论文。",
+   "lenses": [
+    "space"
+   ],
+   "paper": {
+    "doi": "10.1088/0264-9381/32/6/065001",
+    "arxiv": "",
+    "venue": "Classical and Quantum Gravity 32",
+    "title": "Gravitational lensing by spinning black holes in astrophysics, and in the movie Interstellar",
+    "url": "https://doi.org/10.1088/0264-9381/32/6/065001"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "addey-2018-typeset-future-typography-design",
+   "title": "Typeset in the Future: Typography and Design in Science Fiction Movies",
+   "year": 2018,
+   "authors": "Dave Addey",
+   "field": "screen",
+   "sub": "design",
+   "kind": "book",
+   "venue": "Abrams",
+   "source_url": "",
+   "idea_en": "Close readings of the fonts, signs and screens of SF films, from 2001's Eurostile to Blade Runner's billboards.",
+   "idea_zh": "细读科幻电影里的字体、标识与屏幕：从《2001 太空漫游》的 Eurostile 到《银翼杀手》的广告牌。",
+   "lenses": [
+    "hci"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "bizony-2014-making-stanley-kubrick-s",
+   "title": "The Making of Stanley Kubrick's 2001: A Space Odyssey",
+   "year": 2014,
+   "authors": "Piers Bizony",
+   "field": "screen",
+   "sub": "design",
+   "kind": "book",
+   "venue": "Taschen",
+   "source_url": "",
+   "idea_en": "The design of 2001 from the archive: the NASA and industry advisers, Harry Lange's spacecraft and the props that predicted tablets.",
+   "idea_zh": "从档案中重建《2001 太空漫游》的设计：NASA 与业界顾问、Harry Lange 的飞船，以及预言了平板电脑的道具。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "frayling-2015-2001-file-harry-lange",
+   "title": "The 2001 File: Harry Lange and the Design of the Landmark Science Fiction Film",
+   "year": 2015,
+   "authors": "Christopher Frayling",
+   "field": "screen",
+   "sub": "design",
+   "kind": "book",
+   "venue": "Reel Art Press",
+   "source_url": "",
+   "idea_en": "Lange's design archive for 2001: a former NASA illustrator turns real aerospace engineering into the look of the film.",
+   "idea_zh": "Lange 为《2001 太空漫游》留下的设计档案：一位前 NASA 插画师把真实的航天工程化为电影的样貌。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "sammon-1996-future-noir-making-blade",
+   "title": "Future Noir: The Making of Blade Runner",
+   "year": 1996,
+   "authors": "Paul M. Sammon",
+   "field": "screen",
+   "sub": "design",
+   "kind": "book",
+   "venue": "HarperPrism",
+   "source_url": "",
+   "idea_en": "How Blade Runner's city was designed, from Mead's 'retro-fitting' of old buildings to Trumbull's miniatures.",
+   "idea_zh": "《银翼杀手》的城市如何设计出来：从 Mead 对旧建筑的“改装”到 Trumbull 的微缩模型。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "lapointe-2017-art-soul-blade-runner",
+   "title": "The Art and Soul of Blade Runner 2049",
+   "year": 2017,
+   "authors": "Tanya Lapointe",
+   "field": "screen",
+   "sub": "design",
+   "kind": "book",
+   "venue": "Alcon Media Group / Titan Books",
+   "source_url": "",
+   "idea_en": "The concept art and sets of Blade Runner 2049, showing how a designed future is updated thirty-five years on.",
+   "idea_zh": "《银翼杀手 2049》的概念图与布景：一个被设计出来的未来如何在三十五年后更新。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "batylda-2020-world-cyberpunk-2077",
+   "title": "The World of Cyberpunk 2077",
+   "year": 2020,
+   "authors": "Marcin Batylda",
+   "field": "screen",
+   "sub": "design",
+   "kind": "book",
+   "venue": "Dark Horse Books",
+   "source_url": "",
+   "idea_en": "The history, districts and corporations of Night City as an illustrated in-world guide: the game's design bible in print.",
+   "idea_zh": "以图文并茂的世界内指南呈现夜之城的历史、街区与企业：游戏设计圣经的印刷版。",
+   "lenses": [
+    "play",
+    "city"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "sobchack-1980-screening-space-american-science",
+   "title": "Screening Space: The American Science Fiction Film",
+   "year": 1980,
+   "authors": "Vivian Sobchack",
+   "field": "screen",
+   "sub": "design",
+   "kind": "book",
+   "venue": "A. S. Barnes (as The Limits of Infinity, 1980); Ungar, 1987",
+   "source_url": "",
+   "idea_en": "The standard study of how SF films make the future visible through images and sound, and what their spaces say about their time.",
+   "idea_zh": "研究科幻电影如何以影像与声音使未来可见的经典著作，以及其空间如何透露所处时代。",
+   "also": [
+    "sfstudies"
+   ],
+   "status": "other",
+   "collections": [
+    "start",
+    "classic"
+   ],
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "bruno-1987-ramble-city-postmodernism-blade",
+   "title": "Ramble City: Postmodernism and Blade Runner",
+   "year": 1987,
+   "authors": "Giuliana Bruno",
+   "field": "screen",
+   "sub": "design",
+   "kind": "paper",
+   "venue": "October 41",
+   "source_url": "",
+   "idea_en": "Reads Blade Runner's city of recycled styles and decay as the image of postmodern urban space.",
+   "idea_zh": "把《银翼杀手》那座拼贴旧风格、日渐朽坏的城市读作后现代城市空间的图像。",
+   "lenses": [
+    "city"
+   ],
+   "status": "peer-reviewed",
+   "paper": {
+    "doi": "10.2307/778330",
+    "arxiv": "",
+    "venue": "October 41",
+    "title": "Ramble City: Postmodernism and \"Blade Runner\"",
+    "url": "https://doi.org/10.2307/778330"
+   },
+   "images": [],
+   "verified": "crossref 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kuhn-1990-alien-zone-cultural-theory",
+   "title": "Alien Zone: Cultural Theory and Contemporary Science Fiction Cinema",
+   "year": 1990,
+   "authors": "Annette Kuhn (ed.)",
+   "field": "screen",
+   "sub": "design",
+   "kind": "book",
+   "venue": "Verso",
+   "source_url": "",
+   "idea_en": "A reader of feminist, psychoanalytic and cultural readings of SF cinema from Alien to Blade Runner.",
+   "idea_zh": "一本读本：从《异形》到《银翼杀手》，以女性主义、精神分析与文化理论阅读科幻电影。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "neumann-1996-film-architecture-set-designs",
+   "title": "Film Architecture: Set Designs from Metropolis to Blade Runner",
+   "year": 1996,
+   "authors": "Dietrich Neumann (ed.)",
+   "field": "screen",
+   "sub": "design",
+   "kind": "book",
+   "venue": "Prestel",
+   "source_url": "",
+   "idea_en": "Exhibition book on the cities built for the screen and how they fed back into architecture.",
+   "idea_zh": "一本展览图录：为银幕建造的城市，以及它们如何反过来影响建筑。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "albrecht-1986-designing-dreams-modern-architecture",
+   "title": "Designing Dreams: Modern Architecture in the Movies",
+   "year": 1986,
+   "authors": "Donald Albrecht",
+   "field": "screen",
+   "sub": "design",
+   "kind": "book",
+   "venue": "Harper & Row",
+   "source_url": "",
+   "idea_en": "How Hollywood sets of the 1920s and 30s taught audiences modern architecture as the look of the future.",
+   "idea_zh": "1920—30 年代的好莱坞布景如何把现代建筑当作未来的样子教给观众。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "bukatman-1997-blade-runner",
+   "title": "Blade Runner",
+   "year": 1997,
+   "authors": "Scott Bukatman",
+   "field": "screen",
+   "sub": "design",
+   "kind": "book",
+   "venue": "BFI Publishing (BFI Modern Classics)",
+   "source_url": "",
+   "idea_en": "A short study of Blade Runner's city as a space of spectacle, memory and the experience of the urban future.",
+   "idea_zh": "一本小书：把《银翼杀手》的城市当作奇观、记忆与城市未来经验的空间来研究。",
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "telotte-2001-science-fiction-film",
+   "title": "Science Fiction Film",
+   "year": 2001,
+   "authors": "J. P. Telotte",
+   "field": "screen",
+   "sub": "design",
+   "kind": "book",
+   "venue": "Cambridge University Press",
+   "source_url": "",
+   "idea_en": "A history and genre study of SF film, read through its recurring fantasies of aliens, artificial humans and other worlds.",
+   "idea_zh": "科幻电影的历史与类型研究，从外星人、人造人与异世界这些反复出现的幻想入手。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  }
+ ],
+ "people": [
+  {
+   "id": "mike-pondsmith",
+   "name": "Mike Pondsmith",
+   "born": 1954,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "designer",
+    "writer"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Game designer who founded R. Talsorian Games and wrote Cyberpunk, the tabletop world that became Cyberpunk 2077.",
+   "description_zh": "游戏设计师，创办 R. Talsorian Games，写出桌游 Cyberpunk，后来成为《赛博朋克2077》。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "will-wright",
+   "name": "Will Wright",
+   "born": 1960,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "designer"
+   ],
+   "fields": [
+    "screen",
+    "experiential"
+   ],
+   "description": "Co-founder of Maxis and designer of SimCity, SimEarth, The Sims and Spore: games as models of systems.",
+   "description_zh": "Maxis 联合创始人，设计了《模拟城市》《模拟地球》《模拟人生》与《孢子》：把游戏当作系统模型。",
+   "zh": "威尔·赖特",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "sid-meier",
+   "name": "Sid Meier",
+   "born": 1954,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "designer"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Designer of Civilization and Alpha Centauri, whose technology trees made history and progress playable.",
+   "description_zh": "《文明》与 Alpha Centauri 的设计者，他的科技树让历史与进步变得可玩。",
+   "zh": "席德·梅尔",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "warren-spector",
+   "name": "Warren Spector",
+   "born": 1955,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "designer"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Producer of System Shock and director of Deus Ex, the immersive sims in which players choose how to act in a designed future.",
+   "description_zh": "System Shock 的制作人、《杀出重围》的总监：在被设计好的未来里由玩家选择如何行动的沉浸式模拟。",
+   "wiki": "https://en.wikipedia.org/wiki/Warren_Spector",
+   "qid": "Q964255",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Warren_Spector_GDC_2023_%28cropped%29.jpg",
+    "kind": "portrait",
+    "credit": "Warren Spector, photo: Official GDC",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Warren_Spector_GDC_2023_(cropped).jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "hideo-kojima",
+   "name": "Hideo Kojima",
+   "born": 1963,
+   "died": null,
+   "country": "Japan",
+   "roles": [
+    "designer",
+    "writer"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Writer-director of Snatcher, Metal Gear Solid 2 and Death Stranding, games about information control, war and connection.",
+   "description_zh": "《掠夺者》《合金装备 2》《死亡搁浅》的编剧兼导演，作品关注信息控制、战争与连接。",
+   "zh": "小岛秀夫",
+   "wiki": "https://en.wikipedia.org/wiki/Hideo_Kojima",
+   "qid": "Q315577",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Hideo_Kojima_20100702_Japan_Expo_1_%28cropped%29.jpg/1280px-Hideo_Kojima_20100702_Japan_Expo_1_%28cropped%29.jpg",
+    "kind": "portrait",
+    "credit": "Hideo Kojima, photo: Georges Seguin (Okki)",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hideo_Kojima_20100702_Japan_Expo_1_(cropped).jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "ken-levine",
+   "name": "Ken Levine",
+   "born": 1966,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "designer",
+    "writer"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Creative director of BioShock, whose undersea Rapture turned a political utopia into a playable ruin.",
+   "description_zh": "《生化奇兵》的创意总监，他的海底城市 Rapture 把政治乌托邦变成可玩的废墟。",
+   "wiki": "https://en.wikipedia.org/wiki/Ken_Levine_(game_developer)",
+   "qid": "Q1155636",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Ken_Levine_2014_GDC_cropped.jpg",
+    "kind": "portrait",
+    "credit": "Ken Levine (game developer), photo: Game Developers Conference",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ken_Levine_2014_GDC_cropped.jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "yoko-taro",
+   "name": "Yoko Taro",
+   "born": 1970,
+   "died": null,
+   "country": "Japan",
+   "roles": [
+    "designer",
+    "writer"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Director of the Drakengard and NieR games, known for melancholy futures in which machines and androids outlive humanity.",
+   "description_zh": "《龙背上的骑兵》与《尼尔》系列的导演，以机器与仿生人比人类活得更久的忧郁未来著称。",
+   "zh": "横尾太郎",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "robert-kurvitz",
+   "name": "Robert Kurvitz",
+   "born": 1984,
+   "died": null,
+   "country": "Estonia",
+   "roles": [
+    "designer",
+    "writer"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Estonian writer and lead designer of Disco Elysium, built on the fictional world he had developed for years with ZA/UM.",
+   "description_zh": "爱沙尼亚作家，《极乐迪斯科》的首席设计师，作品建立在他与 ZA/UM 多年经营的虚构世界之上。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "luigi-russolo",
+   "name": "Luigi Russolo",
+   "born": 1885,
+   "died": 1947,
+   "country": "Italy",
+   "roles": [
+    "artist",
+    "musician"
+   ],
+   "fields": [
+    "screen",
+    "futurisms"
+   ],
+   "description": "Italian Futurist painter who wrote The Art of Noises and built the intonarumori, noise machines for a music of the industrial age.",
+   "description_zh": "意大利未来主义画家，写下《噪音的艺术》，造出“噪音发生器”，为工业时代作曲。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "louis-barron",
+   "name": "Louis Barron",
+   "born": 1920,
+   "died": 1989,
+   "country": "United States",
+   "roles": [
+    "musician"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "With Bebe Barron, made the electronic soundtrack of Forbidden Planet from circuits they built and drove to destruction.",
+   "description_zh": "与 Bebe Barron 一起，用自制并“驱动至毁坏”的电路做出了《禁忌星球》的电子配乐。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "bebe-barron",
+   "name": "Bebe Barron",
+   "born": 1925,
+   "died": 2008,
+   "country": "United States",
+   "roles": [
+    "musician"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Co-creator, with Louis Barron, of the first fully electronic film score, for Forbidden Planet (1956).",
+   "description_zh": "与 Louis Barron 共同创作了第一部完全电子的电影配乐《禁忌星球》（1956）。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "daphne-oram",
+   "name": "Daphne Oram",
+   "born": 1925,
+   "died": 2003,
+   "country": "United Kingdom",
+   "roles": [
+    "musician",
+    "technologist"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Co-founder of the BBC Radiophonic Workshop and inventor of Oramics, a way of drawing sound.",
+   "description_zh": "BBC 无线电音响工作室联合创始人，发明了“画出声音”的 Oramics。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "delia-derbyshire",
+   "name": "Delia Derbyshire",
+   "born": 1937,
+   "died": 2001,
+   "country": "United Kingdom",
+   "roles": [
+    "musician"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "BBC Radiophonic Workshop composer who realised the Doctor Who theme from tape and oscillators.",
+   "description_zh": "BBC 无线电音响工作室作曲家，用磁带与振荡器实现了《神秘博士》主题曲。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "sun-ra",
+   "name": "Sun Ra",
+   "born": 1914,
+   "died": 1993,
+   "country": "United States",
+   "roles": [
+    "musician"
+   ],
+   "fields": [
+    "screen",
+    "futurisms"
+   ],
+   "description": "Jazz bandleader who said he came from Saturn and made the Arkestra a vehicle of Black futures in space.",
+   "description_zh": "自称来自土星的爵士乐队领袖，把 Arkestra 变成通往太空中黑人未来的飞船。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "wendy-carlos",
+   "name": "Wendy Carlos",
+   "born": 1939,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "musician"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Composer whose Switched-On Bach popularised the Moog, and who scored A Clockwork Orange and Tron.",
+   "description_zh": "作曲家，《接通巴赫》让 Moog 合成器流行开来，并为《发条橙》和《电子世界争霸战》配乐。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "david-bowie",
+   "name": "David Bowie",
+   "born": 1947,
+   "died": 2016,
+   "country": "United Kingdom",
+   "roles": [
+    "musician"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Singer whose Major Tom and Ziggy Stardust made the astronaut and the alien figures of pop.",
+   "description_zh": "歌手，他的 Tom 少校与 Ziggy Stardust 让宇航员与外星人成为流行文化的形象。",
+   "zh": "大卫·鲍伊",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "george-clinton",
+   "name": "George Clinton",
+   "born": 1941,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "musician"
+   ],
+   "fields": [
+    "screen",
+    "futurisms"
+   ],
+   "description": "Leader of Parliament-Funkadelic, whose Mothership mythology is a cornerstone of Afrofuturism in music.",
+   "description_zh": "Parliament-Funkadelic 的领袖，他的“母舰”神话是音乐中非洲未来主义的基石。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "lee-scratch-perry",
+   "name": "Lee \"Scratch\" Perry",
+   "born": 1936,
+   "died": 2021,
+   "country": "Jamaica",
+   "roles": [
+    "musician"
+   ],
+   "fields": [
+    "screen",
+    "futurisms"
+   ],
+   "description": "Jamaican producer whose Black Ark studio made dub a laboratory of sound.",
+   "description_zh": "牙买加制作人，他的黑方舟录音室让 dub 成为声音实验室。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "giorgio-moroder",
+   "name": "Giorgio Moroder",
+   "born": 1940,
+   "died": null,
+   "country": "Italy",
+   "roles": [
+    "musician"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Producer of I Feel Love, the sequenced disco that pointed dance music towards the machine.",
+   "description_zh": "《I Feel Love》的制作人，这首音序器迪斯科把舞曲引向了机器。",
+   "wiki": "https://en.wikipedia.org/wiki/Giorgio_Moroder",
+   "qid": "Q312674",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Giorgio_Moroder_-_First_Avenue_Minneapolis_-_The_Current_%2844776142702%29.jpg/1280px-Giorgio_Moroder_-_First_Avenue_Minneapolis_-_The_Current_%2844776142702%29.jpg",
+    "kind": "portrait",
+    "credit": "Giorgio Moroder, photo: Andy Witchger",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Giorgio_Moroder_-_First_Avenue_Minneapolis_-_The_Current_(44776142702).jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "vangelis",
+   "name": "Vangelis",
+   "born": 1943,
+   "died": 2022,
+   "country": "Greece",
+   "roles": [
+    "musician"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Greek composer whose synthesizer score for Blade Runner defined the sound of the noir future.",
+   "description_zh": "希腊作曲家，他为《银翼杀手》写的合成器配乐定义了黑色未来的声音。",
+   "zh": "范吉利斯",
+   "wiki": "https://en.wikipedia.org/wiki/Vangelis",
+   "qid": "Q153172",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Vangelis%2C_26_July_2012.jpg",
+    "kind": "portrait",
+    "credit": "Vangelis, photo: Ian Patterson",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vangelis,_26_July_2012.jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "brian-eno",
+   "name": "Brian Eno",
+   "born": 1948,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "musician",
+    "theorist"
+   ],
+   "fields": [
+    "screen",
+    "planetary"
+   ],
+   "description": "Musician who named ambient music, made generative music, and co-founded the Long Now Foundation.",
+   "description_zh": "音乐人，命名了“氛围音乐”，创作生成音乐，并参与创立恒今基金会。",
+   "zh": "布莱恩·伊诺",
+   "wiki": "https://en.wikipedia.org/wiki/Brian_Eno",
+   "qid": "Q569003",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Brian_Eno_2015.png",
+    "kind": "portrait",
+    "credit": "Brian Eno, photo: How We Get To Next",
+    "licence": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Brian_Eno_2015.png"
+   },
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "laurie-anderson",
+   "name": "Laurie Anderson",
+   "born": 1947,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "artist",
+    "musician"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Performance artist whose vocoder songs and stage works treat technology, power and language.",
+   "description_zh": "表演艺术家，她用声码器歌曲与舞台作品处理技术、权力与语言。",
+   "wiki": "https://en.wikipedia.org/wiki/Laurie_Anderson",
+   "qid": "Q235066",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/LaurieAnderson-StudioHarcourt-1987.png",
+    "kind": "portrait",
+    "credit": "Laurie Anderson, photo: Studio Harcourt.",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:LaurieAnderson-StudioHarcourt-1987.png"
+   },
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "haruomi-hosono",
+   "name": "Haruomi Hosono",
+   "born": 1947,
+   "died": null,
+   "country": "Japan",
+   "roles": [
+    "musician"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Founder of Yellow Magic Orchestra, which joined synthesizers, exotica and Tokyo into techno-pop.",
+   "description_zh": "Yellow Magic Orchestra 的创立者，把合成器、异域风情与东京融成电子流行。",
+   "zh": "细野晴臣",
+   "wiki": "https://en.wikipedia.org/wiki/Haruomi_Hosono",
+   "qid": "Q705221",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/YMOHosono2008%28cropped%29.jpg",
+    "kind": "portrait",
+    "credit": "Haruomi Hosono, photo: YMOHosono2008(wide).jpg: JJ Hall from Peckham Rye, London, UK\nderivative work: Solid State",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:YMOHosono2008(cropped).jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "ryuichi-sakamoto",
+   "name": "Ryuichi Sakamoto",
+   "born": 1952,
+   "died": 2023,
+   "country": "Japan",
+   "roles": [
+    "musician"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Yellow Magic Orchestra member and film composer whose electronic work spanned technopop to ecological sound art.",
+   "description_zh": "YMO 成员与电影作曲家，电子作品从电子流行延伸到生态声音艺术。",
+   "zh": "坂本龙一",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "juan-atkins",
+   "name": "Juan Atkins",
+   "born": 1962,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "musician"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Detroit producer of Cybotron and Model 500, called the originator of techno, who took the word from Toffler.",
+   "description_zh": "底特律制作人，Cybotron 与 Model 500 的主创，被称为 techno 的开创者，这个词取自 Toffler。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "derrick-may",
+   "name": "Derrick May",
+   "born": 1963,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "musician"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Detroit techno producer of Strings of Life, who described techno as 'George Clinton and Kraftwerk stuck in an elevator'.",
+   "description_zh": "底特律 techno 制作人，《Strings of Life》作者，曾说 techno 就像“George Clinton 和 Kraftwerk 困在同一部电梯里”。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "jeff-mills",
+   "name": "Jeff Mills",
+   "born": 1963,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "musician"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Detroit techno DJ, co-founder of Underground Resistance, whose records and scores take space and time as subjects.",
+   "description_zh": "底特律 techno DJ，Underground Resistance 联合创始人，唱片与配乐以太空和时间为题。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "bjork",
+   "name": "Björk",
+   "born": 1965,
+   "died": null,
+   "country": "Iceland",
+   "roles": [
+    "musician",
+    "artist"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Icelandic musician whose videos, apps and albums join nature, technology and the body into imagined futures.",
+   "description_zh": "冰岛音乐人，她的影像、应用与专辑把自然、技术与身体结合成想象的未来。",
+   "zh": "比约克",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "janelle-monae",
+   "name": "Janelle Monáe",
+   "born": 1985,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "musician"
+   ],
+   "fields": [
+    "screen",
+    "futurisms"
+   ],
+   "description": "Musician whose android alter ego Cindi Mayweather carries an Afrofuturist saga across several albums.",
+   "description_zh": "音乐人，她的仿生人化身 Cindi Mayweather 在多张专辑中展开一部非洲未来主义史诗。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "holly-herndon",
+   "name": "Holly Herndon",
+   "born": 1980,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "musician",
+    "technologist"
+   ],
+   "fields": [
+    "screen",
+    "ai"
+   ],
+   "description": "Composer who trains AI on her ensemble's voices and has proposed new ways to own and license a voice.",
+   "description_zh": "作曲家，用合唱团的声音训练 AI，并提出拥有与授权一种声音的新方式。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "sophie",
+   "name": "SOPHIE",
+   "born": 1986,
+   "died": 2021,
+   "country": "United Kingdom",
+   "roles": [
+    "musician"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Producer whose hyper-synthetic pop reshaped 2010s music and gave trans experience a sound of its own.",
+   "description_zh": "制作人，超合成的流行乐重塑了 2010 年代的音乐，也为跨性别经验赋予了自己的声音。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "frank-r-paul",
+   "name": "Frank R. Paul",
+   "born": 1884,
+   "died": 1963,
+   "country": "Austria / United States",
+   "roles": [
+    "artist"
+   ],
+   "fields": [
+    "screen",
+    "sflit"
+   ],
+   "description": "Illustrator of Gernsback's magazines from 1926, the first to give science fiction a consistent look.",
+   "description_zh": "1926 年起为 Gernsback 的杂志绘制插画，第一个让科幻有了统一样貌的人。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "chesley-bonestell",
+   "name": "Chesley Bonestell",
+   "born": 1888,
+   "died": 1986,
+   "country": "United States",
+   "roles": [
+    "artist"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Painter of space whose realistic views of other worlds shaped the space programme and SF film.",
+   "description_zh": "太空画家，他对其他世界的写实描绘塑造了太空计划与科幻电影。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "shigeru-komatsuzaki",
+   "name": "Shigeru Komatsuzaki",
+   "born": 1915,
+   "died": 2001,
+   "country": "Japan",
+   "roles": [
+    "artist"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Japanese illustrator of postwar SF magazines, films and model-kit boxes, who drew the future for a generation of Japanese children.",
+   "description_zh": "日本插画家，为战后科幻杂志、电影和模型盒绘图，为一代日本儿童画出了未来。",
+   "zh": "小松崎茂",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "robert-mccall",
+   "name": "Robert McCall",
+   "born": 1919,
+   "died": 2010,
+   "country": "United States",
+   "roles": [
+    "artist"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Space artist of NASA and the poster art for 2001: A Space Odyssey, whose murals celebrate spaceflight.",
+   "description_zh": "NASA 的太空画家，也为《2001 太空漫游》绘制海报，他的壁画礼赞太空飞行。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "ken-adam",
+   "name": "Ken Adam",
+   "born": 1921,
+   "died": 2016,
+   "country": "Germany / United Kingdom",
+   "roles": [
+    "designer"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Production designer of Dr. Strangelove and seven Bond films, whose sets gave power its futuristic architecture.",
+   "description_zh": "《奇爱博士》与七部 007 电影的美术指导，他的布景赋予权力未来主义的建筑。",
+   "wiki": "https://en.wikipedia.org/wiki/Ken_Adam",
+   "qid": "Q63997",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Boulevard_der_Stars_2012_Sir_Kenneth_Adam_%28cropped%29_%28cropped%29.jpg",
+    "kind": "portrait",
+    "credit": "Ken Adam, photo: Thomas Schmidt (NetAction)",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Boulevard_der_Stars_2012_Sir_Kenneth_Adam_(cropped)_(cropped).jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "naoyuki-kato",
+   "name": "Naoyuki Kato",
+   "born": 1952,
+   "died": null,
+   "country": "Japan",
+   "roles": [
+    "artist"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Japanese SF illustrator of Studio Nue, known for the covers of the Japanese Starship Troopers and Legend of the Galactic Heroes, whose powered suits shaped mecha design.",
+   "description_zh": "日本科幻插画家，Studio Nue 成员，以日文版《星船伞兵》与《银河英雄传说》封面著称，他画的动力装甲影响了机甲设计。",
+   "zh": "加藤直之",
+   "wiki": "https://en.wikipedia.org/wiki/Naoyuki_Kato",
+   "qid": "Q6964769",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Japanese_Illustrator_Naoyuki_Kato_in_Hsinchu_County%2C_Taiwan.JPG/1280px-Japanese_Illustrator_Naoyuki_Kato_in_Hsinchu_County%2C_Taiwan.JPG",
+    "kind": "portrait",
+    "credit": "Naoyuki Kato, photo: SSR2000",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Japanese_Illustrator_Naoyuki_Kato_in_Hsinchu_County,_Taiwan.JPG"
+   },
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "ralph-mcquarrie",
+   "name": "Ralph McQuarrie",
+   "born": 1929,
+   "died": 2012,
+   "country": "United States",
+   "roles": [
+    "artist",
+    "designer"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Concept artist whose paintings for Star Wars, Close Encounters and Battlestar Galactica defined the look of 1970s screen futures.",
+   "description_zh": "概念画家，为《星球大战》《第三类接触》《太空堡垒卡拉狄加》所绘的画作定义了 1970 年代银幕未来的样子。",
+   "wiki": "https://en.wikipedia.org/wiki/Ralph_McQuarrie",
+   "qid": "Q508242",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Ralph_McQuarrie.jpg",
+    "kind": "portrait",
+    "credit": "Ralph McQuarrie, photo: Terri Hodges from San Francisco, CA, USA",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ralph_McQuarrie.jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "syd-mead",
+   "name": "Syd Mead",
+   "born": 1933,
+   "died": 2019,
+   "country": "United States",
+   "roles": [
+    "designer",
+    "artist"
+   ],
+   "fields": [
+    "screen",
+    "designfiction"
+   ],
+   "description": "Industrial designer and self-described 'visual futurist' who designed for Blade Runner, Tron and Aliens.",
+   "description_zh": "工业设计师，自称“视觉未来主义者”，为《银翼杀手》《电子世界争霸战》《异形 2》做设计。",
+   "zh": "席德·米德",
+   "wiki": "https://en.wikipedia.org/wiki/Syd_Mead",
+   "qid": "Q940474",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Syd_Mead_LF.JPG",
+    "kind": "portrait",
+    "credit": "Syd Mead, photo: lukeford.net",
+    "licence": "CC BY-SA 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Syd_Mead_LF.JPG"
+   },
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "ron-cobb",
+   "name": "Ron Cobb",
+   "born": 1937,
+   "died": 2020,
+   "country": "United States / Australia",
+   "roles": [
+    "designer",
+    "artist"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Cartoonist and designer of the Nostromo's interiors in Alien and the DeLorean time machine in Back to the Future.",
+   "description_zh": "漫画家与设计师，设计了《异形》中诺斯特罗莫号的内景与《回到未来》的德罗宁时间机器。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "moebius",
+   "name": "Moebius",
+   "born": 1938,
+   "died": 2012,
+   "country": "France",
+   "roles": [
+    "artist",
+    "designer"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "French comics artist Jean Giraud, whose designs for Jodorowsky's Dune, Alien and Tron spread his clean, airy futures through film.",
+   "description_zh": "法国漫画家 Jean Giraud，他为《沙丘》（Jodorowsky 版）、《异形》《电子世界争霸战》所做的设计把他明净的未来带进电影。",
+   "zh": "墨比斯",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "h-r-giger",
+   "name": "H. R. Giger",
+   "born": 1940,
+   "died": 2014,
+   "country": "Switzerland",
+   "roles": [
+    "artist"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Swiss painter of biomechanical worlds who designed the creature and derelict ship of Alien.",
+   "description_zh": "瑞士画家，描绘“生物机械”世界，为《异形》设计了怪物与废弃飞船。",
+   "zh": "H. R. 吉格尔",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "douglas-trumbull",
+   "name": "Douglas Trumbull",
+   "born": 1942,
+   "died": 2022,
+   "country": "United States",
+   "roles": [
+    "filmmaker",
+    "designer"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Special-effects designer of 2001, Close Encounters and Blade Runner, and director of Silent Running.",
+   "description_zh": "《2001 太空漫游》《第三类接触》《银翼杀手》的特效设计师，《宇宙静悄悄》的导演。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "chris-foss",
+   "name": "Chris Foss",
+   "born": 1946,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "artist"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "British illustrator of massive striped spaceships on 1970s paperbacks, recruited for Jodorowsky's Dune and Alien.",
+   "description_zh": "英国插画家，以 1970 年代平装书上巨大的条纹飞船闻名，参与了 Jodorowsky 版《沙丘》与《异形》。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "ben-burtt",
+   "name": "Ben Burtt",
+   "born": 1948,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "designer"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Sound designer of Star Wars and WALL-E, who made the lightsaber hum and R2-D2's voice.",
+   "description_zh": "《星球大战》与《机器人总动员》的声音设计师，做出了光剑的嗡鸣与 R2-D2 的声音。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "alex-mcdowell",
+   "name": "Alex McDowell",
+   "born": 1955,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "designer"
+   ],
+   "fields": [
+    "screen",
+    "experiential"
+   ],
+   "description": "Production designer of Minority Report and Fight Club who turned production design into 'world building'.",
+   "description_zh": "《少数派报告》《搏击俱乐部》的美术指导，把美术设计发展为“世界构建”。",
+   "wiki": "https://en.wikipedia.org/wiki/Alex_McDowell",
+   "qid": "Q201621",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Alex_McDowell_FMX_2012.jpg/1280px-Alex_McDowell_FMX_2012.jpg",
+    "kind": "portrait",
+    "credit": "Alex McDowell, photo: Julian Herzog (Website)",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alex_McDowell_FMX_2012.jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "michael-okuda",
+   "name": "Michael Okuda",
+   "born": 1956,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "designer"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Graphic designer of Star Trek whose LCARS touch panels became a template for screen interfaces.",
+   "description_zh": "《星际迷航》的平面设计师，他的 LCARS 触控面板成了银幕界面的范本。",
+   "wiki": "https://en.wikipedia.org/wiki/Michael_Okuda",
+   "qid": "Q563525",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "john-underkoffler",
+   "name": "John Underkoffler",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "technologist",
+    "designer"
+   ],
+   "fields": [
+    "screen",
+    "designfiction"
+   ],
+   "description": "MIT Media Lab researcher who designed Minority Report's gestural interface and built it for real at Oblong Industries.",
+   "description_zh": "MIT 媒体实验室研究者，设计了《少数派报告》的手势界面，并在 Oblong Industries 把它做成真实产品。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "kip-thorne",
+   "name": "Kip Thorne",
+   "born": 1940,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "scientist"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Nobel physicist who was scientific adviser and executive producer of Interstellar.",
+   "description_zh": "诺贝尔物理学奖得主，《星际穿越》的科学顾问与执行制片人。",
+   "zh": "基普·索恩",
+   "wiki": "https://en.wikipedia.org/wiki/Kip_Thorne",
+   "qid": "Q323320",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Kip_Thorne_at_Caltech.jpg",
+    "kind": "portrait",
+    "credit": "Kip Thorne, photo: Keenan Pepper",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kip_Thorne_at_Caltech.jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "vivian-sobchack",
+   "name": "Vivian Sobchack",
+   "born": 1940,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "theorist",
+    "critic"
+   ],
+   "fields": [
+    "screen",
+    "sfstudies"
+   ],
+   "description": "Film theorist whose Screening Space is the standard account of how SF cinema makes the future visible.",
+   "description_zh": "电影理论家，她的《Screening Space》是关于科幻电影如何使未来可见的标准论述。",
+   "wiki": "https://en.wikipedia.org/wiki/Vivian_Sobchack",
+   "qid": "Q924216",
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "nathan-shedroff",
+   "name": "Nathan Shedroff",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "designer",
+    "theorist"
+   ],
+   "fields": [
+    "screen",
+    "designfiction"
+   ],
+   "description": "Interaction designer and co-author of Make It So, on what designers can learn from SF interfaces.",
+   "description_zh": "交互设计师，《Make It So》合著者，探讨设计师能从科幻界面学到什么。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "christopher-noessel",
+   "name": "Christopher Noessel",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "designer",
+    "writer"
+   ],
+   "fields": [
+    "screen",
+    "ai"
+   ],
+   "description": "Interaction designer who co-wrote Make It So and runs the Sci-fi Interfaces blog.",
+   "description_zh": "交互设计师，《Make It So》合著者，运营 Sci-fi Interfaces 博客。",
+   "url": "https://scifiinterfaces.com/",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "hussein-chalayan",
+   "name": "Hussein Chalayan",
+   "born": 1970,
+   "died": null,
+   "country": "Cyprus / United Kingdom",
+   "roles": [
+    "designer"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Fashion designer whose shows turn furniture into dresses and dresses into machines, clothing as technology of the future.",
+   "description_zh": "时装设计师，让家具变成裙子、裙子变成机器：把服装当作未来的技术。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "iris-van-herpen",
+   "name": "Iris van Herpen",
+   "born": 1984,
+   "died": null,
+   "country": "Netherlands",
+   "roles": [
+    "designer"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Dutch fashion designer of 3D-printed and laser-cut couture that looks grown rather than sewn.",
+   "description_zh": "荷兰时装设计师，以 3D 打印与激光切割的高级定制著称，衣服像是长出来的而不是缝出来的。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "yoji-shinkawa",
+   "name": "Yoji Shinkawa",
+   "born": 1971,
+   "died": null,
+   "country": "Japan",
+   "roles": [
+    "artist",
+    "designer"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Concept artist of the Metal Gear series and Death Stranding, whose ink drawings gave mechs and soldiers their look.",
+   "description_zh": "《合金装备》系列与《死亡搁浅》的概念美术，他的水墨画赋予机甲与士兵样貌。",
+   "zh": "新川洋司",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "viktor-antonov",
+   "name": "Viktor Antonov",
+   "born": null,
+   "died": null,
+   "country": "Bulgaria / France",
+   "roles": [
+    "designer",
+    "artist"
+   ],
+   "fields": [
+    "screen"
+   ],
+   "description": "Bulgarian-born art director who designed City 17 for Half-Life 2 and Dunwall for Dishonored.",
+   "description_zh": "出生于保加利亚的美术总监，设计了《半衰期 2》的 17 号城与《羞辱》的顿沃城。",
+   "verified": "curator 2026-12-21"
+  }
+ ],
+ "events": [
+  {
+   "id": "1958-bbc-radiophonic-workshop-founded",
+   "year": 1958,
+   "en": "BBC Radiophonic Workshop founded",
+   "zh": "BBC 无线电音响工作室成立",
+   "text_en": "Daphne Oram and Desmond Briscoe set up the BBC's electronic sound unit; for forty years it gave British broadcasting its sound of the future.",
+   "text_zh": "Daphne Oram 与 Desmond Briscoe 建立 BBC 的电子声音部门；此后四十年，它为英国广播提供了未来之声。",
+   "kind": "founding",
+   "fields": [
+    "screen"
+   ],
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "1956-forbidden-planet-first-all-electronic",
+   "year": 1956,
+   "en": "Forbidden Planet: the first all-electronic film score",
+   "zh": "《禁忌星球》：第一部全电子电影配乐",
+   "text_en": "Louis and Bebe Barron's circuits replace the orchestra in MGM's Forbidden Planet, credited as 'electronic tonalities'.",
+   "text_zh": "Louis 与 Bebe Barron 的电路在米高梅的《禁忌星球》中取代管弦乐队，署名为“电子音调”。",
+   "kind": "technology",
+   "fields": [
+    "screen"
+   ],
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "1962-spacewar-runs-pdp-1-at",
+   "year": 1962,
+   "en": "Spacewar! runs on the PDP-1 at MIT",
+   "zh": "Spacewar! 在 MIT 的 PDP-1 上运行",
+   "text_en": "Students write a space duel for a new minicomputer; copies spread to research labs and the video game begins with science fiction.",
+   "text_zh": "学生为一台新型小型机写了一场太空对决；它被复制到各地实验室，电子游戏从科幻起步。",
+   "kind": "technology",
+   "fields": [
+    "screen"
+   ],
+   "work": "russell-1962-spacewar",
+   "verified": "work 2026-12-21"
+  },
+  {
+   "id": "1988-techno-named",
+   "year": 1988,
+   "en": "Techno named",
+   "zh": "techno 得名",
+   "text_en": "The compilation Techno! The New Dance Sound of Detroit gives the music of Atkins, May and Saunderson its name.",
+   "text_zh": "合辑《Techno! The New Dance Sound of Detroit》为 Atkins、May 与 Saunderson 的音乐命名。",
+   "kind": "coinage",
+   "fields": [
+    "screen"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Techno!_The_New_Dance_Sound_of_Detroit",
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "1990-secret-service-raids-steve-jackson",
+   "year": 1990,
+   "en": "Secret Service raids Steve Jackson Games",
+   "zh": "美国特勤局突袭 Steve Jackson Games",
+   "text_en": "Agents seize computers and the GURPS Cyberpunk manuscript, calling it a 'handbook for computer crime'; the case helps found the Electronic Frontier Foundation.",
+   "text_zh": "特工没收电脑与 GURPS Cyberpunk 书稿，称之为“电脑犯罪手册”；此案促成了电子前哨基金会的成立。",
+   "kind": "event",
+   "fields": [
+    "screen"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Steve_Jackson_Games,_Inc._v._United_States_Secret_Service",
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "2007-hatsune-miku-released",
+   "year": 2007,
+   "en": "Hatsune Miku released",
+   "zh": "初音未来发布",
+   "text_en": "Crypton Future Media releases a Vocaloid voicebank with a character; within a year fans have made her a star.",
+   "text_zh": "Crypton Future Media 发布配有角色形象的 Vocaloid 声库；不到一年，粉丝便把她捧成明星。",
+   "kind": "technology",
+   "fields": [
+    "screen"
+   ],
+   "work": "media-2007-hatsune-miku",
+   "verified": "work 2026-12-21"
+  },
+  {
+   "id": "2008-science-entertainment-exchange-is-founded",
+   "year": 2008,
+   "en": "The Science & Entertainment Exchange is founded",
+   "zh": "科学与娱乐交流中心成立",
+   "text_en": "The US National Academy of Sciences opens an office in Los Angeles to pair screenwriters and directors with scientists.",
+   "text_zh": "美国国家科学院在洛杉矶设立办公室，为编剧和导演对接科学家。",
+   "kind": "founding",
+   "fields": [
+    "screen"
+   ],
+   "url": "https://scienceandentertainmentexchange.org/",
+   "verified": "page(bot-wall) 2026-12-21"
+  },
+  {
+   "id": "2021-beeple-s-everydays-sells-69",
+   "year": 2021,
+   "en": "Beeple's Everydays sells for $69 million",
+   "zh": "Beeple 的 Everydays 以 6900 万美元成交",
+   "text_en": "Christie's sells a digital collage of daily renders as an NFT, the third-highest price then paid for a work by a living artist.",
+   "text_zh": "佳士得以 NFT 形式拍出一幅由每日渲染图拼成的数字作品，成交价当时在世艺术家中排名第三。",
+   "kind": "event",
+   "fields": [
+    "screen"
+   ],
+   "work": "beeple-2021-everydays-first-5000-days",
+   "verified": "work 2026-12-21"
+  },
+  {
+   "id": "2023-heart-my-sleeve-ai-voiced",
+   "year": 2023,
+   "en": "'Heart on My Sleeve': an AI-voiced Drake and The Weeknd song goes viral",
+   "zh": "《Heart on My Sleeve》：AI 模仿 Drake 与 The Weeknd 的歌曲走红",
+   "text_en": "A song by the anonymous ghostwriter977 with AI-cloned voices draws millions of plays before Universal has it taken down.",
+   "text_zh": "匿名用户 ghostwriter977 用 AI 克隆歌声制作的歌曲获得数百万播放，随后被环球音乐要求下架。",
+   "kind": "event",
+   "fields": [
+    "screen",
+    "ai"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Heart_on_My_Sleeve_(Ghostwriter977_song)",
+   "verified": "wikipedia 2026-12-21"
+  }
+ ],
+ "concepts": [],
+ "distinctions": [],
+ "models": [],
+ "methods": [],
+ "qualities": [],
+ "meta": {},
+ "leads": [
+  {
+   "title": "赵恩哲 (Zhao Enzhe), Hugo Award for Best Professional Artist, Chengdu 2023",
+   "why": "Recalled, not verified this session (web search unavailable, Wikipedia rate-limited); needs the 2023 Hugo results page and a page for the artist."
+  },
+  {
+   "title": "《流浪地球》电影美术设定集 (The Wandering Earth art book)",
+   "why": "Could not confirm title, publisher and year of a published art book."
+  },
+  {
+   "title": "Howie Lee, Mù Chè Shān Chū (Do Hits, 2015)",
+   "why": "No label or Bandcamp page confirmed; year and label from memory only."
+  },
+  {
+   "title": "Perfume and Rhizomatiks, live performances (2010s)",
+   "why": "A strong case for screen futures, but no single dated work with a stable official page identified."
+  },
+  {
+   "title": "Jayse Hansen, GMUNK, Mark Coleran, Ash Thorp, Cantina Creative, Perception (FUI designers)",
+   "why": "Screen-graphics designers named in the seed list; no Wikipedia pages or verified portfolios checked this session."
+  },
+  {
+   "title": "Feng Zhu, Craig Mullins (game concept art)",
+   "why": "Not verified this session; add as people with their own sites."
+  },
+  {
+   "title": "Kit FUI (kitfui.com)",
+   "why": "Site did not respond (connection failed)."
+  },
+  {
+   "title": "Dune: Part One, The Art and Soul of Dune (Tanya Lapointe, 2021)",
+   "why": "Publisher and year from memory; not checked."
+  },
+  {
+   "title": "Isao Tomita, The Planets (1976)",
+   "why": "Exact Wikipedia title and label not confirmed."
+  },
+  {
+   "title": "Hussein Chalayan, Afterwords (2000); Iris van Herpen, Crystallization (2010)",
+   "why": "Need a museum or studio page with an image; the designers are listed as people."
+  }
+ ],
+ "dropped": []
+}

@@ -5,7 +5,7 @@
   const { esc, D, TAX, $, $$ } = F;
 
   /* ---------- navigation ---------- */
-  const NAV = [["atlas", "#/"], ["history", "#/history"], ["concepts", "#/concepts"], ["models", "#/models"], ["methods", "#/methods"], ["meta", "#/meta"], ["quality", "#/quality"], ["fields", ""], ["people", "#/people"], ["groups", "#/groups"], ["works", "#/works"], ["papers", "#/papers"], ["starred", "#/starred"]];
+  const NAV = [["atlas", "#/"], ["highlights", "#/highlights"], ["history", "#/history"], ["concepts", "#/concepts"], ["models", "#/models"], ["methods", "#/methods"], ["meta", "#/meta"], ["quality", "#/quality"], ["fields", ""], ["people", "#/people"], ["groups", "#/groups"], ["works", "#/works"], ["papers", "#/papers"], ["starred", "#/starred"]];
   const navOf = { "": "atlas", concept: "concepts", distinction: "concepts", model: "models", method: "methods", qualities: "quality", lineage: "methods", school: "methods", verb: "meta", field: "fields", person: "people", group: "groups", new: "atlas" };
   function renderNav() {
     const S = F.S();

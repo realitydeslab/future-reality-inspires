@@ -1,0 +1,231 @@
+{
+ "batch": "screen",
+ "orgs": [
+  {
+   "id": "les-humanoides-associes",
+   "name": "Les Humanoïdes Associés",
+   "type": "company",
+   "fields": [
+    "screen"
+   ],
+   "based": "Paris (founded 1974)",
+   "based_zh": "巴黎（1974 年成立）",
+   "url": "https://www.humano.com/",
+   "description": "Publisher founded by Moebius, Druillet, Dionnet and Farkas to put out Métal Hurlant, home of The Incal and the Nikopol Trilogy.",
+   "description_zh": "由 Moebius、Druillet、Dionnet 与 Farkas 创办、出版 Métal Hurlant 的出版社，《英卡尔》与《尼科波尔三部曲》都在这里出版。",
+   "people": [
+    "Moebius",
+    "Philippe Druillet",
+    "Jean-Pierre Dionnet",
+    "Bernard Farkas"
+   ],
+   "founded": 1974
+  },
+  {
+   "id": "2000-ad",
+   "name": "2000 AD",
+   "type": "journal",
+   "fields": [
+    "screen"
+   ],
+   "based": "London (founded 1977)",
+   "based_zh": "伦敦（1977 年创刊）",
+   "url": "https://2000ad.com/",
+   "description": "British weekly SF comic, home of Judge Dredd and a school for writers and artists such as Alan Moore and Grant Morrison.",
+   "description_zh": "英国科幻漫画周刊，《特警判官》的家，也是 Alan Moore、Grant Morrison 等作者的学校。",
+   "people": [
+    "John Wagner",
+    "Carlos Ezquerra",
+    "Pat Mills"
+   ],
+   "founded": 1977,
+   "image": {
+    "url": "http://shop.rebellion.com/cdn/shop/files/Shop_banner.jpg?crop=center&height=712&v=1742399942&width=1360",
+    "kind": "lab",
+    "credit": "© Rebellion",
+    "licence": "© Rebellion, from their site",
+    "source": "https://shop.rebellion.com/pages/2000-ad"
+   }
+  },
+  {
+   "id": "studio-ghibli",
+   "name": "Studio Ghibli",
+   "type": "studio",
+   "fields": [
+    "screen"
+   ],
+   "based": "Tokyo (founded 1985)",
+   "based_zh": "东京（1985 年成立）",
+   "url": "https://www.ghibli.jp/",
+   "description": "Animation studio founded after the success of Nausicaä, whose films carry its ecological futures to a world audience.",
+   "description_zh": "在《风之谷》成功之后成立的动画工作室，把其中的生态未来带给全世界的观众。",
+   "people": [
+    "Hayao Miyazaki",
+    "Isao Takahata",
+    "Toshio Suzuki"
+   ],
+   "founded": 1985,
+   "image": {
+    "url": "https://www.ghibli.jp/img/ghibli.png",
+    "kind": "lab",
+    "credit": "© Studio Ghibli",
+    "licence": "© Studio Ghibli, from their site",
+    "source": "https://www.ghibli.jp/"
+   }
+  },
+  {
+   "id": "gainax",
+   "name": "Gainax",
+   "type": "studio",
+   "fields": [
+    "screen"
+   ],
+   "based": "Tokyo (1984–2024)",
+   "based_zh": "东京（1984–2024）",
+   "url": "",
+   "description": "Studio founded by fans to make The Wings of Honnêamise; it went on to make Neon Genesis Evangelion.",
+   "description_zh": "由一群粉丝为制作《王立宇宙军》而创办的工作室，后来制作了《新世纪福音战士》。",
+   "people": [
+    "Hideaki Anno",
+    "Hiroyuki Yamaga",
+    "Takami Akai",
+    "Toshio Okada"
+   ],
+   "founded": 1984,
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Studio_GAINAX.jpg",
+    "kind": "photo",
+    "credit": "Marcus Tièschky",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Studio_GAINAX.jpg"
+   }
+  },
+  {
+   "id": "production-i-g",
+   "name": "Production I.G",
+   "type": "studio",
+   "fields": [
+    "screen"
+   ],
+   "based": "Tokyo (founded 1987)",
+   "based_zh": "东京（1987 年成立）",
+   "url": "https://www.production-ig.co.jp/",
+   "description": "Animation studio of Patlabor 2, Ghost in the Shell, Stand Alone Complex and Psycho-Pass: the house style of anime's networked futures.",
+   "description_zh": "制作《机动警察 2》《攻壳机动队》《攻壳机动队 SAC》与《心理测量者》的动画公司：动画中网络化未来的“家族风格”。",
+   "people": [
+    "Mitsuhisa Ishikawa",
+    "Mamoru Oshii",
+    "Kenji Kamiyama"
+   ],
+   "founded": 1987,
+   "image": {
+    "url": "https://www.production-ig.co.jp/images/ogimage.jpg",
+    "kind": "lab",
+    "credit": "© Production I.G",
+    "licence": "© Production I.G, from their site",
+    "source": "https://www.production-ig.co.jp/"
+   }
+  },
+  {
+   "id": "madhouse",
+   "name": "Madhouse",
+   "type": "studio",
+   "fields": [
+    "screen"
+   ],
+   "based": "Tokyo (founded 1972)",
+   "based_zh": "东京（1972 年成立）",
+   "url": "https://www.madhouse.co.jp/",
+   "description": "Animation studio behind Rintaro's Metropolis, Satoshi Kon's Paprika, Dennō Coil and Summer Wars.",
+   "description_zh": "制作林太郎《大都会》、今敏《红辣椒》、《电脑线圈》与《夏日大作战》的动画公司。",
+   "people": [
+    "Masao Maruyama",
+    "Rintaro",
+    "Satoshi Kon"
+   ],
+   "founded": 1972,
+   "image": {
+    "url": "https://madhouse.co.jp/assets/images/common/ogp_madhouse.png",
+    "kind": "lab",
+    "credit": "© 株式会社マッドハウス",
+    "licence": "© 株式会社マッドハウス, from their site",
+    "source": "https://madhouse.co.jp/"
+   }
+  },
+  {
+   "id": "toho",
+   "name": "Toho",
+   "type": "company",
+   "fields": [
+    "screen"
+   ],
+   "based": "Tokyo (founded 1932)",
+   "based_zh": "东京（1932 年成立）",
+   "url": "https://www.toho.co.jp/",
+   "description": "Japanese studio of Godzilla and the tokusatsu tradition of special effects, from Ishirō Honda to Shin Godzilla.",
+   "description_zh": "哥斯拉与“特摄”特效传统的日本电影公司，从本多猪四郎一直到《新·哥斯拉》。",
+   "people": [
+    "Ishirō Honda",
+    "Eiji Tsuburaya",
+    "Tomoyuki Tanaka"
+   ],
+   "founded": 1932,
+   "image": {
+    "url": "https://www.toho.co.jp/common/img/ogp/toho_ogp.png",
+    "kind": "lab",
+    "credit": "© toho",
+    "licence": "© toho, from their site",
+    "source": "https://www.toho.co.jp/"
+   }
+  },
+  {
+   "id": "mosfilm",
+   "name": "Mosfilm",
+   "type": "studio",
+   "fields": [
+    "screen"
+   ],
+   "based": "Moscow",
+   "based_zh": "莫斯科",
+   "url": "https://www.mosfilm.ru/",
+   "description": "The largest Soviet film studio, producer of Solaris, Stalker and Kin-dza-dza!, which now streams its classics officially.",
+   "description_zh": "苏联最大的电影制片厂，出品了《飞向太空》《潜行者》与《金-扎-扎》，如今官方在线发布它的经典影片。",
+   "people": [
+    "Andrei Tarkovsky",
+    "Georgiy Daneliya"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Mosfilm_territory%2C_September_2022.jpeg",
+    "kind": "photo",
+    "credit": "stroi.mos.ru",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mosfilm_territory,_September_2022.jpeg"
+   }
+  },
+  {
+   "id": "barrandov-studios",
+   "name": "Barrandov Studios",
+   "type": "studio",
+   "fields": [
+    "screen"
+   ],
+   "based": "Prague (founded 1931)",
+   "based_zh": "布拉格（1931 年成立）",
+   "url": "https://www.barrandov.cz/",
+   "description": "Prague studio where Czechoslovak science fiction was made, from Ikarie XB 1 to Who Wants to Kill Jessie? and The End of August at the Hotel Ozone.",
+   "description_zh": "捷克斯洛伐克科幻片的摄制地，从《伊卡利亚 XB 1》到《谁想杀死杰西？》与《臭氧旅馆的八月末》。",
+   "people": [
+    "Jindřich Polák",
+    "Václav Vorlíček"
+   ],
+   "founded": 1931,
+   "image": {
+    "url": "http://static1.squarespace.com/static/67754b7bacfbe502a49b8fb2/t/67755d816f22f90bb10cf6f4/1735744897497/30.png?format=1500w",
+    "kind": "lab",
+    "credit": "© Barrandov Studio",
+    "licence": "© Barrandov Studio, from their site",
+    "source": "https://www.barrandov.cz/"
+   }
+  }
+ ]
+}

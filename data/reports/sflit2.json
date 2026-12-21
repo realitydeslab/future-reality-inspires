@@ -32,7 +32,7 @@
  "ye-1978-little-smarty-travels-future": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "zh:小灵通漫游未来"
   },
   {
@@ -66,26 +66,7 @@
  ],
  "chengdu-1979-science-fiction-world": [
   {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
-   "title": "zh:科幻世界"
-  },
-  {
    "what": "no-visual"
-  }
- ],
- "liu-2008-dark-forest": [
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
-   "title": "The Dark Forest"
-  }
- ],
- "liu-2010-death-s-end": [
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "title": "Death's End"
   }
  ],
  "liu-2000-wandering-earth": [
@@ -93,12 +74,12 @@
    "what": "no-visual"
   }
  ],
- "liu-1999-with-her-eyes": [
+ "liu-1999-whale-song": [
   {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
-   "title": "zh:带上她的眼睛"
-  },
+   "what": "no-visual"
+  }
+ ],
+ "liu-1999-with-her-eyes": [
   {
    "what": "no-visual"
   }
@@ -110,10 +91,10 @@
  ],
  "liu-2002-sun-china": [
   {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
-   "title": "zh:中国太阳"
-  },
+   "what": "no-visual"
+  }
+ ],
+ "liu-2002-devourer": [
   {
    "what": "no-visual"
   }
@@ -129,11 +110,6 @@
    "mine": 2003,
    "openlibrary": 2019,
    "ol": "https://openlibrary.org/works/OL26502955W"
-  },
-  {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
-   "title": "Supernova Era"
   }
  ],
  "liu-2004-ball-lightning": [
@@ -187,6 +163,11 @@
    "what": "no-visual"
   }
  ],
+ "han-2006-passengers-creator": [
+  {
+   "what": "no-visual"
+  }
+ ],
  "han-2007-my-fatherland-does-not": [
   {
    "what": "no-visual"
@@ -200,8 +181,8 @@
  "han-2016-hospital": [
   {
    "what": "openlibrary",
-   "error": "no Open Library match",
-   "candidates": []
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
   },
   {
    "what": "no-visual"
@@ -212,7 +193,12 @@
    "what": "no-visual"
   }
  ],
- "chen-2006-fish-lijiang": [
+ "ma-2005-city-silence": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "la-2007-radio-waves-that-never": [
   {
    "what": "no-visual"
   }
@@ -230,8 +216,8 @@
  "hao-2012-vagabonds": [
   {
    "what": "openlibrary",
-   "error": "no Open Library match",
-   "candidates": []
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
   },
   {
    "what": "no-visual"
@@ -242,17 +228,17 @@
    "what": "no-visual"
   }
  ],
- "xia-2010-hundred-ghosts-parade-tonight": [
+ "baoshu-2011-redemption-time": [
   {
-   "what": "no-visual"
-  }
- ],
- "tang-2015-person-who-saw-cetus": [
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
   {
-   "what": "no-visual"
-  }
- ],
- "zhang-2012-ether": [
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Redemption of Time"
+  },
   {
    "what": "no-visual"
   }
@@ -262,11 +248,41 @@
    "what": "no-visual"
   }
  ],
+ "chang-1975-chess-king": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "chang-1980-nebula-suite": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "chang-1983-city-trilogy": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "dung-1997-atlas-archaeology-imaginary-city": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "dung-2007-histories-time": [
+  {
+   "what": "no-visual"
+  }
+ ],
  "chi-1996-membranes": [
   {
    "what": "openlibrary",
-   "error": "no Open Library match",
-   "candidates": []
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
   },
   {
    "what": "no-visual"
@@ -275,8 +291,8 @@
  "wu-2011-man-with-compound-eyes": [
   {
    "what": "openlibrary",
-   "error": "no Open Library match",
-   "candidates": []
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
   },
   {
    "what": "wiki",
@@ -287,31 +303,475 @@
    "what": "no-visual"
   }
  ],
+ "tsiolkovsky-1920-beyond-planet-earth": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Beyond the Planet Earth"
+  }
+ ],
+ "tolstoy-1923-aelita": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Aelita (novel)"
+  }
+ ],
+ "belyaev-1925-professor-dowells-head": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Professor Dowell's Head"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "tolstoy-1927-garin-death-ray": [
+  {
+   "what": "year",
+   "mine": 1927,
+   "openlibrary": 1957,
+   "ol": "https://openlibrary.org/works/OL1249805W"
+  },
+  {
+   "what": "year",
+   "mine": 1927,
+   "wikidata": 1925,
+   "wiki": "https://en.wikipedia.org/wiki/The_Garin_Death_Ray"
+  }
+ ],
+ "strugatsky-1964-hard-to-be-god": [
+  {
+   "what": "year",
+   "mine": 1964,
+   "openlibrary": 2014,
+   "ol": "https://openlibrary.org/works/OL19981135W"
+  }
+ ],
+ "strugatsky-1965-monday-begins-saturday": [
+  {
+   "what": "year",
+   "mine": 1965,
+   "openlibrary": 1977,
+   "ol": "https://openlibrary.org/works/OL43281248W"
+  }
+ ],
+ "strugatsky-1966-snail-on-slope": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Snail on the Slope"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "strugatsky-1988-doomed-city": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Doomed City"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "yefremov-1968-bulls-hour": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Bull's Hour"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "pelevin-1992-omon-ra": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Omon Ra"
+  }
+ ],
+ "pelevin-1999-generation-p": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Generation P"
+  }
+ ],
+ "glukhovsky-2005-metro-2033": [
+  {
+   "what": "year",
+   "mine": 2005,
+   "openlibrary": 2013,
+   "ol": "https://openlibrary.org/works/OL19999631W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Metro 2033"
+  }
+ ],
+ "karinthy-1916-utazas-faremidoba-voyage-faremido": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  }
+ ],
+ "lem-1964-niezwyciezony-invincible": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Invincible"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "lem-1968-gos-pana-his-master": [
+  {
+   "what": "year",
+   "mine": 1968,
+   "openlibrary": 2018,
+   "ol": "https://openlibrary.org/works/OL27714066W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "His Master's Voice (novel)"
+  }
+ ],
+ "lem-1971-kongres-futurologiczny-futurological-congress": [
+  {
+   "what": "year",
+   "mine": 1971,
+   "openlibrary": 1976,
+   "ol": "https://openlibrary.org/works/OL31490260W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Futurological Congress"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "lem-1971-doskonaa-proznia-perfect-vacuum": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "A Perfect Vacuum"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "zajdel-1982-limes-inferior": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Limes inferior"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "lem-1981-golem-xiv": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "lem-1986-fiasko-fiasco": [
+  {
+   "what": "year",
+   "mine": 1986,
+   "openlibrary": 2018,
+   "ol": "https://openlibrary.org/works/OL28358043W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Fiasco (novel)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "dukaj-2007-lod-ice": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "dukaj-2015-starosc-aksolotla-old-axolotl": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "doblin-1924-berge-meere-und-giganten": [
+  {
+   "what": "wiki-mismatch",
+   "asked": "Mountains Seas and Giants",
+   "got": "Berge Meere und Giganten"
+  },
+  {
+   "what": "wiki",
+   "error": null,
+   "title": "Mountains Seas and Giants"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "scheerbart-1913-lesabendio": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "no such Wikipedia page",
+   "title": "de:Lesabéndio"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "barjavel-1943-ravage": [
+  {
+   "what": "wiki-mismatch",
+   "asked": "Ravage (novel)",
+   "got": "Ashes, Ashes"
+  },
+  {
+   "what": "wiki",
+   "error": null,
+   "title": "Ravage (novel)"
+  }
+ ],
+ "martinson-1956-aniara": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Aniara"
+  }
+ ],
+ "junger-1957-glaserne-bienen-glass-bees": [
+  {
+   "what": "year",
+   "mine": 1957,
+   "openlibrary": 2000,
+   "ol": "https://openlibrary.org/works/OL15157708W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Glass Bees"
+  }
+ ],
+ "buzzati-1960-il-grande-ritratto-larger": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "it:Il grande ritratto"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "boulle-1963-la-planete-des-singes": [
+  {
+   "what": "year",
+   "mine": 1963,
+   "openlibrary": 2019,
+   "ol": "https://openlibrary.org/works/OL20155719W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Planet of the Apes (novel)"
+  }
+ ],
+ "barjavel-1968-la-nuit-des-temps": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "La Nuit des temps"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "vonarburg-1981-le-silence-de-la": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "fr:Le Silence de la Cité"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "calvino-1965-le-cosmicomiche-cosmicomics": [
+  {
+   "what": "year",
+   "mine": 1965,
+   "openlibrary": 2001,
+   "ol": "https://openlibrary.org/works/OL15693898W"
+  }
+ ],
+ "levi-1966-storie-naturali-natural-histories": [
+  {
+   "what": "wiki",
+   "error": "no such Wikipedia page",
+   "title": "Storie naturali"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "eschbach-1995-die-haarteppichknupfer-carpet-makers": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "schatzing-2004-der-schwarm-swarm": [
+  {
+   "what": "year",
+   "mine": 2004,
+   "openlibrary": 2007,
+   "ol": "https://openlibrary.org/works/OL21365659W"
+  }
+ ],
+ "damasio-2004-la-horde-du-contrevent": [
+  {
+   "what": "wiki",
+   "error": "no such Wikipedia page",
+   "title": "La Horde du Contrevent"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "montero-2011-lagrimas-en-la-lluvia": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "damasio-2019-les-furtifs": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kling-2017-qualityland": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "QualityLand"
+  }
+ ],
+ "gaspar-1887-el-anacronopete": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "El anacronópete"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "sinisalo-2013-auringon-ydin-core-sun": [
+  {
+   "what": "year",
+   "mine": 2013,
+   "openlibrary": 2016,
+   "ol": "https://openlibrary.org/works/OL20017798W"
+  }
+ ],
  "abe-1959-inter-ice-age-4": [
   {
    "what": "openlibrary",
-   "error": "no Open Library match",
-   "candidates": [
-    [
-     "Daiyon kampyoki",
-     [
-      "Abe Kōbō"
-     ],
-     1970
-    ],
-    [
-     "Awareness Techniques by  William Swygard",
-     [
-      "William Swygard"
-     ],
-     1971
-    ],
-    [
-     "Tadhkirtal Awliyah (MUSLIM SAINTS AND MYSTICS )",
-     null,
-     2011
-    ]
-   ]
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "sakyo-1964-virus-day-resurrection": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Virus: The Day of Resurrection"
   },
   {
    "what": "no-visual"
@@ -320,21 +780,758 @@
  "komatsu-1973-japan-sinks": [
   {
    "what": "openlibrary",
-   "error": "no Open Library match",
-   "candidates": []
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
   },
   {
    "what": "no-visual"
   }
  ],
- "itoh-2008-harmony": [
+ "yasutaka-1967-girl-who-leapt-through": [
   {
-   "what": "openlibrary",
-   "error": "no Open Library match",
-   "candidates": []
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Girl Who Leapt Through Time"
   },
   {
    "what": "no-visual"
+  }
+ ],
+ "yasutaka-1993-paprika": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Paprika (novel)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ryu-1967-ten-billion-days-one": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Ten Billion Days and One Hundred Billion Nights"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "chohei-1984-yukikaze": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "haruki-1985-hard-boiled-wonderland-end": [
+  {
+   "what": "year",
+   "mine": 1985,
+   "openlibrary": 2011,
+   "ol": "https://openlibrary.org/works/OL25435388W"
+  }
+ ],
+ "project-2007-genocidal-organ": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  }
+ ],
+ "itoh-2008-harmony": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "no such Wikipedia page",
+   "title": "Harmony (novel)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "toh-2007-self-reference-engine": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "no such Wikipedia page",
+   "title": "Self-Reference ENGINE"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "sayaka-2015-vanishing-world": [
+  {
+   "what": "year",
+   "mine": 2015,
+   "openlibrary": 2025,
+   "ol": "https://openlibrary.org/works/OL42426326W"
+  },
+  {
+   "what": "wiki",
+   "error": "no such Wikipedia page",
+   "title": "Vanishing World"
+  }
+ ],
+ "bok-1987-in-search-of-epitaph": [
+  {
+   "what": "wiki",
+   "error": "no such Wikipedia page",
+   "title": "In Search of an Epitaph"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bae-2009-tower": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "x-2020-origin-species-other-stories": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kim-2019-if-we-cannot-move-speed-light": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "cheon-2020-thousand-blues": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "saint-2019-gollancz-book-south-asian": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "alfar-2005-philippine-speculative-fiction": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bhatia-2020-wall": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "tidhar-2016-central-station": [
+  {
+   "what": "wiki",
+   "error": "no such Wikipedia page",
+   "title": "Central Station (novel)"
+  }
+ ],
+ "habiby-1974-secret-life-saeed-pessoptimist": [
+  {
+   "what": "year",
+   "mine": 1974,
+   "openlibrary": 2001,
+   "ol": "https://openlibrary.org/works/OL3429597W"
+  }
+ ],
+ "saadawi-2013-frankenstein-baghdad": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Frankenstein in Baghdad"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "abbas-2013-hwjn": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "HWJN"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "tansi-1979-la-vie-et-demie": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "La Vie et demie"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "waberi-2006-aux-etats-unis-d": [
+  {
+   "what": "year",
+   "mine": 2006,
+   "openlibrary": 2009,
+   "ol": "https://openlibrary.org/works/OL2901186W"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "beukes-2008-moxyland": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Moxyland"
+  }
+ ],
+ "olukotun-2014-nigerians-space": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "mashigo-2018-intruders": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ntshanga-2019-triangulum": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "hartmann-2012-afrosf-science-fiction-by": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "serpell-2019-old-drift": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Old Drift"
+  }
+ ],
+ "casares-1940-la-invencion-de-morel": [
+  {
+   "what": "year",
+   "mine": 1940,
+   "openlibrary": 1964,
+   "ol": "https://openlibrary.org/works/OL14944456W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Invention of Morel"
+  }
+ ],
+ "borges-1941-la-biblioteca-de-babel": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "gorodischer-1983-kalpa-imperial-kalpa-imperial": [
+  {
+   "what": "wiki",
+   "error": "no such Wikipedia page",
+   "title": "Kalpa Imperial"
+  }
+ ],
+ "gorodischer-1979-trafalgar": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "fuentes-1987-cristobal-nonato-christopher-unborn": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Christopher Unborn"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "yoss-2001-se-alquila-un-planeta": [
+  {
+   "what": "year",
+   "mine": 2001,
+   "openlibrary": 2015,
+   "ol": "https://openlibrary.org/works/OL34959240W"
+  }
+ ],
+ "indiana-2015-la-mucama-de-omicunle": [
+  {
+   "what": "year",
+   "mine": 2015,
+   "openlibrary": 2019,
+   "ol": "https://openlibrary.org/works/OL20884529W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Tentacle (novel)"
+  }
+ ],
+ "schweblin-2014-distancia-de-rescate-fever": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Fever Dream (novel)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "schweblin-2018-kentukis-little-eyes": [
+  {
+   "what": "year",
+   "mine": 2018,
+   "openlibrary": 2020,
+   "ol": "https://openlibrary.org/works/OL45604893W"
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Little Eyes"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bazterrica-2017-cadaver-exquisito-tender-is": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Tender Is the Flesh"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "lord-2013-best-all-possible-worlds": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "person:liu-cixin": [
+  {
+   "what": "person-wiki",
+   "title": "Liu Cixin",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:han-song": [
+  {
+   "what": "not-a-person",
+   "asked": "Han Song",
+   "got": "Han Song",
+   "description": "Topics referred to by the same term"
+  },
+  {
+   "what": "person-wiki",
+   "title": "Han Song",
+   "error": "not a person page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:wang-jinkang": [
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:chen-qiufan": [
+  {
+   "what": "person-wiki",
+   "title": "Chen Qiufan",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:xia-jia": [
+  {
+   "what": "person-wiki",
+   "title": "Xia Jia",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:zheng-wenguang": [
+  {
+   "what": "person-wiki",
+   "title": "Zheng Wenguang",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:ye-yonglie": [
+  {
+   "what": "person-wiki",
+   "title": "Ye Yonglie",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:tong-enzheng": [
+  {
+   "what": "person-wiki",
+   "title": "Tong Enzheng",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:ni-kuang": [
+  {
+   "what": "person-wiki",
+   "title": "Ni Kuang",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:zhao-haihong": [
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:stanisaw-lem": [
+  {
+   "what": "person-wiki",
+   "title": "Stanisław Lem",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:arkady-strugatsky": [
+  {
+   "what": "person-wiki",
+   "title": "Arkady and Boris Strugatsky",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:ivan-yefremov": [
+  {
+   "what": "person-wiki",
+   "title": "Ivan Yefremov",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:alexander-belyaev": [
+  {
+   "what": "person-wiki",
+   "title": "Alexander Belyaev",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:victor-pelevin": [
+  {
+   "what": "person-wiki",
+   "title": "Victor Pelevin",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:jacek-dukaj": [
+  {
+   "what": "person-wiki",
+   "title": "Jacek Dukaj",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:sakyo-komatsu": [
+  {
+   "what": "person-wiki",
+   "title": "Sakyo Komatsu",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:shinichi-hoshi": [
+  {
+   "what": "person-wiki",
+   "title": "Shinichi Hoshi",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:yasutaka-tsutsui": [
+  {
+   "what": "person-wiki",
+   "title": "Yasutaka Tsutsui",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:kobo-abe": [
+  {
+   "what": "person-wiki",
+   "title": "Kōbō Abe",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:project-itoh": [
+  {
+   "what": "person-wiki",
+   "title": "Project Itoh",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:bae-myung-hoon": [
+  {
+   "what": "person-wiki",
+   "title": "Bae Myung-hoon",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:kim-choyeop": [
+  {
+   "what": "person-wiki",
+   "title": "Kim Cho-yeop",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:lavie-tidhar": [
+  {
+   "what": "person-wiki",
+   "title": "Lavie Tidhar",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:ahmed-saadawi": [
+  {
+   "what": "person-wiki",
+   "title": "Ahmed Saadawi",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:lauren-beukes": [
+  {
+   "what": "person-wiki",
+   "title": "Lauren Beukes",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:namwali-serpell": [
+  {
+   "what": "person-wiki",
+   "title": "Namwali Serpell",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:jorge-luis-borges": [
+  {
+   "what": "person-wiki",
+   "title": "Jorge Luis Borges",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:adolfo-bioy-casares": [
+  {
+   "what": "person-wiki",
+   "title": "Adolfo Bioy Casares",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:yoss": [
+  {
+   "what": "not-a-person",
+   "asked": "Yoss",
+   "got": "Yeshiva of South Shore",
+   "description": "Orthodox boys'/men's school"
+  },
+  {
+   "what": "person-wiki",
+   "title": "Yoss",
+   "error": "not a person page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:konstantin-tsiolkovsky": [
+  {
+   "what": "person-wiki",
+   "title": "Konstantin Tsiolkovsky",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:alain-damasio": [
+  {
+   "what": "person-wiki",
+   "title": "Alain Damasio",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "event:1963-science-fiction-fantasy-writers-japan": [
+  {
+   "what": "wiki",
+   "title": "Science Fiction and Fantasy Writers of Japan",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
   }
  ]
 }

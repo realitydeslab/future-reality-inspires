@@ -1,0 +1,389 @@
+{
+ "fuller-1929-dymaxion-house": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "fuller-1960-cloud-nine": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "isozaki-1960-city-air-joint-core": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "webb-1966-cushicle": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "colombo-1971-total-furnishing-unit": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "superstudio-1971-twelve-cautionary-tales-christmas": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "otto-1971-arctic-city": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "hausruckerco-1972-oase-no-7": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "mason-1979-xanadu-houses": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "clarke-1964-unisphere": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Unisphere"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "fuller-1967-montreal-biosphere": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Montreal Biosphere"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "okamoto-1970-tower-sun": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Tower of the Sun"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "enterprises-1983-horizons": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Horizons (Epcot)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "smit-2001-eden-project": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Eden Project"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "hara-2013-house-vision": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "tellart-2014-museum-future-government-services": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "nelson-1960-project-xanadu": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Project Xanadu"
+  }
+ ],
+ "mead-1961-ford-gyron": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "tremulis-1962-ford-seattle-ite-xxi": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "labs-2017-sidewalk-toronto": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ishii-1997-tangible-bits-towards-seamless": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ishii-2012-radical-atoms-beyond-tangible": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "follmer-2013-inform-dynamic-physical-affordances": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "oxman-2013-silk-pavilion": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "young-2017-renderlands": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "young-2019-machine-landscapes-architectures-post": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "mvrdv-2001-pig-city": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "golan-2020-climate-clock": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "sebeok-1981-human-interference-task-force": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bastide-1984-ray-cat": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Ray cat"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "future-2009-signtific-lab": [
+  {
+   "what": "dead-link",
+   "url": "https://legacy.iftf.org/our-work/people-technology/games/signtific-lab",
+   "error": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "mcgonigal-2011-find-future-game": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "eklund-2014-futurecoast": [
+  {
+   "what": "archived",
+   "url": "https://futurecoast.org/",
+   "archive": "https://web.archive.org/web/20191121134712/http://futurecoast.org:80/"
+  }
+ ],
+ "games-2018-eco": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Eco (2018 video game)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "interactive-2019-en-roads": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "gaver-2015-energy-babble": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "disalvo-2012-spectacles-tropes-speculative-design": [
+  {
+   "what": "crossref",
+   "error": "no Crossref match",
+   "candidates": [
+    [
+     "FCJ-142 Spectacles and Tropes: Speculative Design and Contemporary Food Cultures",
+     "10.5040/9781350011465.ch-020"
+    ],
+    [
+     "What might be the speculative social?",
+     "10.14361/9783839461044-014"
+    ],
+    [
+     "The Irony of Drones for Foraging: Exploring the Work of Speculative Intervention",
+     "10.4324/9781003085188-11"
+    ]
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "lindley-2016-peer-review-design-fiction": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "sndergaard-2016-periodshare-bloody-design-fiction": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kirk-2016-ritual-machines-i-ii": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "wakkary-2017-morse-things-design-inquiry": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "pierce-2017-dark-clouds-io-crystal": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "pschetz-2017-bitbarista-exploring-perceptions-data": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "blythe-2017-research-fiction-storytelling-plot": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "pierce-2018-addressing-network-anxieties-with": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "lindley-2018-turning-philosophy-with-speculative": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "desjardins-2019-alternative-avenues-iot-designing": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kozubaev-2019-spaces-traces-implications-smart": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "oleary-2019-who-gets-future-race": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "andersen-2019-magic-machine-workshops-making": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "stead-2019-spimes-not-things-creating": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "wong-2020-infrastructural-speculations-tactics-designing": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "biggs-2020-high-water-pants-designing": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "pierce-2020-sensor-illumination-exploring-design": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "lindley-2020-researching-ai-legibility-through": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "nijs-2020-fostering-more-than-human": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "desjardins-2021-data-epics-embarking-literary": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "wong-2021-timelines-world-building-activity": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ringfortfelner-2022-kiro-design-fiction-explore": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "auger-2014-living-with-robots-speculative": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "lindley-2015-researching-design-fiction-with": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "lindley-2015-pragmatics-framework-design-fiction": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "coulton-2017-design-fiction-anticipating-adoption": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "baumann-2018-participatory-design-fiction-community": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "future-2009-foresight-engine": [
+  {
+   "what": "no-visual"
+  }
+ ]
+}

@@ -1,25 +1,5 @@
 {
- "herron-1964-walking-city": [
-  {
-   "what": "no-visual"
-  }
- ],
- "superstudio-1969-continuous-monument-architectural-model": [
-  {
-   "what": "no-visual"
-  }
- ],
- "archizoom-1969-no-stop-city": [
-  {
-   "what": "no-visual"
-  }
- ],
  "ambasz-1972-italy-new-domestic-landscape": [
-  {
-   "what": "no-visual"
-  }
- ],
- "nieuwenhuys-1959-new-babylon": [
   {
    "what": "no-visual"
   }
@@ -38,13 +18,6 @@
    "archive": "https://web.archive.org/web/20220926064139/http://www.auger-loizeau.com/projects/afterlife"
   }
  ],
- "dunne-2009-what-if": [
-  {
-   "what": "dead-link",
-   "url": "https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/512/0",
-   "error": "URLError: <urlopen error [Errno 111] Connection refused>"
-  }
- ],
  "gaver-2000-alternatives-exploring-information-appliances": [
   {
    "what": "no-visual"
@@ -58,7 +31,7 @@
  "catts-2004-victimless-leather": [
   {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "Victimless Leather"
   }
  ],
@@ -74,24 +47,16 @@
  ],
  "organization-1993-barbie-liberation-organization": [
   {
-   "what": "dead-link",
-   "url": "https://web.archive.org/web/20250817194507/https://www.barbieliberation.org/",
-   "error": "URLError: <urlopen error [Errno 111] Connection refused>"
-  },
-  {
    "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
    "title": "Barbie Liberation Organization"
-  },
-  {
-   "what": "no-visual"
   }
  ],
  "manzini-1995-solid-side-search-consistency": [
   {
    "what": "openlibrary",
-   "error": "no Open Library match",
-   "candidates": []
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
   }
  ],
  "borland-2002-suited-subversion": [
@@ -101,19 +66,7 @@
  ],
  "antonelli-2011-talk-me-design-communication": [
   {
-   "what": "wiki",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "title": "Talk to Me (exhibition)"
-  },
-  {
    "what": "no-visual"
-  }
- ],
- "jeremijenko-2007-environmental-health-clinic": [
-  {
-   "what": "dead-link",
-   "url": "https://web.archive.org/web/20081229122449/http://www.environmentalhealthclinic.net:80/",
-   "error": "URLError: <urlopen error [Errno 111] Connection refused>"
   }
  ],
  "division-2015-rare-earthenware": [
@@ -124,45 +77,24 @@
  "vanmensvoort-2014-vitro-meat-cookbook": [
   {
    "what": "openlibrary",
-   "error": "no Open Library match",
-   "candidates": []
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
   },
   {
    "what": "no-visual"
   }
  ],
- "rebaudengo-2012-addicted-products": [
-  {
-   "what": "dead-link",
-   "url": "https://web.archive.org/web/20141231102536/http://www.simonerebaudengo.com:80/addictedproducts/",
-   "error": "URLError: <urlopen error [Errno 111] Connection refused>"
-  }
- ],
- "cherubini-2015-ethical-things": [
-  {
-   "what": "dead-link",
-   "url": "https://web.archive.org/web/20170204123742/http://mchrbn.net/ethical-things/",
-   "error": "URLError: <urlopen error [Errno 111] Connection refused>"
-  }
- ],
  "fukuhara-2002-biopresence": [
-  {
-   "what": "dead-link",
-   "url": "https://web.archive.org/web/20160614012128/http://bcl.io/project/biopresence/",
-   "error": "URLError: <urlopen error [Errno 111] Connection refused>"
-  },
   {
    "what": "no-visual"
   }
  ],
  "fukuhara-2008-common-flowers-flower-commons": [
   {
-   "what": "dead-link",
+   "what": "page-title",
    "url": "https://web.archive.org/web/20110627175146/http://common-flowers.org/",
-   "error": "URLError: <urlopen error [Errno 111] Connection refused>"
-  },
-  {
-   "what": "no-visual"
+   "got": "",
+   "expect": "Flower"
   }
  ],
  "vanlieshout-2005-slavecity": [
@@ -170,11 +102,173 @@
    "what": "no-visual"
   }
  ],
- "yoldas-2014-ecosystem-excess": [
+ "ginsberg-2014-synthetic-aesthetics-investigating-synthetic": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  }
+ ],
+ "sputniko-2015-tranceflora-amy-s-glowing": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "beaver-2009-material-beliefs": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "urbonas-2010-euthanasia-coaster": [
   {
    "what": "wiki",
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "title": "An Ecosystem of Excess"
+   "title": "Euthanasia Coaster"
+  }
+ ],
+ "hayoun-2012-international-space-orchestra": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "International Space Orchestra"
+  }
+ ],
+ "grennan-2011-smell-control-fear-focus": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "santelia-1914-la-citta-nuova-new": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Antonio Sant'Elia"
+  }
+ ],
+ "taut-1919-alpine-architektur": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "corbusier-1925-plan-voisin": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Plan Voisin"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ferriss-1929-metropolis-tomorrow": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "The Metropolis of Tomorrow"
+  }
+ ],
+ "wright-1932-broadacre-city": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Broadacre City"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "fuller-1933-dymaxion-car": [
+  {
+   "what": "year",
+   "mine": 1933,
+   "wikidata": 1950,
+   "wiki": "https://en.wikipedia.org/wiki/Dymaxion_car"
+  }
+ ],
+ "chernikhov-1933-arkhitekturnye-fantazii-101-kompozitsiia": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kiesler-1950-endless-house": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "fuller-1959-dome-over-manhattan": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kikutake-1960-metabolism-1960-proposals-new": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Metabolism (architecture)"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "soleri-1969-arcology-city-image-man": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Arcology"
+  }
+ ],
+ "soleri-1970-arcosanti": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Arcosanti"
+  }
+ ],
+ "brand-1968-whole-earth-catalog": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Whole Earth Catalog"
+  }
+ ],
+ "koolhaas-1972-exodus-voluntary-prisoners-architecture": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kurokawa-1972-nakagin-capsule-tower": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Nakagin Capsule Tower"
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "maldonado-1972-design-nature-revolution-toward": [
+  {
+   "what": "year",
+   "mine": 1972,
+   "openlibrary": 2019,
+   "ol": "https://openlibrary.org/works/OL20514699W"
+  }
+ ],
+ "papanek-1973-nomadic-furniture": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "koolhaas-1978-delirious-new-york-retroactive": [
+  {
+   "what": "wiki",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "title": "Delirious New York"
   }
  ],
  "person:anthony-dunne": [
@@ -201,7 +295,7 @@
   {
    "what": "person-wiki",
    "title": "Bill Gaver",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "what": "no-portrait"
@@ -231,17 +325,7 @@
   {
    "what": "person-wiki",
    "title": "Krzysztof Wodiczko",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
-  },
-  {
-   "what": "no-portrait"
-  }
- ],
- "person:natalie-jeremijenko": [
-  {
-   "what": "person-wiki",
-   "title": "Natalie Jeremijenko",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "what": "no-portrait"
@@ -251,7 +335,7 @@
   {
    "what": "person-wiki",
    "title": "Elio Caccavale",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "no such Wikipedia page"
   },
   {
    "what": "no-portrait"
@@ -261,7 +345,7 @@
   {
    "what": "person-wiki",
    "title": "Tobie Kerridge",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "what": "no-portrait"
@@ -271,7 +355,7 @@
   {
    "what": "person-wiki",
    "title": "Oron Catts",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "what": "no-portrait"
@@ -281,7 +365,7 @@
   {
    "what": "person-wiki",
    "title": "Ionat Zurr",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "what": "no-portrait"
@@ -291,7 +375,7 @@
   {
    "what": "person-wiki",
    "title": "Eduardo Kac",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "what": "no-portrait"
@@ -311,7 +395,7 @@
   {
    "what": "person-wiki",
    "title": "Michael Rakowitz",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "what": "no-portrait"
@@ -321,7 +405,7 @@
   {
    "what": "person-wiki",
    "title": "Ralph Borland",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "no such Wikipedia page"
   },
   {
    "what": "no-portrait"
@@ -331,47 +415,7 @@
   {
    "what": "person-wiki",
    "title": "Noam Toran",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
-  },
-  {
-   "what": "no-portrait"
-  }
- ],
- "person:james-bridle": [
-  {
-   "what": "person-wiki",
-   "title": "James Bridle",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
-  },
-  {
-   "what": "no-portrait"
-  }
- ],
- "person:koert-van-mensvoort": [
-  {
-   "what": "person-wiki",
-   "title": "Koert van Mensvoort",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
-  },
-  {
-   "what": "no-portrait"
-  }
- ],
- "person:paola-antonelli": [
-  {
-   "what": "person-wiki",
-   "title": "Paola Antonelli",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "what": "no-portrait"
-  }
- ],
- "person:heather-dewey-hagborg": [
-  {
-   "what": "person-wiki",
-   "title": "Heather Dewey-Hagborg",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "no such Wikipedia page"
   },
   {
    "what": "no-portrait"
@@ -391,7 +435,7 @@
   {
    "what": "person-wiki",
    "title": "Zach Blas",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "what": "no-portrait"
@@ -411,7 +455,7 @@
   {
    "what": "person-wiki",
    "title": "Arne Hendriks",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "what": "no-portrait"
@@ -421,7 +465,7 @@
   {
    "what": "person-wiki",
    "title": "Jae Rhim Lee",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "what": "no-portrait"
@@ -441,10 +485,425 @@
   {
    "what": "person-wiki",
    "title": "Pınar Yoldaş",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "what": "no-portrait"
+  }
+ ],
+ "person:james-auger": [
+  {
+   "what": "person-wiki",
+   "title": "James Auger",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:jimmy-loizeau": [
+  {
+   "what": "person-wiki",
+   "title": "Jimmy Loizeau",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:revital-cohen": [
+  {
+   "what": "person-wiki",
+   "title": "Revital Cohen",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:tuur-van-balen": [
+  {
+   "what": "person-wiki",
+   "title": "Tuur Van Balen",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:alexandra-daisy-ginsberg": [
+  {
+   "what": "person-wiki",
+   "title": "Alexandra Daisy Ginsberg",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:anab-jain": [
+  {
+   "what": "person-wiki",
+   "title": "Anab Jain",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:jon-ardern": [
+  {
+   "what": "person-wiki",
+   "title": "Jon Ardern",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:michael-burton": [
+  {
+   "what": "person-wiki",
+   "title": "Michael Burton",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:michiko-nitta": [
+  {
+   "what": "person-wiki",
+   "title": "Michiko Nitta",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:susana-soares": [
+  {
+   "what": "person-wiki",
+   "title": "Susana Soares",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:onkar-kular": [
+  {
+   "what": "person-wiki",
+   "title": "Onkar Kular",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:marguerite-humeau": [
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:ai-hasegawa": [
+  {
+   "what": "person-wiki",
+   "title": "Ai Hasegawa",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:agi-haines": [
+  {
+   "what": "person-wiki",
+   "title": "Agi Haines",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:zoe-papadopoulou": [
+  {
+   "what": "person-wiki",
+   "title": "Zoe Papadopoulou",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:cathrine-kramer": [
+  {
+   "what": "person-wiki",
+   "title": "Cathrine Kramer",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:julijonas-urbonas": [
+  {
+   "what": "person-wiki",
+   "title": "Julijonas Urbonas",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:tobias-revell": [
+  {
+   "what": "person-wiki",
+   "title": "Tobias Revell",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:jaemin-paik": [
+  {
+   "what": "person-wiki",
+   "title": "Jaemin Paik",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:nelly-ben-hayoun": [
+  {
+   "what": "person-wiki",
+   "title": "Nelly Ben Hayoun-Stépanian",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:david-benque": [
+  {
+   "what": "person-wiki",
+   "title": "David Benqué",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:chris-woebken": [
+  {
+   "what": "person-wiki",
+   "title": "Chris Woebken",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:ilona-gaynor": [
+  {
+   "what": "person-wiki",
+   "title": "Ilona Gaynor",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:kevin-grennan": [
+  {
+   "what": "person-wiki",
+   "title": "Kevin Grennan",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:johanna-schmeer": [
+  {
+   "what": "person-wiki",
+   "title": "Johanna Schmeer",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:buckminster-fuller": [
+  {
+   "what": "person-wiki",
+   "title": "Buckminster Fuller",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:constant-nieuwenhuys": [
+  {
+   "what": "person-wiki",
+   "title": "Constant Nieuwenhuys",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:yona-friedman": [
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:cedric-price": [
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:peter-cook": [
+  {
+   "what": "person-wiki",
+   "title": "Peter Cook (architect)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:ron-herron": [
+  {
+   "what": "person-wiki",
+   "title": "Ron Herron",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:adolfo-natalini": [
+  {
+   "what": "person-wiki",
+   "title": "Adolfo Natalini",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:andrea-branzi": [
+  {
+   "what": "person-wiki",
+   "title": "Andrea Branzi",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:ettore-sottsass": [
+  {
+   "what": "person-wiki",
+   "title": "Ettore Sottsass",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:kenzo-tange": [
+  {
+   "what": "person-wiki",
+   "title": "Kenzō Tange",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:kiyonori-kikutake": [
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:paolo-soleri": [
+  {
+   "what": "person-wiki",
+   "title": "Paolo Soleri",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:victor-papanek": [
+  {
+   "what": "person-wiki",
+   "title": "Victor Papanek",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:norman-bel-geddes": [
+  {
+   "what": "person-wiki",
+   "title": "Norman Bel Geddes",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:joe-colombo": [
+  {
+   "what": "person-wiki",
+   "title": "Joe Colombo (designer)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:lebbeus-woods": [
+  {
+   "what": "person-wiki",
+   "title": "Lebbeus Woods",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:rem-koolhaas": [
+  {
+   "what": "person-wiki",
+   "title": "Rem Koolhaas",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:madelon-vriesendorp": [
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "event:1960-metabolism-manifesto-launched-at-world": [
+  {
+   "what": "wiki",
+   "title": "Metabolism (architecture)",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "unsourced-milestone"
   }
  ],
  "org:interaction-research-studio": [
