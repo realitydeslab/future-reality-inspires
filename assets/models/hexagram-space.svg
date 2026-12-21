@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">The I Ching as a space: 64 hexagrams and changing lines</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <text x="240" y="48" text-anchor="middle" class="t-s" data-en="upper trigram" data-zh="上卦">upper trigram</text>
+  <text x="66" y="84" text-anchor="middle" class="t-s" data-en="lower trigram" data-zh="下卦">lower trigram</text>
+  <rect class="dot" x="120" y="62" width="16" height="3"/><rect class="dot" x="120" y="68" width="16" height="3"/><rect class="dot" x="120" y="74" width="16" height="3"/>
+  <rect class="dot" x="82" y="104" width="16" height="3"/><rect class="dot" x="82" y="110" width="16" height="3"/><rect class="dot" x="82" y="116" width="16" height="3"/>
+  <rect class="f0" x="114" y="98" width="28" height="28" rx="3"/>
+  <rect class="f0" x="114" y="130" width="28" height="28" rx="3"/>
+  <rect class="f0" x="114" y="162" width="28" height="28" rx="3"/>
+  <rect class="f0" x="114" y="194" width="28" height="28" rx="3"/>
+  <rect class="f0" x="114" y="226" width="28" height="28" rx="3"/>
+  <rect class="f0" x="114" y="258" width="28" height="28" rx="3"/>
+  <rect class="f0" x="114" y="290" width="28" height="28" rx="3"/>
+  <rect class="f0" x="114" y="322" width="28" height="28" rx="3"/>
+  <rect class="dot" x="152" y="62" width="6.4" height="3"/><rect class="dot" x="161.6" y="62" width="6.4" height="3"/><rect class="dot" x="152" y="68" width="16" height="3"/><rect class="dot" x="152" y="74" width="16" height="3"/>
+  <rect class="dot" x="82" y="136" width="6.4" height="3"/><rect class="dot" x="91.6" y="136" width="6.4" height="3"/><rect class="dot" x="82" y="142" width="16" height="3"/><rect class="dot" x="82" y="148" width="16" height="3"/>
+  <rect class="f0" x="146" y="98" width="28" height="28" rx="3"/>
+  <rect class="f0" x="146" y="130" width="28" height="28" rx="3"/>
+  <rect class="f0" x="146" y="162" width="28" height="28" rx="3"/>
+  <rect class="f0" x="146" y="194" width="28" height="28" rx="3"/>
+  <rect class="f0" x="146" y="226" width="28" height="28" rx="3"/>
+  <rect class="f0" x="146" y="258" width="28" height="28" rx="3"/>
+  <rect class="f0" x="146" y="290" width="28" height="28" rx="3"/>
+  <rect class="f0" x="146" y="322" width="28" height="28" rx="3"/>
+  <rect class="dot" x="184" y="62" width="16" height="3"/><rect class="dot" x="184" y="68" width="6.4" height="3"/><rect class="dot" x="193.6" y="68" width="6.4" height="3"/><rect class="dot" x="184" y="74" width="16" height="3"/>
+  <rect class="dot" x="82" y="168" width="16" height="3"/><rect class="dot" x="82" y="174" width="6.4" height="3"/><rect class="dot" x="91.6" y="174" width="6.4" height="3"/><rect class="dot" x="82" y="180" width="16" height="3"/>
+  <rect class="f0" x="178" y="98" width="28" height="28" rx="3"/>
+  <rect class="f0" x="178" y="130" width="28" height="28" rx="3"/>
+  <rect class="f0" x="178" y="162" width="28" height="28" rx="3"/>
+  <rect class="f0" x="178" y="194" width="28" height="28" rx="3"/>
+  <rect class="f0" x="178" y="226" width="28" height="28" rx="3"/>
+  <rect class="f0" x="178" y="258" width="28" height="28" rx="3"/>
+  <rect class="f0" x="178" y="290" width="28" height="28" rx="3"/>
+  <rect class="f0" x="178" y="322" width="28" height="28" rx="3"/>
+  <rect class="dot" x="216" y="62" width="6.4" height="3"/><rect class="dot" x="225.6" y="62" width="6.4" height="3"/><rect class="dot" x="216" y="68" width="6.4" height="3"/><rect class="dot" x="225.6" y="68" width="6.4" height="3"/><rect class="dot" x="216" y="74" width="16" height="3"/>
+  <rect class="dot" x="82" y="200" width="6.4" height="3"/><rect class="dot" x="91.6" y="200" width="6.4" height="3"/><rect class="dot" x="82" y="206" width="6.4" height="3"/><rect class="dot" x="91.6" y="206" width="6.4" height="3"/><rect class="dot" x="82" y="212" width="16" height="3"/>
+  <rect class="f0" x="210" y="98" width="28" height="28" rx="3"/>
+  <rect class="f0" x="210" y="130" width="28" height="28" rx="3"/>
+  <rect class="f0" x="210" y="162" width="28" height="28" rx="3"/>
+  <rect class="f0" x="210" y="194" width="28" height="28" rx="3"/>
+  <rect class="f0" x="210" y="226" width="28" height="28" rx="3"/>
+  <rect class="f0" x="210" y="258" width="28" height="28" rx="3"/>
+  <rect class="f0" x="210" y="290" width="28" height="28" rx="3"/>
+  <rect class="f0" x="210" y="322" width="28" height="28" rx="3"/>
+  <rect class="dot" x="248" y="62" width="16" height="3"/><rect class="dot" x="248" y="68" width="16" height="3"/><rect class="dot" x="248" y="74" width="6.4" height="3"/><rect class="dot" x="257.6" y="74" width="6.4" height="3"/>
+  <rect class="dot" x="82" y="232" width="16" height="3"/><rect class="dot" x="82" y="238" width="16" height="3"/><rect class="dot" x="82" y="244" width="6.4" height="3"/><rect class="dot" x="91.6" y="244" width="6.4" height="3"/>
+  <rect class="f0" x="242" y="98" width="28" height="28" rx="3"/>
+  <rect class="f0" x="242" y="130" width="28" height="28" rx="3"/>
+  <rect class="f0" x="242" y="162" width="28" height="28" rx="3"/>
+  <rect class="f0" x="242" y="194" width="28" height="28" rx="3"/>
+  <rect class="f0" x="242" y="226" width="28" height="28" rx="3"/>
+  <rect class="f0" x="242" y="258" width="28" height="28" rx="3"/>
+  <rect class="f0" x="242" y="290" width="28" height="28" rx="3"/>
+  <rect class="f0" x="242" y="322" width="28" height="28" rx="3"/>
+  <rect class="dot" x="280" y="62" width="6.4" height="3"/><rect class="dot" x="289.6" y="62" width="6.4" height="3"/><rect class="dot" x="280" y="68" width="16" height="3"/><rect class="dot" x="280" y="74" width="6.4" height="3"/><rect class="dot" x="289.6" y="74" width="6.4" height="3"/>
+  <rect class="dot" x="82" y="264" width="6.4" height="3"/><rect class="dot" x="91.6" y="264" width="6.4" height="3"/><rect class="dot" x="82" y="270" width="16" height="3"/><rect class="dot" x="82" y="276" width="6.4" height="3"/><rect class="dot" x="91.6" y="276" width="6.4" height="3"/>
+  <rect class="f0" x="274" y="98" width="28" height="28" rx="3"/>
+  <rect class="f0" x="274" y="130" width="28" height="28" rx="3"/>
+  <rect class="f0" x="274" y="162" width="28" height="28" rx="3"/>
+  <rect class="f0" x="274" y="194" width="28" height="28" rx="3"/>
+  <rect class="f0" x="274" y="226" width="28" height="28" rx="3"/>
+  <rect class="f0" x="274" y="258" width="28" height="28" rx="3"/>
+  <rect class="f0" x="274" y="290" width="28" height="28" rx="3"/>
+  <rect class="f0" x="274" y="322" width="28" height="28" rx="3"/>
+  <rect class="dot" x="312" y="62" width="16" height="3"/><rect class="dot" x="312" y="68" width="6.4" height="3"/><rect class="dot" x="321.6" y="68" width="6.4" height="3"/><rect class="dot" x="312" y="74" width="6.4" height="3"/><rect class="dot" x="321.6" y="74" width="6.4" height="3"/>
+  <rect class="dot" x="82" y="296" width="16" height="3"/><rect class="dot" x="82" y="302" width="6.4" height="3"/><rect class="dot" x="91.6" y="302" width="6.4" height="3"/><rect class="dot" x="82" y="308" width="6.4" height="3"/><rect class="dot" x="91.6" y="308" width="6.4" height="3"/>
+  <rect class="f0" x="306" y="98" width="28" height="28" rx="3"/>
+  <rect class="f0" x="306" y="130" width="28" height="28" rx="3"/>
+  <rect class="f0" x="306" y="162" width="28" height="28" rx="3"/>
+  <rect class="f0" x="306" y="194" width="28" height="28" rx="3"/>
+  <rect class="f0" x="306" y="226" width="28" height="28" rx="3"/>
+  <rect class="f0" x="306" y="258" width="28" height="28" rx="3"/>
+  <rect class="f0" x="306" y="290" width="28" height="28" rx="3"/>
+  <rect class="f0" x="306" y="322" width="28" height="28" rx="3"/>
+  <rect class="dot" x="344" y="62" width="6.4" height="3"/><rect class="dot" x="353.6" y="62" width="6.4" height="3"/><rect class="dot" x="344" y="68" width="6.4" height="3"/><rect class="dot" x="353.6" y="68" width="6.4" height="3"/><rect class="dot" x="344" y="74" width="6.4" height="3"/><rect class="dot" x="353.6" y="74" width="6.4" height="3"/>
+  <rect class="dot" x="82" y="328" width="6.4" height="3"/><rect class="dot" x="91.6" y="328" width="6.4" height="3"/><rect class="dot" x="82" y="334" width="6.4" height="3"/><rect class="dot" x="91.6" y="334" width="6.4" height="3"/><rect class="dot" x="82" y="340" width="6.4" height="3"/><rect class="dot" x="91.6" y="340" width="6.4" height="3"/>
+  <rect class="f0" x="338" y="98" width="28" height="28" rx="3"/>
+  <rect class="f0" x="338" y="130" width="28" height="28" rx="3"/>
+  <rect class="f0" x="338" y="162" width="28" height="28" rx="3"/>
+  <rect class="f0" x="338" y="194" width="28" height="28" rx="3"/>
+  <rect class="f0" x="338" y="226" width="28" height="28" rx="3"/>
+  <rect class="f0" x="338" y="258" width="28" height="28" rx="3"/>
+  <rect class="f0" x="338" y="290" width="28" height="28" rx="3"/>
+  <rect class="f0" x="338" y="322" width="28" height="28" rx="3"/>
+  <rect class="fa" x="114" y="98" width="28" height="28" rx="3"/><rect class="sa" x="114" y="98" width="28" height="28" rx="3" stroke-width="1.5"/>
+  <rect class="fb" x="114" y="226" width="28" height="28" rx="3"/><rect class="sb" x="114" y="226" width="28" height="28" rx="3" stroke-width="1.5"/>
+  <path class="ln" d="M128.0 127V225" marker-end="url(#arr)"/>
+  <text x="240" y="380" text-anchor="middle" data-en="8 × 8 = 64 situations" data-zh="8 × 8 = 64 种情境">8 × 8 = 64 situations</text>
+  <text x="518" y="128" text-anchor="middle" class="t-a" data-en="Present hexagram" data-zh="本卦">Present hexagram</text>
+  <text x="708" y="128" text-anchor="middle" class="t-b" data-en="Resulting hexagram" data-zh="之卦">Resulting hexagram</text>
+  <rect class="dot" x="478" y="150" width="80" height="9"/><rect class="dot" x="478" y="168" width="80" height="9"/><rect class="dot" x="478" y="186" width="80" height="9"/><rect class="dot" x="478" y="204" width="80" height="9"/><rect class="dot" x="478" y="222" width="80" height="9"/><rect class="dot" x="478" y="240" width="80" height="9"/>
+  <rect class="dot" x="668" y="150" width="80" height="9"/><rect class="dot" x="668" y="168" width="80" height="9"/><rect class="dot" x="668" y="186" width="80" height="9"/><rect class="dot" x="668" y="204" width="80" height="9"/><rect class="dot" x="668" y="222" width="80" height="9"/>
+  <rect class="dot" x="668" y="240" width="32.0" height="9"/><rect class="dot" x="716.0" y="240" width="32.0" height="9"/>
+  <rect class="sb" x="472" y="235" width="92" height="19" rx="4" stroke-width="1.5"/>
+  <rect class="sb" x="662" y="235" width="92" height="19" rx="4" stroke-width="1.5"/>
+  <text x="464" y="249" text-anchor="end" class="t-b" data-en="9" data-zh="九">9</text>
+  <path class="ln" d="M574 200H654" marker-end="url(#arr)"/>
+  <text x="613.0" y="190" text-anchor="middle" class="t-s" data-en="line changes" data-zh="爻变">line changes</text>
+  <text x="518" y="286" text-anchor="middle" data-en="Qian (1)" data-zh="乾（第 1 卦）">Qian (1)</text>
+  <text x="708" y="286" text-anchor="middle" data-en="Gou (44)" data-zh="姤（第 44 卦）">Gou (44)</text>
+  <text x="478" y="340" class="t-b" data-en="6  old yin: changes" data-zh="六　老阴：变">6  old yin: changes</text>
+  <text x="478" y="364" data-en="7  young yang: stays" data-zh="七　少阳：不变">7  young yang: stays</text>
+  <text x="478" y="388" data-en="8  young yin: stays" data-zh="八　少阴：不变">8  young yin: stays</text>
+  <text x="478" y="412" class="t-b" data-en="9  old yang: changes" data-zh="九　老阳：变">9  old yang: changes</text>
+  <text x="478" y="314" class="t-s" data-en="line values from the stalk count" data-zh="揲蓍所得的爻值">line values from the stalk count</text>
+  <text x="760" y="474" text-anchor="end" class="t-s" data-en="after the Zhouyi and Xici; trigram order after Shao Yong" data-zh="据《周易》与《系辞》重绘；八卦次序据邵雍">after the Zhouyi and Xici; trigram order after Shao Yong</text>
+  <text x="40" y="474" class="t-s" data-en="lines are read from the bottom up" data-zh="爻自下而上读">lines are read from the bottom up</text>
+</svg>

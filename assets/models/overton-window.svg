@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">The Overton window</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="ln" d="M60 420V44" marker-end="url(#arr)"/><path class="ln" d="M60 60V436" marker-end="url(#arr)"/>
+  <text x="74" y="46" text-anchor="start" class="t-s" data-en="more free" data-zh="更自由">more free</text>
+  <text x="74" y="446" text-anchor="start" class="t-s" data-en="less free" data-zh="更不自由">less free</text>
+  <rect class="fa" x="250" y="118" width="160" height="228" rx="8"/><rect class="sa" x="250" y="118" width="160" height="228" rx="8"/>
+  <rect class="sb" x="470" y="52" width="90" height="228" rx="8" stroke-dasharray="7 6"/>
+  <text x="330" y="74" text-anchor="middle" class="t-s" data-en="Unthinkable" data-zh="不可想象">Unthinkable</text>
+  <circle class="dot" cx="515" cy="69" r="3"/>
+  <text x="330" y="107" text-anchor="middle" class="t-s" data-en="Radical" data-zh="激进">Radical</text>
+  <circle class="dot" cx="515" cy="102" r="3"/>
+  <text x="330" y="140" text-anchor="middle" class="t-a" data-en="Acceptable" data-zh="可接受">Acceptable</text>
+  <circle class="dot" cx="515" cy="135" r="3"/>
+  <text x="330" y="173" text-anchor="middle" class="t-a" data-en="Sensible" data-zh="明智">Sensible</text>
+  <circle class="dot" cx="515" cy="168" r="3"/>
+  <text x="330" y="206" text-anchor="middle" class="t-a" data-en="Popular" data-zh="受欢迎">Popular</text>
+  <circle class="dot" cx="515" cy="201" r="3"/>
+  <text x="330" y="239" text-anchor="middle" class="t-h" data-en="Policy" data-zh="政策">Policy</text>
+  <circle class="dot" cx="515" cy="234" r="3"/>
+  <text x="330" y="272" text-anchor="middle" class="t-a" data-en="Popular" data-zh="受欢迎">Popular</text>
+  <circle class="dot" cx="515" cy="267" r="3"/>
+  <text x="330" y="305" text-anchor="middle" class="t-a" data-en="Sensible" data-zh="明智">Sensible</text>
+  <circle class="dot" cx="515" cy="300" r="3"/>
+  <text x="330" y="338" text-anchor="middle" class="t-a" data-en="Acceptable" data-zh="可接受">Acceptable</text>
+  <circle class="dot" cx="515" cy="333" r="3"/>
+  <text x="330" y="371" text-anchor="middle" class="t-s" data-en="Radical" data-zh="激进">Radical</text>
+  <circle class="dot" cx="515" cy="366" r="3"/>
+  <text x="330" y="404" text-anchor="middle" class="t-s" data-en="Unthinkable" data-zh="不可想象">Unthinkable</text>
+  <circle class="dot" cx="515" cy="399" r="3"/>
+  <text x="236" y="237" text-anchor="end" class="t-a" data-en="the window now" data-zh="现在的窗口">the window now</text>
+  <text x="576" y="112" text-anchor="start" class="t-b" data-en="the window later" data-zh="后来的窗口">the window later</text>
+  <text x="576" y="136" text-anchor="start" class="t-s" data-en="ideas once radical" data-zh="曾经激进的想法">ideas once radical</text>
+  <text x="576" y="154" text-anchor="start" class="t-s" data-en="are now debatable;" data-zh="如今可以讨论；">are now debatable;</text>
+  <text x="576" y="172" text-anchor="start" class="t-s" data-en="the centre moves" data-zh="中心随之移动">the centre moves</text>
+  <path class="ln" d="M414 300C440 300 450 290 466 270" marker-end="url(#arr)"/>
+  <text x="776" y="476" text-anchor="end" class="t-s" data-en="after Overton; Lehman; Treviño 2006" data-zh="据 Overton、Lehman、Treviño（2006）重绘">after Overton; Lehman; Treviño 2006</text>
+</svg>

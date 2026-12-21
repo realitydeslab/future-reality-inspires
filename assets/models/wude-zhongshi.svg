@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Zou Yan's succession of the five virtues, in conquest order</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="ln" d="M438 123L527 182" marker-end="url(#arr)"/>
+  <path class="ln" d="M551 252L519 343" marker-end="url(#arr)"/>
+  <path class="ln" d="M457 388L345 388" marker-end="url(#arr)"/>
+  <path class="ln" d="M282 345L250 254" marker-end="url(#arr)"/>
+  <path class="sa" d="M272 183L360 124" marker-end="url(#arr)" stroke-dasharray="6 5"/>
+  <circle class="f0" cx="400" cy="97" r="40"/><circle class="ln" cx="400" cy="97" r="40"/>
+  <text x="400" y="103" text-anchor="middle" class="t-h" data-en="Earth" data-zh="土">Earth</text>
+  <text x="454" y="102" text-anchor="start" class="t-b" data-en="Yellow Emperor" data-zh="黄帝">Yellow Emperor</text>
+  <circle class="f0" cx="566" cy="208" r="40"/><circle class="ln" cx="566" cy="208" r="40"/>
+  <text x="566" y="214" text-anchor="middle" class="t-h" data-en="Wood" data-zh="木">Wood</text>
+  <text x="620" y="213" text-anchor="start" class="t-b" data-en="Xia" data-zh="夏">Xia</text>
+  <circle class="f0" cx="503" cy="388" r="40"/><circle class="ln" cx="503" cy="388" r="40"/>
+  <text x="503" y="394" text-anchor="middle" class="t-h" data-en="Metal" data-zh="金">Metal</text>
+  <text x="557" y="393" text-anchor="start" class="t-b" data-en="Shang" data-zh="商">Shang</text>
+  <circle class="f0" cx="297" cy="388" r="40"/><circle class="ln" cx="297" cy="388" r="40"/>
+  <text x="297" y="394" text-anchor="middle" class="t-h" data-en="Fire" data-zh="火">Fire</text>
+  <text x="243" y="393" text-anchor="end" class="t-b" data-en="Zhou" data-zh="周">Zhou</text>
+  <circle class="f0" cx="234" cy="208" r="40"/><circle class="ln" cx="234" cy="208" r="40"/>
+  <text x="234" y="214" text-anchor="middle" class="t-h" data-en="Water" data-zh="水">Water</text>
+  <text x="180" y="213" text-anchor="end" class="t-b" data-en="Qin" data-zh="秦">Qin</text>
+  <text x="400" y="252" text-anchor="middle" data-en="each phase is" data-zh="后者">each phase is</text>
+  <text x="400" y="272" text-anchor="middle" data-en="overcome by the next" data-zh="胜前者">overcome by the next</text>
+  <text x="299" y="129" text-anchor="end" class="t-a" data-en="Han: earth, from 104 BCE" data-zh="汉：太初元年改为土德">Han: earth, from 104 BCE</text>
+  <text x="299" y="147" text-anchor="end" class="t-s" data-en="(water at first; fire from Liu Xin)" data-zh="（初定水德；刘歆后改火德）">(water at first; fire from Liu Xin)</text>
+  <text x="40" y="476" class="t-s" data-en="orange: dynasty assigned to the phase" data-zh="橙：配属该德的朝代">orange: dynasty assigned to the phase</text>
+  <text x="760" y="476" text-anchor="end" class="t-s" data-en="after Zou Yan, as reported in the Lüshi chunqiu, Shiji and Hanshu" data-zh="据《吕氏春秋》《史记》《汉书》所述邹衍之说重绘">after Zou Yan, as reported in the Lüshi chunqiu, Shiji and Hanshu</text>
+</svg>

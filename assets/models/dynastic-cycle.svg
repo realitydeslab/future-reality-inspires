@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">The dynastic cycle and the Mandate of Heaven</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="sa" d="M400.0 105.0 L418.7 105.6 L437.3 107.5 L455.5 110.5 L473.3 114.7 L490.4 120.1 L506.7 126.6 L522.1 134.1 L536.4 142.6 L549.5 152.0 L561.3 162.2 L571.7 173.2 L580.5 184.7 L587.8 196.8 L593.4 209.4 L597.3 222.2 L599.5 235.2 L599.9 248.4 L598.6 261.5 L595.5 274.4 L590.7 287.1 L584.3 299.4 L576.2 311.3 L566.5 322.5 L555.4 333.1 L543.0 342.9 L529.2 351.9 L514.4 359.9 L498.5 366.8 L481.7 372.8 L464.3 377.6 L446.3 381.2 L427.8 383.6 L409.2 384.9 L390.4 384.8 L371.7 383.6 L353.3 381.1 L335.3 377.5 L317.9 372.6 L301.1 366.7 L285.3 359.7"/>
+  <path class="sb" d="M285.3 359.7 L275.2 354.4 L265.5 348.6 L256.4 342.5 L247.9 335.9 L240.0 329.0 L232.7 321.8 L226.1 314.2 L220.2 306.4 L215.1 298.3 L210.6 290.0 L206.9 281.5 L204.0 272.9 L201.9 264.2 L200.5 255.4 L200.0 246.5 L200.3 237.7 L201.3 228.8 L203.2 220.1 L205.8 211.4 L209.3 202.9 L213.4 194.5 L218.4 186.4 L224.0 178.5 L230.4 170.8 L237.4 163.5 L245.1 156.4 L253.4 149.7 L262.3 143.4 L271.8 137.6 L281.7 132.1 L292.2 127.1 L303.0 122.6 L314.3 118.5 L325.9 115.0 L337.8 111.9 L349.9 109.5 L362.3 107.5 L374.8 106.1 L387.4 105.3 L400.0 105.0"/>
+  <path class="ln" d="M600 237L600 247" marker-end="url(#arr)"/>
+  <path class="ln" d="M200 253L200 243" marker-end="url(#arr)"/>
+  <circle class="dot" cx="400" cy="105" r="5"/>
+  <text x="400" y="71" text-anchor="middle" class="t-a" data-en="New dynasty" data-zh="新王朝建立">New dynasty</text>
+  <text x="400" y="89" text-anchor="middle" class="t-s" data-en="Mandate received" data-zh="受天命">Mandate received</text>
+  <circle class="dot" cx="573" cy="175" r="5"/>
+  <text x="589" y="171" text-anchor="start" class="t-a" data-en="Order and prosperity" data-zh="治世与繁荣">Order and prosperity</text>
+  <text x="589" y="189" text-anchor="start" class="t-s" data-en="land reclaimed, taxes light" data-zh="垦荒、轻徭薄赋">land reclaimed, taxes light</text>
+  <circle class="dot" cx="573" cy="315" r="5"/>
+  <text x="589" y="323" text-anchor="start" class="t-a" data-en="Population grows" data-zh="人口增长">Population grows</text>
+  <text x="589" y="341" text-anchor="start" class="t-s" data-en="pressure on land" data-zh="人地压力加大">pressure on land</text>
+  <circle class="dot" cx="400" cy="385" r="5"/>
+  <text x="400" y="413" text-anchor="middle" class="t-a" data-en="Decay" data-zh="衰败">Decay</text>
+  <text x="400" y="431" text-anchor="middle" class="t-s" data-en="corruption, heavy taxes" data-zh="吏治腐败、赋役加重">corruption, heavy taxes</text>
+  <circle class="dot" cx="227" cy="315" r="5"/>
+  <text x="211" y="323" text-anchor="end" class="t-b" data-en="Disaster and revolt" data-zh="灾荒与民变">Disaster and revolt</text>
+  <text x="211" y="341" text-anchor="end" class="t-s" data-en="famine, floods, rebellion" data-zh="饥荒、水患、起义">famine, floods, rebellion</text>
+  <circle class="dot" cx="227" cy="175" r="5"/>
+  <text x="211" y="171" text-anchor="end" class="t-b" data-en="Mandate lost" data-zh="失天命">Mandate lost</text>
+  <text x="211" y="189" text-anchor="end" class="t-s" data-en="wars of succession" data-zh="群雄逐鹿">wars of succession</text>
+  <text x="400" y="237" text-anchor="middle" data-en="long divided, it must unite;" data-zh="分久必合">long divided, it must unite;</text>
+  <text x="400" y="259" text-anchor="middle" data-en="long united, it must divide" data-zh="合久必分">long united, it must divide</text>
+  <text x="400" y="283" text-anchor="middle" class="t-s" data-en="Romance of the Three Kingdoms" data-zh="《三国演义》">Romance of the Three Kingdoms</text>
+  <text x="40" y="476" class="t-s" data-en="blue: Mandate held; orange: Mandate in crisis" data-zh="蓝：天命在身；橙：天命动摇">blue: Mandate held; orange: Mandate in crisis</text>
+  <text x="760" y="476" text-anchor="end" class="t-s" data-en="schematic, after the dynastic-cycle literature" data-zh="示意，据王朝循环论的通行表述重绘">schematic, after the dynastic-cycle literature</text>
+</svg>

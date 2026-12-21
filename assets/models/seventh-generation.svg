@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">The seventh-generation principle</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <circle class="fa" cx="110" cy="250" r="50"/><circle class="sa" cx="110" cy="250" r="50" stroke-width="1.5"/>
+  <text x="110" y="246" text-anchor="middle" class="t-a" data-en="decision" data-zh="决定">decision</text>
+  <text x="110" y="264" text-anchor="middle" class="t-s" data-en="now" data-zh="当下">now</text>
+  <circle class="f0" cx="232" cy="250" r="26"/><circle class="ln" cx="232" cy="250" r="26" opacity="1.00"/>
+  <text x="232" y="255" text-anchor="middle" data-en="1" data-zh="1">1</text>
+  <circle class="f0" cx="308" cy="250" r="26"/><circle class="ln" cx="308" cy="250" r="26" opacity="0.90"/>
+  <text x="308" y="255" text-anchor="middle" data-en="2" data-zh="2">2</text>
+  <path class="ln-soft" d="M258 250H282"/>
+  <circle class="f0" cx="384" cy="250" r="26"/><circle class="ln" cx="384" cy="250" r="26" opacity="0.80"/>
+  <text x="384" y="255" text-anchor="middle" data-en="3" data-zh="3">3</text>
+  <path class="ln-soft" d="M334 250H358"/>
+  <circle class="f0" cx="460" cy="250" r="26"/><circle class="ln" cx="460" cy="250" r="26" opacity="0.70"/>
+  <text x="460" y="255" text-anchor="middle" data-en="4" data-zh="4">4</text>
+  <path class="ln-soft" d="M410 250H434"/>
+  <circle class="f0" cx="536" cy="250" r="26"/><circle class="ln" cx="536" cy="250" r="26" opacity="0.60"/>
+  <text x="536" y="255" text-anchor="middle" data-en="5" data-zh="5">5</text>
+  <path class="ln-soft" d="M486 250H510"/>
+  <circle class="f0" cx="612" cy="250" r="26"/><circle class="ln" cx="612" cy="250" r="26" opacity="0.50"/>
+  <text x="612" y="255" text-anchor="middle" data-en="6" data-zh="6">6</text>
+  <path class="ln-soft" d="M562 250H586"/>
+  <circle class="fc" cx="688" cy="250" r="26"/><circle class="sc" cx="688" cy="250" r="26" stroke-width="1.75"/>
+  <text x="688" y="255" text-anchor="middle" class="t-c" data-en="7" data-zh="7">7</text>
+  <path class="ln-soft" d="M638 250H662"/>
+  <path class="ln-soft" d="M160 250H206"/>
+  <path class="ln-dash" d="M716 250H762" marker-end="url(#arr-soft)"/>
+  <text x="460" y="310" text-anchor="middle" class="t-s" data-en="generations to come" data-zh="后来的世代">generations to come</text>
+  <path class="ln-soft" d="M210 288V294H710V288"/>
+  <path class="sc" d="M120 198C250 70 568 70 688 220" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="399" y="96" text-anchor="middle" class="t-c" data-en="weigh the effect on the seventh generation" data-zh="衡量对第七代人的影响">weigh the effect on the seventh generation</text>
+  <text x="40" y="370" text-anchor="start" class="t-s" data-en="Great Law (Newhouse text, Parker 1916, §28): ‘the coming generations," data-zh="《大和平法》（Newhouse 文本，Parker 1916，§28）：“将来的世代，">Great Law (Newhouse text, Parker 1916, §28): ‘the coming generations,</text>
+  <text x="40" y="390" text-anchor="start" class="t-s" data-en="even those whose faces are yet beneath the surface of the ground’" data-zh="甚至那些面孔尚在地面之下的人”">even those whose faces are yet beneath the surface of the ground’</text>
+  <text x="40" y="420" text-anchor="start" class="t-s" data-en="‘Seventh generation’: Haudenosaunee teaching as voiced by Oren Lyons (1980s–)" data-zh="“第七代”：Oren Lyons 等豪德诺索尼人自 1980 年代起的表述">‘Seventh generation’: Haudenosaunee teaching as voiced by Oren Lyons (1980s–)</text>
+  <text x="760" y="482" text-anchor="end" class="t-s" data-en="schematic; generations not to scale" data-zh="示意；世代长度不按比例">schematic; generations not to scale</text>
+</svg>

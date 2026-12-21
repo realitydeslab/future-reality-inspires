@@ -23,22 +23,21 @@
     <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
   </defs>
   <path class="f0" d="M400 70L640 250L400 430L160 250Z"/><path class="ln" d="M400 70L640 250L400 430L160 250Z"/>
-  <path class="ln-soft" d="M400 70V430M160 250H640"/>
-  <circle class="fb" cx="400" cy="70" r="9"/><circle class="sb" cx="400" cy="70" r="9"/>
-  <circle class="fa" cx="160" cy="250" r="9"/><circle class="sa" cx="160" cy="250" r="9"/>
-  <circle class="fc" cx="640" cy="250" r="9"/><circle class="sc" cx="640" cy="250" r="9"/>
-  <circle class="fd" cx="400" cy="430" r="9"/><circle class="sd" cx="400" cy="430" r="9"/>
+  <circle class="f0" cx="400" cy="70" r="9"/><circle class="fb" cx="400" cy="70" r="9"/><circle class="sb" cx="400" cy="70" r="9"/>
+  <circle class="f0" cx="160" cy="250" r="9"/><circle class="fa" cx="160" cy="250" r="9"/><circle class="sa" cx="160" cy="250" r="9"/>
+  <circle class="f0" cx="640" cy="250" r="9"/><circle class="fc" cx="640" cy="250" r="9"/><circle class="sc" cx="640" cy="250" r="9"/>
+  <circle class="f0" cx="400" cy="430" r="9"/><circle class="fd" cx="400" cy="430" r="9"/><circle class="sd" cx="400" cy="430" r="9"/>
   <text x="400" y="46" text-anchor="middle" class="t-b" data-en="Creativity" data-zh="创造力">Creativity</text>
   <text x="140" y="255" text-anchor="end" class="t-a" data-en="Expertise" data-zh="专业知识">Expertise</text>
   <text x="660" y="255" text-anchor="start" class="t-c" data-en="Interaction" data-zh="互动">Interaction</text>
   <text x="400" y="462" text-anchor="middle" class="t-d" data-en="Evidence" data-zh="证据">Evidence</text>
   <text x="400" y="128" text-anchor="middle" class="t-s" data-en="wild cards" data-zh="意外牌">wild cards</text>
-  <text x="400" y="148" text-anchor="middle" class="t-s" data-en="science fiction" data-zh="科幻">science fiction</text>
-  <text x="270" y="210" text-anchor="middle" class="t-s" data-en="expert panels" data-zh="专家小组">expert panels</text>
-  <text x="285" y="300" text-anchor="middle" class="t-s" data-en="Delphi" data-zh="德尔菲">Delphi</text>
-  <text x="530" y="210" text-anchor="middle" class="t-s" data-en="scenario workshops" data-zh="情景工作坊">scenario workshops</text>
-  <text x="530" y="300" text-anchor="middle" class="t-s" data-en="citizen panels" data-zh="公民小组">citizen panels</text>
+  <text x="400" y="148" text-anchor="middle" class="t-s" data-en="science fictioning" data-zh="科幻写作">science fictioning</text>
+  <text x="400" y="174" text-anchor="middle" class="t-s" data-en="essays, scenarios" data-zh="文章、情景">essays, scenarios</text>
+  <text x="250" y="270" text-anchor="middle" class="t-s" data-en="expert panels" data-zh="专家小组">expert panels</text>
+  <text x="320" y="236" text-anchor="middle" class="t-s" data-en="Delphi" data-zh="德尔菲">Delphi</text>
+  <text x="530" y="236" text-anchor="middle" class="t-s" data-en="citizens panels" data-zh="公民小组">citizens panels</text>
   <text x="400" y="352" text-anchor="middle" class="t-s" data-en="trend extrapolation" data-zh="趋势外推">trend extrapolation</text>
   <text x="400" y="372" text-anchor="middle" class="t-s" data-en="literature review" data-zh="文献综述">literature review</text>
-  <text x="28" y="476" text-anchor="start" class="t-s" data-en="after Popper 2008" data-zh="据 Popper（2008）重绘">after Popper 2008</text>
+  <text x="28" y="476" text-anchor="start" class="t-s" data-en="after Popper 2008, Fig. 1 (a selection of its methods)" data-zh="据 Popper（2008）图 1 重绘（只选了其中部分方法）">after Popper 2008, Fig. 1 (a selection of its methods)</text>
 </svg>

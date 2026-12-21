@@ -1,0 +1,39 @@
+{
+ "batch": "restored",
+ "works": [
+  {
+   "id": "tidhar-2009-apex-book-world-sf",
+   "title": "The Apex Book of World SF",
+   "year": 2009,
+   "authors": "Lavie Tidhar (ed.)",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "book",
+   "venue": "Apex Publications",
+   "source_url": "https://openlibrary.org/works/OL17494691W",
+   "idea_en": "An anthology of SF from writers outside the Anglo-American centre that began a series and a movement.",
+   "idea_zh": "一部收录英美中心之外作者的科幻选集，开启了一个系列与一场运动。",
+   "also": [
+    "sflit"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/7691175-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Apex Book of World SF (2009)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL17494691W",
+     "src": "assets/img/e8045cf666d2a748.webp",
+     "w": 259,
+     "h": 400,
+     "c": "#614c3e"
+    }
+   ],
+   "verified": "openlibrary 2026-12-18",
+   "paper": {},
+   "groups": [],
+   "added": "2026-12-18"
+  }
+ ]
+}

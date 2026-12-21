@@ -1572,7 +1572,7 @@ ORGS = [
    "Artistic research group of Shiho Fukuhara and Georg Tremmel working with biotechnology, from DNA memorial trees to cloned GM carnations.",
    "福原志保与 Georg Tremmel 的艺术研究小组，以生物技术创作，从 DNA 纪念树到克隆转基因康乃馨。", people="Shiho Fukuhara, Georg Tremmel"),
  # src: https://www.takram.com/about (studios in Tokyo, London, New York, Shanghai). Founding year not verified; Wikipedia "Takram" is an Iranian village (do not link).
- O("takram", "Takram", "studio", ["speculative"], "Tokyo", "东京", "https://www.takram.com/",
+ O("takram", "Takram", "studio", ["speculative"], "Tokyo and London", "东京与伦敦", "https://www.takram.com/",
    "Tokyo design-engineering firm whose speculative pieces, such as the Shenu artificial organs, sit beside its commercial product and service work.",
    "东京的设计工程公司，Shenu 人工器官等思辨作品与其商业产品和服务设计并行。", people="Kinya Tagawa"),
  # ── from draft_rca1.py

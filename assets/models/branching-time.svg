@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Branching time: one past, a present node, and a tree of open futures; each whole branch is one history</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="ln" d="M60 440H744" marker-end="url(#arr)"/>
+  <text x="744" y="464" text-anchor="end" class="t-s" data-en="time" data-zh="时间">time</text>
+  <path class="ln" d="M70 250H300" stroke-width="3"/>
+  <text x="185" y="236" text-anchor="middle" data-en="the past: one line" data-zh="过去：只有一条线">the past: one line</text>
+  <path class="ln-soft" d="M300 250L430 150M300 250L430 350M430 150L560 105M430 350L560 295M430 350L560 395M560 105L690 80M560 105L690 130M560 205L690 180M560 295L690 270M560 295L690 320M560 395L690 370M560 395L690 420" stroke-width="1.5"/>
+  <path class="sa" d="M300 250L430 150L560 205L690 230"/>
+  <g class="dot"><circle cx="430" cy="150" r="3.5"/><circle cx="430" cy="350" r="3.5"/><circle cx="560" cy="105" r="3.5"/><circle cx="560" cy="205" r="3.5"/><circle cx="560" cy="295" r="3.5"/><circle cx="560" cy="395" r="3.5"/>
+  <circle cx="690" cy="80" r="2.5"/><circle cx="690" cy="130" r="2.5"/><circle cx="690" cy="180" r="2.5"/><circle cx="690" cy="230" r="2.5"/><circle cx="690" cy="270" r="2.5"/><circle cx="690" cy="320" r="2.5"/><circle cx="690" cy="370" r="2.5"/><circle cx="690" cy="420" r="2.5"/></g>
+  <circle class="dot" cx="300" cy="250" r="6"/>
+  <text x="300" y="280" text-anchor="middle" class="t-h" data-en="now" data-zh="现在">now</text>
+  <text x="430" y="410" text-anchor="middle" class="t-s" data-en="each fork: a future contingent" data-zh="每个分叉：一个未来偶然事件">each fork: a future contingent</text>
+  <text x="560" y="56" text-anchor="middle" data-en="open futures" data-zh="开放的诸未来">open futures</text>
+  <text x="732" y="235" text-anchor="middle" class="t-a" data-en="a history" data-zh="一条历史">a history</text>
+  <text x="732" y="253" text-anchor="middle" class="t-s" data-en="(one branch)" data-zh="（一整枝）">(one branch)</text>
+  <text x="60" y="330" text-anchor="start" class="t-s" data-en="Peircean: “it will be” = on every branch" data-zh="皮尔士式：“将会”＝在每一枝上都成立">Peircean: “it will be” = on every branch</text>
+  <text x="60" y="350" text-anchor="start" class="t-s" data-en="Ockhamist: “it will be” = on this history" data-zh="奥卡姆式：“将会”＝在这一条历史上成立">Ockhamist: “it will be” = on this history</text>
+  <text x="60" y="94" text-anchor="start" class="t-s" data-en="after Prior 1967, from Kripke’s 1958 letter" data-zh="据 Prior（1967）及 Kripke 1958 年来信重绘">after Prior 1967, from Kripke’s 1958 letter</text>
+</svg>

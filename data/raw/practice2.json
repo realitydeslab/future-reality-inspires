@@ -1,0 +1,587 @@
+{
+ "batch": "practice2",
+ "works": [
+  {
+   "id": "carroll-2000-five-reasons-scenario-based",
+   "title": "Five reasons for scenario-based design",
+   "year": 2000,
+   "authors": "John M. Carroll",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "Interacting with Computers 13(1)",
+   "source_url": "",
+   "idea_en": "Carroll's case for writing concrete stories of future use as the working material of system design: they make goals concrete, stay open to revision and can be shared by everyone involved.",
+   "idea_zh": "Carroll 主张把关于未来使用的具体故事当作系统设计的工作材料：它们让目标变得具体、便于修改、能被所有参与者共享。",
+   "lenses": [
+    "hci"
+   ],
+   "concept": "scenario-based design",
+   "concept_zh": "基于场景的设计",
+   "paper": {
+    "doi": "10.1016/S0953-5438(00)00023-0",
+    "arxiv": "",
+    "venue": "Interacting with Computers 13(1)",
+    "title": "Five reasons for scenario-based design",
+    "url": "https://doi.org/10.1016/S0953-5438(00)00023-0"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "mogensen-1992-towards-provotyping-approach-systems",
+   "title": "Towards a Provotyping Approach in Systems Development",
+   "year": 1992,
+   "authors": "Preben Mogensen",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "Scandinavian Journal of Information Systems 4(1)",
+   "source_url": "https://aisel.aisnet.org/sjis/vol4/iss1/5/",
+   "idea_en": "Proposes 'provotypes': prototypes that provoke everyday work practice, exposing its problems and hidden assumptions so that users and developers can discuss what should change.",
+   "idea_zh": "提出“挑衅原型”：用原型去挑动日常工作实践，暴露其中的问题与未经审视的假设，让用户和开发者讨论应当改变什么。",
+   "lenses": [
+    "hci"
+   ],
+   "concept": "provotype",
+   "concept_zh": "挑衅原型",
+   "status": "peer-reviewed",
+   "paper": {
+    "doi": "10.7146/dpb.v21i412.6725",
+    "arxiv": "",
+    "venue": "Scandinavian Journal of Information Systems 4(1)",
+    "title": "Towards a Prototyping Approach in Systems Development",
+    "url": "https://doi.org/10.7146/dpb.v21i412.6725"
+   },
+   "images": [],
+   "verified": "page, crossref 2026-12-21",
+   "_check": {
+    "page_title": "\"TOWARDS A PROVOTYPING APPROACH IN SYSTEMS DEVELOPMENT\" by Preben Mogensen",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "friedman-1996-value-sensitive-design",
+   "title": "Value-sensitive design",
+   "year": 1996,
+   "authors": "Batya Friedman",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "interactions 3(6)",
+   "source_url": "",
+   "idea_en": "Friedman's short statement of value sensitive design: human values such as privacy, autonomy and fairness should be designed for from the start, not added later.",
+   "idea_zh": "Friedman 对价值敏感设计的简短阐述：隐私、自主、公平等人类价值应从一开始就被设计进去，而不是事后补上。",
+   "lenses": [
+    "hci"
+   ],
+   "concept": "value sensitive design",
+   "concept_zh": "价值敏感设计",
+   "paper": {
+    "doi": "10.1145/242485.242493",
+    "arxiv": "",
+    "venue": "interactions 3(6)",
+    "title": "Value-sensitive design",
+    "url": "https://doi.org/10.1145/242485.242493"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "mancini-2010-contravision-exploring-users-reactions",
+   "title": "Contravision: exploring users' reactions to futuristic technology",
+   "year": 2010,
+   "authors": "Clara Mancini, Yvonne Rogers, Arosha K. Bandara, Tony Coe et al.",
+   "field": "designfiction",
+   "sub": "vision",
+   "kind": "paper",
+   "venue": "CHI 2010",
+   "source_url": "",
+   "idea_en": "Shows people two matched films of the same future technology, one utopian and one dystopian, and finds that the pair draws out a wider range of reactions than one vision would.",
+   "idea_zh": "给人们看同一项未来技术的两部配对短片，一部乌托邦、一部恶托邦，发现成对呈现比单一愿景引出更广的反应。",
+   "lenses": [
+    "hci"
+   ],
+   "concept": "ContraVision",
+   "concept_zh": "对立愿景",
+   "paper": {
+    "doi": "10.1145/1753326.1753350",
+    "arxiv": "",
+    "venue": "CHI 2010",
+    "title": "Contravision: exploring users' reactions to futuristic technology",
+    "url": "https://doi.org/10.1145/1753326.1753350"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "gaver-2011-making-spaces-how-design",
+   "title": "Making spaces: how design workbooks work",
+   "year": 2011,
+   "authors": "William Gaver",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "CHI 2011",
+   "source_url": "",
+   "idea_en": "Gaver describes design workbooks: collections of sketches, fictional proposals and found images with which a studio opens up a design space and looks around it before choosing what to build.",
+   "idea_zh": "Gaver 介绍设计工作簿：草图、虚构提案与拾得图像的合集，设计工作室借此在决定做什么之前打开并探索设计空间。",
+   "lenses": [
+    "hci"
+   ],
+   "concept": "design workbook",
+   "concept_zh": "设计工作簿",
+   "paper": {
+    "doi": "10.1145/1978942.1979169",
+    "arxiv": "",
+    "venue": "CHI 2011",
+    "title": "Making spaces: how design workbooks work",
+    "url": "https://doi.org/10.1145/1978942.1979169"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "wong-2021-using-design-fiction-memos",
+   "title": "Using Design Fiction Memos to Analyze UX Professionals' Values Work Practices: A Case Study Bridging Ethnographic and Design Futuring Methods",
+   "year": 2021,
+   "authors": "Richmond Y. Wong",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "CHI 2021",
+   "source_url": "",
+   "idea_en": "Wong writes short design fictions as analytic memos while analysing interview data, so that ethnographic analysis and speculation about the future feed each other.",
+   "idea_zh": "Wong 在分析访谈资料时把简短的设计虚构当作分析备忘录来写，让民族志分析与对未来的思辨相互促进。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1145/3411764.3445709",
+    "arxiv": "",
+    "venue": "CHI 2021",
+    "title": "Using Design Fiction Memos to Analyze UX Professionals' Values Work Practices: A Case Study Bridging Ethnographic and Design Futuring Methods",
+    "url": "https://doi.org/10.1145/3411764.3445709"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "giaccardi-2016-thing-ethnography-doing-design",
+   "title": "Thing Ethnography: Doing Design Research with Non-Humans",
+   "year": 2016,
+   "authors": "Elisa Giaccardi, Nazli Cila, Chris Speed, Melissa Caldwell",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "DIS 2016",
+   "source_url": "",
+   "idea_en": "Fits everyday objects with cameras and sensors so that they act as co-ethnographers, showing patterns of use that human informants do not report.",
+   "idea_zh": "给日常物件装上相机与传感器，让它们充当“共同民族志者”，呈现人类受访者不会说出的使用模式。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1145/2901790.2901905",
+    "arxiv": "",
+    "venue": "DIS 2016",
+    "title": "Thing Ethnography: Doing Design Research with Non-Humans",
+    "url": "https://doi.org/10.1145/2901790.2901905"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "zimmerman-2007-research-through-design-as",
+   "title": "Research through design as a method for interaction design research in HCI",
+   "year": 2007,
+   "authors": "John Zimmerman, Jodi Forlizzi, Shelley Evenson",
+   "field": "speculative",
+   "sub": "theory",
+   "kind": "paper",
+   "venue": "CHI 2007",
+   "source_url": "",
+   "idea_en": "Brings Frayling's 'research through design' into HCI: designers make artefacts that propose a preferred state, and the artefacts and their making are a form of knowledge, judged by four criteria.",
+   "idea_zh": "把 Frayling 的“通过设计做研究”引入人机交互：设计者制作提出理想状态的物件，物件及其制作本身就是知识，并以四条标准评判。",
+   "lenses": [
+    "hci"
+   ],
+   "concept": "research through design",
+   "concept_zh": "通过设计做研究",
+   "paper": {
+    "doi": "10.1145/1240624.1240704",
+    "arxiv": "",
+    "venue": "CHI 2007",
+    "title": "Research through design as a method for interaction design research in HCI",
+    "url": "https://doi.org/10.1145/1240624.1240704"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "gaver-2012-annotated-portfolios",
+   "title": "Annotated portfolios",
+   "year": 2012,
+   "authors": "Bill Gaver, John Bowers",
+   "field": "speculative",
+   "sub": "theory",
+   "kind": "paper",
+   "venue": "interactions 19(4)",
+   "source_url": "",
+   "idea_en": "Proposes that research through design report its knowledge as a portfolio of designed artefacts with short annotations that say what they have in common and how they differ.",
+   "idea_zh": "主张通过设计做研究以“注释作品集”来报告知识：一组设计物件，配上简短注释，说明它们的共同点与差异。",
+   "lenses": [
+    "hci"
+   ],
+   "concept": "annotated portfolio",
+   "concept_zh": "注释作品集",
+   "paper": {
+    "doi": "10.1145/2212877.2212889",
+    "arxiv": "",
+    "venue": "interactions 19(4)",
+    "title": "Annotated portfolios",
+    "url": "https://doi.org/10.1145/2212877.2212889"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "odom-2016-from-research-prototype-research",
+   "title": "From Research Prototype to Research Product",
+   "year": 2016,
+   "authors": "William Odom, Ron Wakkary, Youn-kyung Lim, Audrey Desjardins, Bart Hengeveld, Richard Banks",
+   "field": "speculative",
+   "sub": "theory",
+   "kind": "paper",
+   "venue": "CHI 2016",
+   "source_url": "",
+   "idea_en": "Defines 'research products': finished, robust artefacts that people live with for months, so that research can study a possible future technology in everyday life rather than in a short trial.",
+   "idea_zh": "定义“研究产品”：完成度高、足够耐用、能让人们共同生活数月的物件，从而在日常生活中而非短期试用中研究一种可能的未来技术。",
+   "lenses": [
+    "hci"
+   ],
+   "concept": "research product",
+   "concept_zh": "研究产品",
+   "paper": {
+    "doi": "10.1145/2858036.2858447",
+    "arxiv": "",
+    "venue": "CHI 2016",
+    "title": "From Research Prototype to Research Product",
+    "url": "https://doi.org/10.1145/2858036.2858447"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "ratto-2011-critical-making-conceptual-material",
+   "title": "Critical Making: Conceptual and Material Studies in Technology and Social Life",
+   "year": 2011,
+   "authors": "Matt Ratto",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "paper",
+   "venue": "The Information Society 27(4)",
+   "source_url": "",
+   "idea_en": "Ratto names 'critical making': building things together, often with electronics, as a way of reflecting on technology and society, where the shared making is the inquiry.",
+   "idea_zh": "Ratto 提出“批判性制作”：一起动手做东西（常用电子元件），借此反思技术与社会，共同制作的过程本身就是探究。",
+   "concept": "critical making",
+   "concept_zh": "批判性制作",
+   "paper": {
+    "doi": "10.1080/01972243.2011.583819",
+    "arxiv": "",
+    "venue": "The Information Society 27(4)",
+    "title": "Critical Making: Conceptual and Material Studies in Technology and Social Life",
+    "url": "https://doi.org/10.1080/01972243.2011.583819"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "coulton-2019-more-than-human-centred",
+   "title": "More-Than Human Centred Design: Considering Other Things",
+   "year": 2019,
+   "authors": "Paul Coulton, Joseph Galen Lindley",
+   "field": "speculative",
+   "sub": "after",
+   "kind": "paper",
+   "venue": "The Design Journal 22(4)",
+   "source_url": "",
+   "idea_en": "Argues that design should account for non-human stakeholders, animals, ecosystems and machines, and offers speculative design as a way to do so.",
+   "idea_zh": "主张设计应顾及非人类的利益相关者：动物、生态系统与机器，并把思辨设计作为做到这一点的途径。",
+   "lenses": [
+    "ecology"
+   ],
+   "concept": "more-than-human design",
+   "concept_zh": "超越人类的设计",
+   "paper": {
+    "doi": "10.1080/14606925.2019.1614320",
+    "arxiv": "",
+    "venue": "The Design Journal 22(4)",
+    "title": "More-Than Human Centred Design: Considering Other Things",
+    "url": "https://doi.org/10.1080/14606925.2019.1614320"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "bjorgvinsson-2012-agonistic-participatory-design-working",
+   "title": "Agonistic participatory design: working with marginalised social movements",
+   "year": 2012,
+   "authors": "Erling Björgvinsson, Pelle Ehn, Per-Anders Hillgren",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "paper",
+   "venue": "CoDesign 8(2-3)",
+   "source_url": "",
+   "idea_en": "From Malmö's living labs: participatory design that stages lasting disagreement among groups, instead of seeking consensus, so that marginalised movements can prototype their own futures.",
+   "idea_zh": "来自马尔默的生活实验室：参与式设计不求共识，而是让群体之间持续的分歧得以展开，使边缘化的社会运动能为自己的未来做原型。",
+   "concept": "agonistic participatory design",
+   "concept_zh": "对抗式参与设计",
+   "paper": {
+    "doi": "10.1080/15710882.2012.672577",
+    "arxiv": "",
+    "venue": "CoDesign 8(2-3)",
+    "title": "Agonistic participatory design: working with marginalised social movements",
+    "url": "https://doi.org/10.1080/15710882.2012.672577"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "disalvo-2016-designing-speculative-civics",
+   "title": "Designing Speculative Civics",
+   "year": 2016,
+   "authors": "Carl DiSalvo, Tom Jenkins, Thomas Lodato",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "paper",
+   "venue": "CHI 2016",
+   "source_url": "",
+   "idea_en": "A series of research-through-design projects on possible future forms of civic life, which the authors sort into mediated, computed and proxied civics.",
+   "idea_zh": "一组关于未来公民生活可能形态的通过设计做研究项目，作者把它们归为中介的、计算的与代理的三种公民性。",
+   "lenses": [
+    "policy",
+    "hci"
+   ],
+   "concept": "speculative civics",
+   "concept_zh": "思辨公民学",
+   "paper": {
+    "doi": "10.1145/2858036.2858505",
+    "arxiv": "",
+    "venue": "CHI 2016",
+    "title": "Designing Speculative Civics",
+    "url": "https://doi.org/10.1145/2858036.2858505"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "smith-2016-design-anthropological-futures",
+   "title": "Design Anthropological Futures",
+   "year": 2016,
+   "authors": "Rachel Charlotte Smith, Kasper Tang Vangkilde, Mette Gislev Kjærsgaard, Ton Otto, Joachim Halse, Thomas Binder (eds.)",
+   "field": "speculative",
+   "sub": "theory",
+   "kind": "book",
+   "venue": "Bloomsbury (Routledge reissue 2020)",
+   "source_url": "",
+   "idea_en": "Anthropologists and designers on making futures with communities: interventions and rehearsals in present practice, not predictions.",
+   "idea_zh": "人类学家与设计师谈如何与社群一起造未来：在当下实践中介入与预演，而不是预测。",
+   "paper": {
+    "doi": "10.4324/9781003085188",
+    "arxiv": "",
+    "venue": "Bloomsbury (Routledge reissue 2020)",
+    "title": "Design Anthropological Futures",
+    "url": "https://doi.org/10.4324/9781003085188"
+   },
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "brey-2012-anticipatory-ethics-emerging-technologies",
+   "title": "Anticipatory Ethics for Emerging Technologies",
+   "year": 2012,
+   "authors": "Philip A. E. Brey",
+   "field": "theory",
+   "sub": "anticipation",
+   "kind": "paper",
+   "venue": "NanoEthics 6(1)",
+   "source_url": "",
+   "idea_en": "Brey proposes anticipatory technology ethics: ethical analysis of a technology while it is still emerging, at the levels of the technology, its artefacts and its applications, informed by foresight.",
+   "idea_zh": "Brey 提出预期性技术伦理：在技术仍在形成时，结合前瞻，从技术、器物与应用三个层面做伦理分析。",
+   "concept": "anticipatory technology ethics",
+   "concept_zh": "预期性技术伦理",
+   "paper": {
+    "doi": "10.1007/s11569-012-0141-7",
+    "arxiv": "",
+    "venue": "NanoEthics 6(1)",
+    "title": "Anticipatory Ethics for Emerging Technologies",
+    "url": "https://doi.org/10.1007/s11569-012-0141-7"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "ballon-2015-living-labs-concepts-tools",
+   "title": "Living labs: concepts, tools and cases",
+   "year": 2015,
+   "authors": "Pieter Ballon, Dimitri Schuurman",
+   "field": "methods",
+   "sub": "frameworks",
+   "kind": "paper",
+   "venue": "info 17(4)",
+   "source_url": "",
+   "idea_en": "Introduces a special issue on living labs: real-life settings where users, firms, researchers and public bodies co-create and test innovations.",
+   "idea_zh": "一期生活实验室专刊的导言：用户、企业、研究者与公共机构在真实生活场景中共同创造并测试创新。",
+   "concept": "living lab",
+   "concept_zh": "生活实验室",
+   "paper": {
+    "doi": "10.1108/info-04-2015-0024",
+    "arxiv": "",
+    "venue": "info 17(4)",
+    "title": "Living labs: concepts, tools and cases",
+    "url": "https://doi.org/10.1108/info-04-2015-0024"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "coulton-2016-games-as-speculative-design",
+   "title": "Games as Speculative Design: Allowing Players to Consider Alternate Presents and Plausible Futures",
+   "year": 2016,
+   "authors": "Paul Coulton, Dan Burnett, Adrian Gradinar",
+   "field": "experiential",
+   "sub": "games",
+   "kind": "paper",
+   "venue": "DRS 2016",
+   "source_url": "",
+   "idea_en": "Argues that games can be speculative design: players act inside an alternate present or a plausible future and meet its consequences through play.",
+   "idea_zh": "主张游戏可以是思辨设计：玩家在另类当下或可信的未来中行动，通过游玩遭遇它的后果。",
+   "lenses": [
+    "play"
+   ],
+   "paper": {
+    "doi": "10.21606/drs.2016.15",
+    "arxiv": "",
+    "venue": "DRS 2016",
+    "title": "Games as Speculative Design: Allowing Players to Consider Alternate Presents and Plausible Features",
+    "url": "https://doi.org/10.21606/drs.2016.15"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  }
+ ],
+ "people": [],
+ "events": [],
+ "concepts": [],
+ "distinctions": [],
+ "models": [],
+ "methods": [],
+ "qualities": [],
+ "meta": {},
+ "leads": [],
+ "dropped": []
+}

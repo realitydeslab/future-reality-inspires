@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Joachim of Fiore's three overlapping ages</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <rect class="sa" x="60" y="330" width="70" height="44" stroke-width="1.25" stroke-dasharray="5 4"/>
+  <rect class="fa" x="130" y="330" width="185" height="44"/><rect class="sa" x="130" y="330" width="185" height="44" stroke-width="1.5"/>
+  <text x="222.5" y="349" text-anchor="middle" class="t-a" data-en="Age of the Father" data-zh="圣父的时代">Age of the Father</text>
+  <text x="222.5" y="366" text-anchor="middle" class="t-s" data-en="law · the married" data-zh="律法 · 婚配者">law · the married</text>
+  <rect class="sb" x="235" y="250" width="80" height="44" stroke-width="1.25" stroke-dasharray="5 4"/>
+  <rect class="fb" x="315" y="250" width="225" height="44"/><rect class="sb" x="315" y="250" width="225" height="44" stroke-width="1.5"/>
+  <text x="427.5" y="269" text-anchor="middle" class="t-b" data-en="Age of the Son" data-zh="圣子的时代">Age of the Son</text>
+  <text x="427.5" y="286" text-anchor="middle" class="t-s" data-en="grace · the clergy" data-zh="恩典 · 圣职者">grace · the clergy</text>
+  <rect class="sc" x="420" y="170" width="120" height="44" stroke-width="1.25" stroke-dasharray="5 4"/>
+  <rect class="fc" x="540" y="170" width="205" height="44"/>
+  <path class="sc" d="M745 170H540V214H745" stroke-width="1.5"/>
+  <path class="sc" d="M739 192.0H761" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="642.5" y="189" text-anchor="middle" class="t-c" data-en="Age of the Spirit" data-zh="圣灵的时代">Age of the Spirit</text>
+  <text x="642.5" y="206" text-anchor="middle" class="t-s" data-en="freedom · the monks" data-zh="自由 · 修道者">freedom · the monks</text>
+  <path class="ln" d="M50 410H770" marker-end="url(#arr)"/>
+  <path class="ln" d="M60 404V416"/>
+  <text x="60" y="436" text-anchor="middle" class="t-s" data-en="Adam" data-zh="亚当">Adam</text>
+  <path class="ln" d="M130 404V416"/>
+  <text x="130" y="436" text-anchor="middle" class="t-s" data-en="Abraham" data-zh="亚伯拉罕">Abraham</text>
+  <path class="ln" d="M235 404V416"/>
+  <text x="235" y="436" text-anchor="middle" class="t-s" data-en="Uzziah" data-zh="乌西雅">Uzziah</text>
+  <path class="ln" d="M315 404V416"/>
+  <text x="315" y="436" text-anchor="middle" class="t-s" data-en="Christ" data-zh="基督">Christ</text>
+  <path class="ln" d="M420 404V416"/>
+  <text x="420" y="436" text-anchor="middle" class="t-s" data-en="Benedict" data-zh="本笃">Benedict</text>
+  <path class="ln" d="M540 404V416"/>
+  <text x="540" y="436" text-anchor="middle" class="t-s" data-en="1260" data-zh="1260">1260</text>
+  <text x="540" y="454" text-anchor="middle" class="t-s" data-en="(followers’ date)" data-zh="（追随者所定）">(followers’ date)</text>
+  <rect class="ln-dash" x="60" y="70" width="34" height="16"/>
+  <text x="104" y="83" data-en="germinating: the root" data-zh="萌发：根">germinating: the root</text>
+  <rect class="f0" x="60" y="100" width="34" height="16" fill-opacity="1"/><rect class="ln" x="60" y="100" width="34" height="16"/>
+  <text x="104" y="113" data-en="flowering" data-zh="开花：兴盛">flowering</text>
+  <text x="40" y="482" class="t-s" data-en="schematic; time not to scale" data-zh="示意；时间不按比例">schematic; time not to scale</text>
+  <text x="760" y="482" text-anchor="end" class="t-s" data-en="after Joachim of Fiore (c. 1200), as read by Reeves and McGinn" data-zh="据约阿希姆（约 1200）重绘，参 Reeves 与 McGinn 的解读">after Joachim of Fiore (c. 1200), as read by Reeves and McGinn</text>
+</svg>

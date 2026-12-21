@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Long-term nuclear waste warnings: a message meant to last 10,000 years, twice the age of writing, layered in four levels from 'something man-made is here' to detailed records</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="ln" d="M60 150H750" marker-end="url(#arr)"/>
+  <rect class="f0" x="122" y="114" width="208" height="30" rx="3"/>
+  <rect class="fb" x="330" y="114" width="400" height="30" rx="3"/>
+  <path class="ln" d="M330 110V160" stroke-width="2.5"/>
+  <text x="226" y="134" text-anchor="middle" class="t-s" data-en="writing so far: c. 5,200 years" data-zh="迄今的文字：约 5200 年">writing so far: c. 5,200 years</text>
+  <text x="530" y="134" text-anchor="middle" class="t-b" data-en="the warning must last: 10,000 years" data-zh="警示须持续：一万年">the warning must last: 10,000 years</text>
+  <text x="330" y="174" text-anchor="middle" font-weight="600" data-en="now" data-zh="现在">now</text>
+  <path class="ln-soft" d="M130 146V156"/>
+  <text x="130" y="174" text-anchor="middle" class="t-s" data-en="−5,000" data-zh="−5,000">−5,000</text>
+  <path class="ln-soft" d="M530 146V156"/>
+  <text x="530" y="174" text-anchor="middle" class="t-s" data-en="+5,000" data-zh="+5,000">+5,000</text>
+  <path class="ln-soft" d="M730 146V156"/>
+  <text x="730" y="174" text-anchor="middle" class="t-s" data-en="+10,000" data-zh="+10,000">+10,000</text>
+  <text x="744" y="196" text-anchor="end" class="t-s" data-en="years" data-zh="年">years</text>
+  <path class="sd" d="M332 108C344 86 382 86 394 108M398 108C410 86 448 86 460 108M464 108C476 86 514 86 526 108M530 108C542 86 580 86 592 108M596 108C608 86 646 86 658 108M662 108C674 86 712 86 724 108" stroke-width="1.5"/>
+  <text x="545" y="64" text-anchor="middle" class="t-d" data-en="atomic priesthood: retell it, generation by generation" data-zh="原子祭司团：一代一代地复述警示">atomic priesthood: retell it, generation by generation</text>
+  <circle class="fb" cx="190" cy="345" r="112"/>
+  <circle class="fb" cx="190" cy="345" r="84"/>
+  <circle class="fb" cx="190" cy="345" r="56"/>
+  <circle class="fb" cx="190" cy="345" r="28"/>
+  <circle class="ln-soft" cx="190" cy="345" r="112"/><circle class="ln-soft" cx="190" cy="345" r="84"/><circle class="ln-soft" cx="190" cy="345" r="56"/><circle class="ln-soft" cx="190" cy="345" r="28"/>
+  <text x="330" y="252" text-anchor="start" font-size="14" data-en="Level I · rudimentary" data-zh="第一级 · 最粗浅">Level I · rudimentary</text>
+  <text x="330" y="270" text-anchor="start" class="t-s" data-en="“something man-made is here”" data-zh="“这里有人造之物”">“something man-made is here”</text>
+  <text x="330" y="308" text-anchor="start" font-size="14" data-en="Level II · cautionary" data-zh="第二级 · 警戒">Level II · cautionary</text>
+  <text x="330" y="326" text-anchor="start" class="t-s" data-en="“… and it is dangerous”" data-zh="“……而且它很危险”">“… and it is dangerous”</text>
+  <text x="330" y="364" text-anchor="start" font-size="14" data-en="Level III · basic" data-zh="第三级 · 基本">Level III · basic</text>
+  <text x="330" y="382" text-anchor="start" class="t-s" data-en="what, why, when, where, who, how" data-zh="什么、为何、何时、何地、何人、如何">what, why, when, where, who, how</text>
+  <text x="330" y="420" text-anchor="start" font-size="14" data-en="Level IV · complex" data-zh="第四级 · 复杂">Level IV · complex</text>
+  <text x="330" y="438" text-anchor="start" class="t-s" data-en="detailed records, maps, diagrams" data-zh="详细的记录、地图与图表">detailed records, maps, diagrams</text>
+  <text x="288" y="350" text-anchor="middle" class="t-b" data-en="I" data-zh="I">I</text>
+  <text x="260" y="350" text-anchor="middle" class="t-b" data-en="II" data-zh="II">II</text>
+  <text x="232" y="350" text-anchor="middle" class="t-b" data-en="III" data-zh="III">III</text>
+  <text x="190" y="350" text-anchor="middle" class="t-b" data-en="IV" data-zh="IV">IV</text>
+  <text x="740" y="476" text-anchor="end" class="t-s" data-en="after the Sandia WIPP marker panels (Trauth et al. 1993) and Sebeok 1984" data-zh="据桑迪亚 WIPP 标志专家组（Trauth 等 1993）与 Sebeok（1984）绘制">after the Sandia WIPP marker panels (Trauth et al. 1993) and Sebeok 1984</text>
+</svg>

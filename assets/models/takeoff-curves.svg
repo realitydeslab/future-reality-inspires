@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Takeoff: fast, slow, or not at all</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="ln" d="M70 420H740" marker-end="url(#arr)"/>
+  <path class="ln" d="M70 420V50" marker-end="url(#arr)"/>
+  <text x="740" y="446" text-anchor="end" class="t-s" data-en="time" data-zh="时间">time</text>
+  <text x="84" y="64" text-anchor="start" class="t-s" data-en="capability and impact" data-zh="能力与影响">capability and impact</text>
+  <path class="ln-dash" d="M70 290H700"/>
+  <text x="92" y="282" text-anchor="start" class="t-s" data-en="roughly human level" data-zh="大约人类水平">roughly human level</text>
+  <path class="sb" d="M80 400C260 398 380 392 430 372C450 362 462 300 470 200C476 130 480 100 486 74"/>
+  <path class="sa" d="M80 404C250 400 360 370 440 320C520 270 590 170 640 76"/>
+  <path class="sc" d="M80 408C280 400 420 370 560 330C620 314 680 300 740 288"/>
+  <text x="462" y="94" text-anchor="end" class="t-b" data-en="fast takeoff" data-zh="快速起飞">fast takeoff</text>
+  <text x="462" y="114" text-anchor="end" class="t-s" data-en="Good 1965; Bostrom 2014" data-zh="Good（1965）；Bostrom（2014）">Good 1965; Bostrom 2014</text>
+  <text x="652" y="94" text-anchor="start" class="t-a" data-en="slow takeoff" data-zh="缓慢起飞">slow takeoff</text>
+  <text x="652" y="114" text-anchor="start" class="t-s" data-en="Christiano 2018" data-zh="Christiano（2018）">Christiano 2018</text>
+  <text x="600" y="362" text-anchor="middle" class="t-c" data-en="normal technology" data-zh="正常技术">normal technology</text>
+  <text x="600" y="382" text-anchor="middle" class="t-s" data-en="Narayanan &amp; Kapoor 2025" data-zh="Narayanan 与 Kapoor（2025）">Narayanan &amp; Kapoor 2025</text>
+  <text x="776" y="476" text-anchor="end" class="t-s" data-en="schematic: three positions, not a forecast" data-zh="示意：三种立场，并非预测">schematic: three positions, not a forecast</text>
+</svg>

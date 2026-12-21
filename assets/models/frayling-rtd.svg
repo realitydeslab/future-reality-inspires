@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Research into, through and for design</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <!-- row 1: into -->
+  <text x="40" y="122" text-anchor="start" class="t-a" data-en="Research into" data-zh="关于设计的研究">Research into</text>
+  <text x="40" y="142" text-anchor="start" class="t-s" data-en="design as its object" data-zh="以设计为对象">design as its object</text>
+  <circle class="fa" cx="290" cy="126" r="34"/><circle class="sa" cx="290" cy="126" r="34"/>
+  <text x="290" y="131" text-anchor="middle" class="t-s" data-en="research" data-zh="研究">research</text>
+  <circle class="f0" cx="470" cy="126" r="34"/><circle class="ln" cx="470" cy="126" r="34"/>
+  <text x="470" y="131" text-anchor="middle" class="t-s" data-en="design" data-zh="设计">design</text>
+  <path class="ln" d="M326 126H430" marker-end="url(#arr)"/>
+  <text x="378" y="114" text-anchor="middle" class="t-s" data-en="studies" data-zh="研究它">studies</text>
+  <text x="560" y="118" text-anchor="start" class="t-s" data-en="history; aesthetic and" data-zh="历史、审美与感知、">history; aesthetic and</text>
+  <text x="560" y="136" text-anchor="start" class="t-s" data-en="perceptual research; theory" data-zh="设计理论">perceptual research; theory</text>
+  <path class="ln-soft" d="M40 186H760"/>
+  <!-- row 2: through -->
+  <text x="40" y="242" text-anchor="start" class="t-b" data-en="Research through" data-zh="通过设计的研究">Research through</text>
+  <text x="40" y="262" text-anchor="start" class="t-s" data-en="design as its method" data-zh="以设计为方法">design as its method</text>
+  <circle class="f0" cx="380" cy="246" r="34"/><circle class="ln" cx="380" cy="246" r="34"/>
+  <text x="380" y="236" text-anchor="middle" class="t-s" data-en="design" data-zh="设计">design</text>
+  <path class="sb" d="M240 252H490" marker-end="url(#arr)"/>
+  <circle class="dot" cx="240" cy="252" r="4"/>
+  <text x="240" y="238" text-anchor="middle" class="t-s" data-en="research" data-zh="研究">research</text>
+  <text x="490" y="238" text-anchor="middle" class="t-s" data-en="knowledge" data-zh="知识">knowledge</text>
+  <text x="560" y="238" text-anchor="start" class="t-s" data-en="materials, development" data-zh="材料研究、开发工作、">materials, development</text>
+  <text x="560" y="256" text-anchor="start" class="t-s" data-en="work, action research" data-zh="行动研究">work, action research</text>
+  <text x="560" y="274" text-anchor="start" class="t-s" data-en="with a research diary" data-zh="（配研究日志）">with a research diary</text>
+  <path class="ln-soft" d="M40 306H760"/>
+  <!-- row 3: for -->
+  <text x="40" y="362" text-anchor="start" class="t-c" data-en="Research for" data-zh="为了设计的研究">Research for</text>
+  <text x="40" y="382" text-anchor="start" class="t-s" data-en="design as its end" data-zh="以设计为目的">design as its end</text>
+  <circle class="fc" cx="262" cy="366" r="32"/><circle class="sc" cx="262" cy="366" r="32"/>
+  <text x="262" y="371" text-anchor="middle" class="t-s" data-en="research" data-zh="研究">research</text>
+  <circle class="f0" cx="380" cy="366" r="34"/><circle class="ln" cx="380" cy="366" r="34"/>
+  <text x="380" y="371" text-anchor="middle" class="t-s" data-en="design" data-zh="设计">design</text>
+  <rect class="fc" x="460" y="344" width="44" height="44" rx="3"/><rect class="sc" x="460" y="344" width="44" height="44" rx="3"/>
+  <path class="ln" d="M296 366H342" marker-end="url(#arr)"/>
+  <path class="ln" d="M416 366H456" marker-end="url(#arr)"/>
+  <text x="482" y="408" text-anchor="middle" class="t-s" data-en="artefact" data-zh="作品">artefact</text>
+  <text x="560" y="358" text-anchor="start" class="t-s" data-en="thinking embodied in the" data-zh="思考体现在作品里；">thinking embodied in the</text>
+  <text x="560" y="376" text-anchor="start" class="t-s" data-en="artefact; research with a" data-zh="小写 r 的“研究”">artefact; research with a</text>
+  <text x="560" y="394" text-anchor="start" class="t-s" data-en="small r" data-zh="（收集参考）">small r</text>
+  <text x="776" y="474" text-anchor="end" class="t-s" data-en="after Frayling 1993" data-zh="据 Frayling（1993）绘制">after Frayling 1993</text>
+</svg>

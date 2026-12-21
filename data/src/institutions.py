@@ -441,8 +441,7 @@ ORGS = [
    "Consumer-trend agency founded in Amsterdam in 2002 by Reinier Evers; publishes trend briefings and a database of innovations.", "2002 年由 Reinier Evers 在阿姆斯特丹创办的消费趋势机构，发布趋势简报与创新数据库。", people="Reinier Evers", founded=2002),
  O("future-laboratory", "The Future Laboratory", "company", ["institutions"], "London", "伦敦", "https://www.thefuturelaboratory.com/",
    "Trend forecasting and strategic foresight consultancy launched in 2000, publisher of LS:N Global.", "2000 年创立的趋势预测与战略前瞻咨询公司，出版 LS:N Global。", founded=2000),
- O("changeist", "Changeist", "studio", ["institutions", "designfiction"], "Amsterdam", "阿姆斯特丹", "https://www.changeist.com/",
-   "Scott Smith and Susan Cox-Smith's futures practice, known for Thingclash and its critique of 'flat-pack futures'.", "Scott Smith 与 Susan Cox-Smith 的未来实践，以 Thingclash 和对“扁平组装式未来”的批评著称。", people="Scott Smith, Susan Cox-Smith"),
+ # changeist: one record, in designfiction.py
  O("ngfs", "Network for Greening the Financial System (NGFS)", "community", ["institutions", "planetary"], "Paris (secretariat at the Banque de France)", "巴黎（秘书处设于法兰西银行）", "https://www.ngfs.net/",
    "Network of central banks and supervisors, founded in 2017, which publishes climate scenarios for the financial system.", "央行与监管机构网络，2017 年成立，为金融体系发布气候情景。", founded=2017),
  O("csiro-futures", "CSIRO Futures", "government", ["institutions"], "Canberra", "堪培拉", "https://www.csiro.au/en/work-with-us/services/consultancy-strategic-advice-services/csiro-futures",

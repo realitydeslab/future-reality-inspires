@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Daniel's four kingdoms and their readings</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <text x="220.0" y="70" text-anchor="middle" class="t-s" data-en="first" data-zh="第一国">first</text>
+  <text x="330.0" y="70" text-anchor="middle" class="t-s" data-en="second" data-zh="第二国">second</text>
+  <text x="440.0" y="70" text-anchor="middle" class="t-s" data-en="third" data-zh="第三国">third</text>
+  <text x="550.0" y="70" text-anchor="middle" class="t-s" data-en="fourth" data-zh="第四国">fourth</text>
+  <text x="697.0" y="70" text-anchor="middle" class="t-s" data-en="then" data-zh="其后">then</text>
+  <text x="158" y="123.0" text-anchor="end" class="t-s" data-en="Daniel 2: statue" data-zh="《但以理书》2：像">Daniel 2: statue</text>
+  <rect class="f0" x="170" y="92" width="100" height="52" rx="6"/><rect class="ln" x="170" y="92" width="100" height="52" rx="6"/>
+  <text x="220.0" y="123.0" text-anchor="middle" data-en="gold" data-zh="金">gold</text>
+  <rect class="f0" x="280" y="92" width="100" height="52" rx="6"/><rect class="ln" x="280" y="92" width="100" height="52" rx="6"/>
+  <text x="330.0" y="123.0" text-anchor="middle" data-en="silver" data-zh="银">silver</text>
+  <rect class="f0" x="390" y="92" width="100" height="52" rx="6"/><rect class="ln" x="390" y="92" width="100" height="52" rx="6"/>
+  <text x="440.0" y="123.0" text-anchor="middle" data-en="bronze" data-zh="铜">bronze</text>
+  <rect class="f0" x="500" y="92" width="100" height="52" rx="6"/><rect class="ln" x="500" y="92" width="100" height="52" rx="6"/>
+  <text x="550.0" y="114" text-anchor="middle" data-en="iron" data-zh="铁">iron</text>
+  <text x="550.0" y="132" text-anchor="middle" class="t-s" data-en="and clay feet" data-zh="脚半铁半泥">and clay feet</text>
+  <path class="ln-soft" d="M270 118.0H280"/>
+  <path class="ln-soft" d="M380 118.0H390"/>
+  <path class="ln-soft" d="M490 118.0H500"/>
+  <rect class="fc" x="628" y="92" width="138" height="52" rx="6"/><rect class="sc" x="628" y="92" width="138" height="52" rx="6" stroke-width="1.25"/>
+  <text x="697.0" y="114" text-anchor="middle" class="t-c" data-en="stone" data-zh="一块石头">stone</text>
+  <text x="697.0" y="132" text-anchor="middle" class="t-s" data-en="becomes a mountain" data-zh="变成大山">becomes a mountain</text>
+  <path class="ln" d="M602 118.0H624" marker-end="url(#arr)"/>
+  <text x="158" y="193.0" text-anchor="end" class="t-s" data-en="Daniel 7: beasts" data-zh="《但以理书》7：兽">Daniel 7: beasts</text>
+  <rect class="f0" x="170" y="162" width="100" height="52" rx="6"/><rect class="ln" x="170" y="162" width="100" height="52" rx="6"/>
+  <text x="220.0" y="193.0" text-anchor="middle" data-en="lion" data-zh="狮">lion</text>
+  <rect class="f0" x="280" y="162" width="100" height="52" rx="6"/><rect class="ln" x="280" y="162" width="100" height="52" rx="6"/>
+  <text x="330.0" y="193.0" text-anchor="middle" data-en="bear" data-zh="熊">bear</text>
+  <rect class="f0" x="390" y="162" width="100" height="52" rx="6"/><rect class="ln" x="390" y="162" width="100" height="52" rx="6"/>
+  <text x="440.0" y="193.0" text-anchor="middle" data-en="leopard" data-zh="豹">leopard</text>
+  <rect class="f0" x="500" y="162" width="100" height="52" rx="6"/><rect class="ln" x="500" y="162" width="100" height="52" rx="6"/>
+  <text x="550.0" y="184" text-anchor="middle" data-en="fourth beast" data-zh="第四兽">fourth beast</text>
+  <text x="550.0" y="202" text-anchor="middle" class="t-s" data-en="ten horns" data-zh="十角">ten horns</text>
+  <path class="ln-soft" d="M270 188.0H280"/>
+  <path class="ln-soft" d="M380 188.0H390"/>
+  <path class="ln-soft" d="M490 188.0H500"/>
+  <rect class="fc" x="628" y="162" width="138" height="52" rx="6"/><rect class="sc" x="628" y="162" width="138" height="52" rx="6" stroke-width="1.25"/>
+  <text x="697.0" y="184" text-anchor="middle" class="t-c" data-en="kingdom" data-zh="一国">kingdom</text>
+  <text x="697.0" y="202" text-anchor="middle" class="t-s" data-en="never destroyed" data-zh="永不败坏">never destroyed</text>
+  <path class="ln" d="M602 188.0H624" marker-end="url(#arr)"/>
+  <text x="158" y="293.0" text-anchor="end" class="t-s" data-en="critical reading" data-zh="现代批判读法">critical reading</text>
+  <rect class="fa" x="170" y="262" width="100" height="52" rx="6"/><rect class="sa" x="170" y="262" width="100" height="52" rx="6" stroke-width="1.25"/>
+  <text x="220.0" y="293.0" text-anchor="middle" class="t-a" data-en="Babylon" data-zh="巴比伦">Babylon</text>
+  <rect class="fa" x="280" y="262" width="100" height="52" rx="6"/><rect class="sa" x="280" y="262" width="100" height="52" rx="6" stroke-width="1.25"/>
+  <text x="330.0" y="293.0" text-anchor="middle" class="t-a" data-en="Media" data-zh="米底">Media</text>
+  <rect class="fa" x="390" y="262" width="100" height="52" rx="6"/><rect class="sa" x="390" y="262" width="100" height="52" rx="6" stroke-width="1.25"/>
+  <text x="440.0" y="293.0" text-anchor="middle" class="t-a" data-en="Persia" data-zh="波斯">Persia</text>
+  <rect class="fa" x="500" y="262" width="100" height="52" rx="6"/><rect class="sa" x="500" y="262" width="100" height="52" rx="6" stroke-width="1.25"/>
+  <text x="550.0" y="284" text-anchor="middle" class="t-a" data-en="Greece" data-zh="希腊">Greece</text>
+  <text x="550.0" y="302" text-anchor="middle" class="t-s" data-en="Seleucids" data-zh="塞琉古王朝">Seleucids</text>
+  <path class="ln-soft" d="M270 288.0H280"/>
+  <path class="ln-soft" d="M380 288.0H390"/>
+  <path class="ln-soft" d="M490 288.0H500"/>
+  <text x="158" y="363.0" text-anchor="end" class="t-s" data-en="traditional reading" data-zh="传统读法（哲罗姆）">traditional reading</text>
+  <rect class="fb" x="170" y="332" width="100" height="52" rx="6"/><rect class="sb" x="170" y="332" width="100" height="52" rx="6" stroke-width="1.25"/>
+  <text x="220.0" y="363.0" text-anchor="middle" class="t-b" data-en="Babylon" data-zh="巴比伦">Babylon</text>
+  <rect class="fb" x="280" y="332" width="100" height="52" rx="6"/><rect class="sb" x="280" y="332" width="100" height="52" rx="6" stroke-width="1.25"/>
+  <text x="330.0" y="363.0" text-anchor="middle" class="t-b" data-en="Persia" data-zh="波斯">Persia</text>
+  <rect class="fb" x="390" y="332" width="100" height="52" rx="6"/><rect class="sb" x="390" y="332" width="100" height="52" rx="6" stroke-width="1.25"/>
+  <text x="440.0" y="363.0" text-anchor="middle" class="t-b" data-en="Macedonia" data-zh="马其顿">Macedonia</text>
+  <rect class="fb" x="500" y="332" width="100" height="52" rx="6"/><rect class="sb" x="500" y="332" width="100" height="52" rx="6" stroke-width="1.25"/>
+  <text x="550.0" y="363.0" text-anchor="middle" class="t-b" data-en="Rome" data-zh="罗马">Rome</text>
+  <path class="ln-soft" d="M270 358.0H280"/>
+  <path class="ln-soft" d="M380 358.0H390"/>
+  <path class="ln-soft" d="M490 358.0H500"/>
+  <path class="ln-dash" d="M40 240H760"/>
+  <text x="40" y="232" text-anchor="start" class="t-s" data-en="the text" data-zh="文本">the text</text>
+  <text x="40" y="258" text-anchor="start" class="t-s" data-en="who the kingdoms are" data-zh="四国指谁">who the kingdoms are</text>
+  <path class="sb" d="M602 358.0H624" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+  <text x="697.0" y="350.0" text-anchor="middle" class="t-b" data-en="Franks, Germans" data-zh="法兰克、日耳曼">Franks, Germans</text>
+  <text x="697.0" y="370.0" text-anchor="middle" class="t-s" data-en="translatio imperii" data-zh="帝国转移">translatio imperii</text>
+  <text x="40" y="428" text-anchor="start" class="t-s" data-en="The critical reading fits a book finished c. 164 BCE under Antiochus IV;" data-zh="批判读法对应约公元前 164 年安条克四世治下成书的背景；">The critical reading fits a book finished c. 164 BCE under Antiochus IV;</text>
+  <text x="40" y="448" text-anchor="start" class="t-s" data-en="the traditional one kept the fourth kingdom open into later empires." data-zh="传统读法则让“第四国”一直延伸到后来的帝国。">the traditional one kept the fourth kingdom open into later empires.</text>
+  <text x="760" y="482" text-anchor="end" class="t-s" data-en="after Daniel 2 and 7; Jerome; Otto of Freising" data-zh="据《但以理书》2、7 章，哲罗姆，弗赖辛的奥托重绘">after Daniel 2 and 7; Jerome; Otto of Freising</text>
+</svg>

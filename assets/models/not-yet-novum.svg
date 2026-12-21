@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Bloch's Not-Yet: the Not-Yet-Conscious and the Not-Yet-Become meet at the Front, where the Novum can appear, towards the Ultimum</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="ln" d="M60 420H744" marker-end="url(#arr)"/>
+  <path class="sd" d="M80 130C200 150 300 200 400 240"/>
+  <path class="sc" d="M80 350C200 330 300 280 400 240"/>
+  <path class="ln" d="M400 90V390" stroke-width="2.5"/>
+  <circle cx="400" cy="240" r="6" class="dot"/>
+  <path class="ln" d="M406 240H560" marker-end="url(#arr)"/>
+  <circle class="fb" cx="595" cy="240" r="34"/><circle class="sb" cx="595" cy="240" r="34"/>
+  <path class="ln-dash" d="M632 240H690"/>
+  <path class="ln-dash" d="M690 112V390"/>
+  <path class="ln-dash" d="M150 70C220 60 300 62 340 74" stroke-dasharray="2 5"/>
+  <text x="744" y="446" text-anchor="end" class="t-s" data-en="time" data-zh="时间">time</text>
+  <text x="110" y="112" text-anchor="start" class="t-d" data-en="Not-Yet-Conscious" data-zh="尚未意识到的">Not-Yet-Conscious</text>
+  <text x="110" y="130" text-anchor="start" class="t-s" data-en="in us: daydreams, wishes" data-zh="在人身上：白日梦、愿望">in us: daydreams, wishes</text>
+  <text x="110" y="384" text-anchor="start" class="t-c" data-en="Not-Yet-Become" data-zh="尚未形成的">Not-Yet-Become</text>
+  <text x="110" y="402" text-anchor="start" class="t-s" data-en="in the world: real possibility" data-zh="在世界中：真实的可能性">in the world: real possibility</text>
+  <text x="400" y="80" text-anchor="middle" class="t-h" data-en="Front" data-zh="前线">Front</text>
+  <text x="470" y="228" text-anchor="middle" class="t-s" data-en="hope" data-zh="希望">hope</text>
+  <text x="595" y="245" text-anchor="middle" class="t-b" data-en="Novum" data-zh="新事物">Novum</text>
+  <text x="595" y="296" text-anchor="middle" class="t-s" data-en="the qualitatively new" data-zh="质上全新之物">the qualitatively new</text>
+  <text x="690" y="80" text-anchor="middle" class="t-h" data-en="Ultimum" data-zh="终极（Ultimum）">Ultimum</text>
+  <text x="690" y="100" text-anchor="middle" class="t-s" data-en="on the horizon" data-zh="在视域上">on the horizon</text>
+  <text x="245" y="52" text-anchor="middle" class="t-s" data-en="abstract utopia: a wish with no hold on the world" data-zh="抽象的乌托邦：与世界无涉的愿望">abstract utopia: a wish with no hold on the world</text>
+  <text x="470" y="330" text-anchor="middle" class="t-s" data-en="concrete utopia:" data-zh="具体的乌托邦：">concrete utopia:</text>
+  <text x="470" y="348" text-anchor="middle" class="t-s" data-en="hope that follows" data-zh="顺着世界中">hope that follows</text>
+  <text x="470" y="366" text-anchor="middle" class="t-s" data-en="real tendencies" data-zh="真实趋势的希望">real tendencies</text>
+  <text x="60" y="476" text-anchor="start" class="t-s" data-en="schematic, after Bloch, The Principle of Hope (1954–59)" data-zh="示意，据 Bloch《希望的原理》（1954–1959）">schematic, after Bloch, The Principle of Hope (1954–59)</text>
+</svg>

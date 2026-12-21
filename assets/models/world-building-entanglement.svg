@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Design fiction as world building: artefacts at different scales as entry points into one world</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <rect class="fa" x="80" y="80" width="330" height="320"/><rect class="sa" x="80" y="80" width="330" height="320"/>
+  <rect class="fc" x="80" y="190" width="210" height="210"/><rect class="sc" x="80" y="190" width="210" height="210"/>
+  <rect class="fb" x="80" y="300" width="100" height="100"/><rect class="sb" x="80" y="300" width="100" height="100"/>
+  <text x="130" y="340" text-anchor="middle" class="t-b" data-en="object" data-zh="物件">object</text>
+  <text x="130" y="358" text-anchor="middle" class="t-s" data-en="a device" data-zh="一台装置">a device</text>
+  <text x="235" y="226" text-anchor="middle" class="t-c" data-en="media" data-zh="媒介">media</text>
+  <text x="235" y="244" text-anchor="middle" class="t-s" data-en="a video, a comic" data-zh="视频、漫画">a video, a comic</text>
+  <text x="350" y="116" text-anchor="middle" class="t-a" data-en="systems" data-zh="制度与系统">systems</text>
+  <text x="350" y="134" text-anchor="middle" class="t-s" data-en="a law, an SDK" data-zh="法规、开发包">a law, an SDK</text>
+  <!-- entry points -->
+  <path class="ln" d="M130 452V386" marker-end="url(#arr)"/>
+  <path class="ln" d="M235 452V280" marker-end="url(#arr)"/>
+  <path class="ln" d="M350 452V170" marker-end="url(#arr)"/>
+  <path class="ln-dash" d="M130 456H350"/>
+  <text x="240" y="476" text-anchor="middle" class="t-s" data-en="entry points, each navigable to the others" data-zh="入口：彼此之间都可往来">entry points, each navigable to the others</text>
+  <!-- scale -->
+  <text x="80" y="68" text-anchor="start" class="t-s" data-en="nested scales, like powers of ten" data-zh="层层嵌套的尺度，如十的幂次">nested scales, like powers of ten</text>
+  <!-- reading -->
+  <text x="470" y="190" text-anchor="start" class="t-h" data-en="one fictional world," data-zh="一个虚构的世界，">one fictional world,</text>
+  <text x="470" y="214" text-anchor="start" class="t-h" data-en="seen at different scales" data-zh="在不同尺度上被看见">seen at different scales</text>
+  <text x="470" y="252" text-anchor="start" class="t-s" data-en="each artefact is a view of the world" data-zh="每件制品都是这个世界的一个视角">each artefact is a view of the world</text>
+  <text x="470" y="272" text-anchor="start" class="t-s" data-en="and a way into it" data-zh="也是进入它的一个入口">and a way into it</text>
+  <text x="470" y="310" text-anchor="start" class="t-s" data-en="a world, not a story:" data-zh="是世界，而非故事：">a world, not a story:</text>
+  <text x="470" y="330" text-anchor="start" class="t-s" data-en="no narrative is required" data-zh="不一定需要叙事">no narrative is required</text>
+  <text x="776" y="40" text-anchor="end" class="t-s" data-en="after Coulton, Lindley, Sturdee &amp; Stead 2017" data-zh="据 Coulton、Lindley、Sturdee 与 Stead（2017）绘制">after Coulton, Lindley, Sturdee &amp; Stead 2017</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Heritage futures: present heritage practices take what the past left and decide which futures to make, by keeping, letting change or letting go</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="ln" d="M60 300H744" marker-end="url(#arr)"/>
+  <text x="744" y="324" text-anchor="end" class="t-s" data-en="time" data-zh="时间">time</text>
+  <g class="dot"><circle cx="80" cy="110" r="4"/><circle cx="110" cy="150" r="4"/><circle cx="90" cy="200" r="4"/><circle cx="130" cy="230" r="4"/><circle cx="150" cy="120" r="4"/><circle cx="170" cy="180" r="4"/><circle cx="120" cy="260" r="4"/><circle cx="180" cy="250" r="4"/><circle cx="200" cy="140" r="4"/><circle cx="200" cy="210" r="4"/><circle cx="160" cy="90" r="4"/><circle cx="85" cy="250" r="4"/></g>
+  <text x="140" y="60" text-anchor="middle" class="t-h" data-en="what the past left" data-zh="过去留下的">what the past left</text>
+  <text x="140" y="284" text-anchor="middle" class="t-s" data-en="objects, sites, species, languages" data-zh="物件、遗址、物种、语言">objects, sites, species, languages</text>
+  <rect class="f0" x="290" y="120" width="150" height="110" rx="8"/><rect class="ln" x="290" y="120" width="150" height="110" rx="8"/>
+  <path class="ln" d="M220 175H286" marker-end="url(#arr)"/>
+  <text x="365" y="168" text-anchor="middle" class="t-h" data-en="heritage" data-zh="遗产实践">heritage</text>
+  <text x="365" y="190" text-anchor="middle" class="t-s" data-en="practices now" data-zh="（此刻）">practices now</text>
+  <text x="365" y="60" text-anchor="middle" class="t-s" data-en="choosing which futures to make" data-zh="选择要造就哪些未来">choosing which futures to make</text>
+  <path class="sa" d="M444 150C500 130 540 118 600 116" marker-end="url(#arr)"/>
+  <path class="sc" d="M444 175C500 175 520 200 560 196C580 194 590 186 600 186" marker-end="url(#arr)"/>
+  <path class="sb" d="M444 205C500 225 550 250 600 262" stroke-dasharray="6 6" marker-end="url(#arr)"/>
+  <text x="614" y="114" text-anchor="start" class="t-a" data-en="keep" data-zh="保存">keep</text>
+  <text x="614" y="132" text-anchor="start" class="t-s" data-en="conserve as it is" data-zh="按原样保存">conserve as it is</text>
+  <text x="614" y="184" text-anchor="start" class="t-c" data-en="let change" data-zh="让它改变">let change</text>
+  <text x="614" y="202" text-anchor="start" class="t-s" data-en="its values move on" data-zh="价值随之变化">its values move on</text>
+  <text x="614" y="262" text-anchor="start" class="t-b" data-en="let go" data-zh="放手">let go</text>
+  <text x="614" y="280" text-anchor="start" class="t-s" data-en="decay, loss" data-zh="衰败、失去">decay, loss</text>
+  <path class="ln-soft" d="M60 336H740"/>
+  <text x="60" y="362" text-anchor="start" font-weight="600" data-en="The four themes of the Heritage Futures programme (2015–19)" data-zh="“遗产未来”研究计划（2015–2019）的四个主题">The four themes of the Heritage Futures programme (2015–19)</text>
+  <text x="60" y="392" text-anchor="start" class="t-s" font-size="13.5" data-en="Uncertainty: how is the deep future handled?" data-zh="不确定性：如何对待遥远的未来？">Uncertainty: how is the deep future handled?</text>
+  <text x="420" y="392" text-anchor="start" class="t-s" font-size="13.5" data-en="Transformation: what if it may change?" data-zh="转变：允许遗产改变时，价值何在？">Transformation: what if it may change?</text>
+  <text x="60" y="418" text-anchor="start" class="t-s" font-size="13.5" data-en="Profusion: what to keep amid mass production?" data-zh="丰盈：大量生产之中，留下什么？">Profusion: what to keep amid mass production?</text>
+  <text x="420" y="418" text-anchor="start" class="t-s" font-size="13.5" data-en="Diversity: how is variety sorted and conserved?" data-zh="多样性：如何分类与保存多样性？">Diversity: how is variety sorted and conserved?</text>
+  <text x="740" y="476" text-anchor="end" class="t-s" data-en="after Harrison et al. 2020 and Holtorf &amp; Högberg 2020" data-zh="据 Harrison 等（2020）与 Holtorf、Högberg（2020）绘制">after Harrison et al. 2020 and Holtorf &amp; Högberg 2020</text>
+</svg>

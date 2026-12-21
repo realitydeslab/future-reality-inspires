@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">The Maya Long Count: five place values and the thirteen-bak'tun era</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <rect class="fa" x="68" y="70" width="96" height="70" rx="8"/><rect class="sa" x="68" y="70" width="96" height="70" rx="8" stroke-width="1.5"/>
+  <text x="116.0" y="116" text-anchor="middle" class="t-h" data-en="13" data-zh="13">13</text>
+  <text x="116" y="164" text-anchor="middle" class="t-a" data-en="bak’tun" data-zh="伯克盾">bak’tun</text>
+  <text x="116" y="184" text-anchor="middle" class="t-s" data-en="144,000 days" data-zh="144,000 天">144,000 days</text>
+  <text x="116" y="202" text-anchor="middle" class="t-s" data-en="≈ 394 years" data-zh="≈ 394 年">≈ 394 years</text>
+  <text x="187" y="110" text-anchor="middle" class="t-s" data-en="×20" data-zh="×20">×20</text>
+  <rect class="f0" x="210" y="70" width="96" height="70" rx="8"/><rect class="ln" x="210" y="70" width="96" height="70" rx="8"/>
+  <text x="258.0" y="116" text-anchor="middle" class="t-h" data-en="0" data-zh="0">0</text>
+  <text x="258" y="164" text-anchor="middle" data-en="k’atun" data-zh="卡盾">k’atun</text>
+  <text x="258" y="184" text-anchor="middle" class="t-s" data-en="7,200 days" data-zh="7,200 天">7,200 days</text>
+  <text x="258" y="202" text-anchor="middle" class="t-s" data-en="≈ 19.7 years" data-zh="≈ 19.7 年">≈ 19.7 years</text>
+  <text x="329" y="110" text-anchor="middle" class="t-s" data-en="×20" data-zh="×20">×20</text>
+  <rect class="f0" x="352" y="70" width="96" height="70" rx="8"/><rect class="ln" x="352" y="70" width="96" height="70" rx="8"/>
+  <text x="400.0" y="116" text-anchor="middle" class="t-h" data-en="0" data-zh="0">0</text>
+  <text x="400" y="164" text-anchor="middle" data-en="tun" data-zh="盾">tun</text>
+  <text x="400" y="184" text-anchor="middle" class="t-s" data-en="360 days" data-zh="360 天">360 days</text>
+  <text x="471" y="110" text-anchor="middle" class="t-s" data-en="×18" data-zh="×18">×18</text>
+  <rect class="f0" x="494" y="70" width="96" height="70" rx="8"/><rect class="ln" x="494" y="70" width="96" height="70" rx="8"/>
+  <text x="542.0" y="116" text-anchor="middle" class="t-h" data-en="0" data-zh="0">0</text>
+  <text x="542" y="164" text-anchor="middle" data-en="winal" data-zh="维纳尔">winal</text>
+  <text x="542" y="184" text-anchor="middle" class="t-s" data-en="20 days" data-zh="20 天">20 days</text>
+  <text x="613" y="110" text-anchor="middle" class="t-s" data-en="×20" data-zh="×20">×20</text>
+  <rect class="f0" x="636" y="70" width="96" height="70" rx="8"/><rect class="ln" x="636" y="70" width="96" height="70" rx="8"/>
+  <text x="684.0" y="116" text-anchor="middle" class="t-h" data-en="0" data-zh="0">0</text>
+  <text x="684" y="164" text-anchor="middle" data-en="k’in" data-zh="金">k’in</text>
+  <text x="684" y="184" text-anchor="middle" class="t-s" data-en="1 day" data-zh="1 天">1 day</text>
+  <rect class="fa" x="140.0" y="304" width="36.9" height="16"/>
+  <rect class="f0" x="176.9" y="304" width="36.9" height="16"/>
+  <rect class="fa" x="213.8" y="304" width="36.9" height="16"/>
+  <rect class="f0" x="250.8" y="304" width="36.9" height="16"/>
+  <rect class="fa" x="287.7" y="304" width="36.9" height="16"/>
+  <rect class="f0" x="324.6" y="304" width="36.9" height="16"/>
+  <rect class="fa" x="361.5" y="304" width="36.9" height="16"/>
+  <rect class="f0" x="398.5" y="304" width="36.9" height="16"/>
+  <rect class="fa" x="435.4" y="304" width="36.9" height="16"/>
+  <rect class="f0" x="472.3" y="304" width="36.9" height="16"/>
+  <rect class="fa" x="509.2" y="304" width="36.9" height="16"/>
+  <rect class="f0" x="546.2" y="304" width="36.9" height="16"/>
+  <rect class="fa" x="583.1" y="304" width="36.9" height="16"/>
+  <rect class="ln" x="140" y="304" width="480" height="16"/>
+  <path class="ln" d="M60 320H620"/><path class="ln-dash" d="M620 320H745" marker-end="url(#arr-soft)"/>
+  <text x="380" y="292" text-anchor="middle" class="t-a" data-en="thirteen bak’tuns ≈ 5,125 years" data-zh="十三个伯克盾 ≈ 5,125 年">thirteen bak’tuns ≈ 5,125 years</text>
+  <path class="ln" d="M140 298V328"/>
+  <text x="140" y="348" text-anchor="middle" class="t-h" data-en="13.0.0.0.0" data-zh="13.0.0.0.0">13.0.0.0.0</text>
+  <text x="140" y="368" text-anchor="middle" class="t-s" data-en="11 Aug 3114 BCE" data-zh="公元前 3114 年 8 月 11 日">11 Aug 3114 BCE</text>
+  <path class="ln" d="M620 298V328"/>
+  <text x="620" y="348" text-anchor="middle" class="t-h" data-en="13.0.0.0.0" data-zh="13.0.0.0.0">13.0.0.0.0</text>
+  <text x="620" y="368" text-anchor="middle" class="t-s" data-en="21 Dec 2012" data-zh="2012 年 12 月 21 日">21 Dec 2012</text>
+  <text x="140" y="386" text-anchor="middle" class="t-s" data-en="base date: 4 Ajaw 8 Kumk’u" data-zh="起点：4 阿豪 8 昆库">base date: 4 Ajaw 8 Kumk’u</text>
+  <text x="620" y="386" text-anchor="middle" class="t-s" data-en="the 13th bak’tun completed" data-zh="第十三个伯克盾完成">the 13th bak’tun completed</text>
+  <text x="745" y="310" text-anchor="end" class="t-s" data-en="the count goes on" data-zh="计数继续">the count goes on</text>
+  <text x="40" y="456" text-anchor="start" class="t-s" data-en="Dates in the GMT correlation (584283), proleptic Gregorian calendar" data-zh="日期按 GMT 对应（584283），用前推格里历">Dates in the GMT correlation (584283), proleptic Gregorian calendar</text>
+  <text x="760" y="482" text-anchor="end" class="t-s" data-en="after the Long Count as described by Aveni (2001)" data-zh="据 Aveni（2001）对长纪历的描述重绘">after the Long Count as described by Aveni (2001)</text>
+</svg>

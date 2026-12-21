@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">The multi-level perspective</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <rect class="fd" x="40" y="40" width="720" height="96" rx="10"/>
+  <rect class="fb" x="40" y="148" width="720" height="140" rx="10"/>
+  <rect class="fa" x="40" y="300" width="720" height="118" rx="10"/>
+  <text x="60" y="70" text-anchor="start" class="t-d" data-en="Landscape" data-zh="景观">Landscape</text>
+  <text x="60" y="92" text-anchor="start" class="t-s" data-en="slow, deep trends and shocks" data-zh="缓慢深层的趋势与冲击">slow, deep trends and shocks</text>
+  <text x="60" y="178" text-anchor="start" class="t-b" data-en="Regime" data-zh="体制">Regime</text>
+  <text x="60" y="200" text-anchor="start" class="t-s" data-en="aligned rules, technologies," data-zh="相互咬合的规则、技术、">aligned rules, technologies,</text>
+  <text x="60" y="218" text-anchor="start" class="t-s" data-en="markets, habits" data-zh="市场与习惯">markets, habits</text>
+  <text x="60" y="330" text-anchor="start" class="t-a" data-en="Niches" data-zh="利基">Niches</text>
+  <text x="60" y="352" text-anchor="start" class="t-s" data-en="protected spaces" data-zh="受保护的空间">protected spaces</text>
+  <text x="60" y="370" text-anchor="start" class="t-s" data-en="for novelty" data-zh="孕育新事物">for novelty</text>
+  <path class="ln" d="M240 190H470C520 190 540 210 590 214H740"/>
+  <path class="ln" d="M240 206H470C520 206 540 196 590 228H740"/>
+  <path class="ln" d="M240 222H470C520 222 545 250 590 242H740"/>
+  <path class="ln" d="M240 238H470C520 238 540 224 590 256H740"/>
+  <path class="ln" d="M240 254H470C520 254 545 276 590 270H740"/>
+  <path class="ln-soft" d="M330 112V176" marker-end="url(#arr-soft)"/>
+  <path class="ln-soft" d="M430 112V176" marker-end="url(#arr-soft)"/>
+  <path class="ln-soft" d="M530 112V176" marker-end="url(#arr-soft)"/>
+  <text x="430" y="70" text-anchor="middle" class="t-s" data-en="landscape pressure opens windows" data-zh="景观压力打开机会之窗">landscape pressure opens windows</text>
+  <path class="ln" d="M230 400L262 390" marker-end="url(#arr)"/>
+  <path class="ln" d="M250 372L278 380" marker-end="url(#arr)"/>
+  <path class="ln" d="M290 398L318 384" marker-end="url(#arr)"/>
+  <path class="ln" d="M300 352L330 360" marker-end="url(#arr)"/>
+  <path class="ln" d="M335 392L362 378" marker-end="url(#arr)"/>
+  <path class="ln" d="M350 340L380 352" marker-end="url(#arr)"/>
+  <path class="sa" d="M390 380C450 376 500 360 530 320C550 290 560 270 575 250" stroke-width="3" marker-end="url(#arr)"/>
+  <text x="640" y="330" text-anchor="middle" class="t-a" data-en="breakthrough" data-zh="突破">breakthrough</text>
+  <text x="640" y="350" text-anchor="middle" class="t-s" data-en="a new configuration enters" data-zh="新的组合进入体制">a new configuration enters</text>
+  <text x="660" y="174" text-anchor="middle" class="t-s" data-en="tension, then re-alignment" data-zh="张力，然后重新咬合">tension, then re-alignment</text>
+  <path class="ln" d="M40 444H760" marker-end="url(#arr)"/>
+  <text x="760" y="466" text-anchor="end" class="t-s" data-en="time" data-zh="时间">time</text>
+  <text x="40" y="476" text-anchor="start" class="t-s" data-en="after Rip &amp; Kemp 1998; Geels 2002" data-zh="据 Rip 与 Kemp（1998）、Geels（2002）重绘">after Rip &amp; Kemp 1998; Geels 2002</text>
+</svg>

@@ -10,14 +10,20 @@
   const { esc } = F;
 
   /* ---------- time scale ---------- */
-  const YB = [-1300, 1500, 1800, 1900, 1945, 2030];
-  const XB = [0, 0.045, 0.1, 0.17, 0.27, 1];
-  const xOf = (y, W) => {
+  // methods: BCE to 1500 and 1500–1900 compressed; 1945–2030 takes most of the width
+  const scale = (YB, XB, TICKS, B) => ({ TICKS, B, xOf: (y, W) => {
     y = Math.max(YB[0], Math.min(YB[YB.length - 1], y));
     for (let i = 1; i < YB.length; i++) if (y <= YB[i]) return W * (XB[i - 1] + ((y - YB[i - 1]) / (YB[i] - YB[i - 1])) * (XB[i] - XB[i - 1]));
     return W;
-  };
-  const TICKS = [-1000, -500, 1500, 1700, 1800, 1850, 1900, 1925, 1945, 1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020, 2030];
+  } });
+  const METHOD_SCALE = scale([-2000, -1000, 0, 1000, 1500, 1800, 1900, 1945, 2030], [0, 0.07, 0.13, 0.19, 0.24, 0.3, 0.36, 0.44, 1],
+    [-1000, 0, 1000, 1500, 1800, 1900, 1945, 1960, 1970, 1980, 1990, 2000, 2010, 2020, 2030], [1500, 1945]);
+  // when every shown method is older than 1900 (the ancient lanes on their own), spread the old centuries over the width
+  const OLD_SCALE = scale([-2000, -1000, -500, 0, 500, 1000, 1500, 1800, 1920], [0, 0.14, 0.26, 0.38, 0.5, 0.62, 0.76, 0.92, 1],
+    [-1500, -1000, -500, 0, 500, 1000, 1300, 1500, 1600, 1700, 1800, 1900], [-2000, -2000]);
+  F.methodScale = (ms) => (ms.length && ms.every((m) => m.year < 1900) ? OLD_SCALE : METHOD_SCALE);
+  F.lineageScale = scale([1900, 1960, 1990, 2030], [0, 0.1, 0.32, 1], [1920, 1960, 1970, 1980, 1990, 1995, 2000, 2005, 2010, 2015, 2020, 2025, 2030], [1960, 1990]);
+  let xOf = METHOD_SCALE.xOf;
 
   /* ---------- text width for labels ---------- */
   const cv = document.createElement("canvas").getContext("2d");
@@ -25,7 +31,9 @@
   const tw = (s, key) => { cv.font = `${key ? 600 : 400} ${key ? 12.5 : 11.5}px ${FONT}`; return cv.measureText(s).width; };
   const label = (m) => F.trim(F.nm(m), F.zh() ? 14 : 30);
 
-  F.treeLayout = (methods, lanes, plotW) => {
+  F.treeLayout = (methods, lanes, plotW, opt = {}) => {
+    xOf = (opt.scale || METHOD_SCALE).xOf;
+    const hue = opt.hue || F.laneHue;
     const ROW = 22, PADT = 16, PADB = 12, AXIS = 30, RIGHT = 230;
     const pos = {};
     const laneBoxes = [];
@@ -56,8 +64,9 @@
     return `M${x1.toFixed(1)} ${y1.toFixed(1)}C${(x1 + dx).toFixed(1)} ${y1.toFixed(1)} ${(x2 - dx).toFixed(1)} ${y2.toFixed(1)} ${x2.toFixed(1)} ${y2.toFixed(1)}`;
   };
 
-  F.treeSvg = (methods, lanes, plotW, { sel = "", marks = null } = {}) => {
-    const L = F.treeLayout(methods, lanes, plotW);
+  F.treeSvg = (methods, lanes, plotW, { sel = "", marks = null, scale: sc = METHOD_SCALE, hue = F.laneHue, href = (id) => `#/method/${id}`, cls = "", note = F.S().compressed, aria = F.S().tree_aria } = {}) => {
+    const L = F.treeLayout(methods, lanes, plotW, { scale: sc, hue });
+    const TICKS = sc.TICKS;
     const { pos } = L;
     const shown = methods.filter((m) => pos[m.id]);
     const edges = [];
@@ -65,42 +74,43 @@
       m.parents.forEach((p) => { if (pos[p]) edges.push([p, m.id, "solid"]); });
       (m.weak || []).forEach((p) => { if (pos[p]) edges.push([p, m.id, "weak"]); });
     });
-    const x1900 = 14 + xOf(1900, plotW), x1945 = 14 + xOf(1945, plotW);
-    const ticks = TICKS.map((t) => { const x = 14 + xOf(t, plotW); return `<g class="tick${t === 1945 ? " tick--b" : ""}"><line x1="${x}" x2="${x}" y1="22" y2="${L.H}"/><text x="${x}" y="15" text-anchor="middle">${esc(F.yr(t))}</text></g>`; });
+    const x1900 = 14 + xOf(sc.B[0], plotW), x1945 = 14 + xOf(sc.B[1], plotW);
+    const ticks = TICKS.map((t) => { const x = 14 + xOf(t, plotW); return `<g class="tick${t === sc.B[1] ? " tick--b" : ""}"><line x1="${x}" x2="${x}" y1="22" y2="${L.H}"/><text x="${x}" y="15" text-anchor="middle">${esc(F.yr(t))}</text></g>`; });
     // drop tick labels that would collide
-    let last = -99; const tk = TICKS.map((t, i) => { const x = 14 + xOf(t, plotW); const ok = x - last > 34; if (ok) last = x; return ok ? ticks[i] : ""; }).join("");
-    return { L, svg: `<svg class="tree" width="${L.W}" height="${L.H}" viewBox="0 0 ${L.W} ${L.H}" role="group" aria-label="${esc(F.S().tree_aria)}">
-      <g class="tree__lanes">${L.lanes.map((b, i) => `<rect class="lane${i % 2 ? " lane--odd" : ""}" style="--lh:${F.laneHue(b.lane.id)}" x="0" y="${b.y0}" width="${L.W}" height="${b.y1 - b.y0}"/>`).join("")}</g>
+    let last = -99; const tk = TICKS.map((t, i) => { const x = 14 + xOf(t, plotW); const ok = x - last > (String(F.yr(t)).length > 5 ? 58 : 38); if (ok) last = x; return ok ? ticks[i] : ""; }).join("");
+    return { L, svg: `<svg class="tree${cls ? " " + cls : ""}" width="${L.W}" height="${L.H}" viewBox="0 0 ${L.W} ${L.H}" role="group" aria-label="${esc(aria)}">
+      <g class="tree__lanes">${L.lanes.map((b, i) => `<rect class="lane${i % 2 ? " lane--odd" : ""}" style="--lh:${hue(b.lane.id)}" x="0" y="${b.y0}" width="${L.W}" height="${b.y1 - b.y0}"/>`).join("")}</g>
       <rect class="tree__comp" x="0" y="22" width="${x1900}" height="${L.H - 22}"/>
-      <text class="tree__note" x="${(x1900 / 2).toFixed(0)}" y="${L.H - 6}" text-anchor="middle">${esc(F.S().compressed)}</text>
+      <text class="tree__note" x="${(x1900 / 2).toFixed(0)}" y="${L.H - 6}" text-anchor="middle">${esc(note)}</text>
       <g class="tree__ticks">${tk}</g>
-      <line class="tree__1945" x1="${x1945}" x2="${x1945}" y1="22" y2="${L.H}"/>
+      ${sc.B[0] === sc.B[1] ? "" : `<line class="tree__1945" x1="${x1945}" x2="${x1945}" y1="22" y2="${L.H}"/>`}
       <g class="tree__edges">${edges.map(([a, b, k]) => `<path class="edge edge--${k}" data-a="${esc(a)}" data-b="${esc(b)}" d="${edgePath(pos[a], pos[b])}"/>`).join("")}</g>
       <g class="tree__nodes">${shown.map((m) => { const p = pos[m.id];
-        return `<a class="node${m.key ? " node--key" : ""}${m.id === sel ? " is-sel" : ""}${marks && marks.has(m.id) ? " is-mark" : ""}" href="#/method/${esc(m.id)}" data-id="${esc(m.id)}" style="--lh:${F.laneHue(m.lane)}" aria-label="${esc(`${F.nm(m)}, ${F.yr(m.year)}`)}">
+        return `<a class="node${m.key ? " node--key" : ""}${m.id === sel ? " is-sel" : ""}${marks && marks.has(m.id) ? " is-mark" : ""}" href="${esc(href(m.id))}" data-id="${esc(m.id)}" style="--lh:${hue(m.lane)}" aria-label="${esc(`${F.nm(m)}, ${F.yr(m.year)}`)}">
           <circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${p.r}"/><text x="${(p.x + p.r + 5).toFixed(1)}" y="${(p.y + 4).toFixed(1)}">${esc(label(m))}</text><title>${esc(`${F.nm(m)} · ${F.yr(m.year)} · ${m.by || ""}`)}</title></a>`; }).join("")}</g>
     </svg>` };
   };
 
   /** lineage of a node: itself, its ancestors and its descendants (solid and dashed links) */
-  F.lineage = (id) => {
-    const G = F.G, out = new Set([id]);
+  F.lineage = (id, G = F.G) => {
+    const out = new Set([id]);
     const up = (x) => { const m = G.method[x]; if (!m) return; [...m.parents, ...(m.weak || [])].forEach((p) => { if (!out.has(p)) { out.add(p); up(p); } }); };
     const down = (x) => [...(G.children[x] || []), ...(G.weakChildren[x] || [])].forEach((c) => { if (!out.has(c)) { out.add(c); down(c); } });
     up(id); down(id);
     return out;
   };
-  F.lineageEdges = (id) => {
-    const G = F.G, up = new Set([id]), down = new Set([id]);
+  F.lineageEdges = (id, G = F.G) => {
+    const up = new Set([id]), down = new Set([id]);
     const u = (x) => { const m = G.method[x]; if (m) [...m.parents, ...(m.weak || [])].forEach((p) => { if (!up.has(p)) { up.add(p); u(p); } }); };
     const d = (x) => [...(G.children[x] || []), ...(G.weakChildren[x] || [])].forEach((c) => { if (!down.has(c)) { down.add(c); d(c); } });
     u(id); d(id);
     return (a, b) => (up.has(a) && up.has(b)) || (down.has(a) && down.has(b));
   };
-  function highlight(svg, id) {
+  F.highlight = highlight;
+  function highlight(svg, id, G = F.G) {
     if (!svg) return;
     if (!id) { svg.classList.remove("is-hl"); F.$$(".on", svg).forEach((e) => e.classList.remove("on")); return; }
-    const set = F.lineage(id), onEdge = F.lineageEdges(id);
+    const set = F.lineage(id, G), onEdge = F.lineageEdges(id, G);
     svg.classList.add("is-hl");
     F.$$(".node", svg).forEach((n) => n.classList.toggle("on", set.has(n.dataset.id)));
     F.$$(".edge", svg).forEach((e) => e.classList.toggle("on", onEdge(e.dataset.a, e.dataset.b)));
@@ -170,7 +180,8 @@
 
   let treeQ = {};
   F.treeQuery = () => treeQ;
-  const subnav = (cur) => { const S = F.S(); return `<nav class="seg seg--big" aria-label="${esc(S.nav_methods)}"><a class="seg__a" href="#/methods"${cur === "tree" ? ' aria-current="page"' : ""}>${esc(S.family_tree)}</a><a class="seg__a" href="#/qualities"${cur === "q" ? ' aria-current="page"' : ""}>${esc(S.qualities_matrix)}</a></nav>`; };
+  const subnav = (cur) => { const S = F.S(); return `<nav class="seg seg--big" aria-label="${esc(S.nav_methods)}"><a class="seg__a" href="#/methods"${cur === "tree" ? ' aria-current="page"' : ""}>${esc(S.family_tree)}</a><a class="seg__a" href="#/lineage"${cur === "lineage" ? ' aria-current="page"' : ""}>${esc(S.masters_tree)}</a></nav>`; };
+  F.methodsSubnav = subnav;
 
   /* ---------- the methods view (#/methods and #/method/<id>) ---------- */
   F.views.methods = (r) => {
@@ -199,7 +210,8 @@
     if (mode === "list") body = laneList(G, lanes, sel);
     else {
       const avail = Math.max(640, (F.$("#main") ? F.$("#main").clientWidth : innerWidth) - (innerWidth < 760 ? 120 : 220) - (m && innerWidth >= 1200 ? 400 : 0) - 240);
-      const { L, svg } = F.treeSvg(G.methods, lanes, avail * z, { sel, marks: row ? new Set(row.methods) : null });
+      const shown = G.methods.filter((x) => lanes.some((l) => l.id === x.lane));
+      const { L, svg } = F.treeSvg(G.methods, lanes, avail * z, { sel, marks: row ? new Set(row.methods) : null, scale: F.methodScale(shown), note: F.methodScale(shown) === METHOD_SCALE ? S.compressed : "" });
       body = `<div class="treewrap${row ? " has-marks" : ""}"><div class="treelabels" aria-hidden="true"><div style="height:30px"></div>${L.lanes.map((b) => `<div class="treelabel" style="height:${b.y1 - b.y0}px;--lh:${F.laneHue(b.lane.id)}"><span class="lane-dot"></span><span>${esc(F.nm(b.lane))}</span></div>`).join("")}</div>
         <div class="treescroll" tabindex="-1">${svg}</div></div>
         <details class="treehelp"><summary class="mono">${esc(S.how_to_read)}</summary><p>${esc(S.tree_help)}</p></details>`;
@@ -229,49 +241,42 @@
   F.views.method = F.views.methods;
 
   /* ---------- qualities and the matrix ---------- */
-  function dial(q, i, G) {
+  function dial(q, i, G, no = i + 1) {
     const S = F.S();
-    const col = G.matrix.map((r) => r.scores[i]);
+    const col = G.matrix.map((r) => r.scores[i]).filter((x) => x !== null && x !== undefined);
     const cnt = [0, 1, 2, 3].map((k) => col.filter((s) => s === k).length);
     const max = Math.max(1, ...cnt);
     const R = 62, cx = 80, cy = 74;
     const pt = (k) => { const a = Math.PI - (k / 3) * Math.PI; return [cx + R * Math.cos(a), cy - R * Math.sin(a)]; };
     const high = G.matrix.filter((r) => r.scores[i] === 3);
     return `<article class="dial" id="q-${esc(q.id)}">
-      <header><span class="dial__no mono">${String(i + 1).padStart(2, "0")}</span><h3 class="dial__name">${esc(F.nm(q))}</h3>${F.nm2(q) ? `<span class="dial__alt">${esc(F.nm2(q))}</span>` : ""}</header>
+      <header><span class="dial__no mono">${String(no).padStart(2, "0")}</span><h3 class="dial__name">${esc(F.nm(q))}</h3>${F.nm2(q) ? `<span class="dial__alt">${esc(F.nm2(q))}</span>` : ""}</header>
       ${F.L(q, "ask") ? `<p class="dial__ask">${esc(F.L(q, "ask"))}</p>` : ""}
       <svg class="dial__g" viewBox="0 0 160 92" role="img" aria-label="${esc(S.dial_aria(F.L(q, "low"), F.L(q, "high")))}">
         <path class="dial__arc" d="M${cx - R} ${cy}A${R} ${R} 0 0 1 ${cx + R} ${cy}"/>
-        ${G.matrix.length ? cnt.map((c, k) => { const [x, y] = pt(k); return `<circle class="dial__dot" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(2 + (7 * c) / max).toFixed(1)}"><title>${esc(S.n_families(c))}</title></circle>`; }).join("") : ""}
+        ${col.length ? cnt.map((c, k) => { const [x, y] = pt(k); return `<circle class="dial__dot" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(2 + (7 * c) / max).toFixed(1)}"><title>${esc(S.n_families(c))}</title></circle>`; }).join("") : ""}
       </svg>
       <div class="dial__poles"><span>${esc(F.L(q, "low"))}</span><span>${esc(F.L(q, "high"))}</span></div>
       <p class="dial__def">${esc(F.L(q, "def"))}</p>
       ${F.L(q, "example") ? `<p class="term__ex"><span class="term__lab mono">${esc(S.example)}</span> ${esc(F.L(q, "example"))}</p>` : ""}
       ${high.length ? `<div class="term__rel"><span class="term__lab mono">${esc(S.sits_high)}</span><span class="chips">${high.map((r) => `<a class="chip" href="${F.withQ("#/methods", { hl: r.id })}">${esc(F.nm(r))}</a>`).join("")}</span></div>` : ""}
       ${(q.concepts || []).length ? `<div class="term__rel"><span class="term__lab mono">${esc(S.terms)}</span><span class="chips">${q.concepts.map((id) => F.conceptChip(G.concept[id])).join("")}</span></div>` : ""}
-      ${(q.sources || []).length || (q.cite || []).length ? `<div class="dial__src"><span class="term__lab mono">${esc(S.sources)}</span>${(q.sources || []).map((id) => F.workById[id]).filter(Boolean).map(F.workLine).join("")}${(q.cite || []).map((c) => `<p class="dial__cite">${esc(c)}</p>`).join("")}</div>` : ""}
+      ${(q.sources || []).length || (q.cite || []).length ? `<details class="dial__src"><summary class="term__lab mono">${esc(S.sources)} ${(q.sources || []).length + (q.cite || []).length}</summary>${(q.sources || []).map((id) => F.workById[id]).filter(Boolean).map(F.workLine).join("")}${(q.cite || []).map((c) => `<p class="dial__cite">${esc(c)}</p>`).join("")}</details>` : ""}
     </article>`;
   }
 
-  F.views.qualities = (r) => {
+  /** the methods × qualities matrix; qsel: the selected quality id; base: the page it lives on */
+  F.qualityMatrix = (qsel, base = "#/quality") => {
     const S = F.S(), G = F.G;
-    const head = F.head(esc(S.qualities), esc(S.qualities_lede), subnav("q"));
-    if (!G) return { title: S.qualities, nav: "methods", html: head + F.loading() };
-    if (!G.qualities.length) return { title: S.qualities, nav: "methods", html: head + F.writing(S.qualities) };
-    const qsel = G.quality[r.q.get("q")] ? r.q.get("q") : "";
     const qi = G.qualities.findIndex((q) => q.id === qsel);
-    const dot = (s) => `<span class="sdot sdot--${s}" role="img" aria-label="${esc(S.score(s))}"></span>`;
-    const matrix = G.matrix.length ? `<section class="sec" id="matrix"><div class="sec__head"><h2 class="sec__title">${esc(S.matrix)}</h2></div>
+    const dot = (s) => (s === null || s === undefined ? "" : `<span class="sdot sdot--${s}" role="img" aria-label="${esc(S.score(s))}"></span>`);
+    return G.matrix.length ? `<section class="sec" id="matrix"><div class="sec__head"><h2 class="sec__title">${esc(S.matrix)}</h2></div>
       <p class="sec__lede">${esc(S.matrix_caption)}</p>
-      ${qsel ? `<div class="colsel">${dial(G.qualities[qi], qi, G)}<a class="more mono" href="#/qualities">✕ ${esc(S.clear)}</a></div>` : ""}
+      ${qsel ? `<div class="colsel">${dial(G.qualities[qi], qi, G)}<a class="more mono" href="${base}">✕ ${esc(S.clear)}</a></div>` : ""}
       <div class="matrix__scroll" tabindex="0" role="region" aria-label="${esc(S.matrix)}"><table class="matrix">
-        <thead><tr><td class="matrix__corner"><span class="mono">${esc(S.matrix_corner)}</span></td>${G.qualities.map((q, i) => `<th scope="col"${i === qi ? ' class="is-col"' : ""}><a href="${F.withQ("#/qualities", { q: q.id === qsel ? "" : q.id })}" data-keep="1" title="${esc(F.L(q, "ask"))}"><span>${esc(F.nm(q))}</span></a></th>`).join("")}</tr></thead>
-        <tbody>${G.matrix.map((row) => `<tr><th scope="row"><a href="${F.withQ("#/methods", { hl: row.id })}">${esc(F.nm(row))}</a></th>${row.scores.map((s, i) => `<td${i === qi ? ' class="is-col"' : ""}>${dot(s)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
+        <thead><tr><td class="matrix__corner"><span class="mono">${esc(S.matrix_corner)}</span></td>${G.qualities.map((q, i) => `<th scope="col"${i === qi ? ' class="is-col"' : ""}><a href="${F.withQ(base, { q: q.id === qsel ? "" : q.id })}" data-keep="1" title="${esc(F.L(q, "ask"))}"><span>${esc(F.nm(q))}</span></a></th>`).join("")}</tr></thead>
+        <tbody>${G.matrix.map((row) => `<tr><th scope="row"><a href="${F.withQ("#/methods", { hl: row.id })}">${esc(F.nm(row))}</a></th>${G.qualities.map((q, i) => `<td${i === qi ? ' class="is-col"' : ""}>${dot(row.scores[i])}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
       <p class="legend-inline mono">${[0, 1, 2, 3].map((s) => `${dot(s)} ${esc(S.score_label[s])}`).join(" &nbsp; ")}</p></section>` : F.section(esc(S.matrix), F.writing(S.matrix));
-    return {
-      title: S.qualities, nav: "methods", keepScroll: !!r.q.get("q"),
-      html: head + `<p class="count mono">${esc(S.n_qualities(G.qualities.length))}</p><div class="dials">${G.qualities.map((q, i) => dial(q, i, G)).join("")}</div>` + matrix,
-      after: () => { if (qsel && !r.same) { const el = F.$("#q-" + CSS.escape(qsel)); if (el) el.scrollIntoView({ block: "center" }); } },
-    };
   };
+  F.qualityDial = (q, no, G = F.G) => dial(q, G.qualities.indexOf(q), G, no);
 })();

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Husserl's time diagram: a line of primal impressions, the retentions sinking below the present moment, and protention ahead</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="sb" d="M120 140H520"/>
+  <path class="sb" d="M520 140H700" stroke-dasharray="6 6"/>
+  <path class="sa" d="M520 140V380"/>
+  <path class="ln-soft" d="M120 140L520 380M320 140L520 260" stroke-width="1.5"/>
+  <circle class="dot" cx="120" cy="140" r="5"/><circle class="dot" cx="320" cy="140" r="5"/>
+  <circle cx="520" cy="140" r="7" fill="var(--m-b)"/>
+  <circle class="dot" cx="520" cy="260" r="4.5"/><circle class="dot" cx="520" cy="380" r="4.5"/>
+  <text x="120" y="120" text-anchor="middle" data-en="A" data-zh="A">A</text>
+  <text x="320" y="120" text-anchor="middle" data-en="P" data-zh="P">P</text>
+  <text x="520" y="112" text-anchor="middle" data-en="E: now" data-zh="E：此刻">E: now</text>
+  <text x="320" y="90" text-anchor="middle" class="t-b" data-en="primal impressions: the tone as it sounds" data-zh="原印象：正在响起的乐音">primal impressions: the tone as it sounds</text>
+  <text x="610" y="126" text-anchor="middle" class="t-b" data-en="protention" data-zh="前摄">protention</text>
+  <text x="610" y="162" text-anchor="middle" class="t-s" data-en="what is about to come" data-zh="将至者">what is about to come</text>
+  <text x="536" y="265" text-anchor="start" data-en="P′" data-zh="P′">P′</text>
+  <text x="536" y="385" text-anchor="start" data-en="A′" data-zh="A′">A′</text>
+  <text x="536" y="325" text-anchor="start" class="t-a" data-en="retention" data-zh="滞留">retention</text>
+  <text x="536" y="343" text-anchor="start" class="t-s" data-en="the just-past, held now" data-zh="刚逝者，此刻仍被持留">the just-past, held now</text>
+  <text x="260" y="300" text-anchor="middle" class="t-s" data-en="each moment sinks" data-zh="每一刻都在下沉">each moment sinks</text>
+  <text x="260" y="318" text-anchor="middle" class="t-s" data-en="further into the past" data-zh="越沉越远">further into the past</text>
+  <text x="740" y="476" text-anchor="end" class="t-s" data-en="after Husserl’s diagram, 1905 lectures (published 1928)" data-zh="据 Husserl 1905 年讲座中的时间图（1928 年出版）重绘">after Husserl’s diagram, 1905 lectures (published 1928)</text>
+</svg>

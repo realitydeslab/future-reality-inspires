@@ -1,46 +1,5 @@
 {
- "build_dropped": [
-  {
-   "id": "andersson-2012-great-future-debate-struggle",
-   "why": "paper could not be verified"
-  },
-  {
-   "id": "bruno-1987-ramble-city-postmodernism-blade",
-   "why": "paper could not be verified"
-  },
-  {
-   "id": "engerman-2012-introduction-histories-future-futures",
-   "why": "paper could not be verified"
-  },
-  {
-   "id": "connelly-2012-general-i-have-fought",
-   "why": "paper could not be verified"
-  },
-  {
-   "id": "tolon-2012-futures-studies-new-social",
-   "why": "paper could not be verified"
-  },
-  {
-   "id": "son-2015-history-western-futures-studies",
-   "why": "paper could not be verified"
-  },
-  {
-   "id": "schultz-2015-brief-history-futures",
-   "why": "paper could not be verified"
-  },
-  {
-   "id": "simon-2021-historical-futures",
-   "why": "paper could not be verified"
-  },
-  {
-   "id": "lewis-2000-too-many-notes-computers",
-   "why": "paper could not be verified"
-  },
-  {
-   "id": "miller-2018-discipline-anticipation-foundations-futures",
-   "why": "paper could not be verified"
-  }
- ],
+ "build_dropped": [],
  "media_problems": [
   {
    "id": "ramesh-2022-dalle-2",
@@ -48,6 +7,12 @@
    "key": "arxiv:2204.06125",
    "source_title": "Hierarchical Text-Conditional Image Generation with CLIP Latents",
    "title": "DALL·E 2"
+  },
+  {
+   "id": "rivera-1997-why-cybraceros",
+   "what": "video",
+   "url": "https://vimeo.com/574948774",
+   "error": null
   },
   {
    "id": "park-2024-generative-agent-simulations-1",
@@ -71,582 +36,14 @@
    "title": "Towards an AI co-scientist"
   },
   {
-   "id": "buterin-2023-my-techno-optimism",
-   "what": "image",
-   "url": "http://vitalik.ca/images/icon.png",
-   "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
-  },
-  {
-   "id": "lek-2016-sinofuturism-18392046-ad",
-   "what": "image",
-   "url": "https://web.archive.org/web/20240315061243im_/https://freight.cargo.site/w/1200/i/b3e249c910566de6cec4a9c99eb6fe584495649ad8ab874a5e8dd0c0a16baee3/Sinofuturism-1839-2046AD-LawrenceLek-Still01-1920x1080_Caption-Sinofuturism-Is-An-Invisible-Movement.jpg",
-   "error": "HTTPError: HTTP Error 404: NOT FOUND"
-  },
-  {
-   "id": "williams-2013-accelerate-manifesto-accelerationist-politics",
-   "what": "image",
-   "url": "https://i0.wp.com/criticallegalthinking.b-cdn.net/wp-content/uploads/2013/05/Indian-call-center.jpg?fit=1200%2C799&ssl=1",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "id": "clute-2011-encyclopedia-science-fiction-third",
-   "what": "image",
-   "url": "https://sf-encyclopedia.com/static/img/sfe.png",
-   "error": "ValueError: too small (68, 43)"
-  },
-  {
-   "id": "boucher-2003-drift-table",
-   "what": "image",
-   "url": "https://research.gold.ac.uk/images/flavour.png",
-   "error": "ValueError: too small (48, 48)"
-  },
-  {
-   "id": "jeremijenko-2007-environmental-health-clinic",
-   "what": "image",
-   "url": "https://upload.wikimedia.org/wikipedia/en/1/1e/RaftmobileOffice.jpg",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests (015d12c)"
-  },
-  {
-   "id": "lighthill-1973-artificial-intelligence-general-survey",
-   "what": "image",
-   "url": "https://www.chilton-computing.org.uk/acl/pngs/hamburger.png",
-   "error": "ValueError: too small (32, 32)"
-  },
-  {
-   "id": "buterin-2025-d-acc-one-year",
-   "what": "image",
-   "url": "http://vitalik.ca/images/icon.png",
-   "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
-  },
-  {
-   "id": "cac-2023-interim-measures-generative-ai",
-   "what": "image",
-   "url": "https://www.cac.gov.cn/lib/mobile/scheme/images/search.png",
-   "error": "ValueError: too small (38, 38)"
-  },
-  {
-   "id": "tc260-2024-ai-safety-governance-framework",
-   "what": "image",
-   "url": "https://www.tc260.org.cn/tc260/xhtml/images/new/ssico.png",
-   "error": "ValueError: too small (22, 22)"
-  },
-  {
-   "id": "alladomcdowell-2020-pharmako-ai",
-   "what": "image",
-   "url": "http://ignota.org/cdn/shop/products/PharmakoAItop.png?v=1646999636",
-   "error": "HTTPError: HTTP Error 500: Internal Server Error"
-  },
-  {
-   "id": "clarke-2023-concerning-trend",
-   "what": "image",
-   "url": "https://neil-clarke.com/wp-content/uploads/2020/05/cropped-113.png",
-   "error": "ValueError: blank image"
-  },
-  {
-   "id": "mcgonigal-2010-evoke",
-   "what": "image",
-   "url": "https://web.archive.org/web/20240423091454im_/https://storage.ning.com/topology/rest/1.0/file/get/2746192259?profile=UPSCALE_150x150",
-   "error": "ValueError: too small (64, 64)"
-  },
-  {
-   "id": "engels-1880-socialism-utopian-scientific",
-   "what": "image",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Socialisme_utopique_et_socialisme_scientifique_%28Engels_1880%29_cover.png/1280px-Socialisme_utopique_et_socialisme_scientifique_%28Engels_1880%29_cover.png",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
-  },
-  {
-   "id": "command-2002-millennium-challenge-2002",
-   "what": "image",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/US_Navy_020802-N-8894M-001_An_MH-60S_approaches_the.jpg/1280px-US_Navy_020802-N-8894M-001_An_MH-60S_approaches_the.jpg",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
-  },
-  {
-   "id": "national-terrorist-2004-9-11-commission-report",
-   "what": "image",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/911report_cover_HIGHRES.png/1280px-911report_cover_HIGHRES.png",
-   "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
-  },
-  {
-   "id": "emirates-2017-uae-centennial-2071",
-   "what": "image",
-   "url": "https://assets.u.ae/api/public/content/b3efc357fe19446ca276b56ecc61d3a3?v=bb778a40",
-   "error": "UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7364a77039c0>"
-  },
-  {
-   "id": "freedman-2000-critical-theory-science-fiction",
-   "what": "image",
-   "url": "https://covers.openlibrary.org/b/id/1554959-L.jpg",
-   "error": "ValueError: blank image"
-  },
-  {
-   "id": "boucher-2004-history-tablecloth",
-   "what": "image",
-   "url": "https://research.gold.ac.uk/images/flavour.png",
-   "error": "ValueError: too small (48, 48)"
-  },
-  {
-   "id": "wodiczko-1993-mouthpiece-porte-parole",
-   "what": "image",
-   "url": "https://rhizome.org/static-media/uploads/blog/3247/tmpunnQ2p",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "id": "etoy-1999-toywar",
-   "what": "image",
-   "url": "https://etoy.com/files/images/site/etoy-corporation.png",
-   "error": "ValueError: too small (487, 55)"
-  },
-  {
-   "id": "dunne-2010-impact",
-   "what": "image",
-   "url": "https://researchonline.rca.ac.uk/style/images/minus.png",
-   "error": "ValueError: too small (14, 14)"
-  },
-  {
-   "id": "raby-2011-what-if",
-   "what": "image",
-   "url": "https://researchonline.rca.ac.uk/style/images/minus.png",
-   "error": "ValueError: too small (14, 14)"
-  },
-  {
-   "id": "jungk-bibliothek",
-   "what": "org-image",
-   "url": "https://i0.wp.com/jungk-bibliothek.org/wp-content/uploads/2025/01/jbz_logo.png?fit=640%2C259&ssl=1"
-  },
-  {
-   "id": "the-natural-step",
-   "what": "org-image",
-   "url": "https://s0.wp.com/i/blank.jpg"
-  },
-  {
-   "id": "yes-men",
-   "what": "org-image",
-   "url": "https://theyesmen.org/themes/custom/revolting/images/bigger-logo.png"
-  },
-  {
-   "id": "barbara-marx-hubbard",
-   "what": "org-image",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Barbara_Marx_Hubbard%2C_December_2011.jpg"
-  },
-  {
-   "id": "maarten-hajer",
-   "what": "org-image",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Maarten_Hajer.jpg/1280px-Maarten_Hajer.jpg"
-  },
-  {
-   "id": "paul-j-h-schoemaker",
-   "what": "org-image",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Photo_Paul_Schoemaker_2020.jpg"
-  },
-  {
-   "id": "dave-snowden",
-   "what": "org-image",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Dave_Snowden.jpg/1280px-Dave_Snowden.jpg"
-  },
-  {
-   "id": "futurology",
-   "what": "concept-vs-ref",
-   "missing": "futurism"
-  },
-  {
-   "id": "technological-forecasting",
-   "what": "concept-see-ref",
-   "missing": "moores-law"
-  },
-  {
-   "id": "futurist",
-   "what": "concept-vs-ref",
-   "missing": "futurism"
-  },
-  {
    "id": "anticipation-discipline",
    "what": "concept-source",
    "missing": "miller-2018-discipline-anticipation-foundations-futures"
   },
   {
-   "id": "prediction",
-   "what": "concept-see-ref",
-   "missing": "self-fulfilling-prophecy"
-  },
-  {
-   "id": "prophecy",
-   "what": "concept-see-ref",
-   "missing": "self-defeating-prophecy"
-  },
-  {
-   "id": "prophecy",
-   "what": "concept-see-ref",
-   "missing": "self-fulfilling-prophecy"
-  },
-  {
-   "id": "extrapolation",
-   "what": "concept-see-ref",
-   "missing": "moores-law"
-  },
-  {
-   "id": "speculation",
-   "what": "concept-see-ref",
-   "missing": "what-if"
-  },
-  {
-   "id": "speculation",
-   "what": "concept-see-ref",
-   "missing": "speculative-fiction"
-  },
-  {
-   "id": "thought-experiment",
-   "what": "concept-see-ref",
-   "missing": "science-fiction"
-  },
-  {
-   "id": "thought-experiment",
-   "what": "concept-see-ref",
-   "missing": "what-if"
-  },
-  {
-   "id": "counterfactual",
-   "what": "concept-see-ref",
-   "missing": "what-if"
-  },
-  {
-   "id": "counterfactual",
-   "what": "concept-see-ref",
-   "missing": "alternate-history"
-  },
-  {
-   "id": "roadmap",
-   "what": "concept-see-ref",
-   "missing": "moores-law"
-  },
-  {
-   "id": "roadmap",
-   "what": "concept-see-ref",
-   "missing": "self-fulfilling-prophecy"
-  },
-  {
-   "id": "prediction-market",
-   "what": "concept-see-ref",
-   "missing": "keynesian-beauty-contest"
-  },
-  {
-   "id": "used-future",
-   "what": "concept-vs-ref",
-   "missing": "used-universe"
-  },
-  {
-   "id": "colonisation-of-the-future",
-   "what": "concept-see-ref",
-   "missing": "indigenous-futurisms"
-  },
-  {
-   "id": "technological-determinism",
-   "what": "concept-see-ref",
-   "missing": "moores-law"
-  },
-  {
-   "id": "technological-determinism",
-   "what": "concept-see-ref",
-   "missing": "accelerationism"
-  },
-  {
-   "id": "futurity",
-   "what": "concept-see-ref",
-   "missing": "afrofuturism"
-  },
-  {
-   "id": "futurity",
-   "what": "concept-see-ref",
-   "missing": "indigenous-futurisms"
-  },
-  {
-   "id": "futurity",
-   "what": "concept-vs-ref",
-   "missing": "futurism"
-  },
-  {
-   "id": "chronopolitics",
-   "what": "concept-see-ref",
-   "missing": "afrofuturism"
-  },
-  {
-   "id": "chronopolitics",
-   "what": "concept-see-ref",
-   "missing": "black-quantum-futurism"
-  },
-  {
-   "id": "chronopolitics",
-   "what": "concept-see-ref",
-   "missing": "futures-industry"
-  },
-  {
-   "id": "social-acceleration",
-   "what": "concept-vs-ref",
-   "missing": "accelerationism"
-  },
-  {
-   "id": "millenarianism",
-   "what": "concept-see-ref",
-   "missing": "accelerationism"
-  },
-  {
-   "id": "apocalypse",
-   "what": "concept-see-ref",
-   "missing": "cozy-catastrophe"
-  },
-  {
-   "id": "historicism",
-   "what": "concept-see-ref",
-   "missing": "oedipus-effect"
-  },
-  {
-   "id": "promise-requirement-cycle",
-   "what": "concept-see-ref",
-   "missing": "moores-law"
-  },
-  {
-   "id": "promise-requirement-cycle",
-   "what": "concept-vs-ref",
-   "missing": "self-fulfilling-prophecy"
-  },
-  {
-   "id": "hype",
-   "what": "concept-see-ref",
-   "missing": "self-fulfilling-prophecy"
-  },
-  {
-   "id": "hype",
-   "what": "concept-vs-ref",
-   "missing": "hyperstition"
-  },
-  {
-   "id": "visioneering",
-   "what": "concept-see-ref",
-   "missing": "oneill-cylinder"
-  },
-  {
-   "id": "fictional-expectations",
-   "what": "concept-see-ref",
-   "missing": "narrative-economics"
-  },
-  {
-   "id": "fictional-expectations",
-   "what": "concept-see-ref",
-   "missing": "performativity"
-  },
-  {
-   "id": "fictional-expectations",
-   "what": "concept-vs-ref",
-   "missing": "hyperstition"
-  },
-  {
-   "id": "fictional-expectations",
-   "what": "concept-vs-ref",
-   "missing": "self-fulfilling-prophecy"
-  },
-  {
-   "id": "risk-society",
-   "what": "concept-see-ref",
-   "missing": "reflexivity"
-  },
-  {
-   "id": "proactionary-principle",
-   "what": "concept-see-ref",
-   "missing": "e-acc"
-  },
-  {
-   "id": "proactionary-principle",
-   "what": "concept-see-ref",
-   "missing": "techno-optimism"
-  },
-  {
-   "id": "proactionary-principle",
-   "what": "concept-see-ref",
-   "missing": "transhumanism"
-  },
-  {
-   "id": "proactionary-principle",
-   "what": "concept-see-ref",
-   "missing": "extropianism"
-  },
-  {
-   "id": "pre-emption",
-   "what": "concept-see-ref",
-   "missing": "self-fulfilling-prophecy"
-  },
-  {
-   "id": "deterrence",
-   "what": "concept-see-ref",
-   "missing": "self-defeating-prophecy"
-  },
-  {
-   "id": "deterrence",
-   "what": "concept-see-ref",
-   "missing": "schelling-point"
-  },
-  {
-   "id": "premediation",
-   "what": "concept-see-ref",
-   "missing": "hyperstition"
-  },
-  {
-   "id": "pre-crime",
-   "what": "concept-see-ref",
-   "missing": "performative-prediction"
-  },
-  {
-   "id": "pre-crime",
-   "what": "concept-see-ref",
-   "missing": "self-fulfilling-prophecy"
-  },
-  {
-   "id": "dystopia",
-   "what": "concept-see-ref",
-   "missing": "cyberpunk"
-  },
-  {
-   "id": "critical-dystopia",
-   "what": "concept-see-ref",
-   "missing": "hopepunk"
-  },
-  {
-   "id": "protopia",
-   "what": "concept-see-ref",
-   "missing": "techno-optimism"
-  },
-  {
-   "id": "protopia",
-   "what": "concept-see-ref",
-   "missing": "solarpunk"
-  },
-  {
-   "id": "ecotopia",
-   "what": "concept-see-ref",
-   "missing": "solarpunk"
-  },
-  {
-   "id": "uchronia",
-   "what": "concept-vs-ref",
-   "missing": "alternate-history"
-  },
-  {
-   "id": "prefigurative-politics",
-   "what": "concept-vs-ref",
-   "missing": "prefiguration"
-  },
-  {
    "id": "post-scarcity",
    "what": "concept-source",
    "missing": "bookchin-1971-post-scarcity-anarchism"
-  },
-  {
-   "id": "post-work",
-   "what": "concept-see-ref",
-   "missing": "l-acc"
-  },
-  {
-   "id": "post-work",
-   "what": "concept-see-ref",
-   "missing": "accelerationism"
-  },
-  {
-   "id": "falc",
-   "what": "concept-see-ref",
-   "missing": "l-acc"
-  },
-  {
-   "id": "falc",
-   "what": "concept-see-ref",
-   "missing": "accelerationism"
-  },
-  {
-   "id": "falc",
-   "what": "concept-vs-ref",
-   "missing": "techno-optimism"
-  },
-  {
-   "id": "network-state",
-   "what": "concept-see-ref",
-   "missing": "tescreal"
-  },
-  {
-   "id": "network-state",
-   "what": "concept-see-ref",
-   "missing": "e-acc"
-  },
-  {
-   "id": "network-state",
-   "what": "concept-see-ref",
-   "missing": "techno-optimism"
-  },
-  {
-   "id": "after-the-future",
-   "what": "concept-see-ref",
-   "missing": "futurism"
-  },
-  {
-   "id": "retrofuturism",
-   "what": "concept-see-ref",
-   "missing": "space-age"
-  },
-  {
-   "id": "retrofuturism",
-   "what": "concept-vs-ref",
-   "missing": "steampunk"
-  },
-  {
-   "id": "paleofuture",
-   "what": "concept-see-ref",
-   "missing": "space-age"
-  },
-  {
-   "id": "raygun-gothic",
-   "what": "concept-see-ref",
-   "missing": "technological-sublime"
-  },
-  {
-   "id": "raygun-gothic",
-   "what": "concept-see-ref",
-   "missing": "cyberpunk"
-  },
-  {
-   "id": "raygun-gothic",
-   "what": "concept-see-ref",
-   "missing": "space-age"
-  },
-  {
-   "id": "raygun-gothic",
-   "what": "concept-vs-ref",
-   "missing": "steampunk"
-  },
-  {
-   "id": "where-is-my-flying-car",
-   "what": "concept-see-ref",
-   "missing": "techno-optimism"
-  },
-  {
-   "id": "where-is-my-flying-car",
-   "what": "concept-see-ref",
-   "missing": "space-age"
-  },
-  {
-   "id": "great-stagnation",
-   "what": "concept-see-ref",
-   "missing": "techno-optimism"
-  },
-  {
-   "id": "design-fiction",
-   "what": "concept-see-ref",
-   "missing": "sf-prototyping"
-  },
-  {
-   "id": "design-fiction",
-   "what": "concept-vs-ref",
-   "missing": "science-fiction"
-  },
-  {
-   "id": "diegetic-prototype",
-   "what": "concept-see-ref",
-   "missing": "hyperstition"
   },
   {
    "id": "reflective-design",
@@ -655,33 +52,8 @@
   },
   {
    "id": "value-fiction",
-   "what": "concept-vs-ref",
-   "missing": "science-fiction"
-  },
-  {
-   "id": "alternative-presents",
-   "what": "concept-see-ref",
-   "missing": "alternate-history"
-  },
-  {
-   "id": "future-mundane",
-   "what": "concept-vs-ref",
-   "missing": "mundane-sf"
-  },
-  {
-   "id": "immersive-speculative-enactment",
-   "what": "concept-vs-ref",
-   "missing": "metaverse"
-  },
-  {
-   "id": "worldbuilding",
-   "what": "concept-see-ref",
-   "missing": "used-universe"
-  },
-  {
-   "id": "worldbuilding",
-   "what": "concept-see-ref",
-   "missing": "sf-prototyping"
+   "what": "concept-source",
+   "missing": "dunne-1997-pillow-artist-designers-digital"
   },
   {
    "id": "design-futuring",
@@ -694,372 +66,93 @@
    "missing": "willis-2006-ontological-designing"
   },
   {
-   "id": "ontological-design",
-   "what": "concept-see-ref",
-   "missing": "cosmotechnics"
-  },
-  {
-   "id": "pluriverse",
-   "what": "concept-see-ref",
-   "missing": "indigenous-futurisms"
-  },
-  {
-   "id": "pluriverse",
-   "what": "concept-see-ref",
-   "missing": "cosmotechnics"
-  },
-  {
-   "id": "decolonising-design",
-   "what": "concept-see-ref",
-   "missing": "afrofuturism"
-  },
-  {
-   "id": "decolonising-design",
-   "what": "concept-see-ref",
-   "missing": "indigenous-futurisms"
-  },
-  {
    "id": "more-than-human-design",
    "what": "concept-source",
    "missing": "wakkary-2021-things-we-could-design"
   },
   {
-   "id": "more-than-human-design",
-   "what": "concept-vs-ref",
-   "missing": "posthumanism"
+   "id": "steampunk",
+   "what": "concept-source",
+   "missing": "jeter-1987-letter-locus-coining-steampunk"
   },
   {
-   "id": "solutionism",
-   "what": "concept-vs-ref",
-   "missing": "techno-optimism"
+   "id": "space-age",
+   "what": "concept-source",
+   "missing": "hine-1986-populuxe"
   },
   {
-   "id": "longtermism",
-   "what": "concept-see-ref",
-   "missing": "tescreal"
+   "id": "transhumanism",
+   "what": "concept-source",
+   "missing": "huxley-1957-transhumanism"
   },
   {
-   "id": "effective-altruism",
-   "what": "concept-see-ref",
-   "missing": "tescreal"
+   "id": "extropianism",
+   "what": "concept-source",
+   "missing": "more-1988-extropy-journal-transhumanist-thought"
   },
   {
-   "id": "existential-hope",
-   "what": "concept-see-ref",
-   "missing": "techno-optimism"
+   "id": "kardashev-scale",
+   "what": "concept-source",
+   "missing": "kardashev-1964-transmission-information-by-extraterrestrial"
   },
   {
-   "id": "fermi-paradox",
-   "what": "concept-see-ref",
-   "missing": "kardashev-scale"
+   "id": "dyson-sphere",
+   "what": "concept-source",
+   "missing": "dyson-1960-search-artificial-stellar-sources"
   },
   {
-   "id": "fermi-paradox",
-   "what": "concept-see-ref",
-   "missing": "dark-forest"
+   "id": "oneill-cylinder",
+   "what": "concept-source",
+   "missing": "oneill-1974-colonization-space"
   },
   {
-   "id": "spaceship-earth",
-   "what": "concept-see-ref",
-   "missing": "overview-effect"
+   "id": "overview-effect",
+   "what": "concept-source",
+   "missing": "white-1987-overview-effect-space-exploration"
   },
   {
-   "id": "malthusian",
-   "what": "concept-see-ref",
-   "missing": "techno-optimism"
+   "id": "solarpunk",
+   "what": "concept-source",
+   "missing": "bees-2008-from-steampunk-solarpunk"
   },
   {
-   "id": "chthulucene",
-   "what": "concept-see-ref",
-   "missing": "posthumanism"
-  },
-  {
-   "id": "chthulucene",
-   "what": "concept-see-ref",
-   "missing": "speculative-fabulation"
-  },
-  {
-   "id": "ecomodernism",
-   "what": "concept-see-ref",
-   "missing": "techno-optimism"
-  },
-  {
-   "id": "geoengineering",
-   "what": "concept-see-ref",
-   "missing": "terraforming"
-  },
-  {
-   "id": "great-derangement",
-   "what": "concept-see-ref",
-   "missing": "cli-fi"
-  },
-  {
-   "id": "planetary",
-   "what": "concept-see-ref",
-   "missing": "overview-effect"
-  },
-  {
-   "id": "planetary",
-   "what": "concept-see-ref",
-   "missing": "cosmotechnics"
-  },
-  {
-   "id": "technological-singularity",
-   "what": "concept-see-ref",
-   "missing": "transhumanism"
-  },
-  {
-   "id": "law-of-accelerating-returns",
-   "what": "concept-see-ref",
-   "missing": "moores-law"
-  },
-  {
-   "id": "law-of-accelerating-returns",
-   "what": "concept-see-ref",
-   "missing": "techno-optimism"
-  },
-  {
-   "id": "law-of-accelerating-returns",
-   "what": "concept-vs-ref",
-   "missing": "moores-law"
-  },
-  {
-   "id": "time-horizon",
-   "what": "concept-see-ref",
-   "missing": "moores-law"
-  },
-  {
-   "id": "bitter-lesson",
-   "what": "concept-see-ref",
-   "missing": "moores-law"
-  },
-  {
-   "id": "ai-alignment",
-   "what": "concept-see-ref",
-   "missing": "self-fulfilling-misalignment"
-  },
-  {
-   "id": "paperclip-maximiser",
-   "what": "concept-see-ref",
-   "missing": "rokos-basilisk"
-  },
-  {
-   "id": "scheming",
-   "what": "concept-see-ref",
-   "missing": "self-fulfilling-misalignment"
-  },
-  {
-   "id": "ai-safety",
-   "what": "concept-see-ref",
-   "missing": "e-acc"
-  },
-  {
-   "id": "ai-safety",
-   "what": "concept-see-ref",
-   "missing": "d-acc"
-  },
-  {
-   "id": "ai-ethics",
-   "what": "concept-see-ref",
-   "missing": "tescreal"
-  },
-  {
-   "id": "uncanny-valley",
-   "what": "concept-see-ref",
-   "missing": "robot"
-  },
-  {
-   "id": "frankenstein-complex",
-   "what": "concept-see-ref",
-   "missing": "three-laws"
-  },
-  {
-   "id": "frankenstein-complex",
-   "what": "concept-see-ref",
-   "missing": "robot"
-  },
-  {
-   "id": "ai-narratives",
-   "what": "concept-see-ref",
-   "missing": "self-fulfilling-misalignment"
-  },
-  {
-   "id": "simulators",
-   "what": "concept-see-ref",
-   "missing": "hyperstition"
-  },
-  {
-   "id": "simulators",
-   "what": "concept-see-ref",
-   "missing": "egregore"
-  },
-  {
-   "id": "simulators",
-   "what": "concept-see-ref",
-   "missing": "self-fulfilling-misalignment"
-  },
-  {
-   "id": "model-collapse",
-   "what": "concept-see-ref",
-   "missing": "hyperstition"
-  },
-  {
-   "id": "model-collapse",
-   "what": "concept-see-ref",
-   "missing": "performative-prediction"
-  },
-  {
-   "id": "model-collapse",
-   "what": "concept-see-ref",
-   "missing": "self-fulfilling-misalignment"
-  },
-  {
-   "id": "digital-minds",
-   "what": "concept-see-ref",
-   "missing": "mind-uploading"
-  },
-  {
-   "id": "digital-minds",
-   "what": "concept-see-ref",
-   "missing": "posthumanism"
-  },
-  {
-   "id": "moravecs-paradox",
-   "what": "concept-see-ref",
-   "missing": "robot"
-  },
-  {
-   "id": "emergent-misalignment",
-   "what": "concept-see-ref",
-   "missing": "self-fulfilling-misalignment"
-  },
-  {
-   "id": "x-futurist",
-   "what": "distinction-terms",
-   "missing": [
-    "futurism",
-    "afrofuturism"
-   ]
-  },
-  {
-   "id": "x-four-practices",
-   "what": "distinction-terms",
-   "missing": [
-    "science-fiction"
-   ]
-  },
-  {
-   "id": "x-ai-camps",
-   "what": "distinction-terms",
-   "missing": [
-    "e-acc",
-    "d-acc"
-   ]
-  },
-  {
-   "id": "x-ai-loop",
-   "what": "distinction-terms",
-   "missing": [
-    "hyperstition",
-    "self-fulfilling-misalignment",
-    "performative-prediction"
-   ]
+   "id": "design",
+   "what": "concept-source",
+   "missing": "simon-1969-sciences-artificial"
   }
  ],
- "research_dropped": [],
- "removed_since_last_build": [
-  "allahyari-2015-3d-additivist-manifesto",
-  "allahyari-2016-she-who-sees-unknown",
-  "almaria-2016-sophia-al-maria-black",
-  "almaria-2019-sad-sack-collected-writing",
-  "anzaldua-1987-borderlands-la-frontera-new",
-  "banks-1994-few-notes-culture",
-  "bookchin-1971-post-scarcity-anarchism",
-  "bregman-2016-utopia-realists",
-  "butler-1998-parable-talents",
-  "cao-2006-whose-utopia",
-  "cao-2007-rmb-city",
-  "cao-2018-asia-one",
-  "cao-2019-nova",
-  "charnas-1978-motherlines",
-  "chun-2006-control-freedom-power-paranoia",
-  "conn-2021-sinofuturism-s",
-  "cortez-2017-memory-insertion-capsule",
-  "delany-1976-trouble-triton-ambiguous-heterotopia",
-  "deseta-2020-sinofuturism-as-inverse-orientalism",
-  "doctorow-2003-down-out-magic-kingdom",
-  "doctorow-2017-walkaway",
-  "firestone-1970-dialectic-sex-case-feminist",
-  "ganzeer-2016-solar-grid",
-  "gearhart-1979-wanderground-stories-hill-women",
-  "gibson-1993-disneyland-with-death-penalty",
-  "goodman-2003-fei-ch-ien-rinse",
-  "goodwin-2017-latin-rising-anthology-latin",
-  "gorz-1983-les-chemins-du-paradis",
-  "han-2011-shanzhai-dekonstruktion-auf-chinesisch",
-  "hogan-1990-cortez-jupiter",
-  "hogan-1992-high-aztech",
-  "hui-2017-cosmotechnics-as-cosmopolitics",
-  "huxley-1962-island",
-  "koolhaas-2020-countryside-future",
-  "leguin-1973-ones-who-walk-away",
-  "lek-2017-geomancer",
-  "lessing-1980-marriages-between-zones-three",
-  "lewis-2019-full-surrogacy-now-feminism",
-  "lindtner-2020-prototype-nation-china-contested",
-  "matrix-1991-cyberfeminist-manifesto-21st-century",
-  "merlawatson-2017-altermundos-latin-speculative-literature",
-  "nyen-2012-critical-dictionary-southeast-asia",
-  "obrien-2022-everything-everyone-oral-history",
-  "old-boys-1997-100-anti-theses-cyberfeminism",
-  "older-2016-infomocracy",
-  "p-1983-bolo-bolo",
-  "paik-1984-good-morning-mr-orwell",
-  "paik-1995-electronic-superhighway-continental-u",
-  "palmer-2016-too-like-lightning",
-  "piepznasamarasinha-2022-future-is-disabled-prophecies",
-  "piercy-1991-he-she-it",
-  "qadiri-2014-alien-technology",
-  "rivera-1997-why-cybraceros",
-  "rivera-2008-sleep-dealer",
-  "robinson-1990-pacific-edge",
-  "russell-2020-glitch-feminism-manifesto",
-  "sansour-2009-space-exodus",
-  "sansour-2016-future-they-ate-from",
-  "sansour-2019-vitro",
-  "skinner-1948-walden-two",
-  "starhawk-1993-fifth-sacred-thing",
-  "strugatsky-1962-xxii-noon-22nd-century",
-  "sun-2016-can-t-help-myself",
-  "ueno-1999-techno-orientalism-media-tribalism",
-  "varoufakis-2020-another-now-dispatches-from",
-  "vourvoulias-2012-ink",
-  "wang-2017-asian-futurism-non-other",
-  "wittig-1969-les-guerilleres",
-  "wong-2020-disability-visibility-first-person",
-  "yefremov-1957-andromeda-space-age-tale"
+ "research_dropped": [
+  {
+   "id": "eduskunta-1993-committee-future-parliament-finland",
+   "why": "an institution: moved to ORGS as eduskunta-futures; its work is the Government Report on the Future",
+   "batch": "institutions"
+  },
+  {
+   "id": "guston-2014-understanding-anticipatory-governance",
+   "why": "also migrated into theory.py (anticipation), which owns it; institutions should be listed in its also",
+   "batch": "institutions"
+  },
+  {
+   "id": "csf-2009-centre-strategic-futures-singapore",
+   "why": "an institution: moved to ORGS as csf-sg",
+   "batch": "institutions"
+  }
  ],
+ "removed_since_last_build": [],
  "merged_duplicates": [
   {
-   "kept": "wright-1989-simcity",
-   "kept_batch": "experiential",
-   "merged": "wright-1989-simcity",
-   "merged_batch": "screen2",
-   "title": "SimCity"
+   "kept": "rivera-2008-sleep-dealer",
+   "kept_batch": "screen",
+   "merged": "rivera-2008-sleep-dealer",
+   "merged_batch": "futurisms2",
+   "title": "Sleep Dealer"
   },
   {
-   "kept": "11-bit-2018-frostpunk",
-   "kept_batch": "experiential",
-   "merged": "11-bit-2018-frostpunk",
-   "merged_batch": "screen2",
-   "title": "Frostpunk"
-  },
-  {
-   "kept": "vonbraun-1952-man-will-conquer-space",
-   "kept_batch": "hyperstition",
-   "merged": "vonbraun-1952-man-will-conquer-space",
-   "merged_batch": "screen2",
-   "title": "Man Will Conquer Space Soon!"
+   "kept": "gebru-2024-tescreal-bundle-eugenics-promise",
+   "kept_batch": "futurisms",
+   "merged": "gebru-2024-tescreal-bundle-eugenics-promise",
+   "merged_batch": "planetary",
+   "title": "The TESCREAL bundle: Eugenics and the promise of utopia through artificial general intelligence"
   },
   {
    "kept": "bareis-2022-talking-ai-into-being",
@@ -1076,25 +169,11 @@
    "title": "Braiding Sweetgrass: Indigenous Wisdom, Scientific Knowledge and the Teachings of Plants"
   },
   {
-   "kept": "esposito-2011-future-futures-time-money",
-   "kept_batch": "hyperstition",
-   "merged": "esposito-2011-future-futures-time-money",
-   "merged_batch": "theory",
-   "title": "The Future of Futures: The Time of Money in Financing and Society"
-  },
-  {
-   "kept": "shiller-2019-narrative-economics-how-stories",
-   "kept_batch": "hyperstition",
-   "merged": "shiller-2019-narrative-economics-how-stories",
-   "merged_batch": "theory",
-   "title": "Narrative Economics: How Stories Go Viral and Drive Major Economic Events"
-  },
-  {
-   "kept": "dupuy-2002-pour-un-catastrophisme-eclaire",
-   "kept_batch": "hyperstition",
-   "merged": "dupuy-2002-pour-un-catastrophisme-eclaire",
-   "merged_batch": "theory",
-   "title": "Pour un catastrophisme éclairé (For an Enlightened Doomsaying)"
+   "kept": "lem-1971-doskonaa-proznia-perfect-vacuum",
+   "kept_batch": "designfiction",
+   "merged": "lem-1971-doskonaa-proznia-perfect-vacuum",
+   "merged_batch": "sflit2",
+   "title": "Doskonała próżnia (A Perfect Vacuum)"
   }
  ]
 }

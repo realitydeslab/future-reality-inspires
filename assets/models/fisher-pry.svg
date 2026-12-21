@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">The Fisher–Pry substitution model: a new technology takes over along an S-curve that becomes a straight line on a log-odds scale</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="ln" d="M70 380H360" marker-end="url(#arr)"/>
+  <path class="ln" d="M70 380V90" marker-end="url(#arr)"/>
+  <text x="360" y="404" text-anchor="end" class="t-s" data-en="time" data-zh="时间">time</text>
+  <text x="60" y="82" text-anchor="start" class="t-s" data-en="market share" data-zh="市场份额">market share</text>
+  <path class="ln-dash" d="M70 140H340"/>
+  <text x="64" y="145" text-anchor="end" class="t-s" data-en="100%" data-zh="100%">100%</text>
+  <text x="64" y="265" text-anchor="end" class="t-s" data-en="50%" data-zh="50%">50%</text>
+  <path class="ln-soft" d="M70 260H340"/>
+  <path class="sb" d="M80.0 142.6L82.6 142.9L85.2 143.2L87.8 143.4L90.4 143.8L93.0 144.1L95.6 144.5L98.2 144.9L100.8 145.4L103.4 145.8L106.0 146.4L108.6 147.0L111.2 147.6L113.8 148.3L116.4 149.0L119.0 149.9L121.6 150.7L124.2 151.7L126.8 152.8L129.4 153.9L132.0 155.1L134.6 156.4L137.2 157.9L139.8 159.4L142.4 161.1L145.0 162.9L147.6 164.8L150.2 166.9L152.8 169.1L155.4 171.5L158.0 174.0L160.6 176.8L163.2 179.6L165.8 182.7L168.4 186.0L171.0 189.4L173.6 193.0L176.2 196.8L178.8 200.8L181.4 205.0L184.0 209.4L186.6 213.9L189.2 218.6L191.8 223.4L194.4 228.4L197.0 233.4L199.6 238.6L202.2 243.9L204.8 249.2L207.4 254.6L210.0 260.0L212.6 265.4L215.2 270.8L217.8 276.1L220.4 281.4L223.0 286.6L225.6 291.6L228.2 296.6L230.8 301.4L233.4 306.1L236.0 310.6L238.6 315.0L241.2 319.2L243.8 323.2L246.4 327.0L249.0 330.6L251.6 334.0L254.2 337.3L256.8 340.4L259.4 343.2L262.0 346.0L264.6 348.5L267.2 350.9L269.8 353.1L272.4 355.2L275.0 357.1L277.6 358.9L280.2 360.6L282.8 362.1L285.4 363.6L288.0 364.9L290.6 366.1L293.2 367.2L295.8 368.3L298.4 369.3L301.0 370.1L303.6 371.0L306.2 371.7L308.8 372.4L311.4 373.0L314.0 373.6L316.6 374.2L319.2 374.6L321.8 375.1L324.4 375.5L327.0 375.9L329.6 376.2L332.2 376.6L334.8 376.8L337.4 377.1L340.0 377.4"/>
+  <path class="sa" d="M80.0 377.4L82.6 377.1L85.2 376.8L87.8 376.6L90.4 376.2L93.0 375.9L95.6 375.5L98.2 375.1L100.8 374.6L103.4 374.2L106.0 373.6L108.6 373.0L111.2 372.4L113.8 371.7L116.4 371.0L119.0 370.1L121.6 369.3L124.2 368.3L126.8 367.2L129.4 366.1L132.0 364.9L134.6 363.6L137.2 362.1L139.8 360.6L142.4 358.9L145.0 357.1L147.6 355.2L150.2 353.1L152.8 350.9L155.4 348.5L158.0 346.0L160.6 343.2L163.2 340.4L165.8 337.3L168.4 334.0L171.0 330.6L173.6 327.0L176.2 323.2L178.8 319.2L181.4 315.0L184.0 310.6L186.6 306.1L189.2 301.4L191.8 296.6L194.4 291.6L197.0 286.6L199.6 281.4L202.2 276.1L204.8 270.8L207.4 265.4L210.0 260.0L212.6 254.6L215.2 249.2L217.8 243.9L220.4 238.6L223.0 233.4L225.6 228.4L228.2 223.4L230.8 218.6L233.4 213.9L236.0 209.4L238.6 205.0L241.2 200.8L243.8 196.8L246.4 193.0L249.0 189.4L251.6 186.0L254.2 182.7L256.8 179.6L259.4 176.8L262.0 174.0L264.6 171.5L267.2 169.1L269.8 166.9L272.4 164.8L275.0 162.9L277.6 161.1L280.2 159.4L282.8 157.9L285.4 156.4L288.0 155.1L290.6 153.9L293.2 152.8L295.8 151.7L298.4 150.7L301.0 149.9L303.6 149.0L306.2 148.3L308.8 147.6L311.4 147.0L314.0 146.4L316.6 145.8L319.2 145.4L321.8 144.9L324.4 144.5L327.0 144.1L329.6 143.8L332.2 143.4L334.8 143.2L337.4 142.9L340.0 142.6"/>
+  <text x="116.4" y="171.2" text-anchor="middle" class="t-b" data-en="old" data-zh="旧技术">old</text>
+  <text x="303.6" y="171.2" text-anchor="middle" class="t-a" data-en="new" data-zh="新技术">new</text>
+  <circle class="dot" cx="210" cy="260" r="3.5"/>
+  <path class="ln-soft" d="M210 260V380"/>
+  <text x="210" y="402" text-anchor="middle" class="t-s" data-en="half-way point" data-zh="过半之时">half-way point</text>
+  <text x="215" y="448" text-anchor="middle" class="t-a" data-en="substitution: an S-curve" data-zh="替代：一条 S 曲线">substitution: an S-curve</text>
+  <path class="ln" d="M450 380H740" marker-end="url(#arr)"/>
+  <path class="ln" d="M450 380V90" marker-end="url(#arr)"/>
+  <text x="740" y="404" text-anchor="end" class="t-s" data-en="time" data-zh="时间">time</text>
+  <text x="440" y="82" text-anchor="start" class="t-s" data-en="f / (1 − f), log scale" data-zh="f /（1 − f），对数坐标">f / (1 − f), log scale</text>
+  <path class="sa" d="M480.0 336.2L610.0 221.8"/>
+  <path class="ln-dash" d="M610.0 221.8L710.0 132.8"/>
+  <circle class="dot" cx="490" cy="322" r="3.2"/>
+  <circle class="dot" cx="510" cy="310" r="3.2"/>
+  <circle class="dot" cx="530" cy="295" r="3.2"/>
+  <circle class="dot" cx="550" cy="281" r="3.2"/>
+  <circle class="dot" cx="570" cy="263" r="3.2"/>
+  <circle class="dot" cx="588" cy="244" r="3.2"/>
+  <circle class="dot" cx="605" cy="229" r="3.2"/>
+  <path class="ln-soft" d="M450 240H720"/>
+  <text x="444" y="245" text-anchor="end" class="t-s" data-en="1" data-zh="1">1</text>
+  <text x="720" y="258" text-anchor="end" class="t-s" data-en="= 50%" data-zh="= 50%">= 50%</text>
+  <text x="667.5" y="220.5" text-anchor="start" class="t-s" data-en="extrapolate" data-zh="外推">extrapolate</text>
+  <text x="580" y="311.5" text-anchor="start" class="t-s" data-en="early data" data-zh="早期数据">early data</text>
+  <text x="595" y="448" text-anchor="middle" class="t-a" data-en="the same data: a straight line" data-zh="同样的数据：一条直线">the same data: a straight line</text>
+  <text x="776" y="474" text-anchor="end" class="t-s" data-en="after Fisher &amp; Pry 1971" data-zh="据 Fisher 与 Pry（1971）重绘">after Fisher &amp; Pry 1971</text>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Levels of uncertainty</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <rect class="fb" x="476" y="96" width="280" height="330" rx="10"/>
+  <text x="616" y="120" text-anchor="middle" class="t-b" data-en="Level 4: deep uncertainty" data-zh="层级 4：深度不确定性">Level 4: deep uncertainty</text>
+  <path class="ln" d="M60 60H740" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text x="60" y="44" text-anchor="start" class="t-s" data-en="complete certainty" data-zh="完全确定">complete certainty</text>
+  <text x="740" y="44" text-anchor="end" class="t-s" data-en="total ignorance" data-zh="完全无知">total ignorance</text>
+  <text x="112" y="150" text-anchor="middle" class="t-h" data-en="Level 1" data-zh="层级 1">Level 1</text>
+  <path class="sa" d="M62 220H162"/>
+  <circle class="dot" cx="62" cy="220" r="3.5"/>
+  <text x="256" y="150" text-anchor="middle" class="t-h" data-en="Level 2" data-zh="层级 2">Level 2</text>
+  <path class="sa" d="M206 220L296 186"/>
+  <path class="sa" d="M206 220L296 220"/>
+  <path class="sa" d="M206 220L296 254"/>
+  <text x="308" y="190" text-anchor="start" class="t-s" data-en="p" data-zh="p">p</text>
+  <text x="308" y="224" text-anchor="start" class="t-s" data-en="p" data-zh="p">p</text>
+  <text x="308" y="258" text-anchor="start" class="t-s" data-en="p" data-zh="p">p</text>
+  <circle class="dot" cx="206" cy="220" r="3.5"/>
+  <text x="400" y="150" text-anchor="middle" class="t-h" data-en="Level 3" data-zh="层级 3">Level 3</text>
+  <path class="sa" d="M350 220L450 186"/>
+  <path class="sa" d="M350 220L450 220"/>
+  <path class="sa" d="M350 220L450 254"/>
+  <circle class="dot" cx="350" cy="220" r="3.5"/>
+  <text x="544" y="150" text-anchor="middle" class="t-h" data-en="Level 4a" data-zh="层级 4a">Level 4a</text>
+  <path class="sa" d="M494 220L594 176" stroke-width="1.25"/>
+  <path class="sa" d="M494 220L594 187" stroke-width="1.25"/>
+  <path class="sa" d="M494 220L594 198" stroke-width="1.25"/>
+  <path class="sa" d="M494 220L594 209" stroke-width="1.25"/>
+  <path class="sa" d="M494 220L594 220" stroke-width="1.25"/>
+  <path class="sa" d="M494 220L594 231" stroke-width="1.25"/>
+  <path class="sa" d="M494 220L594 242" stroke-width="1.25"/>
+  <path class="sa" d="M494 220L594 253" stroke-width="1.25"/>
+  <path class="sa" d="M494 220L594 264" stroke-width="1.25"/>
+  <circle class="dot" cx="494" cy="220" r="3.5"/>
+  <text x="688" y="150" text-anchor="middle" class="t-h" data-en="Level 4b" data-zh="层级 4b">Level 4b</text>
+  <path class="ln-dash" d="M638 220H674"/>
+  <text x="698" y="227" text-anchor="middle" class="t-h" data-en="?" data-zh="?">?</text>
+  <circle class="dot" cx="638" cy="220" r="3.5"/>
+  <text x="112" y="300" text-anchor="middle" data-en="A clear" data-zh="足够清晰">A clear</text>
+  <text x="112" y="320" text-anchor="middle" data-en="enough future" data-zh="的未来">enough future</text>
+  <text x="112" y="360" text-anchor="middle" class="t-s" data-en="typical response:" data-zh="典型对策：">typical response:</text>
+  <text x="112" y="380" text-anchor="middle" class="t-a" data-en="forecast" data-zh="预测">forecast</text>
+  <text x="256" y="300" text-anchor="middle" data-en="Alternate futures" data-zh="多种未来，">Alternate futures</text>
+  <text x="256" y="320" text-anchor="middle" data-en="with probabilities" data-zh="各有概率">with probabilities</text>
+  <text x="256" y="360" text-anchor="middle" class="t-s" data-en="typical response:" data-zh="典型对策：">typical response:</text>
+  <text x="256" y="380" text-anchor="middle" class="t-a" data-en="probabilities" data-zh="概率分析">probabilities</text>
+  <text x="400" y="300" text-anchor="middle" data-en="A few" data-zh="几个">A few</text>
+  <text x="400" y="320" text-anchor="middle" data-en="plausible futures" data-zh="可信的未来">plausible futures</text>
+  <text x="400" y="360" text-anchor="middle" class="t-s" data-en="typical response:" data-zh="典型对策：">typical response:</text>
+  <text x="400" y="380" text-anchor="middle" class="t-a" data-en="scenarios" data-zh="情景">scenarios</text>
+  <text x="544" y="300" text-anchor="middle" data-en="Many" data-zh="众多">Many</text>
+  <text x="544" y="320" text-anchor="middle" data-en="plausible futures" data-zh="可信的未来">plausible futures</text>
+  <text x="688" y="300" text-anchor="middle" data-en="Unknown" data-zh="未知的">Unknown</text>
+  <text x="688" y="320" text-anchor="middle" data-en="future" data-zh="未来">future</text>
+  <text x="616" y="360" text-anchor="middle" class="t-s" data-en="typical response:" data-zh="典型对策：">typical response:</text>
+  <text x="616" y="380" text-anchor="middle" class="t-a" data-en="robust, adaptive strategies" data-zh="稳健而适应的策略">robust, adaptive strategies</text>
+  <text x="776" y="476" text-anchor="end" class="t-s" data-en="after Marchau et al. 2019, Table 1.1; Walker et al. 2003" data-zh="据 Marchau 等（2019）表 1.1、Walker 等（2003）重绘">after Marchau et al. 2019, Table 1.1; Walker et al. 2003</text>
+</svg>

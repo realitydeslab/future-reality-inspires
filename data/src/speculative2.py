@@ -587,13 +587,11 @@ ORGS = [
    founded=2014),
  O("eu-jrc", "EU Policy Lab (Joint Research Centre)", "government", ["institutions", "speculative"], "Brussels and Ispra", "布鲁塞尔与伊斯普拉", "https://policy-lab.ec.europa.eu/",
    "The European Commission's lab for foresight, design and behavioural insights; its speculative work includes #Blockchain4EU.", "欧盟委员会的前瞻、设计与行为洞察实验室，其思辨设计工作包括 #Blockchain4EU。"),
- O("design-friction", "Design Friction", "studio", ["speculative", "designfiction"], "Paris", "巴黎", "https://design-friction.com/",
-   "French studio of design fiction and creative anticipation; made ProtoPolicy for the UK Parliament.", "法国设计虚构与创意预见工作室，为英国议会做了 ProtoPolicy。"),
+ # design-friction: one record, in designfiction.py
  O("pantopicon", "Pantopicon", "studio", ["speculative", "methods"], "Antwerp", "安特卫普", "https://pantopicon.be/",
    "Belgian foresight and design studio founded by Nik Baerten, which uses speculative design in futures work.", "由 Nik Baerten 创立的比利时前瞻与设计工作室，在未来研究中使用思辨设计。",
    people="Nik Baerten"),
- O("takram", "Takram", "studio", ["speculative"], "Tokyo and London", "东京与伦敦", "https://www.takram.com/",
-   "Japanese design and innovation firm whose London studio makes speculative and discursive design for industry.", "日本设计与创新公司，其伦敦工作室为产业做思辨与话语设计。"),
+ # takram: one record, in speculative.py
  O("quicksand", "Quicksand", "studio", ["speculative"], "Bengaluru and Delhi", "班加罗尔与德里", "https://quicksand.co.in/",
    "Indian design and research studio whose 'design of futures' work includes Decentralising Digital.", "印度设计与研究工作室，其“未来设计”工作包括 Decentralising Digital。"),
  O("unmake-lab", "Unmake Lab", "studio", ["speculative", "ai"], "Seoul", "首尔", "https://en.unmakelab.org/",
@@ -609,9 +607,7 @@ ORGS = [
    people="Terry Irwin, Gideon Kossoff, Cameron Tonkinwise"),
  O("artcenter-mdp", "ArtCenter Media Design Practices", "lab", ["speculative"], "ArtCenter College of Design, Pasadena", "帕萨迪纳艺术中心设计学院", "https://www.artcenter.edu/academics/graduate-degrees/media-design-practices/overview.html",
    "MFA programme in Pasadena known for critical and speculative design and design fiction.", "帕萨迪纳的艺术硕士项目，以批判与思辨设计和设计虚构著称。"),
- O("next-nature", "Next Nature", "community", ["speculative"], "Amsterdam", "阿姆斯特丹", "https://nextnature.org/en",
-   "Koert van Mensvoort's network on technology as a 'next nature': In Vitro Meat Cookbook, NANO Supermarket, ECO coin.", "Koert van Mensvoort 发起的网络，把技术视为“次自然”：In Vitro Meat Cookbook、NANO Supermarket、ECO coin。",
-   people="Koert van Mensvoort, Hendrik-Jan Grievink"),
+ # next-nature: one record, id nextnature, in speculative.py
 ]
 
 EVENTS = [
@@ -643,7 +639,7 @@ LEADS = [
  {"title": "Matt Ward, 'Critical about Critical and Speculative Design' (2019)", "why": "Venue and URL not found (Crossref has his 2022 chapter 'The life and death of critical and speculative design' in Critical by Design?, a possible substitute)."},
  {"title": "Ramia Mazé & Johan Redström, 'Difficult Forms: Critical Practices of Design and Research' (International Journal of Design / Research Design Journal, 2009)", "why": "No DOI on Crossref; the IJD article page id could not be confirmed."},
  {"title": "Bill Gaver, 'Designing for Homo Ludens' (i3 Magazine, 2002): introduced ludic design", "why": "No DOI or stable URL found."},
- {"title": "Tobie Kerridge, Designing Debate (PhD, Goldsmiths, 2015); Alexandra Daisy Ginsberg, Better (PhD, RCA, 2018); James Auger, Why Robot? (PhD, RCA, 2012)", "why": "Repository records not found without search."},
+ {"title": "Tobie Kerridge, Designing Debate (PhD, Goldsmiths, 2015); Alexandra Daisy Ginsberg, Better (PhD, RCA, 2017); James Auger, Why Robot? (PhD, RCA, 2012)", "why": "Repository records not found without search."},
  {"title": "Lucy Kimbell, Applying Design Approaches to Policy Making: Discovering Policy Lab (University of Brighton, 2015)", "why": "Repository URL not found."},
  {"title": "Ivica Mitrović, Introduction to Speculative Design Practice (2015)", "why": "No stable URL found."},
  {"title": "Lesley-Ann Noel, The Designer's Critical Alphabet (2020)", "why": "criticalalphabet.com has expired; no publisher page found."},

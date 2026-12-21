@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">The Shang oracle-bone procedure: preface, charge, crack, prognostication, verification</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <!-- making the crack -->
+  <text x="400" y="62" text-anchor="middle" class="t-s" data-en="making the crack" data-zh="钻凿与灼兆">making the crack</text>
+  <rect class="f0" x="185" y="78" width="130" height="44" rx="6"/><rect class="ln" x="185" y="78" width="130" height="44" rx="6"/>
+  <text x="250" y="105" text-anchor="middle" data-en="Hollows drilled" data-zh="钻凿">Hollows drilled</text>
+  <rect class="f0" x="335" y="78" width="130" height="44" rx="6"/><rect class="ln" x="335" y="78" width="130" height="44" rx="6"/>
+  <text x="400" y="105" text-anchor="middle" data-en="Heat applied" data-zh="灼">Heat applied</text>
+  <rect class="f0" x="485" y="78" width="130" height="44" rx="6"/><rect class="ln" x="485" y="78" width="130" height="44" rx="6"/>
+  <text x="550" y="105" text-anchor="middle" data-en="Crack appears" data-zh="兆（裂纹）">Crack appears</text>
+  <path class="ln" d="M316 100H333" marker-end="url(#arr)"/><path class="ln" d="M466 100H483" marker-end="url(#arr)"/>
+  <path class="ln" d="M285 208L262 124" marker-end="url(#arr)"/>
+  <path class="ln" d="M545 124L470 208" marker-end="url(#arr)"/>
+  <!-- the four parts -->
+  <rect class="f0" x="40" y="210" width="140" height="90" rx="8"/><rect class="ln" x="40" y="210" width="140" height="90" rx="8"/>
+  <text x="110" y="246" text-anchor="middle" class="t-h" data-en="Preface" data-zh="前辞">Preface</text>
+  <text x="110" y="272" text-anchor="middle" class="t-s" data-en="day, diviner" data-zh="日期、贞人">day, diviner</text>
+  <rect class="fa" x="200" y="210" width="170" height="90" rx="8"/><rect class="sa" x="200" y="210" width="170" height="90" rx="8" stroke-width="1.5"/>
+  <text x="285" y="240" text-anchor="middle" class="t-a" data-en="Charge" data-zh="命辞">Charge</text>
+  <text x="285" y="263" text-anchor="middle" class="t-s" data-en="the matter put" data-zh="所问之事">the matter put</text>
+  <text x="285" y="284" text-anchor="middle" class="t-s" data-en="often as a +/− pair" data-zh="常作正反对贞">often as a +/− pair</text>
+  <rect class="fb" x="382" y="210" width="166" height="90" rx="8"/><rect class="sb" x="382" y="210" width="166" height="90" rx="8" stroke-width="1.5"/>
+  <text x="465" y="246" text-anchor="middle" class="t-b" data-en="Prognostication" data-zh="占辞">Prognostication</text>
+  <text x="465" y="272" text-anchor="middle" class="t-s" data-en="the king reads the crack" data-zh="王观兆而断">the king reads the crack</text>
+  <rect class="fc" x="620" y="210" width="140" height="90" rx="8"/><rect class="sc" x="620" y="210" width="140" height="90" rx="8" stroke-width="1.5"/>
+  <text x="690" y="246" text-anchor="middle" class="t-c" data-en="Verification" data-zh="验辞">Verification</text>
+  <text x="690" y="272" text-anchor="middle" class="t-s" data-en="what happened" data-zh="事后所记">what happened</text>
+  <path class="ln" d="M181 255H198" marker-end="url(#arr)"/>
+  <path class="ln-dash" d="M550 255H616" marker-end="url(#arr-soft)"/>
+  <text x="584" y="243" text-anchor="middle" class="t-s" data-en="event" data-zh="事件">event</text>
+  <!-- the check -->
+  <path class="ln-dash" d="M690 302C690 352 465 352 465 304" marker-end="url(#arr-soft)"/>
+  <text x="578" y="370" text-anchor="middle" class="t-s" data-en="checked against" data-zh="与占辞对照">checked against</text>
+  <!-- time -->
+  <path class="ln" d="M40 410H760" marker-end="url(#arr)"/>
+  <path class="ln" d="M285 404V416"/><path class="ln" d="M690 404V416"/>
+  <text x="285" y="436" text-anchor="middle" class="t-s" data-en="day of divination" data-zh="占卜之日">day of divination</text>
+  <text x="690" y="436" text-anchor="middle" class="t-s" data-en="days or weeks later" data-zh="数日或数旬之后">days or weeks later</text>
+  <text x="40" y="474" class="t-s" data-en="All parts carved beside the cracks; full four-part records are rare" data-zh="各部分刻于兆旁；四部分俱全的记录很少">All parts carved beside the cracks; full four-part records are rare</text>
+  <text x="760" y="474" text-anchor="end" class="t-s" data-en="after Keightley 1978" data-zh="据 Keightley（1978）重绘">after Keightley 1978</text>
+</svg>

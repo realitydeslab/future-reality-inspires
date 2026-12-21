@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Perez&#x27;s great surges</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <rect class="f0" x="372" y="70" width="56" height="350"/>
+  <path class="fa" d="M80 70H372V420H80z" fill-opacity=".07"/>
+  <path class="fc" d="M428 70H720V420H428z" fill-opacity=".07"/>
+  <path class="ln" d="M80 420H750" marker-end="url(#arr)"/>
+  <path class="ln-soft" d="M215 420V428M565 420V428"/>
+  <path class="sb" d="M110 400C200 398 270 330 320 190C335 150 350 150 362 200C372 240 380 300 392 320"/>
+  <path class="ln" d="M100 404C260 402 330 360 400 270C470 180 560 120 710 112" stroke-width="2.5"/>
+  <circle class="dot" cx="100" cy="404" r="5"/>
+  <path class="ln-dash" d="M620 404C660 403 690 395 730 380"/>
+  <circle class="dot" cx="620" cy="404" r="4"/>
+  <text x="226" y="96" text-anchor="middle" class="t-a" data-en="Installation period" data-zh="导入期">Installation period</text>
+  <text x="574" y="96" text-anchor="middle" class="t-c" data-en="Deployment period" data-zh="展开期">Deployment period</text>
+  <text x="400" y="452" text-anchor="middle" class="t-s" data-en="turning point" data-zh="转折点">turning point</text>
+  <text x="147" y="444" text-anchor="middle" class="t-s" data-en="irruption" data-zh="爆发">irruption</text>
+  <text x="292" y="444" text-anchor="middle" class="t-s" data-en="frenzy" data-zh="狂热">frenzy</text>
+  <text x="497" y="444" text-anchor="middle" class="t-s" data-en="synergy" data-zh="协同">synergy</text>
+  <text x="642" y="444" text-anchor="middle" class="t-s" data-en="maturity" data-zh="成熟">maturity</text>
+  <text x="118" y="378" text-anchor="start" data-en="big bang" data-zh="大爆炸">big bang</text>
+  <text x="255" y="182" text-anchor="end" class="t-b" data-en="financial bubble" data-zh="金融泡沫">financial bubble</text>
+  <text x="255" y="202" text-anchor="end" class="t-s" data-en="then crash" data-zh="随后崩盘">then crash</text>
+  <text x="560" y="236" text-anchor="middle" data-en="spread of the revolution" data-zh="技术革命的扩散">spread of the revolution</text>
+  <text x="560" y="300" text-anchor="middle" class="t-c" data-en="golden age" data-zh="黄金时代">golden age</text>
+  <text x="640" y="378" text-anchor="middle" class="t-s" data-en="next big bang" data-zh="下一次大爆炸">next big bang</text>
+  <text x="776" y="476" text-anchor="end" class="t-s" data-en="schematic, after Perez 2002" data-zh="示意，据 Perez（2002）重绘">schematic, after Perez 2002</text>
+</svg>

@@ -8,13 +8,14 @@
      views-history.js   history: eras, milestones, classic works, people, year-by-year list
      views-glossary.js  concepts, concept page, distinction tables, models, model page
      views-methods.js   method family tree (SVG), method panel, list fallback, qualities, matrix
+     views-lineage.js   family tree of masters and schools (speculative, critical, fictional design as RTD)
      views-people.js    people, person page, groups, group page
      dialog.js          the work dialog
      main.js            navigation, router, events, boot */
 (() => {
   const me = document.currentScript;
   const v = (me && me.src.split("?v=")[1]) || "";
-  const mods = ["core", "cards", "views-home", "views-works", "views-history", "views-glossary", "views-methods", "views-people", "dialog", "main"];
+  const mods = ["core", "cards", "views-home", "views-works", "views-history", "views-glossary", "views-methods", "views-lineage", "views-meta", "views-quality", "views-people", "dialog", "main"];
   for (const m of mods) {
     const s = document.createElement("script");
     s.src = `assets/js/${m}.js${v ? "?v=" + v : ""}`;

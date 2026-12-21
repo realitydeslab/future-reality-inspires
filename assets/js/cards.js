@@ -145,7 +145,7 @@
     return `<a class="chip chip--field" href="${F.href("field", fid, s ? sub : "")}" style="--h:${F.hue(fid)}"><span class="card__dot" aria-hidden="true"></span>${esc(F.nm(f))}${s ? ` › ${esc(F.nm(s))}` : ""}</a>`; };
 
   /* lane hues for the method tree: 11 tints spread round the colour wheel (oklch hue angles) */
-  const LANE_HUES = [255, 220, 185, 150, 115, 80, 45, 15, 345, 315, 285];
+  const LANE_HUES = [255, 220, 185, 150, 115, 80, 45, 15, 345, 315, 285, 30, 200, 100, 330, 165, 60, 240, 0, 130];
   F.laneHue = (lane) => { const i = F.G ? F.G.lanes.findIndex((l) => l.id === lane) : -1; return LANE_HUES[(i < 0 ? 0 : i) % LANE_HUES.length]; };
 
   /* ---------- page furniture ---------- */

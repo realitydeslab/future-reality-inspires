@@ -1,0 +1,562 @@
+{
+ "batch": "othertimes",
+ "works": [
+  {
+   "id": "geoffroy-1836-napoleon-conquete-du-monde",
+   "title": "Napoléon et la conquête du monde, 1812–1832: histoire de la monarchie universelle",
+   "year": 1836,
+   "authors": "Louis Geoffroy",
+   "field": "sflit",
+   "sub": "proto",
+   "kind": "fiction",
+   "venue": "Paulin, Paris",
+   "source_url": "https://openlibrary.org/works/OL24341230W",
+   "idea_en": "An early alternate-history novel: Napoleon wins in Russia in 1812, then conquers England and the world.",
+   "idea_zh": "早期的架空历史小说：拿破仑 1812 年在俄国获胜，随后征服英国乃至全世界。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/10864502-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Napoléon et la conquête du monde, 1812–1832: histoire de la monarchie universelle (2018)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL24341230W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-21"
+  },
+  {
+   "id": "renouvier-1876-uchronie",
+   "title": "Uchronie (l'utopie dans l'histoire)",
+   "year": 1876,
+   "authors": "Charles Renouvier",
+   "field": "sflit",
+   "sub": "proto",
+   "kind": "fiction",
+   "venue": "Bureau de la Critique philosophique, Paris",
+   "source_url": "https://openlibrary.org/works/OL22531369W",
+   "idea_en": "A philosopher's history of Europe as it might have been; the title coins 'uchronia', a 'no-time' on the model of utopia's 'no-place'.",
+   "idea_zh": "一位哲学家写的“本可能如此”的欧洲史；书名造出“乌有时”（uchronie）一词，仿照乌托邦的“乌有之乡”。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/10474531-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Uchronie (l'utopie dans l'histoire) (2008)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL22531369W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-21"
+  },
+  {
+   "id": "squire-1931-if-it-had-happened-otherwise",
+   "title": "If It Had Happened Otherwise",
+   "year": 1931,
+   "authors": "J. C. Squire (ed.)",
+   "field": "history",
+   "sub": "historiography",
+   "kind": "book",
+   "venue": "Longmans, Green & Co., London",
+   "source_url": "https://openlibrary.org/works/OL1117940W",
+   "idea_en": "The first anthology of counterfactual essays: historians and writers, Churchill among them, each change one turning point.",
+   "idea_zh": "第一部反事实文集：历史学家与作家（包括丘吉尔）各自改动一个历史转折点。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9345575-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of If It Had Happened Otherwise (1931)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1117940W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-21"
+  },
+  {
+   "id": "fogel-1964-railroads-american-economic-growth",
+   "title": "Railroads and American Economic Growth: Essays in Econometric History",
+   "year": 1964,
+   "authors": "Robert William Fogel",
+   "field": "history",
+   "sub": "historiography",
+   "kind": "book",
+   "venue": "Johns Hopkins Press",
+   "source_url": "https://openlibrary.org/works/OL3168181W",
+   "idea_en": "Models the 1890 US economy without railroads and finds their 'social saving' small: a counterfactual put into numbers.",
+   "idea_zh": "为没有铁路的 1890 年美国经济建模，发现铁路的“社会节约”很小：把反事实算成数字。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/7920076-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Railroads and American Economic Growth: Essays in Econometric History (1964)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL3168181W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-21"
+  },
+  {
+   "id": "neustadt-1986-thinking-in-time",
+   "title": "Thinking in Time: The Uses of History for Decision Makers",
+   "year": 1986,
+   "authors": "Richard E. Neustadt, Ernest R. May",
+   "field": "history",
+   "sub": "historiography",
+   "kind": "book",
+   "venue": "Free Press, New York",
+   "source_url": "https://openlibrary.org/works/OL82669W",
+   "idea_en": "Teaches officials to test the historical analogies they reach for and to see an issue as part of a stream of time before deciding.",
+   "idea_zh": "教官员检验自己随手搬来的历史类比，并在决策前把问题放进时间之流中看。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/4149680-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Thinking in Time: The Uses of History for Decision Makers (1986)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL82669W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-21"
+  },
+  {
+   "id": "tetlock-1996-counterfactual-thought-experiments-world",
+   "title": "Counterfactual Thought Experiments in World Politics: Logical, Methodological, and Psychological Perspectives",
+   "year": 1996,
+   "authors": "Philip E. Tetlock, Aaron Belkin (eds.)",
+   "field": "history",
+   "sub": "historiography",
+   "kind": "book",
+   "venue": "Princeton University Press",
+   "source_url": "https://press.princeton.edu/books/paperback/9780691027913/counterfactual-thought-experiments-in-world-politics",
+   "idea_en": "Argues that causal claims about history rest on counterfactuals and proposes criteria for telling plausible from implausible ones.",
+   "idea_zh": "指出关于历史的因果论断都依赖反事实，并提出区分可信与不可信反事实的标准。",
+   "lenses": [
+    "policy"
+   ],
+   "status": "other",
+   "isbn": "9780691027913",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/440827-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Counterfactual Thought Experiments in World Politics: Logical, Methodological, and Psychological Perspectives (1996)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL18285391W"
+    }
+   ],
+   "verified": "page(bot-wall), openlibrary 2026-12-21"
+  },
+  {
+   "id": "ferguson-1997-virtual-history",
+   "title": "Virtual History: Alternatives and Counterfactuals",
+   "year": 1997,
+   "authors": "Niall Ferguson (ed.)",
+   "field": "history",
+   "sub": "historiography",
+   "kind": "book",
+   "venue": "Picador, London",
+   "source_url": "https://openlibrary.org/works/OL792940W",
+   "idea_en": "Historians write chapter-length counterfactuals (no English Civil War, a German victory in 1940) to argue for contingency against determinism.",
+   "idea_zh": "历史学家各写一章反事实（没有英国内战、德国 1940 年获胜等），以偶然性反驳决定论。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/5264295-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Virtual History: Alternatives and Counterfactuals (1997)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL792940W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-21"
+  },
+  {
+   "id": "kahneman-1982-simulation-heuristic",
+   "title": "The simulation heuristic",
+   "year": 1982,
+   "authors": "Daniel Kahneman, Amos Tversky",
+   "field": "theory",
+   "sub": "anticipation",
+   "kind": "paper",
+   "venue": "Judgment under Uncertainty: Heuristics and Biases (Cambridge University Press)",
+   "source_url": "",
+   "idea_en": "People judge how likely or how upsetting an outcome is by how easily they can mentally run a scenario that leads to it, including 'if only' undoings of the past.",
+   "idea_zh": "人们以能否轻易在脑中推演出通往某结果的情景，来判断它有多可能、多令人懊恼，包括对过去的“要是当初”。",
+   "paper": {
+    "doi": "10.1017/CBO9780511809477.015",
+    "arxiv": "",
+    "venue": "Judgment under Uncertainty: Heuristics and Biases (Cambridge University Press)",
+    "title": "The simulation heuristic",
+    "url": "https://doi.org/10.1017/CBO9780511809477.015"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "roese-1997-counterfactual-thinking",
+   "title": "Counterfactual thinking",
+   "year": 1997,
+   "authors": "Neal J. Roese",
+   "field": "theory",
+   "sub": "anticipation",
+   "kind": "paper",
+   "venue": "Psychological Bulletin",
+   "source_url": "",
+   "idea_en": "Reviews research on imagined alternatives to the past: upward counterfactuals ('it could have been better') feed plans for next time.",
+   "idea_zh": "综述对过去的想象性替代的研究：上行反事实（“本可以更好”）会转化为下一次的计划。",
+   "paper": {
+    "doi": "10.1037/0033-2909.121.1.133",
+    "arxiv": "",
+    "venue": "Psychological Bulletin",
+    "title": "Counterfactual thinking",
+    "url": "https://doi.org/10.1037/0033-2909.121.1.133"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "klein-2007-performing-project-premortem",
+   "title": "Performing a Project Premortem",
+   "year": 2007,
+   "authors": "Gary Klein",
+   "field": "methods",
+   "sub": "frameworks",
+   "kind": "essay",
+   "venue": "Harvard Business Review",
+   "source_url": "https://hbr.org/2007/09/performing-a-project-premortem",
+   "idea_en": "Before a project starts, the team imagines it has failed and each member writes down why.",
+   "idea_zh": "项目开始前，团队设想它已经失败，每人写下失败的原因。",
+   "lenses": [
+    "business"
+   ],
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "Performing a Project Premortem",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "giannone-2008-nowcasting-real-time-informational",
+   "title": "Nowcasting: The real-time informational content of macroeconomic data",
+   "year": 2008,
+   "authors": "Domenico Giannone, Lucrezia Reichlin, David Small",
+   "field": "methods",
+   "sub": "forecasting",
+   "kind": "paper",
+   "venue": "Journal of Monetary Economics",
+   "source_url": "",
+   "idea_en": "A model that reads many monthly releases as they arrive to estimate current-quarter GDP before official figures exist.",
+   "idea_zh": "一个模型随各类月度数据陆续发布而读入，在官方数字出来之前估计本季度 GDP。",
+   "lenses": [
+    "policy"
+   ],
+   "paper": {
+    "doi": "10.1016/j.jmoneco.2008.05.010",
+    "arxiv": "",
+    "venue": "Journal of Monetary Economics",
+    "title": "Nowcasting: The real-time informational content of macroeconomic data",
+    "url": "https://doi.org/10.1016/j.jmoneco.2008.05.010"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "pierce-2014-counterfunctional-things",
+   "title": "Counterfunctional things: exploring possibilities in designing digital limitations",
+   "year": 2014,
+   "authors": "James Pierce, Eric Paulos",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "paper",
+   "venue": "DIS 2014 (ACM)",
+   "source_url": "",
+   "idea_en": "Design studies of digital cameras and displays that deliberately work against some of their own functions, offered as an approach to designing technology.",
+   "idea_zh": "一组设计研究：故意与自身部分功能作对的数码相机与显示器，作为设计技术的一种取径。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1145/2598510.2598522",
+    "arxiv": "",
+    "venue": "DIS 2014 (ACM)",
+    "title": "Counterfunctional things: exploring possibilities in designing digital limitations",
+    "url": "https://doi.org/10.1145/2598510.2598522"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "nooney-2019-speculative-pasts-pedagogy",
+   "title": "A 'speculative pasts' pedagogy: where speculative design meets historical thinking",
+   "year": 2019,
+   "authors": "Laine Nooney, Tega Brain",
+   "field": "speculative",
+   "sub": "theory",
+   "kind": "paper",
+   "venue": "Digital Creativity",
+   "source_url": "",
+   "idea_en": "Students research a moment in the history of technology and design an artefact from a past that could have happened.",
+   "idea_zh": "学生研究技术史上的一个时刻，为一段本可能发生的过去设计一件物品。",
+   "paper": {
+    "doi": "10.1080/14626268.2019.1683042",
+    "arxiv": "",
+    "venue": "Digital Creativity",
+    "title": "A 'speculative pasts' pedagogy: where speculative design meets historical thinking",
+    "url": "https://doi.org/10.1080/14626268.2019.1683042"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "friedman-2010-multi-lifespan-information-system",
+   "title": "Multi-lifespan information system design: a research initiative for the HCI community",
+   "year": 2010,
+   "authors": "Batya Friedman, Lisa P. Nathan",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "CHI 2010 (ACM)",
+   "source_url": "",
+   "idea_en": "Proposes designing information systems for problems that outlast a human lifespan, such as justice after genocide, with ways to hand work across generations.",
+   "idea_zh": "主张为超出一代人寿命的问题（如种族灭绝之后的正义）设计信息系统，并设法把工作交接给后来者。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1145/1753326.1753665",
+    "arxiv": "",
+    "venue": "CHI 2010 (ACM)",
+    "title": "Multi-lifespan information system design: a research initiative for the HCI community",
+    "url": "https://doi.org/10.1145/1753326.1753665"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "robert-1796-grand-gallery-louvre-ruins",
+   "title": "Imaginary View of the Grand Gallery of the Louvre in Ruins",
+   "year": 1796,
+   "authors": "Hubert Robert",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "artefact",
+   "venue": "Musée du Louvre, Paris",
+   "source_url": "https://en.wikipedia.org/wiki/Hubert_Robert",
+   "idea_en": "The new public museum painted as a future ruin, with people sketching among broken vaults and statues.",
+   "idea_zh": "把新开放的公共博物馆画成未来的废墟：人们在坍塌的拱顶与雕像间写生。",
+   "status": "other",
+   "images": [],
+   "verified": "wikipedia 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": {
+     "title": "Hubert Robert",
+     "year": null,
+     "description": "French painter (1733–1808)"
+    }
+   }
+  },
+  {
+   "id": "macaulay-1979-motel-mysteries",
+   "title": "Motel of the Mysteries",
+   "year": 1979,
+   "authors": "David Macaulay",
+   "field": "speculative",
+   "sub": "precursors",
+   "kind": "book",
+   "venue": "Houghton Mifflin, Boston",
+   "source_url": "https://openlibrary.org/works/OL74030W",
+   "idea_en": "An illustrated satire in which archaeologists of the far future excavate a buried American motel and misread everything in it.",
+   "idea_zh": "一本图文讽刺书：遥远未来的考古学家发掘一座被掩埋的美国汽车旅馆，把里面的一切都读错了。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/255542-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Motel of the Mysteries (1979)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL74030W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-21"
+  },
+  {
+   "id": "rathje-1992-rubbish-archaeology-garbage",
+   "title": "Rubbish! The Archaeology of Garbage",
+   "year": 1992,
+   "authors": "William Rathje, Cullen Murphy",
+   "field": "history",
+   "sub": "historiography",
+   "kind": "book",
+   "venue": "HarperCollins, New York",
+   "source_url": "https://openlibrary.org/works/OL4126304W",
+   "idea_en": "Twenty years of the Garbage Project: digging landfills shows what a society actually discards, against what its people say they consume.",
+   "idea_zh": "垃圾计划二十年：挖掘填埋场，看一个社会实际扔掉了什么，对照人们自称消费了什么。",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/10988006-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Rubbish! The Archaeology of Garbage (1992)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL4126304W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-21"
+  },
+  {
+   "id": "harrison-2020-heritage-futures-comparative-approaches",
+   "title": "Heritage Futures: Comparative Approaches to Natural and Cultural Heritage Practices",
+   "year": 2020,
+   "authors": "Rodney Harrison, Caitlin DeSilvey, Cornelius Holtorf, Sharon Macdonald et al.",
+   "field": "planetary",
+   "sub": "deeptime",
+   "kind": "book",
+   "venue": "UCL Press",
+   "source_url": "",
+   "idea_en": "Compares how museums, seed banks, nuclear-waste agencies and others decide what to carry into the future, and so which futures they make.",
+   "idea_zh": "比较博物馆、种子库、核废料机构等如何决定把什么带进未来，也就是它们在造哪些未来。",
+   "lenses": [
+    "ecology"
+   ],
+   "paper": {
+    "doi": "10.14324/111.9781787356009",
+    "arxiv": "",
+    "venue": "UCL Press",
+    "title": "Heritage Futures: Comparative Approaches to Natural and Cultural Heritage Practices",
+    "url": "https://doi.org/10.14324/111.9781787356009"
+   },
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "holtorf-2020-cultural-heritage-future",
+   "title": "Cultural Heritage and the Future",
+   "year": 2020,
+   "authors": "Cornelius Holtorf, Anders Högberg (eds.)",
+   "field": "planetary",
+   "sub": "deeptime",
+   "kind": "book",
+   "venue": "Routledge",
+   "source_url": "",
+   "idea_en": "Essays arguing that heritage work should be judged by what it does for future people, and asking how heritage experts can think about the future.",
+   "idea_zh": "文集主张以遗产工作对未来之人的作用来衡量它，并追问遗产专家应如何思考未来。",
+   "paper": {
+    "doi": "10.4324/9781315644615",
+    "arxiv": "",
+    "venue": "Routledge",
+    "title": "Cultural Heritage and the Future",
+    "url": "https://doi.org/10.4324/9781315644615"
+   },
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "magnason-2019-letter-to-the-future-okjokull",
+   "title": "A Letter to the Future (Okjökull memorial plaque)",
+   "year": 2019,
+   "authors": "Andri Snær Magnason; Cymene Howe, Dominic Boyer",
+   "field": "planetary",
+   "sub": "deeptime",
+   "kind": "artefact",
+   "venue": "Okjökull, Iceland",
+   "source_url": "https://en.wikipedia.org/wiki/Okj%C3%B6kull",
+   "idea_en": "A plaque for the first Icelandic glacier to lose glacier status, addressed to readers two hundred years on: 'Only you know if we did it.'",
+   "idea_zh": "为冰岛第一座失去冰川地位的冰川立的纪念牌，写给两百年后的读者：“只有你们知道我们是否做到了。”",
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Iceland_in_2005.jpg/1280px-Iceland_in_2005.jpg",
+     "kind": "photo",
+     "credit": "Reykholt",
+     "licence": "CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Iceland_in_2005.jpg"
+    }
+   ],
+   "verified": "wikipedia 2026-12-21"
+  }
+ ],
+ "people": [],
+ "events": [],
+ "concepts": [],
+ "distinctions": [],
+ "models": [],
+ "methods": [],
+ "qualities": [],
+ "meta": {},
+ "leads": [],
+ "dropped": []
+}

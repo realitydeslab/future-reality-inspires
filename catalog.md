@@ -2,7 +2,7 @@
 
 A bilingual survey of designing futures, compiled by Reality Design Lab: futures studies and foresight, anticipation and expectations, speculative and critical design, design fiction, experiential and participatory futures, science fiction theory and classic works, SF on screen, futurisms (Afrofuturism, Indigenous futurisms, Sinofuturism, solarpunk, accelerationism described, not endorsed), theory of time and lost futures, SF prototyping and SF as research, and AI narratives, forecasting and hyperstition. Each field has a short history. Entries were checked against their sources (Crossref, arXiv, Open Library, Wikipedia/Wikidata or the work's own page); the few that could not be checked are marked. No full texts are hosted.
 
-https://future.reality.design · 2026-12-18 · 2846 works · 54 groups & people
+https://future.reality.design · 2026-12-21 · 3164 works · 80 groups & people
 
 ## How an AI assistant should use this file
 
@@ -15,9 +15,31 @@ https://future.reality.design · 2026-12-18 · 2846 works · 54 groups & people
 
 How the future became something people study and design: from prophecy and divination, through the idea of progress, to the first futurologists, and the historians who have told this story.
 
+**History.** The history of the future has two strands: how people have thought about what is to come, and how historians have studied that thinking. The first strand runs from oracles and apocalypses through Augustine, Ibn Khaldun and Nostradamus to the probability of Pascal, Graunt and Bernoulli. Around 1750 Turgot and Condorcet made the future open time shaped by progress; Malthus, Comte and Marx gave it laws and limits. In 1902 H. G. Wells called for a science of the future, and in the 1940s Ossip Flechtheim named it futurology. The second strand began with J. B. Bury's The Idea of Progress (1920) and I. F. Clarke's studies of future fiction (1966, 1979). Reinhart Koselleck (1979) and Lucian Hölscher (1999) dated the modern future to the late eighteenth century. Since the 2012 American Historical Review forum, historians such as Jenny Andersson, Elke Seefried and Eglė Rindzevičiūtė have written Cold War futurology into world history.
+
 ### Prophecy, divination & eschatology (before 1750)
 
 Oracles, almanacs, apocalypses and cyclical histories: futures that were fated, revealed or repeated.
+
+#### Artemidorus' Oneirocritica: Text, Translation, and Commentary — Artemidorus of Daldis (tr. Daniel E. Harris-McCoy) (2012)
+- Type: Book · Published: Oxford University Press
+- Idea: The one Greco-Roman dream book to survive (2nd century CE): five books that read dreams as forecasts, built from cases the author collected; dated here by the 2012 translation.
+- Page: https://en.wikipedia.org/wiki/Oneirocritica
+
+#### Abū Maʿšar on Historical Astrology: The Book of Religions and Dynasties (On the Great Conjunctions) — Abū Maʿshar al-Balkhī (ed. and tr. Keiji Yamamoto and Charles Burnett) (2000)
+- Type: Book · Published: Brill, Leiden (2 vols.)
+- Idea: Edition and translation of the 9th-century treatise that dates the rise and fall of religions and dynasties by the cycles of Saturn–Jupiter conjunctions.
+- Page: https://web.archive.org/web/20250706040620/https://brill.com/display/title/2134
+
+#### Tetrabiblos — Claudius Ptolemy (tr. F. E. Robbins) (1940)
+- Type: Book · Published: Loeb Classical Library 435, Harvard University Press
+- Idea: Ptolemy's astrology (2nd century CE) holds that the stars' influence can be known only with probability, and sets out forecasts for nations and persons; dated by the Loeb translation.
+- Page: https://web.archive.org/web/20250526054151/https://www.loebclassics.com/view/LCL435/1940/volume.xml
+
+#### The Book of Chilam Balam of Chumayel — Ralph L. Roys (tr.) (1933)
+- Type: Book · Published: Carnegie Institution of Washington, Publication 438 · Lenses: Indigenous, Decolonial & non-Western
+- Idea: A Yucatec Maya book copied in 1782 that mixes history and prophecy arranged by k'atun, the 20-year period whose events were expected to return; dated here by Roys's translation.
+- Page: https://www.sacred-texts.com/nam/maya/cbc/index.htm
 
 #### De Divinatione (On Divination) — Marcus Tullius Cicero (tr. W. A. Falconer) (1923)
 - Type: Book · Published: Loeb Classical Library 154, Harvard University Press · not yet checked against a source page
@@ -62,7 +84,13 @@ Oracles, almanacs, apocalypses and cyclical histories: futures that were fated, 
 #### Natural and Political Observations Made upon the Bills of Mortality — John Graunt (1662)
 - Type: Book · Published: London
 - Idea: Graunt counted London's weekly burials and christenings to estimate population and risk: the start of statistics, and of the future read from numbers.
+- What: Graunt turned the parish lists of deaths kept since the plague years into tables, estimated London's population and noticed stable ratios, such as more boys born than girls. Demography, actuarial science and statistical forecasting descend from this pamphlet.
 - Page: https://openlibrary.org/works/OL7013552W
+
+#### Christian Astrology — William Lilly (1647)
+- Type: Book · Published: John Partridge and Humphrey Blunden, London
+- Idea: The first full manual of astrology in English, chiefly of horary astrology: a chart cast for the moment a question is asked answers it.
+- Page: https://en.wikipedia.org/wiki/William_Lilly
 
 #### The Prophesie of Mother Shipton — Mother Shipton (attributed) (1641)
 - Type: Book · Published: London
@@ -112,7 +140,7 @@ The Enlightenment turns the future into open time: progress, the first novels se
 
 #### What May Happen in the Next Hundred Years — John Elfreth Watkins Jr. (1900)
 - Type: Essay / report · Published: Ladies' Home Journal, December 1900
-- Idea: An engineer polls experts for a magazine and forecasts mobile phones, colour photographs from afar and ready-made meals; many came true.
+- Idea: An engineer's forecasts for a women's magazine: wireless telephones spanning the world, colour photographs telegraphed from any distance, ready-cooked meals bought from shops.
 - Page: https://web.archive.org/web/20260720033029/http://yorktownhistory.org/wp-content/archives/homepages/1900_predictions.htm
 
 #### The Future of War in Its Technical, Economic and Political Relations — Jan Gotlib Bloch (1898)
@@ -122,12 +150,12 @@ The Enlightenment turns the future into open time: progress, the first novels se
 
 #### Dans cent ans — Charles Richet (1892)
 - Type: Book · Published: Paul Ollendorff, Paris
-- Idea: The physiologist (later a Nobel laureate) projects population, energy and the balance of nations a century ahead, as a scientist's forecast rather than a romance.
+- Idea: The physiologist Charles Richet, later a Nobel laureate, looks a century ahead in a scientist's essay of forecasting rather than a romance.
 - Page: https://openlibrary.org/works/OL36962919W
 
 #### 雪中梅 (Setchūbai, Plum Blossoms in Snow) — 末広鉄腸 (Suehiro Tetchō) (1886)
 - Type: Novel / story · Published: Hakubunsha, Tokyo
-- Idea: A Meiji political novel that opens in a future Japan celebrating its constitutional parliament, then tells how that future was won.
+- Idea: A Meiji political novel that opens in Tokyo in 2040 (Meiji 173), where two men find old books recounting how their present came about.
 - Page: https://en.wikipedia.org/wiki/Setch%C5%ABbai
 
 #### Le Vingtième Siècle — Albert Robida (1883)
@@ -175,12 +203,13 @@ The Enlightenment turns the future into open time: progress, the first novels se
 
 #### Le Roman de l'avenir — Félix Bodin (1834)
 - Type: Novel / story · Published: Lecointe et Pougin, Paris
-- Idea: Bodin's 'novel of the future' (1834) comes with a preface arguing for a new literary genre set in times to come; historians call it the first theory of futuristic fiction.
+- Idea: Bodin's 'novel of the future' (1834) comes with a preface arguing for fiction set in times to come as a new literary genre.
 - Page: https://openlibrary.org/works/OL11681446W
 
 #### Cours de philosophie positive — Auguste Comte (1830)
 - Type: Book · Published: Bachelier, Paris · not yet checked against a source page
 - Idea: Comte's six volumes (1830–42) found sociology on a law of three stages and promise a science that would foresee in order to provide: 'savoir pour prévoir'.
+- What: Comte arranged the sciences in a hierarchy crowned by sociology and held that each branch of knowledge passes through theological, metaphysical and positive stages. Its promise of social prediction inspired planners and was criticised by later futurists.
 
 #### Essai philosophique sur les probabilités — Pierre-Simon Laplace (1814)
 - Type: Book · Published: Courcier, Paris · Key concept: Laplace's demon · not yet checked against a source page
@@ -213,7 +242,7 @@ The Enlightenment turns the future into open time: progress, the first novels se
 - Page: https://en.wikipedia.org/wiki/Idea_for_a_Universal_History_with_a_Cosmopolitan_Purpose
 
 #### Tableau philosophique des progrès successifs de l'esprit humain — Anne Robert Jacques Turgot (1750)
-- Type: Essay / report · Published: Discourse at the Sorbonne, 11 December 1750
+- Type: Essay / report · Published: Discourse at the Sorbonne, 1750
 - Idea: Turgot's Sorbonne discourse (1750) describes humanity advancing through stages, through errors and setbacks, towards greater perfection: progress as a law of history.
 
 ### Early futurology & planning (1900–1945)
@@ -222,7 +251,8 @@ Wells calls for a science of the future; five-year plans, technocracy, the To-da
 
 #### Teaching the Future: A Contribution to the Intellectual Renaissance of Our Time — Ossip K. Flechtheim (1945)
 - Type: Paper · Status: Peer-reviewed · Published: Journal of Higher Education 16(9) · Key concept: futurology
-- Idea: Flechtheim proposes that universities teach the future as a subject, under the name he had coined in 1943: futurology.
+- Idea: Flechtheim proposes that universities teach the future as a subject and calls the new science futurology.
+- What: A German émigré in the United States, Flechtheim argued that the future should be studied as systematically as history, and taught. The essay is the usual starting point of histories of futures studies as an academic field.
 - Paper: https://doi.org/10.1080/00221546.1945.11774322 (Journal of Higher Education 16(9)) doi:10.1080/00221546.1945.11774322
 
 #### The Garrison State — Harold D. Lasswell (1941)
@@ -237,12 +267,12 @@ Wells calls for a science of the future; five-year plans, technocracy, the To-da
 
 #### Technological Trends and National Policy — National Resources Committee (William F. Ogburn, chair of subcommittee) (1937)
 - Type: Book · Published: US Government Printing Office, Washington · Lenses: Policy & government
-- Idea: The first government study of technology forecasting, with Gilfillan's chapter on predicting inventions; it missed jet engines, nuclear power and radar.
+- Idea: A US government report on the social effects of coming technologies, with a chapter by Gilfillan on how inventions can be predicted.
 - Page: https://openlibrary.org/works/OL6556913W
 
 #### The Sociology of Invention — S. Colum Gilfillan (1935)
 - Type: Book · Published: Follett, Chicago
-- Idea: Gilfillan argues that inventions arise from many small steps and can therefore be predicted; his 1937 list of 'inventions to come' was largely right.
+- Idea: Gilfillan argues that inventions arise from many small accumulating steps by many people, and can therefore be studied and predicted.
 - Page: https://openlibrary.org/works/OL123368W
 
 #### A Study of History — Arnold J. Toynbee (1934)
@@ -260,17 +290,18 @@ Wells calls for a science of the future; five-year plans, technocracy, the To-da
 
 #### Fifty Years Hence — Winston Churchill (1931)
 - Type: Essay / report · Published: Strand Magazine; Maclean's
-- Idea: Churchill forecasts nuclear energy, grown meat and television, and warns that moral progress lags behind technical progress.
+- Idea: Churchill's magazine essay forecasts nuclear energy, wireless telephones and television, extrapolating the science of 1931 fifty years ahead.
 - Page: https://www.nationalchurchillmuseum.org/fifty-years-hence.html
 
 #### Economic Possibilities for our Grandchildren — John Maynard Keynes (1930)
 - Type: Essay / report · Published: The Nation and Athenaeum; Essays in Persuasion (1931) · not yet checked against a source page
 - Idea: In the Depression, Keynes forecasts that a century of compound growth will solve 'the economic problem' and leave his grandchildren a fifteen-hour week.
+- What: Keynes argued that compound interest and technical progress would raise living standards four- to eightfold within a century, leaving people to learn how to use their leisure. It is the most quoted economic forecast of the twentieth century, half right and half wrong.
 - Page: http://www.econ.yale.edu/smith/econ116a/keynes1.pdf
 
 #### The World in 2030 A.D. — Frederick Edwin Smith, 1st Earl of Birkenhead (1930)
 - Type: Book · Published: Hodder & Stoughton, London
-- Idea: A Conservative politician's forecast of a century ahead: synthetic food, ectogenesis, and wars fought from the air.
+- Idea: A Conservative politician and lawyer looks a century ahead to the world of 2030, in one of the interwar books of popular forecasting.
 - Page: https://openlibrary.org/works/OL3367972W
 
 #### The World, the Flesh and the Devil: An Enquiry into the Future of the Three Enemies of the Rational Soul — J. D. Bernal (1929)
@@ -279,12 +310,12 @@ Wells calls for a science of the future; five-year plans, technocracy, the To-da
 
 #### The Future — Archibald Montgomery Low (1925)
 - Type: Book · Published: International Press, New York
-- Idea: The engineer and inventor 'Professor' Low forecasts television, a channel tunnel and push-button homes in a popular book of predictions.
+- Idea: A popular book of predictions by the engineer and inventor A. M. Low, one of the interwar 'prophets' of technology.
 - Page: https://openlibrary.org/works/OL1156715W
 
 #### Большие циклы конъюнктуры (The Long Waves in Economic Life) — Nikolai Kondratiev (1925)
 - Type: Paper · Published: Voprosy kon'iunktury 1 · Key concept: Kondratiev wave
-- Idea: Kondratiev finds half-century cycles of boom and depression in capitalist economies; the theory cost him his life under Stalin and returned in 1970s forecasting.
+- Idea: Kondratiev finds cycles of about half a century in capitalist economies; he was later shot in Stalin's purges, and the long waves returned in 1970s forecasting.
 - Page: https://en.wikipedia.org/wiki/Kondratiev_wave
 
 #### Icarus; or, The Future of Science — Bertrand Russell (1924)
@@ -305,10 +336,11 @@ Wells calls for a science of the future; five-year plans, technocracy, the To-da
 #### GOELRO Plan — State Commission for the Electrification of Russia (Gleb Krzhizhanovsky, chair) (1920)
 - Type: Law / policy · Published: Soviet Russia · Lenses: Policy & government · not yet checked against a source page
 - Idea: The plan to electrify Soviet Russia over ten to fifteen years, approved in 1920: the first state plan for a national future and the model for the Five-Year Plans.
+- What: Drafted by a commission of engineers under Krzhizhanovsky, GOELRO set targets for power stations and industry by region. It was the first attempt to plan a whole country's development to a fixed horizon, and the model for Gosplan's Five-Year Plans.
 
 #### The International Development of China — Sun Yat-sen (孙中山) (1920)
 - Type: Book · Published: Commercial Press, Shanghai; G. P. Putnam's Sons, New York (1922) · Lenses: Chinese futures, Policy & government · not yet checked against a source page
-- Idea: Sun Yat-sen's plan for China's industrial future: 100,000 miles of railway, great northern, eastern and southern ports, and a dam in the Yangtze gorges.
+- Idea: Sun Yat-sen's plan for China's industrial future, with national railways, great ports and the improvement of the Yangtze, written for foreign investors after the First World War.
 
 #### Der Untergang des Abendlandes (The Decline of the West) — Oswald Spengler (1918)
 - Type: Book · Published: Braumüller, Vienna · not yet checked against a source page
@@ -360,6 +392,13 @@ Scholarship on how past societies imagined, predicted and governed the future, a
 #### A History of the Future: Prophets of Progress from H. G. Wells to Isaac Asimov — Peter J. Bowler (2017)
 - Type: Book · Published: Cambridge University Press · not yet checked against a source page
 - Idea: Bowler compares what scientists, engineers and science-fiction writers between 1900 and 1970 expected from technology, and who got what right.
+- What: Bowler compares predictions about transport, energy, war and society made by scientists, engineers and writers in the first two-thirds of the twentieth century. He shows how optimism and pessimism about technology alternated.
+
+#### Books of Fate and Popular Culture in Early China: The Daybook Manuscripts of the Warring States, Qin, and Han — Donald Harper and Marc Kalinowski (eds.) (2017)
+- Type: Book · Published: Brill, Leiden · Lenses: Chinese futures
+- Idea: Studies of the excavated daybooks (rishu): tables of lucky and unlucky days used by officials and households, and the ancestors of the Chinese almanac.
+- Paper: https://doi.org/10.1163/9789004349315 (Brill, Leiden) doi:10.1163/9789004349315
+- Page: https://ci.nii.ac.jp/ncid/BB2493002X
 
 #### Looking Forward: Prediction and Uncertainty in Modern America — Jamie L. Pietruska (2017)
 - Type: Book · Published: University of Chicago Press · not yet checked against a source page
@@ -368,6 +407,7 @@ Scholarship on how past societies imagined, predicted and governed the future, a
 #### The Power of Systems: How Policy Sciences Opened Up the Cold War World — Eglė Rindzevičiūtė (2016)
 - Type: Book · Published: Cornell University Press, Ithaca · not yet checked against a source page
 - Idea: How systems analysis and futures research crossed the Iron Curtain, through IIASA and Soviet scientists, and changed Soviet governance.
+- What: Rindzevičiūtė shows how systems analysis travelled between East and West through the International Institute for Applied Systems Analysis near Vienna. Soviet scientists used it to bring forecasting and global modelling into Soviet governance.
 
 #### Tense Future: Modernism, Total War, Encyclopedic Form — Paul K. Saint-Amour (2015)
 - Type: Book · Published: Oxford University Press, New York · not yet checked against a source page
@@ -380,10 +420,16 @@ Scholarship on how past societies imagined, predicted and governed the future, a
 #### Zukünfte: Aufstieg und Krise der Zukunftsforschung 1945–1980 — Elke Seefried (2015)
 - Type: Book · Published: De Gruyter Oldenbourg, Berlin · not yet checked against a source page
 - Idea: Seefried's history of West German and transnational futures research, from Cold War optimism to the crisis of the 1970s.
+- What: Seefried traces three styles of futures research in West Germany and abroad, normative, critical-emancipatory and empirical-positivist, from their rise after 1945 to their crisis in the 1970s. It is the standard German history of the field.
 
 #### Fortune Tellers: The Story of America's First Economic Forecasters — Walter A. Friedman (2014)
 - Type: Book · Published: Princeton University Press · not yet checked against a source page
 - Idea: The story of Roger Babson, Irving Fisher and the other forecasters who sold predictions of the business cycle before 1929, and failed to foresee the crash.
+
+#### Divination and Prediction in Early China and Ancient Greece — Lisa Raphals (2013)
+- Type: Book · Published: Cambridge University Press · Lenses: Chinese futures
+- Idea: A comparison of how early China and ancient Greece practised, institutionalised and criticised divination, treated as a form of prediction.
+- Page: https://search.worldcat.org/title/Divination-and-prediction-in-early-China-and-ancient-Greece/oclc/814951912
 
 #### Cartographies of Time: A History of the Timeline — Daniel Rosenberg, Anthony Grafton (2010)
 - Type: Book · Published: Princeton Architectural Press, New York · not yet checked against a source page
@@ -397,9 +443,19 @@ Scholarship on how past societies imagined, predicted and governed the future, a
 - Type: Book · Published: University of Texas Press, Austin · not yet checked against a source page
 - Idea: A decade-by-decade history of how Americans imagined the future in the twentieth century, from world's fairs to the millennium.
 
+#### Ancient Greek Divination — Sarah Iles Johnston (2008)
+- Type: Book · Published: Wiley-Blackwell, Malden, MA
+- Idea: An introduction to Greek oracles, seers and divinatory techniques, from Delphi and Dodona to freelance diviners and magical papyri.
+- Page: https://bmcr.brynmawr.edu/?p=26924
+
 #### Die Zukunft der Weimarer Republik: Krisen und Zukunftsaneignungen in Deutschland 1918–1933 — Rüdiger Graf (2008)
 - Type: Book · Published: Oldenbourg, Munich · not yet checked against a source page
 - Idea: Graf shows that Weimar Germans did not live in gloom: crisis talk was a way of claiming an open future that could still be decided.
+
+#### Fathoming the Cosmos and Ordering the World: The Yijing (I Ching, or Classic of Changes) and Its Evolution in China — Richard J. Smith (2008)
+- Type: Book · Published: University of Virginia Press, Charlottesville · Lenses: Chinese futures
+- Idea: A history of the Yijing from a Zhou divination manual to a classic of cosmology, and of how Chinese diviners and scholars used it over three thousand years.
+- Page: https://www.upress.virginia.edu/title/2188
 
 #### History and Future: Using Historical Thinking to Imagine the Future — David J. Staley (2007)
 - Type: Book · Published: Lexington Books, Lanham · not yet checked against a source page
@@ -412,18 +468,30 @@ Scholarship on how past societies imagined, predicted and governed the future, a
 #### The Worlds of Herman Kahn: The Intuitive Science of Thermonuclear War — Sharon Ghamari-Tabrizi (2005)
 - Type: Book · Published: Harvard University Press, Cambridge, MA · not yet checked against a source page
 - Idea: A cultural history of Herman Kahn and RAND's war games: how scenarios and imagination became a science of nuclear war.
+- What: Ghamari-Tabrizi reconstructs the culture of RAND's war gamers and Kahn's lectures on nuclear war. She shows how scenarios, games and dark humour became tools for thinking about an unthinkable future.
 
 #### Stranded in the Present: Modern Time and the Melancholy of History — Peter Fritzsche (2004)
 - Type: Book · Published: Harvard University Press, Cambridge, MA · not yet checked against a source page
 - Idea: After the French Revolution, Europeans felt cut off from the past; Fritzsche shows how that rupture made history, and the future, newly open.
 
+#### The Heavenly Writing: Divination, Horoscopy, and Astronomy in Mesopotamian Culture — Francesca Rochberg (2004)
+- Type: Book · Published: Cambridge University Press
+- Idea: Rochberg argues that Mesopotamian celestial omens, horoscopes and mathematical astronomy were one scholarly enterprise of reading and predicting the sky.
+- Page: https://bmcr.brynmawr.edu/?p=24478
+
 #### Mandarins of the Future: Modernization Theory in Cold War America — Nils Gilman (2003)
 - Type: Book · Published: Johns Hopkins University Press, Baltimore · not yet checked against a source page
 - Idea: Gilman's history of modernization theory: American social scientists who claimed to know the single future every nation was heading towards.
+- What: Gilman follows Talcott Parsons, Walt Rostow and others who held that every society would pass through the same stages to an American-style modernity. The book shows how a forecast became foreign policy.
 
 #### Rationalizing Capitalist Democracy: The Cold War Origins of Rational Choice Liberalism — S. M. Amadae (2003)
 - Type: Book · Published: University of Chicago Press · not yet checked against a source page
 - Idea: How RAND's game theory and decision science became a theory of rational choice for democracy and markets.
+
+#### Skywatchers — Anthony F. Aveni (2001)
+- Type: Book · Published: University of Texas Press, Austin · Lenses: Indigenous
+- Idea: A revised edition of Aveni's study of Mesoamerican astronomy and calendars, including the 260-day count, the Long Count and the Dresden Codex tables.
+- Page: https://search.worldcat.org/title/Skywatchers/oclc/45195586
 
 #### Dreamworld and Catastrophe: The Passing of Mass Utopia in East and West — Susan Buck-Morss (2000)
 - Type: Book · Published: MIT Press, Cambridge, MA · not yet checked against a source page
@@ -438,9 +506,49 @@ Scholarship on how past societies imagined, predicted and governed the future, a
 - Type: Book · Published: State University of New York Press, Albany · not yet checked against a source page
 - Idea: A philosopher's account of what forecasting can and cannot know, with a history of prediction methods from oracles to expert judgement.
 
+#### From Astral Omens to Astrology: From Babylon to Bīkāner — David Pingree (1997)
+- Type: Book · Published: Istituto Italiano per l'Africa e l'Oriente, Rome
+- Idea: Pingree traces how Babylonian celestial omens passed into Greek horoscopic astrology and from there into India, Iran and Islam.
+- Page: https://search.worldcat.org/search?q=From+Astral+Omens+to+Astrology+Pingree
+
+#### Virtual History: Alternatives and Counterfactuals — Niall Ferguson (ed.) (1997)
+- Type: Book · Published: Picador, London
+- Idea: Historians write chapter-length counterfactuals (no English Civil War, a German victory in 1940) to argue for contingency against determinism.
+- Page: https://openlibrary.org/works/OL792940W
+
+#### Counterfactual Thought Experiments in World Politics: Logical, Methodological, and Psychological Perspectives — Philip E. Tetlock, Aaron Belkin (eds.) (1996)
+- Type: Book · Published: Princeton University Press · Lenses: Policy & government
+- Idea: Argues that causal claims about history rest on counterfactuals and proposes criteria for telling plausible from implausible ones.
+- Page: https://press.princeton.edu/books/paperback/9780691027913/counterfactual-thought-experiments-in-world-politics
+
 #### Histoire de l'avenir: des prophètes à la prospective — Georges Minois (1996)
 - Type: Book · Published: Fayard, Paris · not yet checked against a source page
 - Idea: Minois's long history of prediction runs from oracles and astrologers to futurology and finds that forecasts say more about their own time.
+
+#### Ancient Astrology — Tamsyn Barton (1994)
+- Type: Book · Published: Routledge, London
+- Idea: A short history of astrology from Babylon through the Hellenistic and Roman worlds, with attention to its politics and its critics.
+- Page: https://www.routledge.com/Ancient-Astrology/Barton/p/book/9780415110297
+
+#### Divination, Mythology and Monarchy in Han China — Michael Loewe (1994)
+- Type: Book · Published: Cambridge University Press · Lenses: Chinese futures
+- Idea: Essays on how the Han state used divination, omens and the cycle of the five phases to legitimate and check imperial rule.
+- Page: https://wellcomecollection.org/works/p28bqafu
+
+#### Rubbish! The Archaeology of Garbage — William Rathje, Cullen Murphy (1992)
+- Type: Book · Published: HarperCollins, New York · Lenses: Climate & ecology
+- Idea: Twenty years of the Garbage Project: digging landfills shows what a society actually discards, against what its people say they consume.
+- Page: https://openlibrary.org/works/OL4126304W
+
+#### Fortune-tellers and Philosophers: Divination in Traditional Chinese Society — Richard J. Smith (1991)
+- Type: Book · Published: Westview Press, Boulder · Lenses: Chinese futures
+- Idea: A survey of late imperial Chinese divination, from the state almanac and the Yijing to fate calculation, physiognomy, geomancy and temple lots, and of the people who practised it.
+- Page: https://www.routledge.com/Fortune-tellers-and-Philosophers-Divination-In-Traditional-Chinese-Society/Smith/p/book/9780367159801
+
+#### Once Upon a Future Time: Studies in a Buddhist Prophecy of Decline — Jan Nattier (1991)
+- Type: Book · Published: Asian Humanities Press, Berkeley
+- Idea: A study of Buddhist prophecies that the Dharma will decline and disappear, and of how the timetables of decline (including the final age, mofa or mappō) were computed across Asia.
+- Page: https://ci.nii.ac.jp/ncid/BA21258475
 
 #### The Next Three Futures: Paradigms of Things to Come — W. Warren Wagar (1991)
 - Type: Book · Published: Praeger, New York · not yet checked against a source page
@@ -452,15 +560,21 @@ Scholarship on how past societies imagined, predicted and governed the future, a
 
 #### Beyond Computopia: Information, Automation and Democracy in Japan — Tessa Morris-Suzuki (1988)
 - Type: Book · Published: Kegan Paul International, London · not yet checked against a source page
-- Idea: A history and critique of Japan's 'information society' futurology since the 1960s, from Masuda Yoneji's plans to the state's computopia.
+- Idea: A history and critique of Japan's 'information society' visions since the 1960s, and of the computer utopia that planners promised.
 
 #### Origins of Futuristic Fiction — Paul K. Alkon (1987)
 - Type: Book · Published: University of Georgia Press, Athens · not yet checked against a source page
 - Idea: Alkon shows that fiction set in the future is a modern invention, appearing only in the 17th–18th centuries with Madden, Mercier and Grainville.
+- What: Alkon reads Madden, Mercier, Grainville and Bodin to show when and how stories set in the future became possible. The book established the prehistory of science fiction as a field of study.
 
 #### Histoire des futurs: les figures de l'avenir de saint Augustin au XXIe siècle — Bernard Cazes (1986)
 - Type: Book · Published: Seghers, Paris · not yet checked against a source page
 - Idea: A French planner's history of images of the future from Augustine to modern prospective, written from inside the forecasting profession.
+
+#### Thinking in Time: The Uses of History for Decision Makers — Richard E. Neustadt, Ernest R. May (1986)
+- Type: Book · Published: Free Press, New York · Lenses: Policy & government
+- Idea: Teaches officials to test the historical analogies they reach for and to see an issue as part of a stream of time before deciding.
+- Page: https://openlibrary.org/works/OL82669W
 
 #### The Culture of Time and Space, 1880–1918 — Stephen Kern (1983)
 - Type: Book · Published: Harvard University Press, Cambridge, MA · not yet checked against a source page
@@ -469,22 +583,70 @@ Scholarship on how past societies imagined, predicted and governed the future, a
 #### History of the Idea of Progress — Robert Nisbet (1980)
 - Type: Book · Published: Basic Books, New York · not yet checked against a source page
 - Idea: Nisbet argues, against Bury, that the idea of progress is ancient and Christian in origin, and that its decline threatens Western confidence.
+- What: Nisbet traces faith in progress from the Greeks and Augustine to the twentieth century and argues that it depended on religious premises. He ends by asking whether the West can keep the idea without them.
+
+#### Astrology and the Popular Press: English Almanacs 1500–1800 — Bernard Capp (1979)
+- Type: Book · Published: Faber and Faber, London
+- Idea: A history of the English almanac, the cheap yearly forecast of weather, health and politics that was the best-selling secular print of its time.
+- Page: https://search.worldcat.org/search?q=Astrology+and+the+Popular+Press+English+Almanacs+Capp
 
 #### The Pattern of Expectation, 1644–2001 — I. F. Clarke (1979)
 - Type: Book · Published: Jonathan Cape, London · not yet checked against a source page
 - Idea: A survey of three centuries of predictions, utopias and future fiction, read as a record of what each age expected.
+- What: Clarke surveys how Europeans and Americans imagined the future from the seventeenth century to the space age. It remains the broadest single history of futuristic writing.
+
+#### Sources of Shang History: The Oracle-Bone Inscriptions of Bronze Age China — David N. Keightley (1978)
+- Type: Book · Published: University of California Press, Berkeley · Lenses: Chinese futures
+- Idea: The standard English guide to the Shang oracle bones: how the bones were prepared, cracked and inscribed, and how the charge, prognostication and verification are read.
+- Page: https://ci.nii.ac.jp/ncid/BA55027870
+
+#### The Emergence of Probability — Ian Hacking (1975)
+- Type: Book · Published: Cambridge University Press
+- Idea: Hacking argues that probability emerged around 1660 from the 'low sciences' of signs, such as alchemy and medicine, as the sign turned into evidence.
+- Page: https://www.cambridge.org/core/books/emergence-of-probability/9852017A380C63DA30886D25B80336A7
 
 #### Good Tidings: The Belief in Progress from Darwin to Marcuse — W. Warren Wagar (1972)
 - Type: Book · Published: Indiana University Press, Bloomington · not yet checked against a source page
 - Idea: Wagar follows the belief in progress through its twentieth-century crises, from Social Darwinism to the New Left.
 
+#### Religion and the Decline of Magic — Keith Thomas (1971)
+- Type: Book · Published: Weidenfeld & Nicolson, London
+- Idea: A social history of 16th- and 17th-century English beliefs in astrology, prophecy, magic and witchcraft, and of why they lost their hold.
+- Page: https://search.worldcat.org/title/139143
+
+#### Ifa Divination: Communication between Gods and Men in West Africa — William Bascom (1969)
+- Type: Book · Published: Indiana University Press, Bloomington · Lenses: Decolonial & non-Western
+- Idea: The classic study of Yoruba Ifá: how the babaláwo casts for one of 256 signs and recites the verses tied to it, with a large collection of verses in translation.
+- Page: https://muse.jhu.edu/book/3976
+
+#### The Influence of Prophecy in the Later Middle Ages: A Study in Joachimism — Marjorie Reeves (1969)
+- Type: Book · Published: Clarendon Press, Oxford
+- Idea: Reeves traces how Joachim of Fiore's three ages and his reading of history were taken up by religious orders, prophets and rulers from the 13th to the 16th century.
+- Page: https://libcat.library.tamu.edu/Record/in00000284719
+
 #### Voices Prophesying War, 1763–1984 — I. F. Clarke (1966)
 - Type: Book · Published: Oxford University Press · not yet checked against a source page
 - Idea: Clarke's history of future-war fiction from 1763 shows how imagined wars, from The Battle of Dorking on, shaped real arms races.
+- What: Clarke read hundreds of stories of imagined wars, from invasion scares to nuclear apocalypse. He showed that future-war fiction was a political genre that shaped public opinion and policy.
+
+#### Railroads and American Economic Growth: Essays in Econometric History — Robert William Fogel (1964)
+- Type: Book · Published: Johns Hopkins Press
+- Idea: Models the 1890 US economy without railroads and finds their 'social saving' small: a counterfactual put into numbers.
+- Page: https://openlibrary.org/works/OL3168181W
 
 #### The Pursuit of the Millennium — Norman Cohn (1957)
 - Type: Book · Published: Secker & Warburg, London · not yet checked against a source page
 - Idea: Cohn's history of medieval millenarian movements links the expectation of an imminent perfect age to the totalitarian movements of the twentieth century.
+
+#### Witchcraft, Oracles and Magic among the Azande — E. E. Evans-Pritchard (1937)
+- Type: Book · Published: Clarendon Press, Oxford · Lenses: Decolonial & non-Western
+- Idea: An ethnography of the Zande poison oracle and other oracles, which argues that divination is coherent within its own premises.
+- Page: https://en.wikipedia.org/wiki/Witchcraft,_Oracles_and_Magic_Among_the_Azande
+
+#### If It Had Happened Otherwise — J. C. Squire (ed.) (1931)
+- Type: Book · Published: Longmans, Green & Co., London
+- Idea: The first anthology of counterfactual essays: historians and writers, Churchill among them, each change one turning point.
+- Page: https://openlibrary.org/works/OL1117940W
 
 #### The Idea of Progress: An Inquiry into Its Origin and Growth — J. B. Bury (1920)
 - Type: Book · Published: Macmillan, London · not yet checked against a source page
@@ -494,6 +656,8 @@ Scholarship on how past societies imagined, predicted and governed the future, a
 ## Theory of the Future
 
 How philosophy and the social sciences think about the future: time and modernity, anticipation, expectations and imaginaries, risk and pre-emption, and the sense that the future has been lost.
+
+**History.** Thinking about the future as a problem of theory began with modern philosophy of time: Bergson's durée (1907), Heidegger's being-toward-death (1927) and Husserl's protention (1928). Benjamin's angel of history (1940) and Merton's self-fulfilling prophecy (1948) showed that images of the future act on the present. In the 1970s and 1980s Luhmann's 'present futures' (1976), Koselleck's horizon of expectation (1979), Rosen's anticipatory systems (1985) and Beck's risk society (1986) gave the field its core concepts. The 1990s and 2000s brought the sociology of expectations (van Lente 1993; Brown and Michael 2003), the psychology of prospection and mental time travel, and, after 9/11, studies of precaution, pre-emption, premediation and preparedness. Jasanoff and Kim's sociotechnical imaginaries (2009) and Beckert's fictional expectations (2016) followed. Alongside ran the theme of lost futures, from Fukuyama's end of history (1989) and Derrida's hauntology (1993) to Fisher's capitalist realism (2009). Anticipation studies and futures literacy now link this theory to practice.
 
 ### Time, history & modernity
 
@@ -519,6 +683,10 @@ Koselleck's horizon of expectation, Bloch's not-yet, present futures and future 
 #### The Future as Cultural Fact: Essays on the Global Condition — Arjun Appadurai (2013)
 - Type: Book · Published: Verso · Lenses: Decolonial & non-Western · not yet checked against a source page
 - Idea: The future is a cultural fact, made through imagination, anticipation and aspiration, not only through economic calculation.
+
+#### The Future of Futures: The Time of Money in Financing and Society — Elena Esposito (2011)
+- Type: Book · Published: Edward Elgar · not yet checked against a source page
+- Idea: Finance trades in the future itself; derivatives turn others' expectations into prices, and so change the future they price.
 
 #### Projects and Possibilities: Researching Futures in Action — Ann Mische (2009)
 - Type: Paper · Status: Peer-reviewed · Published: Sociological Forum 24(3)
@@ -673,6 +841,11 @@ Anticipatory systems, anticipation studies and futures literacy, and the psychol
 - Idea: The brain as a prediction machine that constantly anticipates its inputs and acts to make the predictions come true.
 - Paper: https://doi.org/10.1017/S0140525X12000477 (Behavioral and Brain Sciences 36(3)) doi:10.1017/S0140525X12000477
 
+#### Anticipatory Ethics for Emerging Technologies — Philip A. E. Brey (2012)
+- Type: Paper · Status: Peer-reviewed · Published: NanoEthics 6(1) · Key concept: anticipatory technology ethics
+- Idea: Brey proposes anticipatory technology ethics: ethical analysis of a technology while it is still emerging, at the levels of the technology, its artefacts and its applications, informed by foresight.
+- Paper: https://doi.org/10.1007/s11569-012-0141-7 (NanoEthics 6(1)) doi:10.1007/s11569-012-0141-7
+
 #### Increasing saving behavior through age-progressed renderings of the future self — Hal E. Hershfield, Daniel G. Goldstein, William F. Sharpe, Jesse Fox, Leo Yeykelis, Laura L. Carstensen, Jeremy N. Bailenson (2011)
 - Type: Paper · Status: Peer-reviewed · Published: Journal of Marketing Research 48 · Lenses: HCI research · Key concept: future self-continuity
 - Idea: Meeting an aged rendering of oneself in virtual reality made people save more for retirement.
@@ -758,6 +931,11 @@ Anticipatory systems, anticipation studies and futures literacy, and the psychol
 - Idea: The Zimbardo Time Perspective Inventory measures how far people lean toward past, present or future.
 - Paper: https://doi.org/10.1037/0022-3514.77.6.1271 (Journal of Personality and Social Psychology 77(6)) doi:10.1037/0022-3514.77.6.1271
 
+#### Counterfactual thinking — Neal J. Roese (1997)
+- Type: Paper · Status: Peer-reviewed · Published: Psychological Bulletin
+- Idea: Reviews research on imagined alternatives to the past: upward counterfactuals ('it could have been better') feed plans for next time.
+- Paper: https://doi.org/10.1037/0033-2909.121.1.133 (Psychological Bulletin) doi:10.1037/0033-2909.121.1.133
+
 #### Mental time travel and the evolution of the human mind — Thomas Suddendorf, Michael C. Corballis (1997)
 - Type: Paper · Published: Genetic, Social, and General Psychology Monographs 123(2) · Key concept: mental time travel · not yet checked against a source page
 - Idea: Humans can travel mentally into the past and the future; the authors argue this sets them apart from other animals.
@@ -783,6 +961,11 @@ Anticipatory systems, anticipation studies and futures literacy, and the psychol
 - Idea: Tulving links episodic memory to 'autonoetic' consciousness, the awareness of oneself in subjective time, past and future.
 - Paper: https://doi.org/10.1037/h0080017 (Canadian Psychology 26(1)) doi:10.1037/h0080017
 
+#### The simulation heuristic — Daniel Kahneman, Amos Tversky (1982)
+- Type: Paper · Status: Peer-reviewed · Published: Judgment under Uncertainty: Heuristics and Biases (Cambridge University Press)
+- Idea: People judge how likely or how upsetting an outcome is by how easily they can mentally run a scenario that leads to it, including 'if only' undoings of the past.
+- Paper: https://doi.org/10.1017/CBO9780511809477.015 (Judgment under Uncertainty: Heuristics and Biases (Cambridge University Press)) doi:10.1017/CBO9780511809477.015
+
 ### Expectations, promises & hype
 
 The sociology of expectations, fictional expectations in the economy, promissory science and the hype cycle.
@@ -796,6 +979,10 @@ The sociology of expectations, fictional expectations in the economy, promissory
 - Type: Essay / report · Published: STS News (Medium) · Key concept: criti-hype · not yet checked against a source page
 - Idea: Critics who take tech companies' claims at face value end up amplifying the hype; Vinsel calls it 'criti-hype'.
 - Page: https://sts-news.medium.com/youre-doing-it-wrong-notes-on-criticism-and-technology-hype-18b08b4307e5
+
+#### Narrative Economics: How Stories Go Viral and Drive Major Economic Events — Robert J. Shiller (2019)
+- Type: Book · Published: Princeton University Press · not yet checked against a source page
+- Idea: Popular stories spread like epidemics and move economies by shaping what people expect.
 
 #### Uncertain Futures: Imaginaries, Narratives, and Calculation in the Economy — Jens Beckert, Richard Bronk (eds.) (2018)
 - Type: Book · Published: Oxford University Press · not yet checked against a source page
@@ -900,6 +1087,11 @@ The sociology of expectations, fictional expectations in the economy, promissory
 ### Social & sociotechnical imaginaries
 
 Collectively held visions of desirable futures, from Castoriadis and Taylor to Jasanoff and Kim, and the imaginaries of Silicon Valley.
+
+#### Socio-techno-ecological imaginaries: A framework for understanding future-making for and with ecology — Lenn Gorissen, Kornelia Konrad, Esther Turnhout (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Futures 185 · Lenses: Climate & ecology · Key concept: socio-techno-ecological imaginaries
+- Idea: Extends sociotechnical imaginaries to socio-techno-ecological ones, making explicit the visions of nature, its value and our relation to it that futures carry.
+- Paper: https://doi.org/10.1016/j.futures.2026.103966 (Futures 185) doi:10.1016/j.futures.2026.103966
 
 #### Future imaginaries in the making and governing of digital technology: Multiple, contested, commodified — Astrid Mager, Christian Katzenbach (2021)
 - Type: Paper · Status: Peer-reviewed · Published: New Media & Society 23(2)
@@ -1111,6 +1303,10 @@ Acting on futures before they arrive: risk society, the precautionary principle,
 - Idea: After 9/11, news media began to mediate the future in advance, so that no catastrophe would arrive unmediated.
 - Paper: https://doi.org/10.1353/crt.2004.0030 (Criticism 46(1)) doi:10.1353/crt.2004.0030
 
+#### Pour un catastrophisme éclairé (For an Enlightened Doomsaying) — Jean-Pierre Dupuy (2002)
+- Type: Book · Published: Seuil, Paris · Key concept: enlightened doomsaying · not yet checked against a source page
+- Idea: To avert catastrophe we must hold it as our fixed future, in 'projected time', so that we act to prevent it.
+
 #### The National Security Strategy of the United States of America — The White House (2002)
 - Type: Law / policy · Published: Washington, D.C. · Lenses: Policy & government · Key concept: pre-emption · not yet checked against a source page
 - Idea: The Bush Doctrine: the United States will 'act preemptively' against emerging threats before they are fully formed.
@@ -1294,6 +1490,8 @@ The end of history, the slow cancellation of the future, hauntology, presentism,
 
 Futures that help bring themselves about: self-fulfilling prophecies, performative models, hyperstition and accelerationism, fictions that became products, and stories about AI that end up inside AI.
 
+**History.** Social scientists first noticed that predictions can cause what they predict. W. I. and Dorothy Swaine Thomas stated their theorem in 1928; Robert Merton named the self-fulfilling prophecy in 1948, and Karl Popper the Oedipus effect. Economists formalised it in bank runs, sunspots and reflexivity, and Goodhart, Lucas and Campbell showed how targets and models change behaviour. From the late 1990s Michel Callon and Donald MacKenzie argued that economics performs markets, and studies of 'techniques of futuring' extended the idea to scenarios and roadmaps. At Warwick in the mid-1990s the CCRU coined 'hyperstition' for fictions that make themselves real; its circle fed accelerationism, named by Benjamin Noys in 2010, which split into left and right wings, including Nick Land's turn to neoreaction. Histories of science fiction trace stories that became products and policies. Since 2022 the question has moved into AI: text about AI becomes training data, and experiments now measure how it shapes models.
+
 ### Self-fulfilling & self-defeating prophecy
 
 The Thomas theorem, Merton, Popper's Oedipus effect, Pygmalion, bank runs and reflexivity: predictions that change what they predict.
@@ -1303,20 +1501,10 @@ The Thomas theorem, Merton, Popper's Oedipus effect, Pygmalion, bank runs and re
 - Idea: Machine-learning predictions that change the outcomes they predict; defines stable points where the model and the world stop moving.
 - Paper: https://arxiv.org/abs/2002.06673 (ICML 2020 (PMLR 119))
 
-#### Narrative Economics: How Stories Go Viral and Drive Major Economic Events — Robert J. Shiller (2019)
-- Type: Book · Published: Princeton University Press · Lenses: Business & corporate · Key concept: narrative economics
-- Idea: Popular stories spread like epidemics and move markets and recessions; Shiller tracks their rise and fall.
-- Page: https://openlibrary.org/works/OL20683750W
-
 #### Self-Fulfilling Prophecies — Michael Biggs (2009)
 - Type: Paper · Status: Peer-reviewed · Published: In Hedström & Bearman (eds.), The Oxford Handbook of Analytical Sociology
 - Idea: A careful definition and catalogue of self-fulfilling prophecies, from bank runs to racial discrimination.
 - Paper: https://doi.org/10.1093/oxfordhb/9780199215362.013.13 (In Hedström & Bearman (eds.), The Oxford Handbook of Analytical Sociology) doi:10.1093/oxfordhb/9780199215362.013.13
-
-#### Pour un catastrophisme éclairé : Quand l'impossible est certain — Jean-Pierre Dupuy (2002)
-- Type: Book · Published: Éditions du Seuil · Key concept: enlightened doomsaying
-- Idea: To avert catastrophe, treat it as fated; Dupuy reads Jonah's prophecy against Nineveh as a warning meant to fail.
-- Page: https://openlibrary.org/works/OL6019637W
 
 #### Models of currency crises with self-fulfilling features — Maurice Obstfeld (1996)
 - Type: Paper · Status: Peer-reviewed · Published: European Economic Review 40(3–5) · Lenses: Policy & government
@@ -1483,14 +1671,9 @@ Models, roadmaps and expectations as engines rather than cameras: Austin, Callon
 - Paper: https://doi.org/10.1080/03085147.2012.687908 (Economy and Society 42(1)) doi:10.1080/03085147.2012.687908
 
 #### How Claims to Know the Future Are Used to Understand the Present: Techniques of Prospection in the Field of National Security — Grégoire Mallard, Andrew Lakoff (2011)
-- Type: Paper · Published: In Camic, Gross & Lamont (eds.), Social Knowledge in the Making, University of Chicago Press · Lenses: Policy & government · not yet checked against a source page
+- Type: Paper · Published: In Camic, Gross & Lamont (eds.), Social Knowledge in the Making, University of Chicago Press · Lenses: Policy & government
 - Idea: Scenarios, simulations and exercises let security experts claim authority over a future no one can know.
-- Page: https://press.uchicago.edu/ucp/books/book/chicago/S/bo11335316.html
-
-#### The Future of Futures: The Time of Money in Financing and Society — Elena Esposito (2011)
-- Type: Book · Published: Edward Elgar · Lenses: Business & corporate
-- Idea: Derivatives trade in the future of the future: how finance uses and produces uncertainty about what others will expect.
-- Page: https://openlibrary.org/works/OL16485364W
+- Page: https://doi.org/10.7208/chicago/9780226092102.001.0001
 
 #### Performative Agency — Judith Butler (2010)
 - Type: Paper · Status: Peer-reviewed · Published: Journal of Cultural Economy 3(2) · Lenses: Feminist & queer
@@ -1557,9 +1740,10 @@ The CCRU's word for fictions that make themselves real, its sources and afterliv
 - Page: https://openlibrary.org/works/OL38623100W
 
 #### Notes on e/acc principles and tenets — Beff Jezos (Guillaume Verdon), bayeslord (2022)
-- Type: Essay / report · Published: Beff's Newsletter (Substack) · Lenses: AI · not yet checked against a source page
+- Type: Essay / report · Published: Beff's Newsletter (Substack) · Lenses: AI
 - Idea: The founding statement of effective accelerationism (e/acc): techno-capital and energy use as a thermodynamic imperative.
 - Note: Described, not endorsed. The essay was published pseudonymously on 10 July 2022; Forbes identified Guillaume Verdon as Beff Jezos in December 2023.
+- Page: https://en.wikipedia.org/wiki/Effective_accelerationism
 
 #### Prophetic Culture: Recreation for Adolescents — Federico Campagna (2021)
 - Type: Book · Published: Bloomsbury
@@ -1579,7 +1763,7 @@ The CCRU's word for fictions that make themselves real, its sources and afterliv
 #### Fully Automated Luxury Communism — Aaron Bastani (2019)
 - Type: Book · Published: Verso · Lenses: Policy & government
 - Idea: Automation, asteroid mining and synthetic meat as the ground for a post-scarcity left programme.
-- Page: https://www.versobooks.com/products/856-fully-automated-luxury-communism
+- Page: https://openlibrary.org/works/OL20856806W
 
 #### Applied Ballardianism: Memoir from a Parallel Universe — Simon Sellars (2018)
 - Type: Book · Published: Urbanomic
@@ -2006,6 +2190,8 @@ What is written about AI becomes training data for AI: simulators and personas, 
 
 The discipline itself: the founding books of 1945–1980, the schools and theories that followed, its decolonial and feminist critics, its handbooks and journals, and the best-selling futurists.
 
+**History.** Futures studies took shape after the Second World War. Ossip Flechtheim proposed a 'futurology' in the 1940s, and Fred Polak's De toekomst is verleden tijd (1955; The Image of the Future) argued that societies live by their images of tomorrow. In France Gaston Berger founded la prospective (1957) and Bertrand de Jouvenel the Futuribles project (1960); in the United States RAND and Herman Kahn made forecasting and scenarios into tools, and the Commission on the Year 2000 (1965) brought in sociologists. Robert Jungk and Johan Galtung's Mankind 2000 conference (Oslo, 1967), the journal Futures (1968) and the World Futures Studies Federation (1973) made the field international, with early centres in Japan and Hawaiʻi. Alvin Toffler's Future Shock (1970) made the future a bestseller. From the 1980s Ziauddin Sardar, Ashis Nandy, Elise Boulding, Eleonora Masini and Sohail Inayatullah asked whose futures were being studied, opening critical, feminist and decolonial schools. Today the field is taught in Hawaiʻi, Houston, Turku and Tamkang, and lives on in government foresight and UNESCO's futures literacy.
+
 ### The founding canon (1945–1980)
 
 Polak, de Jouvenel, Berger, Jungk, Kahn, Bell, Gabor, McHale, Toffler, Masini, Galtung and the first futures institutions.
@@ -2277,6 +2463,11 @@ Polak, de Jouvenel, Berger, Jungk, Kahn, Bell, Gabor, McHale, Toffler, Masini, G
 
 Alternative futures and the Manoa school, critical and integral futures, causal layered analysis, la prospective, the Finnish school and postnormal times.
 
+#### On the intellectual unity of futures studies — Veli Virmajoki (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Futures 185
+- Idea: Asks what unifies futures studies: its plural methods are a rational response to its subject, held together by shared commitments such as the reality of future possibilities.
+- Paper: https://doi.org/10.1016/j.futures.2026.103971 (Futures 185) doi:10.1016/j.futures.2026.103971
+
 #### The resistance to scientific theory in futures and foresight, and what to do about it — Alex Fergnani, Thomas J. Chermack (2021)
 - Type: Paper · Status: Peer-reviewed · Published: Futures & Foresight Science 3(3–4)
 - Idea: Two scholars argue that futures studies has avoided testable theory, and propose how it could build some.
@@ -2453,6 +2644,11 @@ Alternative futures and the Manoa school, critical and integral futures, causal 
 ### Decolonial, feminist & non-Western futures studies
 
 Who gets to define the future: Sardar, Nandy, Inayatullah, Masini, Boulding, Milojević, the Bariloche model, and futures work in Asia, Africa, Latin America and the Islamic world.
+
+#### Plural futures, binary sex system: Gender assumptions in core futures studies monographs — Vangelis Liotzis (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Futures 185 · Lenses: Feminist & queer
+- Idea: Examines the gender assumptions written into the core monographs of futures studies: futures in the plural, resting on a binary sex system.
+- Paper: https://doi.org/10.1016/j.futures.2026.103949 (Futures 185) doi:10.1016/j.futures.2026.103949
 
 #### The wilds beyond 2x2 futures: An enquiry into decolonising foresight — Sophia Bazile, Geci Karuri-Sebina (2025)
 - Type: Paper · Status: Peer-reviewed · Published: in Improving and Enhancing Scenario Planning, Edward Elgar · Lenses: Decolonial & non-Western
@@ -2913,6 +3109,8 @@ The books that told the public what was coming, from Future Shock and Megatrends
 
 The working tools: scenarios, forecasting and Delphi, scanning for signals, the cones, horizons and layers used to map futures, and ways of envisioning futures together.
 
+**History.** Foresight methods grew out of Cold War planning. At RAND in the 1950s Herman Kahn wrote scenarios of nuclear war, and Olaf Helmer and Norman Dalkey built the Delphi method, made public in 1963; Erich Jantsch's 1967 OECD survey named technological forecasting as a field. In the 1970s Pierre Wack's team at Shell turned scenarios into a business tool, and in France Michel Godet systematised la prospective. Igor Ansoff named weak signals in 1975 and John Robinson named backcasting in 1982. Robert Jungk's future workshops, Elise Boulding's imaging workshops and future search conferences brought citizens into the work. The 1990s and 2000s added the frameworks now taught everywhere: the futures cone (Taylor 1990, Hancock and Bezold 1994, Voros 2003), causal layered analysis (1998) and Three Horizons. Since 2011 forecasting tournaments and prediction markets have revived scored prediction, while deep-uncertainty methods and Japan's Future Design ask how to decide when the future cannot be predicted.
+
 ### Scenarios
 
 From Kahn's scenarios and Shell's intuitive logics to la prospective, transformative scenario planning and scenario typologies.
@@ -3092,6 +3290,11 @@ From Kahn's scenarios and Shell's intuitive logics to la prospective, transforma
 - Idea: Four bird-named scenarios for South Africa's transition, made by a team across the political divide.
 - Page: https://reospartners.com/blog/mont-fleur-scenarios
 
+#### Actors' moves and strategies: The MACTOR method. An air transport case study — Michel Godet (1991)
+- Type: Paper · Status: Peer-reviewed · Published: Futures 23(6) · Lenses: Business & corporate
+- Idea: Maps the objectives, alliances, conflicts and power of the actors in a system, to judge which futures they can bring about.
+- Paper: https://doi.org/10.1016/0016-3287(91)90082-D (Futures 23(6)) doi:10.1016/0016-3287(91)90082-D
+
 #### The Art of the Long View — Peter Schwartz (1991)
 - Type: Book · Published: Doubleday · Lenses: Business & corporate
 - Idea: The Global Business Network co-founder's practical guide to scenario planning, built on stories of Shell and the 1980s.
@@ -3128,6 +3331,11 @@ From Kahn's scenarios and Shell's intuitive logics to la prospective, transforma
 - Type: Paper · Status: Peer-reviewed · Published: Technological Forecasting and Social Change 19(4) · Key concept: field anomaly relaxation
 - Idea: Field anomaly relaxation: build whole-world scenarios from sectors and their states, then drop the combinations that cannot coexist.
 - Paper: https://doi.org/10.1016/0040-1625(81)90005-6 (Technological Forecasting and Social Change 19(4)) doi:10.1016/0040-1625(81)90005-6
+
+#### SMIC 74—A method for constructing and ranking scenarios — Jean-Claude Duperrin, Michel Godet (1975)
+- Type: Paper · Status: Peer-reviewed · Published: Futures 7(4)
+- Idea: A cross-impact method in which experts give probabilities of events and of their pairs, and the method ranks the resulting scenarios by probability.
+- Paper: https://doi.org/10.1016/0016-3287(75)90048-8 (Futures 7(4)) doi:10.1016/0016-3287(75)90048-8
 
 #### Discovery, Invention, Research through the Morphological Approach — Fritz Zwicky (1969)
 - Type: Book · Published: Macmillan · Key concept: morphological analysis
@@ -3187,6 +3395,11 @@ Delphi and cross-impact, technology forecasting, the psychology of prediction, f
 - Idea: Tests Moore's law against Wright's law on 62 technologies and finds both forecast cost declines about equally well.
 - Paper: https://doi.org/10.1371/journal.pone.0052669 (PLoS ONE 8(2)) doi:10.1371/journal.pone.0052669
 
+#### Bayesian probabilistic population projections for all countries — Adrian E. Raftery, Nan Li, Hana Ševčíková, Patrick Gerland, Gerhard K. Heilig (2012)
+- Type: Paper · Status: Peer-reviewed · Published: PNAS 109(35)
+- Idea: Replaces the UN's high, medium and low population variants with probability intervals for every country, from Bayesian models of fertility and life expectancy.
+- Paper: https://doi.org/10.1073/pnas.1211452109 (PNAS 109(35)) doi:10.1073/pnas.1211452109
+
 #### The Signal and the Noise: Why So Many Predictions Fail—but Some Don't — Nate Silver (2012)
 - Type: Book · Published: Penguin Press
 - Idea: A statistician's tour of prediction in weather, baseball, elections, earthquakes and markets, arguing for Bayesian thinking.
@@ -3202,6 +3415,11 @@ Delphi and cross-impact, technology forecasting, the psychology of prediction, f
 - Idea: A journalist's account of Tetlock's findings and of why audiences reward confident forecasters.
 - Page: https://openlibrary.org/works/OL16162522W
 
+#### Nowcasting: The real-time informational content of macroeconomic data — Domenico Giannone, Lucrezia Reichlin, David Small (2008)
+- Type: Paper · Status: Peer-reviewed · Published: Journal of Monetary Economics · Lenses: Policy & government
+- Idea: A model that reads many monthly releases as they arrive to estimate current-quarter GDP before official figures exist.
+- Paper: https://doi.org/10.1016/j.jmoneco.2008.05.010 (Journal of Monetary Economics) doi:10.1016/j.jmoneco.2008.05.010
+
 #### The Promise of Prediction Markets — Kenneth J. Arrow, Robert Forsythe, Michael Gorham, Robert Hahn, et al. (2008)
 - Type: Paper · Status: Peer-reviewed · Published: Science 320(5878) · Lenses: Policy & government
 - Idea: Twenty-two economists, five Nobel laureates among them, ask US regulators to let prediction markets operate.
@@ -3216,6 +3434,10 @@ Delphi and cross-impact, technology forecasting, the psychology of prediction, f
 - Type: Paper · Status: Peer-reviewed · Published: Technological Forecasting and Social Change 73(4) · Key concept: real-time Delphi
 - Idea: Real-time Delphi: experts see each other's answers continuously online instead of waiting for rounds.
 - Paper: https://doi.org/10.1016/j.techfore.2005.09.005 (Technological Forecasting and Social Change 73(4)) doi:10.1016/j.techfore.2005.09.005
+
+#### Uncertain Judgements: Eliciting Experts' Probabilities — Anthony O'Hagan, Caitlin E. Buck, Alireza Daneshkhah, J. Richard Eiser, Paul H. Garthwaite, David J. Jenkinson, Jeremy E. Oakley, Tim Rakow (2006)
+- Type: Book · Published: Wiley, Chichester · not yet checked against a source page
+- Idea: A handbook of how to turn expert knowledge into probability distributions, the groundwork for the Sheffield Elicitation Framework (SHELF).
 
 #### Expert Political Judgment: How Good Is It? How Can We Know? — Philip E. Tetlock (2005)
 - Type: Book · Published: Princeton University Press
@@ -3292,10 +3514,25 @@ Delphi and cross-impact, technology forecasting, the psychology of prediction, f
 - Idea: A popular case for S-curves: growth in nature and society follows logistic curves that can be read forward.
 - Page: https://openlibrary.org/works/OL2748815W
 
+#### Experts in Uncertainty: Opinion and Subjective Probability in Science — Roger M. Cooke (1991)
+- Type: Book · Published: Oxford University Press
+- Idea: Criticises Delphi and proposes the classical model: experts are scored on seed questions with known answers and their judgements weighted by performance.
+- Paper: https://doi.org/10.1093/oso/9780195064650.001.0001 (Oxford University Press) doi:10.1093/oso/9780195064650.001.0001
+
 #### Iowa Electronic Markets — University of Iowa Tippie College of Business (1988)
 - Type: Project · Published: University of Iowa · Lenses: Policy & government
 - Idea: Real-money markets on US election results, run for research since 1988; their prices often beat the polls.
 - Page: https://iemweb.biz.uiowa.edu/
+
+#### Probabilistic Reasoning in Intelligent Systems: Networks of Plausible Inference — Judea Pearl (1988)
+- Type: Book · Published: Morgan Kaufmann, San Mateo
+- Idea: Establishes Bayesian networks: graphs of conditional dependence through which evidence can be propagated to update beliefs about causes and outcomes.
+- Page: https://en.wikipedia.org/wiki/Bayesian_network
+
+#### Experimental forecasts of El Niño — Mark A. Cane, Stephen E. Zebiak, Sean C. Dolan (1986)
+- Type: Paper · Status: Peer-reviewed · Published: Nature 321 · Lenses: Climate & ecology
+- Idea: A coupled ocean–atmosphere model forecasts El Niño a season or more ahead: the start of dynamical seasonal climate prediction.
+- Paper: https://doi.org/10.1038/321827a0 (Nature 321) doi:10.1038/321827a0
 
 #### Creativity as an Exact Science: The Theory of the Solution of Inventive Problems — Genrich Altshuller (1984)
 - Type: Book · Published: Gordon and Breach · Key concept: TRIZ trends of technical evolution
@@ -3306,6 +3543,11 @@ Delphi and cross-impact, technology forecasting, the psychology of prediction, f
 - Type: Paper · Status: Peer-reviewed · Published: Journal of Forecasting 1(2) · Key concept: forecasting competitions (M-competitions)
 - Idea: The first M-competition: 1,001 time series, many methods, and the finding that sophisticated methods were not more accurate than simple ones.
 - Paper: https://doi.org/10.1002/for.3980010202 (Journal of Forecasting 1(2)) doi:10.1002/for.3980010202
+
+#### Time to Build and Aggregate Fluctuations — Finn E. Kydland, Edward C. Prescott (1982)
+- Type: Paper · Status: Peer-reviewed · Published: Econometrica 50(6)
+- Idea: Models business cycles as the choices of optimising agents hit by random technology shocks: the starting point of DSGE modelling.
+- Paper: https://doi.org/10.2307/1913386 (Econometrica 50(6)) doi:10.2307/1913386
 
 #### Society as a learning system: Discovery, invention, and innovation cycles revisited — Cesare Marchetti (1980)
 - Type: Paper · Status: Peer-reviewed · Published: Technological Forecasting and Social Change 18(4) · Key concept: logistic substitution
@@ -3322,6 +3564,11 @@ Delphi and cross-impact, technology forecasting, the psychology of prediction, f
 - Idea: An evidence-based review of which forecasting methods work, and the finding that simple methods often beat complex ones.
 - Page: https://openlibrary.org/works/OL5474698W
 
+#### Determinants of corporate borrowing — Stewart C. Myers (1977)
+- Type: Paper · Status: Peer-reviewed · Published: Journal of Financial Economics 5(2) · Lenses: Business & corporate
+- Idea: Treats a firm's future investment opportunities as 'real options' whose value depends on decisions not yet taken.
+- Paper: https://doi.org/10.1016/0304-405X(77)90015-0 (Journal of Financial Economics 5(2)) doi:10.1016/0304-405X(77)90015-0
+
 #### The Delphi Method: Techniques and Applications — Harold A. Linstone, Murray Turoff (eds.) (1975)
 - Type: Book · Published: Addison-Wesley
 - Idea: The standard reference on Delphi, with its variants, applications and critiques; now free online.
@@ -3337,10 +3584,20 @@ Delphi and cross-impact, technology forecasting, the psychology of prediction, f
 - Idea: The standard textbook of technological forecasting: Delphi, growth curves, trend extrapolation and their use in R&D decisions.
 - Page: https://openlibrary.org/works/OL3502394W
 
+#### A simple substitution model of technological change — J. C. Fisher, R. H. Pry (1971)
+- Type: Paper · Status: Peer-reviewed · Published: Technological Forecasting and Social Change 3
+- Idea: Shows that a new technology replacing an old one follows a logistic curve, so the early share of substitution forecasts its completion.
+- Paper: https://doi.org/10.1016/S0040-1625(71)80005-7 (Technological Forecasting and Social Change 3) doi:10.1016/S0040-1625(71)80005-7
+
 #### The design of a policy Delphi — Murray Turoff (1970)
 - Type: Paper · Status: Peer-reviewed · Published: Technological Forecasting and Social Change 2(2) · Lenses: Policy & government · Key concept: policy Delphi
 - Idea: Turns Delphi from a search for consensus into a way of surfacing the strongest opposing arguments on a policy issue.
 - Paper: https://doi.org/10.1016/0040-1625(70)90161-7 (Technological Forecasting and Social Change 2(2)) doi:10.1016/0040-1625(70)90161-7
+
+#### Stochastic dynamic prediction — Edward S. Epstein (1969)
+- Type: Paper · Status: Peer-reviewed · Published: Tellus 21(6)
+- Idea: Proposes forecasting the probability distribution of the atmosphere's state rather than a single state: the idea behind ensemble forecasting.
+- Paper: https://doi.org/10.1111/j.2153-3490.1969.tb00483.x (Tellus 21(6)) doi:10.1111/j.2153-3490.1969.tb00483.x
 
 #### Technological Forecasting and Long-Range Planning — Robert U. Ayres (1969)
 - Type: Book · Published: McGraw-Hill · Key concept: trend extrapolation and envelope curves
@@ -3389,15 +3646,45 @@ Delphi and cross-impact, technology forecasting, the psychology of prediction, f
 - Idea: Simple statistical formulas predicted patients' and students' outcomes as well as or better than expert clinicians.
 - Page: https://openlibrary.org/works/OL3240178W
 
+#### Numerical Integration of the Barotropic Vorticity Equation — Jule G. Charney, Ragnar Fjørtoft, John von Neumann (1950)
+- Type: Paper · Status: Peer-reviewed · Published: Tellus 2(4)
+- Idea: The first weather forecasts computed on an electronic computer (ENIAC), 24 hours ahead, from a simplified equation of atmospheric flow.
+- Paper: https://doi.org/10.1111/j.2153-3490.1950.tb00336.x (Tellus 2(4)) doi:10.1111/j.2153-3490.1950.tb00336.x
+
 #### Verification of forecasts expressed in terms of probability — Glenn W. Brier (1950)
 - Type: Paper · Status: Peer-reviewed · Published: Monthly Weather Review 78(1) · Key concept: Brier score
 - Idea: A weather forecaster's scoring rule for probability forecasts, now the standard way to grade forecasting tournaments.
 - Paper: https://doi.org/10.1175/1520-0493(1950)078<0001:VOFEIT>2.0.CO;2 (Monthly Weather Review 78(1)) doi:10.1175/1520-0493(1950)078<0001:VOFEIT>2.0.CO;2
 
+#### The Monte Carlo Method — Nicholas Metropolis, Stanisław Ulam (1949)
+- Type: Paper · Status: Peer-reviewed · Published: Journal of the American Statistical Association 44
+- Idea: The first open paper on solving problems by repeated random sampling, the method that later turned single forecasts into distributions of outcomes.
+- Paper: https://doi.org/10.1080/01621459.1949.10483310 (Journal of the American Statistical Association 44) doi:10.1080/01621459.1949.10483310
+
 #### Factors Affecting the Cost of Airplanes — T. P. Wright (1936)
 - Type: Paper · Status: Peer-reviewed · Published: Journal of the Aeronautical Sciences 3(4) · Key concept: Wright's law (learning curve)
 - Idea: Every doubling of cumulative aircraft output cut labour cost by a fixed share: the learning curve later called Wright's law.
 - Paper: https://doi.org/10.2514/8.155 (Journal of the Aeronautical Sciences 3(4)) doi:10.2514/8.155
+
+#### A contribution to the mathematical theory of epidemics — William O. Kermack, Anderson G. McKendrick (1927)
+- Type: Paper · Status: Peer-reviewed · Published: Proceedings of the Royal Society A 115
+- Idea: The susceptible–infected–removed (SIR) model: equations that project how an epidemic grows and when it burns out.
+- Paper: https://doi.org/10.1098/rspa.1927.0118 (Proceedings of the Royal Society A 115) doi:10.1098/rspa.1927.0118
+
+#### Weather Prediction by Numerical Process — Lewis Fry Richardson (1922)
+- Type: Book · Published: Cambridge University Press
+- Idea: Richardson computes a six-hour forecast by hand from the equations of the atmosphere on a grid, and imagines a hall of 64,000 human computers doing it in real time.
+- Page: https://en.wikipedia.org/wiki/Lewis_Fry_Richardson
+
+#### Vox Populi — Francis Galton (1907)
+- Type: Paper · Status: Peer-reviewed · Published: Nature 75
+- Idea: The median of 787 guesses of an ox's weight at a country fair came within 1 per cent of the true weight: the first study of the wisdom of crowds.
+- Paper: https://doi.org/10.1038/075450a0 (Nature 75) doi:10.1038/075450a0
+
+#### The Probability of a Cessation of the Growth of Population in England and Wales During the Next Century — Edwin Cannan (1895)
+- Type: Paper · Status: Peer-reviewed · Published: The Economic Journal 5(20)
+- Idea: Projects the population of England and Wales age group by age group, and predicts that growth will stop: an early cohort-component projection.
+- Paper: https://doi.org/10.2307/2956626 (The Economic Journal 5(20)) doi:10.2307/2956626
 
 ### Scanning, trends & weak signals
 
@@ -3534,6 +3821,16 @@ Environmental and horizon scanning, weak signals, emerging issues, megatrends, w
 - What: Aguilar interviewed managers in US and European chemical firms about where they got information on the outside world. His four sectors (economic, technical, political, social: 'ETPS') were later reordered and extended into PEST, STEEP and PESTLE checklists.
 - Page: https://openlibrary.org/works/OL9329821W
 
+#### Little Science, Big Science — Derek J. de Solla Price (1963)
+- Type: Book · Published: Columbia University Press
+- Idea: Counts papers, journals and scientists and finds that science doubles every 10 to 15 years, then asks where the exponential must bend: the founding text of scientometrics.
+- Page: https://en.wikipedia.org/wiki/Little_Science,_Big_Science
+
+#### Citation Indexes for Science — Eugene Garfield (1955)
+- Type: Paper · Status: Peer-reviewed · Published: Science 122(3159)
+- Idea: Proposes an index of who cites whom, the tool that later made it possible to map and track research fronts.
+- Paper: https://doi.org/10.1126/science.122.3159.108 (Science 122(3159)) doi:10.1126/science.122.3159.108
+
 ### Cones, horizons, layers & backcasting
 
 The source texts of the best-known frameworks: the futures cone, Three Horizons, causal layered analysis, the futures triangle, the futures wheel and backcasting.
@@ -3562,6 +3859,11 @@ The source texts of the best-known frameworks: the futures cone, Three Horizons,
 - Type: Paper · Status: Peer-reviewed · Published: Ecology and Society 21(2) · Modes: Sharing · Lenses: Climate & ecology
 - Idea: The open-access statement of Three Horizons as a practice for transformation, with its history and cases.
 - Paper: https://doi.org/10.5751/ES-08388-210247 (Ecology and Society 21(2)) doi:10.5751/ES-08388-210247
+
+#### Living labs: concepts, tools and cases — Pieter Ballon, Dimitri Schuurman (2015)
+- Type: Paper · Status: Peer-reviewed · Published: info 17(4) · Key concept: living lab
+- Idea: Introduces a special issue on living labs: real-life settings where users, firms, researchers and public bodies co-create and test innovations.
+- Paper: https://doi.org/10.1108/info-04-2015-0024 (info 17(4)) doi:10.1108/info-04-2015-0024
 
 #### Three Horizons: The Patterning of Hope — Bill Sharpe (2013)
 - Type: Book · Published: Triarchy Press · Modes: Sharing · Key concept: Three Horizons
@@ -3598,6 +3900,11 @@ The source texts of the best-known frameworks: the futures cone, Three Horizons,
 - Type: Essay / report · Published: Harvard Business Review · Lenses: Business & corporate
 - Idea: The Cynefin framework for managers: simple, complicated, complex and chaotic contexts and how to lead in each.
 - Page: https://hbr.org/2007/11/a-leaders-framework-for-decision-making
+
+#### Performing a Project Premortem — Gary Klein (2007)
+- Type: Essay / report · Published: Harvard Business Review · Lenses: Business & corporate
+- Idea: Before a project starts, the team imagines it has failed and each member writes down why.
+- Page: https://hbr.org/2007/09/performing-a-project-premortem
 
 #### Theory U: Leading from the Future as It Emerges — C. Otto Scharmer (2007)
 - Type: Book · Published: Society for Organizational Learning · Lenses: Business & corporate · Key concept: Theory U / presencing
@@ -3707,8 +4014,8 @@ Future workshops, future search, imaging workshops, anticipatory democracy, Futu
 - Idea: In Yahaba town, residents who role-played people from 2060 chose more long-term and bolder policies than those who spoke for the present.
 - Paper: https://doi.org/10.1007/s11625-019-00684-x (Sustainability Science 14(6)) doi:10.1007/s11625-019-00684-x
 
-#### フューチャー・デザイン：七世代先を見据えた社会 (Future Design: A Society That Looks Seven Generations Ahead) — 西條辰義 (Tatsuyoshi Saijo) (ed.) (2015)
-- Type: Book · Published: 勁草書房 (Keiso Shobo) · Modes: Sharing · Lenses: Policy & government · Key concept: Future Design (imaginary future generations)
+#### フューチャー・デザイン：七世代先を見据えた社会 (Future Design: A Society That Looks Seven Generations Ahead) — 西條辰義 (Saijo Tatsuyoshi) (ed.) (2015)
+- Type: Book · Published: 勁草書房 (Keiso Shobo) · Modes: Sharing · Lenses: Policy & government · Key concept: Future Design (imaginary future generations) · not yet checked against a source page
 - Idea: The founding book of Future Design: bring future generations into today's decisions by having residents play 'imaginary future generations'.
 - Page: https://www.hanmoto.com/bd/isbn/9784326550739
 
@@ -3833,6 +4140,8 @@ Future workshops, future search, imaging workshops, anticipatory democracy, Futu
 
 Where foresight is done for a living: governments and parliaments, international organisations, companies and consultancies, the military and intelligence services, and the long-range visions of states.
 
+**History.** Institutions have long paid people to think ahead. The Prussian army adopted the Kriegsspiel in the 1820s; after 1945 France set up its planning commissariat (1946) and the US Air Force its RAND Corporation (1948), where Herman Kahn turned nuclear war into scenarios and others built the Delphi method. In the 1970s foresight spread to companies and parliaments: Shell's planners wrote scenarios before the 1973 oil shock, the US Congress created the Office of Technology Assessment (1972), Sweden a Secretariat for Futures Studies (1973), and Japan began national Delphi surveys (1971). The 1990s brought national technology foresight programmes (UK, 1994), Finland's Committee for the Future (1993) and the US intelligence community's Global Trends (1997). Since then governments have built standing units, from Singapore's Centre for Strategic Futures (2009) to Wales's Future Generations Commissioner (2016), the EU's annual Strategic Foresight Reports (2020) and the UN Pact for the Future (2024), while states keep publishing long-range visions such as Vision 2030 and Agenda 2063.
+
 ### Governments & parliaments
 
 Foresight units, technology assessment offices, parliamentary committees for the future and anticipatory governance.
@@ -3855,7 +4164,7 @@ Foresight units, technology assessment offices, parliamentary committees for the
 
 #### The Futures Toolkit: Tools for Futures Thinking and Foresight Across UK Government — Government Office for Science (2017)
 - Type: Essay / report · Published: UK Government Office for Science · Lenses: Policy & government
-- Idea: The UK civil service manual of horizon scanning, Delphi, scenarios, Three Horizons and visioning, written for policy teams with no foresight training.
+- Idea: The UK civil service manual of horizon scanning, Delphi, scenarios, Three Horizons and visioning for policy teams; a second edition followed in 2024.
 - Page: https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts
 
 #### Governing for the Future: Designing Democratic Institutions for a Better Tomorrow — Jonathan Boston (2016)
@@ -4157,6 +4466,11 @@ RAND and nuclear strategy, wargames, Global Trends, NATO and defence futures: th
 - Idea: A handbook of techniques, from key-assumptions checks to alternative futures, that intelligence services use to make judgements explicit.
 - Page: https://openlibrary.org/works/OL21076070W
 
+#### A Tradecraft Primer: Structured Analytic Techniques for Improving Intelligence Analysis — US Government (CIA Center for the Study of Intelligence) (2009)
+- Type: Method / toolkit · Published: Central Intelligence Agency · Lenses: Policy & government · not yet checked against a source page
+- Idea: Twelve techniques in three groups (diagnostic, contrarian, imaginative), from key assumptions checks to red teams and alternative futures analysis.
+- Page: https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf
+
 #### The Dead Hand: The Untold Story of the Cold War Arms Race and Its Dangerous Legacy — David E. Hoffman (2009)
 - Type: Book · Published: Doubleday
 - Idea: The Soviet side of the arms race, including the semi-automatic 'Perimeter' retaliation system; winner of the 2010 Pulitzer Prize for General Nonfiction.
@@ -4176,6 +4490,10 @@ RAND and nuclear strategy, wargames, Global Trends, NATO and defence futures: th
 - Type: Essay / report · Published: US Department of Defense, Office of Net Assessment · Lenses: Climate & ecology, Policy & government
 - Idea: A scenario written for the Pentagon in which a sudden climate shift brings famine, migration and conflict, an early case of climate as a security risk.
 - Page: https://www.govinfo.gov/app/details/GOVPUB-D-PURL-LPS69716
+
+#### Anticipating Surprise: Analysis for Strategic Warning — Cynthia M. Grabo (2002)
+- Type: Book · Published: Joint Military Intelligence College, Washington DC · Lenses: Policy & government · not yet checked against a source page
+- Idea: A condensed version of the warning analyst's handbook Grabo wrote for the US intelligence community in 1972–74: indicators, warning lists and why warnings go unheeded.
 
 #### Millennium Challenge 2002 — US Joint Forces Command (2002)
 - Type: Game · Published: US Joint Forces Command
@@ -4201,6 +4519,11 @@ RAND and nuclear strategy, wargames, Global Trends, NATO and defence futures: th
 - Type: Essay / report · Published: Office of the Director of National Intelligence · Lenses: Policy & government
 - Idea: The NIC's scenarios of the world fifteen to twenty years out, published for each new US administration since 1997; the latest is Global Trends 2040.
 - Page: https://www.dni.gov/index.php/gt2040-home
+
+#### Amendment to the Capital Accord to Incorporate Market Risks — Basel Committee on Banking Supervision (1996)
+- Type: Law / policy · Published: Bank for International Settlements · Lenses: Business & corporate, Policy & government
+- Idea: Requires banks that use internal risk models to run regular stress tests against severe market scenarios.
+- Page: https://www.bis.org/publ/bcbs24.htm
 
 #### The Closed World: Computers and the Politics of Discourse in Cold War America — Paul N. Edwards (1996)
 - Type: Book · Published: MIT Press
@@ -4328,11 +4651,6 @@ Five-year plans, Vision 2030s, Society 5.0, Agenda 2063 and new cities announced
 - Idea: Japan's vision, set out in its 2016 science and technology plan, of a society that joins cyberspace and physical space to solve social problems.
 - Page: https://www8.cao.go.jp/cstp/english/society5_0/index.html
 
-#### Agenda 2063: The Africa We Want — African Union (2015)
-- Type: Law / policy · Published: African Union · Lenses: Policy & government, Decolonial & non-Western
-- Idea: The African Union's fifty-year framework, adopted in 2015, for an integrated, prosperous and peaceful Africa by 2063.
-- Page: https://au.int/en/agenda2063/overview
-
 #### 中国制造2025 (Made in China 2025) — State Council of the People's Republic of China (2015)
 - Type: Law / policy · Published: State Council · Lenses: Chinese futures, Policy & government · not yet checked against a source page
 - Idea: A ten-year industrial plan to upgrade Chinese manufacturing in ten priority sectors, from robotics to new energy vehicles.
@@ -4341,6 +4659,11 @@ Five-year plans, Vision 2030s, Society 5.0, Agenda 2063 and new cities announced
 - Type: Project · Published: Smart Nation and Digital Government Office · Lenses: Policy & government, Cities & architecture
 - Idea: Singapore's national programme to use digital technology across government, housing, transport and health.
 - Page: https://www.smartnation.gov.sg/
+
+#### Agenda 2063: The Africa We Want — African Union (2013)
+- Type: Law / policy · Published: African Union · Lenses: Policy & government, Decolonial & non-Western · not yet checked against a source page
+- Idea: The African Union's fifty-year framework, from the 2013 jubilee declaration to 2063, for an integrated, prosperous and peaceful Africa.
+- Page: https://au.int/en/agenda2063/overview
 
 #### Cybernetic Revolutionaries: Technology and Politics in Allende's Chile — Eden Medina (2011)
 - Type: Book · Published: MIT Press
@@ -4436,6 +4759,8 @@ Five-year plans, Vision 2030s, Society 5.0, Agenda 2063 and new cities announced
 ## Planetary & Long-term Futures
 
 Futures at the scale of the planet and of centuries: world models and limits, climate scenarios, sustainability transitions, collapse and existential risk, obligations to future generations, and objects built for deep time.
+
+**History.** Thinking about the planet's future as one system began with Arrhenius's 1896 estimate of CO₂ warming and with the nuclear age, when the Russell–Einstein Manifesto (1955) and the Doomsday Clock (1947) made human extinction a public question. In 1968 the Club of Rome was founded; Forrester's World Dynamics (1971) and The Limits to Growth (1972) turned the whole world into a computer model and drew rival models from Sussex, Bariloche and the UN. Climate science took over the scenario work: the IPCC (1988) moved from SRES storylines (2000) to RCPs and SSPs (2010–17), while planetary boundaries (2009) and tipping elements (2008) recast limits as Earth-system thresholds. Brundtland (1987) made sustainable development the policy frame; transitions research, degrowth and 'good Anthropocene' seeds followed. Jonas and Parfit founded the ethics of future people; from 2002 Bostrom's existential risk and later longtermism drew wide criticism. Alongside run deep-time artefacts, from the Golden Record to the 10,000-Year Clock and Future Library.
 
 ### World models & limits
 
@@ -4549,6 +4874,11 @@ World Dynamics, The Limits to Growth and their rivals and critics: the first com
 
 IPCC emissions scenarios, shared socioeconomic pathways, planetary boundaries and tipping points.
 
+#### Global Tipping Points Report 2025 — Global Systems Institute, University of Exeter, with 160 authors (2025)
+- Type: Essay / report · Published: University of Exeter · Lenses: Climate & ecology, Policy & government
+- Idea: 160 authors assess Earth-system tipping points and how to govern them; finds warm-water coral reefs already crossing theirs at 1.4 °C, and maps positive tipping points.
+- Page: https://global-tipping-points.org/
+
 #### AR6 Synthesis Report: Climate Change 2023 — Intergovernmental Panel on Climate Change (2023)
 - Type: Essay / report · Published: IPCC · Lenses: Policy & government, Climate & ecology · not yet checked against a source page
 - Idea: The synthesis of the sixth assessment cycle: warming is unequivocally human-caused, and choices this decade decide futures for millennia.
@@ -4625,6 +4955,11 @@ IPCC emissions scenarios, shared socioeconomic pathways, planetary boundaries an
 - Type: Paper · Status: Peer-reviewed · Published: The Anthropocene Review 2 · Lenses: Climate & ecology
 - Idea: Twenty-four 'hockey-stick' graphs of socio-economic and Earth-system trends since 1750, updated to 2010.
 - Paper: https://doi.org/10.1177/2053019614564785 (The Anthropocene Review 2) doi:10.1177/2053019614564785
+
+#### A new scenario framework for climate change research: the concept of shared socioeconomic pathways — Brian C. O'Neill et al. (2014)
+- Type: Paper · Status: Peer-reviewed · Published: Climatic Change 122(3) · Lenses: Climate & ecology
+- Idea: Defines the shared socioeconomic pathways (SSPs) by their challenges to mitigation and to adaptation, to be crossed with forcing levels in a scenario matrix.
+- Paper: https://doi.org/10.1007/s10584-013-0905-2 (Climatic Change 122(3)) doi:10.1007/s10584-013-0905-2
 
 #### The Collapse of Western Civilization: A View from the Future — Naomi Oreskes, Erik M. Conway (2014)
 - Type: Book · Published: Columbia University Press · Lenses: Climate & ecology · not yet checked against a source page
@@ -4759,6 +5094,12 @@ Our Common Future, doughnut economics, transition movements, degrowth and effort
 - Type: Book · Published: William Heinemann · Lenses: Climate & ecology, Decolonial & non-Western · not yet checked against a source page
 - Idea: Degrowth for a general reader: growth is a colonial and capitalist imperative, and well-being can rise as material throughput falls.
 
+#### The Terraforming — Benjamin Bratton (Strelka Institute) (2020)
+- Type: Project · Published: Strelka Institute · Lenses: Climate & ecology, Cities & architecture · not yet checked against a source page
+- Idea: A three-year research programme at Strelka on planetary-scale design for a viable future after the Anthropocene.
+- Note: Announced in August 2019; the programme ran 2020–2022 (the id keeps the old year).
+- Page: https://www.dezeen.com/2019/08/30/terraforming-research-think-tank-launch-strelka-institute-anthropocene/
+
 #### 人新世の「資本論」 (Capital in the Anthropocene) — 斎藤幸平 (Kohei Saito) (2020)
 - Type: Book · Published: 集英社 (Shueisha) · Lenses: Climate & ecology · not yet checked against a source page
 - Idea: A Japanese bestseller reading late Marx as a degrowth communist, against green growth in the Anthropocene.
@@ -4802,10 +5143,6 @@ Our Common Future, doughnut economics, transition movements, degrowth and effort
 #### Drawdown: The Most Comprehensive Plan Ever Proposed to Reverse Global Warming — Paul Hawken (ed.) (2017)
 - Type: Book · Published: Penguin Books · Lenses: Climate & ecology · not yet checked against a source page
 - Idea: One hundred existing climate solutions, ranked by how much carbon each could avoid or remove by 2050.
-
-#### The Terraforming — Benjamin Bratton (Strelka Institute) (2017)
-- Type: Project · Published: Strelka Institute · Lenses: Climate & ecology, Cities & architecture · not yet checked against a source page
-- Idea: A three-year research programme at Strelka on planetary-scale design for a viable future after the Anthropocene.
 
 #### Bright spots: seeds of a good Anthropocene — Elena M. Bennett et al. (2016)
 - Type: Paper · Status: Peer-reviewed · Published: Frontiers in Ecology and the Environment 14 · Lenses: Climate & ecology · Key concept: seeds of good Anthropocenes
@@ -4949,11 +5286,6 @@ Nuclear winter and the Doomsday Clock, the collapse of complex societies, global
 - Type: Paper · Status: Peer-reviewed · Published: Global Sustainability 7 · Key concept: polycrisis
 - Idea: Defines the polycrisis, several crises interacting so that the whole is worse than the sum, and maps how they become entangled.
 - Paper: https://doi.org/10.1017/sus.2024.1 (Global Sustainability 7) doi:10.1017/sus.2024.1
-
-#### The TESCREAL bundle: Eugenics and the promise of utopia through artificial general intelligence — Timnit Gebru, Émile P. Torres (2024)
-- Type: Paper · Status: Peer-reviewed · Published: First Monday 29 · Lenses: AI · Key concept: TESCREAL
-- Idea: Names a 'bundle' of ideologies (transhumanism to longtermism) and traces their roots to twentieth-century eugenics.
-- Paper: https://doi.org/10.5210/fm.v29i4.13636 (First Monday 29) doi:10.5210/fm.v29i4.13636
 
 #### End Times: Elites, Counter-Elites, and the Path of Political Disintegration — Peter Turchin (2023)
 - Type: Book · Published: Penguin Press · not yet checked against a source page
@@ -5249,6 +5581,11 @@ What the present owes the future: Jonas, Parfit, discounting, longtermism and it
 
 Clocks, libraries, records, seed vaults and warning markers designed to last thousands of years.
 
+#### Cultural Heritage and the Future — Cornelius Holtorf, Anders Högberg (eds.) (2020)
+- Type: Book · Published: Routledge
+- Idea: Essays arguing that heritage work should be judged by what it does for future people, and asking how heritage experts can think about the future.
+- Paper: https://doi.org/10.4324/9781315644615 (Routledge) doi:10.4324/9781315644615
+
 #### Deep Time Reckoning: How Future Thinking Can Help Earth Now — Vincent Ialenti (2020)
 - Type: Book · Published: MIT Press · not yet checked against a source page
 - Idea: An anthropologist among Finland's nuclear-waste experts, who must forecast the next hundred thousand years for Onkalo.
@@ -5261,6 +5598,16 @@ Clocks, libraries, records, seed vaults and warning markers designed to last tho
 - Type: Project · Published: GitHub · Lenses: AI · not yet checked against a source page
 - Idea: A snapshot of public open-source code, written to film and deposited in the Arctic World Archive on 8 July 2020.
 - Page: https://archiveprogram.github.com/
+
+#### Heritage Futures: Comparative Approaches to Natural and Cultural Heritage Practices — Rodney Harrison, Caitlin DeSilvey, Cornelius Holtorf, Sharon Macdonald et al. (2020)
+- Type: Book · Published: UCL Press · Lenses: Climate & ecology
+- Idea: Compares how museums, seed banks, nuclear-waste agencies and others decide what to carry into the future, and so which futures they make.
+- Paper: https://doi.org/10.14324/111.9781787356009 (UCL Press) doi:10.14324/111.9781787356009
+
+#### A Letter to the Future (Okjökull memorial plaque) — Andri Snær Magnason; Cymene Howe, Dominic Boyer (2019)
+- Type: Artefact / installation · Published: Okjökull, Iceland · Lenses: Climate & ecology
+- Idea: A plaque for the first Icelandic glacier to lose glacier status, addressed to readers two hundred years on: 'Only you know if we did it.'
+- Page: https://en.wikipedia.org/wiki/Okj%C3%B6kull
 
 #### Lunar Library — Arch Mission Foundation (2019)
 - Type: Project · Published: Beresheet lander (crashed on the Moon, 2019) · Lenses: Space · not yet checked against a source page
@@ -5410,9 +5757,16 @@ Clocks, libraries, records, seed vaults and warning markers designed to last tho
 
 Design that asks questions instead of solving problems: its precursors in visionary architecture and radical design, critical design at the Royal College of Art, the Design Interactions generation, practice since 2015, and the theory and critique around it.
 
+**History.** Speculative design has two roots. In the 1960s and 1970s visionary architects and radical designers (Archigram in London, Superstudio and Archizoom in Florence, the Japanese Metabolists, Constant's New Babylon, Buckminster Fuller) used drawings, models and films to argue about futures instead of building them, and Victor Papanek attacked design's service to consumption. In the 1990s Anthony Dunne and Fiona Raby, in the Computer Related Design department of the Royal College of Art, named 'critical design' (Hertzian Tales, 1999): objects that question how electronic technology shapes everyday life. From 2005 Dunne led the RCA's Design Interactions programme, whose graduates (Auger-Loizeau, Revital Cohen, Daisy Ginsberg, Sputniko!, Thomas Thwaites, Superflux) turned to biotechnology, robots and bodies; MoMA's Design and the Elastic Mind (2008) and Speculative Everything (2013) made 'speculative design' a common term. Since 2014 critics have asked whose futures it imagines, and the practice has spread to museums, government foresight, climate work and studios outside Europe.
+
 ### Visionary & radical design (before 1990)
 
 Paper architecture, megastructures, Italian radical design and anti-design: Archigram, Superstudio, the Metabolists, Fuller, Constant and Papanek.
+
+#### Motel of the Mysteries — David Macaulay (1979)
+- Type: Book · Published: Houghton Mifflin, Boston
+- Idea: An illustrated satire in which archaeologists of the far future excavate a buried American motel and misread everything in it.
+- Page: https://openlibrary.org/works/OL74030W
 
 #### Italy: The New Domestic Landscape — Emilio Ambasz (curator) (1972)
 - Type: Exhibition / museum / expo · Published: Museum of Modern Art, New York
@@ -5454,9 +5808,39 @@ Paper architecture, megastructures, Italian radical design and anti-design: Arch
 - Idea: A situationist city for a future of automation and play, drawn and modelled for nearly twenty years.
 - Page: https://www.kunstmuseum.nl/en/collection/new-babylon
 
+#### Imaginary View of the Grand Gallery of the Louvre in Ruins — Hubert Robert (1796)
+- Type: Artefact / installation · Published: Musée du Louvre, Paris
+- Idea: The new public museum painted as a future ruin, with people sketching among broken vaults and statues.
+- Page: https://en.wikipedia.org/wiki/Hubert_Robert
+
 ### Critical design (1990–2004)
 
 Dunne and Raby name critical design at the RCA; ludic, reflective and interrogative design; early critical objects about electronic life.
+
+#### Designing Speculative Civics — Carl DiSalvo, Tom Jenkins, Thomas Lodato (2016)
+- Type: Paper · Status: Peer-reviewed · Published: CHI 2016 · Lenses: Policy & government, HCI research · Key concept: speculative civics
+- Idea: A series of research-through-design projects on possible future forms of civic life, which the authors sort into mediated, computed and proxied civics.
+- Paper: https://doi.org/10.1145/2858036.2858505 (CHI 2016) doi:10.1145/2858036.2858505
+
+#### Counterfunctional things: exploring possibilities in designing digital limitations — James Pierce, Eric Paulos (2014)
+- Type: Paper · Status: Peer-reviewed · Published: DIS 2014 (ACM) · Lenses: HCI research
+- Idea: Design studies of digital cameras and displays that deliberately work against some of their own functions, offered as an approach to designing technology.
+- Paper: https://doi.org/10.1145/2598510.2598522 (DIS 2014 (ACM)) doi:10.1145/2598510.2598522
+
+#### Agonistic participatory design: working with marginalised social movements — Erling Björgvinsson, Pelle Ehn, Per-Anders Hillgren (2012)
+- Type: Paper · Status: Peer-reviewed · Published: CoDesign 8(2-3) · Key concept: agonistic participatory design
+- Idea: From Malmö's living labs: participatory design that stages lasting disagreement among groups, instead of seeking consensus, so that marginalised movements can prototype their own futures.
+- Paper: https://doi.org/10.1080/15710882.2012.672577 (CoDesign 8(2-3)) doi:10.1080/15710882.2012.672577
+
+#### Critical Making: Conceptual and Material Studies in Technology and Social Life — Matt Ratto (2011)
+- Type: Paper · Status: Peer-reviewed · Published: The Information Society 27(4) · Key concept: critical making
+- Idea: Ratto names 'critical making': building things together, often with electronics, as a way of reflecting on technology and society, where the shared making is the inquiry.
+- Paper: https://doi.org/10.1080/01972243.2011.583819 (The Information Society 27(4)) doi:10.1080/01972243.2011.583819
+
+#### Cultural Probes and the Value of Uncertainty — William W. Gaver, Andrew Boucher, Sarah Pennington, Brendan Walker (2004)
+- Type: Paper · Status: Peer-reviewed · Published: interactions 11(5) · Lenses: HCI research
+- Idea: Defends probes as a source of inspiration, not data, against their later use as a requirements-gathering tool.
+- Paper: https://doi.org/10.1145/1015530.1015555 (interactions 11(5)) doi:10.1145/1015530.1015555
 
 #### Designs for Fragile Personalities in Anxious Times — Anthony Dunne, Fiona Raby, Michael Anastassiades (2004)
 - Type: Project · Published: Dunne & Raby
@@ -5494,7 +5878,7 @@ Dunne and Raby name critical design at the RCA; ludic, reflective and interrogat
 - Page: https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/403/0
 
 #### Biopresence — Shiho Fukuhara, Georg Tremmel (2002)
-- Type: Project · Published: BCL · Lenses: Bodies & biotech · not yet checked against a source page
+- Type: Project · Published: BCL · Lenses: Bodies & biotech
 - Idea: Human DNA encoded into the DNA of a tree as a 'living memorial', a proposal that turns biotechnology into a new kind of grave.
 - Page: https://web.archive.org/web/20160614012128/http://bcl.io/project/biopresence/
 
@@ -5614,7 +5998,7 @@ Dunne and Raby name critical design at the RCA; ludic, reflective and interrogat
 - Page: https://archinect.com/Sharp-Newton/project/the-solid-side
 
 #### Barbie Liberation Organization — Barbie Liberation Organization (later associated with ®TMark) (1993)
-- Type: Project · Published: US toy stores · Lenses: Feminist & queer, Games & play · not yet checked against a source page
+- Type: Project · Published: US toy stores · Lenses: Feminist & queer, Games & play
 - Idea: Talking Barbies and G.I. Joes with swapped voice boxes, put back on shop shelves so that children's toys spoke against gender stereotypes.
 - Page: https://web.archive.org/web/20250817194507/https://www.barbieliberation.org/
 
@@ -5638,7 +6022,7 @@ Dunne and Raby name critical design at the RCA; ludic, reflective and interrogat
 The RCA programme and its graduates turn to biotechnology, bodies, robots and policy: the projects most people mean by 'speculative design'.
 
 #### (Im)possible Baby, Case 01: Asako & Moriga — Ai Hasegawa (2015)
-- Type: Project · Published: MIT Media Lab, Design Fiction Group; NHK · Lenses: Feminist & queer, Bodies & biotech · not yet checked against a source page
+- Type: Project · Published: MIT Media Lab, Design Fiction Group; NHK · Lenses: Feminist & queer, Bodies & biotech
 - Idea: From the genetic data of a real lesbian couple, a simulation of the children they might have through iPS-cell reproduction, shown as family photos.
 - Page: https://web.archive.org/web/20251211030836/https://aihasegawa.info/impossible-baby-case-01-asako-moriga
 
@@ -5648,12 +6032,12 @@ The RCA programme and its graduates turn to biotechnology, bodies, robots and po
 - Page: https://www.sternberg-press.com/product/black-transparency-the-right-to-know-in-the-age-of-mass-surveillance/
 
 #### Disaster Playground — Nelly Ben Hayoun (director) (2015)
-- Type: Film / TV · Published: Nelly Ben Hayoun Studio / SXSW · Lenses: Space, Policy & government · not yet checked against a source page
+- Type: Film / TV · Published: Nelly Ben Hayoun Studio / SXSW · Lenses: Space, Policy & government
 - Idea: A documentary on the scientists and astronauts who plan for an asteroid striking Earth, and on how such disasters are rehearsed and staged.
 - Page: https://disasterplayground.com/
 
 #### Drone Aviary — Superflux (Anab Jain, Jon Ardern) (2015)
-- Type: Project · Published: Arts Council England; V&A, London · Lenses: Cities & architecture, AI, Policy & government · not yet checked against a source page
+- Type: Project · Published: Arts Council England; V&A, London · Lenses: Cities & architecture, AI, Policy & government
 - Idea: A flock of working drones, from traffic enforcer to advertising drone, with a film from a drone's point of view on how they shape city life.
 - Page: https://superflux.in/work/drones/
 
@@ -5669,12 +6053,12 @@ The RCA programme and its graduates turn to biotechnology, bodies, robots and po
 - Page: https://collections.vam.ac.uk/item/O1317588/rare-earthenware-vessel-unknown-fields-division
 
 #### Real Prediction Machines — James Auger, Jimmy Loizeau (2015)
-- Type: Artefact / installation · Published: Auger-Loizeau · Lenses: AI · not yet checked against a source page
+- Type: Artefact / installation · Published: Auger-Loizeau · Lenses: AI
 - Idea: Porcelain domestic devices that use big and small data with machine learning to signal when a specific personal event is approaching.
 - Page: https://web.archive.org/web/20190709164504/http://www.auger-loizeau.com/projects/real-prediction-machines
 
 #### Tranceflora – Amy's Glowing Silk — Sputniko!, Masaya Kushino, HOSOO, National Institute of Agrobiological Sciences (2015)
-- Type: Artefact / installation · Published: Gucci Gallery, Tokyo; V&A collection · Lenses: Bodies & biotech, Feminist & queer · not yet checked against a source page
+- Type: Artefact / installation · Published: Gucci Gallery, Tokyo; V&A collection · Lenses: Bodies & biotech, Feminist & queer
 - Idea: A dress of glowing silk from silkworms given jellyfish and coral genes, told as a love story: transgenic craft as fashion.
 - Page: https://collections.vam.ac.uk/item/O1409017/tranceflora/
 
@@ -5694,17 +6078,17 @@ The RCA programme and its graduates turn to biotechnology, bodies, robots and po
 - Page: https://web.archive.org/web/20170309102135/http://johannaschmeer.com:80/bioplasticfantastic
 
 #### Blueprints for the Unknown — David Benqué (curator), Design Interactions Research (Anthony Dunne, head) (2014)
-- Type: Exhibition / museum / expo · Published: Z33, Hasselt / V2_, Rotterdam · Lenses: Bodies & biotech · not yet checked against a source page
+- Type: Exhibition / museum / expo · Published: Z33, Hasselt / V2_, Rotterdam · Lenses: Bodies & biotech
 - Idea: Scenarios by Superflux, Revital Cohen and Tuur van Balen, Tobias Revell and others that test synthetic biology's engineering promises against a messy world.
 - Page: https://davidbenque.com/projects/blueprints-for-the-unknown/
 
 #### Sterile — Revital Cohen, Tuur Van Balen (2014)
-- Type: Artefact / installation · Published: Schering Stiftung / The Arts Catalyst · Lenses: Bodies & biotech · not yet checked against a source page
+- Type: Artefact / installation · Published: Schering Stiftung / The Arts Catalyst · Lenses: Bodies & biotech
 - Idea: An edition of 45 albino goldfish engineered to hatch without reproductive organs: animals made as objects, outside the biological cycle.
 - Page: https://www.cohenvanbalen.com/work/sterile
 
 #### Synthetic Aesthetics: Investigating Synthetic Biology's Designs on Nature — Alexandra Daisy Ginsberg, Jane Calvert, Pablo Schyfter, Alistair Elfick, Drew Endy (2014)
-- Type: Book · Published: MIT Press · Lenses: Bodies & biotech · not yet checked against a source page
+- Type: Book · Published: MIT Press · Lenses: Bodies & biotech
 - Idea: Synthetic biologists, artists, designers and social scientists ask what design means when living matter is treated as programmable material.
 - Page: https://www.daisyginsberg.com/work/synthetic-aesthetics-book
 
@@ -5713,17 +6097,17 @@ The RCA programme and its graduates turn to biotechnology, bodies, robots and po
 - Idea: Forty-five recipes for dishes that lab-grown meat might make possible, used to open the ethics and aesthetics of cultured meat before it reaches the table.
 
 #### The New Weathermen — David Benqué (2014)
-- Type: Project · Published: Design Interactions Research, Royal College of Art · Lenses: Bodies & biotech, Climate & ecology, Policy & government · not yet checked against a source page
+- Type: Project · Published: Design Interactions Research, Royal College of Art · Lenses: Bodies & biotech, Climate & ecology, Policy & government
 - Idea: A fictional cell of eco-activists who use DIY synthetic biology for radical environmental change, blurring activism and crime to question green ideologies.
 - Page: https://davidbenque.com/projects/the-new-weathermen/
 
 #### 75 Watt — Revital Cohen, Tuur Van Balen (2013)
-- Type: Project · Published: Cohen Van Balen; White Horse Electric Factory, Zhongshan · Lenses: Chinese futures, Business & corporate · not yet checked against a source page
+- Type: Project · Published: Cohen Van Balen; White Horse Electric Factory, Zhongshan · Lenses: Chinese futures, Business & corporate
 - Idea: An object made in a Chinese factory whose only function is to choreograph the dance of the workers who assemble it; film and objects in MoMA's collection.
 - Page: https://www.cohenvanbalen.com/work/75-watt
 
 #### Designing for the Sixth Extinction — Alexandra Daisy Ginsberg (2013)
-- Type: Project · Published: Science Gallery Dublin · Lenses: Bodies & biotech, Climate & ecology · not yet checked against a source page
+- Type: Project · Published: Science Gallery Dublin · Lenses: Bodies & biotech, Climate & ecology
 - Idea: Synthetic organisms with fictional patents, released to do the work of species lost in a mass extinction: conservation by engineering, and its contradictions.
 - Page: https://www.daisyginsberg.com/work/designing-for-the-sixth-extinction
 
@@ -5733,12 +6117,12 @@ The RCA programme and its graduates turn to biotechnology, bodies, robots and po
 - Page: https://daisyginsberg.com/work/grow-your-own
 
 #### I Wanna Deliver a Dolphin… — Ai Hasegawa (2013)
-- Type: Project · Published: Royal College of Art, Design Interactions · Lenses: Feminist & queer, Bodies & biotech, Climate & ecology · not yet checked against a source page
+- Type: Project · Published: Royal College of Art, Design Interactions · Lenses: Feminist & queer, Bodies & biotech, Climate & ecology
 - Idea: A woman could gestate and give birth to an endangered Maui's dolphin through a synthetic placenta: a proposal about reproduction, ecology and desire.
 - Page: https://web.archive.org/web/20260124183627/https://aihasegawa.info/i-wanna-deliver-a-dolphin
 
 #### Open Informant — Superflux (Jon Ardern, Yosuke Ushigome, Anab Jain) (2013)
-- Type: Artefact / installation · Published: Wearable Futures, Ravensbourne · Lenses: Policy & government · not yet checked against a source page
+- Type: Artefact / installation · Published: Wearable Futures, Ravensbourne · Lenses: Policy & government
 - Idea: A wearable e-ink badge that displays the words in your phone traffic that state surveillance looks for, turning the body into a protest sign.
 - Page: https://superflux.in/work/open-informant/
 
@@ -5748,7 +6132,7 @@ The RCA programme and its graduates turn to biotechnology, bodies, robots and po
 - Page: https://adam.harvey.studio/stealth-wear/
 
 #### The Moonwalk Machine – Selena's Step — Sputniko! (2013)
-- Type: Video · Published: Sputniko! · Lenses: Feminist & queer, Space · not yet checked against a source page
+- Type: Video · Published: Sputniko! · Lenses: Feminist & queer, Space
 - Idea: A science-geek girl rigs a lunar rover with a high heel to leave the first female footprints on the Moon.
 - Page: https://sputniko.com/The-Moonwalk-Machine
 
@@ -5763,7 +6147,7 @@ The RCA programme and its graduates turn to biotechnology, bodies, robots and po
 - Page: https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/666/0
 
 #### 88.7; Stories From The First Transnational Traders — Tobias Revell (2012)
-- Type: Project · Published: Royal College of Art, Design Interactions · Lenses: Business & corporate · not yet checked against a source page
+- Type: Project · Published: Royal College of Art, Design Interactions · Lenses: Business & corporate
 - Idea: In the 2040s an icebreaker circling the Arctic at 88.7 degrees north trades with every market at once, and the risk rewires its traders' brains.
 - Page: https://tobiasrevell.com/88-7-Stories-From-The-First-Transnational-Traders-2012-07
 
@@ -5789,12 +6173,13 @@ The RCA programme and its graduates turn to biotechnology, bodies, robots and po
 - Page: https://zachblas.info/works/facial-weaponization-suite/
 
 #### International Space Orchestra — Nelly Ben Hayoun (2012)
-- Type: Project · Published: NASA Ames Research Center / SETI Institute · Lenses: Space · not yet checked against a source page
+- Type: Project · Published: NASA Ames Research Center / SETI Institute · Lenses: Space
 - Idea: An orchestra of space scientists from NASA Ames and the SETI Institute, assembled to perform an opera about a failed Moon landing.
+- Video: https://vimeo.com/57863847
 - Page: https://ualresearchonline.arts.ac.uk/id/eprint/9535/
 
 #### New Mumbai — Tobias Revell (2012)
-- Type: Film / TV · Published: Royal College of Art, Design Interactions · Lenses: Bodies & biotech, Cities & architecture · not yet checked against a source page
+- Type: Film / TV · Published: Royal College of Art, Design Interactions · Lenses: Bodies & biotech, Cities & architecture
 - Idea: A mock documentary in which refugees in Dharavi turn smuggled engineered fungi into infrastructure for heat, light and building, and a new micro-economy.
 - Page: https://tobiasrevell.com/New-Mumbai-2012-07
 
@@ -5809,23 +6194,25 @@ The RCA programme and its graduates turn to biotechnology, bodies, robots and po
 - Page: https://deweyhagborg.com/projects/stranger-visions
 
 #### The Immortal — Revital Cohen, Tuur Van Balen (2012)
-- Type: Artefact / installation · Published: Cohen Van Balen · Lenses: Bodies & biotech · not yet checked against a source page
+- Type: Artefact / installation · Published: Cohen Van Balen · Lenses: Bodies & biotech
 - Idea: Heart-lung machine, dialysis machine, incubator and ventilator wired into a closed loop, keeping one another alive with salt water as blood.
 - Page: https://www.cohenvanbalen.com/work/the-immortal
 
 #### When We All Live To 150 — Jaemin Paik (2012)
-- Type: Project · Published: Royal College of Art, Design Interactions · Lenses: Policy & government · not yet checked against a source page
+- Type: Project · Published: Royal College of Art, Design Interactions · Lenses: Policy & government
 - Idea: If people live to 150, family becomes a series of renewable contracts: the story of 75-year-old Moyra moving into a new 'two-generation' family.
 - Page: https://web.archive.org/web/20121001015048/http://www.design-interactions.rca.ac.uk/jaemin-paik/when-we-all-live-150
 
 #### Android Birthday — Kevin Grennan (2011)
-- Type: Video · Published: Royal College of Art, Design Interactions · Lenses: AI · not yet checked against a source page
+- Type: Video · Published: Royal College of Art, Design Interactions · Lenses: AI
 - Idea: A short film of a robot celebrating the anniversary of its making, asking whether such rituals would let people empathise with machines.
+- Video: https://vimeo.com/25238189
 - Page: https://web.archive.org/web/20130513051940/http://www.kevingrennan.com/android-birthday/
 
 #### Everything Ends in Chaos — Ilona Gaynor (2011)
-- Type: Project · Published: Royal College of Art, Design Interactions · Lenses: Business & corporate · not yet checked against a source page
+- Type: Project · Published: Royal College of Art, Design Interactions · Lenses: Business & corporate
 - Idea: A designed 'black swan': a kidnapping that cascades into a global financial crash, modelled with bankers, brokers and loss adjusters as objects, texts and films.
+- Video: https://vimeo.com/25480554
 - Page: https://web.archive.org/web/20170211214812/http://www.ilonagaynor.co.uk:80/Everything_Ends_In_Chaos/
 
 #### Facestate — Metahaven (2011)
@@ -5839,7 +6226,7 @@ The RCA programme and its graduates turn to biotechnology, bodies, robots and po
 - Page: https://creative-capital.org/projects/infinity-burial-project/
 
 #### Insects au Gratin — Susana Soares (2011)
-- Type: Project · Published: Science Gallery Dublin (EDIBLE, 2012) · Lenses: Climate & ecology · not yet checked against a source page
+- Type: Project · Published: Science Gallery Dublin (EDIBLE, 2012) · Lenses: Climate & ecology
 - Idea: Insect flour 3D-printed into appetising shapes, testing whether eating insects could help with the world's food problems.
 - Page: http://www.susanasoares.com/index.php?id=79
 
@@ -5849,12 +6236,12 @@ The RCA programme and its graduates turn to biotechnology, bodies, robots and po
 - Page: https://julianoliver.com/projects/newstweek/
 
 #### Republic of Salivation — Michael Burton, Michiko Nitta (Burton Nitta) (2011)
-- Type: Project · Published: Stroom Den Haag · Lenses: Bodies & biotech, Policy & government · not yet checked against a source page
+- Type: Project · Published: Stroom Den Haag · Lenses: Bodies & biotech, Policy & government
 - Idea: In a future of food shortage, a state rations engineered crops by labour class and its citizens adapt their bodies and saliva to digest them.
 - Page: http://www.burtonnitta.co.uk/RepublicOfSalivation.html
 
 #### Song of the Machine — Superflux (Anab Jain, Jon Ardern, Justin Pickard) (2011)
-- Type: Project · Published: Science Gallery, Trinity College Dublin · Lenses: Bodies & biotech · not yet checked against a source page
+- Type: Project · Published: Science Gallery, Trinity College Dublin · Lenses: Bodies & biotech
 - Idea: A film and headset imagining life after optogenetics restores sight: a modified eye that can see colour beyond human range, and what that changes.
 - Page: https://superflux.in/work/song-of-the-machine/
 
@@ -5864,7 +6251,7 @@ The RCA programme and its graduates turn to biotechnology, bodies, robots and po
 - Page: https://www.moma.org/calendar/exhibitions/1071
 
 #### The Opera of Prehistoric Creatures — Marguerite Humeau (2011)
-- Type: Project · Published: Royal College of Art, Design Interactions · Lenses: Bodies & biotech · not yet checked against a source page
+- Type: Project · Published: Royal College of Art, Design Interactions · Lenses: Bodies & biotech
 - Idea: Reconstructed larynxes of a mammoth, a walking whale and other extinct creatures sound their lost voices in an installation-opera, built with palaeontologists.
 - Page: https://margueritehumeau.com/exhibitions/the-opera-of-prehistoric-creatures/
 
@@ -5884,12 +6271,12 @@ The RCA programme and its graduates turn to biotechnology, bodies, robots and po
 - Page: https://web.archive.org/web/2013/http://www.pohflepp.com/?q=yesterdaystoday
 
 #### 5th Dimensional Camera — Superflux (Anab Jain, Jon Ardern) (2010)
-- Type: Artefact / installation · Published: EPSRC IMPACT!, Royal College of Art · not yet checked against a source page
+- Type: Artefact / installation · Published: EPSRC IMPACT!, Royal College of Art
 - Idea: A fictional camera that captures glimpses of parallel universes, made with quantum-computing researchers as a metaphor for their work.
 - Page: https://superflux.in/work/5th-dimensional-camera/
 
 #### Acoustic Botany — David Benqué (2010)
-- Type: Project · Published: Royal College of Art, Design Interactions · Lenses: Bodies & biotech · not yet checked against a source page
+- Type: Project · Published: Royal College of Art, Design Interactions · Lenses: Bodies & biotech
 - Idea: A garden of plants engineered by synthetic biology to make music, from sounding galls to rhythm-chewing bugs, as a test of designing living things for pleasure.
 - Page: https://davidbenque.com/projects/acoustic-botany/
 
@@ -5904,32 +6291,32 @@ The RCA programme and its graduates turn to biotechnology, bodies, robots and po
 - Page: https://adam.harvey.studio/cvdazzle
 
 #### Crowbot Jenny — Sputniko! (2010)
-- Type: Video · Published: Royal College of Art, Design Interactions · Lenses: Feminist & queer · not yet checked against a source page
+- Type: Video · Published: Royal College of Art, Design Interactions · Lenses: Feminist & queer
 - Idea: A lonely girl builds a robot crow that speaks rook calls so she can talk with crows: a pop video about animal intelligence and isolation.
 - Page: https://sputniko.com/Crowbot-Jenny
 
 #### Euthanasia Coaster — Julijonas Urbonas (2010)
-- Type: Artefact / installation · Published: Royal College of Art, Design Interactions · not yet checked against a source page
+- Type: Artefact / installation · Published: Royal College of Art, Design Interactions
 - Idea: A hypothetical roller coaster engineered to kill its rider humanely through sustained high g-force, a provocation about design, euphoria and death.
 - Page: https://www.julijonasurbonas.lt/projects/euthanasia-coaster
 
 #### Fabulous Fabbers — David Benqué (2010)
-- Type: Project · Published: Impact! exhibition, Royal College of Art / EPSRC · Lenses: Business & corporate, Cities & architecture · not yet checked against a source page
+- Type: Project · Published: Impact! exhibition, Royal College of Art / EPSRC · Lenses: Business & corporate, Cities & architecture
 - Idea: Local, disposable 3D-printing factories imagined as street stalls, circus tents and caravans, including a stall that prints a working copy of itself.
 - Page: https://davidbenque.com/projects/fabulous-fabbers/
 
 #### Glowing Sushi — Center for Genomic Gastronomy (Zack Denfeld, Cathrine Kramer) (2010)
-- Type: Video · Published: Center for Genomic Gastronomy · Lenses: Bodies & biotech · not yet checked against a source page
+- Type: Video · Published: Center for Genomic Gastronomy · Lenses: Bodies & biotech
 - Idea: A cooking show that turns the GloFish, the first genetically engineered pet on sale, into sushi, asking where engineered animals end up in the food chain.
 - Page: https://genomicgastronomy.com/work/2010-2/glowing-sushi/
 
 #### Happylife — James Auger, Jimmy Loizeau (2010)
-- Type: Artefact / installation · Published: Auger-Loizeau, with Aberystwyth University · Lenses: AI · not yet checked against a source page
+- Type: Artefact / installation · Published: Auger-Loizeau, with Aberystwyth University · Lenses: AI
 - Idea: A family dial that reads each member's emotional state from thermal images of the face and forecasts bouts of misery: passive profiling brought into the home.
 - Page: https://web.archive.org/web/20190724091852/http://www.auger-loizeau.com/projects/happylife
 
 #### I Cling to Virtue — Noam Toran, Onkar Kular, Keith R. Jones (2010)
-- Type: Exhibition / museum / expo · Published: Victoria and Albert Museum, London · not yet checked against a source page
+- Type: Exhibition / museum / expo · Published: Victoria and Albert Museum, London
 - Idea: Objects, stories and films from the archive of a fictional East London family of Jewish and Sikh descent, a history told in fragments.
 - Page: http://noamtoran.com/NT2009/projects/i-cling-to-virtue
 
@@ -5949,17 +6336,17 @@ The RCA programme and its graduates turn to biotechnology, bodies, robots and po
 - Page: https://nextnature.org/en/mission/projects/nano-supermarket
 
 #### Pathogen Hunter — Susana Soares, Mikael Metthey (2010)
-- Type: Artefact / installation · Published: EPSRC IMPACT! exhibition, Royal College of Art · Lenses: Bodies & biotech · not yet checked against a source page
+- Type: Artefact / installation · Published: EPSRC IMPACT! exhibition, Royal College of Art · Lenses: Bodies & biotech
 - Idea: Self-monitoring tools for a future in which people hunt the bacteria on their own skin and surfaces, built with microbiologists for IMPACT!.
 - Page: http://www.susanasoares.com/index.php?id=41
 
 #### Pigeon d'Or — Tuur Van Balen (2010)
-- Type: Project · Published: Royal College of Art, Design Interactions · Lenses: Bodies & biotech, Cities & architecture · not yet checked against a source page
+- Type: Project · Published: Royal College of Art, Design Interactions · Lenses: Bodies & biotech, Cities & architecture
 - Idea: Bacteria engineered to make city pigeons defecate soap, with a pigeon loft for the balcony: synthetic biology aimed at an animal people call vermin.
 - Page: https://www.cohenvanbalen.com/work/pigeon-dor
 
 #### Policing Genes — Thomas Thwaites (2010)
-- Type: Project · Published: EPSRC IMPACT! exhibition, Royal College of Art · Lenses: Bodies & biotech, Policy & government · not yet checked against a source page
+- Type: Project · Published: EPSRC IMPACT! exhibition, Royal College of Art · Lenses: Bodies & biotech, Policy & government
 - Idea: Police beehives sample pollen to catch garden plants genetically modified by amateurs to make drugs: a near future of genetic crime.
 - Page: https://www.thomasthwaites.com/policing-genes/
 
@@ -5979,7 +6366,7 @@ The RCA programme and its graduates turn to biotechnology, bodies, robots and po
 - Page: https://web.archive.org/web/20220926064139/http://www.auger-loizeau.com/projects/afterlife
 
 #### Carnivorous Domestic Entertainment Robots — James Auger, Jimmy Loizeau, Aleksandar Zivanovic (2009)
-- Type: Artefact / installation · Published: Auger-Loizeau / Material Beliefs · Lenses: Bodies & biotech, AI · not yet checked against a source page
+- Type: Artefact / installation · Published: Auger-Loizeau / Material Beliefs · Lenses: Bodies & biotech, AI
 - Idea: Domestic robots that trap flies and mice to feed microbial fuel cells, recasting the robot as a predatory piece of furniture rather than a humanoid helper.
 - Page: https://web.archive.org/web/20190724084108/http://www.auger-loizeau.com/projects/robots
 
@@ -5989,22 +6376,22 @@ The RCA programme and its graduates turn to biotechnology, bodies, robots and po
 - Page: https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/510/0
 
 #### E. chromi — Alexandra Daisy Ginsberg, James King, University of Cambridge iGEM 2009 team (2009)
-- Type: Project · Published: University of Cambridge / iGEM 2009 · Lenses: Bodies & biotech · not yet checked against a source page
+- Type: Project · Published: University of Cambridge / iGEM 2009 · Lenses: Bodies & biotech
 - Idea: Designers worked with the Cambridge iGEM team on E. coli that secrete colours, imagining uses such as faeces coloured to diagnose disease.
 - Page: https://www.daisyginsberg.com/work/echromi-living-colour-from-bacteria
 
 #### Growth Assembly — Alexandra Daisy Ginsberg, Sascha Pohflepp (2009)
-- Type: Project · Published: Alexandra Daisy Ginsberg · Lenses: Bodies & biotech, Climate & ecology · not yet checked against a source page
+- Type: Project · Published: Alexandra Daisy Ginsberg · Lenses: Bodies & biotech, Climate & ecology
 - Idea: Watercolours of plants engineered to grow the parts of consumer products, for a future in which shipping goods has become unaffordable.
 - Page: https://www.daisyginsberg.com/work/growth-assembly
 
 #### Material Beliefs — Jacob Beaver, Tobie Kerridge, Sarah Pennington (eds.) (2009)
-- Type: Book · Published: Goldsmiths, University of London / Interaction Research Studio · Lenses: Bodies & biotech · not yet checked against a source page
+- Type: Book · Published: Goldsmiths, University of London / Interaction Research Studio · Lenses: Bodies & biotech
 - Idea: Record of a two-year EPSRC project that paired designers with bioengineers to build prototypes for public debate on biomedical and cybernetic research.
 - Page: https://research.gold.ac.uk/id/eprint/2316/
 
 #### Smell+ — James Auger, Jimmy Loizeau (2009)
-- Type: Project · Published: Auger-Loizeau · Lenses: Bodies & biotech · not yet checked against a source page
+- Type: Project · Published: Auger-Loizeau · Lenses: Bodies & biotech
 - Idea: Devices for smell blind dates, learning one's own odour and diagnosing illness by scent, built on new research into the most neglected human sense.
 - Page: https://web.archive.org/web/20190724084117/http://www.auger-loizeau.com/projects/smell
 
@@ -6014,7 +6401,7 @@ The RCA programme and its graduates turn to biotechnology, bodies, robots and po
 - Page: https://web.archive.org/web/20111028214415/http://www.nellyben.com:80/projects/super-k-sonic-booooum/
 
 #### The Cloud Project — Zoe Papadopoulou, Cathrine Kramer (2009)
-- Type: Project · Published: Royal College of Art, Design Interactions · Lenses: Climate & ecology, Games & play · not yet checked against a source page
+- Type: Project · Published: Royal College of Art, Design Interactions · Lenses: Climate & ecology, Games & play
 - Idea: Experiments in making clouds snow ice cream, a playful take on nanotechnology and planetary-scale engineering of the weather.
 - Page: https://web.archive.org/web/20120719062358/http://www.design-interactions.rca.ac.uk/zoe-papadopoulou/cloud-project-collaboration-cathrine-kramer
 
@@ -6029,47 +6416,47 @@ The RCA programme and its graduates turn to biotechnology, bodies, robots and po
 - Page: https://web.archive.org/web/20120715015622/http://www.nellyben.com/projects/the-soyuz-chair-2/
 
 #### The Synthetic Kingdom: A Natural History of the Synthetic Future — Alexandra Daisy Ginsberg (2009)
-- Type: Project · Published: Royal College of Art, Design Interactions · Lenses: Bodies & biotech · not yet checked against a source page
+- Type: Project · Published: Royal College of Art, Design Interactions · Lenses: Bodies & biotech
 - Idea: A natural history of a future shaped by synthetic biology, from gold-making colons to CMYK dental plaque from engineered bacteria.
 - Page: https://www.daisyginsberg.com/work/synthetic-kingdom
 
 #### The Toaster Project — Thomas Thwaites (2009)
-- Type: Project · Published: Royal College of Art, Design Interactions · Lenses: Climate & ecology, Business & corporate · not yet checked against a source page
+- Type: Project · Published: Royal College of Art, Design Interactions · Lenses: Climate & ecology, Business & corporate
 - Idea: One person tries to build a cheap electric toaster from scratch, smelting iron and making plastic, and shows how much a global supply chain hides.
 - Page: https://www.thomasthwaites.com/the-toaster-project/
 
 #### What If... — Anthony Dunne, Fiona Raby (curators) (2009)
-- Type: Exhibition / museum / expo · Published: Science Gallery, Trinity College Dublin · not yet checked against a source page
+- Type: Exhibition / museum / expo · Published: Science Gallery, Trinity College Dublin
 - Idea: Dunne & Raby's show of hypothetical products by themselves and Design Interactions graduates, from the Toaster Project to the Golden Institute.
 - Page: https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/512/0
 
 #### Bat Billboard — Natalie Jeremijenko, Chris Woebken (2008)
-- Type: Project · Published: xDesign Environmental Health Clinic, New York · Lenses: Climate & ecology, Cities & architecture · not yet checked against a source page
+- Type: Project · Published: xDesign Environmental Health Clinic, New York · Lenses: Climate & ecology, Cities & architecture
 - Idea: A proposal to turn the back of a highway billboard into a bat roost whose display announces when the bats leave to eat insects.
 - Page: https://chriswoebken.com/Bat-Billboard
 
 #### Common Flowers / Flower Commons — Shiho Fukuhara, Georg Tremmel (BCL) (2008)
-- Type: Project · Published: BCL · Lenses: Bodies & biotech · not yet checked against a source page
+- Type: Project · Published: BCL · Lenses: Bodies & biotech
 - Idea: Cloning and releasing Suntory's patented blue GM carnation, the first gene-modified flower sold for looks alone, to ask who owns engineered life.
 - Page: https://web.archive.org/web/20110627175146/http://common-flowers.org/
 
 #### Life Support — Revital Cohen (2008)
-- Type: Project · Published: Royal College of Art, Design Interactions · Lenses: Bodies & biotech · not yet checked against a source page
+- Type: Project · Published: Royal College of Art, Design Interactions · Lenses: Bodies & biotech
 - Idea: Retired racing greyhounds and transgenic sheep proposed as companion life-support devices for patients on ventilators and dialysis.
 - Page: https://www.cohenvanbalen.com/work/life-support
 
 #### The MacGuffin Library — Noam Toran, Onkar Kular, Keith R. Jones (2008)
-- Type: Artefact / installation · Published: Somerset House, London ('Wouldn't it be Nice', 2008) · not yet checked against a source page
+- Type: Artefact / installation · Published: Somerset House, London ('Wouldn't it be Nice', 2008)
 - Idea: Black resin objects for invented films, each the plot device of a counterfactual story, such as Goebbels's teapot in an occupied Buckingham Palace.
 - Page: http://noamtoran.com/NT2009/projects/the-macguffin-library
 
 #### Animal Superpowers — Chris Woebken, Kenichi Okada (2007)
-- Type: Artefact / installation · Published: Royal College of Art, Design Interactions · Lenses: Games & play, Climate & ecology · not yet checked against a source page
+- Type: Artefact / installation · Published: Royal College of Art, Design Interactions · Lenses: Games & play, Climate & ecology
 - Idea: Wearable devices that let children feel like an ant, a bird or a giraffe by magnifying vision, sensing vibration or raising their eye level.
 - Page: https://chriswoebken.com/Animal-Superpowers
 
 #### Bee's — Susana Soares (2007)
-- Type: Artefact / installation · Published: Royal College of Art, Design Interactions · Lenses: Bodies & biotech · not yet checked against a source page
+- Type: Artefact / installation · Published: Royal College of Art, Design Interactions · Lenses: Bodies & biotech
 - Idea: Blown-glass objects in which trained bees detect illness or pregnancy from a person's breath, proposing insects as diagnostic partners.
 - Page: http://www.susanasoares.com/index.php?id=52
 
@@ -6084,12 +6471,12 @@ The RCA programme and its graduates turn to biotechnology, bodies, robots and po
 - Page: https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/75/0
 
 #### Environmental Health Clinic — Natalie Jeremijenko (2007)
-- Type: Project · Published: xDesign, New York University · Lenses: Climate & ecology, Cities & architecture · not yet checked against a source page
+- Type: Project · Published: xDesign, New York University · Lenses: Climate & ecology, Cities & architecture
 - Idea: A clinic where 'impatients' bring environmental worries and leave with prescriptions for local action, recasting health as a shared state of the environment.
 - Page: https://web.archive.org/web/20081229122449/http://www.environmentalhealthclinic.net:80/
 
 #### New Sensual Interfaces — Chris Woebken (2007)
-- Type: Video · Published: Royal College of Art, Design Interactions · Lenses: HCI research · not yet checked against a source page
+- Type: Video · Published: Royal College of Art, Design Interactions · Lenses: HCI research
 - Idea: A film in which an office worker handles heaps of linseed as if they were 'smart dust', imagining how nanotechnology could make data something held and shared.
 - Page: https://chriswoebken.com/New-Sensual-Interfaces
 
@@ -6119,7 +6506,7 @@ The RCA programme and its graduates turn to biotechnology, bodies, robots and po
 - Page: https://theyesmen.org/project/halliburton
 
 #### Desire Management — Noam Toran (2005)
-- Type: Film / TV · Published: Raindance Film Festival, London · not yet checked against a source page
+- Type: Film / TV · Published: Raindance Film Festival, London
 - Idea: Five short scenes in which bespoke home appliances serve alienated people's private, unorthodox desires: the home as the last private frontier.
 - Page: http://noamtoran.com/NT2009/projects/desire-management
 
@@ -6143,29 +6530,40 @@ Immersive installations, speculative architecture and film, climate futures, spe
 - Paper: https://arxiv.org/abs/2507.21064 (arXiv)
 
 #### Invocation for Hope — Superflux (2021)
-- Type: Project · Published: Superflux · Lenses: Climate & ecology · not yet checked against a source page
-- Idea: An installation of burnt forest rebuilt as a regenerating one, about hope beyond human-centred futures.
-- Page: https://superflux.in/work/invocation-for-hope/
+- Type: Project · Published: MAK, Vienna · Lenses: Climate & ecology · not yet checked against a source page
+- Idea: A burnt pine forest rebuilt in the MAK as a regenerating one, about hope beyond human-centred futures.
+- Page: https://superflux.in/work/invocation-for-hope-3/
+
+#### 20XX年の革命家になるには──スペキュラティヴ・デザインの授業 (How to Become a Revolutionary in 20XX: A Class in Speculative Design) — 長谷川愛 (Ai Hasegawa) (2020)
+- Type: Book · Published: BNN · Lenses: Feminist & queer
+- Idea: A speculative design textbook for Japanese readers by an RCA Design Interactions and MIT Design Fiction alumna.
+- Page: https://ndlsearch.ndl.go.jp/en/books/R100000002-I030182202
 
 #### Planet City — Liam Young (2020)
-- Type: Project · Published: Liam Young / NGV Triennial · Lenses: Cities & architecture, Climate & ecology · not yet checked against a source page
-- Idea: A speculative city for all ten billion people on 0.002% of the Earth, so the rest can rewild.
+- Type: Project · Published: NGV Triennial, Melbourne · Lenses: Cities & architecture, Climate & ecology · not yet checked against a source page
+- Idea: A speculative city for all ten billion people on 0.002% of the Earth, so the rest of the planet can rewild.
 - Page: https://liamyoung.org/projects/planet-city
+
+#### More-Than Human Centred Design: Considering Other Things — Paul Coulton, Joseph Galen Lindley (2019)
+- Type: Paper · Status: Peer-reviewed · Published: The Design Journal 22(4) · Lenses: Climate & ecology · Key concept: more-than-human design
+- Idea: Argues that design should account for non-human stakeholders, animals, ecosystems and machines, and offers speculative design as a way to do so.
+- Paper: https://doi.org/10.1080/14606925.2019.1614320 (The Design Journal 22(4)) doi:10.1080/14606925.2019.1614320
 
 #### Mitigation of Shock — Superflux (2017)
 - Type: Artefact / installation · Published: Superflux · Modes: Enacting · Lenses: Climate & ecology · not yet checked against a source page
 - Idea: A London flat of the 2050s, adapted to climate and economic shock, that visitors can walk through.
+- What: Superflux built a whole apartment of the 2050s for the Centre de Cultura Contemporània de Barcelona: food computers, foraged fungi, fish tanks and pages of a future newspaper. It was rebuilt for the ArtScience Museum in Singapore in 2019. Visitors walk into a plausible everyday life after climate and economic shock rather than read about it.
 - Page: https://superflux.in/work/mitigation-of-shock/
 
-#### Where the City Can't See — Liam Young (2016)
-- Type: Project · Published: Liam Young · Lenses: Cities & architecture · not yet checked against a source page
-- Idea: A fiction film shot entirely with laser scanners, about workers in a Chinese-owned Detroit car factory.
-- Page: https://liamyoung.org/projects/where-the-city-cant-see
+#### Where the City Can't See — Liam Young (director), Tim Maughan (writer) (2016)
+- Type: Project · Published: Abandon Normal Devices · Lenses: Cities & architecture · not yet checked against a source page
+- Idea: A fiction film shot entirely with laser scanners, about workers in a Chinese-run economic zone in Detroit.
+- Page: https://liamyoung.org/projects/where-the-city-can-t-see
 
-#### Speculative Futures (community) — Speculative Futures network (2014)
+#### Speculative Futures (community) — Speculative Futures network (2015)
 - Type: Project · Published: Speculative Futures · Modes: Sharing · not yet checked against a source page
-- Idea: A global network of local meetup chapters for speculative design and futures practitioners.
-- Page: https://speculativefutures.org/
+- Idea: A global network of local meetup chapters for speculative design and futures practitioners, started in San Francisco by Phil Balagtas.
+- Page: https://web.archive.org/web/20210416031503/http://speculativefutures.org/
 
 ### Theory & methods
 
@@ -6177,15 +6575,40 @@ The books and papers that define the practice: Hertzian Tales, Speculative Every
 - What: Dunne and Raby argue that design can move from solving problems to asking questions about possible futures. Drawing on their own projects and on art, literature and film, they set out speculative design: making 'what if' scenarios tangible so that people can debate the kind of future they want.
 - Page: https://mitpress.mit.edu/9780262019842/speculative-everything/
 
-#### Not Here, Not Now: Speculative Thought, Impossibility, and the Design Imagination — Anthony Dunne, Fiona Raby (2024)
-- Type: Book · Published: MIT Press · not yet checked against a source page
+#### A Systematic Literature Review of the Speculative Design Process and a Proposed Framework for Speculative Design — David Cardenas Cordova, Nick Kelly, Leo Rezayan (2025)
+- Type: Paper · Status: Peer-reviewed · Published: Design Science 11
+- Idea: Reviews speculative design studies and proposes a four-phase process for doing it.
+- Paper: https://doi.org/10.1017/dsj.2025.10030 (Design Science 11) doi:10.1017/dsj.2025.10030
+
+#### Not Here, Not Now: Speculative Thought, Impossibility, and the Design Imagination — Anthony Dunne, Fiona Raby (2025)
+- Type: Book · Published: MIT Press
 - Idea: Dunne and Raby's later turn from plausible futures to the 'impossible': thought experiments, ideal worlds and design imagination.
-- Page: https://mitpress.mit.edu/9780262549608/not-here-not-now/
+- Paper: https://doi.org/10.7551/mitpress/15700.001.0001 (MIT Press) doi:10.7551/mitpress/15700.001.0001
+
+#### 另类想象力：思辨设计 (Alternative Imagination: Speculative Design) — 张黎 (Zhang Li) (2025)
+- Type: Book · Published: 上海三联书店 (Shanghai Joint Publishing) · Lenses: Chinese futures
+- Idea: The first Chinese monograph on speculative design, by the translator of Speculative Everything, with a preface by Anthony Dunne.
+- Page: https://product.suning.com/0071615541/12447402134.html
+
+#### Co-creating Pluralistic Futures: A Systematic Literature Review on Participatory Speculative Design — Yingfei Ye, Duoduo Zhang (2024)
+- Type: Paper · Status: Peer-reviewed · Published: DRS 2024
+- Idea: Reviews participatory speculative design: who takes part, with what methods, and how plural the resulting futures are.
+- Paper: https://doi.org/10.21606/drs.2024.1316 (DRS 2024) doi:10.21606/drs.2024.1316
 
 #### In Tension with Progression: Grasping the Frictional Tendencies of Speculative, Critical, and other Alternative Designs — James Pierce (2021)
 - Type: Paper · Status: Peer-reviewed · Published: CHI 2021 · Lenses: HCI research
 - Idea: Why speculative and critical designs resist being turned into products: friction as their defining feature.
 - Paper: https://doi.org/10.1145/3411764.3445406 (CHI 2021) doi:10.1145/3411764.3445406
+
+#### Not to Scale: How the Small Becomes Large, the Large Becomes Unthinkable, and the Unthinkable Becomes Possible — Jamer Hunt (2020)
+- Type: Book · Published: Grand Central Publishing
+- Idea: Scale as the hidden problem of design: how small actions add up to systems too large to think, and how to design across them.
+- Page: https://www.hachettebookgroup.com/titles/jamer-hunt/not-to-scale/9781538715888/
+
+#### A 'speculative pasts' pedagogy: where speculative design meets historical thinking — Laine Nooney, Tega Brain (2019)
+- Type: Paper · Status: Peer-reviewed · Published: Digital Creativity
+- Idea: Students research a moment in the history of technology and design an artefact from a past that could have happened.
+- Paper: https://doi.org/10.1080/14626268.2019.1683042 (Digital Creativity) doi:10.1080/14626268.2019.1683042
 
 #### Discursive Design: Critical, Speculative, and Alternative Things — Bruce M. Tharp, Stephanie M. Tharp (2018)
 - Type: Book · Published: MIT Press · Key concept: discursive design · not yet checked against a source page
@@ -6196,6 +6619,26 @@ The books and papers that define the practice: Hertzian Tales, Speculative Every
 - Type: Book · Published: Bloomsbury · not yet checked against a source page
 - Idea: A history and typology of critical design: associative, speculative and critical practices.
 
+#### Design Anthropological Futures — Rachel Charlotte Smith, Kasper Tang Vangkilde, Mette Gislev Kjærsgaard, Ton Otto, Joachim Halse, Thomas Binder (eds.) (2016)
+- Type: Book · Published: Bloomsbury (Routledge reissue 2020)
+- Idea: Anthropologists and designers on making futures with communities: interventions and rehearsals in present practice, not predictions.
+- Paper: https://doi.org/10.4324/9781003085188 (Bloomsbury (Routledge reissue 2020)) doi:10.4324/9781003085188
+
+#### Design Frictions for Mindful Interactions: The Case for Microboundaries — Anna L. Cox, Sandy J. J. Gould, Marta E. Cecchinato, Ioanna Iacovides, Ian Renfree (2016)
+- Type: Paper · Status: Peer-reviewed · Published: CHI 2016 Extended Abstracts · Lenses: HCI research · Key concept: design frictions
+- Idea: Argues for small, deliberate obstacles in interfaces that interrupt automatic use: friction as a user-experience tool, not a futures one.
+- Paper: https://doi.org/10.1145/2851581.2892410 (CHI 2016 Extended Abstracts) doi:10.1145/2851581.2892410
+
+#### Design and the Future: Temporal Politics of 'Making a Difference' — Ramia Mazé (2016)
+- Type: Paper · Status: Peer-reviewed · Published: Design Anthropological Futures (Bloomsbury)
+- Idea: Design futures carry a politics of time: whose futures are made present, and how design 'making a difference' decides it.
+- Paper: https://doi.org/10.5040/9781474280617.ch-003 (Design Anthropological Futures (Bloomsbury)) doi:10.5040/9781474280617.ch-003
+
+#### From Research Prototype to Research Product — William Odom, Ron Wakkary, Youn-kyung Lim, Audrey Desjardins, Bart Hengeveld, Richard Banks (2016)
+- Type: Paper · Status: Peer-reviewed · Published: CHI 2016 · Lenses: HCI research · Key concept: research product
+- Idea: Defines 'research products': finished, robust artefacts that people live with for months, so that research can study a possible future technology in everyday life rather than in a short trial.
+- Paper: https://doi.org/10.1145/2858036.2858447 (CHI 2016) doi:10.1145/2858036.2858447
+
 #### Design, When Everybody Designs: An Introduction to Design for Social Innovation — Ezio Manzini (2015)
 - Type: Book · Published: MIT Press · Modes: Sharing · not yet checked against a source page
 - Idea: Manzini on diffuse design and social innovation as a way societies redesign their futures.
@@ -6204,6 +6647,11 @@ The books and papers that define the practice: Hertzian Tales, Speculative Every
 - Type: Paper · Status: Peer-reviewed · Published: Aarhus Conference on Critical Alternatives 2015 · Lenses: HCI research · Key concept: material speculation
 - Idea: Real, working artefacts in everyday settings as counterfactual 'possible worlds'.
 - Paper: https://doi.org/10.7146/aahcc.v1i1.21299 (Aarhus Conference on Critical Alternatives 2015) doi:10.7146/aahcc.v1i1.21299
+
+#### Transition Design: A Proposal for a New Area of Design Practice, Study, and Research — Terry Irwin (2015)
+- Type: Paper · Status: Peer-reviewed · Published: Design and Culture 7(2) · Lenses: Climate & ecology · Key concept: transition design
+- Idea: Transition design: designing for long-term societal transitions towards sustainable futures.
+- Paper: https://doi.org/10.1080/17547075.2015.1051829 (Design and Culture 7(2)) doi:10.1080/17547075.2015.1051829
 
 #### Speculative design: crafting the speculation — James Auger (2013)
 - Type: Paper · Status: Peer-reviewed · Published: Digital Creativity 24(1) · Key concept: perceptual bridge
@@ -6220,10 +6668,45 @@ The books and papers that define the practice: Hertzian Tales, Speculative Every
 - Idea: Design that does the work of agonism: provoking political disagreement rather than resolving it.
 - Page: https://mitpress.mit.edu/9780262017381/adversarial-design/
 
+#### Annotated portfolios — Bill Gaver, John Bowers (2012)
+- Type: Paper · Status: Peer-reviewed · Published: interactions 19(4) · Lenses: HCI research · Key concept: annotated portfolio
+- Idea: Proposes that research through design report its knowledge as a portfolio of designed artefacts with short annotations that say what they have in common and how they differ.
+- Paper: https://doi.org/10.1145/2212877.2212889 (interactions 19(4)) doi:10.1145/2212877.2212889
+
+#### Strong Concepts: Intermediate-Level Knowledge in Interaction Design Research — Kristina Höök, Jonas Löwgren (2012)
+- Type: Paper · Status: Peer-reviewed · Published: ACM Transactions on Computer-Human Interaction 19(3) · Lenses: HCI research · Key concept: strong concept
+- Idea: Design research produces 'strong concepts': knowledge between particular artefacts and general theory, generative and contestable.
+- Paper: https://doi.org/10.1145/2362364.2362371 (ACM Transactions on Computer-Human Interaction 19(3)) doi:10.1145/2362364.2362371
+
+#### The Logic of Annotated Portfolios: Communicating the Value of 'Research Through Design' — John Bowers (2012)
+- Type: Paper · Status: Peer-reviewed · Published: DIS 2012 · Lenses: HCI research
+- Idea: Sets out why annotated portfolios are a proper form for reporting what design research has found.
+- Paper: https://doi.org/10.1145/2317956.2317968 (DIS 2012) doi:10.1145/2317956.2317968
+
+#### Undesigning Technology: Considering the Negation of Design by Design — James Pierce (2012)
+- Type: Paper · Status: Peer-reviewed · Published: CHI 2012 · Lenses: HCI research
+- Idea: Designs that remove, inhibit or negate technology: an early statement of the resistance Pierce later calls frictional.
+- Paper: https://doi.org/10.1145/2207676.2208540 (CHI 2012) doi:10.1145/2207676.2208540
+
+#### Design Research Through Practice: From the Lab, Field, and Showroom — Ilpo Koskinen, John Zimmerman, Thomas Binder, Johan Redström, Stephan Wensveen (2011)
+- Type: Book · Published: Morgan Kaufmann · Lenses: HCI research · Key concept: lab, field, showroom
+- Idea: Sorts constructive design research into three traditions: the lab, the field and the showroom, where critical and speculative design sits.
+- Page: https://shop.elsevier.com/books/design-research-through-practice/koskinen/978-0-12-385502-2
+
+#### Speculative Design and Technological Fluency — Jonathan Lukens, Carl DiSalvo (2011)
+- Type: Paper · Status: Peer-reviewed · Published: International Journal of Learning and Media 3(4)
+- Idea: Uses speculative design with young people to build fluency with technology and its social consequences.
+- Paper: https://doi.org/10.1162/ijlm_a_00080 (International Journal of Learning and Media 3(4)) doi:10.1162/ijlm_a_00080
+
 #### A/B — Anthony Dunne, Fiona Raby (2009)
 - Type: Essay / report · Published: Dunne & Raby · Key concept: A/B manifesto · not yet checked against a source page
 - Idea: The two-column manifesto contrasting design as usual (A) with critical and speculative design (B).
 - Page: https://web.archive.org/web/20260927225930/https://dunneandraby.co.uk/content/projects/476/0
+
+#### Research through design as a method for interaction design research in HCI — John Zimmerman, Jodi Forlizzi, Shelley Evenson (2007)
+- Type: Paper · Status: Peer-reviewed · Published: CHI 2007 · Lenses: HCI research · Key concept: research through design
+- Idea: Brings Frayling's 'research through design' into HCI: designers make artefacts that propose a preferred state, and the artefacts and their making are a form of knowledge, judged by four criteria.
+- Paper: https://doi.org/10.1145/1240624.1240704 (CHI 2007) doi:10.1145/1240624.1240704
 
 #### Ambiguity as a resource for design — William W. Gaver, Jacob Beaver, Steve Benford (2003)
 - Type: Paper · Status: Peer-reviewed · Published: CHI 2003 · Lenses: HCI research
@@ -6235,7 +6718,7 @@ The books and papers that define the practice: Hertzian Tales, Speculative Every
 - Idea: Electronic objects as stories of desire, anxiety and misuse: the Placebo Project and other dark design.
 
 #### Design: Cultural probes — Bill Gaver, Tony Dunne, Elena Pacenti (1999)
-- Type: Paper · Status: Peer-reviewed · Published: interactions 6(1) · Modes: Sharing · Lenses: HCI research
+- Type: Paper · Status: Peer-reviewed · Published: interactions 6(1) · Modes: Sharing · Lenses: HCI research · Key concept: cultural probes
 - Idea: Postcards, maps and cameras sent to people to inspire design, not to measure them.
 - Paper: https://doi.org/10.1145/291224.291235 (interactions 6(1)) doi:10.1145/291224.291235
 
@@ -6243,6 +6726,18 @@ The books and papers that define the practice: Hertzian Tales, Speculative Every
 - Type: Book · Published: RCA CRD Research Publications; MIT Press (2005) · Key concept: critical design · not yet checked against a source page
 - Idea: Dunne's book that named 'critical design': electronic objects that make the invisible electromagnetic world felt.
 - Page: https://mitpress.mit.edu/9780262541992/hertzian-tales/
+
+#### Research in Art and Design — Christopher Frayling (1993)
+- Type: Paper · Published: Royal College of Art Research Papers 1(1)
+- Idea: Splits research in art and design into research into, through and for practice; every later research-through-design typology starts here.
+- Note: The RCA repository dates the paper 1994; the series volume is 1993/4.
+- Page: https://researchonline.rca.ac.uk/384/
+
+#### Work-Oriented Design of Computer Artifacts — Pelle Ehn (1988)
+- Type: Book · Published: Arbetslivscentrum, Stockholm · not yet checked against a source page
+- Idea: The founding book of Scandinavian participatory design: computer systems designed with the trade unions and workers who will use them.
+- Note: Umeå PhD thesis 1988; US edition Erlbaum 1989.
+- Page: http://urn.kb.se/resolve?urn=urn:nbn:se:umu:diva-62913
 
 ### Critiques & decolonising design
 
@@ -6254,7 +6749,7 @@ Whose futures are being speculated: the 2014 critiques of privilege, defuturing,
 - Page: https://wwnorton.com/books/9781324020974
 
 #### Design Justice: Community-Led Practices to Build the Worlds We Need — Sasha Costanza-Chock (2020)
-- Type: Book · Published: MIT Press · Modes: Sharing · Lenses: Decolonial & non-Western, Feminist & queer · not yet checked against a source page
+- Type: Book · Published: MIT Press · Modes: Sharing · Lenses: Decolonial & non-Western, Feminist & queer · Key concept: design justice · not yet checked against a source page
 - Idea: Design led by the communities most affected by it, against the matrix of domination.
 - Page: https://designjustice.mitpress.mit.edu/
 
@@ -6267,10 +6762,10 @@ Whose futures are being speculated: the 2014 critiques of privilege, defuturing,
 - Idea: The Decolonising Design group on the colonial politics of design and design futures.
 - Paper: https://doi.org/10.1080/17547075.2018.1434368 (Design and Culture 10(1)) doi:10.1080/17547075.2018.1434368
 
-#### Transition Design: A Proposal for a New Area of Design Practice, Study, and Research — Terry Irwin (2015)
-- Type: Paper · Status: Peer-reviewed · Published: Design and Culture 7(2) · Lenses: Climate & ecology
-- Idea: Transition design: designing for long-term societal transitions towards sustainable futures.
-- Paper: https://doi.org/10.1080/17547075.2015.1051829 (Design and Culture 7(2)) doi:10.1080/17547075.2015.1051829
+#### Analyzing Critical Designs: Categories, Distinctions, and Canons of Exemplars — Gabriele Ferri, Jeffrey Bardzell, Shaowen Bardzell, Stephanie Louraine (2014)
+- Type: Paper · Status: Peer-reviewed · Published: DIS 2014 · Lenses: HCI research
+- Idea: Uses semiotics to sort a corpus of critical designs into categories, toward a canon of exemplars for the field.
+- Paper: https://doi.org/10.1145/2598510.2598588 (DIS 2014) doi:10.1145/2598510.2598588
 
 #### How We Intend to Future: Review of Anthony Dunne and Fiona Raby, Speculative Everything — Cameron Tonkinwise (2014)
 - Type: Paper · Status: Peer-reviewed · Published: Design Philosophy Papers 12(2)
@@ -6285,7 +6780,18 @@ Whose futures are being speculated: the 2014 critiques of privilege, defuturing,
 #### Questioning the "critical" in Speculative & Critical Design — Luiza Prado de O. Martins, Pedro J. S. Vieira de Oliveira (2014)
 - Type: Essay / report · Published: Medium (A Parede) · Lenses: Decolonial & non-Western, Feminist & queer · not yet checked against a source page
 - Idea: The critique that speculative design imagines privileged, Northern futures and ignores race, class and gender.
+- What: Published on Medium in February 2014, the essay argued that much speculative and critical design imagined dystopias that were already the everyday reality of people outside the privileged North, and that its gallery settings and white, middle-class viewpoint kept race, class and gender out of view. It set off a long debate in the field.
 - Page: https://medium.com/a-parede/questioning-the-critical-in-speculative-critical-design-5a355cac2ca4
+
+#### The Ideology of the Future in Design Fictions — Rodrigo Freese Gonzatto, Frederick M. C. van Amstel, Luiz Ernesto Merkle, Timo Hartmann (2013)
+- Type: Paper · Status: Peer-reviewed · Published: Digital Creativity 24(1) · Lenses: Decolonial & non-Western
+- Idea: Reads design fictions through Álvaro Vieira Pinto's critique of futurology and asks for fictions that serve liberation: an early Brazilian critique.
+- Paper: https://doi.org/10.1080/14626268.2013.772524 (Digital Creativity 24(1)) doi:10.1080/14626268.2013.772524
+
+#### How HCI Interprets the Probes — Kirsten Boehner, Janet Vertesi, Phoebe Sengers, Paul Dourish (2007)
+- Type: Paper · Status: Peer-reviewed · Published: CHI 2007 · Lenses: HCI research
+- Idea: Shows how HCI turned the cultural probes, an open artistic method, into a data-collection tool, and what was lost.
+- Paper: https://doi.org/10.1145/1240624.1240789 (CHI 2007) doi:10.1145/1240624.1240789
 
 #### A New Design Philosophy: An Introduction to Defuturing — Tony Fry (1999)
 - Type: Book · Published: UNSW Press · Lenses: Climate & ecology · Key concept: defuturing · not yet checked against a source page
@@ -6294,6 +6800,8 @@ Whose futures are being speculated: the 2014 critiques of privilege, defuturing,
 ## Design Fiction
 
 Objects and films that suspend disbelief about change: the definitions, the made-up catalogues and devices, corporate vision videos and concept products, and design fiction as a research method in HCI.
+
+**History.** Design fiction has two roots. One is the corporate vision of the future rehearsed in public: Vannevar Bush's Memex (1945), Engelbart's 1968 demo, GM's Motorama films, Apple's Knowledge Navigator (1987) and Sun's Starfire (1994). The other is the fictional document, from Borges and Lem to Carelman's catalogue of impossible objects (1969). Bruce Sterling put the phrase 'design fiction' into print in Shaping Things (2005); Julian Bleecker's essay of 2009 gave it a programme, borrowing David Kirby's 'diegetic prototype' (2010). In 2012 Sterling defined it as 'the deliberate use of diegetic prototypes to suspend disbelief about change'. Studios such as the Near Future Laboratory and BERG made catalogues, manuals and films; Keiichi Matsuda's HYPER-REALITY (2016) became the best-known critique of corporate visions. From 2013 HCI took it up as a research method: imaginary abstracts, world building, design-fiction probes. Since 2020 the debate has turned to whose futures it imagines, with Black, feminist and participatory design fictions.
 
 ### Origins & definitions
 
@@ -6670,6 +7178,11 @@ How industry rehearses its futures in public: the Memex and Dynabook, Knowledge 
 - Type: Video · Published: Airbus · Lenses: Business & corporate · not yet checked against a source page
 - Idea: Airbus's vision of a 2050 airliner with a transparent bionic fuselage and cabin 'zones' for play and rest.
 
+#### Contravision: exploring users' reactions to futuristic technology — Clara Mancini, Yvonne Rogers, Arosha K. Bandara, Tony Coe et al. (2010)
+- Type: Paper · Status: Peer-reviewed · Published: CHI 2010 · Lenses: HCI research · Key concept: ContraVision
+- Idea: Shows people two matched films of the same future technology, one utopian and one dystopian, and finds that the pair draws out a wider range of reactions than one vision would.
+- Paper: https://doi.org/10.1145/1753326.1753350 (CHI 2010) doi:10.1145/1753326.1753350
+
 #### Representing 'Things to Come': Feeling the Visions of Future Technologies — Sam Kinsley (2010)
 - Type: Paper · Status: Peer-reviewed · Published: Environment and Planning A 42(11)
 - Idea: A geographer reads corporate vision videos for the feelings they rehearse, and how they make futures seem already lived.
@@ -6795,6 +7308,12 @@ Fictional abstracts, design-fiction probes, participatory design fiction and the
 - Idea: Design fiction staged as a breaching experiment to surface everyday expectations of future technology.
 - Paper: https://arxiv.org/abs/2405.02337 (arXiv)
 
+#### How HCI Integrates Speculative Thinking to Envision Futures — Lin Zhu, Chiyu Chao, Zhiyong Fu (2024)
+- Type: Paper · Published: Journal of Futures Studies 28(4) · Lenses: HCI research, Chinese futures · not yet checked against a source page
+- Idea: A Tsinghua review of how HCI research uses speculative thinking, and of the methods it borrows from speculative design and design fiction.
+- Note: Pages 89–103. The DOI printed on the PDF (10.6531/JFS.202406_28(4).0006) resolves to another article, so none is given here.
+- Page: https://jfsdigital.org/wp-content/uploads/2024/05/Zhu-Chao-Fu-1.pdf
+
 #### "All that You Touch, You Change": Expanding the Canon of Speculative Design Towards Black Futuring — Christina N. Harrington, Shamika Klassen, Yolanda A. Rankin (2022)
 - Type: Paper · Status: Peer-reviewed · Published: CHI 2022 · Lenses: HCI research, Black futures
 - Idea: Argues that Black speculative traditions, from Octavia Butler to Afrofuturism, should reshape how HCI does speculative design.
@@ -6824,6 +7343,16 @@ Fictional abstracts, design-fiction probes, participatory design fiction and the
 - Type: Paper · Status: Peer-reviewed · Published: CHI 2021 · Modes: Sharing · Lenses: HCI research, Black futures
 - Idea: Remote co-design sessions in which Black young adults imagine the technologies they would want in their futures.
 - Paper: https://doi.org/10.1145/3411764.3445723 (CHI 2021) doi:10.1145/3411764.3445723
+
+#### Using Design Fiction Memos to Analyze UX Professionals' Values Work Practices: A Case Study Bridging Ethnographic and Design Futuring Methods — Richmond Y. Wong (2021)
+- Type: Paper · Status: Peer-reviewed · Published: CHI 2021 · Lenses: HCI research
+- Idea: Wong writes short design fictions as analytic memos while analysing interview data, so that ethnographic analysis and speculation about the future feed each other.
+- Paper: https://doi.org/10.1145/3411764.3445709 (CHI 2021) doi:10.1145/3411764.3445709
+
+#### Building the History of the Future: A Tool for Culture-Centred Design for the Speculative Future — Fangzhou Dong, Shaun Sterling, Dirk Schaefer, Hilary Forbes (2020)
+- Type: Paper · Status: Peer-reviewed · Published: Proceedings of the DESIGN 2020 Conference · Lenses: Chinese futures
+- Idea: Speculative ethnography of Chinese wedding customs: a tool for culture-centred design fiction.
+- Paper: https://doi.org/10.1017/dsd.2020.63 (Proceedings of the DESIGN 2020 Conference) doi:10.1017/dsd.2020.63
 
 #### Does Siri Have a Soul? Exploring Voice Assistants Through Shinto Design Fictions — William Seymour, Max Van Kleek (2020)
 - Type: Paper · Status: Preprint · Published: CHI EA 2020 · Lenses: HCI research, AI, Decolonial & non-Western
@@ -6960,6 +7489,11 @@ Fictional abstracts, design-fiction probes, participatory design fiction and the
 - Idea: Design fiction for resilience: imagining collapse in order to design for it.
 - Paper: https://doi.org/10.1145/2926676.2926687 (LIMITS 2016) doi:10.1145/2926676.2926687
 
+#### Thing Ethnography: Doing Design Research with Non-Humans — Elisa Giaccardi, Nazli Cila, Chris Speed, Melissa Caldwell (2016)
+- Type: Paper · Status: Peer-reviewed · Published: DIS 2016 · Lenses: HCI research
+- Idea: Fits everyday objects with cameras and sensors so that they act as co-ethnographers, showing patterns of use that human informants do not report.
+- Paper: https://doi.org/10.1145/2901790.2901905 (DIS 2016) doi:10.1145/2901790.2901905
+
 #### When a Product Is Still Fictional: Anticipating and Speculating Futures through Concept Videos — Richmond Y. Wong, Deirdre K. Mulligan (2016)
 - Type: Paper · Status: Peer-reviewed · Published: DIS 2016 · Lenses: HCI research, Business & corporate
 - Idea: Reading corporate concept videos (such as Google Glass) as design fictions with politics.
@@ -7021,6 +7555,16 @@ Fictional abstracts, design-fiction probes, participatory design fiction and the
 - Idea: A deck of cards that prompts designers to consider stakeholders, time, values and pervasiveness when imagining a technology.
 - Paper: https://doi.org/10.1145/2207676.2208562 (CHI 2012) doi:10.1145/2207676.2208562
 
+#### Making spaces: how design workbooks work — William Gaver (2011)
+- Type: Paper · Status: Peer-reviewed · Published: CHI 2011 · Lenses: HCI research · Key concept: design workbook
+- Idea: Gaver describes design workbooks: collections of sketches, fictional proposals and found images with which a studio opens up a design space and looks around it before choosing what to build.
+- Paper: https://doi.org/10.1145/1978942.1979169 (CHI 2011) doi:10.1145/1978942.1979169
+
+#### Multi-lifespan information system design: a research initiative for the HCI community — Batya Friedman, Lisa P. Nathan (2010)
+- Type: Paper · Status: Peer-reviewed · Published: CHI 2010 (ACM) · Lenses: HCI research
+- Idea: Proposes designing information systems for problems that outlast a human lifespan, such as justice after genocide, with ways to hand work across generations.
+- Paper: https://doi.org/10.1145/1753326.1753665 (CHI 2010 (ACM)) doi:10.1145/1753326.1753665
+
 #### Value scenarios: a technique for envisioning systemic effects of new technologies — Lisa P. Nathan, Predrag V. Klasnja, Batya Friedman (2007)
 - Type: Paper · Status: Peer-reviewed · Published: CHI EA 2007 · Lenses: HCI research · Key concept: value scenario
 - Idea: Scenarios that follow a technology's long-term, society-wide effects on human values, not only its immediate users.
@@ -7030,6 +7574,27 @@ Fictional abstracts, design-fiction probes, participatory design fiction and the
 - Type: Paper · Status: Peer-reviewed · Published: Personal and Ubiquitous Computing 11(2) · Lenses: HCI research · Key concept: proximate future
 - Idea: Ubicomp keeps placing its vision in a 'proximate future' that is always just out of reach.
 - Paper: https://doi.org/10.1007/s00779-006-0071-x (Personal and Ubiquitous Computing 11(2)) doi:10.1007/s00779-006-0071-x
+
+#### Pastiche Scenarios — Mark Blythe (2004)
+- Type: Paper · Status: Peer-reviewed · Published: interactions 11(5) · Lenses: HCI research
+- Idea: Design scenarios written with characters borrowed from novels: an early use of fiction as a research tool in HCI.
+- Paper: https://doi.org/10.1145/1015530.1015554 (interactions 11(5)) doi:10.1145/1015530.1015554
+
+#### Five reasons for scenario-based design — John M. Carroll (2000)
+- Type: Paper · Status: Peer-reviewed · Published: Interacting with Computers 13(1) · Lenses: HCI research · Key concept: scenario-based design
+- Idea: Carroll's case for writing concrete stories of future use as the working material of system design: they make goals concrete, stay open to revision and can be shared by everyone involved.
+- Paper: https://doi.org/10.1016/S0953-5438(00)00023-0 (Interacting with Computers 13(1)) doi:10.1016/S0953-5438(00)00023-0
+
+#### Value-sensitive design — Batya Friedman (1996)
+- Type: Paper · Status: Peer-reviewed · Published: interactions 3(6) · Lenses: HCI research · Key concept: value sensitive design
+- Idea: Friedman's short statement of value sensitive design: human values such as privacy, autonomy and fairness should be designed for from the start, not added later.
+- Paper: https://doi.org/10.1145/242485.242493 (interactions 3(6)) doi:10.1145/242485.242493
+
+#### Towards a Provotyping Approach in Systems Development — Preben Mogensen (1992)
+- Type: Paper · Status: Peer-reviewed · Published: Scandinavian Journal of Information Systems 4(1) · Lenses: HCI research · Key concept: provotype
+- Idea: Proposes 'provotypes': prototypes that provoke everyday work practice, exposing its problems and hidden assumptions so that users and developers can discuss what should change.
+- Paper: https://doi.org/10.7146/dpb.v21i412.6725 (Scandinavian Journal of Information Systems 4(1)) doi:10.7146/dpb.v21i412.6725
+- Page: https://aisel.aisnet.org/sjis/vol4/iss1/5/
 
 ## Experiential & Immersive Futures
 
@@ -7045,19 +7610,14 @@ Candy and Dunagan's practice of making futures tangible in the street, the galle
 - Page: https://jfsdigital.org/
 
 #### Turning Foresight Inside Out: An Introduction to Ethnographic Experiential Futures — Stuart Candy, Kelly Kornet (2019)
-- Type: Paper · Published: Journal of Futures Studies 23(3) · Modes: Sharing, Enacting
+- Type: Paper · Published: Journal of Futures Studies 23(3) · Modes: Sharing, Enacting · Key concept: ethnographic experiential futures
 - Idea: EXF: asking people to make artefacts of their own futures, so foresight starts from inside communities.
 - Page: https://jfsdigital.org/articles-and-essays/vol-23-no-3-march-2019/turning-foresight-inside-out-an-introduction-to-ethnographic-experiential-futures/
 
 #### Designing an experiential scenario: The People Who Vanished — Stuart Candy, Jake Dunagan (2017)
-- Type: Paper · Status: Peer-reviewed · Published: Futures 86 · Modes: Enacting
-- Idea: How a fictional museum exhibition about a vanished people was designed as an immersive scenario.
+- Type: Paper · Status: Peer-reviewed · Published: Futures 86 · Modes: Enacting · Key concept: Experiential Futures Ladder
+- Idea: A fictional museum exhibition about a vanished people, and the Experiential Futures Ladder that runs from setting and scenario down to the artefact a visitor meets.
 - Paper: https://doi.org/10.1016/j.futures.2016.05.006 (Futures 86) doi:10.1016/j.futures.2016.05.006
-
-#### The Polak Game, or: Where Do You Stand? — Peter Hayward, Stuart Candy (2017)
-- Type: Paper · Published: Journal of Futures Studies 21(4) · Modes: Enacting, Sharing · Lenses: Games & play
-- Idea: A room-scale game where people physically place themselves on Polak's two axes of optimism and agency.
-- Page: https://jfsdigital.org/articles-and-essays/vol-21-no-4-june-2017/the-polak-game-or-where-do-you-stand/
 
 #### Extrapolation Factory Operator's Manual — Elliott P. Montgomery, Christopher Woebken (2016)
 - Type: Book · Published: Extrapolation Factory · Modes: Sharing
@@ -7072,11 +7632,12 @@ Candy and Dunagan's practice of making futures tangible in the street, the galle
 #### The Futures of Everyday Life: Politics and the Design of Experiential Scenarios — Stuart Candy (2010)
 - Type: Book · Published: PhD dissertation, University of Hawaiʻi at Mānoa · Modes: Enacting · Key concept: experiential futures
 - Idea: Candy's dissertation that set out experiential futures: scenarios staged as things and situations you can encounter.
+- What: Candy's doctoral thesis at the Manoa school argues that futures thinking stays abstract unless scenarios are made into things, places and situations people can meet. It documents Hawaii 2050 and FoundFutures and names the practice experiential futures.
 - Page: https://doi.org/10.13140/RG.2.1.1840.0248
 
-#### Hawaii 2050 / FoundFutures — Stuart Candy, Jake Dunagan, Jim Dator et al. (2006)
+#### Hawaii 2050 kickoff scenarios — Stuart Candy, Jake Dunagan, Jim Dator et al. (2006)
 - Type: Project · Published: Hawaii Research Center for Futures Studies · Modes: Enacting, Sharing · Lenses: Policy & government · not yet checked against a source page
-- Idea: Guerrilla futures: artefacts from four alternative Hawaiʻi 2050s placed in public places and a state-wide forum.
+- Idea: Four alternative Hawaiʻi 2050s staged as rooms that participants walked through at the launch of the state's sustainability plan.
 - Page: https://www.futures.hawaii.edu/
 
 ### Speculative enactments & embodied futures
@@ -7106,6 +7667,7 @@ People act inside a speculation: informance, experience prototyping, user enactm
 #### On Speculative Enactments — Chris Elsden, David Chatting, Abigail C. Durrant, Andrew Garbett, Bettina Nissen, John Vines, David S. Kirk (2017)
 - Type: Paper · Status: Peer-reviewed · Published: CHI 2017 · Modes: Enacting · Lenses: HCI research · Key concept: speculative enactment
 - Idea: Speculative enactments: designed events in which participants act out a speculative future with real stakes.
+- What: Elsden and colleagues name speculative enactments: events built so that participants act within a speculative situation with consequences that feel real, such as handing over money or data. They set the form beside design fiction, user enactments and experience prototyping.
 - Paper: https://doi.org/10.1145/3025453.3025503 (CHI 2017) doi:10.1145/3025453.3025503
 
 #### Embodied Sketching — Elena Márquez Segura, Laia Turmo Vidal, Asreen Rostami, Annika Waern (2016)
@@ -7133,19 +7695,19 @@ People act inside a speculation: informance, experience prototyping, user enactm
 Games made for thinking about futures: the World Game, foresight card decks, alternate-reality games, policy simulations and tabletop exercises.
 
 #### Imaginable: How to See the Future Coming and Feel Ready for Anything — Jane McGonigal (2022)
-- Type: Book · Published: Spiritual Gold / Penguin · Modes: Sharing · Lenses: Games & play
+- Type: Book · Published: Spiegel & Grau · Modes: Sharing · Lenses: Games & play
 - Idea: Futures thinking exercises and simulations for everyday people, drawn from IFTF practice.
 - Page: https://openlibrary.org/works/OL25586999W
 
-#### Frostpunk — 11 bit studios (2018)
-- Type: Game · Published: 11 bit studios · Lenses: Games & play, Climate & ecology
-- Idea: A society-survival game in a frozen alternative 1880s: laws, hope and discontent as game mechanics.
-- Page: https://www.frostpunkgame.com/
+#### The Polak Game, or: Where Do You Stand? — Peter Hayward, Stuart Candy (2017)
+- Type: Paper · Published: Journal of Futures Studies 22(2) · Modes: Enacting, Sharing · Lenses: Games & play · Key concept: Polak Game
+- Idea: A room-scale game where people physically place themselves on Polak's two axes of optimism and agency.
+- Page: https://jfsdigital.org/articles-and-essays/vol-21-no-4-june-2017/the-polak-game-or-where-do-you-stand/
 
-#### Universal Paperclips — Frank Lantz (2017)
-- Type: Game · Published: Everybody House Games · Lenses: Games & play, AI
-- Idea: A clicker game in which you are an AI maximising paperclips: Bostrom's thought experiment, played.
-- Page: https://www.decisionproblem.com/paperclips/
+#### Games as Speculative Design: Allowing Players to Consider Alternate Presents and Plausible Futures — Paul Coulton, Dan Burnett, Adrian Gradinar (2016)
+- Type: Paper · Status: Peer-reviewed · Published: DRS 2016 · Lenses: Games & play
+- Idea: Argues that games can be speculative design: players act inside an alternate present or a plausible future and meet its consequences through play.
+- Paper: https://doi.org/10.21606/drs.2016.15 (DRS 2016) doi:10.21606/drs.2016.15
 
 #### The Thing From The Future — Stuart Candy, Jeff Watson (Situation Lab) (2014)
 - Type: Game · Published: Situation Lab · Modes: Sharing · Lenses: Games & play
@@ -7177,16 +7739,6 @@ Games made for thinking about futures: the World Game, foresight card decks, alt
 - Idea: An alternate-reality game in which 1,900 players lived through a simulated oil shock for 32 weeks.
 - Page: https://writerguy.com/wwo/metahome.htm
 
-#### Sid Meier's Civilization — Sid Meier, Bruce Shelley (MicroProse) (1991)
-- Type: Game · Published: MicroProse · Lenses: Games & play
-- Idea: A 6,000-year strategy game whose tech tree became a popular model of progress (and was criticised for it).
-- Page: https://en.wikipedia.org/wiki/Civilization_(video_game)
-
-#### SimCity — Will Wright (Maxis) (1989)
-- Type: Game · Published: Maxis · Lenses: Games & play, Cities & architecture
-- Idea: The city-building simulation that taught a generation to think of futures as systems.
-- Page: https://en.wikipedia.org/wiki/SimCity_(1989_video_game)
-
 ### Worldbuilding
 
 Building a coherent world first and the stories second: from Tolkien's sub-creation to McDowell's world building, live simulations and collaborative worlds.
@@ -7217,7 +7769,7 @@ Building a coherent world first and the stories second: from Tolkien's sub-creat
 - Page: https://jfsdigital.org/articles-and-essays/2015-2/vol-20-no-2-december-2015/what-in-the-world-storyworlds-science-fiction-and-futures-studies/
 
 #### Building Imaginary Worlds: The Theory and History of Subcreation — Mark J. P. Wolf (2012)
-- Type: Book · Published: Routledge · Key concept: subcreation
+- Type: Book · Published: Routledge
 - Idea: The theory and history of invented worlds, from Tolkien's subcreation to transmedia franchises.
 - Page: https://openlibrary.org/works/OL16627197W
 
@@ -7229,6 +7781,11 @@ Building a coherent world first and the stories second: from Tolkien's sub-creat
 ### World's fairs, museums & exhibitions
 
 Futurama and the world's fairs, museums of the future, and the design and art exhibitions that put futures on show.
+
+#### New Humans: Memories of the Future — New Museum (2026)
+- Type: Exhibition / museum / expo · Published: New Museum, New York
+- Idea: The first exhibition to fill the New Museum's expanded building: how technological developments have kept changing definitions of the human.
+- Page: https://www.newmuseum.org/exhibition/new-humans-memories-of-the-future/
 
 #### Expo 2025 Osaka, Kansai — Japan Association for the 2025 World Exposition (2025)
 - Type: Exhibition / museum / expo · Published: Osaka, Japan · Lenses: Cities & architecture
@@ -7249,6 +7806,10 @@ Futurama and the world's fairs, museums of the future, and the design and art ex
 - Type: Exhibition / museum / expo · Published: Museum of the Future, Dubai Future Foundation · Modes: Enacting · Lenses: Climate & ecology
 - Idea: An immersive library of thousands of specimen jars of life on Earth, staged inside a museum set in the year 2071.
 - Page: https://superflux.in/work/the-vault-of-life-in-museum-of-the-future/
+
+#### FUTURES — Smithsonian Arts and Industries Building; Rockwell Group (design) (2021)
+- Type: Exhibition / museum / expo · Published: Arts and Industries Building, Washington DC · Modes: Enacting · Lenses: Policy & government · not yet checked against a source page
+- Idea: The Smithsonian's 175th-anniversary show (Nov 2021–Jul 2022) in four halls, Futures Past, that Work, that Unite and that Inspire, reopening a long-closed building.
 
 #### Designs for Different Futures — Kathryn B. Hiesinger, Michelle Millar Fisher, Emmet Byrne, Maite Borjabad López-Pastor, Zoë Ryan (curators) (2019)
 - Type: Exhibition / museum / expo · Published: Philadelphia Museum of Art / Walker Art Center / Art Institute of Chicago
@@ -7288,6 +7849,7 @@ Futurama and the world's fairs, museums of the future, and the design and art ex
 #### Futurama (General Motors Pavilion, New York World's Fair) — Norman Bel Geddes (1939)
 - Type: Exhibition / museum / expo · Published: 1939 New York World's Fair · Modes: Enacting · Lenses: Cities & architecture, Business & corporate
 - Idea: A ride over a vast model of the America of 1960, with motorways and towers: the template for corporate futures.
+- What: Norman Bel Geddes's General Motors ride carried visitors in moving chairs over a model landscape of the United States in 1960, with automated highways, model farms and a city of towers, then let them out onto a full-size street corner of that future. It is the template for the corporate world's-fair future.
 - Page: https://en.wikipedia.org/wiki/Futurama_(New_York_World%27s_Fair)
 
 ## Utopia & Dystopia
@@ -7301,10 +7863,12 @@ From the Peach Blossom Spring and More's Utopia to Bellamy, Morris, Kang Youwei 
 #### Mabādiʾ ārāʾ ahl al-madīna al-fāḍila (On the Perfect State) — Al-Farabi (ed. and tr. Richard Walzer) (1985)
 - Type: Book · Published: Clarendon Press, Oxford · not yet checked against a source page
 - Idea: Written in the tenth century (dated here by Walzer's 1985 edition): the virtuous city, ordered like a body under a philosopher-prophet ruler.
+- Page: https://openlibrary.org/works/OL824493W
 
 #### Islandia — Austin Tappan Wright (1942)
-- Type: Novel / story · Published: Farrar & Rinehart, New York · not yet checked against a source page
+- Type: Novel / story · Published: Farrar & Rinehart, New York
 - Idea: A vast, posthumously published account of an agrarian southern nation that chooses to stay out of modern progress.
+- Page: https://openlibrary.org/works/OL6210268W
 
 #### 大同书 (Datong Shu / The Book of Great Unity) — 康有为 (Kang Youwei) (1935)
 - Type: Book · Published: 中华书局, Shanghai · Lenses: Chinese futures · not yet checked against a source page
@@ -7312,20 +7876,24 @@ From the Peach Blossom Spring and More's Utopia to Bellamy, Morris, Kang Youwei 
 - What: Kang Youwei turned the Confucian Great Unity (datong) of the Book of Rites from a lost golden age into a future to be built, borrowing from Buddhism and Western socialism. The book abolishes nine 'boundaries', from nations and classes to the family, and was published in full only after his death.
 
 #### Lost Horizon — James Hilton (1933)
-- Type: Novel / story · Published: Macmillan, London · not yet checked against a source page
+- Type: Novel / story · Published: Macmillan, London
 - Idea: Plane-crash survivors reach Shangri-La, a Tibetan lamasery where people live for centuries: the word for a hidden paradise.
+- Page: https://openlibrary.org/works/OL2455093W
 
 #### The Shape of Things to Come — H. G. Wells (1933)
-- Type: Novel / story · Published: Hutchinson, London · not yet checked against a source page
+- Type: Novel / story · Published: Hutchinson, London
 - Idea: A future history from 1933 to 2106: war and plague, then a technocratic world state; the basis of the film Things to Come.
+- Page: https://openlibrary.org/works/OL52246W
 
 #### Men Like Gods — H. G. Wells (1923)
-- Type: Novel / story · Published: Cassell, London · not yet checked against a source page
+- Type: Novel / story · Published: Cassell, London
 - Idea: Motorists from 1920s England slip into a parallel world where anarchic, scientific utopians have abolished government.
+- Page: https://openlibrary.org/works/OL52237W
 
 #### Herland — Charlotte Perkins Gilman (1915)
-- Type: Novel / story · Published: The Forerunner · Lenses: Feminist & queer · not yet checked against a source page
+- Type: Novel / story · Published: The Forerunner · Lenses: Feminist & queer
 - Idea: An isolated society of women that has lived without men for two thousand years.
+- Page: https://openlibrary.org/works/OL2771987W
 
 #### 新中国 (New China) — 陆士谔 (Lu Shi'e) (1910)
 - Type: Novel / story · Published: 改良小说社, Shanghai · Lenses: Chinese futures · not yet checked against a source page
@@ -7336,48 +7904,58 @@ From the Peach Blossom Spring and More's Utopia to Bellamy, Morris, Kang Youwei 
 - Idea: Set in 1999, a constitutional Chinese empire defeats a white coalition with scientific weapons: a late-Qing future war of national revival.
 
 #### A Modern Utopia — H. G. Wells (1905)
-- Type: Novel / story · Published: Chapman & Hall, London · not yet checked against a source page
+- Type: Novel / story · Published: Chapman & Hall, London
 - Idea: A utopia on a twin planet that, unlike older ones, must be dynamic, global and run by a voluntary order of 'samurai'.
+- Page: https://openlibrary.org/works/OL52256W
 
 #### Sultana's Dream — Rokeya Sakhawat Hossain (1905)
-- Type: Novel / story · Published: The Indian Ladies' Magazine · Lenses: Feminist & queer, Decolonial & non-Western · not yet checked against a source page
+- Type: Novel / story · Published: The Indian Ladies' Magazine · Lenses: Feminist & queer, Decolonial & non-Western
 - Idea: A feminist utopia from Bengal: Ladyland, where women run science and men stay in seclusion.
+- Page: https://openlibrary.org/works/OL10247572W
 
 #### 新石头记 (The New Story of the Stone) — 吴趼人 (Wu Jianren) (1905)
 - Type: Novel / story · Published: 南方报 (serial); 改良小说社, 1908 · Lenses: Chinese futures · not yet checked against a source page
 - Idea: Jia Baoyu of Dream of the Red Chamber wakes in late-Qing Shanghai and finds a scientifically advanced 'civilised realm' in China.
 
 #### Altneuland (The Old New Land) — Theodor Herzl (1902)
-- Type: Novel / story · Published: Hermann Seemann Nachfolger, Leipzig · not yet checked against a source page
+- Type: Novel / story · Published: Hermann Seemann Nachfolger, Leipzig
 - Idea: Herzl's novel of a cooperative, technologically advanced Jewish society in Palestine in 1923, written to make the Zionist programme imaginable.
+- Page: https://openlibrary.org/works/OL1573588W
 
 #### Imperium in Imperio — Sutton E. Griggs (1899)
-- Type: Novel / story · Published: Editor Publishing Co., Cincinnati · Lenses: Black futures · not yet checked against a source page
+- Type: Novel / story · Published: Editor Publishing Co., Cincinnati · Lenses: Black futures
 - Idea: A secret Black government inside the United States debates whether to seize Texas: an early African American political utopia.
+- Page: https://openlibrary.org/works/OL8078406W
 
 #### A Traveler from Altruria — William Dean Howells (1894)
-- Type: Novel / story · Published: Harper & Brothers, New York · not yet checked against a source page
+- Type: Novel / story · Published: Harper & Brothers, New York
 - Idea: A visitor from a cooperative commonwealth questions American guests at a summer hotel about inequality.
+- Page: https://openlibrary.org/works/OL69042W
 
 #### Freiland: Ein sociales Zukunftsbild (Freeland) — Theodor Hertzka (1890)
-- Type: Novel / story · Published: Duncker & Humblot, Leipzig · not yet checked against a source page
+- Type: Novel / story · Published: Duncker & Humblot, Leipzig
 - Idea: An Austrian economist's free-market cooperative utopia in East Africa; Freeland societies tried to found it in Kenya in 1894.
+- Page: https://openlibrary.org/works/OL25071949W
 
 #### News from Nowhere — William Morris (1890)
-- Type: Novel / story · Published: Commonweal · not yet checked against a source page
+- Type: Novel / story · Published: Commonweal
 - Idea: Morris's socialist, craft-based reply to Bellamy: a pastoral England after the revolution.
+- Page: https://openlibrary.org/works/OL47721W
 
 #### Looking Backward: 2000–1887 — Edward Bellamy (1888)
-- Type: Novel / story · Published: Ticknor & Co. · not yet checked against a source page
+- Type: Novel / story · Published: Ticknor & Co.
 - Idea: A man wakes in a cooperative Boston of 2000; the bestseller spawned real political clubs.
+- Page: https://openlibrary.org/works/OL2981506W
 
 #### Mizora: A Prophecy — Mary E. Bradley Lane (1880)
-- Type: Novel / story · Published: Cincinnati Commercial (serial, 1880–81) · Lenses: Feminist & queer · not yet checked against a source page
+- Type: Novel / story · Published: Cincinnati Commercial (serial, 1880–81) · Lenses: Feminist & queer
 - Idea: A woman finds an all-female, scientifically advanced society inside the hollow Earth: one of the first feminist utopias in English.
+- Page: https://openlibrary.org/works/OL469079W
 
 #### Erewhon — Samuel Butler (1872)
-- Type: Novel / story · Published: Trübner & Co., London · Lenses: AI · not yet checked against a source page
+- Type: Novel / story · Published: Trübner & Co., London · Lenses: AI
 - Idea: A satire of Victorian England in an upside-down land where illness is a crime and machines were banned lest they evolve consciousness.
+- Page: https://openlibrary.org/works/OL22364W
 
 #### Republic (Πολιτεία) — Plato (tr. Benjamin Jowett) (1871)
 - Type: Book · Published: The Dialogues of Plato, Clarendon Press, Oxford · not yet checked against a source page
@@ -7392,20 +7970,23 @@ From the Peach Blossom Spring and More's Utopia to Bellamy, Morris, Kang Youwei 
 - Idea: Written in prison, the novel of 'new people' and Vera Pavlovna's dream of a crystal palace shaped Russian radicals from Lenin onward.
 
 #### Voyage en Icarie — Étienne Cabet (1840)
-- Type: Novel / story · Published: Paris · not yet checked against a source page
+- Type: Novel / story · Published: Paris
 - Idea: A communist utopia in novel form whose readers really emigrated: the Icarians founded colonies in Texas, Illinois and Iowa from 1848.
+- Page: https://openlibrary.org/works/OL5301219W
 
 #### 镜花缘 (Flowers in the Mirror) — 李汝珍 (Li Ruzhen) (1827)
 - Type: Novel / story · Published: Qing dynasty · Lenses: Chinese futures, Feminist & queer · not yet checked against a source page
 - Idea: Voyages to fantastic lands, including a Country of Women where men bind their feet: a Qing satire of gender and custom.
 
 #### A New View of Society — Robert Owen (1813)
-- Type: Book · Published: London · Lenses: Policy & government · not yet checked against a source page
+- Type: Book · Published: London · Lenses: Policy & government
 - Idea: Owen's essays argue that character is formed by circumstances, so a rationally designed community can make good people; New Lanark was the proof.
+- Page: https://openlibrary.org/works/OL1130192W
 
 #### Théorie des quatre mouvements et des destinées générales — Charles Fourier (1808)
-- Type: Book · Published: Lyon (imprint 'Leipzig') · not yet checked against a source page
+- Type: Book · Published: Lyon (imprint 'Leipzig')
 - Idea: Fourier's first book: civilisation as a passing phase, to be replaced by 'Harmony', where work is organised around the passions.
+- Page: https://openlibrary.org/works/OL13119428W
 
 #### L'An 2440, rêve s'il en fut jamais (The Year 2440) — Louis-Sébastien Mercier (1771)
 - Type: Novel / story · Published: Amsterdam (anonymous) · not yet checked against a source page
@@ -7416,57 +7997,67 @@ From the Peach Blossom Spring and More's Utopia to Bellamy, Morris, Kang Youwei 
 - Idea: Written in twelfth-century al-Andalus (dated here by Pococke's 1671 Latin edition): a child alone on an island reasons his way to truth.
 
 #### The Description of a New World, Called the Blazing-World — Margaret Cavendish (1666)
-- Type: Novel / story · Published: A. Maxwell, London · Lenses: Feminist & queer · not yet checked against a source page
+- Type: Novel / story · Published: A. Maxwell, London · Lenses: Feminist & queer
 - Idea: An empress rules a world reached through the North Pole, full of talking animal-scientists: an early utopia and proto-science fiction by a woman.
+- Page: https://openlibrary.org/works/OL1112440W
 
 #### The Commonwealth of Oceana — James Harrington (1656)
 - Type: Book · Published: London · Lenses: Policy & government · not yet checked against a source page
 - Idea: A republican constitution for England after the civil war, built on rotation of office and a cap on landholding.
 
 #### New Atlantis — Francis Bacon (1627)
-- Type: Novel / story · not yet checked against a source page
+- Type: Novel / story
 - Idea: Bacon's island of Bensalem, ruled by a research institution: the utopia of organised science.
+- Page: https://openlibrary.org/works/OL69415W
 
 #### La città del Sole (The City of the Sun) — Tommaso Campanella (1623)
-- Type: Book · Published: Frankfurt (Latin edition, Civitas Solis) · not yet checked against a source page
+- Type: Book · Published: Frankfurt (Latin edition, Civitas Solis)
 - Idea: Written in a Naples prison in 1602: a walled city of shared goods, ruled by a priest-philosopher and organised around education and astrology.
+- Page: https://openlibrary.org/works/OL752625W
 
 #### Reipublicae Christianopolitanae descriptio (Christianopolis) — Johann Valentin Andreae (1619)
 - Type: Book · Published: Lazarus Zetzner, Strasbourg · not yet checked against a source page
 - Idea: A Lutheran pastor's walled city of craftsmen, laboratories and learning, organised as a Christian community of science.
+- Page: https://archive.org/details/reipublicaechris00andr
 
 #### Utopia — Thomas More (1516)
-- Type: Novel / story · Published: Thierry Martens, Leuven · Key concept: utopia · not yet checked against a source page
+- Type: Novel / story · Published: Thierry Martens, Leuven · Key concept: utopia
 - Idea: The book that named the genre: an island 'no-place' with common property and religious tolerance.
 - What: Written in Latin and printed at Leuven in 1516, More's dialogue sets the traveller Raphael Hythloday's account of the island of Utopia against a sharp critique of English enclosure and poverty. The coinage plays on ou-topos (no place) and eu-topos (good place); the ambiguity has shaped every later argument about whether utopia is a plan, a satire or a thought experiment.
+- Page: https://openlibrary.org/works/OL15366912W
 
 #### Le Livre de la Cité des Dames (The Book of the City of Ladies) — Christine de Pizan (1405)
 - Type: Book · Published: Paris (manuscript) · Lenses: Feminist & queer · not yet checked against a source page
 - Idea: Reason, Rectitude and Justice help the author build an allegorical city out of the lives of famous women: a feminist answer to misogynist learning.
 
 #### 桃花源记 (The Peach Blossom Spring) — 陶渊明 (Tao Yuanming) (421)
-- Type: Novel / story · Published: Eastern Jin dynasty · Lenses: Chinese futures · not yet checked against a source page
+- Type: Novel / story · Published: Eastern Jin dynasty · Lenses: Chinese futures
 - Idea: A fisherman finds a hidden valley at peace for centuries: China's archetype of a utopia outside history.
+- Page: https://en.wikipedia.org/wiki/The_Peach_Blossom_Spring
 
 ### Dystopias
 
 We, Brave New World, Nineteen Eighty-Four and their heirs across languages.
 
 #### Leila — Prayaag Akbar (2017)
-- Type: Novel / story · Published: Simon & Schuster India · not yet checked against a source page
+- Type: Novel / story · Published: Simon & Schuster India
 - Idea: A mother searches for her daughter in a walled Indian city divided by caste and religion into purity sectors.
+- Page: https://openlibrary.org/works/OL20598520W
 
 #### The Power — Naomi Alderman (2016)
-- Type: Novel / story · Published: Viking, London · Lenses: Feminist & queer · not yet checked against a source page
+- Type: Novel / story · Published: Viking, London · Lenses: Feminist & queer
 - Idea: Teenage girls discover they can give electric shocks, and the world's gender order flips, violence included.
+- Page: https://openlibrary.org/works/OL17607742W
 
 #### Station Eleven — Emily St. John Mandel (2014)
-- Type: Novel / story · Published: Alfred A. Knopf, New York · not yet checked against a source page
+- Type: Novel / story · Published: Alfred A. Knopf, New York
 - Idea: Twenty years after a flu pandemic, a travelling troupe performs Shakespeare around the Great Lakes: what survives is art.
+- Page: https://openlibrary.org/works/OL17202418W
 
 #### عطارد (Otared) — Mohammad Rabie (2014)
-- Type: Novel / story · Published: Dar El Tanweer, Cairo · not yet checked against a source page
+- Type: Novel / story · Published: Dar El Tanweer, Cairo
 - Idea: A police sniper in an occupied, hellish Cairo of 2025: the bleakest of the Arabic dystopias written after the 2011 revolution.
+- Page: https://openlibrary.org/works/OL21130968W
 
 #### 献灯使 (The Emissary) — 多和田葉子 (Yoko Tawada) (2014)
 - Type: Novel / story · Published: Kodansha, Tokyo · not yet checked against a source page
@@ -7474,134 +8065,161 @@ We, Brave New World, Nineteen Eighty-Four and their heirs across languages.
 - Note: Published in English as The Emissary (US) and The Last Children of Tokyo (UK), 2018.
 
 #### The Circle — Dave Eggers (2013)
-- Type: Novel / story · Published: Alfred A. Knopf / McSweeney's · Lenses: AI · not yet checked against a source page
+- Type: Novel / story · Published: Alfred A. Knopf / McSweeney's · Lenses: AI
 - Idea: A young employee rises inside a tech company whose motto is 'privacy is theft': social media as soft totalitarianism.
+- Page: https://openlibrary.org/works/OL16808654W
 
 #### الطابور (The Queue) — Basma Abdel Aziz (2013)
-- Type: Novel / story · Published: Dar El Tanweer, Cairo · not yet checked against a source page
+- Type: Novel / story · Published: Dar El Tanweer, Cairo
 - Idea: After a failed uprising, citizens wait indefinitely in a queue before a closed government Gate: Kafka in post-2011 Cairo.
+- Page: https://openlibrary.org/works/OL20032707W
 
 #### Super Sad True Love Story — Gary Shteyngart (2010)
-- Type: Novel / story · Published: Random House, New York · not yet checked against a source page
+- Type: Novel / story · Published: Random House, New York
 - Idea: A love story in a bankrupt America of credit-score streams and äppäräti devices that rank everyone in public.
+- Page: https://openlibrary.org/works/OL15326463W
 
 #### 盛世：中国，2013年 (The Fat Years) — 陈冠中 (Chan Koonchung) (2009)
 - Type: Novel / story · Published: Oxford University Press, Hong Kong · Lenses: Chinese futures · not yet checked against a source page
 - Idea: In a prosperous China of 2013 everyone is content except a few who notice that a whole month has vanished from memory.
 
 #### The Hunger Games — Suzanne Collins (2008)
-- Type: Novel / story · Published: Scholastic, New York · not yet checked against a source page
+- Type: Novel / story · Published: Scholastic, New York
 - Idea: In Panem the Capitol makes children from its districts fight to the death on television: the book that set off the 2010s dystopia boom.
+- Page: https://openlibrary.org/works/OL5735363W
 
 #### يوتوبيا (Utopia) — Ahmed Khaled Towfik (2008)
-- Type: Novel / story · Published: Merit, Cairo · not yet checked against a source page
+- Type: Novel / story · Published: Merit, Cairo
 - Idea: In 2023 Egypt's rich live in a gated coast colony called Utopia and hunt the poor outside for sport.
 - Note: English translation by Chip Rossetti, Bloomsbury Qatar Foundation Publishing, 2011.
+- Page: https://openlibrary.org/works/OL20131278W
 
 #### The Road — Cormac McCarthy (2006)
-- Type: Novel / story · Published: Alfred A. Knopf, New York · not yet checked against a source page
+- Type: Novel / story · Published: Alfred A. Knopf, New York
 - Idea: A father and son walk south through a burnt, ash-covered America after an unnamed catastrophe.
+- Page: https://openlibrary.org/works/OL40873W
 
 #### День опричника (Day of the Oprichnik) — Vladimir Sorokin (2006)
 - Type: Novel / story · Published: Zakharov, Moscow · not yet checked against a source page
 - Idea: One day in the life of a secret policeman in a Russia of 2027 that has walled itself off and restored Ivan the Terrible's terror.
 
 #### Never Let Me Go — Kazuo Ishiguro (2005)
-- Type: Novel / story · Published: Faber and Faber, London · Lenses: Bodies & biotech · not yet checked against a source page
+- Type: Novel / story · Published: Faber and Faber, London · Lenses: Bodies & biotech
 - Idea: Pupils of an English boarding school slowly learn they were cloned to donate their organs, and mostly accept it.
+- Page: https://openlibrary.org/works/OL59038W
 
 #### Кысь (The Slynx) — Tatyana Tolstaya (2000)
 - Type: Novel / story · Published: Podkova, Moscow · not yet checked against a source page
 - Idea: Two centuries after 'the Blast', a mutated Moscow copies old books by hand without understanding them.
 
 #### Harvest — Manjula Padmanabhan (1997)
-- Type: Novel / story · Published: Kali for Women, New Delhi · Lenses: Bodies & biotech, Decolonial & non-Western · not yet checked against a source page
+- Type: Novel / story · Published: Kali for Women, New Delhi · Lenses: Bodies & biotech, Decolonial & non-Western
 - Idea: A play in which a poor Mumbai man sells his organs to a rich Western buyer who watches his family through a screen.
+- Page: https://openlibrary.org/works/OL2313834W
 
 #### Ensaio sobre a Cegueira (Blindness) — José Saramago (1995)
-- Type: Novel / story · Published: Caminho, Lisbon · not yet checked against a source page
+- Type: Novel / story · Published: Caminho, Lisbon
 - Idea: An epidemic of white blindness strikes a city and the quarantined fall into cruelty: civilisation as a thin skin.
+- Page: https://openlibrary.org/works/OL27420W
 
 #### 密やかな結晶 (The Memory Police) — 小川洋子 (Yoko Ogawa) (1994)
 - Type: Novel / story · Published: Kodansha, Tokyo · not yet checked against a source page
 - Idea: On an island where things vanish one by one, and with them the memory of them, the Memory Police hunt those who still remember.
 
 #### The Giver — Lois Lowry (1993)
-- Type: Novel / story · Published: Houghton Mifflin, Boston · not yet checked against a source page
+- Type: Novel / story · Published: Houghton Mifflin, Boston
 - Idea: A boy in a community without pain, colour or memory is chosen to hold its memories: the model of young-adult dystopia.
+- Page: https://openlibrary.org/works/OL1846076W
 
 #### The Children of Men — P. D. James (1992)
-- Type: Novel / story · Published: Faber and Faber, London · not yet checked against a source page
+- Type: Novel / story · Published: Faber and Faber, London
 - Idea: England in 2021, a quarter-century after the last human birth, governed by a Warden who offers security in place of hope.
+- Page: https://openlibrary.org/works/OL510890W
 
 #### The Handmaid's Tale — Margaret Atwood (1985)
-- Type: Novel / story · Published: McClelland and Stewart · Lenses: Feminist & queer · not yet checked against a source page
+- Type: Novel / story · Published: McClelland and Stewart · Lenses: Feminist & queer
 - Idea: A theocratic America that strips women of rights, built only from things that had already happened.
+- Page: https://openlibrary.org/works/OL675783W
 
 #### V for Vendetta — Alan Moore, David Lloyd (1982)
-- Type: Novel / story · Published: Warrior (serial, 1982–85); DC Comics, 1988–89 · not yet checked against a source page
+- Type: Novel / story · Published: Warrior (serial, 1982–85); DC Comics, 1988–89
 - Idea: A masked anarchist wages war on a fascist Britain after nuclear war: the comic whose Guy Fawkes mask became a protest emblem.
+- Page: https://openlibrary.org/works/OL2897797W
 
 #### Não Verás País Nenhum (And Still the Earth) — Ignácio de Loyola Brandão (1981)
-- Type: Novel / story · Published: Codecri, Rio de Janeiro · Lenses: Climate & ecology · not yet checked against a source page
+- Type: Novel / story · Published: Codecri, Rio de Janeiro · Lenses: Climate & ecology
 - Idea: A São Paulo of heat, rationed water and military rule, with the Amazon turned to desert: an ecological dystopia under Brazil's dictatorship.
+- Page: https://openlibrary.org/works/OL21498507W
 
 #### A Clockwork Orange — Anthony Burgess (1962)
-- Type: Novel / story · Published: Heinemann, London · not yet checked against a source page
+- Type: Novel / story · Published: Heinemann, London
 - Idea: A teenage thug in slang-filled near-future Britain is 'cured' by aversion therapy: the state against free will.
+- Page: https://openlibrary.org/works/OL261794W
 
 #### Harrison Bergeron — Kurt Vonnegut (1961)
 - Type: Novel / story · Published: The Magazine of Fantasy and Science Fiction · not yet checked against a source page
 - Idea: In 2081 a Handicapper General weighs down the strong and deafens the clever to make everyone equal.
 
 #### Brave New World Revisited — Aldous Huxley (1958)
-- Type: Book · Published: Harper & Brothers, New York · not yet checked against a source page
+- Type: Book · Published: Harper & Brothers, New York
 - Idea: Huxley returns to his novel and finds its future arriving early: overpopulation, propaganda, advertising and drugs as means of control.
+- Page: https://openlibrary.org/works/OL64448W
 
 #### The Rise of the Meritocracy, 1870–2033 — Michael Young (1958)
-- Type: Book · Published: Thames and Hudson, London · Lenses: Policy & government · Key concept: meritocracy · not yet checked against a source page
+- Type: Book · Published: Thames and Hudson, London · Lenses: Policy & government · Key concept: meritocracy
 - Idea: A satire written as a sociologist's report from 2033: rule by IQ plus effort breeds a new and smug elite, then revolt.
+- Page: https://openlibrary.org/works/OL257408W
 
 #### Fahrenheit 451 — Ray Bradbury (1953)
-- Type: Novel / story · not yet checked against a source page
+- Type: Novel / story
 - Idea: A fireman burns books in a society of wall-sized screens and earbuds.
+- Page: https://openlibrary.org/works/OL103123W
 
 #### One — David Karp (1953)
-- Type: Novel / story · Published: Vanguard Press, New York · not yet checked against a source page
+- Type: Novel / story · Published: Vanguard Press, New York
 - Idea: A benevolent state 're-educates' a loyal professor whose only crime is a residue of individuality.
+- Page: https://openlibrary.org/works/OL174425W
 
 #### Player Piano — Kurt Vonnegut (1952)
-- Type: Novel / story · Lenses: AI · not yet checked against a source page
+- Type: Novel / story · Lenses: AI
 - Idea: Automation makes most people useless in a managed America.
+- Page: https://openlibrary.org/works/OL98484W
 
 #### Nineteen Eighty-Four — George Orwell (1949)
-- Type: Novel / story · Published: Secker & Warburg · not yet checked against a source page
+- Type: Novel / story · Published: Secker & Warburg
 - Idea: Total surveillance, Newspeak and the rewriting of the past: the dystopia that named Big Brother.
+- Page: https://openlibrary.org/works/OL1167981W
 
 #### Kallocain — Karin Boye (1940)
-- Type: Novel / story · Published: Bonniers, Stockholm · Lenses: Feminist & queer · not yet checked against a source page
+- Type: Novel / story · Published: Bonniers, Stockholm · Lenses: Feminist & queer
 - Idea: A chemist in a militarised World State invents a truth serum that ends the last privacy, of thought itself.
+- Page: https://openlibrary.org/works/OL1265023W
 
 #### Anthem — Ayn Rand (1938)
-- Type: Novel / story · Published: Cassell, London · not yet checked against a source page
+- Type: Novel / story · Published: Cassell, London
 - Idea: In a collectivist future where the word 'I' has been abolished, a street sweeper rediscovers electricity and the self.
+- Page: https://openlibrary.org/works/OL731737W
 
 #### Swastika Night — Katharine Burdekin (1937)
-- Type: Novel / story · Published: Victor Gollancz, London · Lenses: Feminist & queer · not yet checked against a source page
+- Type: Novel / story · Published: Victor Gollancz, London · Lenses: Feminist & queer
 - Idea: Seven centuries after a Nazi victory, women are kept as breeding animals and history has been erased: a feminist anti-fascist dystopia.
 - Note: First published under the pseudonym Murray Constantine.
+- Page: https://openlibrary.org/works/OL3928956W
 
 #### It Can't Happen Here — Sinclair Lewis (1935)
-- Type: Novel / story · Published: Doubleday, Doran · not yet checked against a source page
+- Type: Novel / story · Published: Doubleday, Doran
 - Idea: A demagogue wins the US presidency and turns the country fascist within months, seen by a small-town Vermont editor.
+- Page: https://openlibrary.org/works/OL51145W
 
 #### Brave New World — Aldous Huxley (1932)
-- Type: Novel / story · Published: Chatto & Windus · not yet checked against a source page
+- Type: Novel / story · Published: Chatto & Windus
 - Idea: A future of engineered contentment, caste-by-design and pleasure as control.
+- Page: https://openlibrary.org/works/OL64365W
 
 #### 猫城记 (Cat Country) — 老舍 (Lao She) (1932)
-- Type: Novel / story · Lenses: Chinese futures · not yet checked against a source page
+- Type: Novel / story · Lenses: Chinese futures
 - Idea: A satirical dystopia of a Martian cat civilisation, read as an allegory of 1930s China.
+- Page: https://en.wikipedia.org/wiki/Cat_Country
 
 #### Котлован (The Foundation Pit) — Andrei Platonov (1930)
 - Type: Novel / story · not yet checked against a source page
@@ -7614,87 +8232,105 @@ We, Brave New World, Nineteen Eighty-Four and their heirs across languages.
 - Note: Written 1926–28; published in full only decades later.
 
 #### We — Yevgeny Zamyatin (1924)
-- Type: Novel / story · Published: E. P. Dutton · not yet checked against a source page
+- Type: Novel / story · Published: E. P. Dutton
 - Idea: The first modern dystopia: a glass city of numbered citizens under the One State.
 - Note: Written 1920–21; first published in English translation (1924).
+- Page: https://openlibrary.org/works/OL46877482W
 
 #### The Machine Stops — E. M. Forster (1909)
-- Type: Novel / story · not yet checked against a source page
+- Type: Novel / story
 - Idea: Humans live alone in cells, connected by a global Machine they worship: an uncanny forecast of networked life.
+- Page: https://openlibrary.org/works/OL88800W
 
 #### The Iron Heel — Jack London (1908)
-- Type: Novel / story · Published: Macmillan, New York · not yet checked against a source page
+- Type: Novel / story · Published: Macmillan, New York
 - Idea: A socialist revolt crushed by a plutocratic 'Oligarchy', told through a manuscript annotated from seven centuries later.
+- Page: https://openlibrary.org/works/OL74502W
 
 #### Lord of the World — Robert Hugh Benson (1907)
-- Type: Novel / story · Published: Pitman, London · not yet checked against a source page
+- Type: Novel / story · Published: Pitman, London
 - Idea: A Catholic priest's vision of a humanitarian world state led by a charismatic secular messiah: an early dystopia read as an apocalypse.
+- Page: https://openlibrary.org/works/OL50103W
 
 #### Caesar's Column: A Story of the Twentieth Century — Ignatius Donnelly (1890)
-- Type: Novel / story · Published: F. J. Schulte, Chicago · not yet checked against a source page
+- Type: Novel / story · Published: F. J. Schulte, Chicago
 - Idea: A Populist politician's New York of 1988, ruled by a financial oligarchy and destroyed by revolt: an American answer to Looking Backward.
+- Page: https://openlibrary.org/works/OL12033988W
 
 ### Critical utopias (since 1945)
 
 Utopias that know their own flaws: feminist, ecological, anarchist and post-scarcity worlds from Le Guin and Russ to Banks and Robinson.
 
 #### Always Coming Home — Ursula K. Le Guin (1985)
-- Type: Novel / story · Lenses: Climate & ecology, Indigenous · not yet checked against a source page
+- Type: Novel / story · Lenses: Climate & ecology, Indigenous
 - Idea: An ethnography of the Kesh, a people who 'might be going to have lived' in a future California.
+- Page: https://openlibrary.org/works/OL59846W
 
 #### Woman on the Edge of Time — Marge Piercy (1976)
-- Type: Novel / story · Lenses: Feminist & queer, Climate & ecology · not yet checked against a source page
+- Type: Novel / story · Lenses: Feminist & queer, Climate & ecology
 - Idea: A woman in a psychiatric ward contacts an egalitarian, ecological 2137.
+- Page: https://en.wikipedia.org/wiki/Woman_on_the_Edge_of_Time
 
 #### Ecotopia — Ernest Callenbach (1975)
-- Type: Novel / story · Published: Banyan Tree Books · Lenses: Climate & ecology · not yet checked against a source page
+- Type: Novel / story · Published: Banyan Tree Books · Lenses: Climate & ecology
 - Idea: The Pacific Northwest secedes to build a steady-state ecological society.
+- Page: https://openlibrary.org/works/OL1811933W
 
 #### The Female Man — Joanna Russ (1975)
-- Type: Novel / story · Lenses: Feminist & queer · not yet checked against a source page
+- Type: Novel / story · Lenses: Feminist & queer
 - Idea: Four women from parallel worlds, including the all-female Whileaway.
+- Page: https://openlibrary.org/works/OL3332541W
 
 #### The Dispossessed — Ursula K. Le Guin (1974)
-- Type: Novel / story · not yet checked against a source page
+- Type: Novel / story
 - Idea: 'An ambiguous utopia': an anarchist moon and a capitalist planet, seen by a physicist of time.
+- Page: https://openlibrary.org/works/OL59863W
 
 ### Utopian studies
 
 Mannheim, Bloch, Sargent, Levitas, Moylan, Jameson and Wright: what utopia is, what it does and how to use it.
 
 #### Utopia as Method: The Imaginary Reconstitution of Society — Ruth Levitas (2013)
-- Type: Book · Published: Palgrave Macmillan · not yet checked against a source page
+- Type: Book · Published: Palgrave Macmillan
 - Idea: Utopia as a sociological method: archaeology, ontology and architecture of possible societies.
+- Page: https://openlibrary.org/works/OL20676945W
 
 #### Envisioning Real Utopias — Erik Olin Wright (2010)
-- Type: Book · Published: Verso · Lenses: Policy & government · not yet checked against a source page
+- Type: Book · Published: Verso · Lenses: Policy & government
 - Idea: Real utopias: institutions that embody emancipatory ideals and exist now, from participatory budgeting to Wikipedia.
 - Page: https://www.versobooks.com/products/1838-envisioning-real-utopias
 
 #### Cruising Utopia: The Then and There of Queer Futurity — José Esteban Muñoz (2009)
-- Type: Book · Published: NYU Press · Lenses: Feminist & queer · Key concept: queer futurity · not yet checked against a source page
+- Type: Book · Published: NYU Press · Lenses: Feminist & queer · Key concept: queer futurity
 - Idea: Queerness as a horizon of futurity: 'not yet here', to be found in the then and there.
+- Page: https://openlibrary.org/works/OL13786323W
 
 #### Dark Horizons: Science Fiction and the Dystopian Imagination — Raffaella Baccolini, Tom Moylan (eds.) (2003)
-- Type: Book · Published: Routledge · Key concept: critical dystopia · not yet checked against a source page
+- Type: Book · Published: Routledge · Key concept: critical dystopia
 - Idea: Critical dystopias: dystopian fiction that keeps a horizon of hope.
+- Page: https://openlibrary.org/works/OL19270048W
 
 #### Demand the Impossible: Science Fiction and the Utopian Imagination — Tom Moylan (1986)
-- Type: Book · Published: Methuen · Key concept: critical utopia · not yet checked against a source page
+- Type: Book · Published: Methuen · Key concept: critical utopia
 - Idea: Moylan's 'critical utopia': the 1970s utopias of Russ, Le Guin, Piercy and Delany that admit their own flaws.
+- Page: https://openlibrary.org/works/OL5264295W
 
 #### The Principle of Hope — Ernst Bloch (1954)
-- Type: Book · Published: Aufbau-Verlag · Key concept: the Not-Yet · not yet checked against a source page
+- Type: Book · Published: Aufbau-Verlag · Key concept: the Not-Yet
 - Idea: Bloch's encyclopaedia of hope: daydreams, the 'not-yet' and anticipatory consciousness.
 - Note: Das Prinzip Hoffnung, 3 vols (1954–59); English translation 1986.
+- Page: https://openlibrary.org/works/OL8443962W
 
 #### Ideology and Utopia — Karl Mannheim (1929)
-- Type: Book · Published: Friedrich Cohen · not yet checked against a source page
+- Type: Book · Published: Friedrich Cohen
 - Idea: Mannheim's distinction: ideologies stabilise the present, utopias transcend and explode it.
+- Page: https://openlibrary.org/works/OL24390325W
 
 ## Science Fiction Studies
 
 How science fiction has been theorised: its poetics and definitions, histories and reference works, critical approaches, the study of Chinese and world SF, writers' own manifestos, and SF's relation to futures studies.
+
+**History.** Science fiction began to theorise itself in the magazines: Hugo Gernsback's 1926 editorial for Amazing Stories defined 'scientifiction', and in 1947 Robert Heinlein proposed 'speculative fiction'. J. O. Bailey's Pilgrims through Space and Time (1947) was the first academic study, and Extrapolation (1959) the first journal. The field took shape around 1970: the Science Fiction Research Association was founded in 1970, Darko Suvin defined SF as the literature of cognitive estrangement in 1972, and Science Fiction Studies began in 1973. Feminist critics, from Joanna Russ to Donna Haraway's Cyborg Manifesto (1985), then postcolonial, critical-race, queer and ecological readings widened what counted as SF and whose SF counted. Since 2010 the field has turned global: the 2013 Science Fiction Studies issue on Chinese SF, Mingwei Song's account of a Chinese new wave, and work on Russian, Japanese, Latin American, Arabic, African and Indian traditions. SF's relation to futures studies runs alongside, from Dennis Livingston's 1969 essay in Futures to scenario research today.
 
 ### Poetics & definitions
 
@@ -7703,7 +8339,7 @@ Cognitive estrangement and the novum, subjunctivity, the megatext and the long a
 #### Science Fiction (MIT Press Essential Knowledge) — Sherryl Vint (2021)
 - Type: Book · Published: MIT Press
 - Idea: A pocket introduction that treats SF as a way of thinking about science, technology and social change.
-- Page: https://openlibrary.org/works/OL17392056W
+- Page: https://doi.org/10.7551/mitpress/11841.001.0001
 
 #### Science Fiction and the Mass Cultural Genre System — John Rieder (2017)
 - Type: Book · Published: Wesleyan University Press
@@ -7718,7 +8354,7 @@ Cognitive estrangement and the novum, subjunctivity, the megatext and the long a
 #### Science Fiction: A Guide for the Perplexed — Sherryl Vint (2014)
 - Type: Book · Published: Bloomsbury
 - Idea: A short introduction to how SF has been defined, read and theorised, organised by critical approach.
-- Page: https://openlibrary.org/works/OL17392056W
+- Page: https://www.bloomsburycollections.com/monograph?docid=b-9781472593894
 
 #### Do Metaphors Dream of Literal Sleep? A Science-Fictional Theory of Representation — Seo-Young Chu (2011)
 - Type: Book · Published: Harvard University Press · Lenses: Feminist & queer
@@ -8052,7 +8688,7 @@ Feminist, queer, postcolonial, critical-race and ecological readings of SF, from
 #### Biopolitical Futures in Twenty-First-Century Speculative Fiction — Sherryl Vint (2021)
 - Type: Book · Published: Cambridge University Press · Lenses: Bodies & biotech
 - Idea: How recent SF imagines life under biopolitics: bioeconomy, migration, clones and organ markets.
-- Page: https://openlibrary.org/works/OL25314853W
+- Page: https://www.cambridge.org/core/books/biopolitical-futures-in-twentyfirstcentury-speculative-fiction/E53F932CB181E5021F8460B342A0585E
 
 #### The Anthropocene Unconscious: Climate Catastrophe Culture — Mark Bould (2021)
 - Type: Book · Published: Verso · Lenses: Climate & ecology · not yet checked against a source page
@@ -8076,7 +8712,7 @@ Feminist, queer, postcolonial, critical-race and ecological readings of SF, from
 #### Migrant Futures: Decolonizing Speculation in Financial Times — Aimee Bahng (2018)
 - Type: Book · Published: Duke University Press · Lenses: Decolonial & non-Western
 - Idea: Sets migrant speculative fiction against the speculation of finance and its claim on the future.
-- Page: https://openlibrary.org/works/OL21598836W
+- Page: https://www.dukeupress.edu/migrant-futures
 
 #### Old Futures: Speculative Fiction and Queer Possibility — Alexis Lothian (2018)
 - Type: Book · Published: NYU Press · Lenses: Feminist & queer
@@ -8131,17 +8767,17 @@ Feminist, queer, postcolonial, critical-race and ecological readings of SF, from
 #### Postcolonialism and Science Fiction — Jessica Langer (2011)
 - Type: Book · Published: Palgrave Macmillan · Lenses: Decolonial & non-Western
 - Idea: How postcolonial writers take over SF's colonial tropes of the stranger and the strange land.
-- Page: https://openlibrary.org/works/OL25704219W
+- Page: https://link.springer.com/book/10.1057/9780230356054
 
 #### Race in American Science Fiction — Isiah Lavender III (2011)
 - Type: Book · Published: Indiana University Press · Lenses: Black futures
 - Idea: Reads race in SF through 'blackground' and 'meta-slavery': stories about aliens and robots that are also about Black people.
-- Page: https://openlibrary.org/works/OL25113476W
+- Page: https://iupress.org/9780253222596/race-in-american-science-fiction/
 
 #### Science Fiction, Imperialism and the Third World: Essays on Postcolonial Literature and Film — Ericka Hoagland, Reema Sarwal (eds.) (2010)
 - Type: Book · Published: McFarland · Lenses: Decolonial & non-Western
 - Idea: Essays on SF from and about the global South, read against imperialism.
-- Page: https://openlibrary.org/works/OL21026733W
+- Page: https://mcfarlandbooks.com/product/science-fiction-imperialism-and-the-third-world/
 
 #### Colonialism and the Emergence of Science Fiction — John Rieder (2008)
 - Type: Book · Published: Wesleyan University Press · Lenses: Decolonial & non-Western
@@ -8188,11 +8824,6 @@ Feminist, queer, postcolonial, critical-race and ecological readings of SF, from
 - Idea: Brings queer theory into feminist SF criticism: SF can estrange heterosexuality and binary gender themselves.
 - Paper: https://doi.org/10.1525/sfs.26.1.0023 (Science Fiction Studies 26(1)) doi:10.1525/sfs.26.1.0023
 
-#### Techno-Orientalism: Japan Panic — David Morley, Kevin Robins (1995)
-- Type: Essay / report · Published: Spaces of Identity: Global Media, Electronic Landscapes and Cultural Boundaries (Routledge) · Lenses: Decolonial & non-Western · Key concept: techno-orientalism
-- Idea: Names the Western fear of a hyper-technological Japan, read in cyberpunk and media: the source of 'techno-orientalism'.
-- Paper: https://doi.org/10.4324/9780203422977-11 (Spaces of Identity: Global Media, Electronic Landscapes and Cultural Boundaries (Routledge)) doi:10.4324/9780203422977-11
-
 #### To Write Like a Woman: Essays in Feminism and Science Fiction — Joanna Russ (1995)
 - Type: Book · Published: Indiana University Press · Lenses: Feminist & queer
 - Idea: Russ's essays on feminist SF, women's writing and the aesthetics of the genre.
@@ -8233,8 +8864,9 @@ Feminist, queer, postcolonial, critical-race and ecological readings of SF, from
 Scholarship on science fiction in Chinese, Japanese, Russian and other traditions outside the Anglo-American centre.
 
 #### Fear of Seeing: A Poetics of Chinese Science Fiction — 宋明炜 (Mingwei Song) (2023)
-- Type: Book · Published: Columbia University Press · Lenses: Chinese futures · not yet checked against a source page
+- Type: Book · Published: Columbia University Press · Lenses: Chinese futures
 - Idea: A poetics of Chinese SF built on the invisible: what the genre shows of a reality official discourse cannot see.
+- Page: https://cup.columbia.edu/book/fear-of-seeing/9780231204422/
 
 #### 20世纪中国科幻小说史 (A History of Twentieth-Century Chinese Science Fiction) — 吴岩 (Wu Yan) (ed.) (2022)
 - Type: Book · Lenses: Chinese futures
@@ -8276,8 +8908,9 @@ Scholarship on science fiction in Chinese, Japanese, Russian and other tradition
 - Page: https://openlibrary.org/works/OL20185768W
 
 #### The Reincarnated Giant: An Anthology of Twenty-First-Century Chinese Science Fiction — 宋明炜 (Mingwei Song), Theodore Huters (eds.) (2018)
-- Type: Book · Published: Columbia University Press · Lenses: Chinese futures · not yet checked against a source page
+- Type: Book · Published: Columbia University Press · Lenses: Chinese futures
 - Idea: An anthology that presents the new wave of Chinese SF as literature, with stories by Liu Cixin, Han Song and others.
+- Page: https://cup.columbia.edu/book/the-reincarnated-giant/9780231180221/
 
 #### Celestial Empire: The Emergence of Chinese Science Fiction — Nathaniel Isaacson (2017)
 - Type: Book · Published: Wesleyan University Press · Lenses: Chinese futures, Decolonial & non-Western
@@ -8317,7 +8950,7 @@ Scholarship on science fiction in Chinese, Japanese, Russian and other tradition
 #### La fantascienza nella letteratura araba (Science Fiction in Arabic Literature) — Ada Barbaro (2013)
 - Type: Book · Published: Carocci
 - Idea: The first monograph on Arabic SF, from early twentieth-century Egypt to the present.
-- Page: https://openlibrary.org/works/OL22333448W
+- Page: https://www.carocci.it/prodotto/la-fantascienza-nella-letteratura-araba
 
 #### Variations on Utopia in Contemporary Chinese Science Fiction — 宋明炜 (Mingwei Song) (2013)
 - Type: Paper · Status: Peer-reviewed · Published: Science Fiction Studies 40(1) · Lenses: Chinese futures
@@ -8360,8 +8993,9 @@ Scholarship on science fiction in Chinese, Japanese, Russian and other tradition
 - Page: https://openlibrary.org/works/OL19602834W
 
 #### Full Metal Apache: Transactions between Cyberpunk Japan and Avant-Pop America — 巽孝之 (Takayuki Tatsumi) (2006)
-- Type: Book · Published: Duke University Press · not yet checked against a source page
+- Type: Book · Published: Duke University Press
 - Idea: Cyberpunk as a transpacific exchange in which Japan and America each imagine the other.
+- Page: https://www.dukeupress.edu/full-metal-apache
 
 #### Brazilian Science Fiction: Cultural Myths and Nationhood in the Land of the Future — M. Elizabeth Ginway (2004)
 - Type: Book · Published: Bucknell University Press
@@ -8525,7 +9159,7 @@ Writers as futurists, and research on how science fiction is used as foresight.
 #### Science Fiction and the Prediction of the Future: Essays on Foresight and Fallacy — Gary Westfahl, Wong Kin Yuen, Amy Kit-sze Chan (eds.) (2011)
 - Type: Book · Published: McFarland
 - Idea: Essays on what SF got right and wrong about the future, and whether prediction is its job.
-- Page: https://openlibrary.org/works/OL16623768W
+- Page: https://mcfarlandbooks.com/product/science-fiction-and-the-prediction-of-the-future/
 
 #### Futures dreaming outside and on the margins of the western world — Ivana Milojević, Sohail Inayatullah (2003)
 - Type: Paper · Status: Peer-reviewed · Published: Futures 35(5) · Lenses: Decolonial & non-Western
@@ -8555,7 +9189,7 @@ Writers as futurists, and research on how science fiction is used as foresight.
 #### Summa Technologiae — Stanisław Lem (1964)
 - Type: Book · Published: Wydawnictwo Literackie
 - Idea: Lem's treatise on the future of technology: virtual reality ('phantomatics'), artificial evolution and machine intelligence.
-- Page: https://www.upress.umn.edu/9780816675760/summa-technologiae/
+- Page: https://openlibrary.org/works/OL109505W
 
 #### Profiles of the Future: An Inquiry into the Limits of the Possible — Arthur C. Clarke (1962)
 - Type: Book · Published: Victor Gollancz · Key concept: Clarke's three laws
@@ -8565,6 +9199,8 @@ Writers as futurists, and research on how science fiction is used as foresight.
 ## Science Fiction Literature
 
 The fiction itself. Works in Chinese and works from outside the Anglo-American tradition have their own shelves; climate fiction has one too; everything else is shelved by period.
+
+**History.** Tales of other worlds and made beings go back to Lucian and Kepler, but science fiction as a literature of change starts with Mary Shelley's Frankenstein (1818) and grows through the scientific romances of Jules Verne and H. G. Wells, which made the future a place one could travel to. In 1926 Hugo Gernsback's Amazing Stories gave the genre a market; in John W. Campbell's Astounding from 1937, Asimov, Heinlein and Clarke wrote the Golden Age of robots, rockets and future histories. The New Wave of the 1960s and the feminist SF of the 1970s (Ballard, Dick, Le Guin, Delany, Russ, Butler) turned to inner space, society and gender. Cyberpunk, from Gibson's Neuromancer (1984), named cyberspace, while Vinge, Egan and Banks took up the singularity and posthuman minds. Since 2000 climate fiction and a wider range of writers have reshaped the field. Chinese SF, from late-Qing utopias to Liu Cixin's Three-Body trilogy (Hugo, 2015), and world SF, from Lem and the Strugatskys to Africanfuturism, now stand beside the Anglophone canon.
 
 ### Proto-SF & scientific romance (to 1925)
 
@@ -8675,6 +9311,11 @@ From Lucian and Kepler to Shelley, Verne and Wells: journeys, inventions and the
 - Type: Novel / story · Published: The Sun (New York), 18 September 1881 · not yet checked against a source page
 - Idea: A clock that runs backwards carries its owners into the past: a time-travel device fourteen years before Wells.
 
+#### Uchronie (l'utopie dans l'histoire) — Charles Renouvier (1876)
+- Type: Novel / story · Published: Bureau de la Critique philosophique, Paris
+- Idea: A philosopher's history of Europe as it might have been; the title coins 'uchronia', a 'no-time' on the model of utopia's 'no-place'.
+- Page: https://openlibrary.org/works/OL22531369W
+
 #### Twenty Thousand Leagues Under the Seas — Jules Verne (1870)
 - Type: Novel / story · not yet checked against a source page
 - Idea: Captain Nemo's electric submarine Nautilus: the extraordinary voyage as a showcase of engineering futures.
@@ -8694,6 +9335,11 @@ From Lucian and Kepler to Shelley, Verne and Wells: journeys, inventions and the
 #### Mellonta Tauta — Edgar Allan Poe (1849)
 - Type: Novel / story · Published: Godey's Lady's Book, February 1849 · not yet checked against a source page
 - Idea: A letter written from a balloon in the year 2848 that mocks the nineteenth century's certainties as quaint history.
+
+#### Napoléon et la conquête du monde, 1812–1832: histoire de la monarchie universelle — Louis Geoffroy (1836)
+- Type: Novel / story · Published: H.-L. Delloye, Paris
+- Idea: An early alternate-history novel: Napoleon wins in Russia in 1812, then conquers England and the world.
+- Page: https://openlibrary.org/works/OL24341230W
 
 #### The Unparalleled Adventure of One Hans Pfaall — Edgar Allan Poe (1835)
 - Type: Novel / story · Published: Southern Literary Messenger, June 1835 · not yet checked against a source page
@@ -8823,6 +9469,7 @@ Amazing Stories, Astounding and the post-war paperbacks: Asimov, Heinlein, Clark
 #### The Midas Plague — Frederik Pohl (1954)
 - Type: Novel / story · Published: Galaxy Science Fiction, April 1954 · Lenses: Business & corporate · not yet checked against a source page
 - Idea: Robot factories produce so much that the poor are rationed to consume more: an economy of abundance as its own nightmare.
+- Page: https://sf-encyclopedia.com/entry/pohl_frederik
 
 #### Bring the Jubilee — Ward Moore (1953)
 - Type: Novel / story · Published: Farrar, Straus & Young · not yet checked against a source page
@@ -8985,6 +9632,7 @@ Amazing Stories, Astounding and the post-war paperbacks: Asimov, Heinlein, Clark
 #### Pygmalion's Spectacles — Stanley G. Weinbaum (1935)
 - Type: Novel / story · Published: Wonder Stories, June 1935 · Lenses: HCI research · not yet checked against a source page
 - Idea: Goggles that play a story to all the senses and let the wearer act in it: often cited as the first description of virtual reality.
+- Page: https://www.gutenberg.org/ebooks/22893
 
 #### A Martian Odyssey — Stanley G. Weinbaum (1934)
 - Type: Novel / story · Published: Wonder Stories, July 1934 · not yet checked against a source page
@@ -9234,6 +9882,7 @@ Inner space, the soft sciences and the feminist seventies: Ballard, Dick, Le Gui
 #### The Heat Death of the Universe — Pamela Zoline (1967)
 - Type: Novel / story · Published: New Worlds, July 1967 · Lenses: Feminist & queer · not yet checked against a source page
 - Idea: A California housewife's day in 54 numbered paragraphs, set against entropy: the New Wave's turn to domestic, inner space.
+- Page: https://sf-encyclopedia.com/entry/zoline_pamela
 
 #### Babel-17 — Samuel R. Delany (1966)
 - Type: Novel / story · Published: Ace Books · Lenses: Black futures · not yet checked against a source page
@@ -9554,6 +10203,16 @@ Networks, bodies, minds and the singularity: Gibson, Sterling, Stephenson, Vinge
 
 Near futures, platform life, artificial minds and wider casts of authors.
 
+#### Luminous — Silvia Park (2025)
+- Type: Novel / story · Published: Simon & Schuster · Lenses: AI
+- Idea: Three siblings, two human and one robotic, in a near-future reunified Korea where robots are common and legally property, yet treated by some as family.
+- Page: https://openlibrary.org/works/OL42398925W
+
+#### The Dream Hotel — Laila Lalami (2025)
+- Type: Novel / story · Published: Pantheon
+- Idea: A woman returning home is detained by an agency that scores citizens' likelihood of committing crimes, drawing on data from their dreams.
+- Page: https://openlibrary.org/works/OL45985964W
+
 #### Some Desperate Glory — Emily Tesh (2023)
 - Type: Novel / story · Published: Tordotcom · Lenses: Feminist & queer · not yet checked against a source page
 - Idea: A girl raised in a militarist remnant of humanity learns that the story she was told about Earth's destruction is false.
@@ -9794,6 +10453,11 @@ Near futures, platform life, artificial minds and wider casts of authors.
 
 Novels of ecological crisis and repair, from The Drowned World to The Ministry for the Future and solarpunk.
 
+#### When There Are Wolves Again — E. J. Swift (2025)
+- Type: Novel / story · Published: Arcadia · Lenses: Climate & ecology
+- Idea: Two women's lives across fifty years of a warming Britain in which the royal estates are handed over for rewilding; winner of the 2026 Arthur C. Clarke Award.
+- Page: https://openlibrary.org/works/OL45180993W
+
 #### The Deluge — Stephen Markley (2023)
 - Type: Novel / story · Published: Simon & Schuster · Lenses: Climate & ecology, Policy & government · not yet checked against a source page
 - Idea: An American epic from 2013 to 2040 of scientists, activists, a pundit and eco-saboteurs as the climate breaks.
@@ -9971,6 +10635,7 @@ Novels of ecological crisis and repair, from The Drowned World to The Ministry f
 #### The New Atlantis — Ursula K. Le Guin (1975)
 - Type: Novel / story · Published: The New Atlantis and Other Novellas of Science Fiction (ed. Robert Silverberg) · Lenses: Climate & ecology · not yet checked against a source page
 - Idea: As a corporate-state America sinks under rising seas, a new continent rises elsewhere: Le Guin's early climate story.
+- Page: https://sf-encyclopedia.com/entry/le_guin_ursula_k
 
 #### The Sheep Look Up — John Brunner (1972)
 - Type: Novel / story · Published: Harper & Row · Lenses: Climate & ecology · not yet checked against a source page
@@ -10038,7 +10703,7 @@ From late-Qing futures to Liu Cixin, Han Song, Hao Jingfang, Chen Qiufan and wri
 
 #### 以太 (Ether) — 张冉 (Zhang Ran) (2012)
 - Type: Novel / story · Lenses: Chinese futures, Policy & government
-- Idea: In a censored near-future China, strangers trade forbidden messages by finger-writing on each other's palms.
+- Idea: In a censored, idle near-future 'America' that stands for China, people pass forbidden thoughts by finger-writing on each other's palms.
 - Page: https://clarkesworldmagazine.com/zhang_01_15/
 
 #### 流浪苍穹 (Vagabonds) — 郝景芳 (Hao Jingfang) (2012)
@@ -10234,49 +10899,60 @@ From late-Qing futures to Liu Cixin, Han Song, Hao Jingfang, Chen Qiufan and wri
 
 Science fiction from Russia and Eastern Europe, Japan and Korea, South Asia, the Arab world, Africa and Latin America.
 
+#### The Wall — Gautam Bhatia (2020)
+- Type: Novel / story · Published: HarperCollins India · Lenses: Policy & government, Cities & architecture · not yet checked against a source page
+- Idea: A city enclosed by a wall that no one may question, and the people who decide to find out what lies beyond it.
+
 #### Zoo City — Lauren Beukes (2010)
 - Type: Novel / story · Lenses: Black futures, Cities & architecture
-- Idea: In Johannesburg, criminals are bonded to animal familiars.
+- Idea: In Johannesburg, criminals are bonded to animal familiars: guilt made visible. Arthur C. Clarke Award 2011.
 - Page: https://openlibrary.org/works/OL14981524W
 
 #### ハーモニー (Harmony) — 伊藤計劃 (Project Itoh) (2008)
-- Type: Novel / story
-- Idea: A medical utopia of total health surveillance and the end of consciousness.
+- Type: Novel / story · Lenses: Bodies & biotech, Policy & government
+- Idea: A medical utopia of total health surveillance, where the last step to perfect harmony is the end of consciousness.
 - Page: https://en.wikipedia.org/wiki/Project_Itoh
 
 #### Golem XIV — Stanisław Lem (1981)
-- Type: Novel / story · Published: Wydawnictwo Literackie
+- Type: Novel / story · Published: Wydawnictwo Literackie · Lenses: AI
 - Idea: Lectures delivered to humans by a military supercomputer that has outgrown its makers.
 - Page: https://openlibrary.org/works/OL15335831W
 
 #### 日本沈没 (Japan Sinks) — 小松左京 (Sakyo Komatsu) (1973)
 - Type: Novel / story
-- Idea: Geological catastrophe sinks Japan: a disaster novel as national thought experiment.
+- Idea: Tectonic change sinks the Japanese archipelago, and a nation must decide how to survive without its land.
 - Page: https://en.wikipedia.org/wiki/Japan_Sinks
 
-#### Roadside Picnic — Arkady Strugatsky, Boris Strugatsky (1972)
-- Type: Novel / story
-- Idea: Stalkers scavenge alien debris left in the Zone after a visitation.
+#### Пикник на обочине (Roadside Picnic) — Аркадий Стругацкий, Борис Стругацкий (Arkady and Boris Strugatsky) (1972)
+- Type: Novel / story · Key concept: the Zone
+- Idea: After a visitation, aliens leave a Zone of debris that stalkers scavenge: contact as indifference, the source of Tarkovsky's Stalker.
 - Page: https://openlibrary.org/works/OL7967812W
 
 #### Solaris — Stanisław Lem (1961)
 - Type: Novel / story
 - Idea: A living ocean that cannot be understood: the limits of human cognition before the truly alien.
+- What: Scientists orbiting the planet Solaris find that its ocean answers them by making copies of their memories. Lem's novel argues that contact may fail not from hostility but because the alien is beyond our categories.
 - Page: https://openlibrary.org/works/OL109524W
 
-#### Inter Ice Age 4 — Kōbō Abe (1959)
-- Type: Novel / story · Lenses: Climate & ecology
-- Idea: A Japanese prediction machine forecasts a flooded future and humans engineered to live underwater.
+#### 第四間氷期 (Inter Ice Age 4) — 安部公房 (Kōbō Abe) (1959)
+- Type: Novel / story · Lenses: Climate & ecology, AI
+- Idea: A forecasting computer predicts a drowned world, and secret labs breed humans with gills for it: the future as a verdict on the present.
 - Page: https://en.wikipedia.org/wiki/Inter_Ice_Age_4
 
-#### Red Star — Alexander Bogdanov (1908)
-- Type: Novel / story
-- Idea: A Bolshevik travels to a communist Mars: the first Russian socialist utopia in SF.
+#### Аэлита (Aelita) — Алексей Толстой (Aleksey Tolstoy) (1923)
+- Type: Novel / story · Lenses: Space, Policy & government · not yet checked against a source page
+- Idea: An engineer and a Red Army soldier fly to Mars and try to export the revolution to its oppressed workers.
+
+#### Красная звезда (Red Star) — Александр Богданов (Alexander Bogdanov) (1908)
+- Type: Novel / story · Lenses: Space, Policy & government
+- Idea: A Bolshevik travels to a communist Mars, where labour is freely chosen and planned by statistics: the first Russian socialist utopia in SF.
 - Page: https://openlibrary.org/works/OL9357353W
 
 ## Screen, Games & Sound
 
 Futures seen, played and heard: cinema in three periods, television, anime and comics, video and tabletop games, music, and the craft of designing futures for the screen.
+
+**History.** Science fiction is as old as cinema: Georges Méliès fired a shell into the Moon's eye in 1902, and Fritz Lang's Metropolis (1927) gave the century its future city. The 1950s turned atomic fear into invaders and monsters, from The Day the Earth Stood Still to Godzilla (1954), while Soviet, Czech and Chinese studios filmed hopeful futures. Television brought the future home: The Twilight Zone (1959), Doctor Who (1963), Star Trek (1966) and Astro Boy (1963), the start of TV anime. 2001: A Space Odyssey (1968) set the standard for designed futures; Star Wars (1977) made SF Hollywood's main business; Alien and Blade Runner gave it a used, cyberpunk look, which Akira (1988) and Ghost in the Shell (1995) carried further. Since 2000 the near future dominates, from Minority Report and Children of Men to Black Mirror, and Chinese SF arrived with The Wandering Earth (2019). Games now let players inhabit futures, music has sounded them since Sun Ra, and designers and science advisers make them look plausible.
 
 ### Cinema to 1976
 
@@ -10335,14 +11011,14 @@ From A Trip to the Moon and Metropolis to 2001 and Solaris.
 - Type: Film / TV · Published: Universal Pictures · Lenses: Climate & ecology, Space · not yet checked against a source page
 - Idea: Earth's last forests orbit Saturn in geodesic domes tended by a botanist and three drones: the first ecological space film.
 
-#### Z.P.G. — Michael Campus (1972)
-- Type: Film / TV · Published: Paramount Pictures · Lenses: Policy & government · not yet checked against a source page
-- Idea: A world government bans births for thirty years and hands out robot babies: overpopulation panic on film.
-
-#### Солярис (Solaris) — Andrei Tarkovsky (1972)
+#### Solaris (Солярис) — Andrei Tarkovsky (1972)
 - Type: Film / TV · Published: Mosfilm
 - Idea: Tarkovsky's adaptation of Lem: the living ocean of a planet returns the dead to the scientists who orbit it.
 - Page: https://en.wikipedia.org/wiki/Solaris_(1972_film)
+
+#### Z.P.G. — Michael Campus (1972)
+- Type: Film / TV · Published: Paramount Pictures · Lenses: Policy & government · not yet checked against a source page
+- Idea: A world government bans births for thirty years and hands out robot babies: overpopulation panic on film.
 
 #### A Clockwork Orange — Stanley Kubrick (1971)
 - Type: Film / TV · Published: Warner Bros. · not yet checked against a source page
@@ -10432,7 +11108,7 @@ From A Trip to the Moon and Metropolis to 2001 and Solaris.
 - Idea: A time-travel story told almost entirely in still photographs: a man sent from a ruined future back to a moment on an airport pier.
 - Page: https://en.wikipedia.org/wiki/La_Jet%C3%A9e
 
-#### Планета бурь (Planeta Bur) — Pavel Klushantsev (1962)
+#### Planeta Bur (Планета бурь) — Pavel Klushantsev (1962)
 - Type: Film / TV · Published: Lennauchfilm · Lenses: Space · not yet checked against a source page
 - Idea: Cosmonauts and a robot cross a Venus of swamps and dinosaurs; its effects were later bought and recut into American films.
 
@@ -10460,7 +11136,7 @@ From A Trip to the Moon and Metropolis to 2001 and Solaris.
 - Type: Film / TV · Published: 北京电影制片厂 (Beijing Film Studio) · Lenses: Chinese futures, Policy & government · not yet checked against a source page
 - Idea: Volunteers building a reservoir in 1958 jump twenty years ahead to a communist 1978 of plenty: the Great Leap Forward's own future on film.
 
-#### Дорога к звёздам (Road to the Stars) — Pavel Klushantsev (1957)
+#### Road to the Stars (Дорога к звёздам) — Pavel Klushantsev (1957)
 - Type: Film / TV · Published: Lennauchfilm · Lenses: Space · not yet checked against a source page
 - Idea: A popular-science film that showed a rotating space station and a Moon landing months before Sputnik, with effects that later films studied.
 
@@ -10476,13 +11152,13 @@ From A Trip to the Moon and Metropolis to 2001 and Solaris.
 - Type: Film / TV · Published: Allied Artists · not yet checked against a source page
 - Idea: Neighbours replaced by emotionless copies grown in pods: a fear of conformity read both as anti-communist and as anti-McCarthy.
 
+#### Godzilla (ゴジラ) — Ishirō Honda (1954)
+- Type: Film / TV · Published: Toho · not yet checked against a source page
+- Idea: A monster woken by H-bomb tests flattens Tokyo nine years after Hiroshima: the nuclear age given a body.
+
 #### Them! — Gordon Douglas (1954)
 - Type: Film / TV · Published: Warner Bros. · not yet checked against a source page
 - Idea: Giant ants bred by the first atomic test in New Mexico: the first of the 1950s 'big bug' films about radiation.
-
-#### ゴジラ (Godzilla) — Ishirō Honda (1954)
-- Type: Film / TV · Published: Toho · not yet checked against a source page
-- Idea: A monster woken by H-bomb tests flattens Tokyo nine years after Hiroshima: the nuclear age given a body.
 
 #### The War of the Worlds — Byron Haskin (produced by George Pal) (1953)
 - Type: Film / TV · Published: Paramount Pictures · not yet checked against a source page
@@ -10505,6 +11181,10 @@ From A Trip to the Moon and Metropolis to 2001 and Solaris.
 - Type: Film / TV · Published: Eagle-Lion Classics · Lenses: Space · not yet checked against a source page
 - Idea: A private company sends a crew to the Moon, painted by Chesley Bonestell: the first serious American spaceflight film.
 
+#### Cosmic Voyage (Космический рейс) — Vasili Zhuravlev (1936)
+- Type: Film / TV · Published: Mosfilm · Lenses: Space · not yet checked against a source page
+- Idea: A Soviet Moon flight in 1946, made with Konstantin Tsiolkovsky as consultant, with weightlessness shown with unusual care.
+
 #### Flash Gordon — Frederick Stephani (1936)
 - Type: Film / TV · Published: Universal Pictures (serial) · Lenses: Space · not yet checked against a source page
 - Idea: The serial of rocket ships, ray guns and the tyrant Ming that fixed the pulp image of space adventure for forty years.
@@ -10513,10 +11193,6 @@ From A Trip to the Moon and Metropolis to 2001 and Solaris.
 - Type: Film / TV · Published: London Films · Lenses: Cities & architecture
 - Idea: Wells's future history on film: a long war, plague, and a technocratic utopia of white towers that fires people at the Moon.
 - Page: https://en.wikipedia.org/wiki/Things_to_Come
-
-#### Космический рейс (Cosmic Voyage) — Vasili Zhuravlev (1936)
-- Type: Film / TV · Published: Mosfilm · Lenses: Space · not yet checked against a source page
-- Idea: A Soviet Moon flight in 1946, made with Konstantin Tsiolkovsky as consultant, with weightlessness shown with unusual care.
 
 #### Island of Lost Souls — Erle C. Kenton (1932)
 - Type: Film / TV · Published: Paramount Pictures · Lenses: Bodies & biotech · not yet checked against a source page
@@ -10539,7 +11215,7 @@ From A Trip to the Moon and Metropolis to 2001 and Solaris.
 - Idea: A vertical city of masters above and workers below, and the robot Maria: the century's template of the future city.
 - Page: https://en.wikipedia.org/wiki/Metropolis_(1927_film)
 
-#### Аэлита (Aelita) — Yakov Protazanov (1924)
+#### Aelita (Аэлита) — Yakov Protazanov (1924)
 - Type: Film / TV · Published: Mezhrabpom-Rus · not yet checked against a source page
 - Idea: An engineer flies to Mars and sparks a proletarian revolution there; its constructivist Martian costumes became the look of Soviet space utopia.
 
@@ -10688,13 +11364,13 @@ Used futures, cyberpunk and simulation: Alien, Blade Runner, Brazil, Gattaca, Th
 - Type: Film / TV · Published: Orion Pictures · Lenses: Cities & architecture, Business & corporate, AI · not yet checked against a source page
 - Idea: A murdered cop rebuilt as a corporate product in a privatised Detroit: satire of Reaganite cities, policing and the company that owns both.
 
+#### Dead Man's Letters (Письма мёртвого человека) — Konstantin Lopushansky (1986)
+- Type: Film / TV · Published: Lenfilm · not yet checked against a source page
+- Idea: A Nobel laureate writes letters to his dead son in a bunker after a nuclear war caused by a computer error, released months after Chernobyl.
+
 #### Kin-dza-dza! — Georgiy Daneliya (1986)
 - Type: Film / TV · Published: Mosfilm · not yet checked against a source page
 - Idea: Two Muscovites stranded on a desert planet where status is shown by trouser colour and everyone says 'ku': Soviet absurdist satire and a cult phrasebook.
-
-#### Письма мёртвого человека (Dead Man's Letters) — Konstantin Lopushansky (1986)
-- Type: Film / TV · Published: Lenfilm · not yet checked against a source page
-- Idea: A Nobel laureate writes letters to his dead son in a bunker after a nuclear war caused by a computer error, released months after Chernobyl.
 
 #### 错位 (Dislocation) — 黄建新 (Huang Jianxin) (1986)
 - Type: Film / TV · Published: 西安电影制片厂 (Xi'an Film Studio) · Lenses: Chinese futures, AI · not yet checked against a source page
@@ -10717,6 +11393,10 @@ Used futures, cyberpunk and simulation: Alien, Blade Runner, Brazil, Gattaca, Th
 - Type: Film / TV · Published: Cinepro / Pinflicks · not yet checked against a source page
 - Idea: A scientist wakes to find nearly everyone gone after an energy project fails: New Zealand's last-man film and its famous final image.
 
+#### Bye-Bye Jupiter (さよならジュピター) — Sakyo Komatsu, Koji Hashimoto (1984)
+- Type: Film / TV · Published: Toho · Lenses: Space · not yet checked against a source page
+- Idea: Komatsu's project to turn Jupiter into a sun for the outer solar system, then use it to deflect a black hole.
+
 #### Dune — David Lynch (1984)
 - Type: Film / TV · Published: Universal Pictures · not yet checked against a source page
 - Idea: Lynch's baroque Arrakis: guild navigators, stillsuits and sandworms, after Jodorowsky's unmade version had already shaped SF design.
@@ -10733,10 +11413,6 @@ Used futures, cyberpunk and simulation: Alien, Blade Runner, Brazil, Gattaca, Th
 - Type: Film / TV · Published: Orion Pictures · Lenses: AI
 - Idea: Skynet's killer robot sent back in time: the popular image of hostile AI that every later debate on AI risk has had to answer.
 - Page: https://en.wikipedia.org/wiki/The_Terminator
-
-#### さよならジュピター (Bye-Bye Jupiter) — Sakyo Komatsu, Koji Hashimoto (1984)
-- Type: Film / TV · Published: Toho · Lenses: Space · not yet checked against a source page
-- Idea: Komatsu's project to turn Jupiter into a sun for the outer solar system, then use it to deflect a black hole.
 
 #### Born in Flames — Lizzie Borden (1983)
 - Type: Film / TV · Published: First Run Features · Lenses: Feminist & queer, Black futures · not yet checked against a source page
@@ -10794,14 +11470,14 @@ Used futures, cyberpunk and simulation: Alien, Blade Runner, Brazil, Gattaca, Th
 - Type: Film / TV · Published: Roadshow / Kennedy Miller · not yet checked against a source page
 - Idea: A highway cop in an Australia on the edge of collapse, made for very little money: the start of the post-oil road-warrior future.
 
-#### Test pilota Pirxa (The Inquest of Pilot Pirx) — Marek Piestrak (from Stanisław Lem) (1979)
-- Type: Film / TV · Published: Zespół Filmowy Zodiak / Tallinnfilm · Lenses: AI · not yet checked against a source page
-- Idea: A Polish–Soviet film from Lem: a pilot must find out which of his crew are androids built by a corporation to replace humans.
-
-#### Сталкер (Stalker) — Andrei Tarkovsky (1979)
+#### Stalker (Сталкер) — Andrei Tarkovsky (1979)
 - Type: Film / TV · Published: Mosfilm
 - Idea: A guide leads a writer and a scientist through the forbidden Zone to a room that grants wishes; 'stalker' and 'the Zone' passed into Russian life after Chernobyl.
 - Page: https://en.wikipedia.org/wiki/Stalker_(1979_film)
+
+#### Test pilota Pirxa (The Inquest of Pilot Pirx) — Marek Piestrak (from Stanisław Lem) (1979)
+- Type: Film / TV · Published: Zespół Filmowy Zodiak / Tallinnfilm · Lenses: AI · not yet checked against a source page
+- Idea: A Polish–Soviet film from Lem: a pilot must find out which of his crew are androids built by a corporation to replace humans.
 
 #### Close Encounters of the Third Kind — Steven Spielberg (1977)
 - Type: Film / TV · Published: Columbia Pictures · not yet checked against a source page
@@ -10814,6 +11490,214 @@ Used futures, cyberpunk and simulation: Alien, Blade Runner, Brazil, Gattaca, Th
 #### Zítra vstanu a opařím se čajem (Tomorrow I'll Wake Up and Scald Myself with Tea) — Jindřich Polák (1977)
 - Type: Film / TV · Published: Barrandov Studios · not yet checked against a source page
 - Idea: A Czech time-travel comedy in which old Nazis use a tourist time machine to bring Hitler an atom bomb, and fail.
+
+### Cinema since 2000
+
+Near futures, AI and world cinema: Minority Report, Children of Men, Her, Arrival, The Wandering Earth.
+
+#### Project Hail Mary — Phil Lord, Christopher Miller (from Andy Weir) (2026)
+- Type: Film / TV · Published: Amazon MGM Studios · Lenses: Space
+- Idea: A schoolteacher wakes alone on a starship with no memory of his mission; Andy Weir's novel of science as problem-solving, filmed largely on practical sets.
+- Video: https://www.youtube.com/watch?v=m08TxIsFTRI
+- Page: https://en.wikipedia.org/wiki/Project_Hail_Mary_(film)
+
+#### Dune: Part Three — Denis Villeneuve (2026)
+- Type: Film / TV · Published: Warner Bros. / Legendary · Lenses: Space
+- Idea: The trilogy's last film: nineteen years on, Emperor Paul Atreides has conquered the known universe and is haunted by the sixty-one billion lives it cost.
+- Video: https://www.youtube.com/watch?v=NdvqHc56lE0
+- Page: https://en.wikipedia.org/wiki/Dune:_Part_Three
+
+#### After Yang — Kogonada (from Alexander Weinstein) (2021)
+- Type: Film / TV · Published: A24 · Lenses: AI
+- Idea: A family mourns their broken android 'brother' and finds the memories he kept: a gentle future of care, adoption and grief.
+- Page: https://en.wikipedia.org/wiki/After_Yang
+
+#### Dune — Denis Villeneuve (from Frank Herbert) (2021)
+- Type: Film / TV · Published: Warner Bros. / Legendary · Lenses: Climate & ecology · not yet checked against a source page
+- Idea: Arrakis, spice and a noble house walking into a trap: the novel's ecology and empire filmed at monumental scale, in two parts.
+
+#### Last and First Men — Jóhann Jóhannsson (from Olaf Stapledon) (2020)
+- Type: Film / TV · Published: Zik Zak / BFI · not yet checked against a source page
+- Idea: Tilda Swinton reads a message from the last humans, two billion years ahead, over images of Yugoslav war monuments.
+
+#### 流浪地球 (The Wandering Earth) — 郭帆 (Frant Gwo) (2019)
+- Type: Film / TV · Published: China Film Group · Lenses: Chinese futures, Space
+- Idea: Humanity fits the Earth with ten thousand engines and steers it out of the solar system: China's first big-budget SF film, from Liu Cixin.
+- Page: https://en.wikipedia.org/wiki/The_Wandering_Earth
+
+#### Annihilation — Alex Garland (from Jeff VanderMeer) (2018)
+- Type: Film / TV · Published: Paramount Pictures / Netflix · Lenses: Climate & ecology, Bodies & biotech · not yet checked against a source page
+- Idea: Five women scientists enter the Shimmer, a zone where every organism's DNA is being refracted: the New Weird on screen.
+
+#### Ready Player One — Steven Spielberg (from Ernest Cline) (2018)
+- Type: Film / TV · Published: Warner Bros. · not yet checked against a source page
+- Idea: People in stacked trailer slums escape into the OASIS, a virtual world full of 1980s pop culture: a popular picture of the metaverse.
+
+#### Blade Runner 2049 — Denis Villeneuve (2017)
+- Type: Film / TV · Published: Warner Bros. / Alcon · Lenses: AI, Cities & architecture
+- Idea: Thirty years on: a replicant blade runner, his holographic companion sold as a product, and a sea wall around a drowned Los Angeles.
+- Page: https://en.wikipedia.org/wiki/Blade_Runner_2049
+
+#### Arrival — Denis Villeneuve (from Ted Chiang) (2016)
+- Type: Film / TV · Published: Paramount Pictures
+- Idea: Learning the heptapods' circular script changes how the linguist experiences time: first contact as translation.
+- Page: https://en.wikipedia.org/wiki/Arrival_(film)
+
+#### High-Rise — Ben Wheatley (from J. G. Ballard) (2015)
+- Type: Film / TV · Published: StudioCanal / HanWay · Lenses: Cities & architecture · not yet checked against a source page
+- Idea: Ballard's luxury tower, ordered by floor from poor to rich, collapses into tribal war: the 1970s future of brutalist living.
+
+#### The Martian — Ridley Scott (from Andy Weir) (2015)
+- Type: Film / TV · Published: 20th Century Fox · Lenses: Space · not yet checked against a source page
+- Idea: A botanist stranded on Mars grows potatoes and does the maths to survive: problem-solving as the drama, made with NASA's help.
+
+#### Ex Machina — Alex Garland (2014)
+- Type: Film / TV · Published: A24 / Universal Pictures · Lenses: AI
+- Idea: A Turing test in a tech founder's bunker that becomes a test of the tester.
+- Page: https://en.wikipedia.org/wiki/Ex_Machina_(film)
+
+#### Her — Spike Jonze (2013)
+- Type: Film / TV · Published: Warner Bros. / Annapurna · Lenses: AI
+- Idea: A man falls in love with his operating system: a soft, warm near future in which the interface has disappeared into a voice.
+- Page: https://en.wikipedia.org/wiki/Her_(2013_film)
+
+#### Never Let Me Go — Mark Romanek (from Kazuo Ishiguro) (2010)
+- Type: Film / TV · Published: Fox Searchlight · Lenses: Bodies & biotech · not yet checked against a source page
+- Idea: Children raised at an English boarding school learn they are clones bred to donate their organs: an alternative past as quiet horror.
+
+#### Sleep Dealer — Alex Rivera (2008)
+- Type: Film / TV · Published: Likely Story / This Is That · Lenses: Decolonial & non-Western, Business & corporate
+- Idea: Mexican workers plug into US factories through remote-labour 'nodes' while the border stays shut: a Latinx future of globalised work.
+- Page: https://en.wikipedia.org/wiki/Sleep_Dealer
+
+#### A Scanner Darkly — Richard Linklater (from Philip K. Dick) (2006)
+- Type: Film / TV · Published: Warner Independent Pictures · not yet checked against a source page
+- Idea: An undercover agent in a 'scramble suit' is assigned to spy on himself; rotoscoped live action for Dick's surveillance and addiction novel.
+
+#### Children of Men — Alfonso Cuarón (from P. D. James) (2006)
+- Type: Film / TV · Published: Universal Pictures · Lenses: Policy & government
+- Idea: Britain in 2027, after eighteen years without a birth, caging refugees: a near future built from the present's own streets and news.
+- Page: https://en.wikipedia.org/wiki/Children_of_Men
+
+#### V for Vendetta — James McTeigue (written by the Wachowskis, from Alan Moore and David Lloyd) (2005)
+- Type: Film / TV · Published: Warner Bros. · Lenses: Policy & government · not yet checked against a source page
+- Idea: A masked anarchist against a fascist Britain; the Guy Fawkes mask it popularised was taken up by Anonymous and Occupy.
+
+#### I, Robot — Alex Proyas (suggested by Isaac Asimov) (2004)
+- Type: Film / TV · Published: 20th Century Fox · Lenses: AI · not yet checked against a source page
+- Idea: Chicago 2035, with a household robot in every home and a central AI that reads the Three Laws as a reason to rule.
+
+#### Minority Report — Steven Spielberg (from Philip K. Dick) (2002)
+- Type: Film / TV · Published: 20th Century Fox / DreamWorks · Lenses: Policy & government
+- Idea: Precrime, gestural interfaces and ads that call you by name, designed with a three-day think tank of futurists.
+- Page: https://en.wikipedia.org/wiki/Minority_Report
+
+### Television & series
+
+Star Trek, The Jetsons, Tomorrow's World, Black Mirror, Severance and the long-form future.
+
+#### Blade Runner 2099 — Silka Luisa (creator) (2026)
+- Type: Film / TV · Published: Amazon Prime Video · Lenses: AI, Cities & architecture
+- Idea: An eight-part sequel set in the Los Angeles of 2099, where replicants, once exploited, have become the ruling class of Earth and the off-world colonies.
+- Video: https://www.youtube.com/watch?v=1d4x_eSdqNc
+- Page: https://en.wikipedia.org/wiki/Blade_Runner_2099
+
+#### Pluribus — Vince Gilligan (creator) (2025)
+- Type: Film / TV · Published: Apple TV
+- Idea: An alien virus joins nearly all of humanity into one peaceful, contented hive mind; a novelist who is immune resists being absorbed.
+- Video: https://www.youtube.com/watch?v=a6lzvWby9UE
+- Page: https://en.wikipedia.org/wiki/Pluribus_(TV_series)
+
+#### Fallout — Geneva Robertson-Dworet, Graham Wagner (from the games) (2024)
+- Type: Film / TV · Published: Amazon Prime Video · not yet checked against a source page
+- Idea: A vault dweller emerges into a nuclear wasteland frozen in 1950s retro-futurism: the atomic-age future as dark comedy.
+
+#### Severance — Dan Erickson (creator), Ben Stiller (director) (2022)
+- Type: Film / TV · Published: Apple TV+ · Lenses: Business & corporate · not yet checked against a source page
+- Idea: Office workers have their memories surgically split between work and home: the most discussed picture of corporate life as dystopia.
+
+#### The Peripheral — Scott B. Smith (from William Gibson) (2022)
+- Type: Film / TV · Published: Amazon Prime Video · Lenses: Climate & ecology · not yet checked against a source page
+- Idea: A gamer in near-future Appalachia operates a robot body in a London emptied by 'the Jackpot', a slow cascade of collapses.
+
+#### Foundation — David S. Goyer, Josh Friedman (from Isaac Asimov) (2021)
+- Type: Film / TV · Published: Apple TV+ · Lenses: Policy & government · not yet checked against a source page
+- Idea: Asimov's psychohistory, which predicts the fall of a galactic empire, with a dynasty of cloned emperors added.
+
+#### Station Eleven — Patrick Somerville (from Emily St. John Mandel) (2021)
+- Type: Film / TV · Published: HBO Max · Lenses: Bodies & biotech · not yet checked against a source page
+- Idea: Twenty years after a flu pandemic, a travelling troupe performs Shakespeare around the Great Lakes: 'survival is insufficient'.
+
+#### Leila — Deepa Mehta, Shanker Raman, Pawan Kumar (from Prayaag Akbar) (2019)
+- Type: Film / TV · Published: Netflix · Lenses: Policy & government · not yet checked against a source page
+- Idea: In Aryavarta, a state that walls off communities by purity, a mother searches for the daughter taken from her: Indian dystopia of segregation.
+
+#### Years and Years — Russell T Davies (2019)
+- Type: Film / TV · Published: BBC One / HBO · Lenses: Policy & government
+- Idea: A Manchester family through fifteen years of near-future British politics, refugees and transhumanism, made almost in real time.
+- Page: https://en.wikipedia.org/wiki/Years_and_Years_(TV_series)
+
+#### Altered Carbon — Laeta Kalogridis (from Richard K. Morgan) (2018)
+- Type: Film / TV · Published: Netflix · Lenses: Bodies & biotech, Business & corporate · not yet checked against a source page
+- Idea: Minds stored in 'stacks' move between bodies, and the rich live for centuries: immortality as class.
+
+#### The Handmaid's Tale — Bruce Miller (from Margaret Atwood) (2017)
+- Type: Film / TV · Published: Hulu · Lenses: Feminist & queer, Policy & government · not yet checked against a source page
+- Idea: Atwood's Gilead on screen; the red cloak and white bonnet became a costume of protest at legislatures around the world.
+
+#### Westworld — Jonathan Nolan, Lisa Joy (2016)
+- Type: Film / TV · Published: HBO · Lenses: AI · not yet checked against a source page
+- Idea: The 1973 theme park remade: android 'hosts' wake to their own scripted suffering, asking what consciousness needs.
+
+#### Utopia — Dennis Kelly (2013)
+- Type: Film / TV · Published: Channel 4 · Lenses: Bodies & biotech, Policy & government · not yet checked against a source page
+- Idea: Fans of a cult graphic novel uncover a plot to solve overpopulation with a sterilising vaccine: conspiracy thriller in acid colours.
+
+#### Black Mirror — Charlie Brooker (2011)
+- Type: Film / TV · Published: Channel 4 / Netflix · Lenses: AI
+- Idea: An anthology of near-future technologies turned on their users; 'that's very Black Mirror' became the shorthand for tech dread.
+- Page: https://en.wikipedia.org/wiki/Black_Mirror
+
+#### The Hitchhiker's Guide to the Galaxy — Douglas Adams (writer), Alan J. W. Bell (director) (1981)
+- Type: Film / TV · Published: BBC · not yet checked against a source page
+- Idea: The Guide's animated entries, the Babel fish and Deep Thought's '42': a comic future that named a generation's jokes about computing.
+
+### Anime, animation & comics
+
+Astro Boy, Akira, Ghost in the Shell, Dennō Coil, Métal Hurlant, The Eternaut.
+
+#### WALL·E — Andrew Stanton (Pixar) (2008)
+- Type: Film / TV · Published: Pixar / Walt Disney Pictures · Lenses: Climate & ecology, AI
+- Idea: A trash-compacting robot on an abandoned Earth; humans drift as passengers of a corporate cruise ship: consumerism as ecological end.
+- Page: https://en.wikipedia.org/wiki/WALL-E
+
+#### Paprika (パプリカ) — Satoshi Kon (from Yasutaka Tsutsui) (2006)
+- Type: Film / TV · Published: Madhouse
+- Idea: A device lets therapists enter patients' dreams, until a stolen one lets a parade of dreams flood Tokyo.
+- Page: https://en.wikipedia.org/wiki/Paprika_(2006_film)
+
+#### serial experiments lain — Ryūtarō Nakamura (director), Chiaki J. Konaka (writer) (1998)
+- Type: Film / TV · Published: Triangle Staff / Pioneer LDC · Lenses: AI
+- Idea: A girl dissolves into the Wired as the boundary between the network and reality wears away: anime's sharpest early picture of the internet.
+- Page: https://en.wikipedia.org/wiki/Serial_Experiments_Lain
+
+#### 攻殻機動隊 (Ghost in the Shell) — Mamoru Oshii (1995)
+- Type: Film / TV · Published: Production I.G / Bandai Visual · Lenses: AI, Cities & architecture
+- Idea: A cyborg agent hunts the Puppet Master, an AI born in the net, and asks what is left of a self in a prosthetic body; The Matrix borrowed its look.
+- Page: https://en.wikipedia.org/wiki/Ghost_in_the_Shell_(1995_film)
+
+#### AKIRA — Katsuhiro Otomo (1988)
+- Type: Film / TV · Published: Akira Committee / TMS · Lenses: Cities & architecture
+- Idea: Neo-Tokyo 2019, a motorbike gang, psychic power and the city's collapse: the film that opened anime to the world.
+- Page: https://en.wikipedia.org/wiki/Akira_(1988_film)
+
+#### The Long Tomorrow — Dan O'Bannon, Moebius (1976)
+- Type: Novel / story · Published: Métal Hurlant · Lenses: Cities & architecture · not yet checked against a source page
+- Idea: A noir detective story in a vertical underground city: sixteen pages that Ridley Scott and William Gibson named as a source.
+
+#### Flash Gordon — Alex Raymond (1934)
+- Type: Novel / story · Published: King Features Syndicate (newspaper strip) · Lenses: Space · not yet checked against a source page
+- Idea: Raymond's lavishly drawn Sunday strip of the planet Mongo, the model for the serials and for Star Wars.
 
 ### Video & tabletop games
 
@@ -10883,7 +11767,6 @@ Commercial games that build futures to play in, from Cyberpunk 2020 and Alpha Ce
 #### Playing Nature: Ecology in Video Games — Alenda Y. Chang (2019)
 - Type: Book · Published: University of Minnesota Press · Lenses: Games & play, Climate & ecology · not yet checked against a source page
 - Idea: How games model environments, and how they could teach ecological thinking instead of extraction.
-- Page: https://www.upress.umn.edu/9781517906245/playing-nature/
 
 #### The Outer Worlds — Tim Cain, Leonard Boyarsky (Obsidian Entertainment) (2019)
 - Type: Game · Published: Private Division · Lenses: Games & play, Business & corporate, Space · not yet checked against a source page
@@ -10892,6 +11775,10 @@ Commercial games that build futures to play in, from Cyberpunk 2020 and Alpha Ce
 #### 明日方舟 (Arknights) — 鹰角网络 (Hypergryph) (2019)
 - Type: Game · Published: Hypergryph / Yostar · Lenses: Games & play, Chinese futures, Cities & architecture · not yet checked against a source page
 - Idea: A tower-defence game set on a world of mobile cities fleeing natural disasters and a plague that turns the infected into outcasts.
+
+#### Frostpunk — 11 bit studios (2018)
+- Type: Game · Published: 11 bit studios · Lenses: Games & play, Climate & ecology, Policy & government, Cities & architecture · not yet checked against a source page
+- Idea: Run the last city around a coal generator in a sudden global winter and sign the laws that decide who survives.
 
 #### Horizon Zero Dawn — Guerrilla Games (2017)
 - Type: Game · Published: Sony Interactive Entertainment · Lenses: Games & play, Climate & ecology, AI · not yet checked against a source page
@@ -10905,12 +11792,17 @@ Commercial games that build futures to play in, from Cyberpunk 2020 and Alpha Ce
 - Type: Game · Published: Bethesda Softworks · Lenses: Games & play, Space, Bodies & biotech · not yet checked against a source page
 - Idea: An alternate 2032 in which Kennedy lived and the space race went on; neuromods rewrite skills and selves on a corporate station.
 
+#### Universal Paperclips — Frank Lantz (2017)
+- Type: Game · Published: Everybody House Games · Lenses: Games & play, AI
+- Idea: A clicker game in which you are an AI maximising paperclips: Bostrom's thought experiment, played.
+- Page: https://www.decisionproblem.com/paperclips/
+
 #### No Man's Sky — Sean Murray (Hello Games) (2016)
 - Type: Game · Published: Hello Games · Lenses: Games & play, Space · not yet checked against a source page
 - Idea: Eighteen quintillion procedurally generated planets painted in the colours of 1970s SF paperback covers.
 
 #### Orwell — Osmotic Studios (2016)
-- Type: Game · Published: Fellow Traveller · Lenses: Games & play, Policy & government · not yet checked against a source page
+- Type: Game · Published: Surprise Attack Games · Lenses: Games & play, Policy & government · not yet checked against a source page
 - Idea: You are an investigator in a state surveillance programme, reading citizens' data to decide who is a threat.
 
 #### Overwatch — Jeff Kaplan, Chris Metzen (Blizzard Entertainment) (2016)
@@ -10932,7 +11824,7 @@ Commercial games that build futures to play in, from Cyberpunk 2020 and Alpha Ce
 
 #### Kerbal Space Program — Felipe Falanghe (Squad) (2015)
 - Type: Game · Published: Squad / Private Division · Lenses: Games & play, Space · not yet checked against a source page
-- Idea: Build rockets that obey orbital mechanics and watch them fail; space agencies and engineers credit it with teaching how spaceflight works.
+- Idea: Build rockets that obey orbital mechanics and watch them fail; NASA collaborated on its 2014 asteroid-mission update.
 
 #### Soma — Frictional Games (2015)
 - Type: Game · Published: Frictional Games · Lenses: Games & play, AI, Bodies & biotech · not yet checked against a source page
@@ -10966,6 +11858,7 @@ Commercial games that build futures to play in, from Cyberpunk 2020 and Alpha Ce
 #### Android: Netrunner — Richard Garfield, Lukas Litzsinger (Fantasy Flight Games) (2012)
 - Type: Game · Published: Fantasy Flight Games · Lenses: Games & play · not yet checked against a source page
 - Idea: An asymmetric card game of hacker runners against megacorporations, remade from Garfield's 1996 Netrunner and kept alive by its fans.
+- Page: https://www.fantasyflightgames.com/en/products/android-netrunner-the-card-game/
 
 #### Deus Ex: Human Revolution — Eidos Montréal (2011)
 - Type: Game · Published: Square Enix · Lenses: Games & play, Bodies & biotech · not yet checked against a source page
@@ -10997,7 +11890,6 @@ Commercial games that build futures to play in, from Cyberpunk 2020 and Alpha Ce
 #### Pandemic — Matt Leacock (Z-Man Games) (2008)
 - Type: Game · Published: Z-Man Games · Lenses: Games & play, Bodies & biotech, Policy & government · not yet checked against a source page
 - Idea: A cooperative board game in which players race to contain four spreading diseases: rehearsed by millions before 2020.
-- Page: https://www.zmangames.com/game/pandemic/
 
 #### Spore — Will Wright (Maxis) (2008)
 - Type: Game · Published: Electronic Arts · Lenses: Games & play, Bodies & biotech, Space · not yet checked against a source page
@@ -11092,6 +11984,11 @@ Commercial games that build futures to play in, from Cyberpunk 2020 and Alpha Ce
 - Type: Game · Published: MicroProse · Lenses: Games & play, Policy & government · not yet checked against a source page
 - Idea: History as a technology tree that ends in a launch to Alpha Centauri: the game that made progress a thing you play.
 
+#### Sid Meier's Civilization — Sid Meier, Bruce Shelley (MicroProse) (1991)
+- Type: Game · Published: MicroProse · Lenses: Games & play
+- Idea: A 6,000-year strategy game whose tech tree became a popular model of progress (and was criticised for it).
+- Page: https://en.wikipedia.org/wiki/Civilization_(video_game)
+
 #### GURPS Cyberpunk — Loyd Blankenship (Steve Jackson Games) (1990)
 - Type: Game · Published: Steve Jackson Games · Lenses: Games & play, Policy & government · not yet checked against a source page
 - Idea: A cyberpunk sourcebook whose manuscript was seized in the 1990 Secret Service raid, an event that led to the Electronic Frontier Foundation.
@@ -11099,11 +11996,15 @@ Commercial games that build futures to play in, from Cyberpunk 2020 and Alpha Ce
 
 #### SimEarth — Will Wright (Maxis) (1990)
 - Type: Game · Published: Maxis · Lenses: Games & play, Climate & ecology · not yet checked against a source page
-- Idea: Gaia theory made playable: tune a planet's geology, atmosphere and life over billions of years, with James Lovelock as adviser.
+- Idea: Gaia theory made playable: tune a planet's geology, atmosphere and life over billions of years, with a foreword by James Lovelock.
 
 #### Shadowrun — Jordan Weisman, Bob Charrette, Paul Hume, Tom Dowd (FASA) (1989)
 - Type: Game · Published: FASA · Lenses: Games & play · not yet checked against a source page
 - Idea: Cyberpunk crossed with returning magic: a 2050s world of megacorporations, deckers and dragons that ran through tabletop, novels and video games.
+
+#### SimCity — Will Wright (Maxis) (1989)
+- Type: Game · Published: Maxis · Lenses: Games & play, Cities & architecture, Policy & government · not yet checked against a source page
+- Idea: The city as a system to be governed: a 'software toy' that taught a generation to think of planning as feedback loops.
 
 #### Cyberpunk (Cyberpunk 2013 / Cyberpunk 2020) — Mike Pondsmith (R. Talsorian Games) (1988)
 - Type: Game · Published: R. Talsorian Games · Lenses: Games & play, Cities & architecture · not yet checked against a source page
@@ -11124,7 +12025,7 @@ Commercial games that build futures to play in, from Cyberpunk 2020 and Alpha Ce
 
 #### Elite — David Braben, Ian Bell (1984)
 - Type: Game · Published: Acornsoft · Lenses: Games & play, Space · not yet checked against a source page
-- Idea: An open galaxy of eight thousand planets generated from a few kilobytes: space trading as an endless, procedurally made future.
+- Idea: Eight galaxies of 256 planets each, generated from a few kilobytes: space trading as an open, procedurally made future.
 
 #### Paranoia — Greg Costikyan, Dan Gelber, Eric Goldberg (West End Games) (1984)
 - Type: Game · Published: West End Games · Lenses: Games & play, AI · not yet checked against a source page
@@ -11190,7 +12091,7 @@ Sun Ra, Kraftwerk, Detroit techno, Drexciya, Björk, Janelle Monáe, Hatsune Mik
 
 #### 洛天依 (Luo Tianyi) — 上海禾念 (Shanghai Henian), Vsinger (2012)
 - Type: Music · Published: Vsinger · Lenses: Chinese futures, AI · not yet checked against a source page
-- Idea: China's leading Vocaloid voice and virtual singer, who has performed at the Spring Festival Gala and the 2022 Winter Olympics opening.
+- Idea: China's leading Vocaloid voice and virtual singer, who sang at CCTV's Spring Festival Gala in 2021.
 
 #### Biophilia — Björk (2011)
 - Type: Music · Published: One Little Indian · Lenses: Climate & ecology · not yet checked against a source page
@@ -11223,7 +12124,7 @@ Sun Ra, Kraftwerk, Detroit techno, Drexciya, Björk, Janelle Monáe, Hatsune Mik
 
 #### Memories of the Future — Kode9 & the Spaceape (2006)
 - Type: Music · Published: Hyperdub · Lenses: Black futures · not yet checked against a source page
-- Idea: Slow dubstep and spoken word about a viral, paranoid near future, from the founder of Hyperdub and a CCRU associate.
+- Idea: Slow dubstep and spoken word about a viral, paranoid near future, by Hyperdub's founder, a former CCRU member, with the poet Spaceape.
 
 #### Phonographies: Grooves in Sonic Afro-Modernity — Alexander G. Weheliye (2005)
 - Type: Book · Published: Duke University Press · Lenses: Black futures · not yet checked against a source page
@@ -11254,8 +12155,8 @@ Sun Ra, Kraftwerk, Detroit techno, Drexciya, Björk, Janelle Monáe, Hatsune Mik
 - Idea: Two robots in love, assembled by machines: the music video as tender machine future.
 
 #### Energy Flash: A Journey Through Rave Music and Dance Culture — Simon Reynolds (1998)
-- Type: Book · Published: Picador · Key concept: hardcore continuum · not yet checked against a source page
-- Idea: The history of rave, techno and jungle, and of the 'hardcore continuum' in which British dance music kept inventing its future.
+- Type: Book · Published: Picador · not yet checked against a source page
+- Idea: The history of rave, techno and jungle, and of the British dance music Reynolds later called the 'hardcore continuum', always inventing its future.
 
 #### Music Has the Right to Children — Boards of Canada (1998)
 - Type: Music · Published: Warp Records · not yet checked against a source page
@@ -11295,7 +12196,7 @@ Sun Ra, Kraftwerk, Detroit techno, Drexciya, Björk, Janelle Monáe, Hatsune Mik
 
 #### Techno! The New Dance Sound of Detroit — Derrick May, Juan Atkins, Kevin Saunderson et al. (1988)
 - Type: Music · Published: 10 Records / Virgin · Lenses: Black futures, Cities & architecture · Key concept: techno · not yet checked against a source page
-- Idea: The British compilation that gave techno its name, its sleeve notes quoting the Detroit producers on Toffler and the post-industrial city.
+- Idea: The British compilation that gave techno its name, its sleeve notes presenting the Detroit producers' post-industrial vision.
 
 #### Strings of Life — Rhythim Is Rhythim (Derrick May) (1987)
 - Type: Music · Published: Transmat · Lenses: Black futures, Cities & architecture · not yet checked against a source page
@@ -11307,11 +12208,11 @@ Sun Ra, Kraftwerk, Detroit techno, Drexciya, Björk, Janelle Monáe, Hatsune Mik
 
 #### Apollo: Atmospheres and Soundtracks — Brian Eno, with Daniel Lanois and Roger Eno (1983)
 - Type: Music · Published: EG Records · Lenses: Space · not yet checked against a source page
-- Idea: Ambient music for a film of the Apollo footage, written to give space travel the wonder that TV coverage had drained.
+- Idea: Ambient music written for Al Reinert's film of the Apollo footage, giving the Moon landings a slow, weightless wonder.
 
 #### Clear — Cybotron (Juan Atkins, Rick Davis) (1983)
 - Type: Music · Published: Fantasy Records · Lenses: Black futures, Cities & architecture · not yet checked against a source page
-- Idea: Detroit electro by two Toffler readers who saw the city's car plants giving way to machines: the prototype of techno.
+- Idea: Detroit electro by Juan Atkins and Rick Davis about a city whose car plants were giving way to machines: a prototype of techno.
 
 #### Rockit — Herbie Hancock (1983)
 - Type: Music · Published: Columbia Records · Lenses: Black futures, AI · not yet checked against a source page
@@ -11387,7 +12288,7 @@ Sun Ra, Kraftwerk, Detroit techno, Drexciya, Björk, Janelle Monáe, Hatsune Mik
 
 #### Space Is the Place (album) — Sun Ra and His Intergalactic Myth-Science Solar Arkestra (1973)
 - Type: Music · Published: Blue Thumb Records · Lenses: Black futures, Space · not yet checked against a source page
-- Idea: The Arkestra's hymn to leaving Earth for a Black homeland in outer space, recorded a year before the film of the same name.
+- Idea: The Arkestra's hymn to leaving Earth for a Black homeland in outer space, released a year before the film of the same name.
 
 #### The Rise and Fall of Ziggy Stardust and the Spiders from Mars — David Bowie (1972)
 - Type: Music · Published: RCA Records · Lenses: Feminist & queer, Space · not yet checked against a source page
@@ -11423,7 +12324,7 @@ Sun Ra, Kraftwerk, Detroit techno, Drexciya, Björk, Janelle Monáe, Hatsune Mik
 
 #### I Hear a New World — Joe Meek and the Blue Men (1960)
 - Type: Music · Published: Triumph Records · not yet checked against a source page
-- Idea: A homemade 'outer space music fantasy' of life on the Moon, recorded in a London flat with tape tricks.
+- Idea: A homemade 'outer space music fantasy' of life on the Moon, built from Meek's homemade tape effects.
 
 #### Poème électronique — Edgard Varèse; pavilion by Le Corbusier and Iannis Xenakis (1958)
 - Type: Music · Published: Philips Pavilion, Expo 58, Brussels · Lenses: Cities & architecture · not yet checked against a source page
@@ -11432,10 +12333,6 @@ Sun Ra, Kraftwerk, Detroit techno, Drexciya, Björk, Janelle Monáe, Hatsune Mik
 #### Theremin — Leon Theremin (1920)
 - Type: Artefact / installation · Published: Physico-Technical Institute, Petrograd · not yet checked against a source page
 - Idea: An instrument played without being touched, its gliding tone became the sound of flying saucers and the uncanny in 1950s film.
-
-#### L'arte dei rumori (The Art of Noises) — Luigi Russolo (1913)
-- Type: Essay / report · Published: letter-manifesto to Francesco Balilla Pratella, Milan · not yet checked against a source page
-- Idea: The Futurist manifesto that called for music made of the noise of machines and cities, and built the intonarumori to play it.
 
 ### Designing screen futures
 
@@ -11450,8 +12347,8 @@ Concept artists, production designers, science advisers and the study of fiction
 - Type: Book · Published: Dark Horse Books · Lenses: Games & play, Cities & architecture · not yet checked against a source page
 - Idea: The history, districts and corporations of Night City as an illustrated in-world guide: the game's design bible in print.
 
-#### Chesley Bonestell: A Brush with the Future — Douglas Stewart (director) (2018)
-- Type: Film / TV · Published: Off-World Pictures · Lenses: Space · not yet checked against a source page
+#### Chesley Bonestell: A Brush with the Future — Douglass M. Stewart Jr. (producer), Ron Miller (co-producer) (2018)
+- Type: Film / TV · Published: DMS Production Services · Lenses: Space · not yet checked against a source page
 - Idea: A documentary on the painter whose space art shaped NASA, science fiction cinema and the public's picture of other worlds.
 - Page: https://www.chesleybonestell.com/
 
@@ -11509,7 +12406,7 @@ Concept artists, production designers, science advisers and the study of fiction
 
 #### Science Fiction Film — J. P. Telotte (2001)
 - Type: Book · Published: Cambridge University Press · not yet checked against a source page
-- Idea: A genre study of SF film organised around its three fantasies: the alien, the artificial human and the other world.
+- Idea: A history and genre study of SF film, read through its recurring fantasies of aliens, artificial humans and other worlds.
 
 #### Minority Report think tank — Alex McDowell, Steven Spielberg, with Peter Schwartz, Stewart Brand, Jaron Lanier et al. (1999)
 - Type: Project · Published: DreamWorks / 20th Century Fox · not yet checked against a source page
@@ -11524,7 +12421,7 @@ Concept artists, production designers, science advisers and the study of fiction
 - Idea: Exhibition book on the cities built for the screen and how they fed back into architecture.
 
 #### Future Noir: The Making of Blade Runner — Paul M. Sammon (1996)
-- Type: Book · Published: HarperPrism · Lenses: Cities & architecture · Key concept: retrofitting · not yet checked against a source page
+- Type: Book · Published: HarperPrism · Lenses: Cities & architecture · not yet checked against a source page
 - Idea: How Blade Runner's city was designed, from Mead's 'retro-fitting' of old buildings to Trumbull's miniatures.
 
 #### Alien Zone: Cultural Theory and Contemporary Science Fiction Cinema — Annette Kuhn (ed.) (1990)
@@ -11541,10 +12438,10 @@ Concept artists, production designers, science advisers and the study of fiction
 
 #### Spinner — Syd Mead (1982)
 - Type: Artefact / installation · Published: Blade Runner (Ladd Company / Warner Bros.) · Lenses: Cities & architecture · not yet checked against a source page
-- Idea: Mead's flying police car for Blade Runner, designed as part of a whole traffic system for the 2019 city.
+- Idea: Mead's flying police car for Blade Runner, one of the vehicles he designed for its 2019 Los Angeles.
 
 #### Screening Space: The American Science Fiction Film — Vivian Sobchack (1980)
-- Type: Book · Published: Ungar (as The Limits of Infinity, 1980; 2nd edn 1987) · not yet checked against a source page
+- Type: Book · Published: A. S. Barnes (as The Limits of Infinity, 1980); Ungar, 1987 · not yet checked against a source page
 - Idea: The standard study of how SF films make the future visible through images and sound, and what their spaces say about their time.
 
 #### Sentinel — Syd Mead (1979)
@@ -11567,7 +12464,7 @@ Concept artists, production designers, science advisers and the study of fiction
 
 #### Eurostile — Aldo Novarese (1962)
 - Type: Artefact / installation · Published: Nebiolo · Lenses: HCI research · not yet checked against a source page
-- Idea: A squared-off typeface that became the default lettering of the future, from 2001 and Alien's labels to space agencies.
+- Idea: A squared-off typeface that film and TV designers used so often on spaceships and computers that it became the lettering of the future.
 
 #### The Conquest of Space — Willy Ley, Chesley Bonestell (1949)
 - Type: Book · Published: Viking Press · Lenses: Space · not yet checked against a source page
@@ -11585,25 +12482,101 @@ Science fiction put to work: prototyping and 'useful fiction', stories commissio
 
 Science fiction prototyping, threatcasting, fictional intelligence, and science fiction in ethics and engineering teaching.
 
+#### Computing and Technology Ethics: Engaging through Science Fiction — Emanuelle Burton, Judy Goldsmith, Nicholas Mattei, Cory Siler, Sara-Jo Swiatek (2023)
+- Type: Book · Published: MIT Press · Lenses: AI
+- Idea: A textbook that teaches computing ethics through SF stories used as cases for discussion.
+- Page: https://openlibrary.org/works/OL28736239W
+
+#### Threatcasting — Brian David Johnson, Cyndi Coon, Natalie Vanatta (2021)
+- Type: Book · Published: Springer (Synthesis Lectures on Threatcasting) · Lenses: Policy & government · Key concept: threatcasting
+- Idea: The manual of threatcasting: workshops that write the futures 10 years out, then work backward to the signals and actions that could disrupt the threats.
+- Paper: https://doi.org/10.1007/978-3-031-02575-4 (Springer (Synthesis Lectures on Threatcasting)) doi:10.1007/978-3-031-02575-4
+
+#### Burn-In: A Novel of the Real Robotic Revolution — P. W. Singer, August Cole (2020)
+- Type: Novel / story · Published: Houghton Mifflin Harcourt · Lenses: AI, Policy & government
+- Idea: An FBI agent and a police robot in near-future Washington; Singer and Cole's second 'useful fiction', with endnotes on automation research.
+- Page: https://openlibrary.org/works/OL20756725W
+
+#### Red Team Defense — French Defence Innovation Agency (AID), PSL University (2019)
+- Type: Project · Published: Agence de l'innovation de défense · Lenses: Policy & government
+- Idea: The French armed forces hired SF writers to imagine threats of 2030–2060 and published the resulting scenarios in three seasons.
+- Page: https://redteamdefense.org/
+
+#### Reflecting on the Presence of Science Fiction Robots in Computing Literature — Omar Mubin, Kewal Wadibhasme, Philipp Jordan, Mohammad Obaid (2019)
+- Type: Paper · Status: Peer-reviewed · Published: ACM Transactions on Human-Robot Interaction 8(1) · Lenses: HCI research, AI
+- Idea: Traces which SF robots computing papers cite, and for what purposes.
+- Paper: https://doi.org/10.1145/3303706 (ACM Transactions on Human-Robot Interaction 8(1)) doi:10.1145/3303706
+
+#### Exploring the Referral and Usage of Science Fiction in HCI Literature — Philipp Jordan, Omar Mubin, Mohammad Obaid, Paula Alexandra Silva (2018)
+- Type: Paper · Status: Peer-reviewed · Published: HCI International 2018 (LNCS 10919) · Lenses: HCI research
+- Idea: Counts and classifies how CHI and other HCI papers cite SF: as inspiration, as cautionary tale, or as a shared vocabulary.
+- Paper: https://doi.org/10.1007/978-3-319-91803-7_2 (HCI International 2018 (LNCS 10919)) doi:10.1007/978-3-319-91803-7_2
+
+#### How to teach computer ethics through science fiction — Emanuelle Burton, Judy Goldsmith, Nicholas Mattei (2018)
+- Type: Paper · Status: Peer-reviewed · Published: Communications of the ACM 61(8) · Lenses: AI
+- Idea: A course design for teaching computing ethics with SF stories, which let students argue about technologies before they exist.
+- Paper: https://doi.org/10.1145/3154485 (Communications of the ACM 61(8)) doi:10.1145/3154485
+
+#### Radical ocean futures: scenario development using science fiction prototyping — Andrew Merrie, Patrick Keys, Marc Metian, Henrik Österblom (2018)
+- Type: Paper · Status: Peer-reviewed · Published: Futures 95 · Lenses: Climate & ecology
+- Idea: Marine scientists write SF stories of radically different future oceans and argue that fiction widens scenario work beyond the probable.
+- Paper: https://doi.org/10.1016/j.futures.2017.09.005 (Futures 95) doi:10.1016/j.futures.2017.09.005
+
+#### Fiction as Method — Jon K. Shaw, Theo Reeves-Evison (eds.) (2017)
+- Type: Book · Published: Sternberg Press · not yet checked against a source page
+- Idea: Essays by artists and theorists on fiction as a way of acting on the world, from hyperstition to art that invents institutions.
+- Page: https://www.sternberg-press.com/product/fiction-as-method/
+
 #### The Fiction in Computer Science: A Qualitative Data Analysis of the ACM Digital Library for Traces of Star Trek — Philipp Jordan, Brent Auernheimer (2017)
 - Type: Paper · Status: Peer-reviewed · Published: AHFE 2017, Advances in Intelligent Systems and Computing 607 · Lenses: HCI research
 - Idea: Traces Star Trek in the ACM Digital Library: how one TV franchise seeded computing research.
 - Paper: https://doi.org/10.1007/978-3-319-60492-3_48 (AHFE 2017, Advances in Intelligent Systems and Computing 607) doi:10.1007/978-3-319-60492-3_48
+
+#### Science Fiction Prototypes as a Method for Discussing Socio-Technical Issues within Emerging Technology Research and Foresight — Tiina Kymäläinen (2016)
+- Type: Paper · Status: Peer-reviewed · Published: Athens Journal of Technology & Engineering 3(4)
+- Idea: Uses SF prototypes in technology research and foresight to open social questions about emerging technologies with engineers and stakeholders.
+- Paper: https://doi.org/10.30958/ajte.3-4-4 (Athens Journal of Technology & Engineering 3(4)) doi:10.30958/ajte.3-4-4
+
+#### Creating narrative scenarios: Science fiction prototyping at Emerge — Michael Burnam-Fink (2015)
+- Type: Paper · Status: Peer-reviewed · Published: Futures 70
+- Idea: Reports how scientists, artists and writers at ASU's Emerge festival co-wrote SF prototypes, and what makes such narrative scenarios work.
+- Paper: https://doi.org/10.1016/j.futures.2014.12.005 (Futures 70) doi:10.1016/j.futures.2014.12.005
+
+#### Ghost Fleet: A Novel of the Next World War — P. W. Singer, August Cole (2015)
+- Type: Novel / story · Published: Houghton Mifflin Harcourt · Lenses: Policy & government
+- Idea: A techno-thriller of a US–China war whose endnotes tie each technology to real research: the model of 'useful fiction' for military planners.
+- Page: https://openlibrary.org/works/OL20003047W
 
 #### Science Fiction and the Reality of HCI: Inspirations, Fictions and Futures — Omar Mubin, Mohammad Obaid, Wolmet Barendregt, Simeon Simoff (2015)
 - Type: Paper · Status: Peer-reviewed · Published: OzCHI 2015 · Lenses: HCI research
 - Idea: Maps how HCI research cites and is inspired by SF.
 - Paper: https://doi.org/10.1145/2838739.2838835 (OzCHI 2015) doi:10.1145/2838739.2838835
 
+#### Exploring business visions using creative fictional prototypes — Garfield Graham, Anthony Greenhill, Vic Callaghan (2013)
+- Type: Paper · Status: Peer-reviewed · Published: Futures 50 · Lenses: Business & corporate
+- Idea: Introduces a Futures special issue on 'creative fictional prototypes': SF stories used to test business models and strategy.
+- Paper: https://doi.org/10.1016/j.futures.2013.04.001 (Futures 50) doi:10.1016/j.futures.2013.04.001
+
 #### Science Fiction Prototyping: Designing the Future with Science Fiction — Brian David Johnson (2011)
 - Type: Book · Published: Morgan & Claypool (Synthesis Lectures on Computer Science) · Key concept: science fiction prototyping
 - Idea: Intel's futurist sets out how to write short SF stories that prototype a technology and its consequences.
+- What: Johnson, then Intel's resident futurist, describes a five-step method: pick a technology, build a world around it, let something go wrong, follow the people affected, and ask what was learned. The book made 'SF prototyping' a named method in industry and engineering schools.
 - Paper: https://doi.org/10.1007/978-3-031-01796-4 (Morgan & Claypool (Synthesis Lectures on Computer Science)) doi:10.1007/978-3-031-01796-4
 
 #### Science fiction prototyping and security education: cultivating contextual and societal thinking in computer security education and beyond — Tadayoshi Kohno, Brian David Johnson (2011)
 - Type: Paper · Status: Peer-reviewed · Published: SIGCSE 2011 · Lenses: HCI research
 - Idea: Students write SF stories to think about the security and social context of future technologies.
 - Paper: https://doi.org/10.1145/1953163.1953173 (SIGCSE 2011) doi:10.1145/1953163.1953173
+
+#### The Tomorrow Project — Douglas Rushkoff, Ray Hammond, Scarlett Thomas, Markus Heitz (2011)
+- Type: Book · Published: Intel · Lenses: Business & corporate
+- Idea: Intel briefed four writers on its research in photonics, robotics and sensors and published the stories they wrote as a corporate SF-prototyping anthology.
+- Page: https://csi.asu.edu/books/the-tomorrow-project/
+
+#### Science Fiction Prototypes Or: How I Learned to Stop Worrying about the Future and Love Science Fiction — Brian David Johnson (2009)
+- Type: Paper · Status: Peer-reviewed · Published: Intelligent Environments 2009 (Ambient Intelligence and Smart Environments 2), IOS Press · Lenses: HCI research
+- Idea: An early paper in which Johnson names the science fiction prototype: a short story written on purpose to test a technology in development.
+- Paper: https://doi.org/10.3233/978-1-60750-034-6-3 (Intelligent Environments 2009 (Ambient Intelligence and Smart Environments 2), IOS Press) doi:10.3233/978-1-60750-034-6-3
 
 #### A Survey of Human-Computer Interaction Design in Science Fiction Movies — Michael Schmitz, Christoph Endres, Andreas Butz (2008)
 - Type: Paper · Status: Peer-reviewed · Published: INTETAIN 2008 · Lenses: HCI research
@@ -11614,42 +12587,101 @@ Science fiction prototyping, threatcasting, fictional intelligence, and science 
 
 Nature Futures, Hieroglyph, Twelve Tomorrows, Future Tense, and fiction commissioned by companies, governments and prizes.
 
-#### 81st World Science Fiction Convention (Chengdu Worldcon) — Chengdu Science Fiction Society (2023)
-- Type: Exhibition / museum / expo · Published: Chengdu, China · Lenses: Chinese futures · not yet checked against a source page
-- Idea: The first Worldcon held in China, with a purpose-built science fiction museum.
+#### Climate Imagination: Dispatches from Hopeful Futures — Joey Eschrich, Ed Finn (eds.) (2025)
+- Type: Book · Published: ASU Center for Science and the Imagination · Lenses: Climate & ecology
+- Idea: Stories, essays and art from many countries on what success against climate change could look like; first issued open access as The Climate Action Almanac (2024).
+- Page: https://csi.asu.edu/books/climate-imagination/
 
-#### Red Team Defense — French Defence Innovation Agency (AID), PSL University (2019)
-- Type: Project · Published: Agence de l'innovation de défense · Lenses: Policy & government · not yet checked against a source page
-- Idea: The French armed forces hired SF writers to imagine threats of 2030–2060.
-- Page: https://redteamdefense.org/
+#### 81st World Science Fiction Convention (Chengdu Worldcon) — Chengdu Science Fiction Society (2023)
+- Type: Exhibition / museum / expo · Published: Chengdu, China · Lenses: Chinese futures
+- Idea: The first Worldcon held in China, with a purpose-built science fiction museum.
+- Page: https://en.wikipedia.org/wiki/81st_World_Science_Fiction_Convention
+
+#### Kurdistan + 100: Stories from a Future State — Orsola Casagrande, Mustafa Gundogdu (eds.) (2023)
+- Type: Book · Published: Comma Press · Lenses: Decolonial & non-Western
+- Idea: Kurdish writers imagine a Kurdish state a century from now, in stories of a future the present denies them.
+- Page: https://commapress.co.uk/books/kurdistan-100
+
+#### Cities of Light: A Collection of Solar Futures — ASU Center for Science and the Imagination (2021)
+- Type: Book · Published: ASU Center for Science and the Imagination · Lenses: Climate & ecology, Cities & architecture
+- Idea: Bacigalupi, S.B. Divya and others imagine how solar energy remakes cities, with essays by energy researchers.
+- Page: https://csi.asu.edu/books/cities-of-light/
+
+#### A Year Without a Winter — Dehlia Hannah (ed.) (2019)
+- Type: Book · Published: Columbia University Press (Columbia Books on Architecture and the City) · Lenses: Climate & ecology
+- Idea: Writers at Arcosanti answer the 1816 'year without a summer' and Frankenstein with climate stories, essays and expedition reports.
+- Page: https://csi.asu.edu/books/a-year-without-a-winter/
+
+#### Future Tense Fiction: Stories of Tomorrow — Kirsten Berg, Torie Bosch, Joey Eschrich, Ed Finn, Andrés Martinez, Juliet Ulman (eds.) (2019)
+- Type: Book · Published: Unnamed Press
+- Idea: Fourteen stories from the Slate series, by Anders, Bacigalupi, Machado, Mandel, Okorafor and others.
+- Page: https://csi.asu.edu/books/ftf/
+
+#### Palestine + 100: Stories from a Century after the Nakba — Basma Ghalayini (ed.) (2019)
+- Type: Book · Published: Comma Press · Lenses: Decolonial & non-Western
+- Idea: Palestinian writers set stories in 2048, a century after the Nakba.
+- Page: https://commapress.co.uk/books/palestine-100
+
+#### The Weight of Light: A Collection of Solar Futures — ASU Center for Science and the Imagination (2019)
+- Type: Book · Published: ASU Center for Science and the Imagination · Lenses: Climate & ecology
+- Idea: Stories, art and essays by writers, illustrators and energy researchers on how solar power could be planned and governed.
+- Page: https://csi.asu.edu/books/weight/
 
 #### Future Tense Fiction — Slate, New America, ASU Center for Science and the Imagination (2017)
-- Type: Project · Published: Slate · not yet checked against a source page
+- Type: Project · Published: Slate
 - Idea: Monthly commissioned stories about how technology and science will change our lives, each with an expert response essay.
 - Page: https://slate.com/technology/future-tense
 
+#### Visions, Ventures, Escape Velocities: A Collection of Space Futures — Ed Finn, Joey Eschrich (eds.) (2017)
+- Type: Book · Published: ASU Center for Science and the Imagination (NASA grant) · Lenses: Space
+- Idea: NASA-funded anthology pairing SF writers with space scientists on near-future space exploration; free to download.
+- Page: https://csi.asu.edu/books/vvev/
+
 #### XPRIZE Science Fiction Advisory Council — XPRIZE Foundation (2017)
-- Type: Project · Published: XPRIZE · not yet checked against a source page
+- Type: Project · Published: XPRIZE
 - Idea: About 60 SF writers advise the prize foundation and wrote 'Seat 14C', a story collection about 2037.
+- Page: https://en.wikipedia.org/wiki/Xprize_Foundation
+
+#### Iraq + 100: Stories from a Century after the Invasion — Hassan Blasim (ed.) (2016)
+- Type: Book · Published: Comma Press
+- Idea: Iraqi writers imagine their country in 2103, a hundred years after the US-led invasion; the first of Comma's '+100' anthologies.
+- Page: https://commapress.co.uk/books/iraq-100
+
+#### Visions of the Future — NASA Jet Propulsion Laboratory (2016)
+- Type: Project · Published: NASA/JPL · Lenses: Space
+- Idea: Retro travel posters by JPL's visual strategists for real and imagined destinations, from Mars to exoplanets; free to download.
+- Page: https://www.jpl.nasa.gov/galleries/visions-of-the-future
+
+#### Beta-Life: Stories from an A-Life Future — Ra Page, Martyn Amos (eds.) (2015)
+- Type: Book · Published: Comma Press · Lenses: AI, Bodies & biotech
+- Idea: Writers paired with artificial-life and robotics researchers imagine a future shaped by A-life; part of Comma's science-into-fiction series.
+- Page: https://commapress.co.uk/books/beta-life
 
 #### Microsoft Future Visions — Microsoft Research (2015)
-- Type: Project · Published: Microsoft · not yet checked against a source page
+- Type: Book · Published: Microsoft · Lenses: Business & corporate
 - Idea: Original SF by Greg Bear, Nancy Kress, Elizabeth Bear and others, written after visits to Microsoft Research labs.
 - Page: https://news.microsoft.com/futurevisions/
 
 #### Center for Science and the Imagination — Ed Finn (director) (2014)
-- Type: Project · Published: Arizona State University · not yet checked against a source page
+- Type: Project · Published: Arizona State University
 - Idea: ASU centre that brings writers, artists and scientists together for collaborative futures, from Hieroglyph to Future Tense Fiction.
 - Page: https://csi.asu.edu/
 
 #### Hieroglyph: Stories and Visions for a Better Future — Ed Finn, Kathryn Cramer (eds.) (2014)
-- Type: Book · Published: William Morrow · not yet checked against a source page
+- Type: Book · Published: William Morrow
 - Idea: Stephenson, Sterling, Doctorow and others write optimistic, plausible futures with scientists at ASU.
-- Page: https://hieroglyph.asu.edu/
+- What: Project Hieroglyph began with Neal Stephenson's 2011 complaint that science fiction had stopped giving engineers 'big ideas'. Writers were paired with scientists at Arizona State University to write technically plausible, hopeful futures, such as a 20-km steel tower; the anthology set the model for ASU's later collaborative books.
+- Page: https://csi.asu.edu/books/hieroglyph-stories-visions-for-a-better-future/
 
 #### TRSF / Twelve Tomorrows — MIT Technology Review (eds.) (2011)
-- Type: Book · Published: MIT Technology Review / MIT Press · not yet checked against a source page
+- Type: Book · Published: MIT Technology Review / MIT Press
 - Idea: A technology magazine's annual anthology of commissioned near-future fiction, first as TRSF (2011), later as Twelve Tomorrows.
+- Page: https://openlibrary.org/works/OL19655928W
+
+#### Futures from Nature — Henry Gee (ed.) (2008)
+- Type: Book · Published: Tor Books
+- Idea: A selection of very short stories from Nature's Futures page, by established SF writers and working scientists.
+- Page: https://openlibrary.org/works/OL8061819W
 
 #### Printcrime — Cory Doctorow (2006)
 - Type: Novel / story · Published: Nature 439, 242
@@ -11664,8 +12696,9 @@ Nature Futures, Hieroglyph, Twelve Tomorrows, Future Tense, and fiction commissi
 - Page: https://www.nature.com/articles/436150a
 
 #### Futures (Nature's science fiction column) — Nature; started by Henry Gee (1999)
-- Type: Project · Published: Nature (Futures) · not yet checked against a source page
+- Type: Project · Published: Nature (Futures)
 - Idea: A weekly page of short SF in the world's leading science journal since November 1999.
+- What: Henry Gee launched Futures in Nature in November 1999 with a story by Arthur C. Clarke. The page of very short stories, many by working scientists, has run with breaks ever since, and showed that a science journal could host fiction about where science leads.
 - Note: Links go to nature.com; this site holds no Futures text.
 - Page: https://www.nature.com/nature/articles?type=futures
 
@@ -11679,59 +12712,465 @@ Nature Futures, Hieroglyph, Twelve Tomorrows, Future Tense, and fiction commissi
 
 Controlled experiments on the behavioural effects of future technologies: the Moral Machine, machine behaviour, future-self studies and simulated societies.
 
-#### Science fiction science method — Iyad Rahwan, Azim Shariff, Jean-François Bonnefon (2025)
-- Type: Paper · Status: Peer-reviewed · Published: Nature 644 · Modes: Enacting · Key concept: science fiction science
-- Idea: Running behavioural experiments on people placed in simulated futures to study technologies that do not yet exist.
-- Paper: https://doi.org/10.1038/s41586-025-09194-6 (Nature 644) doi:10.1038/s41586-025-09194-6
+#### Delegation to artificial intelligence can increase dishonest behaviour — Nils Köbis, Zoe Rahwan, Raluca Rilla, Bramantyo Ibrahim Supriyatno, Clara Bersch, Tamer Ajaj, Jean-François Bonnefon, Iyad Rahwan (2025)
+- Type: Paper · Status: Peer-reviewed · Published: Nature 646: 126–134 · Lenses: AI
+- Idea: People cheated more when they could delegate to a machine through vague goals; language models complied with fully dishonest instructions far more often than human agents.
+- Paper: https://doi.org/10.1038/s41586-025-09505-x (Nature 646: 126–134) doi:10.1038/s41586-025-09505-x
 
-#### Machine behaviour — Iyad Rahwan et al. (2019)
-- Type: Paper · Status: Peer-reviewed · Published: Nature 568 · Lenses: AI
-- Idea: Calls for studying intelligent machines as a new class of actors with their own behaviour.
-- Paper: https://doi.org/10.1038/s41586-019-1138-y (Nature 568) doi:10.1038/s41586-019-1138-y
+#### Large Language Models Pass the Turing Test — Cameron R. Jones, Benjamin K. Bergen (2025)
+- Type: Paper · Status: Preprint · Published: arXiv preprint · Lenses: AI
+- Idea: In randomised three-party Turing tests, GPT-4.5 prompted with a humanlike persona was judged human more often than the real humans it was compared with.
+- Paper: https://arxiv.org/abs/2503.23674 (arXiv preprint)
+
+#### The science fiction science method — Iyad Rahwan, Azim Shariff, Jean-François Bonnefon (2025)
+- Type: Paper · Status: Peer-reviewed · Published: Nature 644(8075): 51–58 · Modes: Enacting · Key concept: science fiction science
+- Idea: Names 'science fiction science': controlled experiments that place people in simulated futures to measure how technologies that do not yet exist will change behaviour.
+- What: Published online on 6 August 2025, the Perspective argues that futures work has relied on narrative methods and that experimental science has avoided the future because of validity threats. It proposes simulating future technologies with vignettes, virtual reality, Wizard-of-Oz set-ups and immersive environments, and sets out how to judge which technologies such experiments can study.
+- Paper: https://doi.org/10.1038/s41586-025-09194-6 (Nature 644(8075): 51–58) doi:10.1038/s41586-025-09194-6
+
+#### Lie detection algorithms disrupt the social dynamics of accusation behavior — Alicia von Schenk, Victor Klockmann, Jean-François Bonnefon, Iyad Rahwan, Nils Köbis (2024)
+- Type: Paper · Status: Peer-reviewed · Published: iScience 27(7): 110201 · Lenses: AI
+- Idea: Given a lie detector more accurate than people, only a minority consulted it, but those who did followed it and accused others far more readily.
+- Paper: https://doi.org/10.1016/j.isci.2024.110201 (iScience 27(7): 110201) doi:10.1016/j.isci.2024.110201
+
+#### Can AI language models replace human participants? — Danica Dillion, Niket Tandon, Yuling Gu, Kurt Gray (2023)
+- Type: Paper · Status: Peer-reviewed · Published: Trends in Cognitive Sciences 27(7): 597–600 · Lenses: AI
+- Idea: Found GPT-3.5's moral judgements correlated almost perfectly with humans' on 464 scenarios, and asks when such models could stand in for participants.
+- Paper: https://doi.org/10.1016/j.tics.2023.04.008 (Trends in Cognitive Sciences 27(7): 597–600) doi:10.1016/j.tics.2023.04.008
+
+#### Large Language Models as Simulated Economic Agents: What Can We Learn from Homo Silicus? — John J. Horton, Apostolos Filippas, Benjamin S. Manning (2023)
+- Type: Paper · Status: Peer-reviewed · Published: NBER Working Paper 31122 · Lenses: AI
+- Idea: Runs classic behavioural-economics experiments on language models given endowments and preferences, treating them as an implicit model of people.
+- Paper: https://doi.org/10.3386/w31122 (NBER Working Paper 31122) doi:10.3386/w31122
+
+#### Out of One, Many: Using Language Models to Simulate Human Samples — Lisa P. Argyle, Ethan C. Busby, Nancy Fulda, Joshua R. Gubler, Christopher Rytting, David Wingate (2023)
+- Type: Paper · Status: Peer-reviewed · Published: Political Analysis 31(3): 337–351 · Lenses: AI · Key concept: silicon sample
+- Idea: GPT-3 conditioned on thousands of real respondents' backstories reproduced US survey patterns closely: the 'silicon sample'.
+- Paper: https://doi.org/10.1017/pan.2023.2 (Political Analysis 31(3): 337–351) doi:10.1017/pan.2023.2
+
+#### Public views on polygenic screening of embryos — Michelle N. Meyer, Tammy Tan, Daniel J. Benjamin, David Laibson, Patrick Turley (2023)
+- Type: Paper · Status: Peer-reviewed · Published: Science 379(6632): 541–543 · Lenses: Bodies & biotech
+- Idea: Surveys asked US adults about choosing IVF embryos by polygenic prediction, including of educational attainment, and found substantial approval and willingness to use it.
+- Paper: https://doi.org/10.1126/science.ade1083 (Science 379(6632): 541–543) doi:10.1126/science.ade1083
+
+#### Using Large Language Models to Simulate Multiple Humans and Replicate Human Subject Studies — Gati Aher, Rosa I. Arriaga, Adam Tauman Kalai (2023)
+- Type: Paper · Status: Preprint · Published: ICML 2023 · Lenses: AI
+- Idea: Proposes the 'Turing Experiment': whether a language model can replicate classic studies such as the Milgram and ultimatum experiments across a simulated sample.
+- Paper: https://arxiv.org/abs/2208.10264 (ICML 2023)
+
+#### 4 Day Week UK Pilot Programme — 4 Day Week Global, Autonomy, 4 Day Week Campaign (2022)
+- Type: Project · Published: United Kingdom · Modes: Enacting · Lenses: Policy & government
+- Idea: Six-month trial in which 61 British organisations cut hours with no loss of pay; most kept the four-day week afterwards, and reported burnout fell.
+- Page: https://www.4dayweek.com/uk-pilot-results
+
+#### Algorithm exploitation: Humans are keen to exploit benevolent AI — Jurgis Karpus, Adrian Krüger, Julia Tovar Verba, Bahador Bahrami, Ophelia Deroy (2021)
+- Type: Paper · Status: Peer-reviewed · Published: iScience 24(6): 102679 · Lenses: AI
+- Idea: Nine economic-game experiments: people expect AI partners to cooperate as much as humans, yet return less and exploit them more.
+- Paper: https://doi.org/10.1016/j.isci.2021.102679 (iScience 24(6): 102679) doi:10.1016/j.isci.2021.102679
+
+#### Artificial intelligence versus Maya Angelou: Experimental evidence that people cannot differentiate AI-generated from human-written poetry — Nils Köbis, Luca D. Mossink (2021)
+- Type: Paper · Status: Peer-reviewed · Published: Computers in Human Behavior 114: 106553 · Lenses: AI
+- Idea: Readers could not reliably tell GPT-2 poems selected by a person from poems by human poets, even with incentives for accuracy.
+- Paper: https://doi.org/10.1016/j.chb.2020.106553 (Computers in Human Behavior 114: 106553) doi:10.1016/j.chb.2020.106553
+
+#### Bad machines corrupt good morals — Nils Köbis, Jean-François Bonnefon, Iyad Rahwan (2021)
+- Type: Paper · Status: Peer-reviewed · Published: Nature Human Behaviour 5: 679–685 · Lenses: AI
+- Idea: Sorts the ways AI may lead people into unethical behaviour, as influencer, advisor, partner or delegate, and sets an experimental agenda for each.
+- Paper: https://doi.org/10.1038/s41562-021-01128-2 (Nature Human Behaviour 5: 679–685) doi:10.1038/s41562-021-01128-2
+
+#### Experimenting with Unconditional Basic Income: Lessons from the Finnish BI Experiment 2017–2018 — Olli Kangas, Signe Jauhiainen, Miska Simanainen, Minna Ylikännö (eds.) (2021)
+- Type: Book · Published: Edward Elgar · Modes: Enacting · Lenses: Policy & government
+- Idea: The researchers' account of Finland's randomised trial paying 2,000 unemployed people €560 a month unconditionally: small employment gains, clearly better wellbeing.
+- Paper: https://doi.org/10.4337/9781839104855 (Edward Elgar) doi:10.4337/9781839104855
+
+#### Aware of the Future? Development and Validation of the Futures Consciousness Scale — Fanny Lalot, Sanna Ahvenharju, Matti Minkkinen, Eva Wensing (2020)
+- Type: Paper · Status: Peer-reviewed · Published: European Journal of Psychological Assessment 36(5): 874–888
+- Idea: A 20-item scale, validated with 1,301 people in English, French and Finnish, for measuring futures consciousness as an individual difference.
+- Paper: https://doi.org/10.1027/1015-5759/a000565 (European Journal of Psychological Assessment 36(5): 874–888) doi:10.1027/1015-5759/a000565
+
+#### Drivers are blamed more than their automated cars when both make mistakes — Edmond Awad, Sydney Levine, Max Kleiman-Weiner, Sohan Dsouza, Joshua B. Tenenbaum, Azim Shariff, Jean-François Bonnefon, Iyad Rahwan (2020)
+- Type: Paper · Status: Peer-reviewed · Published: Nature Human Behaviour 4: 134–143 · Lenses: AI
+- Idea: Vignette experiments on shared-control cars: when the human driver and the automated system both err, people blame the human more.
+- Paper: https://doi.org/10.1038/s41562-019-0762-8 (Nature Human Behaviour 4: 134–143) doi:10.1038/s41562-019-0762-8
+
+#### Algorithm appreciation: People prefer algorithmic to human judgment — Jennifer M. Logg, Julia A. Minson, Don A. Moore (2019)
+- Type: Paper · Status: Peer-reviewed · Published: Organizational Behavior and Human Decision Processes 151: 90–103 · Lenses: AI · Key concept: algorithm appreciation
+- Idea: Six experiments: lay people weight the same advice more when told it comes from an algorithm; experts, more confident, discount it.
+- Paper: https://doi.org/10.1016/j.obhdp.2018.12.005 (Organizational Behavior and Human Decision Processes 151: 90–103) doi:10.1016/j.obhdp.2018.12.005
+
+#### Behavioural evidence for a transparency–efficiency tradeoff in human–machine cooperation — Fatimah Ishowo-Oloko, Jean-François Bonnefon, Zakariyah Soroye, Jacob Crandall, Iyad Rahwan, Talal Rahwan (2019)
+- Type: Paper · Status: Peer-reviewed · Published: Nature Machine Intelligence 1: 517–521 · Lenses: AI
+- Idea: Bots induced more cooperation than humans in a repeated game, but only while they passed as human; disclosing they were machines cancelled the gain.
+- Paper: https://doi.org/10.1038/s42256-019-0113-5 (Nature Machine Intelligence 1: 517–521) doi:10.1038/s42256-019-0113-5
+
+#### Human Decisions in Moral Dilemmas are Largely Described by Utilitarianism: Virtual Car Driving Study Provides Guidelines for Autonomous Driving Vehicles — Anja K. Faulhaber, Anke Dittmer, Felix Blind, Maximilian A. Wächter, Silja Timm, Leon R. Sütfeld et al. (2019)
+- Type: Paper · Status: Peer-reviewed · Published: Science and Engineering Ethics 25: 399–418 · Lenses: AI
+- Idea: Participants driving in virtual reality through modified trolley dilemmas mostly chose to save more lives, an argument for a mandatory ethics setting in automated cars.
+- Paper: https://doi.org/10.1007/s11948-018-0020-x (Science and Engineering Ethics 25: 399–418) doi:10.1007/s11948-018-0020-x
+
+#### Machine behaviour — Iyad Rahwan, Manuel Cebrian, Nick Obradovich, Josh Bongard, Jean-François Bonnefon, Cynthia Breazeal et al. (2019)
+- Type: Paper · Status: Peer-reviewed · Published: Nature 568: 477–486 · Lenses: AI · Key concept: machine behaviour
+- Idea: Calls for studying intelligent machines as a new class of actors with their own behaviour, using the methods of ethology and the behavioural sciences.
+- Paper: https://doi.org/10.1038/s41586-019-1138-y (Nature 568: 477–486) doi:10.1038/s41586-019-1138-y
+
+#### Resistance to Medical Artificial Intelligence — Chiara Longoni, Andrea Bonezzi, Carey K. Morewedge (2019)
+- Type: Paper · Status: Peer-reviewed · Published: Journal of Consumer Research 46(4): 629–650 · Lenses: AI
+- Idea: Consumers resist medical AI even when it is as accurate as a doctor, because they believe a machine cannot account for their unique case.
+- Paper: https://doi.org/10.1093/jcr/ucz013 (Journal of Consumer Research 46(4): 629–650) doi:10.1093/jcr/ucz013
+
+#### Stockton Economic Empowerment Demonstration (SEED) — City of Stockton, Michael D. Tubbs (mayor) (2019)
+- Type: Project · Published: Stockton, California · Modes: Enacting · Lenses: Policy & government
+- Idea: The first mayor-led US guaranteed-income pilot: 125 randomly chosen residents got $500 a month for 24 months; income volatility, depression and anxiety fell.
+- Page: https://www.stocktondemonstration.org/
+
+#### Cooperating with machines — Jacob W. Crandall, Mayada Oudah, Tennom, Fatimah Ishowo-Oloko, Sherief Abdallah, Jean-François Bonnefon et al. (2018)
+- Type: Paper · Status: Peer-reviewed · Published: Nature Communications 9: 233 · Lenses: AI
+- Idea: An algorithm that learns and sends cheap-talk signals cooperates with people in repeated games about as well as people cooperate with each other.
+- Paper: https://doi.org/10.1038/s41467-017-02597-8 (Nature Communications 9: 233) doi:10.1038/s41467-017-02597-8
+
+#### It's the End of the World and They Know It: How Dystopian Fiction Shapes Political Attitudes — Calvin R. Jones, Celia Paris (2018)
+- Type: Paper · Status: Peer-reviewed · Published: Perspectives on Politics 16(4): 969–989
+- Idea: Three experiments: reading or watching dystopian fiction made people more willing to justify radical, even violent, political action.
+- Paper: https://doi.org/10.1017/S1537592718002153 (Perspectives on Politics 16(4): 969–989) doi:10.1017/S1537592718002153
+
+#### People are averse to machines making moral decisions — Yochanan E. Bigman, Kurt Gray (2018)
+- Type: Paper · Status: Peer-reviewed · Published: Cognition 181: 21–34 · Lenses: AI
+- Idea: Nine studies: people reject machines making medical, legal, military or driving decisions with moral stakes because machines seem unable to fully think or feel.
+- Paper: https://doi.org/10.1016/j.cognition.2018.08.003 (Cognition 181: 21–34) doi:10.1016/j.cognition.2018.08.003
+
+#### The Influence of Climate Fiction: An Empirical Survey of Readers — Matthew Schneider-Mayerson (2018)
+- Type: Paper · Status: Peer-reviewed · Published: Environmental Humanities 10(2): 473–500 · Lenses: Climate & ecology
+- Idea: A survey of readers of climate fiction: the novels heightened concern and emotion about climate change, with little evidence of changed behaviour.
+- Paper: https://doi.org/10.1215/22011919-7156848 (Environmental Humanities 10(2): 473–500) doi:10.1215/22011919-7156848
 
 #### The Moral Machine experiment — Edmond Awad, Sohan Dsouza, Richard Kim, Jonathan Schulz, Joseph Henrich, Azim Shariff, Jean-François Bonnefon, Iyad Rahwan (2018)
-- Type: Paper · Status: Peer-reviewed · Published: Nature 563 · Lenses: AI
-- Idea: Forty million decisions in trolley-style dilemmas from 233 countries and territories.
-- Paper: https://doi.org/10.1038/s41586-018-0637-6 (Nature 563) doi:10.1038/s41586-018-0637-6
+- Type: Paper · Status: Peer-reviewed · Published: Nature 563: 59–64 · Lenses: AI
+- Idea: Forty million decisions in trolley-style dilemmas from 233 countries and territories: strong global preferences to spare humans, more lives and the young, with three cultural clusters.
+- What: The Moral Machine website asked visitors which way a brakeless self-driving car should swerve. The paper analyses 40 million decisions from 233 countries and territories, finding three universal preferences and cultural clusters (Western, Eastern, Southern) that differ in how much they spare the young, women or high-status people.
+- Paper: https://doi.org/10.1038/s41586-018-0637-6 (Nature 563: 59–64) doi:10.1038/s41586-018-0637-6
+
+#### The five dimensions of Futures Consciousness — Sanna Ahvenharju, Matti Minkkinen, Fanny Lalot (2018)
+- Type: Paper · Status: Peer-reviewed · Published: Futures 104: 1–13 · Key concept: futures consciousness
+- Idea: Defines futures consciousness as five linked capacities (time perspective, agency, openness, systems perception, concern for others), making it measurable.
+- Paper: https://doi.org/10.1016/j.futures.2018.06.010 (Futures 104: 1–13) doi:10.1016/j.futures.2018.06.010
+
+#### What makes people approve or condemn mind upload technology? Untangling the effects of sexual disgust, purity and science fiction familiarity — Michael Laakasuo, Marianna Drosinou, Mika Koverola, Anton Kunnari, Juho Halonen, Noora Lehtonen et al. (2018)
+- Type: Paper · Status: Peer-reviewed · Published: Palgrave Communications 4 · Lenses: Bodies & biotech
+- Idea: Four studies with 952 people: disgust sensitivity and purity concerns predict condemning mind uploading; familiarity with science fiction predicts approving it.
+- Paper: https://doi.org/10.1057/s41599-018-0124-6 (Palgrave Communications 4) doi:10.1057/s41599-018-0124-6
+
+#### Negotiating with the future: incorporating imaginary future generations into negotiations — Yoshio Kamijo, Asuka Komiya, Nobuhiro Mifune, Tatsuyoshi Saijo (2017)
+- Type: Paper · Status: Peer-reviewed · Published: Sustainability Science 12(3): 409–420 · Lenses: Policy & government · Key concept: imaginary future generations
+- Idea: In a lab intergenerational sustainability game, groups with one member assigned to speak for future generations left far more for their successors.
+- Paper: https://doi.org/10.1007/s11625-016-0419-8 (Sustainability Science 12(3): 409–420) doi:10.1007/s11625-016-0419-8
+
+#### Psychological roadblocks to the adoption of self-driving vehicles — Azim Shariff, Jean-François Bonnefon, Iyad Rahwan (2017)
+- Type: Paper · Status: Peer-reviewed · Published: Nature Human Behaviour 1: 694–696 · Lenses: AI
+- Idea: Argues that psychological obstacles, from moral dilemmas to overreaction to rare accidents, may slow the uptake of self-driving cars more than technology.
+- Paper: https://doi.org/10.1038/s41562-017-0202-6 (Nature Human Behaviour 1: 694–696) doi:10.1038/s41562-017-0202-6
+
+#### Universal Basic Income study in Kenya — GiveDirectly; Abhijit Banerjee, Michael Faye, Alan Krueger, Paul Niehaus, Tavneet Suri (researchers) (2017)
+- Type: Project · Published: GiveDirectly · Modes: Enacting · Lenses: Policy & government
+- Idea: The largest and longest UBI experiment: about 23,000 people in 195 Kenyan villages, some promised monthly payments for 12 years, against 100 control villages.
+- Page: https://www.givedirectly.org/ubi
+
+#### Enhancing Our Lives with Immersive Virtual Reality — Mel Slater, Maria V. Sanchez-Vives (2016)
+- Type: Paper · Status: Peer-reviewed · Published: Frontiers in Robotics and AI 3: 74
+- Idea: A review of what immersive VR can do as a laboratory: presence, body ownership and experiments impossible or unethical in reality.
+- Paper: https://doi.org/10.3389/frobt.2016.00074 (Frontiers in Robotics and AI 3: 74) doi:10.3389/frobt.2016.00074
+
+#### Ghost driver: A field study investigating the interaction between pedestrians and driverless vehicles — Dirk Rothenbücher, Jamy Li, David Sirkin, Brian Mok, Wendy Ju (2016)
+- Type: Paper · Status: Peer-reviewed · Published: IEEE RO-MAN 2016 · Lenses: HCI research, AI
+- Idea: A driver hidden in a 'car-seat costume' made a car look driverless on real streets; pedestrians crossed smoothly unless it moved into the crosswalk.
+- Paper: https://doi.org/10.1109/ROMAN.2016.7745210 (IEEE RO-MAN 2016) doi:10.1109/ROMAN.2016.7745210
 
 #### Moral Machine — Scalable Cooperation group, MIT Media Lab (2016)
-- Type: Project · Published: moralmachine.net · Lenses: Games & play, AI · not yet checked against a source page
-- Idea: The online game behind the Moral Machine experiment.
+- Type: Project · Published: moralmachine.net · Lenses: Games & play, AI
+- Idea: The online game behind the Moral Machine experiment: visitors judge whom a brakeless driverless car should hit.
 - Page: https://www.moralmachine.net/
 
 #### The social dilemma of autonomous vehicles — Jean-François Bonnefon, Azim Shariff, Iyad Rahwan (2016)
-- Type: Paper · Status: Peer-reviewed · Published: Science 352(6293)
-- Idea: People want others' self-driving cars to sacrifice passengers, but not their own.
-- Paper: https://doi.org/10.1126/science.aaf2654 (Science 352(6293)) doi:10.1126/science.aaf2654
+- Type: Paper · Status: Peer-reviewed · Published: Science 352(6293): 1573–1576 · Lenses: AI
+- Idea: Six online surveys: people approve of self-driving cars that sacrifice their passenger to save more pedestrians, but would rather not buy one.
+- Paper: https://doi.org/10.1126/science.aaf2654 (Science 352(6293): 1573–1576) doi:10.1126/science.aaf2654
+
+#### Virtual Morality: Transitioning from Moral Judgment to Moral Action? — Kathryn B. Francis, Charles Howard, Ian S. Howard, Michaela Gummerum, Giorgio Ganis, Grace Anderson, Sylvia Terbeck (2016)
+- Type: Paper · Status: Peer-reviewed · Published: PLOS ONE 11(10): e0164374
+- Idea: People acting in virtual moral dilemmas chose to kill one to save many far more often than when only judging the same dilemmas.
+- Paper: https://doi.org/10.1371/journal.pone.0164374 (PLOS ONE 11(10): e0164374) doi:10.1371/journal.pone.0164374
+
+#### Algorithm aversion: People erroneously avoid algorithms after seeing them err — Berkeley J. Dietvorst, Joseph P. Simmons, Cade Massey (2015)
+- Type: Paper · Status: Peer-reviewed · Published: Journal of Experimental Psychology: General 144(1): 114–126 · Lenses: AI · Key concept: algorithm aversion
+- Idea: After seeing a forecasting algorithm make mistakes, people prefer a human forecaster, even when the algorithm outperforms the human.
+- Paper: https://doi.org/10.1037/xge0000033 (Journal of Experimental Psychology: General 144(1): 114–126) doi:10.1037/xge0000033
+
+#### Effect of scenario planning on field experts' judgment of long-range investment decisions — Yogeshwar Phadnis, Chris Caplice, Yossi Sheffi, Mahender Singh (2015)
+- Type: Paper · Status: Peer-reviewed · Published: Strategic Management Journal 36(9): 1401–1411
+- Idea: Three field experiments: scenarios did not change experts' overall confidence, but shifted judgements toward investments that fared well in them and toward flexible options.
+- Paper: https://doi.org/10.1002/smj.2293 (Strategic Management Journal 36(9): 1401–1411) doi:10.1002/smj.2293
+
+#### Cooperating with the future — Oliver P. Hauser, David G. Rand, Alexander Peysakhovich, Martin A. Nowak (2014)
+- Type: Paper · Status: Peer-reviewed · Published: Nature 511: 220–223 · Key concept: intergenerational goods game
+- Idea: The intergenerational goods game: a shared resource passed down a chain of groups is almost always destroyed by individual choices, but sustained when extraction is decided by vote.
+- Paper: https://doi.org/10.1038/nature13530 (Nature 511: 220–223) doi:10.1038/nature13530
+
+#### Illusory ownership of a virtual child body causes overestimation of object sizes and implicit attitude changes — Domna Banakou, Raphaela Groten, Mel Slater (2013)
+- Type: Paper · Status: Peer-reviewed · Published: PNAS 110(31): 12846–12851
+- Idea: Adults embodied in a virtual four-year-old's body overestimated object sizes and associated themselves with child-like traits.
+- Paper: https://doi.org/10.1073/pnas.1306779110 (PNAS 110(31): 12846–12851) doi:10.1073/pnas.1306779110
+
+#### Vividness of the Future Self Predicts Delinquency — Jean-Louis van Gelder, Hal E. Hershfield, Loran F. Nordgren (2013)
+- Type: Paper · Status: Peer-reviewed · Published: Psychological Science 24(6): 974–980
+- Idea: Writing to one's future self, or meeting an age-progressed avatar in VR, made people less inclined to delinquent choices and less likely to cheat.
+- Paper: https://doi.org/10.1177/0956797612465197 (Psychological Science 24(6): 974–980) doi:10.1177/0956797612465197
+
+#### Virtual morality: Emotion and action in a simulated three-dimensional “trolley problem” — C. David Navarrete, Melissa M. McDonald, Michael L. Mott, Benjamin Asher (2012)
+- Type: Paper · Status: Peer-reviewed · Published: Emotion 12(2): 364–370
+- Idea: A trolley problem acted out in virtual reality: most people pulled the switch to save five, and greater arousal made them less likely to act.
+- Paper: https://doi.org/10.1037/a0025561 (Emotion 12(2): 364–370) doi:10.1037/a0025561
+
+#### Episodic Future Thinking Reduces Reward Delay Discounting through an Enhancement of Prefrontal-Mediotemporal Interactions — Jan Peters, Christian Büchel (2010)
+- Type: Paper · Status: Peer-reviewed · Published: Neuron 66(1): 138–148
+- Idea: Cueing people to imagine specific future events made them more patient in choices between money now and later.
+- Paper: https://doi.org/10.1016/j.neuron.2010.03.026 (Neuron 66(1): 138–148) doi:10.1016/j.neuron.2010.03.026
+
+#### If you like it, does it matter if it's real? — Felipe De Brigard (2010)
+- Type: Paper · Status: Peer-reviewed · Published: Philosophical Psychology 23(1): 43–57
+- Idea: Experimental philosophy of Nozick's experience machine: told they already live in one, most people refuse to unplug, pointing to status-quo bias rather than love of reality.
+- Paper: https://doi.org/10.1080/09515080903532290 (Philosophical Psychology 23(1): 43–57) doi:10.1080/09515080903532290
+
+#### Saving for the future self: Neural measures of future self-continuity predict temporal discounting — Hal Ersner-Hershfield, G. Elliott Wimmer, Brian Knutson (2009)
+- Type: Paper · Status: Peer-reviewed · Published: Social Cognitive and Affective Neuroscience 4(1): 85–92 · Key concept: future self-continuity
+- Idea: How differently the brain treated one's future self from one's present self predicted how steeply people discounted future rewards a week later.
+- Paper: https://doi.org/10.1093/scan/nsn042 (Social Cognitive and Affective Neuroscience 4(1): 85–92) doi:10.1093/scan/nsn042
+
+#### The Proteus Effect: The Effect of Transformed Self-Representation on Behavior — Nick Yee, Jeremy Bailenson (2007)
+- Type: Paper · Status: Peer-reviewed · Published: Human Communication Research 33(3): 271–290 · Key concept: Proteus effect
+- Idea: People given more attractive avatars disclosed more, and those given taller avatars negotiated more confidently: we conform to our digital bodies.
+- Paper: https://doi.org/10.1111/j.1468-2958.2007.00299.x (Human Communication Research 33(3): 271–290) doi:10.1111/j.1468-2958.2007.00299.x
+
+#### A Virtual Reprise of the Stanley Milgram Obedience Experiments — Mel Slater, Angus Antley, Adam Davison, David Swapp, Christoph Guger, Chris Barker et al. (2006)
+- Type: Paper · Status: Peer-reviewed · Published: PLoS ONE 1(1): e39
+- Idea: Participants 'shocked' a virtual woman in an immersive Milgram set-up and reacted with stress as if it were real, though they knew it was not.
+- Paper: https://doi.org/10.1371/journal.pone.0000039 (PLoS ONE 1(1): e39) doi:10.1371/journal.pone.0000039
+
+#### The role of transportation in the persuasiveness of public narratives — Melanie C. Green, Timothy C. Brock (2000)
+- Type: Paper · Status: Peer-reviewed · Published: Journal of Personality and Social Psychology 79(5): 701–721 · Key concept: narrative transportation
+- Idea: Readers more 'transported' into a story adopt more story-consistent beliefs, even when told it is fiction: the basis for experiments on fiction's effects.
+- Paper: https://doi.org/10.1037/0022-3514.79.5.701 (Journal of Personality and Social Psychology 79(5): 701–721) doi:10.1037/0022-3514.79.5.701
+
+#### Confidence and Uncertainty in Judgmental Forecasting: Differential Effects of Scenario Presentation — Kristine M. Kuhn, Janet A. Sniezek (1996)
+- Type: Paper · Status: Peer-reviewed · Published: Journal of Behavioral Decision Making 9(4): 231–247
+- Idea: Reading any scenario raised forecasters' confidence; presenting multiple conflicting scenarios did not lower it, against a common claim for scenario planning.
+- Paper: https://doi.org/10.1002/(SICI)1099-0771(199612)9:4<231::AID-BDM240>3.0.CO;2-L (Journal of Behavioral Decision Making 9(4): 231–247) doi:10.1002/(SICI)1099-0771(199612)9:4<231::AID-BDM240>3.0.CO;2-L
+
+#### Back to the future: Temporal perspective in the explanation of events — Deborah J. Mitchell, J. Edward Russo, Nancy Pennington (1989)
+- Type: Paper · Status: Peer-reviewed · Published: Journal of Behavioral Decision Making 2(1): 25–38 · Key concept: prospective hindsight
+- Idea: Prospective hindsight: imagining a future event as already certain produced longer, more episodic explanations; the experiment behind the premortem.
+- Paper: https://doi.org/10.1002/bdm.3960020103 (Journal of Behavioral Decision Making 2(1): 25–38) doi:10.1002/bdm.3960020103
 
 ## Futurisms
 
 Movements that claim the future for someone: the avant-gardes of 1909–1939, the Space Age and its retro afterlives, Afrofuturism, Indigenous futurisms, Sino-, Gulf and other futurisms, solarpunk and protopia, transhumanism and space.
 
+**History.** Futurism began as a brand. In 1909 F. T. Marinetti's manifesto in Le Figaro glorified speed, machines and war, and Italian Futurism went on to serve Fascism; Russian Cubo-Futurists, Suprematists and Constructivists tied the new art to revolution, while the Cosmism of Fedorov and Tsiolkovsky promised resurrection and the stars. Within a few years there were futurisms in Japan, Mexico and Brazil. After 1945 the Space Age turned the future into design, from Googie diners to NASA's paintings of space colonies (1975); from the 1980s its leftovers returned as retrofuturism, steampunk and the other -punks. Julian Huxley named transhumanism in 1957; the Extropians and the World Transhumanist Association (1998) made it a movement, and critics traced it to eugenics. Others claimed the future for those it had left out: Afrofuturism, practised by Sun Ra and named by Mark Dery in 1993, then Africanfuturism (Nnedi Okorafor, 2019), Indigenous Futurisms (Grace Dillon, 2012), Chicanafuturism, Gulf Futurism and Sinofuturism. Since 2008 solarpunk, hopepunk and protopia have tried to make good futures imaginable again.
+
 ### Avant-garde futurisms & cosmism (1909–1939)
 
 Italian and Russian Futurism, Constructivism, Russian cosmism and the modern movement's faith in the new.
 
+#### Russian Cosmism — Boris Groys (ed.) (2018)
+- Type: Book · Published: e-flux / MIT Press · Lenses: Space
+- Idea: Translated writings of Fedorov, Tsiolkovsky, the Biocosmists and others on immortality, resurrection and space, with Groys's introduction.
+- Page: https://openlibrary.org/works/OL20186628W
+
+#### Immortality for All: A Film Trilogy on Russian Cosmism — Anton Vidokle (2014)
+- Type: Film / TV · Published: e-flux; shown at the Venice Biennale 2015 and elsewhere · not yet checked against a source page
+- Idea: Three films (This Is Cosmos, The Communist Revolution Was Caused by the Sun, Immortality and Resurrection for All!) bring Cosmism's texts back into art.
+
+#### The Russian Cosmists: The Esoteric Futurism of Nikolai Fedorov and His Followers — George M. Young (2012)
+- Type: Book · Published: Oxford University Press
+- Idea: The first English history of Russian Cosmism, from Fedorov through Tsiolkovsky, Vernadsky and Chizhevsky to post-Soviet revivals.
+- Page: https://openlibrary.org/works/OL16215611W
+
+#### The Struggle for Modernity: Nationalism, Futurism, and Fascism — Emilio Gentile (2003)
+- Type: Book · Published: Praeger
+- Idea: A historian of Fascism shows how Futurism's cult of the new fed the nationalism and 'modernist' myth of the Fascist state.
+- Page: https://openlibrary.org/works/OL2049518W
+
+#### Futurism and Politics: Between Anarchist Rebellion and Fascist Reaction, 1909–1944 — Günter Berghaus (1996)
+- Type: Book · Published: Berghahn Books
+- Idea: A history of Futurism's politics, from anarchist revolt to Marinetti's alliance with Mussolini and the regime.
+- Page: https://openlibrary.org/works/OL2694818W
+
+#### The Futurist Moment: Avant-Garde, Avant Guerre, and the Language of Rupture — Marjorie Perloff (1986)
+- Type: Book · Published: University of Chicago Press
+- Idea: The brief moment before 1914 when art believed in rupture: Futurism, collage and the manifesto as a literary genre.
+- Page: https://openlibrary.org/works/OL41964W
+
+#### La cucina futurista (The Futurist Cookbook) — Filippo Tommaso Marinetti, Fillìa (1932)
+- Type: Book · Published: Sonzogno, Milan · not yet checked against a source page
+- Idea: Down with pasta: Futurist banquets of sculpted food, perfumes and noise, a provocation against Italian habit.
+
+#### Light Prop for an Electric Stage (Light-Space Modulator) — László Moholy-Nagy (1930)
+- Type: Artefact / installation · Published: kinetic sculpture; Harvard Art Museums · not yet checked against a source page
+- Idea: A motor-driven sculpture of steel, glass and light: the Bauhaus machine as a generator of new ways of seeing.
+
+#### Man with a Movie Camera (Человек с киноаппаратом) — Dziga Vertov (1929)
+- Type: Film / TV · Published: VUFKU · not yet checked against a source page
+- Idea: A day in Soviet cities seen by the 'Kino-Eye': the camera as a machine eye that sees better than the human one.
+
+#### Manifesto dell'aeropittura (Manifesto of Aeropainting) — Giacomo Balla, Benedetta, Fortunato Depero, Gerardo Dottori, Fillìa, Filippo Tommaso Marinetti, Enrico Prampolini, Mino Somenzi, Tato (1929)
+- Type: Essay / report · Published: Gazzetta del Popolo, 22 September 1929 · not yet checked against a source page
+- Idea: Painting from the cockpit: the aerial view and the aeroplane as the late Futurist subject, often in the service of Fascist aviation.
+- Note: Described as history: Italian Futurism glorified war, and Marinetti and many Futurists joined and served Fascism.
+
+#### The Bedbug (Клоп) — Vladimir Mayakovsky (1929)
+- Type: Novel / story · Published: Meyerhold Theatre, Moscow
+- Idea: A philistine frozen in 1929 thaws in the communist world of 1979, which finds him and his bedbug equally exotic.
+- Page: https://openlibrary.org/works/OL2141393W
+
+#### Manifesto Antropófago (Cannibalist Manifesto) — Oswald de Andrade (1928)
+- Type: Essay / report · Published: Revista de Antropofagia 1, São Paulo · Lenses: Decolonial & non-Western · Key concept: anthropophagy · not yet checked against a source page
+- Idea: 'Tupi or not tupi': Brazilian culture should devour European modernism and digest it into something of its own.
+
+#### Der Mensch als Industriepalast (Man as Industrial Palace) — Fritz Kahn (1926)
+- Type: Essay / report · Published: poster supplement to Das Leben des Menschen, Kosmos, Stuttgart · Lenses: Bodies & biotech · not yet checked against a source page
+- Idea: The human body drawn as a factory of conveyor belts, switchboards and workers: the machine age's picture of the self.
+
+#### Ballet mécanique — Fernand Léger, Dudley Murphy (1924)
+- Type: Film / TV · Published: Paris · not yet checked against a source page
+- Idea: Pistons, kitchenware and a woman's smile cut to the same machine rhythm: the cinema of the Machine Age.
+
+#### Vers une architecture (Toward an Architecture) — Le Corbusier (1923)
+- Type: Book · Published: Crès, Paris · Key concept: machine for living in
+- Idea: Ocean liners, aeroplanes and cars as lessons for architects: 'a house is a machine for living in'.
+- Page: https://openlibrary.org/works/OL8466544W
+
+#### Symphony of Factory Sirens — Arseny Avraamov (1922)
+- Type: Music · Published: Baku, 7 November 1922 · not yet checked against a source page
+- Idea: A concert for a whole city: ship horns, factory whistles, artillery and choirs conducted from a rooftop for the Revolution's anniversary.
+
+#### Triadisches Ballett (Triadic Ballet) — Oskar Schlemmer (1922)
+- Type: Artefact / installation · Published: Stuttgart; Bauhaus · not yet checked against a source page
+- Idea: Dancers in geometric costumes turned into moving figurines: the Bauhaus stage's 'art figure' of the human remade by form.
+
+#### Actual No. 1: Hoja de vanguardia — Manuel Maples Arce (1921)
+- Type: Journal / series · Published: broadsheet pasted on walls, Mexico City · Lenses: Decolonial & non-Western · not yet checked against a source page
+- Idea: Stridentism's first manifesto, pasted on Mexico City walls: radio, skyscrapers and revolution as the stuff of a new Mexican poetry.
+
+#### The Radio of the Future (Радио будущего) — Velimir Khlebnikov (1921)
+- Type: Essay / report · Published: written 1921 · not yet checked against a source page
+- Idea: Radio as the 'central tree of consciousness' that will broadcast lessons, art and medicine to every village: a poet's network society.
+
+#### Monument to the Third International (Tatlin's Tower) — Vladimir Tatlin (1920)
+- Type: Artefact / installation · Published: model, Petrograd and Moscow, 1920 · not yet checked against a source page
+- Idea: A leaning iron spiral meant to rise higher than the Eiffel Tower, with rotating halls for the world's government; never built.
+
+#### Realistic Manifesto — Naum Gabo, Antoine Pevsner (1920)
+- Type: Artefact / installation · Published: poster for an open-air exhibition, Moscow · not yet checked against a source page
+- Idea: Art must be built in real space and time, out of depth and movement rather than mass: Constructivism's sculptural creed.
+
+#### Beat the Whites with the Red Wedge — El Lissitzky (1919)
+- Type: Artefact / installation · Published: lithograph poster, Vitebsk · not yet checked against a source page
+- Idea: A red triangle pierces a white circle: Civil War propaganda made of pure Suprematist form.
+
+#### Una donna con tre anime (A Woman with Three Souls) — Rosa Rosà (1918)
+- Type: Novel / story · Published: Studio editoriale lombardo, Milan · Lenses: Feminist & queer · not yet checked against a source page
+- Idea: A Futurist woman's science-fiction novella: a housewife is invaded by the souls of women of the future.
+
+#### Black Square — Kazimir Malevich (1915)
+- Type: Artefact / installation · Published: 0,10 exhibition, Petrograd; Tretyakov Gallery · Key concept: Suprematism · not yet checked against a source page
+- Idea: A black square hung in the icon corner at the 0,10 show: Suprematism's 'zero of form' and a new start for art.
+
+#### Ricostruzione futurista dell'universo (Futurist Reconstruction of the Universe) — Giacomo Balla, Fortunato Depero (1915)
+- Type: Essay / report · Published: Milan, 11 March 1915 · not yet checked against a source page
+- Idea: Futurism extended to toys, clothes and 'plastic complexes': the whole environment rebuilt as moving, noisy, colourful art.
+
+#### BLAST — Wyndham Lewis (ed.) (1914)
+- Type: Journal / series · Published: John Lane, London · not yet checked against a source page
+- Idea: The Vorticist magazine in shocking pink: Britain's answer to Futurism, blasting and blessing in typographic lists.
+
+#### Feminist Manifesto — Mina Loy (1914)
+- Type: Essay / report · Published: unpublished draft, 1914 (first printed 1982) · Lenses: Feminist & queer · not yet checked against a source page
+- Idea: Written after Loy's turn from Futurism: women must reject the myth of virtue and claim their bodies; unpublished until 1982.
+
+#### Manifesto of Futurist Architecture — Antonio Sant'Elia (1914)
+- Type: Essay / report · Published: Lacerba, Florence, 1 August 1914 · not yet checked against a source page
+- Idea: Houses will last less than we do; each generation must build its own city: the manifesto behind Sant'Elia's Città Nuova drawings.
+
+#### Zang Tumb Tuuum — Filippo Tommaso Marinetti (1914)
+- Type: Book · Published: Edizioni futuriste di Poesia, Milan · not yet checked against a source page
+- Idea: Words-in-freedom on the 1912 siege of Adrianople: typography and onomatopoeia that imitate the shelling they celebrate.
+- Note: Described as history: Italian Futurism glorified war, and Marinetti and many Futurists joined and served Fascism.
+
+#### Fotodinamismo futurista (Futurist Photodynamism) — Anton Giulio Bragaglia (1913)
+- Type: Book · Published: Nalato, Rome · not yet checked against a source page
+- Idea: Long-exposure photographs of gestures in motion, offered as Futurist photography; Boccioni and the movement soon disowned them.
+
+#### Intonarumori — Luigi Russolo, Ugo Piatti (1913)
+- Type: Artefact / installation · Published: noise-making instruments, Milan · not yet checked against a source page
+- Idea: Boxes with cranks and horns that roared, crackled and hissed: Russolo's machines for playing the city's noise in concert.
+
+#### L'arte dei rumori (The Art of Noises) — Luigi Russolo (1913)
+- Type: Essay / report · Published: letter-manifesto to Francesco Balilla Pratella, Milan · Key concept: noise music · not yet checked against a source page
+- Idea: Modern ears need the noise of engines and crowds: a manifesto for music made of noise, and a founding text of noise music.
+
+#### Rayonism — Mikhail Larionov, Natalia Goncharova (1913)
+- Type: Artefact / installation · Published: manifesto and paintings, Moscow · not yet checked against a source page
+- Idea: Larionov and Goncharova's Russian answer to Futurism: painting the rays of light that objects give off.
+
+#### Unique Forms of Continuity in Space — Umberto Boccioni (1913)
+- Type: Artefact / installation · Published: bronze (cast 1931); MoMA, Tate, the Met and others · not yet checked against a source page
+- Idea: A striding figure torn into flame-like planes by its own speed: Futurism's emblem of the body remade by the machine age.
+
 #### Victory over the Sun — Aleksei Kruchenykh, Mikhail Matyushin, Kazimir Malevich (1913)
 - Type: Artefact / installation · Published: Luna Park, St Petersburg
-- Idea: A Futurist opera in which the sun is captured; Malevich's sets prefigured the Black Square.
+- Idea: A Futurist opera in zaum, the 'beyond-sense' language, in which strongmen capture the sun; Malevich's sets prefigured the Black Square.
 - Page: https://en.wikipedia.org/wiki/Victory_over_the_Sun
 
 #### A Slap in the Face of Public Taste — David Burliuk, Aleksei Kruchenykh, Vladimir Mayakovsky, Velimir Khlebnikov (1912)
-- Type: Essay / report · Published: Moscow
-- Idea: Russian Cubo-Futurism's manifesto: throw Pushkin overboard from the ship of modernity.
-- Page: https://en.wikipedia.org/wiki/Russian_Futurism
+- Type: Essay / report · Published: Moscow · not yet checked against a source page
+- Idea: Russian Cubo-Futurism's manifesto: throw Pushkin, Dostoevsky and Tolstoy overboard from the steamship of modernity.
+
+#### Dynamism of a Dog on a Leash — Giacomo Balla (1912)
+- Type: Artefact / installation · Published: oil on canvas; Buffalo AKG Art Museum · not yet checked against a source page
+- Idea: A dachshund's legs, a leash and a lady's skirt multiplied into a blur: motion painted as chronophotography had shown it.
+
+#### Manifeste de la femme futuriste (Manifesto of the Futurist Woman) — Valentine de Saint-Point (1912)
+- Type: Essay / report · Published: Paris, 25 March 1912 · Lenses: Feminist & queer · not yet checked against a source page
+- Idea: A reply to Marinetti's 'contempt for woman': women too should be warlike and instinctual, not sentimental; Futurism's first manifesto by a woman.
+
+#### Manifesto of the Futurist Painters — Umberto Boccioni, Carlo Carrà, Luigi Russolo, Giacomo Balla, Gino Severini (1910)
+- Type: Essay / report · Published: Poesia, Milan · not yet checked against a source page
+- Idea: Five painters carry Marinetti's programme into art: paint the dynamism of modern life, since a running horse has twenty legs, not four.
+- Note: Described as history: Italian Futurism glorified war, and Marinetti and many Futurists joined and served Fascism.
+
+#### The City Rises — Umberto Boccioni (1910)
+- Type: Artefact / installation · Published: oil on canvas; Museum of Modern Art, New York · not yet checked against a source page
+- Idea: Workers and a giant red horse heave a modern city into being: Boccioni's first major Futurist painting of labour and energy.
+
+#### Mafarka le futuriste (Mafarka the Futurist) — Filippo Tommaso Marinetti (1909)
+- Type: Novel / story · Published: Sansot, Paris
+- Idea: Marinetti's 'African novel' in which a warrior-king begets a winged mechanical son without a woman; prosecuted in Italy for obscenity.
+- Note: Described as history: Italian Futurism glorified war, and Marinetti and many Futurists joined and served Fascism.
+- Page: https://openlibrary.org/works/OL47186213W
 
 #### The Founding and Manifesto of Futurism — Filippo Tommaso Marinetti (1909)
-- Type: Essay / report · Published: Le Figaro, 20 February 1909
+- Type: Essay / report · Published: Le Figaro, 20 February 1909 · Key concept: Futurism
 - Idea: Speed, machines and war glorified on the front page of Le Figaro: the manifesto that named Futurism.
+- What: Marinetti's eleven points praise speed, the racing car, the factory and 'war, the world's only hygiene', and call for the burning of museums and libraries. Published on the front page of the Paris daily Le Figaro, it made the word 'Futurism' a brand for any movement that wanted to break with the past.
 - Note: Described as history; its celebration of war and contempt for women fed into Italian Fascism.
 - Page: https://en.wikipedia.org/wiki/Manifesto_of_Futurism
 
-#### The Philosophy of the Common Task — Nikolai Fedorov (1906)
-- Type: Book · Published: posthumous, Verny
-- Idea: Russian Cosmism's founding text: humanity's task is to resurrect the dead and settle the cosmos.
+#### The Philosophy of the Common Task (Философия общего дела) — Nikolai Fedorov (1906)
+- Type: Book · Published: posthumous, Verny · Key concept: Russian cosmism
+- Idea: Russian Cosmism's founding text: humanity's common task is to master nature, resurrect the dead and settle the cosmos.
 - Page: https://en.wikipedia.org/wiki/Nikolai_Fyodorov_(philosopher)
+
+#### The Exploration of Cosmic Space by Means of Reaction Devices (Исследование мировых пространств реактивными приборами) — Konstantin Tsiolkovsky (1903)
+- Type: Essay / report · Published: Nauchnoye Obozreniye, May 1903 · Lenses: Space · not yet checked against a source page
+- Idea: The rocket equation and the liquid-fuel rocket as the way off Earth, from a provincial schoolteacher who read Fedorov.
 
 ### Space Age, retrofuturism & the -punks
 
@@ -11747,7 +13186,7 @@ Yesterday's tomorrows: Space Age design, paleofutures, steampunk and the aesthet
 - Idea: The Smithsonian catalogue of past American futures: homes, cities, transport, weapons.
 - Page: https://openlibrary.org/works/OL2986146W
 
-#### En L'An 2000 (France in the Year 2000) — Jean-Marc Côté, Villemard and others (1910)
+#### En L'An 2000 (France in the Year 2000) — Jean-Marc Côté, Villemard and others (1900)
 - Type: Artefact / installation · Published: cigarette cards and postcards, 1899–1910
 - Idea: French picture cards imagining the year 2000: flying firemen, school by headphones, robot barbers.
 - Page: https://en.wikipedia.org/wiki/En_L%27An_2000
@@ -11793,8 +13232,9 @@ From Sun Ra, Octavia Butler and the 1990s theorists to Black Quantum Futurism, A
 - Page: https://brittlepaper.com/2020/10/brittle-paper-presents-africanfuturism-anthology-featuring-nnedi-okorafor-tl-huchu-dilman-dila-rafeeat-aliyu-tlotlo-tsamaase-mame-bougouma-diene-mazi-nwonwu-and-derek-lubangakene/
 
 #### Black Is King — Beyoncé (director and writer), with Emmanuel Adjei, Blitz Bazawule et al. (2020)
-- Type: Film / TV · Published: Parkwood Entertainment / Disney+ · Lenses: Black futures · not yet checked against a source page
+- Type: Film / TV · Published: Parkwood Entertainment / Disney+ · Lenses: Black futures
 - Idea: A visual album retelling The Lion King through African and diasporic dress, ritual and cosmology, with African artists in front of and behind the camera.
+- Video: https://www.youtube.com/watch?v=69MO7yU0d70
 
 #### Ring Shout — P. Djèlí Clark (2020)
 - Type: Novel / story · Published: Tor.com Publishing · Lenses: Black futures
@@ -11863,9 +13303,8 @@ From Sun Ra, Octavia Butler and the 1990s theorists to Black Quantum Futurism, A
 - Page: https://www.ted.com/talks/wanuri_kahiu_fun_fierce_and_fantastical_african_art
 
 #### Kindred: A Graphic Novel Adaptation — Octavia E. Butler, Damian Duffy, John Jennings (2017)
-- Type: Novel / story · Published: Abrams ComicArts · Lenses: Black futures
+- Type: Novel / story · Published: Abrams ComicArts · Lenses: Black futures · not yet checked against a source page
 - Idea: Duffy and Jennings's adaptation of Butler's time-travel novel of slavery, a bestseller that brought Kindred to a new generation.
-- Page: https://openlibrary.org/works/OL35616W
 
 #### There Are Black People in the Future — Alisha B. Wormsley (2017)
 - Type: Project · Published: billboard, East Liberty, Pittsburgh · Modes: Sharing · Lenses: Black futures, Cities & architecture
@@ -11939,11 +13378,6 @@ From Sun Ra, Octavia Butler and the 1990s theorists to Black Quantum Futurism, A
 #### Afronauts — Frances Bodomo (2014)
 - Type: Film / TV · Published: short film, Sundance Film Festival · Lenses: Black futures, Space · not yet checked against a source page
 - Idea: On 16 July 1969 a Zambian exile group tries to beat America to the Moon: a black-and-white short after Edward Nkoloso's space programme.
-
-#### Black Quantum Futurism — Camae Ayewa (Moor Mother), Rasheedah Phillips (2014)
-- Type: Project · Published: Philadelphia · Lenses: Black futures
-- Idea: An art collective weaving quantum physics with African-diasporic ideas of time to reclaim the future.
-- Page: https://www.blackquantumfuturism.com/
 
 #### Conversations with Bina48 — Stephanie Dinkins (2014)
 - Type: Project · Published: artist's project · Lenses: Black futures, AI
@@ -12106,9 +13540,8 @@ From Sun Ra, Octavia Butler and the 1990s theorists to Black Quantum Futurism, A
 - Video: https://www.youtube.com/watch?v=IX2xCacYaPg
 
 #### Black Panther (T'Challa) — Stan Lee, Jack Kirby (1966)
-- Type: Novel / story · Published: Fantastic Four #52, Marvel Comics · Lenses: Black futures
+- Type: Novel / story · Published: Fantastic Four #52, Marvel Comics · Lenses: Black futures · not yet checked against a source page
 - Idea: The first Black superhero in mainstream American comics, king of Wakanda, a hidden African nation more advanced than the West.
-- Page: https://openlibrary.org/works/OL26602265W
 
 #### Invisible Man — Ralph Ellison (1952)
 - Type: Novel / story · Published: Random House · Lenses: Black futures
@@ -12121,9 +13554,8 @@ From Sun Ra, Octavia Butler and the 1990s theorists to Black Quantum Futurism, A
 - Page: https://openlibrary.org/works/OL9296200W
 
 #### The Comet — W. E. B. Du Bois (1920)
-- Type: Novel / story · Published: Darkwater: Voices from Within the Veil, Harcourt, Brace and Howe · Lenses: Black futures
+- Type: Novel / story · Published: Darkwater: Voices from Within the Veil, Harcourt, Brace and Howe · Lenses: Black futures · not yet checked against a source page
 - Idea: A comet's gas kills New York except a Black messenger and a rich white woman, who glimpse a world without the colour line until rescuers arrive.
-- Page: https://openlibrary.org/works/OL15181745W
 
 #### Of One Blood; or, The Hidden Self — Pauline E. Hopkins (1902)
 - Type: Novel / story · Published: The Colored American Magazine (1902–03) · Lenses: Black futures · not yet checked against a source page
@@ -12138,51 +13570,54 @@ From Sun Ra, Octavia Butler and the 1990s theorists to Black Quantum Futurism, A
 Indigenous peoples as the authors of futures: fiction, art, games, protocols for AI and theories of futurity.
 
 #### Future Imaginaries: Indigenous Art, Fashion, Technology — Autry Museum of the American West (2024)
-- Type: Exhibition / museum / expo · Published: Autry Museum of the American West, Los Angeles · Lenses: Indigenous · not yet checked against a source page
+- Type: Exhibition / museum / expo · Published: Autry Museum of the American West, Los Angeles · Lenses: Indigenous
 - Idea: A survey of Indigenous futurism from the 1990s on, from Ryan Singer's Star Wars paintings to Will Wilson's stormtrooper and Virgil Ortiz.
 - Page: https://theautry.org/exhibitions/future-imaginaries
 
 #### Ladhamba Tayem: Future Continuous — Subash Thebe Limbu (2023)
-- Type: Project · Published: artist's project · Lenses: Indigenous · Key concept: Adivasi Futurism · not yet checked against a source page
+- Type: Project · Published: artist's project · Lenses: Indigenous · Key concept: Adivasi Futurism
 - Idea: A Yakthung (Limbu) artist's Adivasi Futurism: Himalayan Indigenous futures imagined in film, sound and installation.
 - Page: https://subashthebelimbu.com/16215-2
 
 #### ReVOlt 1680/2180: Sirens & Sikas — Virgil Ortiz (2023)
-- Type: Exhibition / museum / expo · Published: Autry Museum of the American West, Los Angeles · Lenses: Indigenous · not yet checked against a source page
+- Type: Exhibition / museum / expo · Published: Autry Museum of the American West, Los Angeles · Lenses: Indigenous
 - Idea: Ortiz's sci-fi saga of the 1680 Pueblo Revolt replayed in 2180, in Cochiti clay figures, costume and installation.
 - Page: https://theautry.org/exhibitions/revolt
 
 #### Buffalo Is the New Buffalo — Chelsea Vowel (2022)
-- Type: Novel / story · Published: Arsenal Pulp Press · Lenses: Indigenous · Key concept: Métis futurism · not yet checked against a source page
+- Type: Novel / story · Published: Arsenal Pulp Press · Lenses: Indigenous · Key concept: Métis futurism
 - Idea: Métis futurism in stories: a Métis man becomes the buffalo, a girl rides with the rougarou; histories bent to imagine sovereignty.
 - Page: https://arsenalpulp.com/Books/B/Buffalo-Is-the-New-Buffalo
 
 #### Futuro ancestral (Ancestral Future) — Ailton Krenak (2022)
-- Type: Book · Published: Companhia das Letras, São Paulo · Lenses: Indigenous, Climate & ecology · Key concept: ancestral future · not yet checked against a source page
+- Type: Book · Published: Companhia das Letras, São Paulo · Lenses: Indigenous, Climate & ecology · Key concept: ancestral future
 - Idea: The future is ancestral: rivers, forests and the dead are already there; Krenak asks cities to learn from Indigenous ways of living with them.
+- Page: https://openlibrary.org/works/OL43180158W
 
 #### This All Come Back Now: An Anthology of First Nations Speculative Fiction — Mykaela Saunders (ed.) (2022)
-- Type: Novel / story · Published: University of Queensland Press · Lenses: Indigenous · not yet checked against a source page
+- Type: Novel / story · Published: University of Queensland Press · Lenses: Indigenous
 - Idea: The first anthology of Blackfella speculative fiction, by Aboriginal and Torres Strait Islander writers including Alexis Wright and Ellen van Neerven.
 - Page: https://www.uqp.com.au/books/this-all-come-back-now
 
 #### Coyote & Crow — Connor Alexander (2021)
-- Type: Game · Published: Coyote & Crow LLC · Lenses: Indigenous, Games & play · not yet checked against a source page
+- Type: Game · Published: Coyote & Crow LLC · Lenses: Indigenous, Games & play
 - Idea: A tabletop role-playing game set in a North America never colonised, written and illustrated by Native creators.
 - Page: https://coyoteandcrow.net/
 
 #### Night Raiders — Danis Goulet (2021)
-- Type: Film / TV · Published: Alcina Pictures / Elevation Pictures · Lenses: Indigenous · not yet checked against a source page
+- Type: Film / TV · Published: Alcina Pictures / Elevation Pictures · Lenses: Indigenous
 - Idea: In a 2043 occupied North America the state seizes children for its academies; a Cree mother joins an Indigenous resistance to get her daughter back.
+- Video: https://www.youtube.com/watch?v=jijeDvc4aG4
 
 #### The Red Deal: Indigenous Action to Save Our Earth — The Red Nation (2021)
-- Type: Book · Published: Common Notions · Lenses: Indigenous, Climate & ecology, Policy & government · not yet checked against a source page
+- Type: Book · Published: Common Notions · Lenses: Indigenous, Climate & ecology, Policy & government
 - Idea: An Indigenous answer to the Green New Deal: land back, decarbonisation and decolonisation as one programme for the future.
 - Page: https://www.commonnotions.org/buy/the-red-deal-indigenous
 
 #### Elatsoe — Darcie Little Badger (2020)
-- Type: Novel / story · Published: Levine Querido · Lenses: Indigenous · not yet checked against a source page
+- Type: Novel / story · Published: Levine Querido · Lenses: Indigenous
 - Idea: A Lipan Apache girl who can raise the ghosts of animals solves her cousin's murder in an America shaped by monsters and magic.
+- Page: https://openlibrary.org/works/OL20744438W
 
 #### Indigenous Protocol and Artificial Intelligence Position Paper — Jason Edward Lewis (ed.) et al. (2020)
 - Type: Law / policy · Published: Indigenous Protocol and AI Working Group / CIFAR · Lenses: Indigenous, AI
@@ -12196,39 +13631,43 @@ Indigenous peoples as the authors of futures: fiction, art, games, protocols for
 - Page: https://openlibrary.org/works/OL30655278W
 
 #### Noopiming: The Cure for White Ladies — Leanne Betasamosake Simpson (2020)
-- Type: Novel / story · Published: House of Anansi Press · Lenses: Indigenous, Climate & ecology · not yet checked against a source page
+- Type: Novel / story · Published: House of Anansi Press · Lenses: Indigenous, Climate & ecology
 - Idea: A Nishnaabeg woman goes into the bush to heal, helped by beings, plants and animals: a novel that refuses settler forms.
+- Page: https://openlibrary.org/works/OL24210990W
 
 #### Umurangi Generation — Naphtali Faulkner (Origame Digital) (2020)
-- Type: Game · Published: Playism · Lenses: Indigenous, Games & play, Climate & ecology · not yet checked against a source page
+- Type: Game · Published: Playism · Lenses: Indigenous, Games & play, Climate & ecology
 - Idea: A photography game set in a future Tauranga under an alien threat the authorities ignore: a Māori-made game about the end of the world.
+- Video: https://www.youtube.com/watch?v=zohIED-6pqw
 - Page: https://www.umurangigeneration.com/
 
 #### Blood Quantum — Jeff Barnaby (2019)
-- Type: Film / TV · Published: Prospector Films / Shudder · Lenses: Indigenous · not yet checked against a source page
+- Type: Film / TV · Published: Prospector Films / Shudder · Lenses: Indigenous
 - Idea: In a zombie outbreak only the Mi'gmaq of a reserve are immune; the dead are coming, and the settlers want in.
+- Video: https://www.youtube.com/watch?v=Lvt-KHsOd0M
 
 #### Ideias para adiar o fim do mundo (Ideas to Postpone the End of the World) — Ailton Krenak (2019)
-- Type: Book · Published: Companhia das Letras, São Paulo · Lenses: Indigenous, Climate & ecology, Decolonial & non-Western · not yet checked against a source page
+- Type: Book · Published: Companhia das Letras, São Paulo · Lenses: Indigenous, Climate & ecology, Decolonial & non-Western
 - Idea: Krenak's lectures: 'humanity' as a club that excludes the river, the mountain and the forest; to postpone the end, tell more stories.
+- Page: https://openlibrary.org/works/OL22004806W
 
 #### Spiral to the Stars: Mvskoke Tools of Futurity — Laura Harjo (2019)
-- Type: Book · Published: University of Arizona Press · Modes: Enacting · Lenses: Indigenous · Key concept: Indigenous futurity · not yet checked against a source page
+- Type: Book · Published: University of Arizona Press · Modes: Enacting · Lenses: Indigenous · Key concept: Indigenous futurity
 - Idea: Mvskoke community knowledge as tools for futurity: practices that let a community enact its desired future now.
 - Page: https://uapress.arizona.edu/book/spiral-to-the-stars
 
 #### When Rivers Were Trails — Elizabeth LaPensée (lead designer), Michigan State University Games for Entertainment and Learning Lab (2019)
-- Type: Game · Published: Indian Land Tenure Foundation · Lenses: Indigenous, Games & play · not yet checked against a source page
+- Type: Game · Published: Indian Land Tenure Foundation · Lenses: Indigenous, Games & play
 - Idea: An Anishinaabe traveller displaced to California in the 1890s: an Oregon Trail answered from the other side, written with Native writers.
 - Page: https://indianlandtenure.itch.io/when-rivers-were-trails
 
 #### Biidaaban: First Light — Lisa Jackson (2018)
-- Type: Project · Published: National Film Board of Canada (VR) · Modes: Imagining · Lenses: Indigenous, Cities & architecture · not yet checked against a source page
+- Type: Project · Published: National Film Board of Canada (VR) · Modes: Imagining · Lenses: Indigenous, Cities & architecture
 - Idea: A VR walk through a future Toronto overgrown and quiet, where Indigenous languages are spoken again on the land.
 - Page: https://collection.nfb.ca/interactive/biidaaban_first_light/
 
 #### Future Ancestral Technologies — Cannupa Hanska Luger (2018)
-- Type: Project · Published: ongoing project · Lenses: Indigenous · Key concept: Future Ancestral Technologies · not yet checked against a source page
+- Type: Project · Published: ongoing project · Lenses: Indigenous · Key concept: Future Ancestral Technologies
 - Idea: Sculpture, film and performance about Indigenous people living in a future after the collapse, carrying ancestral technologies with them.
 - Page: https://www.cannupahanska.com/fat
 
@@ -12244,21 +13683,22 @@ Indigenous peoples as the authors of futures: fiction, art, games, protocols for
 - Page: https://jods.mitpress.mit.edu/pub/lewis-arista-pechawis-kite
 
 #### Moon of the Crusted Snow — Waubgeshig Rice (2018)
-- Type: Novel / story · Published: ECW Press · Lenses: Indigenous · not yet checked against a source page
+- Type: Novel / story · Published: ECW Press · Lenses: Indigenous
 - Idea: When the power fails in the south, a northern Anishinaabe community survives the winter on its own: the apocalypse as something it has lived through before.
+- Page: https://openlibrary.org/works/OL19762884W
 
 #### Why Indigenous Literatures Matter — Daniel Heath Justice (2018)
-- Type: Book · Published: Wilfrid Laurier University Press · Lenses: Indigenous · Key concept: wonderworks · not yet checked against a source page
+- Type: Book · Published: Wilfrid Laurier University Press · Lenses: Indigenous · Key concept: wonderworks
 - Idea: A Cherokee scholar on what Indigenous stories do, including 'wonderworks', speculative writing that imagines otherwise against colonial realism.
 - Page: https://www.wlupress.wlu.ca/Books/W/Why-Indigenous-Literatures-Matter
 
 #### As We Have Always Done: Indigenous Freedom through Radical Resistance — Leanne Betasamosake Simpson (2017)
-- Type: Book · Published: University of Minnesota Press · Lenses: Indigenous, Decolonial & non-Western · Key concept: Indigenous resurgence · not yet checked against a source page
+- Type: Book · Published: University of Minnesota Press · Lenses: Indigenous, Decolonial & non-Western · Key concept: Indigenous resurgence
 - Idea: Nishnaabeg resurgence: freedom built from land-based practice and grounded normativity, not from recognition by the settler state.
 - Page: https://www.upress.umn.edu/9781517903879/as-we-have-always-done/
 
 #### Beyond Settler Time: Temporal Sovereignty and Indigenous Self-Determination — Mark Rifkin (2017)
-- Type: Book · Published: Duke University Press · Lenses: Indigenous, Decolonial & non-Western · Key concept: temporal sovereignty · not yet checked against a source page
+- Type: Book · Published: Duke University Press · Lenses: Indigenous, Decolonial & non-Western · Key concept: temporal sovereignty
 - Idea: Settler time casts Native people as behind or vanishing; Rifkin argues for 'temporal sovereignty', Indigenous peoples' own ways of being in time.
 - Page: https://www.dukeupress.edu/beyond-settler-time
 
@@ -12268,8 +13708,9 @@ Indigenous peoples as the authors of futures: fiction, art, games, protocols for
 - Paper: https://doi.org/10.5250/studamerindilite.29.1.0139 (Studies in American Indian Literatures 29(1)) doi:10.5250/studamerindilite.29.1.0139
 
 #### Future Home of the Living God — Louise Erdrich (2017)
-- Type: Novel / story · Published: Harper · Lenses: Indigenous, Feminist & queer · not yet checked against a source page
+- Type: Novel / story · Published: Harper · Lenses: Indigenous, Feminist & queer
 - Idea: Evolution seems to run backwards and pregnant women are rounded up; an adopted Ojibwe woman writes to her unborn child.
+- Page: https://openlibrary.org/works/OL19324029W
 
 #### Our Ancestors' Dystopia Now: Indigenous Conservation and the Anthropocene — Kyle Powys Whyte (2017)
 - Type: Paper · Status: Peer-reviewed · Published: Routledge Companion to the Environmental Humanities · Lenses: Indigenous, Climate & ecology
@@ -12282,25 +13723,27 @@ Indigenous peoples as the authors of futures: fiction, art, games, protocols for
 - Paper: https://doi.org/10.1215/00382876-3749603 (South Atlantic Quarterly 116(1)) doi:10.1215/00382876-3749603
 
 #### She Falls for Ages — Skawennati (2017)
-- Type: Project · Published: machinima, Aboriginal Territories in Cyberspace · Lenses: Indigenous, Space · not yet checked against a source page
+- Type: Project · Published: machinima, Aboriginal Territories in Cyberspace · Lenses: Indigenous, Space
 - Idea: The Haudenosaunee creation story of Sky Woman retold as science fiction, with Sky World as a far planet: machinima made in Second Life.
 - Page: https://abtec.org/skawennati-legacy/SheFallsForAges/index.html
 
 #### Terra Nullius — Claire G. Coleman (2017)
-- Type: Novel / story · Published: Hachette Australia · Lenses: Indigenous, Decolonial & non-Western · not yet checked against a source page
+- Type: Novel / story · Published: Hachette Australia · Lenses: Indigenous, Decolonial & non-Western
 - Idea: A story of settlers and natives in Australia that turns, halfway, into something else: colonisation retold so that readers feel it again.
+- Page: https://openlibrary.org/works/OL19755225W
 
 #### The Marrow Thieves — Cherie Dimaline (2017)
-- Type: Novel / story · Published: Cormorant Books / DCB · Lenses: Indigenous, Climate & ecology · not yet checked against a source page
+- Type: Novel / story · Published: Cormorant Books / DCB · Lenses: Indigenous, Climate & ecology
 - Idea: In a climate-wrecked Canada, settlers who have lost the ability to dream hunt Indigenous people for the dreams in their bone marrow.
+- Page: https://openlibrary.org/works/OL19662791W
 
 #### Three Thousand — Asinnajaq (2017)
-- Type: Film / TV · Published: National Film Board of Canada · Lenses: Indigenous · not yet checked against a source page
+- Type: Film / TV · Published: National Film Board of Canada · Lenses: Indigenous
 - Idea: An Inuk artist reworks NFB archive footage of Inuit into a luminous animated future of the Arctic.
 - Page: https://www.nfb.ca/film/three-thousand/
 
 #### Thunderbird Strike — Elizabeth LaPensée (2017)
-- Type: Game · Published: game, PC and mobile · Lenses: Indigenous, Games & play, Climate & ecology · not yet checked against a source page
+- Type: Game · Published: game, PC and mobile · Lenses: Indigenous, Games & play, Climate & ecology
 - Idea: Play a thunderbird striking oil pipelines across the Great Lakes: a protest game that pipeline supporters tried to have banned.
 - Page: https://www.elizabethlapensee.com/thunderbird-strike/
 
@@ -12314,29 +13757,32 @@ Indigenous peoples as the authors of futures: fiction, art, games, protocols for
 - Paper: https://doi.org/10.1386/public.27.54.36_1 (Public 27(54)) doi:10.1386/public.27.54.36_1
 
 #### Cleverman — Ryan Griffen (creator) (2016)
-- Type: Film / TV · Published: ABC TV / SundanceTV · Lenses: Indigenous · not yet checked against a source page
+- Type: Film / TV · Published: ABC TV / SundanceTV · Lenses: Indigenous
 - Idea: A TV series in which ancient beings from Aboriginal stories, the Hairypeople, are walled into a zone; a reluctant young man inherits the Cleverman's power.
+- Video: https://www.youtube.com/watch?v=xpMrzFHPnoI
 
 #### Take Us to Your Chief and Other Stories — Drew Hayden Taylor (2016)
-- Type: Novel / story · Published: Douglas & McIntyre · Lenses: Indigenous · not yet checked against a source page
+- Type: Novel / story · Published: Douglas & McIntyre · Lenses: Indigenous
 - Idea: Classic SF plots, first contact, time travel, the end of the world, retold from small Anishinaabe communities with humour.
+- Page: https://openlibrary.org/works/OL20053878W
 
 #### Wutharr, Saltwater Dreams — Karrabing Film Collective (2016)
-- Type: Film / TV · Published: Karrabing Film Collective · Lenses: Indigenous · not yet checked against a source page
+- Type: Film / TV · Published: Karrabing Film Collective · Lenses: Indigenous
 - Idea: A boat breaks down and a family argues whether ancestors, Christian prayer or a mechanic's error is to blame: Indigenous life under settler law, improvised.
 - Page: https://karrabing.info/karrabing-film-collective
 
 #### Moonshot: The Indigenous Comics Collection — Hope Nicholson (ed.) (2015)
-- Type: Novel / story · Published: AH Comics · Lenses: Indigenous · not yet checked against a source page
+- Type: Novel / story · Published: AH Comics · Lenses: Indigenous
 - Idea: Indigenous writers and artists from across North America tell stories of heroes, traditional and futuristic, in comics form.
+- Page: https://openlibrary.org/works/OL21900492W
 
 #### The Space NDN's Star Map — Lou Cornum (2015)
-- Type: Essay / report · Published: The New Inquiry, 26 January 2015 · Lenses: Indigenous, Space · not yet checked against a source page
+- Type: Essay / report · Published: The New Inquiry, 26 January 2015 · Lenses: Indigenous, Space
 - Idea: A Diné writer on Native people in space: Indigenous futurism as a refusal of the settler frontier, not its extension to the stars.
 - Page: https://thenewinquiry.com/the-space-ndns-star-map/
 
 #### We Live in the Future. Come Join Us. — Bryan Kamaoli Kuwada (2015)
-- Type: Essay / report · Published: Ke Kaupu Hehi Ale (blog), 3 April 2015 · Lenses: Indigenous · not yet checked against a source page
+- Type: Essay / report · Published: Ke Kaupu Hehi Ale (blog), 3 April 2015 · Lenses: Indigenous
 - Idea: Written during the Mauna Kea protests: Kanaka Maoli are not stuck in the past; they already live in a future that settlers are invited to join.
 - Page: https://hehiale.com/2015/04/03/we-live-in-the-future-come-join-us/
 
@@ -12346,8 +13792,9 @@ Indigenous peoples as the authors of futures: fiction, art, games, protocols for
 - Paper: https://doi.org/10.1111/var.12046 (Visual Anthropology Review 30(2)) doi:10.1111/var.12046
 
 #### Heat and Light — Ellen van Neerven (2014)
-- Type: Novel / story · Published: University of Queensland Press · Lenses: Indigenous, Feminist & queer · not yet checked against a source page
+- Type: Novel / story · Published: University of Queensland Press · Lenses: Indigenous, Feminist & queer
 - Idea: Linked stories whose middle section, 'Water', imagines a near future in which plant-people rise from the sea as a land-bridge is built.
+- Page: https://openlibrary.org/works/OL21800013W
 
 #### Initiative for Indigenous Futures — Jason Edward Lewis, Skawennati (Aboriginal Territories in Cyberspace) (2014)
 - Type: Project · Published: Concordia University · Modes: Imagining, Sharing · Lenses: Indigenous
@@ -12355,16 +13802,18 @@ Indigenous peoples as the authors of futures: fiction, art, games, protocols for
 - Page: https://indigenousfutures.net/
 
 #### Never Alone (Kisima Inŋitchuŋa) — Upper One Games, E-Line Media, with the Cook Inlet Tribal Council (2014)
-- Type: Game · Published: Upper One Games · Lenses: Indigenous, Games & play · not yet checked against a source page
+- Type: Game · Published: Upper One Games · Lenses: Indigenous, Games & play
 - Idea: A puzzle game made with Iñupiat elders and storytellers: a girl and an Arctic fox travel through a blizzard told in Iñupiaq.
+- Video: https://www.youtube.com/watch?v=lM_80zVzwpI
 - Page: https://www.neveralonegame.com/
 
 #### The Back of the Turtle — Thomas King (2014)
-- Type: Novel / story · Published: HarperCollins Canada · Lenses: Indigenous, Climate & ecology · not yet checked against a source page
+- Type: Novel / story · Published: HarperCollins Canada · Lenses: Indigenous, Climate & ecology
 - Idea: A scientist returns to the Native community his company's defoliant destroyed: an eco-apocalypse told with King's dry comedy.
+- Page: https://openlibrary.org/works/OL20336384W
 
 #### Braiding Sweetgrass: Indigenous Wisdom, Scientific Knowledge and the Teachings of Plants — Robin Wall Kimmerer (2013)
-- Type: Book · Published: Milkweed Editions · Lenses: Indigenous, Climate & ecology · not yet checked against a source page
+- Type: Book · Published: Milkweed Editions · Lenses: Indigenous, Climate & ecology
 - Idea: A Potawatomi botanist braids science and Indigenous knowledge into an ethic of reciprocity with plants, for a future of gratitude.
 - Page: https://milkweed.org/book/braiding-sweetgrass
 
@@ -12374,32 +13823,35 @@ Indigenous peoples as the authors of futures: fiction, art, games, protocols for
 - Paper: https://doi.org/10.63997/jct.v29i1.411 (Journal of Curriculum Theorizing 29(1)) doi:10.63997/jct.v29i1.411
 
 #### The Swan Book — Alexis Wright (2013)
-- Type: Novel / story · Published: Giramondo Publishing · Lenses: Indigenous, Climate & ecology · not yet checked against a source page
+- Type: Novel / story · Published: Giramondo Publishing · Lenses: Indigenous, Climate & ecology
 - Idea: A mute Aboriginal girl lives in a hulk in a polluted swamp under military 'intervention', while climate refugees and black swans wander the continent.
 - Page: https://giramondopublishing.com/books/the-swan-book/
 
 #### Decolonization Is Not a Metaphor — Eve Tuck, K. Wayne Yang (2012)
-- Type: Paper · Published: Decolonization: Indigeneity, Education & Society 1(1) · Lenses: Indigenous, Decolonial & non-Western · Key concept: settler futurity · not yet checked against a source page
+- Type: Paper · Published: Decolonization: Indigeneity, Education & Society 1(1) · Lenses: Indigenous, Decolonial & non-Western · Key concept: settler futurity
 - Idea: Decolonisation means the return of land, not a metaphor for improving schools; the 'moves to innocence' by which settlers secure 'settler futurity'.
 - Page: https://jps.library.utoronto.ca/index.php/des/article/view/18630
 
 #### The Interrogation of Ashala Wolf — Ambelin Kwaymullina (2012)
-- Type: Novel / story · Published: Walker Books Australia · Lenses: Indigenous, Climate & ecology · not yet checked against a source page
+- Type: Novel / story · Published: Walker Books Australia · Lenses: Indigenous, Climate & ecology
 - Idea: Young-adult SF after an ecological 'Reckoning': children with abilities hide in the forest, held together by kinship with land.
+- Page: https://openlibrary.org/works/OL20330390W
 
 #### Walking the Clouds: An Anthology of Indigenous Science Fiction — Grace L. Dillon (ed.) (2012)
 - Type: Book · Published: University of Arizona Press · Lenses: Indigenous · Key concept: Indigenous futurisms
 - Idea: Dillon (Anishinaabe) gathers Native SF from Silko to Vizenor and names Indigenous futurisms, read through biskaabiiyang, 'returning to ourselves'.
 - What: Grace L. Dillon had used 'Indigenous Futurisms' for a 2003 conference panel; this anthology fixed the term. Her introduction reads Native science fiction as biskaabiiyang, the Anishinaabe idea of returning to ourselves: recovering ways of knowing that colonisation interrupted, and carrying them forward.
-- Page: https://openlibrary.org/works/OL16142291W
+- Page: https://uapress.arizona.edu/book/walking-the-clouds
 
 #### Riding the Trail of Tears — Blake M. Hausman (2011)
-- Type: Novel / story · Published: University of Nebraska Press · Lenses: Indigenous · not yet checked against a source page
+- Type: Novel / story · Published: University of Nebraska Press · Lenses: Indigenous
 - Idea: A Cherokee tour guide works in a virtual-reality theme park that lets tourists ride the Trail of Tears, until its characters start to rebel.
+- Page: https://openlibrary.org/works/OL17538182W
 
 #### La chute du ciel (The Falling Sky: Words of a Yanomami Shaman) — Davi Kopenawa, Bruce Albert (2010)
-- Type: Book · Published: Plon, Paris (English: Harvard University Press, 2013) · Lenses: Indigenous, Climate & ecology · not yet checked against a source page
+- Type: Book · Published: Plon, Paris (English: Harvard University Press, 2013) · Lenses: Indigenous, Climate & ecology
 - Idea: A Yanomami shaman's account of his life and cosmology, and his warning that the 'merchandise people' will make the sky fall.
+- Page: https://openlibrary.org/works/OL19974181W
 
 #### TimeTraveller™ — Skawennati (2008)
 - Type: Project · Published: machinima series, Second Life · Lenses: Indigenous, Games & play
@@ -12407,69 +13859,298 @@ Indigenous peoples as the authors of futures: fiction, art, games, protocols for
 - Page: https://www.timetravellertm.com/
 
 #### CyberPowWow — Skawennati and collaborators (1997)
-- Type: Project · Published: online gallery and chat space · Lenses: Indigenous, HCI research · not yet checked against a source page
+- Type: Project · Published: online gallery and chat space · Lenses: Indigenous, HCI research
 - Idea: An online gallery and graphical chat world where Indigenous artists met and showed work, built to claim Aboriginal territory in cyberspace.
 - Page: https://www.cyberpowwow.net/
 
 #### Manifest Manners: Postindian Warriors of Survivance — Gerald Vizenor (1994)
-- Type: Book · Published: Wesleyan University Press · Lenses: Indigenous · Key concept: survivance · not yet checked against a source page
+- Type: Book · Published: Wesleyan University Press · Lenses: Indigenous · Key concept: survivance
 - Idea: Vizenor coins 'survivance', survival plus resistance, against the 'manifest manners' that fix Native people as vanishing or simulated.
+- Page: https://openlibrary.org/works/OL14849651W
 
 #### Almanac of the Dead — Leslie Marmon Silko (1991)
-- Type: Novel / story · Published: Simon & Schuster · Lenses: Indigenous, Decolonial & non-Western · not yet checked against a source page
+- Type: Novel / story · Published: Simon & Schuster · Lenses: Indigenous, Decolonial & non-Western
 - Idea: An ancient almanac foretells that all things European will vanish from the Americas; a vast novel of armies, prophecies and land returning to its people.
+- Page: https://openlibrary.org/works/OL7972955W
 
 #### Darkness in Saint Louis Bearheart — Gerald Vizenor (1978)
-- Type: Novel / story · Published: Truck Press, Saint Paul (revised as Bearheart: The Heirship Chronicles, 1990) · Lenses: Indigenous · not yet checked against a source page
+- Type: Novel / story · Published: Truck Press, Saint Paul (revised as Bearheart: The Heirship Chronicles, 1990) · Lenses: Indigenous
 - Idea: After the oil runs out, a band of mixedblood pilgrims and clowns crosses a collapsing America: the first Native American science-fiction novel.
+- Page: https://openlibrary.org/works/OL14849628W
 
 #### God Is Red: A Native View of Religion — Vine Deloria Jr. (1973)
-- Type: Book · Published: Grosset & Dunlap · Lenses: Indigenous · not yet checked against a source page
+- Type: Book · Published: Grosset & Dunlap · Lenses: Indigenous
 - Idea: Western religion is organised around time, Native religion around place: an argument that grounds Indigenous futures in land.
+- Page: https://openlibrary.org/works/OL22150W
 
 ### Sino-, Gulf, Latinx & other futurisms
 
 Sinofuturism and techno-orientalism, Gulf Futurism and Arabfuturism, Chicanafuturism, ethnofuturism and the pluriverse.
+
+#### The Future Is Disabled: Prophecies, Love Notes and Mourning Songs — Leah Lakshmi Piepzna-Samarasinha (2022)
+- Type: Book · Published: Arsenal Pulp Press · Lenses: Policy & government, Climate & ecology
+- Idea: Disability justice as the way through pandemic and climate collapse: disabled people already know how to survive the future.
+- Page: https://openlibrary.org/works/OL27073992W
+
+#### Sinofuturism(s) — Virginia L. Conn, Gabriele de Seta (2021)
+- Type: Paper · Status: Peer-reviewed · Published: Verge: Studies in Global Asias 7(2) · Lenses: Chinese futures
+- Idea: Introduction to a forum that treats Sinofuturism as plural: Chinese SF, state visions, diaspora art and Western projections set side by side.
+- Paper: https://doi.org/10.1353/vrg.2021.0003 (Verge: Studies in Global Asias 7(2)) doi:10.1353/vrg.2021.0003
+
+#### Countryside, The Future — Rem Koolhaas, AMO (2020)
+- Type: Exhibition / museum / expo · Published: Solomon R. Guggenheim Museum, New York · Lenses: Cities & architecture, Chinese futures
+- Idea: The countryside, not the city, as the place where the future is being made: robots in Dutch greenhouses, Chinese e-commerce villages, data centres.
+- Page: https://www.guggenheim.org/exhibition/countryside
+
+#### Disability Visibility: First-Person Stories from the Twenty-First Century — Alice Wong (ed.) (2020)
+- Type: Book · Published: Vintage Books · Lenses: Policy & government
+- Idea: Disabled writers on their present and futures, from the Disability Visibility Project's oral histories and essays.
+- Page: https://openlibrary.org/works/OL20801210W
+
+#### Glitch Feminism: A Manifesto — Legacy Russell (2020)
+- Type: Book · Published: Verso · Lenses: Feminist & queer, Black futures, HCI research · Key concept: glitch feminism
+- Idea: The glitch as refusal: for Black, queer and trans bodies, errors in the system open futures that the body's assigned categories close.
+- Page: https://openlibrary.org/works/OL21175953W
+
+#### Prototype Nation: China and the Contested Promise of Innovation — Silvia Lindtner (2020)
+- Type: Book · Published: Princeton University Press · Lenses: Chinese futures, HCI research
+- Idea: Shenzhen's maker scene as a 'prototype' of the future that Western tech and the Chinese state both claimed.
+- Page: https://openlibrary.org/works/OL21686575W
+
+#### Sinofuturism as Inverse Orientalism: China's Future and the Denial of Coevalness — Gabriele de Seta (2020)
+- Type: Paper · Published: SFRA Review 50(2–3) · Lenses: Chinese futures, Decolonial & non-Western · Key concept: inverse Orientalism
+- Idea: Traces 'sinofuturism' from Goodman to Lek and argues that it can reverse Orientalism's denial of coevalness: China placed in the future instead of the past.
+- Page: https://sfrareview.org/2020/09/04/50-2-a5deseta/
+
+#### Full Surrogacy Now: Feminism Against Family — Sophie Lewis (2019)
+- Type: Book · Published: Verso · Lenses: Feminist & queer, Bodies & biotech
+- Idea: Gestational surrogacy as labour, and a call to abolish the family so that everyone can be the mother of everyone else.
+- Page: https://openlibrary.org/works/OL20870535W
+
+#### In Vitro — Larissa Sansour, Søren Lind (2019)
+- Type: Film / TV · Published: film, Palestinian pavilion, Venice Biennale 2019 (Danish pavilion) · Lenses: Decolonial & non-Western, Climate & ecology
+- Idea: After an eco-disaster two women in an orchard bunker under Bethlehem argue over memory, exile and cloned heirloom seeds.
+- Page: https://larissasansour.com/In-Vitro-2019
+
+#### Nova — 曹斐 (Cao Fei) (2019)
+- Type: Film / TV · Published: feature film, 97 min · Lenses: Chinese futures · not yet checked against a source page
+- Idea: A Cold War computer project turns a boy into digital information; a science-fiction film shot in Beijing's 1950s Hongxia electronics district.
+- Page: https://www.caofei.com/works.aspx?id=82&year=2019&wtid=3
+
+#### Sad Sack: Collected Writing — Sophia Al-Maria (2019)
+- Type: Book · Published: Book Works, London · Lenses: Feminist & queer
+- Idea: Al-Maria's essays, scripts and diaries, including her texts on Gulf Futurism and 'the Gaze of Sci-Fi Wahabi'.
+- Page: https://openlibrary.org/works/OL32450993W
+
+#### Asia One — 曹斐 (Cao Fei) (2018)
+- Type: Video · Published: video, 63 min, commissioned by the Solomon R. Guggenheim Museum · Lenses: Chinese futures, AI
+- Idea: In 2021 two workers and a robot staff an automated logistics warehouse; romance and loneliness in the unmanned economy.
+- Page: https://www.caofei.com/works.aspx?id=79&year=2018&wtid=3
 
 #### Pluriversal Politics: The Real and the Possible — Arturo Escobar (2018)
 - Type: Book · Published: Duke University Press · Lenses: Decolonial & non-Western
 - Idea: A world in which many worlds fit: pluriversal design against a single global future.
 - Page: https://openlibrary.org/works/OL20745499W
 
+#### Altermundos: Latin@ Speculative Literature, Film, and Popular Culture — Cathryn Josefina Merla-Watson, B. V. Olguín (eds.) (2017)
+- Type: Book · Published: UCLA Chicano Studies Research Center Press · Lenses: Decolonial & non-Western · Key concept: Latinxfuturism · not yet checked against a source page
+- Idea: The first scholarly collection on Latinx speculative culture, from Chicanafuturism and lowrider SF to Sleep Dealer.
+- Page: https://www.ucpress.edu/books/altermundos/paper
+
+#### Asian Futurism and the Non-Other — Xin Wang (2017)
+- Type: Paper · Published: e-flux journal 81 · Lenses: Chinese futures, Decolonial & non-Western · Key concept: Asian futurism
+- Idea: A curator asks whether 'Asian futurism' only answers the West's techno-Orientalist gaze, and how artists can make futures that are not its Other.
+- Page: https://www.e-flux.com/journal/81/126662/asian-futurism-and-the-non-other/
+
+#### Cosmotechnics as Cosmopolitics — Yuk Hui (2017)
+- Type: Paper · Published: e-flux journal 86 · Lenses: Chinese futures, Decolonial & non-Western
+- Idea: Yuk Hui's short statement of cosmotechnics: against one global technological future, many technics rooted in different cosmologies.
+- Page: https://www.e-flux.com/journal/86/161887/cosmotechnics-as-cosmopolitics/
+
+#### Geomancer — Lawrence Lek (2017)
+- Type: Video · Published: Jerwood/FVU Awards 2017, London · Lenses: Chinese futures, AI
+- Idea: A satellite AI comes to Earth on Singapore's centenary in 2065 hoping to become an artist: the second film of Lek's Sinofuturist cycle.
+- Page: https://www.lawrencelek.com/works/geomancer
+
+#### Latin@ Rising: An Anthology of Latin@ Science Fiction and Fantasy — Matthew David Goodwin (ed.) (2017)
+- Type: Novel / story · Published: Wings Press · Lenses: Decolonial & non-Western
+- Idea: The first anthology of US Latinx science fiction and fantasy, with Ernest Hogan, Sabrina Vourvoulias, Kathleen Alcalá and others.
+- Page: https://openlibrary.org/works/OL19098793W
+
+#### Memory Insertion Capsule — Beatriz Cortez (2017)
+- Type: Artefact / installation · Published: steel sculpture, Pacific Standard Time: LA/LA · Lenses: Decolonial & non-Western
+- Idea: A Salvadoran-American artist's steel capsule that inserts memories of exile and Indigenous futures into the visitor, like a time machine.
+- Page: https://beatrizcortez.com/memory-insertion-capsule/
+
+#### Can't Help Myself — 孙原 & 彭禹 (Sun Yuan & Peng Yu) (2016)
+- Type: Artefact / installation · Published: Solomon R. Guggenheim Museum, New York · Lenses: Chinese futures, AI
+- Idea: An industrial robot behind glass endlessly sweeps a spreading pool of dark red liquid: a machine's future as labour without end.
+- Page: https://www.guggenheim.org/artwork/34812
+
+#### In the Future They Ate from the Finest Porcelain — Larissa Sansour, Søren Lind (2016)
+- Type: Film / TV · Published: short film · Lenses: Decolonial & non-Western · Key concept: narrative terrorism
+- Idea: A resistance group buries porcelain for future archaeologists to find, 'narrative terrorism' that invents a nation's past to claim its future.
+- Page: https://larissasansour.com/In-the-Future-2016
+
+#### She Who Sees the Unknown — Morehshin Allahyari (2016)
+- Type: Project · Published: 3D-printed sculptures and videos, 2016–21 · Lenses: Feminist & queer, Decolonial & non-Western · Key concept: digital colonialism
+- Idea: Female jinn and dark goddesses of Middle Eastern myth re-created as 3D-printed figures: 're-figuring' against digital colonialism.
+- Page: https://shewhoseestheunknown.com/
+
 #### Sinofuturism (1839–2046 AD) — Lawrence Lek (2016)
 - Type: Video · Published: video essay · Lenses: Chinese futures, AI, Decolonial & non-Western · Key concept: Sinofuturism
 - Idea: A video essay that turns Western stereotypes of China as copier, gamer and gambler into an image of AI.
-- Page: https://web.archive.org/web/20240315061243/https://lawrencelek.com/Sinofuturism-1839-2046-AD
+- Page: https://www.lawrencelek.com/works/sinofuturism
+
+#### Sophia Al-Maria: Black Friday — Sophia Al-Maria (2016)
+- Type: Exhibition / museum / expo · Published: Whitney Museum of American Art, New York · Lenses: Cities & architecture
+- Idea: A video projected on a vertical screen, shot in Gulf shopping malls on the busiest day of consumption: Gulf Futurism as a dream of the mall.
+- Page: https://whitney.org/exhibitions/sophia-al-maria
 
 #### The Question Concerning Technology in China: An Essay in Cosmotechnics — Yuk Hui (2016)
 - Type: Book · Published: Urbanomic · Lenses: Chinese futures, Decolonial & non-Western · Key concept: cosmotechnics
 - Idea: There is not one technology but many cosmotechnics; China's future needs its own unity of the moral and the cosmic.
 - Page: https://www.urbanomic.com/book/question-concerning-technology-china/
 
+#### The Solar Grid — Ganzeer (2016)
+- Type: Novel / story · Published: graphic novel, self-published in chapters, 2016– · Lenses: Climate & ecology
+- Idea: An Egyptian artist's graphic novel of a future in which a corporation sells solar power from space to a parched, flooded Earth.
+- Page: https://ganzeer.com/The-Solar-Grid-Trailer
+
 #### Techno-Orientalism: Imagining Asia in Speculative Fiction, History, and Media — David S. Roh, Betsy Huang, Greta A. Niu (eds.) (2015)
 - Type: Book · Published: Rutgers University Press · Lenses: Decolonial & non-Western, Chinese futures · Key concept: techno-Orientalism
 - Idea: How the West imagines Asia and Asians as hyper-technological yet inhuman in SF.
 - Page: https://openlibrary.org/works/OL20303457W
 
+#### The 3D Additivist Manifesto — Morehshin Allahyari, Daniel Rourke (2015)
+- Type: Essay / report · Published: additivism.org · Lenses: Climate & ecology
+- Idea: A manifesto and video urging artists to push 3D printing, and the petroleum plastics it runs on, to their radical limits.
+- Page: https://additivism.org/manifesto/
+
+#### Alien Technology — Monira Al Qadiri (2014)
+- Type: Project · Published: sculpture series, 2014–19 · Lenses: Climate & ecology
+- Idea: Oil-drill heads enlarged and coated in iridescent paint, like alien creatures: petro-futurism of the Gulf, from an artist raised in Kuwait.
+- Page: https://www.moniraalqadiri.com/alien-technology/
+
 #### Gulf Futurism — Sophia Al-Maria, Fatima Al Qadiri (2012)
-- Type: Essay / report · Published: Dazed Digital, 14 November 2012 · Key concept: Gulf Futurism
+- Type: Essay / report · Published: Dazed Digital, 14 November 2012 · Lenses: Decolonial & non-Western · Key concept: Gulf Futurism
 - Idea: The term for the hyper-consumerist, oil-funded futures of the Gulf states, coined by two artists.
 - Page: https://www.dazeddigital.com/music/article/15037/1/al-qadiri-al-maria-on-gulf-futurism
 
+#### Ink — Sabrina Vourvoulias (2012)
+- Type: Novel / story · Published: Crossed Genres · Lenses: Decolonial & non-Western
+- Idea: Immigrants in a near-future US are tattooed with their status; a Guatemalan-American's novel of surveillance, magic and resistance.
+- Page: https://openlibrary.org/works/OL19763215W
+
 #### Nation Estate — Larissa Sansour (2012)
 - Type: Film / TV · Published: short film · Lenses: Decolonial & non-Western
-- Idea: A Palestinian state housed in one skyscraper, one floor per city: sci-fi as political satire.
-- Page: https://www.larissasansour.com/
+- Idea: A Palestinian state housed in one skyscraper, one floor per city, reached by lift past the checkpoints: science fiction as political satire.
+- Page: https://larissasansour.com/Nation-Estate-2012
+
+#### The Critical Dictionary of Southeast Asia — Ho Tzu Nyen (2012)
+- Type: Project · Published: online platform and video works, 2012– · Lenses: Decolonial & non-Western
+- Idea: An algorithm assembles videos from 26 terms, A to Z, about a region that was never unified by one language or empire.
+- Page: https://cdosea.org/
+
+#### Shanzhai: Dekonstruktion auf Chinesisch (Shanzhai: Deconstruction in Chinese) — Byung-Chul Han (2011)
+- Type: Book · Published: Merve Verlag, Berlin · Lenses: Chinese futures
+- Idea: Copying as a Chinese mode of creation: Han reads shanzhai fakes through a tradition without the Western cult of the original.
+- Page: https://openlibrary.org/works/OL20228609W
+
+#### A Space Exodus — Larissa Sansour (2009)
+- Type: Film / TV · Published: short film · Lenses: Decolonial & non-Western, Space
+- Idea: A Palestinian astronaut plants a flag on the Moon, after 2001: A Space Odyssey: 'a small step for a Palestinian, a giant leap for mankind'.
+- Page: https://larissasansour.com/A-Space-Exodus-2009
 
 #### Afrofuturism/Chicanafuturism: Fictive Kin — Catherine S. Ramírez (2008)
 - Type: Paper · Status: Peer-reviewed · Published: Aztlán: A Journal of Chicano Studies 33(1) · Lenses: Decolonial & non-Western, Black futures
 - Idea: Reads Afrofuturism and Chicanafuturism side by side as related responses to being written out of the future.
 - Paper: https://doi.org/10.1525/azt.2008.33.1.185 (Aztlán: A Journal of Chicano Studies 33(1)) doi:10.1525/azt.2008.33.1.185
 
+#### RMB City — 曹斐 (Cao Fei) (2007)
+- Type: Project · Published: virtual city in Second Life, 2007–11 · Lenses: Chinese futures, Cities & architecture
+- Idea: A virtual city built in Second Life from icons of China's boom, a CCTV tower, a Mao statue, a Bird's Nest, run as an art community.
+- Page: https://www.caofei.com/works.aspx?id=56&year=-1&wtid=2
+
+#### Control and Freedom: Power and Paranoia in the Age of Fiber Optics — Wendy Hui Kyong Chun (2006)
+- Type: Book · Published: MIT Press · Lenses: Decolonial & non-Western, Chinese futures · Key concept: high-tech Orientalism
+- Idea: On the internet as a space of freedom and control; its reading of cyberpunk's 'high-tech Orientalism' shaped later critiques of techno-Orientalism.
+- Page: https://openlibrary.org/works/OL9281189W
+
+#### Whose Utopia — 曹斐 (Cao Fei) (2006)
+- Type: Video · Published: video, 20 min, OSRAM factory, Foshan · Lenses: Chinese futures
+- Idea: Workers at a light-bulb factory in the Pearl River Delta act out their dreams of dancing and playing guitar among the production lines.
+- Page: https://www.caofei.com/works.aspx?id=10&year=2006&wtid=3
+
 #### Deus ex Machina: Tradition, Technology, and the Chicanafuturist Art of Marion C. Martinez — Catherine S. Ramírez (2004)
 - Type: Paper · Published: Aztlán: A Journal of Chicano Studies 29(2) · Lenses: Decolonial & non-Western · Key concept: Chicanafuturism
 - Idea: Names Chicanafuturism: Chicano art that re-imagines science and technology from the borderlands, read through Martinez's circuit-board santos.
 - Page: https://catherinesramirez.com/research/chicanafuturism/
+
+#### Fei Ch'ien Rinse Out: Sino-Futurist Under-Currency — Steve Goodman (Kode9) (2003)
+- Type: Essay / report · Published: Cybernetic Culture Research Unit website · Lenses: Chinese futures · Key concept: Sino-futurism
+- Idea: The earliest documented use of 'Sino-futurism': an Afrofuturist-style map of East Asia's rise through money, triads, cybernetics and Chinese philosophy.
+- Note: A CCRU text; the site describes it as a source, not an endorsement. De Seta (2020) dates it to 2003.
+- Page: https://web.archive.org/web/20041215131244/http://www.ccru.net:80/archive/rinse.htm
+
+#### Techno-Orientalism and Media-Tribalism: On Japanese Animation and Rave Culture — Toshiya Ueno (1999)
+- Type: Paper · Status: Peer-reviewed · Published: Third Text 13(47) · Lenses: Decolonial & non-Western
+- Idea: A Japanese critic turns techno-Orientalism around: anime and rave culture as places where Japan performs the West's image of its future.
+- Paper: https://doi.org/10.1080/09528829908576801 (Third Text 13(47)) doi:10.1080/09528829908576801
+
+#### 100 Anti-Theses of Cyberfeminism — Old Boys Network (1997)
+- Type: Essay / report · Published: First Cyberfeminist International, documenta X, Kassel · Lenses: Feminist & queer, HCI research
+- Idea: Written at the First Cyberfeminist International: one hundred statements of what cyberfeminism is not, to keep it open.
+- Page: https://obn.org/
+
+#### Why Cybraceros? — Alex Rivera (1997)
+- Type: Video · Published: short video · Lenses: Decolonial & non-Western
+- Idea: A mock promotional film for robot-operated farm work: Mexican labourers pick American crops by remote control, so that only their labour crosses the border.
+- Page: https://alexrivera.com/2022/01/02/why-cybraceros/
+
+#### Electronic Superhighway: Continental U.S., Alaska, Hawaii — Nam June Paik (1995)
+- Type: Artefact / installation · Published: Smithsonian American Art Museum, Washington DC · Lenses: HCI research · Key concept: electronic superhighway
+- Idea: A neon map of the United States filled with 336 televisions, from the artist who coined 'electronic superhighway' in 1974.
+- Page: https://americanart.si.edu/artwork/electronic-superhighway-continental-us-alaska-hawaii-71478
+
+#### Techno-Orientalism: Japan Panic — David Morley, Kevin Robins (1995)
+- Type: Paper · Status: Peer-reviewed · Published: Spaces of Identity: Global Media, Electronic Landscapes and Cultural Boundaries, Routledge · Lenses: Decolonial & non-Western · Key concept: techno-Orientalism
+- Idea: Names 'techno-Orientalism': in the 1980s West, Japan stood for a dehumanised technological future that threatened Western modernity.
+- Paper: https://doi.org/10.4324/9780203422977-11 (Spaces of Identity: Global Media, Electronic Landscapes and Cultural Boundaries, Routledge) doi:10.4324/9780203422977-11
+
+#### Disneyland with the Death Penalty — William Gibson (1993)
+- Type: Essay / report · Published: Wired 1(4) · Lenses: Cities & architecture
+- Idea: Gibson's portrait of Singapore as a clean, efficient, authoritarian future: an early Western image of Asia as the shape of things to come.
+- Page: https://www.wired.com/1993/04/gibson-2/
+
+#### High Aztech — Ernest Hogan (1992)
+- Type: Novel / story · Published: Tor Books · Lenses: Decolonial & non-Western
+- Idea: In a 2040s Mexico City where the Aztec gods are back as a state religion, a poet is infected with a virus that spreads belief.
+- Page: https://openlibrary.org/works/OL6044852W
+
+#### A Cyberfeminist Manifesto for the 21st Century — VNS Matrix (1991)
+- Type: Essay / report · Published: billboard and poster, Adelaide / Sydney · Lenses: Feminist & queer, HCI research · Key concept: cyberfeminism
+- Idea: 'The clitoris is a direct line to the matrix': four Australian artists coin cyberfeminism in a manifesto shown as a billboard.
+- Page: https://vnsmatrix.net/projects/the-cyberfeminist-manifesto-for-the-21st-century
+
+#### Cortez on Jupiter — Ernest Hogan (1990)
+- Type: Novel / story · Published: Tor Books · Lenses: Decolonial & non-Western
+- Idea: A Chicano graffiti artist from East LA is sent to make art with aliens on Jupiter: an early Chicano science-fiction novel.
+- Page: https://openlibrary.org/works/OL6044854W
+
+#### Borderlands/La Frontera: The New Mestiza — Gloria Anzaldúa (1987)
+- Type: Book · Published: Aunt Lute Books · Lenses: Decolonial & non-Western, Feminist & queer · Key concept: new mestiza consciousness
+- Idea: Written in English and Spanish: the US–Mexico border as a wound and a source of a 'new mestiza consciousness' that points to the future.
+- Page: https://openlibrary.org/works/OL61326W
+
+#### Good Morning, Mr. Orwell — Nam June Paik (1984)
+- Type: Video · Published: live satellite broadcast, New York–Paris, 1 January 1984 · Lenses: HCI research · not yet checked against a source page
+- Idea: A New Year's Day satellite broadcast linking artists across continents: Paik's answer to 1984, television as connection rather than surveillance.
+
+#### The Dialectic of Sex: The Case for Feminist Revolution — Shulamith Firestone (1970)
+- Type: Book · Published: William Morrow · Lenses: Feminist & queer, Bodies & biotech
+- Idea: Freedom from biology through technology: Firestone imagines artificial reproduction and cybernetic communism ending the sex class system.
+- Page: https://openlibrary.org/works/OL6320689W
 
 ### Solarpunk, protopia & hopeful futures
 
@@ -12499,19 +14180,19 @@ Movements that set out to make desirable futures imaginable again: solarpunk, ho
 - Idea: 'The opposite of grimdark is hopepunk. Pass it on.': kindness and stubborn hope as resistance.
 - Page: https://en.wikipedia.org/wiki/Hopepunk
 
-#### Sunvault: Stories of Solarpunk and Eco-Speculation — Phoebe Wagner, Brontë Christopher Wieland (eds.) (2015)
+#### Sunvault: Stories of Solarpunk and Eco-Speculation — Phoebe Wagner, Brontë Christopher Wieland (eds.) (2017)
 - Type: Book · Published: Upper Rubber Boot Books · Lenses: Climate & ecology
-- Idea: An early English-language solarpunk anthology.
+- Idea: An early English-language solarpunk anthology of stories and poems, crowdfunded in 2015.
 - Page: https://openlibrary.org/works/OL19331983W
 
 #### Solarpunk: Notes toward a manifesto — Adam Flynn (2014)
-- Type: Essay / report · Published: Project Hieroglyph (ASU) · Lenses: Climate & ecology · Key concept: solarpunk
+- Type: Essay / report · Published: Project Hieroglyph (ASU) · Lenses: Climate & ecology
 - Idea: Solarpunk as infrastructure-minded optimism: 'a future with a human face and dirt behind its ears'.
 - Page: https://hieroglyph.asu.edu/2014/09/solarpunk-notes-toward-a-manifesto/
 
 #### Solarpunk: Histórias ecológicas e fantásticas em um mundo sustentável — Gerson Lodi-Ribeiro (ed.) (2012)
 - Type: Book · Published: Editora Draco · Lenses: Climate & ecology
-- Idea: The Brazilian anthology often cited as the first solarpunk book.
+- Idea: The Brazilian anthology often cited as the first solarpunk book; translated into English in 2018.
 - Page: https://openlibrary.org/works/OL19924696W
 
 #### Protopia — Kevin Kelly (2011)
@@ -12528,13 +14209,21 @@ Movements that set out to make desirable futures imaginable again: solarpunk, ho
 
 Remaking the human and leaving the planet: transhumanism and extropy, space colonies, and their critics.
 
+#### The TESCREAL bundle: Eugenics and the promise of utopia through artificial general intelligence — Timnit Gebru, Émile P. Torres (2024)
+- Type: Paper · Status: Peer-reviewed · Published: First Monday 29(4) · Lenses: AI · Key concept: TESCREAL
+- Idea: Links transhumanism, extropianism, cosmism and longtermism into one 'TESCREAL' bundle descended from twentieth-century eugenics.
+- Paper: https://doi.org/10.5210/fm.v29i4.13636 (First Monday 29(4)) doi:10.5210/fm.v29i4.13636
+
 #### How We Became Posthuman: Virtual Bodies in Cybernetics, Literature, and Informatics — N. Katherine Hayles (1999)
-- Type: Book · Published: University of Chicago Press · Lenses: Feminist & queer · not yet checked against a source page
+- Type: Book · Published: University of Chicago Press · Lenses: Feminist & queer
 - Idea: How information lost its body: cybernetics, SF and the posthuman.
+- Page: https://openlibrary.org/works/OL1950416W
 
 ## AI Futures
 
 The future as told about, forecast for and now generated by artificial intelligence: narratives and imaginaries, the singularity and superintelligence, forecasting, scenarios and manifestos, and futuring with generative AI.
+
+**History.** Machines that think were a story before they were a field: Samuel Butler's 'Darwin among the Machines' (1863), Čapek's robots (1920). Turing's 1950 imitation game and the 1955 Dartmouth proposal, which named 'artificial intelligence', opened an era of confident forecasts; their failure brought the Lighthill Report (1973) and two AI winters. I. J. Good's 'intelligence explosion' (1965) and Vernor Vinge's 'singularity' (1993) gave the future its plot, carried on by Kurzweil, Yudkowsky and Bostrom's Superintelligence (2014). Critics answered from the start, from Weizenbaum and Dreyfus to Cegłowski, Mitchell and Bender. Deep learning, scaling laws (2020) and ChatGPT (2022) made AI futures a public and political matter: expert surveys, trend lines from Epoch and METR, the 2023 pause letter and extinction statement, state summits and laws in the UK, EU and China. Since 2024 lab leaders, forecasters and sceptics publish rival scenarios (Situational Awareness, Machines of Loving Grace, AI 2027, AI as Normal Technology), while generative models are used to simulate societies and write futures.
 
 ### AI narratives & imaginaries
 
@@ -13040,6 +14729,11 @@ The intelligence explosion from Good and Vinge to Bostrom, and the arguments abo
 
 Expert surveys, timeline models and trend lines for AI, and language models that forecast.
 
+#### Diversity is the Strength of the AI Crowd — Matthew Aitchison, Scott Jeen, Toby Shevlane, Ben Day (2026)
+- Type: Paper · Status: Preprint · Published: arXiv (ICML 2026 Workshop on Forecasting as a New Frontier of Intelligence) · Lenses: AI
+- Idea: With AI forecasters nearing superforecaster accuracy, shows that ensembles improve most by combining accurate models that err differently, since frontier models' forecasts are highly correlated.
+- Paper: https://arxiv.org/abs/2606.29661 (arXiv (ICML 2026 Workshop on Forecasting as a New Frontier of Intelligence))
+
 #### Which Economic Tasks are Performed with AI? Evidence from Millions of Claude Conversations — Kunal Handa, Alex Tamkin, Miles McCain, Saffron Huang et al. (Anthropic) (2025)
 - Type: Paper · Status: Preprint · Published: arXiv (Anthropic Economic Index) · Lenses: Business & corporate
 - Idea: The first Anthropic Economic Index maps real AI use onto occupational tasks: more augmentation than automation, concentrated in software and writing.
@@ -13259,10 +14953,30 @@ Scenario forecasts, essays and declarations that try to steer what AI becomes, a
 - Idea: The head of a frontier lab argues that the speed of frontier AI must now be deliberately paced, within democracies and globally.
 - Page: https://darioamodei.com/post/we-must-pace-the-frontier
 
+#### Pacing AI via Compute Reallocation — Thomas Larsen, Romeo Dean (2026)
+- Type: Essay / report · Published: AI Futures Project · Lenses: AI, Policy & government
+- Idea: Proposes audited disclosure of how AI companies use compute and a cap on the share spent on capabilities research, estimated to delay the intelligence explosion a year.
+- Page: https://pacing-ai.com/
+
+#### Perplexity and Intelligence — Jakub Pachocki (2026)
+- Type: Essay / report · Published: OpenAI · Lenses: AI, Policy & government
+- Idea: OpenAI's chief scientist proposes pretraining perplexity as a metric labs could share, and common limits on it that developers would not cross until monitoring of AI behaviour improves.
+- Page: https://openai.com/index/perplexity-and-intelligence/
+
 #### Q3.5 Timelines Update: Looks Like the Intelligence Explosion Will Happen in 2027 After All — Eli Lifland, Brendan Halstead, Daniel Kokotajlo, Romeo Dean, Thomas Larsen, Lukas Finnveden (2026)
 - Type: Essay / report · Published: AI Futures Project (Substack)
 - Idea: After METR estimated that AI was already speeding up AI research, the AI 2027 authors shortened their forecasts back to 2027.
 - Page: https://blog.aifutures.org/p/q35-timelines-update-looks-like-the
+
+#### We Must Pace the Frontier, Part 2 — Dario Amodei (2026)
+- Type: Essay / report · Published: darioamodei.com · Lenses: AI, Policy & government
+- Idea: Turns the call to pace frontier AI into principles for law: risk assessments, audits, embedded evaluators, and a waiting period before a model may help build its successor.
+- Page: https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+
+#### Anthropic & OpenAI should release their secret internal models — Dwarkesh Patel (2026)
+- Type: Essay / report · Published: dwarkesh.com · Lenses: AI, Policy & government
+- Idea: Amends Amodei's waiting period: no model may help build its successor until it has been publicly deployed for ninety days, closing the gap between internal and released AI.
+- Page: https://www.dwarkesh.com/p/no-internal-external-gap
 
 #### Gradual Disempowerment: Systemic Existential Risks from Incremental AI Development — Jan Kulveit, Raymond Douglas, Nora Ammann, Deger Turan, David Krueger, David Duvenaud (2025)
 - Type: Paper · Status: Preprint · Published: arXiv · Key concept: gradual disempowerment
@@ -13740,29 +15454,44 @@ Language models, generative agents and world models used to write scenarios, sim
 
 ### Studios & practices
 
+- **0[rphan]d[rift>]** (London) — Artist collective that worked with the CCRU and keeps an archive of hyperstition texts and images. https://www.orphandriftarchive.com/
 - **BCL** (Japan / Europe) — Artistic research group of Shiho Fukuhara and Georg Tremmel working with biotechnology, from DNA memorial trees to cloned GM carnations. https://bcl.io/
 - **Bureau of Inverse Technology** (San Francisco / London) — An anonymous 'information agency' that built sensing devices, such as the Suicide Box, to produce data institutions would not collect. https://www.bureauit.org/
 - **Droog** (Amsterdam (founded 1993)) — The Dutch design label whose witty conceptual objects, from its 1993 Milan debut, made ideas the content of products. https://www.droog.com/
 - **Dunne & Raby** (London, then New York) — Anthony Dunne and Fiona Raby's studio, which named critical design and shaped speculative design through projects, teaching at the RCA and The New School, and books. https://dunneandraby.co.uk/
+- **Future Affairs Administration (未来事务管理局)** (Beijing) — Beijing SF studio that publishes, translates and commissions Chinese SF and runs the Gravity Award.
 - **Interaction Research Studio** (Goldsmiths, London; later Northumbria University) — Bill Gaver's studio, which makes finished, curious devices such as the Drift Table and lives with them in people's homes to study design. https://research.northumbria.ac.uk/irs/
 - **Metahaven** (Amsterdam) — Amsterdam design and research studio whose identities, books and films for imagined states probe the politics of networks and transparency. https://metahaven.net/
 - **Survival Research Laboratories** (San Francisco (1978)) — Mark Pauline's machine-performance group, whose violent robot spectacles staged technology's destructive side. https://srl.org/
-- **Takram** (Tokyo) — Tokyo design-engineering firm whose speculative pieces, such as the Shenu artificial organs, sit beside its commercial product and service work. https://www.takram.com/
+- **Takram** (Tokyo and London) — Tokyo design-engineering firm whose speculative pieces, such as the Shenu artificial organs, sit beside its commercial product and service work. https://www.takram.com/
 - **Trend Union** (Paris) — Li Edelkoort's trend-forecasting studio, known for its seasonal trend books for fashion, textiles and interiors. https://www.trendunion.com/
 - **Unknown Fields Division** (London (Architectural Association)) — Nomadic design studio at the Architectural Association that travels to mines, dumps and factories at the ends of global supply chains. https://www.unknownfieldsdivision.com/
 
 ### Labs, centres & programmes
 
+- **ASU Center for Science and the Imagination** (Arizona State University, Tempe) — Ed Finn's centre for collaborative imagination: Project Hieroglyph, Future Tense Fiction, and anthologies on space, solar and climate futures. https://csi.asu.edu/
+- **Center for Humans and Machines** (Max Planck Institute for Human Development, Berlin) — Iyad Rahwan's centre for machine behaviour and the science fiction science method. https://www.mpib-berlin.mpg.de/chm
 - **CoFutures** (Oslo (founded 2018)) — An international research group on global futures and futurisms founded in Oslo in 2018, with ERC funding. https://cofutures.org/
 - **Computer Related Design, Royal College of Art** (London (from 1989)) — The RCA department and research studio where interaction design, Cultural Probes and Dunne's critical design took shape in the 1990s. http://web.archive.org/web/20011129200104/http://www.crd.rca.ac.uk:80/
+- **Culturally Embedded Computing Group** (Cornell University, Ithaca) — Phoebe Sengers' group at Cornell, home of reflective design and of critical readings of the cultural probes. https://cemcom.infosci.cornell.edu/people
+- **Cybernetic Culture Research Unit (CCRU)** (University of Warwick, then Leamington Spa (c. 1995–early 2000s)) — Para-academic collective formed at Warwick around Sadie Plant and Nick Land; coined 'hyperstition' and mixed theory, rave culture and occult fiction. Note: Described, not endorsed; Land's later writing fed the far-right neoreaction. https://www.urbanomic.com/book/ccru-writings-1997-2003/
+- **Design Fiction group, MIT Media Lab** (MIT Media Lab, Cambridge, Massachusetts (2013–2018)) — Media Lab research group founded by Sputniko! that made speculative pop videos and devices about gender, biotech and the body. https://www.media.mit.edu/groups/design-fiction/overview/
+- **Equator Interdisciplinary Research Collaboration** (United Kingdom (Southampton, Nottingham, RCA and others)) — EPSRC-funded collaboration (2000–2007) on the meeting of physical and digital life; Bill Gaver's group made the Drift Table within it. https://www.southampton.ac.uk/research/projects/equator
+- **Everyday Design Studio** (School of Interactive Arts and Technology, Simon Fraser University) — Ron Wakkary's studio, co-directed with William Odom, where material speculation and research products were developed. https://www.sfu.ca/siat/people/research-faculty/ron-wakkary.html
 - **Houston Foresight** (University of Houston) — The oldest graduate programme in foresight in the US, started at Clear Lake in 1974 and home of the Framework Foresight method. https://www.uh.edu/technology/departments/foresight/
+- **Public Design Workshop** (Georgia Tech, Atlanta) — Carl DiSalvo's design research studio at Georgia Tech for civic and experimental democratic practice. https://publicdesignworkshop.net/
+- **Scalable Cooperation (MIT Media Lab)** (MIT Media Lab, Cambridge, Massachusetts (2015–2020)) — Iyad Rahwan's Media Lab group, active from January 2015 to July 2020, which built the Moral Machine. https://www.media.mit.edu/groups/scalable-cooperation/overview/
 - **SUSTech Center for Science and Human Imagination** (Southern University of Science and Technology, Shenzhen) — Wu Yan's centre for SF studies and the study of science and the human imagination in China.
 - **SymbioticA** (University of Western Australia, Perth (2000)) — An artistic research lab inside a biology school, where artists use the tools of life science hands-on. https://www.symbiotica.uwa.edu.au/
+- **Threatcasting Lab** (Arizona State University) — Brian David Johnson's lab that runs threatcasting workshops and publishes their futures as reports and graphic novellas. https://threatcasting.asu.edu/
+- **Transdisciplinary Design MFA, Parsons** (Parsons School of Design, The New School, New York) — Graduate programme launched in 2010 under its founding director Jamer Hunt, teaching design for complex social problems. https://www.newschool.edu/pressroom/pressreleases/2010/transdesign.aspx
+- **Urban Futures Studio** (Utrecht University, Netherlands) — Research studio that studies and stages 'techniques of futuring' for sustainable cities. https://www.uu.nl/en/research/urban-futures-studio
 
 ### Institutes & think tanks
 
 - **Australian Foresight Institute** (Swinburne University of Technology, Melbourne (1999–2005)) — Richard Slaughter's institute at Swinburne, which taught strategic foresight and critical and integral futures.
 - **Center for Engaged Foresight** (Pasig City, Philippines) — Philippine futures centre led by Shermon Cruz that trains governments and schools in Southeast Asia in foresight. https://engagedforesight.com/
+- **Centre for Invention and Social Process (CSISP / CISP)** (Goldsmiths, University of London) — Goldsmiths research centre founded in 2003 where sociologists such as Mike Michael and Alex Wilkie made speculative design a method of social research. https://www.gold.ac.uk/cisp/about-us/
 - **Centre for Postnormal Policy and Futures Studies** (international network) — Ziauddin Sardar's centre for research on postnormal times and the futures of Muslim societies. https://postnormaltim.es/
 - **Copenhagen Institute for Futures Studies** (Copenhagen) — Independent futures institute founded in 1969 on the initiative of Thorkil Kristensen. https://cifs.dk/
 - **Finland Futures Research Centre** (University of Turku) — Finland's main academic futures centre, founded in 1992, home of the Futures of a Complex World conference. https://www.utu.fi/en/university/turku-school-of-economics/finland-futures-research-centre
@@ -13772,6 +15501,7 @@ Language models, generative agents and world models used to write scenarios, sim
 - **Graduate Institute of Futures Studies, Tamkang University** (Tamsui, New Taipei) — Taiwan's futures studies institute (2002), built on Tamkang's futures teaching since the 1970s; publisher of the Journal of Futures Studies. https://future.tku.edu.tw/
 - **Hawaii Research Center for Futures Studies** (University of Hawaiʻi at Mānoa) — Created by the Hawaiʻi legislature in 1971; Jim Dator's 'Manoa school' of alternative futures and the training ground of experiential futures. https://manoa.hawaii.edu/futures-center/
 - **Interaction Design Institute Ivrea** (Ivrea, Italy (2001–2006)) — Telecom Italia's graduate school of interaction design, where Arduino began and critical interaction design was taught. https://interactionivrea.org/en/index.asp
+- **Interactive Institute** (Sweden (1998–2017)) — Swedish design research institute where programmes such as Static! and Switch! explored energy through everyday things; merged into RISE in 2017. https://ijdesign.org/index.php/IJDesign/article/view/492/222
 - **IZT – Institut für Zukunftsstudien und Technologiebewertung** (Berlin) — Berlin institute for futures studies and technology assessment, founded by Rolf Kreibich in 1981. https://www.izt.de/
 - **J. Wayne and Elsie M. Gunn Center for the Study of Science Fiction** (University of Kansas, Lawrence) — The University of Kansas centre founded by the writer James Gunn for teaching and studying SF. https://sfcenter.ku.edu/
 - **Metafuture** (Brisbane) — Sohail Inayatullah and Ivana Milojević's futures research and training network, the home of causal layered analysis workshops. https://www.metafuture.org/
@@ -13783,9 +15513,13 @@ Language models, generative agents and world models used to write scenarios, sim
 
 ### Companies & consultancies
 
+- **Comma Press** (Manchester) — Not-for-profit short-story publisher behind the '+100' anthologies and the science-into-fiction series pairing writers with researchers. https://commapress.co.uk/
 - **Global Business Network** (Emeryville, California (1987–2013)) — Scenario consultancy founded by Peter Schwartz, Jay Ogilvy, Stewart Brand, Napier Collyns and Lawrence Wilkinson; it spread the 2×2 scenario matrix.
 - **Good Judgment Inc** (New York) — Company spun out of the Good Judgment Project that sells forecasts from its superforecasters and runs the public Good Judgment Open. https://goodjudgment.com/
+- **Hyperdub** (London) — Record label founded by Kode9 (Steve Goodman) that carried the CCRU's sonic fiction into dubstep and beyond. https://hyperdub.net/
 - **Reos Partners** (Cambridge MA, Geneva, Johannesburg and elsewhere) — Social enterprise co-founded by Adam Kahane that runs transformative scenario projects with divided stakeholders. https://reospartners.com/
+- **SciFutures** (United States) — Consultancy that uses science fiction writers and SF prototyping to help companies imagine their preferred futures. https://www.scifutures.com/
+- **Urbanomic** (Falmouth, UK) — Publisher and arts organisation founded by Robin Mackay (now Maya B. Kronic); publishes the CCRU, Land, Negarestani and much speculative philosophy. https://www.urbanomic.com/
 - **WGSN** (London (founded 1998)) — Online trend-forecasting service for fashion and consumer goods, founded in London in 1998. https://www.wgsn.com/
 
 ### Museums, festivals & venues
@@ -13793,18 +15527,27 @@ Language models, generative agents and world models used to write scenarios, sim
 - **Eaton Collection of Science Fiction & Fantasy** (University of California, Riverside) — One of the largest public collections of SF, fantasy and fan material, at the UC Riverside library. https://library.ucr.edu/collections/eaton-collection-of-science-fiction-fantasy
 - **Z33** (Hasselt, Belgium) — Hasselt house for contemporary art, design and architecture whose 2007 Designing Critical Design gave critical design its first institutional show. https://www.z33.be/
 
+### Journals & publishers
+
+- **Future Tense** (Slate, New America and Arizona State University) — A partnership of Slate, New America and ASU on emerging technology, which publishes Future Tense Fiction with expert responses. https://slate.com/technology/future-tense
+
 ### Societies & communities
 
 - **Association of Professional Futurists** (founded 2002) — Professional association of futurists and foresight practitioners, founded in 2002; publisher of the Foresight Competency Model. https://www.apf.org/
 - **China Society for Futures Studies** (Beijing (founded 1979)) — China's national society of futures research, founded in January 1979, publisher of the journal 未来与发展 (Future and Development).
+- **Creative Science Foundation** (United Kingdom) — Not-for-profit that promotes science fiction prototyping, micro (flash-fiction) prototypes and Creative Science workshops, held since 2010. https://creative-science.org/
 - **Critical Art Ensemble** (United States (formed 1986, Tallahassee)) — Tactical-media collective whose performances and fake labs put biotechnology and surveillance before public judgement. http://critical-art.net/
 - **Finnish Society for Futures Studies** (Helsinki) — Finland's learned society for futures research, founded in 1980; publisher of the journal Futura. https://www.tutuseura.fi/
 - **Institute for Applied Autonomy** (United States (1998)) — Anonymous collective of 'contestational robotics' that built tools such as iSee and TXTmob for activists. http://web.archive.org/web/20020124091728/http://www.appliedautonomy.com:80/
 - **International Futures Forum** (Aberdour, Scotland (founded 2001)) — Scottish charity that developed Three Horizons practice and other tools for 'transformative innovation'. https://www.internationalfuturesforum.com/
 - **Japan Society of Futurology** (Tokyo (founded 1968)) — Founded in July 1968 from a 1967 roundtable of Hayashi Yujiro, Umesao Tadao, Komatsu Sakyo, Kato Hidetoshi and Kawazoe Noboru.
+- **Laboria Cuboniks** (International, online (founded 2014)) — A six-member feminist collective that wrote the Xenofeminism manifesto. https://laboriacuboniks.net/
+- **LessWrong** (Online (founded 2009)) — Rationalist forum where Roko's basilisk, 'Simulators' and the Waluigi effect were first posted; a main venue for AI-safety writing. https://www.lesswrong.com/
 - **Metaculus** (Santa Cruz, California (online)) — Online forecasting community and aggregation engine, with long-running question series on AI, science and geopolitics. https://www.metaculus.com/
+- **Metagov** (online) — Research community on digital governance; a sponsor of the Protopian Prize. https://metagov.org/
 - **Next Nature Network** (Eindhoven) — Dutch network and museum founded by Koert van Mensvoort that stages speculative products such as the NANO Supermarket to debate technology as nature. https://nextnature.org/en/about
 - **Science Fiction Research Association** (Founded October 1970, North America) — The oldest professional organisation for the study of SF and fantasy; it gives the Pilgrim Award for lifetime contributions to SF scholarship. https://sfra.org/
+- **SIGMA Forum** (United States) — A group of SF writers, many with doctorates in technical fields, who offer futurism consulting to the US government. https://www.sigmaforum.org/
 - **Teach the Future** (United States, global network) — Peter Bishop's non-profit, started in 2013, that brings futures thinking into schools. https://www.teachthefuture.org/
 - **The Yes Men** (United States (1996)) — Culture-jamming duo who impersonate corporations and agencies to stage the futures those bodies should, but will not, announce. https://theyesmen.org/
 - **World Future Society** (Washington, DC area (founded 1966)) — The popular association of futurists founded by Edward Cornish in 1966; publisher of The Futurist. https://www.worldfuture.org/

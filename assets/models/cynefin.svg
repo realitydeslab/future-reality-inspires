@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">The Cynefin framework</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <rect class="fa" x="60" y="56" width="336" height="180" rx="10"/>
+  <rect class="fb" x="404" y="56" width="336" height="180" rx="10"/>
+  <rect class="fd" x="60" y="244" width="336" height="180" rx="10"/>
+  <rect class="fc" x="404" y="244" width="336" height="180" rx="10"/>
+  <text x="228" y="42" text-anchor="middle" class="t-s" data-en="unordered" data-zh="无序">unordered</text>
+  <text x="572" y="42" text-anchor="middle" class="t-s" data-en="ordered" data-zh="有序">ordered</text>
+  <text x="228" y="104" text-anchor="middle" class="t-a" data-en="Complex" data-zh="复杂">Complex</text>
+  <text x="228" y="132" text-anchor="middle" data-en="probe – sense – respond" data-zh="探测 – 感知 – 响应">probe – sense – respond</text>
+  <text x="228" y="156" text-anchor="middle" class="t-s" data-en="emergent practice" data-zh="涌现的做法">emergent practice</text>
+  <text x="572" y="104" text-anchor="middle" class="t-b" data-en="Complicated" data-zh="繁杂">Complicated</text>
+  <text x="572" y="132" text-anchor="middle" data-en="sense – analyse – respond" data-zh="感知 – 分析 – 响应">sense – analyse – respond</text>
+  <text x="572" y="156" text-anchor="middle" class="t-s" data-en="good practice" data-zh="良好做法">good practice</text>
+  <text x="228" y="346" text-anchor="middle" class="t-d" data-en="Chaotic" data-zh="混沌">Chaotic</text>
+  <text x="228" y="374" text-anchor="middle" data-en="act – sense – respond" data-zh="行动 – 感知 – 响应">act – sense – respond</text>
+  <text x="228" y="398" text-anchor="middle" class="t-s" data-en="novel practice" data-zh="新颖的做法">novel practice</text>
+  <text x="572" y="346" text-anchor="middle" class="t-c" data-en="Clear" data-zh="清晰">Clear</text>
+  <text x="572" y="374" text-anchor="middle" data-en="sense – categorise – respond" data-zh="感知 – 归类 – 响应">sense – categorise – respond</text>
+  <text x="572" y="398" text-anchor="middle" class="t-s" data-en="best practice" data-zh="最佳做法">best practice</text>
+  <ellipse class="f0" cx="400" cy="240" rx="92" ry="38"/><ellipse class="ln" cx="400" cy="240" rx="92" ry="38"/>
+  <text x="400" y="237" text-anchor="middle" data-en="Confusion" data-zh="困惑">Confusion</text>
+  <text x="400" y="256" text-anchor="middle" class="t-s" data-en="which domain?" data-zh="身处哪个领域？">which domain?</text>
+  <path class="ln-dash" d="M500 430C460 452 300 452 260 430" marker-end="url(#arr-soft)"/>
+  <text x="380" y="470" text-anchor="middle" class="t-s" data-en="the fold: complacency tips clear into chaos" data-zh="断崖：自满使清晰跌入混沌">the fold: complacency tips clear into chaos</text>
+  <text x="776" y="476" text-anchor="end" class="t-s" data-en="after Snowden (1999–2020)" data-zh="据 Snowden（1999–2020）重绘">after Snowden (1999–2020)</text>
+</svg>

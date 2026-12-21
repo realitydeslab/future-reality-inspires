@@ -1,0 +1,173 @@
+{
+ "batch": "masters",
+ "orgs": [
+  {
+   "id": "equator-irc",
+   "name": "Equator Interdisciplinary Research Collaboration",
+   "type": "lab",
+   "fields": [
+    "speculative"
+   ],
+   "based": "United Kingdom (Southampton, Nottingham, RCA and others)",
+   "based_zh": "英国（南安普顿、诺丁汉、皇家艺术学院等）",
+   "url": "https://www.southampton.ac.uk/research/projects/equator",
+   "description": "EPSRC-funded collaboration (2000–2007) on the meeting of physical and digital life; Bill Gaver's group made the Drift Table within it.",
+   "description_zh": "EPSRC 资助的合作项目（2000–2007），研究物理生活与数字生活的交汇；Bill Gaver 的团队在其中做出“漂移桌”。",
+   "people": [
+    "Bill Gaver"
+   ],
+   "founded": 2000,
+   "closed": 2007
+  },
+  {
+   "id": "cemcom",
+   "name": "Culturally Embedded Computing Group",
+   "type": "lab",
+   "fields": [
+    "speculative"
+   ],
+   "based": "Cornell University, Ithaca",
+   "based_zh": "伊萨卡，康奈尔大学",
+   "url": "https://cemcom.infosci.cornell.edu/people",
+   "description": "Phoebe Sengers' group at Cornell, home of reflective design and of critical readings of the cultural probes.",
+   "description_zh": "Phoebe Sengers 在康奈尔大学的小组，反思性设计以及对文化探针的批判性解读的发源地。",
+   "people": [
+    "Phoebe Sengers"
+   ]
+  },
+  {
+   "id": "everyday-design-studio",
+   "name": "Everyday Design Studio",
+   "type": "lab",
+   "fields": [
+    "speculative"
+   ],
+   "based": "School of Interactive Arts and Technology, Simon Fraser University",
+   "based_zh": "西蒙菲莎大学交互艺术与技术学院",
+   "url": "https://www.sfu.ca/siat/people/research-faculty/ron-wakkary.html",
+   "description": "Ron Wakkary's studio, co-directed with William Odom, where material speculation and research products were developed.",
+   "description_zh": "Ron Wakkary 的工作室，与 William Odom 共同主持，物质思辨与研究产品在此发展。",
+   "people": [
+    "Ron Wakkary",
+    "William Odom"
+   ],
+   "image": {
+    "url": "https://www.sfu.ca/content/dam/sfu/siat/People/Research_Faculty/RonWakkary copy.jpeg",
+    "kind": "lab",
+    "credit": "© Everyday Design Studio",
+    "licence": "© Everyday Design Studio, from their site",
+    "source": "https://www.sfu.ca/siat/people/research-faculty/ron-wakkary.html"
+   }
+  },
+  {
+   "id": "public-design-workshop",
+   "name": "Public Design Workshop",
+   "type": "lab",
+   "fields": [
+    "speculative"
+   ],
+   "based": "Georgia Tech, Atlanta",
+   "based_zh": "亚特兰大，佐治亚理工学院",
+   "url": "https://publicdesignworkshop.net/",
+   "description": "Carl DiSalvo's design research studio at Georgia Tech for civic and experimental democratic practice.",
+   "description_zh": "Carl DiSalvo 在佐治亚理工学院的设计研究工作室，从事公民与实验性民主实践。",
+   "people": [
+    "Carl DiSalvo"
+   ]
+  },
+  {
+   "id": "interactive-institute-se",
+   "name": "Interactive Institute",
+   "type": "institute",
+   "fields": [
+    "speculative"
+   ],
+   "based": "Sweden (1998–2017)",
+   "based_zh": "瑞典（1998–2017）",
+   "url": "https://ijdesign.org/index.php/IJDesign/article/view/492/222",
+   "description": "Swedish design research institute where programmes such as Static! and Switch! explored energy through everyday things; merged into RISE in 2017.",
+   "description_zh": "瑞典设计研究机构，Static! 与 Switch! 等纲领在此借日常物件探讨能源；2017 年并入 RISE。",
+   "people": [
+    "Johan Redström",
+    "Ramia Mazé"
+   ],
+   "founded": 1998,
+   "closed": 2017,
+   "image": {
+    "url": "https://ijdesign.org/public/journals/1/TOC/492.png",
+    "kind": "lab",
+    "credit": "© International Journal of Dsign",
+    "licence": "© International Journal of Dsign, from their site",
+    "source": "https://ijdesign.org/index.php/IJDesign/article/view/492/222"
+   }
+  },
+  {
+   "id": "mit-design-fiction-group",
+   "name": "Design Fiction group, MIT Media Lab",
+   "type": "lab",
+   "fields": [
+    "speculative"
+   ],
+   "based": "MIT Media Lab, Cambridge, Massachusetts (2013–2018)",
+   "based_zh": "马萨诸塞州剑桥，麻省理工学院媒体实验室（2013–2018）",
+   "url": "https://www.media.mit.edu/groups/design-fiction/overview/",
+   "description": "Media Lab research group founded by Sputniko! that made speculative pop videos and devices about gender, biotech and the body.",
+   "description_zh": "Sputniko! 创立的媒体实验室研究组，围绕性别、生物技术与身体制作思辨性的流行视频与装置。",
+   "people": [
+    "Sputniko!",
+    "Ai Hasegawa"
+   ],
+   "founded": 2013,
+   "closed": 2018,
+   "image": {
+    "url": "https://dam-prod.media.mit.edu/thumb/2016/10/24/design-fiction-hero.png.1400x1400.png",
+    "kind": "lab",
+    "credit": "© MIT Media Lab",
+    "licence": "© MIT Media Lab, from their site",
+    "source": "https://www.media.mit.edu/groups/design-fiction/overview/"
+   }
+  },
+  {
+   "id": "cisp-goldsmiths",
+   "name": "Centre for Invention and Social Process (CSISP / CISP)",
+   "type": "institute",
+   "fields": [
+    "speculative"
+   ],
+   "based": "Goldsmiths, University of London",
+   "based_zh": "伦敦大学金史密斯学院",
+   "url": "https://www.gold.ac.uk/cisp/about-us/",
+   "description": "Goldsmiths research centre founded in 2003 where sociologists such as Mike Michael and Alex Wilkie made speculative design a method of social research.",
+   "description_zh": "2003 年成立的金史密斯学院研究中心，Mike Michael、Alex Wilkie 等社会学家在此把思辨设计变成社会研究方法。",
+   "people": [
+    "Mike Michael",
+    "Alex Wilkie"
+   ],
+   "founded": 2003,
+   "image": {
+    "url": "https://www.gold.ac.uk/static/images/generic-social-media-card.jpg",
+    "kind": "lab",
+    "credit": "© Goldsmiths, University of London",
+    "licence": "© Goldsmiths, University of London, from their site",
+    "source": "https://www.gold.ac.uk/cisp/about-us/"
+   }
+  },
+  {
+   "id": "parsons-td",
+   "name": "Transdisciplinary Design MFA, Parsons",
+   "type": "lab",
+   "fields": [
+    "speculative"
+   ],
+   "based": "Parsons School of Design, The New School, New York",
+   "based_zh": "纽约新学院帕森斯设计学院",
+   "url": "https://www.newschool.edu/pressroom/pressreleases/2010/transdesign.aspx",
+   "description": "Graduate programme launched in 2010 under its founding director Jamer Hunt, teaching design for complex social problems.",
+   "description_zh": "2010 年推出的研究生项目，由创始主任 Jamer Hunt 主持，教授面向复杂社会问题的设计。",
+   "people": [
+    "Jamer Hunt"
+   ],
+   "founded": 2010
+  }
+ ]
+}

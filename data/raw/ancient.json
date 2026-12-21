@@ -1,0 +1,671 @@
+{
+ "batch": "ancient",
+ "works": [
+  {
+   "id": "ptolemy-1940-tetrabiblos",
+   "title": "Tetrabiblos",
+   "year": 1940,
+   "authors": "Claudius Ptolemy (tr. F. E. Robbins)",
+   "field": "history",
+   "sub": "premodern",
+   "kind": "book",
+   "venue": "Loeb Classical Library 435, Harvard University Press",
+   "source_url": "https://web.archive.org/web/20250526054151/https://www.loebclassics.com/view/LCL435/1940/volume.xml",
+   "idea_en": "Ptolemy's astrology (2nd century CE) holds that the stars' influence can be known only with probability, and sets out forecasts for nations and persons; dated by the Loeb translation.",
+   "idea_zh": "托勒密作于公元二世纪、成书于《至大论》之后的占星著作，主张星辰的影响只能以或然的方式得知，并分述对国家与对个人的预测；年份取 Loeb 英译本。",
+   "status": "other",
+   "images": [
+    {
+     "url": "http://www.loebclassics.com/loeb-facebook-icon.png",
+     "kind": "cover",
+     "credit": "© Loeb Classical Library",
+     "licence": "© Loeb Classical Library, from the publisher page",
+     "source": "https://web.archive.org/web/20250526054151/https://www.loebclassics.com/view/LCL435/1940/volume.xml"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Quadritpartitum.jpg",
+     "kind": "photo",
+     "credit": "Claudius Ptolemy",
+     "licence": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Quadritpartitum.jpg"
+    }
+   ],
+   "verified": "wayback, page, wikipedia 2026-12-21",
+   "_check": {
+    "page_title": "Ptolemy, Tetrabiblos | Loeb Classical Library",
+    "ol": null,
+    "wiki": {
+     "title": "Tetrabiblos",
+     "year": 200,
+     "description": "Book by Claudius Ptolemaeus"
+    }
+   }
+  },
+  {
+   "id": "daldis-2012-artemidorus-oneirocritica-text-translation",
+   "title": "Artemidorus' Oneirocritica: Text, Translation, and Commentary",
+   "year": 2012,
+   "authors": "Artemidorus of Daldis (tr. Daniel E. Harris-McCoy)",
+   "field": "history",
+   "sub": "premodern",
+   "kind": "book",
+   "venue": "Oxford University Press",
+   "source_url": "https://en.wikipedia.org/wiki/Oneirocritica",
+   "idea_en": "The one Greco-Roman dream book to survive (2nd century CE): five books that read dreams as forecasts, built from cases the author collected; dated here by the 2012 translation.",
+   "idea_zh": "唯一传世的希腊罗马解梦书（公元二世纪）：五卷，把梦读作对将来的预示，材料来自作者亲自收集的案例；年份取 2012 年英译本。",
+   "status": "other",
+   "images": [],
+   "verified": "page, wikipedia 2026-12-21",
+   "_check": {
+    "page_title": "Oneirocritica - Wikipedia",
+    "ol": null,
+    "wiki": {
+     "title": "Oneirocritica",
+     "year": null,
+     "description": "Treatise on dream interpretation by Artemidorus in the 2nd century AD"
+    }
+   }
+  },
+  {
+   "id": "lilly-1647-christian-astrology",
+   "title": "Christian Astrology",
+   "year": 1647,
+   "authors": "William Lilly",
+   "field": "history",
+   "sub": "premodern",
+   "kind": "book",
+   "venue": "John Partridge and Humphrey Blunden, London",
+   "source_url": "https://en.wikipedia.org/wiki/William_Lilly",
+   "idea_en": "The first full manual of astrology in English, chiefly of horary astrology: a chart cast for the moment a question is asked answers it.",
+   "idea_zh": "第一部完整的英文占星手册，主要讲卜卦占星：为提问的那一刻起盘，以此回答问题。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/William_Lilly.jpg",
+     "kind": "cover",
+     "credit": "© en.wikipedia.org",
+     "licence": "© en.wikipedia.org, from the publisher page",
+     "source": "https://en.wikipedia.org/wiki/William_Lilly"
+    }
+   ],
+   "verified": "page, wikipedia 2026-12-21"
+  },
+  {
+   "id": "roys-1933-book-chilam-balam-chumayel",
+   "title": "The Book of Chilam Balam of Chumayel",
+   "year": 1933,
+   "authors": "Ralph L. Roys (tr.)",
+   "field": "history",
+   "sub": "premodern",
+   "kind": "book",
+   "venue": "Carnegie Institution of Washington, Publication 438",
+   "source_url": "https://www.sacred-texts.com/nam/maya/cbc/index.htm",
+   "idea_en": "A Yucatec Maya book copied in 1782 that mixes history and prophecy arranged by k'atun, the 20-year period whose events were expected to return; dated here by Roys's translation.",
+   "idea_zh": "1782 年抄成的尤卡坦玛雅文书，历史与预言按卡吞（约二十年一周期，其事被认为会周而复始）编排；年份取 Roys 英译本。",
+   "lenses": [
+    "indigenous",
+    "decolonial"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/14886626-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Book of Chilam Balam of Chumayel (1967)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL22457730W"
+    }
+   ],
+   "verified": "page, openlibrary, wikipedia 2026-12-21"
+  },
+  {
+   "id": "albalkhi-2000-abu-masar-historical-astrology",
+   "title": "Abū Maʿšar on Historical Astrology: The Book of Religions and Dynasties (On the Great Conjunctions)",
+   "year": 2000,
+   "authors": "Abū Maʿshar al-Balkhī (ed. and tr. Keiji Yamamoto and Charles Burnett)",
+   "field": "history",
+   "sub": "premodern",
+   "kind": "book",
+   "venue": "Brill, Leiden (2 vols.)",
+   "source_url": "https://web.archive.org/web/20250706040620/https://brill.com/display/title/2134",
+   "idea_en": "Edition and translation of the 9th-century treatise that dates the rise and fall of religions and dynasties by the cycles of Saturn–Jupiter conjunctions.",
+   "idea_zh": "九世纪论著的校勘本与英译：以土星—木星会合的周期来推定宗教与王朝的兴衰。",
+   "status": "other",
+   "images": [],
+   "verified": "wayback, page 2026-12-21",
+   "_check": {
+    "page_title": "Humanistic Emphases in the Educational Thought of Vincent of Beauvais | Brill",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "keightley-1978-sources-shang-history-oracle",
+   "title": "Sources of Shang History: The Oracle-Bone Inscriptions of Bronze Age China",
+   "year": 1978,
+   "authors": "David N. Keightley",
+   "field": "history",
+   "sub": "historiography",
+   "kind": "book",
+   "venue": "University of California Press, Berkeley",
+   "source_url": "https://ci.nii.ac.jp/ncid/BA55027870",
+   "idea_en": "The standard English guide to the Shang oracle bones: how the bones were prepared, cracked and inscribed, and how the charge, prognostication and verification are read.",
+   "idea_zh": "关于商代甲骨的标准英文指南：甲骨如何整治、灼裂与刻辞，命辞、占辞与验辞如何释读。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/324174-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Sources of Shang History: The Oracle-Bone Inscriptions of Bronze Age China (1978)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL7015475W"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-21"
+  },
+  {
+   "id": "smith-2008-fathoming-cosmos-ordering-world",
+   "title": "Fathoming the Cosmos and Ordering the World: The Yijing (I Ching, or Classic of Changes) and Its Evolution in China",
+   "year": 2008,
+   "authors": "Richard J. Smith",
+   "field": "history",
+   "sub": "historiography",
+   "kind": "book",
+   "venue": "University of Virginia Press, Charlottesville",
+   "source_url": "https://www.upress.virginia.edu/title/2188",
+   "idea_en": "A history of the Yijing from a Zhou divination manual to a classic of cosmology, and of how Chinese diviners and scholars used it over three thousand years.",
+   "idea_zh": "《易经》从周代占卜手册变为宇宙论经典的历史，以及中国的占者与学者三千年来如何使用它。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://upress-covers.s3.us-east-1.amazonaws.com/2188.jpg",
+     "kind": "cover",
+     "credit": "© upress.virginia.edu",
+     "licence": "© upress.virginia.edu, from the publisher page",
+     "source": "https://www.upress.virginia.edu/title/2188/"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/8861894-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Fathoming the Cosmos and Ordering the World: The Yijing (I Ching, or Classic of Changes) and Its Evolution in China (2018)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL20210922W"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-21"
+  },
+  {
+   "id": "smith-1991-fortune-tellers-philosophers-divination",
+   "title": "Fortune-tellers and Philosophers: Divination in Traditional Chinese Society",
+   "year": 1991,
+   "authors": "Richard J. Smith",
+   "field": "history",
+   "sub": "historiography",
+   "kind": "book",
+   "venue": "Westview Press, Boulder",
+   "source_url": "https://www.routledge.com/Fortune-tellers-and-Philosophers-Divination-In-Traditional-Chinese-Society/Smith/p/book/9780367159801",
+   "idea_en": "A survey of late imperial Chinese divination, from the state almanac and the Yijing to fate calculation, physiognomy, geomancy and temple lots, and of the people who practised it.",
+   "idea_zh": "清代中国占卜的全面考察：从官方历书、《易经》到算命、相术、风水与求签，以及从事这些术数的人。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://images.routledge.com/common/jackets/crclarge/978036715/9780367159801.jpg",
+     "kind": "cover",
+     "credit": "© Routledge & CRC Press",
+     "licence": "© Routledge & CRC Press, from the publisher page",
+     "source": "https://www.routledge.com/Fortune-tellers-and-Philosophers-Divination-In-Traditional-Chinese-Society/Smith/p/book/9780367159801"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-21"
+  },
+  {
+   "id": "loewe-1994-divination-mythology-monarchy-han",
+   "title": "Divination, Mythology and Monarchy in Han China",
+   "year": 1994,
+   "authors": "Michael Loewe",
+   "field": "history",
+   "sub": "historiography",
+   "kind": "book",
+   "venue": "Cambridge University Press",
+   "source_url": "https://wellcomecollection.org/works/p28bqafu",
+   "idea_en": "Essays on how the Han state used divination, omens and the cycle of the five phases to legitimate and check imperial rule.",
+   "idea_zh": "论汉代国家如何借占卜、征兆与五行循环来确立并制约皇权的论文集。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://i.wellcomecollection.org/assets/icons/square_icon.png",
+     "kind": "cover",
+     "credit": "© Wellcome Collection",
+     "licence": "© Wellcome Collection, from the publisher page",
+     "source": "https://wellcomecollection.org/works/p28bqafu"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/340236-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Divination, Mythology and Monarchy in Han China (1994)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL3936956W"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-21"
+  },
+  {
+   "id": "harper-2017-books-fate-popular-culture",
+   "title": "Books of Fate and Popular Culture in Early China: The Daybook Manuscripts of the Warring States, Qin, and Han",
+   "year": 2017,
+   "authors": "Donald Harper and Marc Kalinowski (eds.)",
+   "field": "history",
+   "sub": "historiography",
+   "kind": "book",
+   "venue": "Brill, Leiden",
+   "source_url": "https://ci.nii.ac.jp/ncid/BB2493002X",
+   "idea_en": "Studies of the excavated daybooks (rishu): tables of lucky and unlucky days used by officials and households, and the ancestors of the Chinese almanac.",
+   "idea_zh": "对出土日书的研究：官吏与百姓用来择吉避凶的日子表，也是中国历书的前身。",
+   "lenses": [
+    "chinese"
+   ],
+   "paper": {
+    "doi": "10.1163/9789004349315",
+    "arxiv": "",
+    "venue": "Brill, Leiden",
+    "title": "Books of Fate and Popular Culture in Early China: The Daybook Manuscripts of the Warring States, Qin, and Han",
+    "url": "https://doi.org/10.1163/9789004349315"
+   },
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "CiNii 図書 - Books of fate and popular culture in early China : the daybook manuscripts of the Warring States, Qin, and Han",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "raphals-2013-divination-prediction-early-china",
+   "title": "Divination and Prediction in Early China and Ancient Greece",
+   "year": 2013,
+   "authors": "Lisa Raphals",
+   "field": "history",
+   "sub": "historiography",
+   "kind": "book",
+   "venue": "Cambridge University Press",
+   "source_url": "https://search.worldcat.org/title/Divination-and-prediction-in-early-China-and-ancient-Greece/oclc/814951912",
+   "idea_en": "A comparison of how early China and ancient Greece practised, institutionalised and criticised divination, treated as a form of prediction.",
+   "idea_zh": "比较早期中国与古希腊如何施行占卜、将其制度化并加以批评，把占卜当作一种预测来研究。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/7480355-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Divination and Prediction in Early China and Ancient Greece (2013)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL17388727W"
+    }
+   ],
+   "verified": "page(bot-wall), openlibrary 2026-12-21"
+  },
+  {
+   "id": "rochberg-2004-heavenly-writing-divination-horoscopy",
+   "title": "The Heavenly Writing: Divination, Horoscopy, and Astronomy in Mesopotamian Culture",
+   "year": 2004,
+   "authors": "Francesca Rochberg",
+   "field": "history",
+   "sub": "historiography",
+   "kind": "book",
+   "venue": "Cambridge University Press",
+   "source_url": "https://bmcr.brynmawr.edu/?p=24478",
+   "idea_en": "Rochberg argues that Mesopotamian celestial omens, horoscopes and mathematical astronomy were one scholarly enterprise of reading and predicting the sky.",
+   "idea_zh": "Rochberg 认为美索不达米亚的天象征兆、星占与数理天文学是同一项学术事业：解读并预测天空。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/358139-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Heavenly Writing: Divination, Horoscopy, and Astronomy in Mesopotamian Culture (2004)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL2739025W"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-21"
+  },
+  {
+   "id": "pingree-1997-from-astral-omens-astrology",
+   "title": "From Astral Omens to Astrology: From Babylon to Bīkāner",
+   "year": 1997,
+   "authors": "David Pingree",
+   "field": "history",
+   "sub": "historiography",
+   "kind": "book",
+   "venue": "Istituto Italiano per l'Africa e l'Oriente, Rome",
+   "source_url": "https://search.worldcat.org/search?q=From+Astral+Omens+to+Astrology+Pingree",
+   "idea_en": "Pingree traces how Babylonian celestial omens passed into Greek horoscopic astrology and from there into India, Iran and Islam.",
+   "idea_zh": "Pingree 追溯巴比伦天象征兆如何进入希腊的星盘占星术，再传入印度、伊朗与伊斯兰世界。",
+   "status": "other",
+   "images": [],
+   "verified": "page, openlibrary 2026-12-21",
+   "_check": {
+    "page_title": "From Astral Omens to Astrology Pingree - Search Results",
+    "ol": {
+     "title": "From astral omens to astrology",
+     "authors": [
+      "David Edwin Pingree"
+     ],
+     "year": 1997,
+     "url": "https://openlibrary.org/works/OL1738529W"
+    },
+    "wiki": null
+   }
+  },
+  {
+   "id": "barton-1994-ancient-astrology",
+   "title": "Ancient Astrology",
+   "year": 1994,
+   "authors": "Tamsyn Barton",
+   "field": "history",
+   "sub": "historiography",
+   "kind": "book",
+   "venue": "Routledge, London",
+   "source_url": "https://www.routledge.com/Ancient-Astrology/Barton/p/book/9780415110297",
+   "idea_en": "A short history of astrology from Babylon through the Hellenistic and Roman worlds, with attention to its politics and its critics.",
+   "idea_zh": "从巴比伦到希腊化与罗马世界的占星术简史，关注其政治用途与批评者。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://images.routledge.com/common/jackets/crclarge/978041511/9780415110297.jpg",
+     "kind": "cover",
+     "credit": "© Routledge & CRC Press",
+     "licence": "© Routledge & CRC Press, from the publisher page",
+     "source": "https://www.routledge.com/Ancient-Astrology/Barton/p/book/9780415110297"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/3941291-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Ancient Astrology (1994)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL3476329W"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-21"
+  },
+  {
+   "id": "johnston-2008-ancient-greek-divination",
+   "title": "Ancient Greek Divination",
+   "year": 2008,
+   "authors": "Sarah Iles Johnston",
+   "field": "history",
+   "sub": "historiography",
+   "kind": "book",
+   "venue": "Wiley-Blackwell, Malden, MA",
+   "source_url": "https://bmcr.brynmawr.edu/?p=26924",
+   "idea_en": "An introduction to Greek oracles, seers and divinatory techniques, from Delphi and Dodona to freelance diviners and magical papyri.",
+   "idea_zh": "希腊神谕、预言者与占卜技术的导论：从德尔斐、多多纳到游走的占卜者与魔法纸草。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/9783810-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Ancient Greek Divination (2008)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL13301912W"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-21"
+  },
+  {
+   "id": "reeves-1969-influence-prophecy-later-middle",
+   "title": "The Influence of Prophecy in the Later Middle Ages: A Study in Joachimism",
+   "year": 1969,
+   "authors": "Marjorie Reeves",
+   "field": "history",
+   "sub": "historiography",
+   "kind": "book",
+   "venue": "Clarendon Press, Oxford",
+   "source_url": "https://libcat.library.tamu.edu/Record/in00000284719",
+   "idea_en": "Reeves traces how Joachim of Fiore's three ages and his reading of history were taken up by religious orders, prophets and rulers from the 13th to the 16th century.",
+   "idea_zh": "Reeves 追溯约阿希姆的三时代论与历史解读如何在十三至十六世纪为修会、先知与君主所用。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/153407-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Influence of Prophecy in the Later Middle Ages: A Study in Joachimism (1968)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL27573W"
+    }
+   ],
+   "verified": "page(bot-wall), openlibrary 2026-12-21"
+  },
+  {
+   "id": "nattier-1991-once-upon-future-time",
+   "title": "Once Upon a Future Time: Studies in a Buddhist Prophecy of Decline",
+   "year": 1991,
+   "authors": "Jan Nattier",
+   "field": "history",
+   "sub": "historiography",
+   "kind": "book",
+   "venue": "Asian Humanities Press, Berkeley",
+   "source_url": "https://ci.nii.ac.jp/ncid/BA21258475",
+   "idea_en": "A study of Buddhist prophecies that the Dharma will decline and disappear, and of how the timetables of decline (including the final age, mofa or mappō) were computed across Asia.",
+   "idea_zh": "研究佛教关于正法衰亡的预言，以及各地如何推算衰亡的时间表（包括末法）。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/4767736-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Once Upon a Future Time: Studies in a Buddhist Prophecy of Decline (1990)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL4119653W"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-21"
+  },
+  {
+   "id": "bascom-1969-ifa-divination-communication-between",
+   "title": "Ifa Divination: Communication between Gods and Men in West Africa",
+   "year": 1969,
+   "authors": "William Bascom",
+   "field": "history",
+   "sub": "historiography",
+   "kind": "book",
+   "venue": "Indiana University Press, Bloomington",
+   "source_url": "https://muse.jhu.edu/book/3976",
+   "idea_en": "The classic study of Yoruba Ifá: how the babaláwo casts for one of 256 signs and recites the verses tied to it, with a large collection of verses in translation.",
+   "idea_zh": "约鲁巴伊法占卜的经典研究：祭司如何抛掷得出 256 个卦象之一并诵读与之相连的诗句，附大量诗句译文。",
+   "lenses": [
+    "decolonial"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://muse.jhu.edu/book/3976/og_image.jpg",
+     "kind": "cover",
+     "credit": "© muse.jhu.edu",
+     "licence": "© muse.jhu.edu, from the publisher page",
+     "source": "https://muse.jhu.edu/book/3976"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/5024556-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Ifa Divination: Communication between Gods and Men in West Africa (1969)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL4124315W"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-21"
+  },
+  {
+   "id": "capp-1979-astrology-popular-press-english",
+   "title": "Astrology and the Popular Press: English Almanacs 1500–1800",
+   "year": 1979,
+   "authors": "Bernard Capp",
+   "field": "history",
+   "sub": "historiography",
+   "kind": "book",
+   "venue": "Faber and Faber, London",
+   "source_url": "https://search.worldcat.org/search?q=Astrology+and+the+Popular+Press+English+Almanacs+Capp",
+   "idea_en": "A history of the English almanac, the cheap yearly forecast of weather, health and politics that was the best-selling secular print of its time.",
+   "idea_zh": "英国历书史：这种廉价的年度预测涵盖天气、健康与政治，是当时销量最大的世俗印刷品。",
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/8471348-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Astrology and the Popular Press: English Almanacs 1500–1800 (1979)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL3458993W"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-21"
+  },
+  {
+   "id": "thomas-1971-religion-decline-magic",
+   "title": "Religion and the Decline of Magic",
+   "year": 1971,
+   "authors": "Keith Thomas",
+   "field": "history",
+   "sub": "historiography",
+   "kind": "book",
+   "venue": "Weidenfeld & Nicolson, London",
+   "source_url": "https://search.worldcat.org/title/139143",
+   "idea_en": "A social history of 16th- and 17th-century English beliefs in astrology, prophecy, magic and witchcraft, and of why they lost their hold.",
+   "idea_zh": "十六、十七世纪英国人对占星、预言、巫术与魔法之信仰的社会史，以及这些信仰为何失势。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/127211-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Religion and the Decline of Magic (1971)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL2624279W"
+    }
+   ],
+   "verified": "page(bot-wall), openlibrary 2026-12-21"
+  },
+  {
+   "id": "evanspritchard-1937-witchcraft-oracles-magic-among",
+   "title": "Witchcraft, Oracles and Magic among the Azande",
+   "year": 1937,
+   "authors": "E. E. Evans-Pritchard",
+   "field": "history",
+   "sub": "historiography",
+   "kind": "book",
+   "venue": "Clarendon Press, Oxford",
+   "source_url": "https://en.wikipedia.org/wiki/Witchcraft,_Oracles_and_Magic_Among_the_Azande",
+   "idea_en": "An ethnography of the Zande poison oracle and other oracles, which argues that divination is coherent within its own premises.",
+   "idea_zh": "关于阿赞德人毒鸡神谕等神谕的民族志，论证占卜在其自身前提之内是自洽的。",
+   "lenses": [
+    "decolonial"
+   ],
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/en/c/c9/Witchcraft%2C_Oracles_and_Magic_Among_the_Azande.png",
+     "kind": "cover",
+     "credit": "© en.wikipedia.org",
+     "licence": "© en.wikipedia.org, from the publisher page",
+     "source": "https://en.wikipedia.org/wiki/Witchcraft,_Oracles_and_Magic_Among_the_Azande"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/10695507-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Witchcraft, Oracles and Magic among the Azande (1937)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL4790439W"
+    }
+   ],
+   "verified": "page, openlibrary, wikipedia 2026-12-21"
+  },
+  {
+   "id": "aveni-2001-skywatchers",
+   "title": "Skywatchers",
+   "year": 2001,
+   "authors": "Anthony F. Aveni",
+   "field": "history",
+   "sub": "historiography",
+   "kind": "book",
+   "venue": "University of Texas Press, Austin",
+   "source_url": "https://search.worldcat.org/title/Skywatchers/oclc/45195586",
+   "idea_en": "A revised edition of Aveni's study of Mesoamerican astronomy and calendars, including the 260-day count, the Long Count and the Dresden Codex tables.",
+   "idea_zh": "Aveni 对中美洲天文与历法研究的修订版，涵盖 260 日历、长纪历与德累斯顿抄本中的天文表。",
+   "lenses": [
+    "indigenous"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/4400827-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Skywatchers (1980)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL2914806W"
+    }
+   ],
+   "verified": "page(bot-wall), openlibrary 2026-12-21"
+  },
+  {
+   "id": "hacking-1975-emergence-probability",
+   "title": "The Emergence of Probability",
+   "year": 1975,
+   "authors": "Ian Hacking",
+   "field": "history",
+   "sub": "historiography",
+   "kind": "book",
+   "venue": "Cambridge University Press",
+   "source_url": "https://www.cambridge.org/core/books/emergence-of-probability/9852017A380C63DA30886D25B80336A7",
+   "idea_en": "Hacking argues that probability emerged around 1660 from the 'low sciences' of signs, such as alchemy and medicine, as the sign turned into evidence.",
+   "idea_zh": "Hacking 认为概率约在 1660 年前后从炼金、医学等解读征兆的“低等科学”中产生，征兆由此变成证据。",
+   "status": "other",
+   "collections": [
+    "classic"
+   ],
+   "images": [
+    {
+     "url": "https://assets.cambridge.org/97805216/85573/large_cover/9780521685573i.jpg",
+     "kind": "cover",
+     "credit": "© Cambridge Core",
+     "licence": "© Cambridge Core, from the publisher page",
+     "source": "https://www.cambridge.org/core/books/emergence-of-probability/9852017A380C63DA30886D25B80336A7"
+    },
+    {
+     "url": "https://covers.openlibrary.org/b/id/353655-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The Emergence of Probability (1975)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL1888389W"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-21"
+  }
+ ],
+ "people": [],
+ "events": [],
+ "concepts": [],
+ "distinctions": [],
+ "models": [],
+ "methods": [],
+ "qualities": [],
+ "meta": {},
+ "leads": [],
+ "dropped": []
+}

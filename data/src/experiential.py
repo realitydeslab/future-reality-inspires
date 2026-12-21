@@ -185,7 +185,7 @@ WORKS = [
    id="redemption-2011-fate-world", lenses=['play', 'ecology'], wiki="Fate of the World"),
  W("games", "game", 2014, "The Thing From The Future", "Stuart Candy, Jeff Watson (Situation Lab)", "Situation Lab", "https://situationlab.org/project/the-thing-from-the-future/", "An imagination card game: arc, terrain, object and mood cards prompt players to describe an artefact from a future.", "一款想象力卡牌游戏：时间弧、领域、物件与情绪卡，促使玩家描述一件来自未来的物品。",
    id="candy-2014-thing-from-future", modes=['sharing'], lenses=['play'], start=True, classic=True, groups=["situation-lab"]),
- W("games", "paper", 2017, "The Polak Game, or: Where Do You Stand?", "Peter Hayward, Stuart Candy", "Journal of Futures Studies 21(4)", "https://jfsdigital.org/articles-and-essays/vol-21-no-4-june-2017/the-polak-game-or-where-do-you-stand/", "A room-scale game where people physically place themselves on Polak's two axes of optimism and agency.", "一个房间尺度的游戏：人们用身体站位，标出自己在 Polak 的乐观与能动两条轴上的位置。",
+ W("games", "paper", 2017, "The Polak Game, or: Where Do You Stand?", "Peter Hayward, Stuart Candy", "Journal of Futures Studies 22(2)", "https://jfsdigital.org/articles-and-essays/vol-21-no-4-june-2017/the-polak-game-or-where-do-you-stand/", "A room-scale game where people physically place themselves on Polak's two axes of optimism and agency.", "一个房间尺度的游戏：人们用身体站位，标出自己在 Polak 的乐观与能动两条轴上的位置。",
    id="hayward-2017-polak-game-where-do", modes=['enacting', 'sharing'], lenses=['play'], cr=False, concept=("Polak Game", "Polak 游戏")),
  W("games", "game", 2018, "The Tarot Cards of Tech", "Artefact", "Artefact Group, Seattle", "https://tarotcardsoftech.artefactgroup.com/", "A deck of prompts that asks product teams to picture the unintended consequences and future uses of what they build.", "一副提示卡，让产品团队设想自己所做之物的意外后果与未来用途。",
    lenses=['play', 'hci']),
@@ -532,10 +532,7 @@ PEOPLE = [
 ORGS = [
  O("situation-lab", "Situation Lab", "lab", ["experiential"], "OCAD University, Toronto, and Carnegie Mellon University, Pittsburgh", "多伦多 OCAD 大学与匹兹堡卡内基梅隆大学", "https://situationlab.org/",
    "Stuart Candy and Jeff Watson's lab for experiential futures and games; publisher of The Thing From The Future.", "Stuart Candy 与 Jeff Watson 的体验式未来与游戏实验室；《未来之物》卡牌游戏的出品方。", people="Stuart Candy, Jeff Watson"),
- O("hrcfs", "Hawaii Research Center for Futures Studies", "institute", ["futures", "experiential"], "University of Hawaiʻi at Mānoa", "夏威夷大学马诺阿分校", "https://www.futures.hawaii.edu/",
-   "Jim Dator's 'Manoa School': four generic images of the future, and the training ground of experiential futures.", "Jim Dator 的“马诺阿学派”：四种未来原型，也是体验式未来的发源地。", people="Jim Dator", founded=1971),
- O("extrapolation-factory", "The Extrapolation Factory", "studio", ["experiential", "speculative"], "New York", "纽约", "https://extrapolationfactory.com/",
-   "Elliott P. Montgomery and Christopher Woebken's participatory futures studio: 99¢ Futures, the Extrapolation Factory Operator's Manual.", "Elliott P. Montgomery 与 Christopher Woebken 的参与式未来工作室：99¢ Futures、Operator's Manual。", people="Elliott P. Montgomery, Christopher Woebken"),
+ # hrcfs: one record, in futures.py; extrapolation-factory: one record, in speculative2.py
  O("the-mission-business", "The Mission Business", "studio", ["experiential"], "Toronto", "多伦多", "https://themissionbusiness.com/",
    "Toronto collective for pervasive transmedia futures, makers of ZED.TO (2012).", "多伦多的泛在跨媒体未来团体，ZED.TO（2012）的创作者。", people="Trevor Haldenby, Elenna Mosoff"),
  O("foam", "FoAM", "lab", ["experiential"], "Brussels and other nodes", "布鲁塞尔及其他节点", "https://fo.am/",
@@ -552,8 +549,7 @@ ORGS = [
    "Non-profit that builds climate simulations for policy and teaching, among them C-ROADS, En-ROADS and the World Climate role-play.", "为政策与教学构建气候模拟的非营利机构，作品有 C-ROADS、En-ROADS 与“世界气候”角色扮演。"),
  O("ocad-sfi", "OCAD University Strategic Foresight and Innovation", "lab", ["experiential", "methods"], "Toronto", "多伦多", "https://www.ocadu.ca/academics/graduate-studies/strategic-foresight-and-innovation",
    "Graduate programme in foresight and design whose students' major research projects include ZED.TO and ethnographic experiential futures.", "前瞻与设计研究生项目，学生的研究项目包括 ZED.TO 与民族志体验式未来。"),
- O("speculative-futures", "Speculative Futures", "community", ["experiential", "speculative"], "global chapters", "全球分会", "https://web.archive.org/web/20210416031503/http://speculativefutures.org/",
-   "A grassroots network of local meetups on design and futures, started by the Design Futures Initiative.", "由 Design Futures Initiative 发起的草根网络，在各地举办设计与未来聚会。"),
+ # speculative-futures: one record, in speculative2.py
  O("dff", "Dubai Future Foundation / Museum of the Future", "museum", ["experiential", "institutions"], "Dubai", "迪拜", "https://museumofthefuture.ae/",
    "Government foundation running the Museum of the Future, opened in 2022.", "运营 2022 年开幕的未来博物馆的政府基金会。", wiki="Museum of the Future"),
  O("futurium", "Futurium", "museum", ["experiential"], "Berlin", "柏林", "https://futurium.de/en",

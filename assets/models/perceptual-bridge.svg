@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">The perceptual bridge: a speculation must be reachable from the audience's own world</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <!-- banks -->
+  <rect class="f0" x="40" y="240" width="150" height="90" rx="6"/><rect class="ln" x="40" y="240" width="150" height="90" rx="6"/>
+  <text x="115" y="278" text-anchor="middle" data-en="the audience's" data-zh="观众眼中的">the audience's</text>
+  <text x="115" y="298" text-anchor="middle" data-en="world, now" data-zh="当下世界">world, now</text>
+  <rect class="fa" x="420" y="240" width="150" height="90" rx="6"/><rect class="sa" x="420" y="240" width="150" height="90" rx="6"/>
+  <text x="495" y="291" text-anchor="middle" class="t-a" data-en="the speculation" data-zh="思辨">the speculation</text>
+  <rect class="ln-dash" x="640" y="240" width="130" height="90" rx="6"/>
+  <text x="705" y="278" text-anchor="middle" class="t-s" data-en="an alien" data-zh="陌生的、难以置信的">an alien</text>
+  <text x="705" y="296" text-anchor="middle" class="t-s" data-en="or implausible world" data-zh="世界">or implausible world</text>
+  <!-- bridge -->
+  <path class="ln" d="M190 240H420"/>
+  <path class="sb" d="M190 240Q305 120 420 240"/>
+  <path class="ln-soft" d="M236 240V193M282 240V183M328 240V183M374 240V193"/>
+  <text x="305" y="156" text-anchor="middle" class="t-b" data-en="perceptual bridge" data-zh="感知之桥">perceptual bridge</text>
+  <!-- broken bridge -->
+  <path class="ln-dash" d="M570 240Q586 222 598 214M612 214Q624 222 640 240"/>
+  <!-- distance axis -->
+  <path class="ln" d="M40 380H760" marker-end="url(#arr)"/>
+  <text x="760" y="404" text-anchor="end" class="t-s" data-en="distance from the familiar" data-zh="与熟悉之物的距离">distance from the familiar</text>
+  <path class="ln-soft" d="M200 372V388M600 372V388"/>
+  <text x="120" y="360" text-anchor="middle" class="t-s" data-en="too close: passes unnoticed" data-zh="太近：被当作又一件产品">too close: passes unnoticed</text>
+  <text x="400" y="360" text-anchor="middle" class="t-s" data-en="within reach: engages" data-zh="可及：引人投入">within reach: engages</text>
+  <text x="690" y="360" text-anchor="middle" class="t-s" data-en="too far: dismissed" data-zh="太远：被一笑置之">too far: dismissed</text>
+  <!-- techniques -->
+  <text x="400" y="440" text-anchor="middle" data-en="built with: context · familiarity · the uncanny · verisimilitude" data-zh="搭桥的办法：情境 · 熟悉感 · 恐惑 · 逼真">built with: context · familiarity · the uncanny · verisimilitude</text>
+  <text x="400" y="462" text-anchor="middle" data-en="alternative presents · domestication" data-zh="另类当下 · 驯化">alternative presents · domestication</text>
+  <text x="776" y="40" text-anchor="end" class="t-s" data-en="after Auger 2012, 2013" data-zh="据 Auger（2012、2013）重绘">after Auger 2012, 2013</text>
+</svg>

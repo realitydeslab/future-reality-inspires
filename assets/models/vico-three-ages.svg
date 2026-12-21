@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Vico's three ages and the ricorso</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <rect class="fa" x="44" y="340" width="140" height="58" rx="7"/><rect class="sa" x="44" y="340" width="140" height="58" rx="7" stroke-width="1.5"/>
+  <text x="114" y="364" text-anchor="middle" class="t-a" data-en="Age of gods" data-zh="神的时代">Age of gods</text>
+  <text x="114" y="383" text-anchor="middle" class="t-s" data-en="theocracy" data-zh="神权统治">theocracy</text>
+  <rect class="fa" x="194" y="260" width="140" height="58" rx="7"/><rect class="sa" x="194" y="260" width="140" height="58" rx="7" stroke-width="1.5"/>
+  <text x="264" y="284" text-anchor="middle" class="t-a" data-en="Age of heroes" data-zh="英雄时代">Age of heroes</text>
+  <text x="264" y="303" text-anchor="middle" class="t-s" data-en="aristocracy" data-zh="贵族统治">aristocracy</text>
+  <rect class="fa" x="344" y="180" width="140" height="58" rx="7"/><rect class="sa" x="344" y="180" width="140" height="58" rx="7" stroke-width="1.5"/>
+  <text x="414" y="204" text-anchor="middle" class="t-a" data-en="Age of men" data-zh="人的时代">Age of men</text>
+  <text x="414" y="223" text-anchor="middle" class="t-s" data-en="free republics" data-zh="民众共和国">free republics</text>
+  <path class="ln" d="M114.0 338V289.0H190" marker-end="url(#arr)"/>
+  <path class="ln" d="M264.0 258V209.0H340" marker-end="url(#arr)"/>
+  <text x="184" y="428" text-anchor="middle" class="t-a" data-en="corso: the course of a nation" data-zh="历程：一个民族的进程">corso: the course of a nation</text>
+  <path class="ln-dash" d="M486 209.0C530 200 540 260 540 296" marker-end="url(#arr-soft)"/>
+  <text x="500" y="176" text-anchor="start" class="t-s" data-en="barbarism" data-zh="反思的">barbarism</text>
+  <text x="500" y="192" text-anchor="start" class="t-s" data-en="of reflection" data-zh="野蛮">of reflection</text>
+  <rect class="fb" x="504" y="300" width="116" height="46" rx="7"/><rect class="sb" x="504" y="300" width="116" height="46" rx="7" stroke-width="1.5"/>
+  <text x="562" y="328.0" text-anchor="middle" class="t-b" data-en="gods" data-zh="神">gods</text>
+  <rect class="fb" x="640" y="230" width="116" height="46" rx="7"/><rect class="sb" x="640" y="230" width="116" height="46" rx="7" stroke-width="1.5"/>
+  <text x="698" y="258.0" text-anchor="middle" class="t-b" data-en="heroes" data-zh="英雄">heroes</text>
+  <path class="ln" d="M590 298V253H636" marker-end="url(#arr)"/>
+  <path class="ln-dash" d="M698 228V160" marker-end="url(#arr-soft)"/>
+  <text x="698" y="150" text-anchor="middle" class="t-s" data-en="men again" data-zh="再到人">men again</text>
+  <text x="620" y="380" text-anchor="middle" class="t-b" data-en="ricorso: the Middle Ages" data-zh="复归：中世纪">ricorso: the Middle Ages</text>
+  <text x="620" y="400" text-anchor="middle" class="t-s" data-en="a second barbarism" data-zh="第二次野蛮">a second barbarism</text>
+  <path class="ln" d="M40 450H760" marker-end="url(#arr)"/>
+  <text x="760" y="470" text-anchor="end" class="t-s" data-en="time" data-zh="时间">time</text>
+  <text x="40" y="482" text-anchor="start" class="t-s" data-en="schematic" data-zh="示意">schematic</text>
+  <text x="40" y="60" text-anchor="start" class="t-s" data-en="after Vico, Scienza nuova (1725; 1744)" data-zh="据维柯《新科学》（1725；1744）重绘">after Vico, Scienza nuova (1725; 1744)</text>
+</svg>

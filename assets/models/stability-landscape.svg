@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">The stability landscape: a ball in valleys that shallow until it tips into another basin, and the folded curve of states with a tipping point and hysteresis</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="ln" d="M74.8 97.1L76.9 102.4L79.1 107.2L81.2 111.4L83.4 115.2L85.5 118.4L87.7 121.2L89.9 123.6L92.0 125.6L94.2 127.3L96.3 128.6L98.5 129.6L100.6 130.4L102.8 130.9L105.0 131.2L107.1 131.3L109.3 131.2L111.4 131.0L113.6 130.6L115.8 130.1L117.9 129.6L120.1 128.9L122.2 128.2L124.4 127.5L126.5 126.7L128.7 126.0L130.9 125.2L133.0 124.4L135.2 123.7L137.3 123.0L139.5 122.3L141.7 121.8L143.8 121.2L146.0 120.8L148.1 120.4L150.3 120.1L152.4 119.9L154.6 119.8L156.8 119.8L158.9 119.9L161.1 120.1L163.2 120.4L165.4 120.8L167.6 121.3L169.7 121.8L171.9 122.5L174.0 123.2L176.2 124.1L178.3 125.0L180.5 125.9L182.7 126.9L184.8 128.0L187.0 129.1L189.1 130.3L191.3 131.4L193.5 132.6L195.6 133.7L197.8 134.8L199.9 135.9L202.1 136.9L204.2 137.9L206.4 138.7L208.6 139.5L210.7 140.1L212.9 140.5L215.0 140.8L217.2 140.9L219.4 140.7L221.5 140.4L223.7 139.7L225.8 138.8L228.0 137.5L230.1 135.8L232.3 133.8L234.5 131.4L236.6 128.5L238.8 125.2L240.9 121.3L243.1 116.9L245.2 112.0"/>
+  <circle class="dot" cx="107.2" cy="123.3" r="8"/>
+  <text x="160" y="206" text-anchor="middle" class="t-s" data-en="1  deep basin A" data-zh="1  A 盆地很深">1  deep basin A</text>
+  <path class="ln" d="M314.8 79.7L316.9 85.5L319.1 90.7L321.2 95.4L323.4 99.6L325.5 103.2L327.7 106.5L329.9 109.3L332.0 111.8L334.2 113.9L336.3 115.6L338.5 117.1L340.6 118.3L342.8 119.3L345.0 120.0L347.1 120.5L349.3 120.9L351.4 121.1L353.6 121.2L355.8 121.1L357.9 121.0L360.1 120.8L362.2 120.5L364.4 120.2L366.5 119.9L368.7 119.6L370.9 119.2L373.0 118.9L375.2 118.6L377.3 118.4L379.5 118.2L381.7 118.0L383.8 117.9L386.0 117.9L388.1 118.0L390.3 118.2L392.4 118.4L394.6 118.7L396.8 119.2L398.9 119.7L401.1 120.3L403.2 121.1L405.4 121.9L407.6 122.8L409.7 123.8L411.9 124.9L414.0 126.1L416.2 127.4L418.3 128.7L420.5 130.1L422.7 131.6L424.8 133.1L427.0 134.6L429.1 136.2L431.3 137.8L433.5 139.4L435.6 141.0L437.8 142.5L439.9 144.0L442.1 145.5L444.2 146.9L446.4 148.2L448.6 149.3L450.7 150.4L452.9 151.3L455.0 152.0L457.2 152.5L459.4 152.8L461.5 152.9L463.7 152.7L465.8 152.2L468.0 151.3L470.1 150.1L472.3 148.6L474.5 146.6L476.6 144.1L478.8 141.2L480.9 137.8L483.1 133.9L485.2 129.3"/>
+  <circle class="dot" cx="353.9" cy="113.2" r="8"/>
+  <text x="400" y="206" text-anchor="middle" class="t-s" data-en="2  A grows shallow" data-zh="2  A 变浅">2  A grows shallow</text>
+  <path class="ln" d="M554.8 54.9L556.9 61.3L559.1 67.2L561.2 72.5L563.4 77.3L565.5 81.6L567.7 85.5L569.9 88.9L572.0 92.0L574.2 94.7L576.3 97.1L578.5 99.2L580.6 101.0L582.8 102.6L585.0 104.0L587.1 105.1L589.3 106.1L591.4 107.0L593.6 107.7L595.8 108.3L597.9 108.8L600.1 109.2L602.2 109.6L604.4 109.9L606.5 110.2L608.7 110.5L610.9 110.8L613.0 111.1L615.2 111.4L617.3 111.8L619.5 112.2L621.7 112.7L623.8 113.2L626.0 113.9L628.1 114.5L630.3 115.3L632.4 116.2L634.6 117.2L636.8 118.2L638.9 119.4L641.1 120.6L643.2 122.0L645.4 123.4L647.6 125.0L649.7 126.6L651.9 128.4L654.0 130.2L656.2 132.1L658.3 134.0L660.5 136.1L662.7 138.2L664.8 140.3L667.0 142.5L669.1 144.7L671.3 146.9L673.5 149.1L675.6 151.3L677.8 153.5L679.9 155.7L682.1 157.7L684.2 159.7L686.4 161.7L688.6 163.5L690.7 165.2L692.9 166.7L695.0 168.0L697.2 169.2L699.4 170.1L701.5 170.8L703.7 171.2L705.8 171.3L708.0 171.1L710.1 170.5L712.3 169.6L714.5 168.2L716.6 166.4L718.8 164.1L720.9 161.4L723.1 158.0L725.2 154.1"/>
+  <circle class="dot" cx="705.5" cy="163.3" r="8"/>
+  <path class="ln-dash" d="M590 85Q640 80 694 149" marker-end="url(#arr-soft)"/>
+  <text x="640" y="206" text-anchor="middle" class="t-s" data-en="3  tipped into B" data-zh="3  翻入 B">3  tipped into B</text>
+  <path class="ln" d="M262 120H296" marker-end="url(#arr)"/>
+  <path class="ln" d="M502 120H536" marker-end="url(#arr)"/>
+  <text x="30" y="36" text-anchor="start" class="t-s" data-en="ball: the state of the system; valleys: basins of attraction" data-zh="小球：系统的状态；谷地：吸引域">ball: the state of the system; valleys: basins of attraction</text>
+  <path class="ln" d="M130 460H700" marker-end="url(#arr)"/>
+  <path class="ln" d="M130 460V262" marker-end="url(#arr)"/>
+  <text x="700" y="482" text-anchor="end" class="t-s" data-en="conditions (e.g. warming)" data-zh="外部条件（如升温）">conditions (e.g. warming)</text>
+  <text x="120" y="256" text-anchor="start" class="t-s" data-en="state" data-zh="状态">state</text>
+  <path class="sa" d="M190.0 427.0L206.5 426.3L222.5 425.6L238.1 424.8L253.3 424.1L268.1 423.4L282.4 422.7L296.3 421.9L309.9 421.2L323.0 420.5L335.7 419.8L348.1 419.0L360.0 418.3L371.6 417.6L382.8 416.9L393.6 416.1L404.1 415.4L414.2 414.7L423.9 414.0L433.2 413.3L442.2 412.5L450.9 411.8L459.2 411.1L467.2 410.4L474.8 409.6L482.1 408.9L489.1 408.2L495.8 407.5L502.1 406.7L508.2 406.0L513.9 405.3L519.3 404.6L524.4 403.8L529.2 403.1L533.8 402.4L538.0 401.7L541.9 400.9L545.6 400.2L549.0 399.5L552.2 398.8L555.0 398.1L557.6 397.3L560.0 396.6L562.1 395.9L563.9 395.2L565.6 394.4L566.9 393.7L568.1 393.0L569.0 392.3L569.6 391.5L570.1 390.8L570.3 390.1"/>
+  <path class="ln-dash" d="M570.4 389.4L570.2 388.6L569.8 387.9L569.2 387.2L568.4 386.5L567.5 385.8L566.3 385.0L565.0 384.3L563.4 383.6L561.8 382.9L559.9 382.1L557.9 381.4L555.7 380.7L553.4 380.0L550.9 379.2L548.2 378.5L545.4 377.8L542.5 377.1L539.5 376.3L536.3 375.6L533.0 374.9L529.6 374.2L526.0 373.5L522.4 372.7L518.6 372.0L514.7 371.3L510.8 370.6L506.7 369.8L502.6 369.1L498.3 368.4L494.0 367.7L489.6 366.9L485.2 366.2L480.6 365.5L476.0 364.8L471.4 364.0L466.7 363.3L461.9 362.6L457.1 361.9L452.3 361.2L447.4 360.4L442.5 359.7L437.5 359.0L432.5 358.3L427.6 357.5L422.6 356.8L417.5 356.1L412.5 355.4L407.5 354.6L402.5 353.9L397.4 353.2L392.4 352.5L387.5 351.7L382.5 351.0L377.5 350.3L372.6 349.6L367.7 348.8L362.9 348.1L358.1 347.4L353.3 346.7L348.6 346.0L344.0 345.2L339.4 344.5L334.8 343.8L330.4 343.1L326.0 342.3L321.7 341.6L317.4 340.9L313.3 340.2L309.2 339.4L305.3 338.7L301.4 338.0L297.6 337.3L294.0 336.5L290.4 335.8L287.0 335.1L283.7 334.4L280.5 333.7L277.5 332.9L274.6 332.2L271.8 331.5L269.1 330.8L266.6 330.0L264.3 329.3L262.1 328.6L260.1 327.9L258.2 327.1L256.6 326.4L255.0 325.7L253.7 325.0L252.5 324.2L251.6 323.5L250.8 322.8L250.2 322.1L249.8 321.4L249.6 320.6"/>
+  <path class="sb" d="M249.7 319.9L249.9 319.2L250.4 318.5L251.0 317.7L251.9 317.0L253.1 316.3L254.4 315.6L256.1 314.8L257.9 314.1L260.0 313.4L262.4 312.7L265.0 311.9L267.8 311.2L271.0 310.5L274.4 309.8L278.1 309.1L282.0 308.3L286.2 307.6L290.8 306.9L295.6 306.2L300.7 305.4L306.1 304.7L311.8 304.0L317.9 303.3L324.2 302.5L330.9 301.8L337.9 301.1L345.2 300.4L352.8 299.6L360.8 298.9L369.1 298.2L377.8 297.5L386.8 296.7L396.1 296.0L405.8 295.3L415.9 294.6L426.4 293.9L437.2 293.1L448.4 292.4L460.0 291.7L471.9 291.0L484.3 290.2L497.0 289.5L510.1 288.8L523.7 288.1L537.6 287.3L551.9 286.6L566.7 285.9L581.9 285.2L597.5 284.4L613.5 283.7L630.0 283.0"/>
+  <path class="ln" d="M570 388V296" marker-end="url(#arr)"/>
+  <path class="ln" d="M250 322V414" marker-end="url(#arr)"/>
+  <circle class="dot" cx="570" cy="390" r="4"/>
+  <text x="582.375" y="407.62" text-anchor="start" data-en="tipping point" data-zh="临界点">tipping point</text>
+  <text x="237.625" y="312.38" text-anchor="end" data-en="way back" data-zh="回头路">way back</text>
+  <text x="237.625" y="330.38" text-anchor="end" class="t-s" data-en="only here" data-zh="要退到这里">only here</text>
+  <text x="191.25" y="456" text-anchor="start" class="t-a" data-en="state A" data-zh="状态 A">state A</text>
+  <text x="430.833" y="278" text-anchor="middle" class="t-b" data-en="state B" data-zh="状态 B">state B</text>
+  <circle class="ln" cx="441" cy="413" r="7" fill="none"/>
+  <text x="441.25" y="436.609" text-anchor="middle" class="t-s" data-en="1" data-zh="1">1</text>
+  <circle class="ln" cx="514" cy="405" r="7" fill="none"/>
+  <text x="514.167" y="429.254" text-anchor="middle" class="t-s" data-en="2" data-zh="2">2</text>
+  <circle class="ln" cx="618" cy="284" r="7" fill="none"/>
+  <text x="632.333" y="288.511" text-anchor="start" class="t-s" data-en="3" data-zh="3">3</text>
+  <text x="776" y="36" text-anchor="end" class="t-s" data-en="schematic; after Scheffer et al. 2001" data-zh="示意；据 Scheffer 等（2001）重绘">schematic; after Scheffer et al. 2001</text>
+</svg>

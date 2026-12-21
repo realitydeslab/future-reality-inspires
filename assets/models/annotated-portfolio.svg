@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Annotated portfolios: a collection of designs, annotated by the concerns they share</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <rect class="f0" x="40" y="70" width="440" height="360" rx="6"/>
+  <text x="60" y="98" text-anchor="start" class="t-s" data-en="design space" data-zh="设计空间">design space</text>
+  <!-- a single design -->
+  <circle class="dot" cx="110" cy="380" r="5"/>
+  <text x="122" y="405" text-anchor="start" class="t-s" data-en="one design: a point" data-zh="单个设计：一个点">one design: a point</text>
+  <!-- portfolio -->
+  <path class="fa" d="M170 190Q190 130 280 140Q390 150 410 230Q420 320 320 330Q200 335 175 270z"/><path class="sa" d="M170 190Q190 130 280 140Q390 150 410 230Q420 320 320 330Q200 335 175 270z"/>
+  <text x="290" y="360" text-anchor="middle" class="t-a" data-en="a portfolio: an area" data-zh="作品集：一片区域">a portfolio: an area</text>
+  <circle class="dot" cx="220" cy="200" r="5"/><circle class="dot" cx="280" cy="170" r="5"/><circle class="dot" cx="350" cy="200" r="5"/>
+  <circle class="dot" cx="250" cy="270" r="5"/><circle class="dot" cx="330" cy="285" r="5"/><circle class="dot" cx="380" cy="245" r="5"/>
+  <!-- annotations -->
+  <path class="sb" d="M220 200L280 170L350 200" stroke-width="1.5"/>
+  <path class="sc" d="M250 270L330 285L380 245" stroke-width="1.5"/>
+  <path class="ln-soft" d="M350 200L530 150M380 245L530 280"/>
+  <text x="540" y="146" text-anchor="start" class="t-b" data-en="annotation" data-zh="注释">annotation</text>
+  <text x="540" y="166" text-anchor="start" class="t-s" data-en="a concern these pieces share" data-zh="这几件作品共有的关切">a concern these pieces share</text>
+  <text x="540" y="276" text-anchor="start" class="t-c" data-en="annotation" data-zh="注释">annotation</text>
+  <text x="540" y="296" text-anchor="start" class="t-s" data-en="another, cutting across" data-zh="另一条，横贯其间">another, cutting across</text>
+  <text x="540" y="380" text-anchor="start" class="t-h" data-en="theory as annotation:" data-zh="理论即注释：">theory as annotation:</text>
+  <text x="540" y="402" text-anchor="start" class="t-s" data-en="short texts that point to" data-zh="简短的文字，指向作品中的">short texts that point to</text>
+  <text x="540" y="420" text-anchor="start" class="t-s" data-en="what the artefacts embody" data-zh="所体现的东西">what the artefacts embody</text>
+  <text x="776" y="40" text-anchor="end" class="t-s" data-en="after Gaver 2012; Gaver &amp; Bowers 2012" data-zh="据 Gaver（2012）、Gaver 与 Bowers（2012）绘制">after Gaver 2012; Gaver &amp; Bowers 2012</text>
+</svg>

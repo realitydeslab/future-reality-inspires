@@ -269,3 +269,63 @@ def Q(qid, en, zh, low_en, low_zh, high_en, high_zh, def_en="", def_zh="", **kw)
     if kw:
         raise TypeError(f"{qid}: unknown keys {sorted(kw)}")
     return q
+
+
+def S(sid, branch, year, en, zh, by, parents, desc_en="", desc_zh="", **kw):
+    """A school or lineage in the family tree of masters (data/src/lineage.py). branch: a BRANCHES id. year: when the school
+    took shape. by: its masters, as text. parents: ids of schools it grew out of (solid); weak=[ids]: looser influence (dashed).
+    kw: until, base (institution / city, en), base_zh, people=[person ids], orgs=[org ids], methods=[methodtree ids],
+    teleology=[TELEOLOGIES ids], teleology_note=(en, zh), quality={quality id: 0..3}, quality_note=(en, zh),
+    rtd=[RTD ids], rtd_note=(en, zh), venue=(en, zh), books=[work ids], cite=[full references], url, key=True, year_note."""
+    s = {"id": sid, "lane": branch, "year": year, "en": en, "zh": zh, "by": by, "parents": list(parents or []), "desc_en": desc_en, "desc_zh": desc_zh}
+    for k in ("weak", "until", "base", "base_zh", "people", "orgs", "methods", "teleology", "quality", "rtd", "books", "cite", "url", "key", "year_note"):
+        if kw.get(k):
+            s[k] = kw.pop(k)
+    for k in ("teleology_note", "quality_note", "rtd_note", "venue"):
+        _pair(kw, k, s)
+    if kw:
+        raise TypeError(f"{sid}: unknown keys {sorted(kw)}")
+    return s
+
+
+def L(a, b, kind, year, evidence, **kw):
+    """A typed link between masters, groups and schools: a, b = person, org or school ids. kind: studied-with | taught |
+    worked-in | co-authored | founded | cites-as-origin | influenced. year: int or "1994–2004". evidence: source opened (URL or ref)."""
+    x = {"a": a, "b": b, "kind": kind, "year": year, "evidence": evidence}
+    _pair(kw, "note", x)
+    if kw:
+        raise TypeError(f"{a}->{b}: unknown keys {sorted(kw)}")
+    return x
+
+
+def V(vid, group, en, zh, def_en, def_zh, **kw):
+    """A verb of futuring in the Meta Future lexicon (data/src/metafuture.py). group: a GROUPS id. def: what the act is
+    (30–70 words). kw: concepts=[glossary ids], ety=(en, zh) etymology, zh_words="预测、预报" (Chinese words for it),
+    dims={dimension id: value id} on DIMENSIONS, by="who theorised it", vs=[other verb ids it is often confused with],
+    vs_note=(en, zh) how it differs from them, example=(en, zh), fails=(en, zh) how it goes wrong or is checked,
+    sources=[work ids], cite=[full references], key=True."""
+    v = {"id": vid, "group": group, "en": en, "zh": zh, "def_en": def_en, "def_zh": def_zh}
+    for k in ("concepts", "zh_words", "dims", "by", "vs", "sources", "cite", "key", "url"):
+        if kw.get(k):
+            v[k] = kw.pop(k)
+    for k in ("ety", "vs_note", "example", "fails"):
+        _pair(kw, k, v)
+    if kw:
+        raise TypeError(f"{vid}: unknown keys {sorted(kw)}")
+    return v
+
+
+def LV(lid, order, en, zh, def_en, def_zh, **kw):
+    """A level on the ladder of anticipation (who or what runs ahead of the present: cell, brain, animal, person, society,
+    science, machine, meta). order: 0.. bottom to top. kw: examples=[(en, zh)], concepts=[ids], sources=[work ids],
+    cite=[full references], by="who described it", meta=(en, zh) what 'predicting the prediction' means at this level."""
+    x = {"id": lid, "order": order, "en": en, "zh": zh, "def_en": def_en, "def_zh": def_zh}
+    for k in ("concepts", "sources", "cite", "by", "url"):
+        if kw.get(k):
+            x[k] = kw.pop(k)
+    if kw.get("examples"):
+        x["examples"] = [{"en": a, "zh": b} for a, b in kw.pop("examples")]
+    _pair(kw, "meta", x)
+    if kw:
+        raise TypeError(f"{lid}: unknown keys {sorted(kw)}")
+    return x

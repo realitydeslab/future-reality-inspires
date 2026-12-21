@@ -127,16 +127,25 @@
   };
 
   /* ---------- models ---------- */
-  F.views.models = () => {
+  F.views.models = (r) => {
     const S = F.S(), G = F.G;
     const head = F.head(esc(S.nav_models), esc(S.models_lede));
     if (!G) return { title: S.nav_models, html: head + F.loading() };
     if (!G.models.length) return { title: S.nav_models, html: head + F.writing(S.nav_models) };
-    const card = (m, i) => `<a class="mcard${i === 0 ? " mcard--first" : ""}" href="#/model/${esc(m.id)}">
+    const card = (m, i) => `<a class="mcard${m.id === "futures-cone" ? " mcard--first" : ""}" href="#/model/${esc(m.id)}">
         <span class="mcard__fig">${m.svg ? F.svgFix(m.svg, "g" + i) : `<span class="mcard__none mono">${esc(S.diagram_soon)}</span>`}</span>
         <span class="mcard__body"><span class="mcard__name">${esc(F.nm(m))}</span>${F.nm2(m) ? `<span class="mcard__alt">${esc(F.nm2(m))}</span>` : ""}
         <span class="mcard__by mono">${esc([m.by, F.yr(m.year)].filter(Boolean).join(" · "))}</span></span></a>`;
-    return { title: S.nav_models, html: head + `<p class="count mono">${esc(S.n_models(G.models.length))}</p><div class="mgrid">${G.models.map(card).join("")}</div>` };
+    // grouped by concept family (data/taxonomy.json families), in taxonomy order; ?f=<family> shows one family
+    const fsel = r && r.q ? r.q.get("f") || "" : "";
+    const fams = TAX.families.map((f) => ({ id: f[0], en: f[1], zh: f[2], desc_en: f[3], desc_zh: f[4], ms: G.models.filter((m) => (m.family || "") === f[0]) })).filter((f) => f.ms.length);
+    const other = G.models.filter((m) => !fams.some((f) => f.id === m.family));
+    fams.sort((a, b) => (b.id === "spaces") - (a.id === "spaces"));
+    if (other.length) fams.push({ id: "", en: "Other", zh: "其他", ms: other });
+    const chips = `<div class="chips chips--wrap">${F.chipLink("#/models", esc(S.all), !fsel, G.models.length)}${fams.filter((f) => f.id).map((f) => F.chipLink(F.withQ("#/models", { f: f.id === fsel ? "" : f.id }), esc(F.nm(f)), f.id === fsel, f.ms.length)).join("")}</div>`;
+    let k = 0;
+    const body = fams.filter((f) => !fsel || f.id === fsel).map((f) => F.section(esc(F.nm(f)), `${F.L(f, "desc") ? `<p class="sec__lede">${esc(F.L(f, "desc"))}</p>` : ""}<div class="mgrid">${f.ms.map((m) => card(m, k++)).join("")}</div>`, { n: f.ms.length, id: "fam-" + f.id })).join("");
+    return { title: S.nav_models, keepScroll: !!fsel, html: head + `<p class="count mono">${esc(S.n_models(G.models.length))}</p>` + chips + body };
   };
 
   F.views.model = (r) => {

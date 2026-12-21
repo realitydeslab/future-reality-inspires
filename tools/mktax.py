@@ -319,6 +319,15 @@ FAMILIES = [
  ["futurisms", "Futurisms", "诸未来主义", "Futurism, Afrofuturism, Africanfuturism, Sinofuturism, transhumanism and the rest.", "未来主义、非洲未来主义、Africanfuturism、中华未来主义、超人类主义等等。"],
  ["longterm", "Long-term & planetary", "长期与行星", "Longtermism, existential risk, the Anthropocene, limits and future generations.", "长期主义、生存风险、人类世、极限与子孙后代。"],
  ["ai", "AI futures words", "AI 未来的词汇", "Singularity, superintelligence, AGI, timelines, takeoff, alignment and generated futures.", "奇点、超级智能、AGI、时间线、起飞、对齐与生成的未来。"],
+ ["divination", "Divination & traditional futures", "占卜与传统的未来", "Oracle bones, the Yijing, omens, astrology, oracles, calendars and the other old ways of asking what will come.", "甲骨、易经、征兆、星占、神谕、历法，以及其他古老的问未来的方式。"],
+ ["cycles", "Cycles & macrohistory", "循环与宏观历史", "Dynastic cycles, the five phases, ages of the world, long waves and generations: the shapes history is said to repeat.", "王朝循环、五德终始、世界诸纪元、长波与世代：人们认为历史会重复的形状。"],
+ ["othertimes", "Counterfactual & other times", "反事实与别的时间", "Alternate history, alternative presents, branching time, futures archaeology, deep time and messages to the far future.", "架空历史、另类当下、分叉的时间、未来考古、深时与写给遥远未来的讯息。"],
+ ["transitions", "Transitions & change curves", "转型与变化曲线", "Laws of technical change, S-curves, disruption, socio-technical transitions and resilience cycles.", "技术变化的定律、S 曲线、颠覆、社会技术转型与韧性循环。"],
+ ["uncertainty", "Uncertainty & complexity", "不确定性与复杂性", "Levels of uncertainty, complexity frameworks, adaptive pathways and decisions that hold up across many futures.", "不确定性的层级、复杂性框架、适应性路径，以及在许多未来里都站得住的决策。"],
+ ["rtd", "Research through design", "通过设计做研究", "Research into, through and for design; lab, field and showroom; annotated portfolios and strong concepts.", "关于设计、通过设计、为了设计的研究；实验室、田野与展厅；注释作品集与强概念。"],
+ ["meta", "Meta future", "元未来", "Anticipating anticipation: expectations of expectations, forecasts of forecasts, reflexive and second-order futures, and the futures of the future.", "对预期的预期：对期望的期望、对预测的预测、反身的与二阶的未来，以及未来的未来。"],
+ ["capacity", "Anticipation as a capacity", "作为能力的预期", "How cells, brains, animals, people, institutions and machines run ahead of the present: anticipatory systems, predictive processing, mental time travel, prospection.", "细胞、大脑、动物、人、制度与机器怎样跑在当下前面：预期系统、预测加工、心理时间旅行、前瞻。"],
+ ["quality", "Quality of speculation", "思辨的品质", "What a future is judged by: plausibility, probability, preferability, coherence, provocation, ambiguity, legitimacy and the other qualities, the criteria each tradition uses, and the tensions between them.", "一个未来以什么来评判：可信度、概率、可取性、连贯性、激发性、含混性、正当性等品质，各传统使用的标准，以及它们之间的张力。"],
 ]
 
 MODES = [

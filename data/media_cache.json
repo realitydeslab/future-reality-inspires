@@ -2354,12 +2354,14 @@
 "loc:https://covers.openlibrary.org/b/id/8231823-L.jpg": {
 "src": "assets/img/f38e740a76b6c170.webp",
 "w": 314,
-"h": 500
+"h": 500,
+"c": "#564f23"
 },
 "loc:https://www.mpib-berlin.mpg.de/2490805/original-1794866677.jpeg?t=ZXlKM2FXUjBhQ0k2TVRJd01Dd2lhR1ZwWjJoMElqcHVkV3hzTENKbWFYUWlPbTUxYkd3c0ltOWlhbDlwWkNJNk1qUTVNRGd3TlgwPS0tZjA4ZDY1NjI3MTE5YjRlNzgzOGFmMWUwOTAzZjc5OWUzNWE1OTgyMw": {
 "src": "assets/img/fa130154e585e1cb.webp",
 "w": 800,
-"h": 533
+"h": 533,
+"c": "#947373"
 },
 "loc:https://covers.openlibrary.org/b/id/9261466-L.jpg": {
 "src": "assets/img/6a817d7f282395e7.webp",
@@ -2542,7 +2544,8 @@
 "loc:https://covers.openlibrary.org/b/id/9308245-L.jpg": {
 "src": "assets/img/248ccd060162e879.webp",
 "w": 324,
-"h": 500
+"h": 500,
+"c": "#6d675f"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/1/12/Fahrenheit451HUNcover.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
 "src": "assets/img/acf750b571b21aa7.webp",
@@ -2613,7 +2616,8 @@
 "loc:https://covers.openlibrary.org/b/id/8246102-L.jpg": {
 "src": "assets/img/3b03a8e05986ec73.webp",
 "w": 318,
-"h": 500
+"h": 500,
+"c": "#323512"
 },
 "loc:https://situational-awareness.ai/wp-content/uploads/2024/06/Benne-11.png": {
 "src": "assets/img/5113da332473be8b.webp",
@@ -2656,7 +2660,8 @@
 "loc:https://covers.openlibrary.org/b/id/8231851-L.jpg": {
 "src": "assets/img/2bb0e03cb5040107.webp",
 "w": 325,
-"h": 500
+"h": 500,
+"c": "#987f59"
 },
 "loc:http://images.tandf.co.uk/common/jackets/crclarge/978135104/9781351048002.jpg": {
 "src": "assets/img/d0a5ec400ffe4626.webp",
@@ -2718,7 +2723,8 @@
 "loc:https://covers.openlibrary.org/b/id/12182383-L.jpg": {
 "src": "assets/img/3f554c65e3434745.webp",
 "w": 333,
-"h": 500
+"h": 500,
+"c": "#806d63"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/TRON_%2817182966611%29.jpg/1280px-TRON_%2817182966611%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
 "src": "assets/img/7fb16380917cd004.webp",
@@ -2828,7 +2834,8 @@
 "loc:https://covers.openlibrary.org/b/id/151078-L.jpg": {
 "src": "assets/img/2e6b9e58e79e88ec.webp",
 "w": 304,
-"h": 475
+"h": 475,
+"c": "#2a271c"
 },
 "loc:https://covers.openlibrary.org/b/id/11968134-L.jpg": {
 "src": "assets/img/3c4eec21ceab66c9.webp",
@@ -2849,7 +2856,8 @@
 "loc:https://metagov.org/media/site/a4742924ef-1700846822/metagov-social-image-1200x630.jpg": {
 "src": "assets/img/339681e61f81e35d.webp",
 "w": 800,
-"h": 420
+"h": 420,
+"c": "#f1f3f3"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/b/be/Dune_by_Frank_Herbert_first_edition_cover.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
 "src": "assets/img/41448650b7ffd2a2.webp",
@@ -2879,7 +2887,8 @@
 "loc:https://covers.openlibrary.org/b/id/3735862-L.jpg": {
 "src": "assets/img/9b02fd15c314d7ba.webp",
 "w": 128,
-"h": 167
+"h": 167,
+"c": "#2e3230"
 },
 "loc:https://covers.openlibrary.org/b/id/9979936-L.jpg": {
 "src": "assets/img/a14d9f0592ff3aee.webp",
@@ -2988,7 +2997,8 @@
 "loc:https://covers.openlibrary.org/b/id/8569979-L.jpg": {
 "src": "assets/img/1a663da3561842e6.webp",
 "w": 334,
-"h": 500
+"h": 500,
+"c": "#78674b"
 },
 "loc:https://covers.openlibrary.org/b/id/10986972-L.jpg": {
 "src": "assets/img/89636b0d53286b06.webp",
@@ -3213,7 +3223,8 @@
 "loc:https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2F436150a/MediaObjects/41586_2005_Article_BF436150a_Figa_HTML.jpg": {
 "src": "assets/img/092a6ba27d2ff1e7.webp",
 "w": 180,
-"h": 182
+"h": 182,
+"c": "#bdbaae"
 },
 "loc:https://imagedelivery.net/gaLGizR3kCgx5yRLtiRIOw/bfe14462-c6e0-48d3-50d2-87984444e200/public": {
 "src": "assets/img/e916ac35fab2689a.webp",
@@ -3374,7 +3385,8 @@
 "loc:https://covers.openlibrary.org/b/id/448130-L.jpg": {
 "src": "assets/img/67410e66b71cff45.webp",
 "w": 299,
-"h": 475
+"h": 475,
+"c": "#b3b1a7"
 },
 "loc:http://static1.squarespace.com/static/5c647bc99b7d150fe925ea5c/t/63cb3f2e784beb063cc88b07/1674264369542/tv%2Bad%2BC.jpg?format=1500w": {
 "src": "assets/img/bc7af2d4cc482b46.webp",
@@ -3475,7 +3487,8 @@
 "loc:https://dot.cdnslate.com/static/media/sites/slate-com/icon.400x400.09ec623.png": {
 "src": "assets/img/65c903c55b7b6eb2.webp",
 "w": 400,
-"h": 400
+"h": 400,
+"c": "#431c39"
 },
 "loc:https://web.archive.org/web/20261004214335im_/https://dunneandraby.co.uk/img/projects/small/flag.jpg": {
 "failed": true,
@@ -3494,7 +3507,8 @@
 "loc:https://covers.openlibrary.org/b/id/280246-L.jpg": {
 "src": "assets/img/32c11e1daf718fff.webp",
 "w": 286,
-"h": 475
+"h": 475,
+"c": "#94aa6a"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/d/d5/Ken_Liu_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
 "src": "assets/img/855940313bdec6ea.webp",
@@ -3504,7 +3518,8 @@
 "loc:https://covers.openlibrary.org/b/id/448143-L.jpg": {
 "src": "assets/img/23ff6bce4e187723.webp",
 "w": 303,
-"h": 475
+"h": 475,
+"c": "#beb3ae"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Isaac.Asimov01.jpg/1280px-Isaac.Asimov01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
 "src": "assets/img/fd974470e3f00064.webp",
@@ -3519,7 +3534,8 @@
 "loc:https://covers.openlibrary.org/b/id/3324028-L.jpg": {
 "src": "assets/img/105b553a1cac17a7.webp",
 "w": 345,
-"h": 500
+"h": 500,
+"c": "#98322f"
 },
 "loc:https://dl.designresearchsociety.org/assets/md5images/538cbe8d11a286c7d24c4d53a420a326.png": {
 "src": "assets/img/5c226e2d2ec94852.webp",
@@ -3611,7 +3627,8 @@
 "loc:https://covers.openlibrary.org/b/id/4626459-L.jpg": {
 "src": "assets/img/22bd7661ad666c44.webp",
 "w": 128,
-"h": 170
+"h": 170,
+"c": "#656565"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Exhalation_Stories.jpg/1280px-Exhalation_Stories.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
 "src": "assets/img/d5c422bf08266b37.webp",
@@ -3648,7 +3665,8 @@
 "loc:https://covers.openlibrary.org/b/id/6979680-L.jpg": {
 "src": "assets/img/5237a52799e94b63.webp",
 "w": 312,
-"h": 475
+"h": 475,
+"c": "#9d381a"
 },
 "loc:https://media.springernature.com/w153/springer-static/cover/book/978-3-319-63023-6.jpg": {
 "src": "assets/img/bf68c423f89dac07.webp",
@@ -3722,7 +3740,8 @@
 "loc:https://uploads-ssl.webflow.com/60d09de3baf2e05caf4db64c/60d1d4540a602a08a85bdccf_Plan%20de%20travail%201-100.jpg": {
 "src": "assets/img/d2d6572e2ba47a75.webp",
 "w": 800,
-"h": 420
+"h": 420,
+"c": "#222025"
 },
 "loc:https://covers.openlibrary.org/b/id/14612610-L.jpg": {
 "src": "assets/img/a3640af5a085ce4f.webp",
@@ -3844,7 +3863,8 @@
 "loc:https://covers.openlibrary.org/b/id/10926186-L.jpg": {
 "src": "assets/img/f142281a7c9a6786.webp",
 "w": 333,
-"h": 500
+"h": 500,
+"c": "#1d1409"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/8/8e/War_of_the_Worlds_original_cover_bw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
 "src": "assets/img/c7b2a3ec8b01492a.webp",
@@ -3978,7 +3998,8 @@
 "loc:https://covers.openlibrary.org/b/id/338173-L.jpg": {
 "src": "assets/img/7dbe715d2d79d3ca.webp",
 "w": 310,
-"h": 500
+"h": 500,
+"c": "#0e1289"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/0/04/Le_Voyage_dans_la_lune.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
 "src": "assets/img/48f2f739fe1e552c.webp",
@@ -3993,12 +4014,14 @@
 "loc:https://covers.openlibrary.org/b/id/10524365-L.jpg": {
 "src": "assets/img/f40255c3e8ee3427.webp",
 "w": 329,
-"h": 500
+"h": 500,
+"c": "#cacab6"
 },
 "loc:https://covers.openlibrary.org/b/id/11149253-L.jpg": {
 "src": "assets/img/b85b4c26356bb4f5.webp",
 "w": 500,
-"h": 500
+"h": 500,
+"c": "#2f66a0"
 },
 "loc:https://11bitstudios.com/wp-content/uploads/2021/03/Game_Cover_FP.jpg": {
 "src": "assets/img/deb4309c394adbd6.webp",
@@ -4009,7 +4032,8 @@
 "loc:https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2F46906/MediaObjects/41586_1999_Article_BF46906_Figa_HTML.gif": {
 "src": "assets/img/b9364803a1caad43.webp",
 "w": 194,
-"h": 225
+"h": 225,
+"c": "#675c3d"
 },
 "loc:https://covers.openlibrary.org/b/id/524560-L.jpg": {
 "src": "assets/img/acef4f42629ace56.webp",
@@ -4094,7 +4118,8 @@
 "loc:https://covers.openlibrary.org/b/id/15476498-L.jpg": {
 "src": "assets/img/ee66db62704f85d0.webp",
 "w": 307,
-"h": 500
+"h": 500,
+"c": "#741614"
 },
 "loc:https://covers.openlibrary.org/b/id/12385229-L.jpg": {
 "src": "assets/img/93927b6ef62b39e8.webp",
@@ -4120,7 +4145,8 @@
 "loc:https://covers.openlibrary.org/b/id/7222976-L.jpg": {
 "src": "assets/img/72b45a29b6577916.webp",
 "w": 312,
-"h": 500
+"h": 500,
+"c": "#cfc49d"
 },
 "loc:https://covers.openlibrary.org/b/id/284259-L.jpg": {
 "src": "assets/img/82e571247936046b.webp",
@@ -4262,7 +4288,8 @@
 "loc:https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2F439242a/MediaObjects/41586_2006_Article_BF439242a_Figa_HTML.jpg": {
 "src": "assets/img/6dbf94467ce3bd51.webp",
 "w": 180,
-"h": 178
+"h": 178,
+"c": "#e4e4e7"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/3/36/JohnBuchananRobinson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
 "failed": true,
@@ -4444,7 +4471,8 @@
 "loc:https://covers.openlibrary.org/b/id/9347330-L.jpg": {
 "src": "assets/img/635aea17a3607020.webp",
 "w": 339,
-"h": 500
+"h": 500,
+"c": "#445989"
 },
 "loc:https://covers.openlibrary.org/b/id/9144019-L.jpg": {
 "src": "assets/img/8f2eef21f293fe05.webp",
@@ -4483,7 +4511,8 @@
 "loc:https://covers.openlibrary.org/b/id/12993656-L.jpg": {
 "src": "assets/img/bf6bbd63fd3f3a71.webp",
 "w": 322,
-"h": 500
+"h": 500,
+"c": "#ce6039"
 },
 "loc:https://covers.openlibrary.org/b/id/6667498-L.jpg": {
 "src": "assets/img/529004a3b5d8f47a.webp",
@@ -4520,7 +4549,8 @@
 "loc:https://covers.openlibrary.org/b/id/6938605-L.jpg": {
 "src": "assets/img/b1a1373f029d8159.webp",
 "w": 324,
-"h": 500
+"h": 500,
+"c": "#615147"
 },
 "loc:https://i.ytimg.com/vi/b6YTQJVzwlI/hqdefault.jpg": {
 "src": "assets/img/bc4f6461459f5b47.webp",
@@ -4550,7 +4580,8 @@
 "loc:https://covers.openlibrary.org/b/id/7793883-L.jpg": {
 "src": "assets/img/6a038a6bdfe3a6cb.webp",
 "w": 275,
-"h": 400
+"h": 400,
+"c": "#bfbfbf"
 },
 "loc:https://covers.openlibrary.org/b/id/11481354-L.jpg": {
 "src": "assets/img/63144adb2c847ddb.webp",
@@ -4572,7 +4603,8 @@
 "loc:https://covers.openlibrary.org/b/id/13004867-L.jpg": {
 "src": "assets/img/e7fbdae8ee721039.webp",
 "w": 295,
-"h": 500
+"h": 500,
+"c": "#f3f2f0"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/3/34/Utopia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
 "src": "assets/img/7fad8ef4ee2685ea.webp",
@@ -4631,7 +4663,8 @@
 "loc:https://covers.openlibrary.org/b/id/9384062-L.jpg": {
 "src": "assets/img/d739e3ab389f54b1.webp",
 "w": 337,
-"h": 500
+"h": 500,
+"c": "#7b635f"
 },
 "loc:https://policy-lab.ec.europa.eu/profiles/contrib/ewcms/modules/ewcms_seo/assets/images/ec-socialmedia-fallback.png": {
 "src": "assets/img/a755a7488d7e0aed.webp",
@@ -4683,7 +4716,8 @@
 "loc:https://covers.openlibrary.org/b/id/5685646-L.jpg": {
 "src": "assets/img/5e4c3dd46a16dd8e.webp",
 "w": 297,
-"h": 500
+"h": 500,
+"c": "#f5f4c9"
 },
 "loc:https://covers.openlibrary.org/b/id/8742986-L.jpg": {
 "src": "assets/img/faef2508f828dcd4.webp",
@@ -4705,7 +4739,8 @@
 "loc:https://imaginationasu.wpenginepowered.com/wp-content/uploads/2026/11/G_G-background-generalweb.jpg": {
 "src": "assets/img/57fd0f0d2c37cfbb.webp",
 "w": 800,
-"h": 450
+"h": 450,
+"c": "#20100c"
 },
 "loc:https://covers.openlibrary.org/b/id/6680781-L.jpg": {
 "src": "assets/img/bd3508069ab670cf.webp",
@@ -4785,7 +4820,8 @@
 "loc:https://covers.openlibrary.org/b/id/8261185-L.jpg": {
 "src": "assets/img/980d749d38628813.webp",
 "w": 286,
-"h": 500
+"h": 500,
+"c": "#886610"
 },
 "loc:https://covers.openlibrary.org/b/id/9277556-L.jpg": {
 "src": "assets/img/16d252994168569e.webp",
@@ -4914,7 +4950,8 @@
 "loc:https://upload.wikimedia.org/wikipedia/commons/3/34/Utopia.jpg": {
 "src": "assets/img/712c51c8f01671a5.webp",
 "w": 430,
-"h": 645
+"h": 645,
+"c": "#949494"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/4/43/Karl_Popper.jpg": {
 "src": "assets/img/65aaef917da99050.webp",
@@ -4925,7 +4962,8 @@
 "loc:https://upload.wikimedia.org/wikipedia/commons/6/67/Weyevgenyzamyatin.png": {
 "src": "assets/img/221e2c02b1400ef7.webp",
 "w": 658,
-"h": 882
+"h": 882,
+"c": "#9a928f"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Fredric_Jameson_no_Fronteiras_Porto_Alegre_%285765587378%29_%28cropped%29.jpg/1280px-Fredric_Jameson_no_Fronteiras_Porto_Alegre_%285765587378%29_%28cropped%29.jpg": {
 "src": "assets/img/7534fc88dd374509.webp",
@@ -4963,7 +5001,8 @@
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/WALL%C2%B7E_Logo.svg/1280px-WALL%C2%B7E_Logo.svg.png": {
 "src": "assets/img/93915301af657fec.webp",
 "w": 800,
-"h": 159
+"h": 159,
+"c": "#ccb6b7"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Ursula_Le_Guin_%283551195631%29_-_Restoration.jpg/1280px-Ursula_Le_Guin_%283551195631%29_-_Restoration.jpg": {
 "src": "assets/img/0d9ab075481bb240.webp",
@@ -4974,7 +5013,8 @@
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Steven_Spielberg_2025.jpg/1280px-Steven_Spielberg_2025.jpg": {
 "src": "assets/img/5b4f70bd14d21cef.webp",
 "w": 800,
-"h": 1031
+"h": 1031,
+"c": "#392f2d"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Prof_Nick_Bostrom_324-1.jpg/1280px-Prof_Nick_Bostrom_324-1.jpg": {
 "src": "assets/img/91ee75cf9a1b42f3.webp",
@@ -5045,7 +5085,8 @@
 "loc:https://upload.wikimedia.org/wikipedia/commons/5/51/1984_first_edition_cover.jpg": {
 "src": "assets/img/2679c12b1bc4acf3.webp",
 "w": 220,
-"h": 327
+"h": 327,
+"c": "#516838"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/3/3b/BuckminsterFuller1.jpg": {
 "src": "assets/img/ed6e75003ff7831e.webp",
@@ -5055,7 +5096,8 @@
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Serial_Experiments_Lain_official_logo.svg/1280px-Serial_Experiments_Lain_official_logo.svg.png": {
 "src": "assets/img/7434146f272fa663.webp",
 "w": 800,
-"h": 267
+"h": 267,
+"c": "#aaaaaa"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/6/6a/Robert_K._Merton_%281965%29.jpg": {
 "src": "assets/img/ef2e405a02311319.webp",
@@ -5095,7 +5137,8 @@
 "loc:https://upload.wikimedia.org/wikipedia/commons/3/3d/Blade-runner-2049-logo_2.png": {
 "src": "assets/img/085454827c77e471.webp",
 "w": 800,
-"h": 137
+"h": 137,
+"c": "#c2a9ae"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/0/0e/Ted_Chiangs_%22Story_of_your_life%22_illo.jpg": {
 "src": "assets/img/d7143e5c36f4326d.webp",
@@ -5131,7 +5174,8 @@
 "loc:https://upload.wikimedia.org/wikipedia/commons/2/2f/Bundesarchiv_Bild_183-35545-0009%2C_Berlin%2C_Ernst_Bloch_auf_15._Schriftstellerkongress.jpg": {
 "src": "assets/img/8730a6f618af722d.webp",
 "w": 579,
-"h": 800
+"h": 800,
+"c": "#414141"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/f/f4/Alphaville_%281965%29_-_US_movie_poster.jpg": {
 "src": "assets/img/4054ba5cddb1fcb4.webp",
@@ -5142,7 +5186,8 @@
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/81st_Worldcon_night_view.jpg/1280px-81st_Worldcon_night_view.jpg": {
 "src": "assets/img/524e58f68a514490.webp",
 "w": 800,
-"h": 600
+"h": 600,
+"c": "#433632"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/7/74/Lastandfirstmen_firstedition.jpg": {
 "src": "assets/img/f81df19d132e8330.webp",
@@ -5196,7 +5241,8 @@
 "loc:https://upload.wikimedia.org/wikipedia/commons/5/53/Alex_Rivera.jpg": {
 "src": "assets/img/b7912e00511bcbb2.webp",
 "w": 800,
-"h": 1112
+"h": 1112,
+"c": "#4a4a4b"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/9/90/KlaatuandGortdepart.jpg": {
 "src": "assets/img/9ebca0965a73ca47.webp",
@@ -5212,12 +5258,14 @@
 "loc:https://upload.wikimedia.org/wikipedia/commons/c/cb/Frant_Gwo_2023.jpg": {
 "src": "assets/img/881769fca8085d08.webp",
 "w": 727,
-"h": 969
+"h": 969,
+"c": "#887569"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Giveaway_von_Pinguin_Books_f%C3%BCr_Brave_New_World_%28cropped%29.jpg/1280px-Giveaway_von_Pinguin_Books_f%C3%BCr_Brave_New_World_%28cropped%29.jpg": {
 "src": "assets/img/6b0a96ba4724c3c6.webp",
 "w": 800,
-"h": 901
+"h": 901,
+"c": "#e0c8a2"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Expo2025_plaza.jpg/1280px-Expo2025_plaza.jpg": {
 "src": "assets/img/d26e3593c079cfeb.webp",
@@ -5228,7 +5276,8 @@
 "loc:https://upload.wikimedia.org/wikipedia/commons/1/11/Kelmscott_Manor_News_from_Nowhere.jpg": {
 "src": "assets/img/c4b58fab3820bb5b.webp",
 "w": 800,
-"h": 1119
+"h": 1119,
+"c": "#848484"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Hans_Jonas_an_der_Universit%C3%A4t_St._Gallen_%281983%29_HSGH_022-001945_%28cropped%29.jpg/1280px-Hans_Jonas_an_der_Universit%C3%A4t_St._Gallen_%281983%29_HSGH_022-001945_%28cropped%29.jpg": {
 "src": "assets/img/43c88fa9df4b0348.webp",
@@ -5282,7 +5331,8 @@
 "loc:https://upload.wikimedia.org/wikipedia/commons/1/12/Fahrenheit451HUNcover.jpg": {
 "src": "assets/img/f8071bae5363991f.webp",
 "w": 424,
-"h": 600
+"h": 600,
+"c": "#90bed0"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/7/72/Terry_Gilliam_%2832703418337%29_CROPPED.jpg": {
 "src": "assets/img/e1a1dcd1e87849e9.webp",
@@ -5314,7 +5364,8 @@
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Ghost_in_the_Shell_logo_%281995_film%29.svg/1280px-Ghost_in_the_Shell_logo_%281995_film%29.svg.png": {
 "src": "assets/img/5a2e75bc7c4802e5.webp",
 "w": 800,
-"h": 119
+"h": 119,
+"c": "#d7d7d8"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Mitte_Kapelle-Ufer_Futurium-001.jpg/1280px-Mitte_Kapelle-Ufer_Futurium-001.jpg": {
 "src": "assets/img/eb5479b5dce75ceb.webp",
@@ -5347,7 +5398,8 @@
 "loc:https://upload.wikimedia.org/wikipedia/commons/d/d3/Arrival_2016_Film.png": {
 "src": "assets/img/0ca4c1e93626e7dc.webp",
 "w": 800,
-"h": 98
+"h": 98,
+"c": "#f6f6f6"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Wanuri_Kahiu.png/1280px-Wanuri_Kahiu.png": {
 "src": "assets/img/fcab7f821386a1e5.webp",
@@ -5385,7 +5437,8 @@
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Children_of_Men_Baby.JPG/1280px-Children_of_Men_Baby.JPG": {
 "src": "assets/img/946a1b18940ce6a9.webp",
 "w": 800,
-"h": 1066
+"h": 1066,
+"c": "#626e50"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Blade_Runner_box.svg/1280px-Blade_Runner_box.svg.png": {
 "src": "assets/img/361670913c389193.webp",
@@ -5412,7 +5465,8 @@
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Black_Mirror_%28British_TV_series%29_logo.svg/1280px-Black_Mirror_%28British_TV_series%29_logo.svg.png": {
 "src": "assets/img/6cf3b984d5abd5d5.webp",
 "w": 800,
-"h": 170
+"h": 170,
+"c": "#d3d1d0"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/8/8e/War_of_the_Worlds_original_cover_bw.jpg": {
 "src": "assets/img/eb4032870f413971.webp",
@@ -5443,7 +5497,8 @@
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Bacon_1628_New_Atlantis_title_page_wpreview.png/1280px-Bacon_1628_New_Atlantis_title_page_wpreview.png": {
 "src": "assets/img/f8f573f448856b92.webp",
 "w": 800,
-"h": 1262
+"h": 1262,
+"c": "#dedede"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Die_Mensch-Maschine_cover_2009.jpg/1280px-Die_Mensch-Maschine_cover_2009.jpg": {
 "src": "assets/img/4854b962256da55a.webp",
@@ -5453,7 +5508,8 @@
 "loc:https://upload.wikimedia.org/wikipedia/commons/e/eb/Logo_ex_machina.png": {
 "src": "assets/img/318c27ceb76672f8.webp",
 "w": 785,
-"h": 169
+"h": 169,
+"c": "#d51c1c"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/4/40/Holly_Herndon_%28cropped%29.jpg": {
 "src": "assets/img/aaffd2711cbf8b2d.webp",
@@ -5463,7 +5519,8 @@
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Her_Premiere_NYFF_2013.jpg/1280px-Her_Premiere_NYFF_2013.jpg": {
 "src": "assets/img/f38f4cfdef4d5052.webp",
 "w": 800,
-"h": 600
+"h": 600,
+"c": "#7b685f"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Solaris_crew_February_1972.jpg/1280px-Solaris_crew_February_1972.jpg": {
 "src": "assets/img/191fa0a2c4bb935f.webp",
@@ -5530,7 +5587,8 @@
 "loc:https://upload.wikimedia.org/wikipedia/commons/8/84/Looking_Backward.jpg": {
 "src": "assets/img/26d370dbd71b8e58.webp",
 "w": 350,
-"h": 511
+"h": 511,
+"c": "#887f77"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Isaac.Asimov01.jpg/1280px-Isaac.Asimov01.jpg": {
 "src": "assets/img/c89bd9333784cc25.webp",
@@ -5618,7 +5676,8 @@
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Years_and_Years_logo.png/1280px-Years_and_Years_logo.png": {
 "src": "assets/img/01de32725eb44d53.webp",
 "w": 800,
-"h": 150
+"h": 150,
+"c": "#bcbcbc"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/3/3a/Loz_delany_2015.png": {
 "src": "assets/img/36748a1c4de82de4.webp",
@@ -5638,7 +5697,8 @@
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Akira_film_logo.svg/1280px-Akira_film_logo.svg.png": {
 "src": "assets/img/b2e23d131bf1fdd9.webp",
 "w": 800,
-"h": 433
+"h": 433,
+"c": "#ab6564"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Photo_A_scene_from_2001._A_Space_Odyssey%2C_a_1968_film_directed_by_Stanley_Kubrick_1968_-_Touring_Club_Italiano_04_0826.jpg/1280px-Photo_A_scene_from_2001._A_Space_Odyssey%2C_a_1968_film_directed_by_Stanley_Kubrick_1968_-_Touring_Club_Italiano_04_0826.jpg": {
 "src": "assets/img/367d0e88ee49dda0.webp",
@@ -5900,8 +5960,18 @@
 "doi": "10.1093/mind/lix.236.433",
 "ok": true,
 "type": "doi",
-"error": "HTTPError: HTTP Error 429: Too Many Requests",
-"unverified": true
+"title": "I.—COMPUTING MACHINERY AND INTELLIGENCE",
+"authors": [
+"A. M. TURING"
+],
+"n_authors": 1,
+"year": 1950,
+"venue": "Mind",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1093/mind/lix.236.433"
 },
 "doi:10.1287/mnsc.6.1.25": {
 "doi": "10.1287/mnsc.6.1.25",
@@ -6054,8 +6124,18 @@
 "doi": "10.1016/0016-3287(86)90094-7",
 "ok": true,
 "type": "doi",
-"error": "HTTPError: HTTP Error 429: Too Many Requests",
-"unverified": true
+"title": "Introduction to la prospective",
+"authors": [
+"Michel Godet"
+],
+"n_authors": 1,
+"year": 1986,
+"venue": "Futures",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://www.elsevier.com/tdm/userlicense/1.0/",
+"is_cc": false,
+"url": "https://doi.org/10.1016/0016-3287(86)90094-7"
 },
 "video:vimeo:41363473": {
 "url": "https://vimeo.com/41363473",
@@ -9631,8 +9711,18 @@
 "doi": "10.1177/0038038583017004004",
 "ok": true,
 "type": "doi",
-"error": "HTTPError: HTTP Error 429: Too Many Requests",
-"unverified": true
+"title": "Social Life as Bootstrapped Induction",
+"authors": [
+"Barry Barnes"
+],
+"n_authors": 1,
+"year": 1983,
+"venue": "Sociology",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://journals.sagepub.com/page/policies/text-and-data-mining-license",
+"is_cc": false,
+"url": "https://doi.org/10.1177/0038038583017004004"
 },
 "doi:10.1086/374404": {
 "doi": "10.1086/374404",
@@ -9949,15 +10039,41 @@
 "doi": "10.1016/b978-0-12-822596-7.00012-7",
 "ok": true,
 "type": "doi",
-"error": "HTTPError: HTTP Error 429: Too Many Requests",
-"unverified": true
+"title": "Foresight – Using Science and Evidence to Anticipate and Shape the Future",
+"authors": [
+"Eckhard Störmer",
+"Laurent Bontoux",
+"Maciej Krzysztofowicz",
+"Elisabeta Florescu",
+"Anne-Katrin Bock",
+"Fabiana Scapolo"
+],
+"n_authors": 6,
+"year": 2020,
+"venue": "Science for Policy Handbook",
+"crossref_type": "book-chapter",
+"preprint": false,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.1016/b978-0-12-822596-7.00012-7"
 },
 "doi:10.1016/j.techfore.2010.06.019": {
 "doi": "10.1016/j.techfore.2010.06.019",
 "ok": true,
 "type": "doi",
-"error": "HTTPError: HTTP Error 429: Too Many Requests",
-"unverified": true
+"title": "Corporate foresight: Its three roles in enhancing the innovation capacity of a firm",
+"authors": [
+"René Rohrbeck",
+"Hans Georg Gemünden"
+],
+"n_authors": 2,
+"year": 2011,
+"venue": "Technological Forecasting and Social Change",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://www.elsevier.com/tdm/userlicense/1.0/",
+"is_cc": false,
+"url": "https://doi.org/10.1016/j.techfore.2010.06.019"
 },
 "doi:10.1016/j.techfore.2017.12.013": {
 "doi": "10.1016/j.techfore.2017.12.013",
@@ -11104,15 +11220,35 @@
 "doi": "10.1111/jiec.13084",
 "ok": true,
 "type": "doi",
-"error": "HTTPError: HTTP Error 429: Too Many Requests",
-"unverified": true
+"title": "Update to limits to growth: Comparing the World3 model with empirical data",
+"authors": [
+"Gaya Herrington"
+],
+"n_authors": 1,
+"year": 2021,
+"venue": "Journal of Industrial Ecology",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://onlinelibrary.wiley.com/termsAndConditions#vor",
+"is_cc": false,
+"url": "https://doi.org/10.1111/jiec.13084"
 },
 "doi:10.1111/j.1600-0498.2010.00173.x": {
 "doi": "10.1111/j.1600-0498.2010.00173.x",
 "ok": true,
 "type": "doi",
-"error": "HTTPError: HTTP Error 429: Too Many Requests",
-"unverified": true
+"title": "Modelling the Future: an Overview of the ‘Limits to Growth’ Debate",
+"authors": [
+"Elodie Vieille Blanchard"
+],
+"n_authors": 1,
+"year": 2010,
+"venue": "Centaurus",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://doi.wiley.com/10.1002/tdm_license_1.1",
+"is_cc": false,
+"url": "https://doi.org/10.1111/j.1600-0498.2010.00173.x"
 },
 "doi:10.1175/1520-0469(1967)024<0241:teotaw>2.0.co;2": {
 "doi": "10.1175/1520-0469(1967)024<0241:teotaw>2.0.co;2",
@@ -16602,8 +16738,10 @@
 "c": "#60514a"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/911report_cover_HIGHRES.png/1280px-911report_cover_HIGHRES.png": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+"src": "assets/img/58c1ef568d16e699.webp",
+"w": 800,
+"h": 1126,
+"c": "#9b9cb6"
 },
 "loc:https://web.archive.org/web/20170411224924im_/http://www.dunneandraby.co.uk/img/projects/large/spymaker-0.jpg": {
 "src": "assets/img/ffa617d9d4f4c20a.webp",
@@ -16637,7 +16775,7 @@
 },
 "loc:https://upload.wikimedia.org/wikipedia/en/1/1e/RaftmobileOffice.jpg": {
 "failed": true,
-"error": "HTTPError: HTTP Error 429: Too Many Requests (015d12c)"
+"error": "HTTPError: HTTP Error 429: Your request does not comply with our robot policy, https://w.wiki/4wJS. Please contact noc@wikimedia.org for further information (0fa5166)"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Malthus_-_Essay_on_the_principle_of_population%2C_1826_-_5884843.tif/lossy-page1-1280px-Malthus_-_Essay_on_the_principle_of_population%2C_1826_-_5884843.tif.jpg": {
 "src": "assets/img/f5dcc4e22cd26683.webp",
@@ -16658,8 +16796,10 @@
 "c": "#131315"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Dave_Snowden.jpg/1280px-Dave_Snowden.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+"src": "assets/img/28fb81fe2a6561cc.webp",
+"w": 800,
+"h": 1046,
+"c": "#372e29"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/1/12/Gillian_Crampton_Smith_-_Frontiers_2017_%28cropped%29.jpg": {
 "src": "assets/img/6bf6d1e721b8e677.webp",
@@ -16686,8 +16826,10 @@
 "c": "#b6b6b6"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Socialisme_utopique_et_socialisme_scientifique_%28Engels_1880%29_cover.png/1280px-Socialisme_utopique_et_socialisme_scientifique_%28Engels_1880%29_cover.png": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+"src": "assets/img/220933ffeca57810.webp",
+"w": 800,
+"h": 1273,
+"c": "#667f50"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/3/37/The_Battle_of_Dorking_%281871%29.jpg": {
 "src": "assets/img/38a10e8d1ba36fe4.webp",
@@ -16732,8 +16874,10 @@
 "c": "#929fa6"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/US_Navy_020802-N-8894M-001_An_MH-60S_approaches_the.jpg/1280px-US_Navy_020802-N-8894M-001_An_MH-60S_approaches_the.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+"src": "assets/img/55f0b4dd9f4a7970.webp",
+"w": 800,
+"h": 599,
+"c": "#a6a9b6"
 },
 "loc:https://web.archive.org/web/20191007184515im_/http://dunneandraby.co.uk/img/projects/large/2ladies-0.jpg": {
 "src": "assets/img/08520da56c7e40b1.webp",
@@ -16752,8 +16896,10 @@
 "c": "#c5c7c3"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/8/81/Barbara_Marx_Hubbard%2C_December_2011.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too Many Requests (015d12c)"
+"src": "assets/img/23aeb6c6b8a61285.webp",
+"w": 692,
+"h": 817,
+"c": "#a69283"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/2/2d/Kant_titlepage_1795.jpg": {
 "src": "assets/img/e945e13b1c83c03f.webp",
@@ -16762,8 +16908,10 @@
 "c": "#f9f9f9"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Maarten_Hajer.jpg/1280px-Maarten_Hajer.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+"src": "assets/img/6e96e7bd9fd351fa.webp",
+"w": 800,
+"h": 1067,
+"c": "#90837e"
 },
 "loc:https://web.archive.org/web/20131111054407im_/http://www.dunneandraby.co.uk/img/projects/large/robotallgirlcopy.jpg": {
 "src": "assets/img/c932fed3daafef69.webp",
@@ -16974,5 +17122,3852 @@
 "w": 325,
 "h": 500,
 "c": "#d3cfc2"
+},
+"video:vimeo:57863847": {
+"url": "https://vimeo.com/57863847",
+"ok": true,
+"platform": "vimeo",
+"id": "57863847",
+"embeddable": true,
+"title": "The International Space Orchestra_ Official IFFR selection 2013",
+"thumbnail": "https://i.vimeocdn.com/video/401306054-157560bd5957ee5d92a56e751d801fddda15129522c46851280206c84747156e-d?f=webp&region=us"
+},
+"video:vimeo:25480554": {
+"url": "https://vimeo.com/25480554",
+"ok": true,
+"platform": "vimeo",
+"id": "25480554",
+"embeddable": true,
+"title": "Everything Ends In Chaos",
+"thumbnail": "https://i.vimeocdn.com/video/460538359-328e648b53d345ceda1be7ff6456d375f4a4a1610efe42e918b8754d503c6167-d?f=webp&region=us"
+},
+"video:youtube:69MO7yU0d70": {
+"url": "https://www.youtube.com/watch?v=69MO7yU0d70",
+"ok": true,
+"platform": "youtube",
+"id": "69MO7yU0d70",
+"title": "BLACK IS KING, a film by Beyoncé | Official Trailer | Disney+",
+"author": "Disney",
+"thumbnail": "https://i.ytimg.com/vi/69MO7yU0d70/hqdefault.jpg"
+},
+"video:youtube:lM_80zVzwpI": {
+"url": "https://www.youtube.com/watch?v=lM_80zVzwpI",
+"ok": true,
+"platform": "youtube",
+"id": "lM_80zVzwpI",
+"title": "Never Alone (Official Launch Trailer)",
+"author": "Never Alone - Kisima Ingitchuna",
+"thumbnail": "https://i.ytimg.com/vi/lM_80zVzwpI/hqdefault.jpg"
+},
+"video:youtube:Lvt-KHsOd0M": {
+"url": "https://www.youtube.com/watch?v=Lvt-KHsOd0M",
+"ok": true,
+"platform": "youtube",
+"id": "Lvt-KHsOd0M",
+"title": "Blood Quantum - Official Red Band Trailer [HD] | A Shudder Original",
+"author": "Shudder",
+"thumbnail": "https://i.ytimg.com/vi/Lvt-KHsOd0M/hqdefault.jpg"
+},
+"video:youtube:jijeDvc4aG4": {
+"url": "https://www.youtube.com/watch?v=jijeDvc4aG4",
+"ok": true,
+"platform": "youtube",
+"id": "jijeDvc4aG4",
+"title": "NIGHT RAIDERS - Official US Trailer",
+"author": "Samuel Goldwyn Films",
+"thumbnail": "https://i.ytimg.com/vi/jijeDvc4aG4/hqdefault.jpg"
+},
+"video:youtube:xpMrzFHPnoI": {
+"url": "https://www.youtube.com/watch?v=xpMrzFHPnoI",
+"ok": true,
+"platform": "youtube",
+"id": "xpMrzFHPnoI",
+"title": "CLEVERMAN | Official Trailer | SundanceTV",
+"author": "SundanceTV",
+"thumbnail": "https://i.ytimg.com/vi/xpMrzFHPnoI/hqdefault.jpg"
+},
+"video:youtube:zohIED-6pqw": {
+"url": "https://www.youtube.com/watch?v=zohIED-6pqw",
+"ok": true,
+"platform": "youtube",
+"id": "zohIED-6pqw",
+"title": "Umurangi Generation Trailer [ENG]",
+"author": "ORIGAME DIGITAL",
+"thumbnail": "https://i.ytimg.com/vi/zohIED-6pqw/hqdefault.jpg"
+},
+"video:vimeo:574948774": {
+"url": "https://vimeo.com/574948774",
+"ok": false,
+"platform": "vimeo",
+"id": "574948774",
+"embeddable": false,
+"title": null,
+"thumbnail": null
+},
+"video:vimeo:25238189": {
+"url": "https://vimeo.com/25238189",
+"ok": true,
+"platform": "vimeo",
+"id": "25238189",
+"embeddable": true,
+"title": "Android Birthday",
+"thumbnail": "https://i.vimeocdn.com/video/166052155-cef2016ecf53d7023c2e34b67c6a7dde54aa9a63c22048448deb2d17b9b465c6-d?f=webp&region=us"
+},
+"doi:10.1111/j.2153-3490.1950.tb00336.x": {
+"doi": "10.1111/j.2153-3490.1950.tb00336.x",
+"ok": true,
+"type": "doi",
+"title": "Numerical Integration of the Barotropic Vorticity Equation",
+"authors": [
+"J. G. CHARNEY",
+"R. FJÖRTOFT",
+"J. NEUMANN"
+],
+"n_authors": 3,
+"year": 1950,
+"venue": "Tellus",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1111/j.2153-3490.1950.tb00336.x"
+},
+"doi:10.1080/01621459.1949.10483310": {
+"doi": "10.1080/01621459.1949.10483310",
+"ok": true,
+"type": "doi",
+"title": "The Monte Carlo Method",
+"authors": [
+"Nicholas Metropolis",
+"S. Ulam"
+],
+"n_authors": 2,
+"year": 1949,
+"venue": "Journal of the American Statistical Association",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1080/01621459.1949.10483310"
+},
+"doi:10.1098/rspa.1927.0118": {
+"doi": "10.1098/rspa.1927.0118",
+"ok": true,
+"type": "doi",
+"title": "A contribution to the mathematical theory of epidemics",
+"authors": [
+"William Ogilvy Kermack",
+"A. G. McKendrick"
+],
+"n_authors": 2,
+"year": 1927,
+"venue": "Proceedings of the Royal Society of London. Series A, Containing Papers of a Mathematical and Physical Character",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://royalsociety.org/journals/ethics-policies/data-sharing-mining/",
+"is_cc": false,
+"url": "https://doi.org/10.1098/rspa.1927.0118"
+},
+"doi:10.1038/075450a0": {
+"doi": "10.1038/075450a0",
+"ok": true,
+"type": "doi",
+"title": "Vox Populi",
+"authors": [
+"FRANCIS GALTON"
+],
+"n_authors": 1,
+"year": 1907,
+"venue": "Nature",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://www.springernature.com/gp/researchers/text-and-data-mining",
+"is_cc": false,
+"url": "https://doi.org/10.1038/075450a0"
+},
+"doi:10.1007/978-3-031-02575-4": {
+"doi": "10.1007/978-3-031-02575-4",
+"ok": true,
+"type": "doi",
+"title": "Threatcasting",
+"authors": [
+"Brian David Johnson",
+"Natalie Vanatta",
+"Cyndi Coon"
+],
+"n_authors": 3,
+"year": 2021,
+"venue": "Synthesis Lectures on Threatcasting",
+"crossref_type": "book",
+"preprint": false,
+"licence": "https://www.springer.com/tdm",
+"is_cc": false,
+"url": "https://doi.org/10.1007/978-3-031-02575-4"
+},
+"doi:10.1109/roman.2016.7745210": {
+"doi": "10.1109/roman.2016.7745210",
+"ok": true,
+"type": "doi",
+"title": "Ghost driver: A field study investigating the interaction between pedestrians and driverless vehicles",
+"authors": [
+"Dirk Rothenbucher",
+"Jamy Li",
+"David Sirkin",
+"Brian Mok",
+"Wendy Ju"
+],
+"n_authors": 5,
+"year": 2016,
+"venue": "2016 25th IEEE International Symposium on Robot and Human Interactive Communication (RO-MAN)",
+"crossref_type": "proceedings-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1109/roman.2016.7745210"
+},
+"doi:10.1037/xge0000033": {
+"doi": "10.1037/xge0000033",
+"ok": true,
+"type": "doi",
+"title": "Algorithm aversion: People erroneously avoid algorithms after seeing them err.",
+"authors": [
+"Berkeley J. Dietvorst",
+"Joseph P. Simmons",
+"Cade Massey"
+],
+"n_authors": 3,
+"year": 2015,
+"venue": "Journal of Experimental Psychology: General",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1037/xge0000033"
+},
+"doi:10.1371/journal.pone.0000039": {
+"doi": "10.1371/journal.pone.0000039",
+"ok": true,
+"type": "doi",
+"title": "A Virtual Reprise of the Stanley Milgram Obedience Experiments",
+"authors": [
+"Mel Slater",
+"Angus Antley",
+"Adam Davison",
+"David Swapp",
+"Christoph Guger",
+"Chris Barker",
+"…"
+],
+"n_authors": 8,
+"year": 2006,
+"venue": "PLoS ONE",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.1371/journal.pone.0000039"
+},
+"doi:10.1111/j.1468-2958.2007.00299.x": {
+"doi": "10.1111/j.1468-2958.2007.00299.x",
+"ok": true,
+"type": "doi",
+"title": "The Proteus Effect: The Effect of Transformed Self-Representation on Behavior",
+"authors": [
+"Nick Yee",
+"Jeremy Bailenson"
+],
+"n_authors": 2,
+"year": 2007,
+"venue": "Human Communication Research",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://doi.wiley.com/10.1002/tdm_license_1.1",
+"is_cc": false,
+"url": "https://doi.org/10.1111/j.1468-2958.2007.00299.x"
+},
+"doi:10.1038/nature13530": {
+"doi": "10.1038/nature13530",
+"ok": true,
+"type": "doi",
+"title": "Cooperating with the future",
+"authors": [
+"Oliver P. Hauser",
+"David G. Rand",
+"Alexander Peysakhovich",
+"Martin A. Nowak"
+],
+"n_authors": 4,
+"year": 2014,
+"venue": "Nature",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://www.springer.com/tdm",
+"is_cc": false,
+"url": "https://doi.org/10.1038/nature13530"
+},
+"doi:10.1037/0022-3514.79.5.701": {
+"doi": "10.1037/0022-3514.79.5.701",
+"ok": true,
+"type": "doi",
+"title": "The role of transportation in the persuasiveness of public narratives.",
+"authors": [
+"Melanie C. Green",
+"Timothy C. Brock"
+],
+"n_authors": 2,
+"year": 2000,
+"venue": "Journal of Personality and Social Psychology",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1037/0022-3514.79.5.701"
+},
+"doi:10.1017/s1537592718002153": {
+"doi": "10.1017/s1537592718002153",
+"ok": true,
+"type": "doi",
+"title": "It’s the End of the World and They Know It: How Dystopian Fiction Shapes Political Attitudes",
+"authors": [
+"Calvert W. Jones",
+"Celia Paris"
+],
+"n_authors": 2,
+"year": 2018,
+"venue": "Perspectives on Politics",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://www.cambridge.org/core/terms",
+"is_cc": false,
+"url": "https://doi.org/10.1017/s1537592718002153"
+},
+"doi:10.1163/9789004349315": {
+"doi": "10.1163/9789004349315",
+"ok": true,
+"type": "doi",
+"title": "Books of Fate and Popular Culture in Early China",
+"authors": [],
+"n_authors": 0,
+"year": 2017,
+"venue": "",
+"crossref_type": "edited-book",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1163/9789004349315"
+},
+"doi:10.1080/09528829908576801": {
+"doi": "10.1080/09528829908576801",
+"ok": true,
+"type": "doi",
+"title": "Techno‐Orientalism and media‐tribalism: On Japanese animation and rave culture",
+"authors": [
+"Toshiya Ueno"
+],
+"n_authors": 1,
+"year": 1999,
+"venue": "Third Text",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1080/09528829908576801"
+},
+"doi:10.1353/vrg.2021.0003": {
+"doi": "10.1353/vrg.2021.0003",
+"ok": true,
+"type": "doi",
+"title": "Sinofuturism(s)",
+"authors": [
+"Virginia L. Conn",
+"Gabriele de Seta"
+],
+"n_authors": 2,
+"year": 2021,
+"venue": "Verge: Studies in Global Asias",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1353/vrg.2021.0003"
+},
+"doi:10.1145/2362364.2362371": {
+"doi": "10.1145/2362364.2362371",
+"ok": true,
+"type": "doi",
+"title": "Strong concepts",
+"authors": [
+"Kristina Höök",
+"Jonas Löwgren"
+],
+"n_authors": 2,
+"year": 2012,
+"venue": "ACM Transactions on Computer-Human Interaction",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://www.acm.org/publications/policies/copyright_policy#Background",
+"is_cc": false,
+"url": "https://doi.org/10.1145/2362364.2362371"
+},
+"doi:10.1145/2317956.2317968": {
+"doi": "10.1145/2317956.2317968",
+"ok": true,
+"type": "doi",
+"title": "The logic of annotated portfolios",
+"authors": [
+"John Bowers"
+],
+"n_authors": 1,
+"year": 2012,
+"venue": "Proceedings of the Designing Interactive Systems Conference",
+"crossref_type": "proceedings-article",
+"preprint": false,
+"licence": "https://www.acm.org/publications/policies/copyright_policy#Background",
+"is_cc": false,
+"url": "https://doi.org/10.1145/2317956.2317968"
+},
+"doi:10.1145/1015530.1015555": {
+"doi": "10.1145/1015530.1015555",
+"ok": true,
+"type": "doi",
+"title": "Cultural probes and the value of uncertainty",
+"authors": [
+"William W. Gaver",
+"Andrew Boucher",
+"Sarah Pennington",
+"Brendan Walker"
+],
+"n_authors": 4,
+"year": 2004,
+"venue": "Interactions",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://www.acm.org/publications/policies/copyright_policy#Background",
+"is_cc": false,
+"url": "https://doi.org/10.1145/1015530.1015555"
+},
+"doi:10.1145/1240624.1240789": {
+"doi": "10.1145/1240624.1240789",
+"ok": true,
+"type": "doi",
+"title": "How HCI interprets the probes",
+"authors": [
+"Kirsten Boehner",
+"Janet Vertesi",
+"Phoebe Sengers",
+"Paul Dourish"
+],
+"n_authors": 4,
+"year": 2007,
+"venue": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+"crossref_type": "proceedings-article",
+"preprint": false,
+"licence": "https://www.acm.org/publications/policies/copyright_policy#Background",
+"is_cc": false,
+"url": "https://doi.org/10.1145/1240624.1240789"
+},
+"doi:10.1145/2207676.2208540": {
+"doi": "10.1145/2207676.2208540",
+"ok": true,
+"type": "doi",
+"title": "Undesigning technology",
+"authors": [
+"James Pierce"
+],
+"n_authors": 1,
+"year": 2012,
+"venue": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+"crossref_type": "proceedings-article",
+"preprint": false,
+"licence": "https://www.acm.org/publications/policies/copyright_policy#Background",
+"is_cc": false,
+"url": "https://doi.org/10.1145/2207676.2208540"
+},
+"doi:10.1162/ijlm_a_00080": {
+"doi": "10.1162/ijlm_a_00080",
+"ok": true,
+"type": "doi",
+"title": "Speculative Design and Technological Fluency",
+"authors": [
+"Jonathan Lukens",
+"Carl DiSalvo"
+],
+"n_authors": 2,
+"year": 2011,
+"venue": "International Journal of Learning and Media",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1162/ijlm_a_00080"
+},
+"doi:10.1145/2851581.2892410": {
+"doi": "10.1145/2851581.2892410",
+"ok": true,
+"type": "doi",
+"title": "Design Frictions for Mindful Interactions",
+"authors": [
+"Anna L. Cox",
+"Sandy J.J. Gould",
+"Marta E. Cecchinato",
+"Ioanna Iacovides",
+"Ian Renfree"
+],
+"n_authors": 5,
+"year": 2016,
+"venue": "Proceedings of the 2016 CHI Conference Extended Abstracts on Human Factors in Computing Systems",
+"crossref_type": "proceedings-article",
+"preprint": false,
+"licence": "https://www.acm.org/publications/policies/copyright_policy#Background",
+"is_cc": false,
+"url": "https://doi.org/10.1145/2851581.2892410"
+},
+"doi:10.1145/1015530.1015554": {
+"doi": "10.1145/1015530.1015554",
+"ok": true,
+"type": "doi",
+"title": "Pastiche scenarios",
+"authors": [
+"Mark Blythe"
+],
+"n_authors": 1,
+"year": 2004,
+"venue": "Interactions",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://www.acm.org/publications/policies/copyright_policy#Background",
+"is_cc": false,
+"url": "https://doi.org/10.1145/1015530.1015554"
+},
+"doi:10.1080/14626268.2013.772524": {
+"doi": "10.1080/14626268.2013.772524",
+"ok": true,
+"type": "doi",
+"title": "The ideology of the future in design fictions",
+"authors": [
+"Rodrigo Freese Gonzatto",
+"Frederick M. C. van Amstel",
+"Luiz Ernesto Merkle",
+"Timo Hartmann"
+],
+"n_authors": 4,
+"year": 2013,
+"venue": "Digital Creativity",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1080/14626268.2013.772524"
+},
+"doi:10.1145/2598510.2598588": {
+"doi": "10.1145/2598510.2598588",
+"ok": true,
+"type": "doi",
+"title": "Analyzing critical designs",
+"authors": [
+"Gabriele Ferri",
+"Jeffrey Bardzell",
+"Shaowen Bardzell",
+"Stephanie Louraine"
+],
+"n_authors": 4,
+"year": 2014,
+"venue": "Proceedings of the 2014 conference on Designing interactive systems",
+"crossref_type": "proceedings-article",
+"preprint": false,
+"licence": "https://www.acm.org/publications/policies/copyright_policy#Background",
+"is_cc": false,
+"url": "https://doi.org/10.1145/2598510.2598588"
+},
+"doi:10.5040/9781474280617.ch-003": {
+"doi": "10.5040/9781474280617.ch-003",
+"ok": true,
+"type": "doi",
+"title": "Design and the Future: Temporal Politics of ‘Making a Difference’",
+"authors": [],
+"n_authors": 0,
+"year": 2016,
+"venue": "Design Anthropological Futures",
+"crossref_type": "book-chapter",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.5040/9781474280617.ch-003"
+},
+"doi:10.1017/dsj.2025.10030": {
+"doi": "10.1017/dsj.2025.10030",
+"ok": true,
+"type": "doi",
+"error": "HTTPError: HTTP Error 429: Too Many Requests",
+"unverified": true
+},
+"doi:10.21606/drs.2024.1316": {
+"doi": "10.21606/drs.2024.1316",
+"ok": true,
+"type": "doi",
+"title": "Co-creating pluralistic futures: A systematic literature review on participatory speculative design",
+"authors": [
+"Yingfei Ye",
+"Duoduo Zhang"
+],
+"n_authors": 2,
+"year": 2024,
+"venue": "Proceedings of DRS",
+"crossref_type": "proceedings-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.21606/drs.2024.1316"
+},
+"doi:10.1017/dsd.2020.63": {
+"doi": "10.1017/dsd.2020.63",
+"ok": true,
+"type": "doi",
+"title": "BUILDING THE HISTORY OF THE FUTURE: A TOOL FOR CULTURE-CENTRED DESIGN FOR THE SPECULATIVE FUTURE",
+"authors": [
+"F. Dong",
+"S. Sterling",
+"D. Schaefer",
+"H. Forbes"
+],
+"n_authors": 4,
+"year": 2020,
+"venue": "Proceedings of the Design Society: DESIGN Conference",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.1017/dsd.2020.63"
+},
+"doi:10.1017/cbo9780511809477.015": {
+"doi": "10.1017/cbo9780511809477.015",
+"ok": true,
+"type": "doi",
+"title": "The simulation heuristic",
+"authors": [
+"Daniel Kahneman",
+"Amos Tversky"
+],
+"n_authors": 2,
+"year": 1982,
+"venue": "Judgment under Uncertainty",
+"crossref_type": "book-chapter",
+"preprint": false,
+"licence": "https://www.cambridge.org/core/terms",
+"is_cc": false,
+"url": "https://doi.org/10.1017/cbo9780511809477.015"
+},
+"doi:10.1037/0033-2909.121.1.133": {
+"doi": "10.1037/0033-2909.121.1.133",
+"ok": true,
+"type": "doi",
+"title": "Counterfactual thinking.",
+"authors": [
+"Neal J. Roese"
+],
+"n_authors": 1,
+"year": 1997,
+"venue": "Psychological Bulletin",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1037/0033-2909.121.1.133"
+},
+"doi:10.1016/j.jmoneco.2008.05.010": {
+"doi": "10.1016/j.jmoneco.2008.05.010",
+"ok": true,
+"type": "doi",
+"title": "Nowcasting: The real-time informational content of macroeconomic data",
+"authors": [
+"Domenico Giannone",
+"Lucrezia Reichlin",
+"David Small"
+],
+"n_authors": 3,
+"year": 2008,
+"venue": "Journal of Monetary Economics",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://www.elsevier.com/tdm/userlicense/1.0/",
+"is_cc": false,
+"url": "https://doi.org/10.1016/j.jmoneco.2008.05.010"
+},
+"doi:10.1145/2598510.2598522": {
+"doi": "10.1145/2598510.2598522",
+"ok": true,
+"type": "doi",
+"title": "Counterfunctional things",
+"authors": [
+"James Pierce",
+"Eric Paulos"
+],
+"n_authors": 2,
+"year": 2014,
+"venue": "Proceedings of the 2014 conference on Designing interactive systems",
+"crossref_type": "proceedings-article",
+"preprint": false,
+"licence": "https://www.acm.org/publications/policies/copyright_policy#Background",
+"is_cc": false,
+"url": "https://doi.org/10.1145/2598510.2598522"
+},
+"doi:10.1080/14626268.2019.1683042": {
+"doi": "10.1080/14626268.2019.1683042",
+"ok": true,
+"type": "doi",
+"title": "A ‘speculative pasts’ pedagogy: where speculative design meets historical thinking",
+"authors": [
+"Laine Nooney",
+"Tega Brain"
+],
+"n_authors": 2,
+"year": 2019,
+"venue": "Digital Creativity",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1080/14626268.2019.1683042"
+},
+"doi:10.1145/1753326.1753665": {
+"doi": "10.1145/1753326.1753665",
+"ok": true,
+"type": "doi",
+"title": "Multi-lifespan information system design",
+"authors": [
+"Batya Friedman",
+"Lisa P. Nathan"
+],
+"n_authors": 2,
+"year": 2010,
+"venue": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+"crossref_type": "proceedings-article",
+"preprint": false,
+"licence": "https://www.acm.org/publications/policies/copyright_policy#Background",
+"is_cc": false,
+"url": "https://doi.org/10.1145/1753326.1753665"
+},
+"doi:10.14324/111.9781787356009": {
+"doi": "10.14324/111.9781787356009",
+"ok": true,
+"type": "doi",
+"title": "Heritage Futures",
+"authors": [],
+"n_authors": 0,
+"year": 2020,
+"venue": "",
+"crossref_type": "edited-book",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.14324/111.9781787356009"
+},
+"doi:10.4324/9781315644615": {
+"doi": "10.4324/9781315644615",
+"ok": true,
+"type": "doi",
+"title": "Cultural Heritage and the Future",
+"authors": [
+"Cornelius Holtorf",
+"Anders Högberg"
+],
+"n_authors": 2,
+"year": 2020,
+"venue": "",
+"crossref_type": "book",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.4324/9781315644615"
+},
+"doi:10.1016/s0953-5438(00)00023-0": {
+"doi": "10.1016/s0953-5438(00)00023-0",
+"ok": true,
+"type": "doi",
+"title": "Five reasons for scenario-based design",
+"authors": [
+"J.M. Carroll"
+],
+"n_authors": 1,
+"year": 2000,
+"venue": "Interacting with Computers",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1016/s0953-5438(00)00023-0"
+},
+"doi:10.7146/dpb.v21i412.6725": {
+"doi": "10.7146/dpb.v21i412.6725",
+"ok": true,
+"type": "doi",
+"title": "Towards a Prototyping Approach in Systems Development",
+"authors": [
+"Preben Holst Mogensen"
+],
+"n_authors": 1,
+"year": 1992,
+"venue": "DAIMI Report Series",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.7146/dpb.v21i412.6725"
+},
+"doi:10.1145/242485.242493": {
+"doi": "10.1145/242485.242493",
+"ok": true,
+"type": "doi",
+"title": "Value-sensitive design",
+"authors": [
+"Batya Friedman"
+],
+"n_authors": 1,
+"year": 1996,
+"venue": "Interactions",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://www.acm.org/publications/policies/copyright_policy#Background",
+"is_cc": false,
+"url": "https://doi.org/10.1145/242485.242493"
+},
+"doi:10.1145/1753326.1753350": {
+"doi": "10.1145/1753326.1753350",
+"ok": true,
+"type": "doi",
+"title": "Contravision",
+"authors": [
+"Clara Mancini",
+"Yvonne Rogers",
+"Arosha K. Bandara",
+"Tony Coe",
+"Lukasz Jedrzejczyk",
+"Adam N. Joinson",
+"…"
+],
+"n_authors": 9,
+"year": 2010,
+"venue": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+"crossref_type": "proceedings-article",
+"preprint": false,
+"licence": "https://www.acm.org/publications/policies/copyright_policy#Background",
+"is_cc": false,
+"url": "https://doi.org/10.1145/1753326.1753350"
+},
+"doi:10.1145/1978942.1979169": {
+"doi": "10.1145/1978942.1979169",
+"ok": true,
+"type": "doi",
+"title": "Making spaces",
+"authors": [
+"William Gaver"
+],
+"n_authors": 1,
+"year": 2011,
+"venue": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+"crossref_type": "proceedings-article",
+"preprint": false,
+"licence": "https://www.acm.org/publications/policies/copyright_policy#Background",
+"is_cc": false,
+"url": "https://doi.org/10.1145/1978942.1979169"
+},
+"doi:10.1145/3411764.3445709": {
+"doi": "10.1145/3411764.3445709",
+"ok": true,
+"type": "doi",
+"title": "Using Design Fiction Memos to Analyze UX Professionals’ Values Work Practices",
+"authors": [
+"Richmond Y. Wong"
+],
+"n_authors": 1,
+"year": 2021,
+"venue": "Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems",
+"crossref_type": "proceedings-article",
+"preprint": false,
+"licence": "http://www.acm.org/publications/policies/copyright_policy#Background",
+"is_cc": false,
+"url": "https://doi.org/10.1145/3411764.3445709"
+},
+"doi:10.1145/2901790.2901905": {
+"doi": "10.1145/2901790.2901905",
+"ok": true,
+"type": "doi",
+"title": "Thing Ethnography",
+"authors": [
+"Elisa Giaccardi",
+"Nazli Cila",
+"Chris Speed",
+"Melissa Caldwell"
+],
+"n_authors": 4,
+"year": 2016,
+"venue": "Proceedings of the 2016 ACM Conference on Designing Interactive Systems",
+"crossref_type": "proceedings-article",
+"preprint": false,
+"licence": "https://www.acm.org/publications/policies/copyright_policy#Background",
+"is_cc": false,
+"url": "https://doi.org/10.1145/2901790.2901905"
+},
+"doi:10.1145/1240624.1240704": {
+"doi": "10.1145/1240624.1240704",
+"ok": true,
+"type": "doi",
+"title": "Research through design as a method for interaction design research in HCI",
+"authors": [
+"John Zimmerman",
+"Jodi Forlizzi",
+"Shelley Evenson"
+],
+"n_authors": 3,
+"year": 2007,
+"venue": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+"crossref_type": "proceedings-article",
+"preprint": false,
+"licence": "https://www.acm.org/publications/policies/copyright_policy#Background",
+"is_cc": false,
+"url": "https://doi.org/10.1145/1240624.1240704"
+},
+"doi:10.1145/2212877.2212889": {
+"doi": "10.1145/2212877.2212889",
+"ok": true,
+"type": "doi",
+"title": "Annotated portfolios",
+"authors": [
+"Bill Gaver",
+"John Bowers"
+],
+"n_authors": 2,
+"year": 2012,
+"venue": "Interactions",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://www.acm.org/publications/policies/copyright_policy#Background",
+"is_cc": false,
+"url": "https://doi.org/10.1145/2212877.2212889"
+},
+"doi:10.1145/2858036.2858447": {
+"doi": "10.1145/2858036.2858447",
+"ok": true,
+"type": "doi",
+"title": "From Research Prototype to Research Product",
+"authors": [
+"William Odom",
+"Ron Wakkary",
+"Youn-kyung Lim",
+"Audrey Desjardins",
+"Bart Hengeveld",
+"Richard Banks"
+],
+"n_authors": 6,
+"year": 2016,
+"venue": "Proceedings of the 2016 CHI Conference on Human Factors in Computing Systems",
+"crossref_type": "proceedings-article",
+"preprint": false,
+"licence": "https://www.acm.org/publications/policies/copyright_policy#Background",
+"is_cc": false,
+"url": "https://doi.org/10.1145/2858036.2858447"
+},
+"doi:10.1080/01972243.2011.583819": {
+"doi": "10.1080/01972243.2011.583819",
+"ok": true,
+"type": "doi",
+"title": "Critical Making: Conceptual and Material Studies in Technology and Social Life",
+"authors": [
+"Matt Ratto"
+],
+"n_authors": 1,
+"year": 2011,
+"venue": "The Information Society",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1080/01972243.2011.583819"
+},
+"doi:10.1080/14606925.2019.1614320": {
+"doi": "10.1080/14606925.2019.1614320",
+"ok": true,
+"type": "doi",
+"title": "More-Than Human Centred Design: Considering Other Things",
+"authors": [
+"Paul Coulton",
+"Joseph Galen Lindley"
+],
+"n_authors": 2,
+"year": 2019,
+"venue": "The Design Journal",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1080/14606925.2019.1614320"
+},
+"doi:10.1080/15710882.2012.672577": {
+"doi": "10.1080/15710882.2012.672577",
+"ok": true,
+"type": "doi",
+"title": "Agonistic participatory design: working with marginalised social movements",
+"authors": [
+"Erling Björgvinsson",
+"Pelle Ehn",
+"Per-Anders Hillgren"
+],
+"n_authors": 3,
+"year": 2012,
+"venue": "CoDesign",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1080/15710882.2012.672577"
+},
+"doi:10.1145/2858036.2858505": {
+"doi": "10.1145/2858036.2858505",
+"ok": true,
+"type": "doi",
+"title": "Designing Speculative Civics",
+"authors": [
+"Carl DiSalvo",
+"Tom Jenkins",
+"Thomas Lodato"
+],
+"n_authors": 3,
+"year": 2016,
+"venue": "Proceedings of the 2016 CHI Conference on Human Factors in Computing Systems",
+"crossref_type": "proceedings-article",
+"preprint": false,
+"licence": "http://www.acm.org/publications/policies/copyright_policy#Background",
+"is_cc": false,
+"url": "https://doi.org/10.1145/2858036.2858505"
+},
+"doi:10.4324/9781003085188": {
+"doi": "10.4324/9781003085188",
+"ok": true,
+"type": "doi",
+"title": "Design Anthropological Futures",
+"authors": [],
+"n_authors": 0,
+"year": 2020,
+"venue": "",
+"crossref_type": "book",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.4324/9781003085188"
+},
+"doi:10.1007/s11569-012-0141-7": {
+"doi": "10.1007/s11569-012-0141-7",
+"ok": true,
+"type": "doi",
+"title": "Anticipatory Ethics for Emerging Technologies",
+"authors": [
+"Philip A. E. Brey"
+],
+"n_authors": 1,
+"year": 2012,
+"venue": "NanoEthics",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://www.springer.com/tdm",
+"is_cc": false,
+"url": "https://doi.org/10.1007/s11569-012-0141-7"
+},
+"doi:10.1108/info-04-2015-0024": {
+"doi": "10.1108/info-04-2015-0024",
+"ok": true,
+"type": "doi",
+"title": "Living labs: concepts, tools and cases",
+"authors": [
+"Pieter Ballon",
+"Dimitri Schuurman"
+],
+"n_authors": 2,
+"year": 2015,
+"venue": "info",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://www.emerald.com/insight/site-policies",
+"is_cc": false,
+"url": "https://doi.org/10.1108/info-04-2015-0024"
+},
+"doi:10.21606/drs.2016.15": {
+"doi": "10.21606/drs.2016.15",
+"ok": true,
+"type": "doi",
+"title": "Games as Speculative Design: Allowing Players to Consider Alternate Presents and Plausible Features",
+"authors": [
+"Paul Coulton",
+"Dan Burnett",
+"Adrian Gradinar"
+],
+"n_authors": 3,
+"year": 2016,
+"venue": "Proceedings of DRS",
+"crossref_type": "proceedings-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.21606/drs.2016.15"
+},
+"doi:10.1111/j.2153-3490.1969.tb00483.x": {
+"doi": "10.1111/j.2153-3490.1969.tb00483.x",
+"ok": true,
+"type": "doi",
+"title": "Stochastic dynamic prediction",
+"authors": [
+"EDWARD S. EPSTEIN"
+],
+"n_authors": 1,
+"year": 1969,
+"venue": "Tellus",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1111/j.2153-3490.1969.tb00483.x"
+},
+"doi:10.1038/321827a0": {
+"doi": "10.1038/321827a0",
+"ok": true,
+"type": "doi",
+"title": "Experimental forecasts of El Niño",
+"authors": [
+"Mark A. Cane",
+"Stephen E. Zebiak",
+"Sean C. Dolan"
+],
+"n_authors": 3,
+"year": 1986,
+"venue": "Nature",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://www.springer.com/tdm",
+"is_cc": false,
+"url": "https://doi.org/10.1038/321827a0"
+},
+"doi:10.1007/s10584-013-0905-2": {
+"doi": "10.1007/s10584-013-0905-2",
+"ok": true,
+"type": "doi",
+"title": "A new scenario framework for climate change research: the concept of shared socioeconomic pathways",
+"authors": [
+"Brian C. O’Neill",
+"Elmar Kriegler",
+"Keywan Riahi",
+"Kristie L. Ebi",
+"Stephane Hallegatte",
+"Timothy R. Carter",
+"…"
+],
+"n_authors": 8,
+"year": 2014,
+"venue": "Climatic Change",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://creativecommons.org/licenses/by-nc/2.0",
+"is_cc": true,
+"url": "https://doi.org/10.1007/s10584-013-0905-2"
+},
+"doi:10.2307/1913386": {
+"doi": "10.2307/1913386",
+"ok": true,
+"type": "doi",
+"title": "Time to Build and Aggregate Fluctuations",
+"authors": [
+"Finn E. Kydland",
+"Edward C. Prescott"
+],
+"n_authors": 2,
+"year": 1982,
+"venue": "Econometrica",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.2307/1913386"
+},
+"doi:10.2307/2956626": {
+"doi": "10.2307/2956626",
+"ok": true,
+"type": "doi",
+"title": "The Probability of a Cessation of the Growth of Population in England and Wales During the Next Century",
+"authors": [
+"Edwin Cannan"
+],
+"n_authors": 1,
+"year": 1895,
+"venue": "The Economic Journal",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.2307/2956626"
+},
+"doi:10.1073/pnas.1211452109": {
+"doi": "10.1073/pnas.1211452109",
+"ok": true,
+"type": "doi",
+"title": "Bayesian probabilistic population projections for all countries",
+"authors": [
+"Adrian E. Raftery",
+"Nan Li",
+"Hana Ševčíková",
+"Patrick Gerland",
+"Gerhard K. Heilig"
+],
+"n_authors": 5,
+"year": 2012,
+"venue": "Proceedings of the National Academy of Sciences",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1073/pnas.1211452109"
+},
+"doi:10.1093/oso/9780195064650.001.0001": {
+"doi": "10.1093/oso/9780195064650.001.0001",
+"ok": true,
+"type": "doi",
+"title": "Experts In Uncertainty",
+"authors": [
+"Roger M Cooke"
+],
+"n_authors": 1,
+"year": 1991,
+"venue": "",
+"crossref_type": "book",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1093/oso/9780195064650.001.0001"
+},
+"doi:10.1016/0304-405x(77)90015-0": {
+"doi": "10.1016/0304-405x(77)90015-0",
+"ok": true,
+"type": "doi",
+"title": "Determinants of corporate borrowing",
+"authors": [
+"Stewart C. Myers"
+],
+"n_authors": 1,
+"year": 1977,
+"venue": "Journal of Financial Economics",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://www.elsevier.com/tdm/userlicense/1.0/",
+"is_cc": false,
+"url": "https://doi.org/10.1016/0304-405x(77)90015-0"
+},
+"doi:10.1016/s0040-1625(71)80005-7": {
+"doi": "10.1016/s0040-1625(71)80005-7",
+"ok": true,
+"type": "doi",
+"title": "A simple substitution model of technological change",
+"authors": [
+"J.C. Fisher",
+"R.H. Pry"
+],
+"n_authors": 2,
+"year": 1971,
+"venue": "Technological Forecasting and Social Change",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://www.elsevier.com/tdm/userlicense/1.0/",
+"is_cc": false,
+"url": "https://doi.org/10.1016/s0040-1625(71)80005-7"
+},
+"doi:10.1016/0016-3287(75)90048-8": {
+"doi": "10.1016/0016-3287(75)90048-8",
+"ok": true,
+"type": "doi",
+"title": "SMIC 74—A method for constructing and ranking scenarios",
+"authors": [
+"J.C. Duperrin",
+"M. Godet"
+],
+"n_authors": 2,
+"year": 1975,
+"venue": "Futures",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://www.elsevier.com/tdm/userlicense/1.0/",
+"is_cc": false,
+"url": "https://doi.org/10.1016/0016-3287(75)90048-8"
+},
+"doi:10.1016/0016-3287(91)90082-d": {
+"doi": "10.1016/0016-3287(91)90082-d",
+"ok": true,
+"type": "doi",
+"title": "Actors' moves and strategies: The mactor method",
+"authors": [
+"Michel Godet"
+],
+"n_authors": 1,
+"year": 1991,
+"venue": "Futures",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://www.elsevier.com/tdm/userlicense/1.0/",
+"is_cc": false,
+"url": "https://doi.org/10.1016/0016-3287(91)90082-d"
+},
+"doi:10.1126/science.122.3159.108": {
+"doi": "10.1126/science.122.3159.108",
+"ok": true,
+"type": "doi",
+"title": "Citation Indexes for Science",
+"authors": [
+"Eugene Garfield"
+],
+"n_authors": 1,
+"year": 1955,
+"venue": "Science",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1126/science.122.3159.108"
+},
+"doi:10.3233/978-1-60750-034-6-3": {
+"doi": "10.3233/978-1-60750-034-6-3",
+"ok": true,
+"type": "doi",
+"title": "Science Fiction Prototypes Or: How I Learned to Stop Worrying about the Future and Love Science Fiction",
+"authors": [
+"Johnson Brian David"
+],
+"n_authors": 1,
+"year": 2009,
+"venue": "Ambient Intelligence and Smart Environments",
+"crossref_type": "book-chapter",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.3233/978-1-60750-034-6-3"
+},
+"doi:10.1016/j.futures.2013.04.001": {
+"doi": "10.1016/j.futures.2013.04.001",
+"ok": true,
+"type": "doi",
+"title": "Exploring business visions using creative fictional prototypes",
+"authors": [
+"Gary Graham",
+"Anita Greenhill",
+"Vic Callaghan"
+],
+"n_authors": 3,
+"year": 2013,
+"venue": "Futures",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1016/j.futures.2013.04.001"
+},
+"doi:10.1016/j.futures.2014.12.005": {
+"doi": "10.1016/j.futures.2014.12.005",
+"ok": true,
+"type": "doi",
+"title": "Creating narrative scenarios: Science fiction prototyping at Emerge",
+"authors": [
+"Michael Burnam-Fink"
+],
+"n_authors": 1,
+"year": 2015,
+"venue": "Futures",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://www.elsevier.com/tdm/userlicense/1.0/",
+"is_cc": false,
+"url": "https://doi.org/10.1016/j.futures.2014.12.005"
+},
+"doi:10.30958/ajte.3-4-4": {
+"doi": "10.30958/ajte.3-4-4",
+"ok": true,
+"type": "doi",
+"title": "Science Fiction Prototypes as a Method for Discussing Socio-Technical Issues within Emerging Technology Research and Foresight",
+"authors": [
+"Tiina Kymalainen"
+],
+"n_authors": 1,
+"year": 2016,
+"venue": "Athens Journal of Τechnology &amp; Engineering",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.30958/ajte.3-4-4"
+},
+"doi:10.1016/j.futures.2017.09.005": {
+"doi": "10.1016/j.futures.2017.09.005",
+"ok": true,
+"type": "doi",
+"title": "Radical ocean futures-scenario development using science fiction prototyping",
+"authors": [
+"Andrew Merrie",
+"Patrick Keys",
+"Marc Metian",
+"Henrik Österblom"
+],
+"n_authors": 4,
+"year": 2018,
+"venue": "Futures",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.1016/j.futures.2017.09.005"
+},
+"doi:10.1145/3154485": {
+"doi": "10.1145/3154485",
+"ok": true,
+"type": "doi",
+"title": "How to teach computer ethics through science fiction",
+"authors": [
+"Emanuelle Burton",
+"Judy Goldsmith",
+"Nicholas Mattei"
+],
+"n_authors": 3,
+"year": 2018,
+"venue": "Communications of the ACM",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://www.acm.org/publications/policies/copyright_policy#Background",
+"is_cc": false,
+"url": "https://doi.org/10.1145/3154485"
+},
+"doi:10.1007/978-3-319-91803-7_2": {
+"doi": "10.1007/978-3-319-91803-7_2",
+"ok": true,
+"type": "doi",
+"title": "Exploring the Referral and Usage of Science Fiction in HCI Literature",
+"authors": [
+"Philipp Jordan",
+"Omar Mubin",
+"Mohammad Obaid",
+"Paula Alexandra Silva"
+],
+"n_authors": 4,
+"year": 2018,
+"venue": "Lecture Notes in Computer Science",
+"crossref_type": "book-chapter",
+"preprint": false,
+"licence": "https://www.springer.com/tdm",
+"is_cc": false,
+"url": "https://doi.org/10.1007/978-3-319-91803-7_2"
+},
+"doi:10.1145/3303706": {
+"doi": "10.1145/3303706",
+"ok": true,
+"type": "doi",
+"title": "Reflecting on the Presence of Science Fiction Robots in Computing Literature",
+"authors": [
+"Omar Mubin",
+"Kewal Wadibhasme",
+"Philipp Jordan",
+"Mohammad Obaid"
+],
+"n_authors": 4,
+"year": 2019,
+"venue": "ACM Transactions on Human-Robot Interaction",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://www.acm.org/publications/policies/copyright_policy#Background",
+"is_cc": false,
+"url": "https://doi.org/10.1145/3303706"
+},
+"doi:10.1038/s41562-021-01128-2": {
+"doi": "10.1038/s41562-021-01128-2",
+"ok": true,
+"type": "doi",
+"title": "Bad machines corrupt good morals",
+"authors": [
+"Nils Köbis",
+"Jean-François Bonnefon",
+"Iyad Rahwan"
+],
+"n_authors": 3,
+"year": 2021,
+"venue": "Nature Human Behaviour",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://www.springernature.com/gp/researchers/text-and-data-mining",
+"is_cc": false,
+"url": "https://doi.org/10.1038/s41562-021-01128-2"
+},
+"doi:10.1038/s41562-017-0202-6": {
+"doi": "10.1038/s41562-017-0202-6",
+"ok": true,
+"type": "doi",
+"title": "Psychological roadblocks to the adoption of self-driving vehicles",
+"authors": [
+"Azim Shariff",
+"Jean-François Bonnefon",
+"Iyad Rahwan"
+],
+"n_authors": 3,
+"year": 2017,
+"venue": "Nature Human Behaviour",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://www.springernature.com/gp/researchers/text-and-data-mining",
+"is_cc": false,
+"url": "https://doi.org/10.1038/s41562-017-0202-6"
+},
+"doi:10.1038/s41562-019-0762-8": {
+"doi": "10.1038/s41562-019-0762-8",
+"ok": true,
+"type": "doi",
+"title": "Drivers are blamed more than their automated cars when both make mistakes",
+"authors": [
+"Edmond Awad",
+"Sydney Levine",
+"Max Kleiman-Weiner",
+"Sohan Dsouza",
+"Joshua B. Tenenbaum",
+"Azim Shariff",
+"…"
+],
+"n_authors": 8,
+"year": 2019,
+"venue": "Nature Human Behaviour",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://www.springernature.com/gp/researchers/text-and-data-mining",
+"is_cc": false,
+"url": "https://doi.org/10.1038/s41562-019-0762-8"
+},
+"doi:10.1007/s11948-018-0020-x": {
+"doi": "10.1007/s11948-018-0020-x",
+"ok": true,
+"type": "doi",
+"title": "Human Decisions in Moral Dilemmas are Largely Described by Utilitarianism: Virtual Car Driving Study Provides Guidelines for Autonomous Driving Vehicles",
+"authors": [
+"Anja K. Faulhaber",
+"Anke Dittmer",
+"Felix Blind",
+"Maximilian A. Wächter",
+"Silja Timm",
+"Leon R. Sütfeld",
+"…"
+],
+"n_authors": 9,
+"year": 2019,
+"venue": "Science and Engineering Ethics",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://www.springer.com/tdm",
+"is_cc": false,
+"url": "https://doi.org/10.1007/s11948-018-0020-x"
+},
+"doi:10.1016/j.obhdp.2018.12.005": {
+"doi": "10.1016/j.obhdp.2018.12.005",
+"ok": true,
+"type": "doi",
+"title": "Algorithm appreciation: People prefer algorithmic to human judgment",
+"authors": [
+"Jennifer M. Logg",
+"Julia A. Minson",
+"Don A. Moore"
+],
+"n_authors": 3,
+"year": 2019,
+"venue": "Organizational Behavior and Human Decision Processes",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://www.elsevier.com/tdm/userlicense/1.0/",
+"is_cc": false,
+"url": "https://doi.org/10.1016/j.obhdp.2018.12.005"
+},
+"doi:10.1016/j.cognition.2018.08.003": {
+"doi": "10.1016/j.cognition.2018.08.003",
+"ok": true,
+"type": "doi",
+"title": "People are averse to machines making moral decisions",
+"authors": [
+"Yochanan E. Bigman",
+"Kurt Gray"
+],
+"n_authors": 2,
+"year": 2018,
+"venue": "Cognition",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://www.elsevier.com/tdm/userlicense/1.0/",
+"is_cc": false,
+"url": "https://doi.org/10.1016/j.cognition.2018.08.003"
+},
+"doi:10.1093/jcr/ucz013": {
+"doi": "10.1093/jcr/ucz013",
+"ok": true,
+"type": "doi",
+"title": "Resistance to Medical Artificial Intelligence",
+"authors": [
+"Chiara Longoni",
+"Andrea Bonezzi",
+"Carey K Morewedge"
+],
+"n_authors": 3,
+"year": 2019,
+"venue": "Journal of Consumer Research",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://academic.oup.com/journals/pages/open_access/funder_policies/chorus/standard_publication_model",
+"is_cc": false,
+"url": "https://doi.org/10.1093/jcr/ucz013"
+},
+"doi:10.1038/s41467-017-02597-8": {
+"doi": "10.1038/s41467-017-02597-8",
+"ok": true,
+"type": "doi",
+"title": "Cooperating with machines",
+"authors": [
+"Jacob W. Crandall",
+"Mayada Oudah",
+"Tennom",
+"Fatimah Ishowo-Oloko",
+"Sherief Abdallah",
+"Jean-François Bonnefon",
+"…"
+],
+"n_authors": 10,
+"year": 2018,
+"venue": "Nature Communications",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://creativecommons.org/licenses/by/4.0",
+"is_cc": true,
+"url": "https://doi.org/10.1038/s41467-017-02597-8"
+},
+"doi:10.1038/s42256-019-0113-5": {
+"doi": "10.1038/s42256-019-0113-5",
+"ok": true,
+"type": "doi",
+"title": "Behavioural evidence for a transparency–efficiency tradeoff in human–machine cooperation",
+"authors": [
+"Fatimah Ishowo-Oloko",
+"Jean-François Bonnefon",
+"Zakariyah Soroye",
+"Jacob Crandall",
+"Iyad Rahwan",
+"Talal Rahwan"
+],
+"n_authors": 6,
+"year": 2019,
+"venue": "Nature Machine Intelligence",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://www.springernature.com/gp/researchers/text-and-data-mining",
+"is_cc": false,
+"url": "https://doi.org/10.1038/s42256-019-0113-5"
+},
+"doi:10.1016/j.isci.2021.102679": {
+"doi": "10.1016/j.isci.2021.102679",
+"ok": true,
+"type": "doi",
+"title": "Algorithm exploitation: Humans are keen to exploit benevolent AI",
+"authors": [
+"Jurgis Karpus",
+"Adrian Krüger",
+"Julia Tovar Verba",
+"Bahador Bahrami",
+"Ophelia Deroy"
+],
+"n_authors": 5,
+"year": 2021,
+"venue": "iScience",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.1016/j.isci.2021.102679"
+},
+"doi:10.1016/j.chb.2020.106553": {
+"doi": "10.1016/j.chb.2020.106553",
+"ok": true,
+"type": "doi",
+"title": "Artificial intelligence versus Maya Angelou: Experimental evidence that people cannot differentiate AI-generated from human-written poetry",
+"authors": [
+"Nils Köbis",
+"Luca D. Mossink"
+],
+"n_authors": 2,
+"year": 2021,
+"venue": "Computers in Human Behavior",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.1016/j.chb.2020.106553"
+},
+"doi:10.1016/j.isci.2024.110201": {
+"doi": "10.1016/j.isci.2024.110201",
+"ok": true,
+"type": "doi",
+"title": "Lie detection algorithms disrupt the social dynamics of accusation behavior",
+"authors": [
+"Alicia von Schenk",
+"Victor Klockmann",
+"Jean-François Bonnefon",
+"Iyad Rahwan",
+"Nils Köbis"
+],
+"n_authors": 5,
+"year": 2024,
+"venue": "iScience",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.1016/j.isci.2024.110201"
+},
+"doi:10.1038/s41586-025-09505-x": {
+"doi": "10.1038/s41586-025-09505-x",
+"ok": true,
+"type": "doi",
+"title": "Delegation to artificial intelligence can increase dishonest behaviour",
+"authors": [
+"Nils Köbis",
+"Zoe Rahwan",
+"Raluca Rilla",
+"Bramantyo Ibrahim Supriyatno",
+"Clara Bersch",
+"Tamer Ajaj",
+"…"
+],
+"n_authors": 8,
+"year": 2025,
+"venue": "Nature",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://creativecommons.org/licenses/by/4.0",
+"is_cc": true,
+"url": "https://doi.org/10.1038/s41586-025-09505-x"
+},
+"doi:10.1037/a0025561": {
+"doi": "10.1037/a0025561",
+"ok": true,
+"type": "doi",
+"title": "Virtual morality: Emotion and action in a simulated three-dimensional “trolley problem”.",
+"authors": [
+"C. David Navarrete",
+"Melissa M. McDonald",
+"Michael L. Mott",
+"Benjamin Asher"
+],
+"n_authors": 4,
+"year": 2012,
+"venue": "Emotion",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1037/a0025561"
+},
+"doi:10.1371/journal.pone.0164374": {
+"doi": "10.1371/journal.pone.0164374",
+"ok": true,
+"type": "doi",
+"title": "Virtual Morality: Transitioning from Moral Judgment to Moral Action?",
+"authors": [
+"Kathryn B. Francis",
+"Charles Howard",
+"Ian S. Howard",
+"Michaela Gummerum",
+"Giorgio Ganis",
+"Grace Anderson",
+"…"
+],
+"n_authors": 7,
+"year": 2016,
+"venue": "PLOS ONE",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.1371/journal.pone.0164374"
+},
+"doi:10.1073/pnas.1306779110": {
+"doi": "10.1073/pnas.1306779110",
+"ok": true,
+"type": "doi",
+"title": "Illusory ownership of a virtual child body causes overestimation of object sizes and implicit attitude changes",
+"authors": [
+"Domna Banakou",
+"Raphaela Groten",
+"Mel Slater"
+],
+"n_authors": 3,
+"year": 2013,
+"venue": "Proceedings of the National Academy of Sciences",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1073/pnas.1306779110"
+},
+"doi:10.3389/frobt.2016.00074": {
+"doi": "10.3389/frobt.2016.00074",
+"ok": true,
+"type": "doi",
+"title": "Enhancing Our Lives with Immersive Virtual Reality",
+"authors": [
+"Mel Slater",
+"Maria V. Sanchez-Vives"
+],
+"n_authors": 2,
+"year": 2016,
+"venue": "Frontiers in Robotics and AI",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.3389/frobt.2016.00074"
+},
+"doi:10.1093/scan/nsn042": {
+"doi": "10.1093/scan/nsn042",
+"ok": true,
+"type": "doi",
+"title": "Saving for the future self: Neural measures of future self-continuity predict temporal discounting",
+"authors": [
+"Hal Ersner-Hershfield",
+"G. Elliott Wimmer",
+"Brian Knutson"
+],
+"n_authors": 3,
+"year": 2009,
+"venue": "Social Cognitive and Affective Neuroscience",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.1093/scan/nsn042"
+},
+"doi:10.1177/0956797612465197": {
+"doi": "10.1177/0956797612465197",
+"ok": true,
+"type": "doi",
+"title": "Vividness of the Future Self Predicts Delinquency",
+"authors": [
+"Jean-Louis van Gelder",
+"Hal E. Hershfield",
+"Loran F. Nordgren"
+],
+"n_authors": 3,
+"year": 2013,
+"venue": "Psychological Science",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://journals.sagepub.com/page/policies/text-and-data-mining-license",
+"is_cc": false,
+"url": "https://doi.org/10.1177/0956797612465197"
+},
+"doi:10.1016/j.neuron.2010.03.026": {
+"doi": "10.1016/j.neuron.2010.03.026",
+"ok": true,
+"type": "doi",
+"title": "Episodic Future Thinking Reduces Reward Delay Discounting through an Enhancement of Prefrontal-Mediotemporal Interactions",
+"authors": [
+"Jan Peters",
+"Christian Büchel"
+],
+"n_authors": 2,
+"year": 2010,
+"venue": "Neuron",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://www.elsevier.com/tdm/userlicense/1.0/",
+"is_cc": false,
+"url": "https://doi.org/10.1016/j.neuron.2010.03.026"
+},
+"doi:10.1080/09515080903532290": {
+"doi": "10.1080/09515080903532290",
+"ok": true,
+"type": "doi",
+"title": "If you like it, does it matter if it's real?",
+"authors": [
+"Felipe De Brigard"
+],
+"n_authors": 1,
+"year": 2010,
+"venue": "Philosophical Psychology",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1080/09515080903532290"
+},
+"doi:10.1057/s41599-018-0124-6": {
+"doi": "10.1057/s41599-018-0124-6",
+"ok": true,
+"type": "doi",
+"title": "What makes people approve or condemn mind upload technology? Untangling the effects of sexual disgust, purity and science fiction familiarity",
+"authors": [
+"Michael Laakasuo",
+"Marianna Drosinou",
+"Mika Koverola",
+"Anton Kunnari",
+"Juho Halonen",
+"Noora Lehtonen",
+"…"
+],
+"n_authors": 7,
+"year": 2018,
+"venue": "Palgrave Communications",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://creativecommons.org/licenses/by/4.0",
+"is_cc": true,
+"url": "https://doi.org/10.1057/s41599-018-0124-6"
+},
+"doi:10.1126/science.ade1083": {
+"doi": "10.1126/science.ade1083",
+"ok": true,
+"type": "doi",
+"title": "Public views on polygenic screening of embryos",
+"authors": [
+"Michelle N. Meyer",
+"Tammy Tan",
+"Daniel J. Benjamin",
+"David Laibson",
+"Patrick Turley"
+],
+"n_authors": 5,
+"year": 2023,
+"venue": "Science",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1126/science.ade1083"
+},
+"doi:10.1017/pan.2023.2": {
+"doi": "10.1017/pan.2023.2",
+"ok": true,
+"type": "doi",
+"title": "Out of One, Many: Using Language Models to Simulate Human Samples",
+"authors": [
+"Lisa P. Argyle",
+"Ethan C. Busby",
+"Nancy Fulda",
+"Joshua R. Gubler",
+"Christopher Rytting",
+"David Wingate"
+],
+"n_authors": 6,
+"year": 2023,
+"venue": "Political Analysis",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://www.cambridge.org/core/terms",
+"is_cc": false,
+"url": "https://doi.org/10.1017/pan.2023.2"
+},
+"doi:10.3386/w31122": {
+"doi": "10.3386/w31122",
+"ok": true,
+"type": "doi",
+"title": "Large Language Models as Simulated Economic Agents: What Can We Learn from Homo Silicus?",
+"authors": [
+"John Horton",
+"Apostolos Filippas",
+"Benjamin Manning"
+],
+"n_authors": 3,
+"year": 2023,
+"venue": "National Bureau of Economic Research",
+"crossref_type": "report",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.3386/w31122"
+},
+"doi:10.1016/j.tics.2023.04.008": {
+"doi": "10.1016/j.tics.2023.04.008",
+"ok": true,
+"type": "doi",
+"title": "Can AI language models replace human participants?",
+"authors": [
+"Danica Dillion",
+"Niket Tandon",
+"Yuling Gu",
+"Kurt Gray"
+],
+"n_authors": 4,
+"year": 2023,
+"venue": "Trends in Cognitive Sciences",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://www.elsevier.com/tdm/userlicense/1.0/",
+"is_cc": false,
+"url": "https://doi.org/10.1016/j.tics.2023.04.008"
+},
+"doi:10.1007/s11625-016-0419-8": {
+"doi": "10.1007/s11625-016-0419-8",
+"ok": true,
+"type": "doi",
+"title": "Negotiating with the future: incorporating imaginary future generations into negotiations",
+"authors": [
+"Yoshio Kamijo",
+"Asuka Komiya",
+"Nobuhiro Mifune",
+"Tatsuyoshi Saijo"
+],
+"n_authors": 4,
+"year": 2017,
+"venue": "Sustainability Science",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.1007/s11625-016-0419-8"
+},
+"doi:10.4337/9781839104855": {
+"doi": "10.4337/9781839104855",
+"ok": true,
+"type": "doi",
+"title": "Experimenting with Unconditional Basic Income",
+"authors": [],
+"n_authors": 0,
+"year": 2021,
+"venue": "",
+"crossref_type": "edited-book",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.4337/9781839104855"
+},
+"doi:10.1215/22011919-7156848": {
+"doi": "10.1215/22011919-7156848",
+"ok": true,
+"type": "doi",
+"title": "The Influence of Climate Fiction",
+"authors": [
+"Matthew Schneider-Mayerson"
+],
+"n_authors": 1,
+"year": 2018,
+"venue": "Environmental Humanities",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1215/22011919-7156848"
+},
+"doi:10.1002/bdm.3960020103": {
+"doi": "10.1002/bdm.3960020103",
+"ok": true,
+"type": "doi",
+"title": "Back to the future: Temporal perspective in the explanation of events",
+"authors": [
+"Deborah J. Mitchell",
+"J. Edward Russo",
+"Nancy Pennington"
+],
+"n_authors": 3,
+"year": 1989,
+"venue": "Journal of Behavioral Decision Making",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://onlinelibrary.wiley.com/termsAndConditions#vor",
+"is_cc": false,
+"url": "https://doi.org/10.1002/bdm.3960020103"
+},
+"doi:10.1002/(sici)1099-0771(199612)9:4<231::aid-bdm240>3.0.co;2-l": {
+"doi": "10.1002/(sici)1099-0771(199612)9:4<231::aid-bdm240>3.0.co;2-l",
+"ok": true,
+"type": "doi",
+"title": "Confidence and Uncertainty in Judgmental Forecasting: Differential Effects of Scenario Presentation",
+"authors": [
+"KRISTINE M. KUHN",
+"JANET A. SNIEZEK"
+],
+"n_authors": 2,
+"year": 1996,
+"venue": "Journal of Behavioral Decision Making",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://doi.wiley.com/10.1002/tdm_license_1.1",
+"is_cc": false,
+"url": "https://doi.org/10.1002/(sici)1099-0771(199612)9:4<231::aid-bdm240>3.0.co;2-l"
+},
+"doi:10.1002/smj.2293": {
+"doi": "10.1002/smj.2293",
+"ok": true,
+"type": "doi",
+"title": "Effect of scenario planning on field experts' judgment of long‐range investment decisions",
+"authors": [
+"Shardul Phadnis",
+"Chris Caplice",
+"Yossi Sheffi",
+"Mahender Singh"
+],
+"n_authors": 4,
+"year": 2015,
+"venue": "Strategic Management Journal",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://onlinelibrary.wiley.com/termsAndConditions#vor",
+"is_cc": false,
+"url": "https://doi.org/10.1002/smj.2293"
+},
+"doi:10.1016/j.futures.2018.06.010": {
+"doi": "10.1016/j.futures.2018.06.010",
+"ok": true,
+"type": "doi",
+"title": "The five dimensions of Futures Consciousness",
+"authors": [
+"Sanna Ahvenharju",
+"Matti Minkkinen",
+"Fanny Lalot"
+],
+"n_authors": 3,
+"year": 2018,
+"venue": "Futures",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://www.elsevier.com/tdm/userlicense/1.0/",
+"is_cc": false,
+"url": "https://doi.org/10.1016/j.futures.2018.06.010"
+},
+"doi:10.1027/1015-5759/a000565": {
+"doi": "10.1027/1015-5759/a000565",
+"ok": true,
+"type": "doi",
+"title": "Aware of the Future?",
+"authors": [
+"Fanny Lalot",
+"Sanna Ahvenharju",
+"Matti Minkkinen",
+"Enrico Wensing"
+],
+"n_authors": 4,
+"year": 2020,
+"venue": "European Journal of Psychological Assessment",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1027/1015-5759/a000565"
+},
+"doi:10.7551/mitpress/15700.001.0001": {
+"doi": "10.7551/mitpress/15700.001.0001",
+"ok": true,
+"type": "doi",
+"title": "Not Here, Not Now",
+"authors": [
+"Anthony Dunne",
+"Fiona Raby"
+],
+"n_authors": 2,
+"year": 2025,
+"venue": "",
+"crossref_type": "book",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.7551/mitpress/15700.001.0001"
+},
+"arxiv:2503.23674": {
+"arxiv": "2503.23674",
+"ok": true,
+"type": "arxiv",
+"title": "Large Language Models Pass the Turing Test",
+"authors": [
+"Jones, Cameron R.",
+"Bergen, Benjamin K."
+],
+"n_authors": 2,
+"year": 2025,
+"date": "2025-03-31",
+"licence": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+"is_cc": false,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2503.23674"
+},
+"arxiv:2208.10264": {
+"arxiv": "2208.10264",
+"ok": true,
+"type": "arxiv",
+"title": "Using Large Language Models to Simulate Multiple Humans and Replicate Human Subject Studies",
+"authors": [
+"Aher, Gati",
+"Arriaga, Rosa I.",
+"Kalai, Adam Tauman"
+],
+"n_authors": 3,
+"year": 2022,
+"date": "2022-08-18",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2208.10264"
+},
+"loc:http://static1.squarespace.com/static/672cf5bd340f993414c834f7/t/67ae6190aef1d602a9fdaadb/1739481493073/Games_NeverAlone_Screenshot01.jpg?format=1500w": {
+"src": "assets/img/7d6402af915c9e13.webp",
+"w": 800,
+"h": 450,
+"c": "#b3b6b6"
+},
+"loc:https://media.wired.com/photos/63efdbadec9575838d5299f2/191:100/w_1280,c_limit/Singapore_Classics_GettyImages-843385516.jpg": {
+"src": "assets/img/3d036780a8047a0b.webp",
+"w": 800,
+"h": 419,
+"c": "#89939b"
+},
+"loc:http://static1.squarespace.com/static/6039d612b17d055cac14070f/t/603f9466321b9674cdfaa728/1628787522222/social+share.png?format=1500w": {
+"src": "assets/img/3f46f90674f19154.webp",
+"w": 800,
+"h": 420,
+"c": "#1f425c"
+},
+"loc:https://filmsandfestivals.britishcouncil.org/storage/project/images/DisasterPlayground.jpg": {
+"src": "assets/img/d5c34579cf3e1363.webp",
+"w": 576,
+"h": 325,
+"c": "#504647"
+},
+"loc:https://covers.openlibrary.org/b/id/12719018-L.jpg": {
+"src": "assets/img/f603f42aa9786c4c.webp",
+"w": 313,
+"h": 500,
+"c": "#12123d"
+},
+"loc:https://covers.openlibrary.org/b/id/12044764-L.jpg": {
+"src": "assets/img/1b7470abd0f69fd0.webp",
+"w": 323,
+"h": 500,
+"c": "#c5cbce"
+},
+"loc:https://covers.openlibrary.org/b/id/3931964-L.jpg": {
+"src": "assets/img/498c36f497bf49b5.webp",
+"w": 128,
+"h": 194,
+"c": "#b29c62"
+},
+"loc:https://d2pn8kiwq2w21t.cloudfront.net/original_images/visions-promo.jpg": {
+"src": "assets/img/df95b48f4913f31b.webp",
+"w": 380,
+"h": 570,
+"c": "#513a36"
+},
+"loc:https://i.ytimg.com/vi/69MO7yU0d70/hqdefault.jpg": {
+"src": "assets/img/f8cd31ab7fbb1928.webp",
+"w": 480,
+"h": 360,
+"c": "#695c72"
+},
+"loc:https://covers.openlibrary.org/b/id/9239188-L.jpg": {
+"src": "assets/img/a15bb9c17786ac7f.webp",
+"w": 322,
+"h": 500,
+"c": "#dbd6cc"
+},
+"loc:https://freight.cargo.site/w/827/i/f8774da5bd8f9d5cfb1ebd260446a3a458cc32b2d8f3b40ab9b245f4ebc2f836/IV2.jpg": {
+"src": "assets/img/7888d9b01b4689cb.webp",
+"w": 800,
+"h": 1105,
+"c": "#161616"
+},
+"loc:http://www.susanasoares.com/uploads/pics/01-b-face-object-b-copy_04.jpg": {
+"src": "assets/img/a1909e4367178a25.webp",
+"w": 800,
+"h": 600,
+"c": "#797978"
+},
+"loc:https://i.wellcomecollection.org/assets/icons/square_icon.png": {
+"src": "assets/img/da06c75688ff4ecb.webp",
+"w": 360,
+"h": 360,
+"c": "#434343"
+},
+"loc:https://commapress.co.uk/uploads/images/content/_large/Kurdistan_%2B_100_cover.png": {
+"src": "assets/img/1b94f0200b313513.webp",
+"w": 800,
+"h": 1221,
+"c": "#a07c60"
+},
+"loc:https://covers.openlibrary.org/b/id/4149680-L.jpg": {
+"src": "assets/img/af07bdd9f5929467.webp",
+"w": 128,
+"h": 190,
+"c": "#605055"
+},
+"loc:https://farm4.staticflickr.com/3387/3659582471_efa35c42d4_b.jpg": {
+"src": "assets/img/0fc763cf78e75040.webp",
+"w": 683,
+"h": 1024,
+"c": "#948b7d"
+},
+"loc:https://covers.openlibrary.org/b/id/12293384-L.jpg": {
+"src": "assets/img/c755bb9660e1ea25.webp",
+"w": 325,
+"h": 500,
+"c": "#5d574c"
+},
+"loc:https://covers.openlibrary.org/b/id/323936-L.jpg": {
+"src": "assets/img/517163bede512988.webp",
+"w": 296,
+"h": 475,
+"c": "#f5ead5"
+},
+"loc:https://covers.openlibrary.org/b/id/802982-L.jpg": {
+"src": "assets/img/e7ace06e911fbb67.webp",
+"w": 295,
+"h": 475,
+"c": "#7b301c"
+},
+"loc:https://covers.openlibrary.org/b/id/4618547-L.jpg": {
+"src": "assets/img/449c1ae8e7bc8473.webp",
+"w": 128,
+"h": 201,
+"c": "#f1f1f1"
+},
+"loc:https://images.routledge.com/common/jackets/crclarge/978036715/9780367159801.jpg": {
+"src": "assets/img/96ffe9fc714cb378.webp",
+"w": 180,
+"h": 271,
+"c": "#4479bd"
+},
+"loc:https://covers.openlibrary.org/b/id/14065120-L.jpg": {
+"src": "assets/img/02a349d585ce764d.webp",
+"w": 331,
+"h": 500,
+"c": "#852f30"
+},
+"loc:https://covers.openlibrary.org/b/id/8352502-L.jpg": {
+"src": "assets/img/27eda7d79b76d51e.webp",
+"w": 333,
+"h": 499,
+"c": "#d1c5a6"
+},
+"loc:https://images.routledge.com/common/jackets/crclarge/978041511/9780415110297.jpg": {
+"src": "assets/img/c75031bdc43ce694.webp",
+"w": 180,
+"h": 240,
+"c": "#b1624c"
+},
+"loc:https://i0.wp.com/hehiale.com/wp-content/uploads/2015/04/astronaut-23.jpg?fit=1200%2C773&ssl=1": {
+"src": "assets/img/4afc1ae5fde8f621.webp",
+"w": 800,
+"h": 515,
+"c": "#565459"
+},
+"loc:http://alexrivera.com/wp-content/uploads/2012/10/CYBRACERO-SCREEN-SHOT-300x218.jpg": {
+"src": "assets/img/50621e71f14c6199.webp",
+"w": 300,
+"h": 218,
+"c": "#7a765c"
+},
+"loc:https://secure-ecsd.elsevier.com/covers/80/Tango2/largest/9780123855022.jpg": {
+"src": "assets/img/6e1670dfc545a518.webp",
+"w": 284,
+"h": 350,
+"c": "#ededdd"
+},
+"loc:https://i.vimeocdn.com/video/166052155-cef2016ecf53d7023c2e34b67c6a7dde54aa9a63c22048448deb2d17b9b465c6-d?f=webp&region=us": {
+"src": "assets/img/bf926d1e5af3e48b.webp",
+"w": 640,
+"h": 1024,
+"c": "#b09da7"
+},
+"loc:https://covers.openlibrary.org/b/id/13496588-L.jpg": {
+"src": "assets/img/c8df2e7b0860779e.webp",
+"w": 331,
+"h": 500,
+"c": "#6c656e"
+},
+"loc:https://covers.openlibrary.org/b/id/2114295-L.jpg": {
+"src": "assets/img/af9c9ff6a1ac5008.webp",
+"w": 326,
+"h": 500,
+"c": "#7a7581"
+},
+"loc:https://assets-us-01.kc-usercontent.com/f7ca9afb-82c2-002a-a423-84e111d5b498/bb49c7bb-bbc3-4589-ab7e-075510c5954b/978-0-8223-6297-5_pr.jpg": {
+"src": "assets/img/5947b4db2ebcd3ba.webp",
+"w": 600,
+"h": 900,
+"c": "#aba59c"
+},
+"loc:https://i.ytimg.com/vi/jijeDvc4aG4/maxresdefault.jpg": {
+"src": "assets/img/00611d9d23062fd0.webp",
+"w": 800,
+"h": 450,
+"c": "#918672"
+},
+"loc:https://csi.asu.edu/wp-content/uploads/2025/08/Climate-Imagination-book-cover-scaled.jpg": {
+"src": "assets/img/66a7716107323e0c.webp",
+"w": 800,
+"h": 1200,
+"c": "#add3c4"
+},
+"loc:https://donate.givedirectly.org/uploads/pages/imported/2020/04/cropped-cropped-cropped-cropped-Share-Preview.png": {
+"src": "assets/img/bea0756544dd7e62.webp",
+"w": 800,
+"h": 419,
+"c": "#f2f4f3"
+},
+"loc:https://covers.openlibrary.org/b/id/1412560-L.jpg": {
+"src": "assets/img/7f4fd8686d06e461.webp",
+"w": 355,
+"h": 475,
+"c": "#7a7c79"
+},
+"loc:https://abtec.org/skawennati-legacy/SheFallsForAges/graphs/Renewal.png": {
+"src": "assets/img/174280124f79619e.webp",
+"w": 800,
+"h": 400,
+"c": "#7c788e"
+},
+"loc:https://theautry.org/sites/default/files/styles/widescreen_small/public/2023-12/raydiastianico2.jpg?h=8bb9af66&itok=cwnn7zuM": {
+"src": "assets/img/8187516e25989963.webp",
+"w": 800,
+"h": 300,
+"c": "#513c34"
+},
+"loc:https://covers.openlibrary.org/b/id/96656-L.jpg": {
+"src": "assets/img/3e93f6eebfa0e889.webp",
+"w": 321,
+"h": 500,
+"c": "#6d7494"
+},
+"loc:https://assets.nfbcdn.ca/medias/norman/thumbs_xlarge/2024/threethousand_en_keyart_16x9.jpg?w=2048&h=": {
+"src": "assets/img/663b62d69163f2cc.webp",
+"w": 800,
+"h": 450,
+"c": "#87999c"
+},
+"loc:https://covers.openlibrary.org/b/id/324174-L.jpg": {
+"src": "assets/img/9ab60bfeadbb2e6c.webp",
+"w": 345,
+"h": 475,
+"c": "#407297"
+},
+"loc:https://www.uu.nl/sites/default/files/ogp/cm_hs_avatar_corporate_200px.jpg?mt=1589482451": {
+"src": "assets/img/cf757bcb825df44a.webp",
+"w": 381,
+"h": 200,
+"c": "#e2ddc6"
+},
+"loc:https://csi.asu.edu/wp-content/uploads/2017/12/VVEV_Cover_Final-683x1024.jpg": {
+"src": "assets/img/f4897997192b5f86.webp",
+"w": 683,
+"h": 1024,
+"c": "#4a5560"
+},
+"loc:https://covers.openlibrary.org/b/id/7369961-L.jpg": {
+"src": "assets/img/2bfc6c7c20ac4903.webp",
+"w": 325,
+"h": 499,
+"c": "#453d3d"
+},
+"loc:https://covers.openlibrary.org/b/id/153407-L.jpg": {
+"src": "assets/img/0ec71711214798c0.webp",
+"w": 317,
+"h": 475,
+"c": "#ecbfa7"
+},
+"loc:https://covers.openlibrary.org/b/id/14387007-L.jpg": {
+"src": "assets/img/ca5722aedf52b8a8.webp",
+"w": 300,
+"h": 357,
+"c": "#5c4d47"
+},
+"loc:https://covers.openlibrary.org/b/id/14821965-L.jpg": {
+"src": "assets/img/d208076c84f4d70f.webp",
+"w": 314,
+"h": 500,
+"c": "#6c0b06"
+},
+"loc:https://covers.openlibrary.org/b/id/14886626-L.jpg": {
+"src": "assets/img/1aef58f66a985ae1.webp",
+"w": 325,
+"h": 500,
+"c": "#d8caac"
+},
+"loc:https://img.itch.zone/aW1nLzE4NTIwNTQucG5n/original/myd6Dn.png": {
+"src": "assets/img/46c42005bb5d581b.webp",
+"w": 800,
+"h": 800,
+"c": "#443e27"
+},
+"loc:https://covers.openlibrary.org/b/id/5966789-L.jpg": {
+"src": "assets/img/f4229625a75124e1.webp",
+"w": 303,
+"h": 500,
+"c": "#f7f4ca"
+},
+"loc:https://csi.asu.edu/wp-content/uploads/2014/07/Hieroglyph-Book-Cover.jpg": {
+"src": "assets/img/ee99bcad604c1f9e.webp",
+"w": 432,
+"h": 648,
+"c": "#3f6fa6"
+},
+"loc:https://minnesota-us.imgix.net/covers/9781517903879.jpg?auto=format&w=298": {
+"src": "assets/img/48c223b28a82fc2b.webp",
+"w": 298,
+"h": 461,
+"c": "#253242"
+},
+"loc:https://superflux.in/img/2017/01/Device.jpg": {
+"src": "assets/img/a966283c6985ccda.webp",
+"w": 800,
+"h": 472,
+"c": "#868784"
+},
+"loc:https://davidbenque.com/projects/acoustic-botany/cover.jpg": {
+"src": "assets/img/ebd321f618aa9b42.webp",
+"w": 800,
+"h": 1200,
+"c": "#50573a"
+},
+"loc:https://covers.openlibrary.org/b/id/9783810-L.jpg": {
+"src": "assets/img/526247cbd47ecde2.webp",
+"w": 323,
+"h": 500,
+"c": "#505c65"
+},
+"loc:https://covers.openlibrary.org/b/id/825789-L.jpg": {
+"src": "assets/img/03645ac23814a47a.webp",
+"w": 308,
+"h": 475,
+"c": "#9a9c9a"
+},
+"loc:https://covers.openlibrary.org/b/id/8417423-L.jpg": {
+"src": "assets/img/57b665f592a23189.webp",
+"w": 333,
+"h": 500,
+"c": "#241e1a"
+},
+"loc:https://covers.openlibrary.org/b/id/1159640-L.jpg": {
+"src": "assets/img/5368424a73a44807.webp",
+"w": 307,
+"h": 500,
+"c": "#395565"
+},
+"loc:https://covers.openlibrary.org/b/id/8435529-L.jpg": {
+"src": "assets/img/98b39cfdd88df118.webp",
+"w": 330,
+"h": 500,
+"c": "#5c6882"
+},
+"loc:https://www.gold.ac.uk/static/images/generic-social-media-card.jpg": {
+"src": "assets/img/cacc28f3bfaa5e9e.webp",
+"w": 800,
+"h": 450,
+"c": "#b8b6aa"
+},
+"loc:https://covers.openlibrary.org/b/id/8432181-L.jpg": {
+"src": "assets/img/96a0d0ff9941a12f.webp",
+"w": 337,
+"h": 500,
+"c": "#50575a"
+},
+"loc:https://ualresearchonline.arts.ac.uk/images/search_mag.png": {
+"src": "assets/img/8aea3eaff8d2034a.webp",
+"w": 300,
+"h": 267,
+"c": "#b5b5b5"
+},
+"loc:https://covers.openlibrary.org/b/id/13522671-L.jpg": {
+"src": "assets/img/d288951553677e47.webp",
+"w": 332,
+"h": 500,
+"c": "#385a5e"
+},
+"loc:https://covers.openlibrary.org/b/id/2615775-L.jpg": {
+"src": "assets/img/0e2e26f9ea5cfa06.webp",
+"w": 331,
+"h": 500,
+"c": "#a5a9a6"
+},
+"loc:https://covers.openlibrary.org/b/id/10190068-L.jpg": {
+"src": "assets/img/01f4042891ab6c52.webp",
+"w": 331,
+"h": 500,
+"c": "#4d3c36"
+},
+"loc:https://covers.openlibrary.org/b/id/14945671-L.jpg": {
+"src": "assets/img/59fb68a995d453de.webp",
+"w": 343,
+"h": 500,
+"c": "#35925c"
+},
+"loc:https://columbiaunipress-new-us.imgix.net/covers/9780231180221.jpg?auto=format&w=298": {
+"src": "assets/img/55157e174a9fa09b.webp",
+"w": 298,
+"h": 447,
+"c": "#a36866"
+},
+"loc:https://whitneymedia.org/assets/image/768808/blackfriday_still2_forweb.jpg": {
+"src": "assets/img/a0d751af12e130d8.webp",
+"w": 800,
+"h": 422,
+"c": "#91a0b6"
+},
+"loc:https://covers.openlibrary.org/b/id/11947731-L.jpg": {
+"src": "assets/img/b3441fdaeefd5dce.webp",
+"w": 357,
+"h": 500,
+"c": "#bfbfb9"
+},
+"loc:https://theautry.org/sites/default/files/styles/widescreen_small/public/2025-06/MTK02904.jpg?h=caf26d13&itok=x23rw0a1": {
+"src": "assets/img/cf49d7fd25e73cc8.webp",
+"w": 800,
+"h": 300,
+"c": "#694b34"
+},
+"loc:https://media.springernature.com/w153/springer-static/cover/book/9780230356054.jpg": {
+"src": "assets/img/1fa8b3dbaff4ae41.webp",
+"w": 153,
+"h": 239,
+"c": "#345172"
+},
+"loc:https://www.cohenvanbalen.com/wp-content/uploads/2013/10/75Watt-1.jpg": {
+"src": "assets/img/35b8a3663c244896.webp",
+"w": 800,
+"h": 533,
+"c": "#576d6b"
+},
+"loc:https://cdn.sanity.io/images/9zntx3u3/production/175681409ceb0882d5d05fb556ace7b20c5b2a8f-1667x2500.jpg?w=1200&fit=max": {
+"src": "assets/img/c98fb5673aa1d813.webp",
+"w": 800,
+"h": 1200,
+"c": "#595756"
+},
+"loc:https://uapress.arizona.edu/app/uploads/2026/12/9780816541102.jpg": {
+"src": "assets/img/713cba8131cafb0c.webp",
+"w": 662,
+"h": 1000,
+"c": "#6b646c"
+},
+"loc:https://covers.openlibrary.org/b/id/15283162-L.jpg": {
+"src": "assets/img/24998f341ae5ab18.webp",
+"w": 386,
+"h": 500,
+"c": "#366c86"
+},
+"loc:https://covers.openlibrary.org/b/id/9000354-L.jpg": {
+"src": "assets/img/57024f1efa577839.webp",
+"w": 327,
+"h": 500,
+"c": "#606758"
+},
+"loc:https://www.sfu.ca/content/dam/sfu/siat/People/Research_Faculty/RonWakkary copy.jpeg": {
+"failed": true,
+"error": "InvalidURL: URL can't contain control characters. '/content/dam/sfu/siat/People/Research_Faculty/RonWakkary copy.jpeg' (found at least ' ')"
+},
+"loc:https://superflux.in/img/2016/11/TrafficDrone_2.jpg": {
+"src": "assets/img/7175ceffaeefeb48.webp",
+"w": 800,
+"h": 534,
+"c": "#878681"
+},
+"loc:https://covers.openlibrary.org/b/id/10864502-L.jpg": {
+"src": "assets/img/7c877c41d3387fb8.webp",
+"w": 333,
+"h": 500,
+"c": "#af9882"
+},
+"loc:https://freight.cargo.site/w/1200/i/ad1784c02faa9d2afb6614fa878b4982436d2d58292e1349ebee13b3d8c6a682/2232862656_cba3f094c1_o.jpg": {
+"src": "assets/img/a3b0552e665d3e32.webp",
+"w": 800,
+"h": 533,
+"c": "#666247"
+},
+"loc:https://csi.asu.edu/wp-content/uploads/2011/02/tom-proj-covers_Page_4.jpg": {
+"src": "assets/img/175ed5a6ae413806.webp",
+"w": 800,
+"h": 1130,
+"c": "#3384b3"
+},
+"loc:https://freight.cargo.site/w/1200/i/3078f845c13163125d18184c1de4791a1d4b069040f072caa537c27badacdc77/01.-OLIVE-TREE-bw.jpg": {
+"src": "assets/img/b737db64121a7d79.webp",
+"w": 800,
+"h": 1223,
+"c": "#a6a6a6"
+},
+"loc:https://covers.openlibrary.org/b/id/1846877-L.jpg": {
+"src": "assets/img/4fffcd3d73b3696c.webp",
+"w": 384,
+"h": 500,
+"c": "#c38e70"
+},
+"loc:https://covers.openlibrary.org/b/id/4656607-L.jpg": {
+"src": "assets/img/17ab42fa3f502c7f.webp",
+"w": 128,
+"h": 190,
+"c": "#d58344"
+},
+"loc:https://covers.openlibrary.org/b/id/13265688-L.jpg": {
+"src": "assets/img/6bbfdd9170bb08cf.webp",
+"w": 315,
+"h": 500,
+"c": "#3b3833"
+},
+"loc:https://covers.openlibrary.org/b/id/8595259-L.jpg": {
+"src": "assets/img/f415966b19873ff9.webp",
+"w": 329,
+"h": 500,
+"c": "#847b5e"
+},
+"loc:https://covers.openlibrary.org/b/id/353655-L.jpg": {
+"failed": true,
+"error": "ValueError: too small (119, 180)"
+},
+"loc:https://covers.openlibrary.org/b/id/10431444-L.jpg": {
+"src": "assets/img/3a5d097b2f15396a.webp",
+"w": 216,
+"h": 320,
+"c": "#bdbdc1"
+},
+"loc:http://hyperdub.net/cdn/shop/t/8/assets/logo.png?v=80699831569793249911524060259": {
+"src": "assets/img/f88587033e70c8bd.webp",
+"w": 800,
+"h": 533,
+"c": "#0f1d18"
+},
+"loc:https://covers.openlibrary.org/b/id/776082-L.jpg": {
+"src": "assets/img/d28e7a42483adabb.webp",
+"w": 309,
+"h": 475,
+"c": "#503f3c"
+},
+"loc:https://covers.openlibrary.org/b/id/1047334-L.jpg": {
+"src": "assets/img/c31584f6667c7d5d.webp",
+"w": 319,
+"h": 500,
+"c": "#bfc673"
+},
+"loc:https://giramondopublishing.com/wp-content/uploads/2023/03/the-swan-book_alexis-wright_webshare-1.png": {
+"src": "assets/img/55ea4a39f5cf3ea2.webp",
+"w": 800,
+"h": 419,
+"c": "#93998b"
+},
+"loc:https://i.ytimg.com/vi/jijeDvc4aG4/hqdefault.jpg": {
+"src": "assets/img/e546fb3baabe362e.webp",
+"w": 480,
+"h": 360,
+"c": "#6d6556"
+},
+"loc:https://covers.openlibrary.org/b/id/12674363-L.jpg": {
+"src": "assets/img/83c6d6a48e81e297.webp",
+"w": 312,
+"h": 500,
+"c": "#565352"
+},
+"loc:https://covers.openlibrary.org/b/id/14689239-L.jpg": {
+"src": "assets/img/a95467548f8ecc85.webp",
+"w": 267,
+"h": 400,
+"c": "#c9c8c3"
+},
+"loc:https://images.squarespace-cdn.com/content/v1/54ca99a2e4b08a22d92e3389/d45a4350-c7dc-45a2-b4e8-c5aace8f0d92/thunderbirdcircles_sample.jpg": {
+"src": "assets/img/1d41fb4c15686a86.webp",
+"w": 800,
+"h": 628,
+"c": "#0d140a"
+},
+"loc:https://commapress.co.uk/uploads/images/content/_large/9781905583652.jpg": {
+"src": "assets/img/5477acb34924284e.webp",
+"w": 800,
+"h": 1187,
+"c": "#505659"
+},
+"loc:https://i.ytimg.com/vi/lM_80zVzwpI/maxresdefault.jpg": {
+"src": "assets/img/1144a6449a91fa51.webp",
+"w": 800,
+"h": 450,
+"c": "#999fab"
+},
+"loc:https://covers.openlibrary.org/b/id/10660477-L.jpg": {
+"src": "assets/img/2a161440f47dbd61.webp",
+"w": 323,
+"h": 500,
+"c": "#b3adaa"
+},
+"loc:https://covers.openlibrary.org/b/id/2974439-L.jpg": {
+"src": "assets/img/bea5db936320377e.webp",
+"w": 333,
+"h": 500,
+"c": "#8b93ac"
+},
+"loc:https://freight.cargo.site/w/1200/i/ea2799c78bec7af998d52acc18f1850c9708e6e72f221db81b05f411c6208ad2/2web_o.jpg": {
+"src": "assets/img/61329ee04571c173.webp",
+"w": 800,
+"h": 565,
+"c": "#c2c6d5"
+},
+"loc:https://covers.openlibrary.org/b/id/12587119-L.jpg": {
+"failed": true,
+"error": "ValueError: too small (60, 40)"
+},
+"loc:https://covers.openlibrary.org/b/id/713958-L.jpg": {
+"src": "assets/img/2974efab190802df.webp",
+"w": 319,
+"h": 500,
+"c": "#574948"
+},
+"loc:https://covers.openlibrary.org/b/id/8861894-L.jpg": {
+"src": "assets/img/6a942e71ec8c0904.webp",
+"w": 333,
+"h": 500,
+"c": "#2a323d"
+},
+"loc:https://assets.nfbcdn.ca/medias/interactive/3869.jpg?w=1600&h=": {
+"src": "assets/img/659f2a226eadce1c.webp",
+"w": 800,
+"h": 800,
+"c": "#535758"
+},
+"loc:https://genomicgastronomy.com/wp-content/uploads/2010/08/GlowingSushi-grid-cropped-620x360.jpg": {
+"src": "assets/img/6c2771b5966c4250.webp",
+"w": 620,
+"h": 360,
+"c": "#968788"
+},
+"loc:https://covers.openlibrary.org/b/id/10474531-L.jpg": {
+"src": "assets/img/78088d352d4061ba.webp",
+"w": 333,
+"h": 500,
+"c": "#af9882"
+},
+"loc:http://noamtoran.com/NT2009/images/179.jpg": {
+"src": "assets/img/81735ed05d8a2b7e.webp",
+"w": 800,
+"h": 533,
+"c": "#494535"
+},
+"loc:https://covers.openlibrary.org/b/id/198120-L.jpg": {
+"src": "assets/img/dc9b06742670134d.webp",
+"w": 314,
+"h": 500,
+"c": "#6d7680"
+},
+"loc:https://covers.openlibrary.org/b/id/11164926-L.jpg": {
+"src": "assets/img/dafa6744a2805e56.webp",
+"w": 313,
+"h": 500,
+"c": "#8d8c8d"
+},
+"loc:https://www.daisyginsberg.com/img/work/synking-gallery-1.jpg": {
+"src": "assets/img/377a3371ef3402c2.webp",
+"w": 800,
+"h": 551,
+"c": "#c8c6ca"
+},
+"loc:https://covers.openlibrary.org/b/id/8835282-L.jpg": {
+"src": "assets/img/3f98de5433ea055d.webp",
+"w": 333,
+"h": 500,
+"c": "#3c3330"
+},
+"loc:http://static.squarespace.com/static/5150cf5fe4b0b73e8235476e/543c9bdce4b0dfba94c542f0/54460486e4b093ef8638ec16/?format=1000w": {
+"src": "assets/img/3052ecbedef82494.webp",
+"w": 417,
+"h": 417,
+"c": "#f3f3f2"
+},
+"loc:https://cdn.myportfolio.com/178bb2ff1798d7bc7ce1b636a61cf153/009cd71c-0c01-4310-a305-72362345001b_rw_1200.jpg?h=66b07fbf65afcfa5d36db5e0f34dc504": {
+"src": "assets/img/177e3cc659cb37e6.webp",
+"w": 800,
+"h": 566,
+"c": "#807a6d"
+},
+"loc:https://superflux.in/img/2017/01/openinformant_worn_w.jpg": {
+"src": "assets/img/f2488ec10bff8e7b.webp",
+"w": 800,
+"h": 533,
+"c": "#777983"
+},
+"loc:https://www.caofei.com/Uploads/ExhibitionsFile/ExhNewImgFile/20121203/20121203021308_1250.jpg": {
+"src": "assets/img/f15af267cac16467.webp",
+"w": 550,
+"h": 309,
+"c": "#8692b3"
+},
+"loc:https://covers.openlibrary.org/b/id/6714054-L.jpg": {
+"src": "assets/img/1f9deb4a04961b19.webp",
+"w": 335,
+"h": 500,
+"c": "#aea693"
+},
+"loc:https://images.squarespace-cdn.com/content/v1/6030176a2990db0e610355f6/1614246504474-S0ML6V8MLWJSIYMIP8H8/Screen+Shot+2017-07-07+at+7.35.53+PM+copy.png": {
+"src": "assets/img/f587a2c1e1a7de9f.webp",
+"w": 800,
+"h": 233,
+"c": "#7f7c66"
+},
+"loc:https://subashthebelimbu.com/wp-content/uploads/2025/05/Untitled_1.163.1-scaled.jpg": {
+"src": "assets/img/b3d829328196e26b.webp",
+"w": 800,
+"h": 450,
+"c": "#112530"
+},
+"loc:https://storage.googleapis.com/production-os-assets/assets/ea756fc0-8e5d-4e2a-b4b1-64894423a0a3": {
+"src": "assets/img/d180c802aec8fb09.webp",
+"w": 800,
+"h": 450,
+"c": "#6b6638"
+},
+"loc:https://assets-us-01.kc-usercontent.com/f7ca9afb-82c2-002a-a423-84e111d5b498/165c6752-828e-43e0-a67f-9ce51a48e05e/978-0-8223-6379-8_pr.jpg": {
+"src": "assets/img/3767c8563fa68b37.webp",
+"w": 600,
+"h": 900,
+"c": "#ab9e88"
+},
+"loc:https://i.ytimg.com/vi/xpMrzFHPnoI/hqdefault.jpg": {
+"src": "assets/img/f897e47715247519.webp",
+"w": 480,
+"h": 360,
+"c": "#424c4d"
+},
+"loc:https://covers.openlibrary.org/b/id/7480355-L.jpg": {
+"src": "assets/img/201304d64a300e0b.webp",
+"w": 280,
+"h": 400,
+"c": "#57204e"
+},
+"loc:https://covers.openlibrary.org/b/id/7892681-L.jpg": {
+"src": "assets/img/8a3871e49049f010.webp",
+"w": 316,
+"h": 500,
+"c": "#ab4a3a"
+},
+"loc:https://covers.openlibrary.org/b/id/8334682-L.jpg": {
+"src": "assets/img/512c3fa0b21550ff.webp",
+"w": 346,
+"h": 500,
+"c": "#d49783"
+},
+"loc:https://covers.openlibrary.org/b/id/8243314-L.jpg": {
+"src": "assets/img/39819903056317b9.webp",
+"w": 338,
+"h": 500,
+"c": "#21242c"
+},
+"loc:https://covers.openlibrary.org/b/id/5305499-L.jpg": {
+"src": "assets/img/3b6e727029727f4a.webp",
+"w": 128,
+"h": 199,
+"c": "#fafafa"
+},
+"loc:https://covers.openlibrary.org/b/id/9452969-L.jpg": {
+"src": "assets/img/8024b4c480cf274e.webp",
+"w": 326,
+"h": 500,
+"c": "#d1c197"
+},
+"loc:https://covers.openlibrary.org/b/id/5024556-L.jpg": {
+"src": "assets/img/70b37e2e54a49dbd.webp",
+"w": 128,
+"h": 183,
+"c": "#5c5e5d"
+},
+"loc:https://covers.openlibrary.org/b/id/13142429-L.jpg": {
+"src": "assets/img/ba3ae0eb525d6dcc.webp",
+"w": 301,
+"h": 500,
+"c": "#dbdddf"
+},
+"loc:https://covers.openlibrary.org/b/id/5264295-L.jpg": {
+"src": "assets/img/d89fda9364f6db42.webp",
+"w": 128,
+"h": 210,
+"c": "#d6cdcb"
+},
+"loc:https://covers.openlibrary.org/b/id/158600-L.jpg": {
+"src": "assets/img/5f68cfbe39a038aa.webp",
+"w": 308,
+"h": 475,
+"c": "#978c7e"
+},
+"loc:https://superflux.in/img/2017/01/5DCamera_lowres-1.jpg": {
+"src": "assets/img/4416b5b54afaecaf.webp",
+"w": 800,
+"h": 542,
+"c": "#634d4e"
+},
+"loc:https://csi.asu.edu/wp-content/uploads/2021/02/WOL2-coverFinal_citiesoflight3.png": {
+"src": "assets/img/70f79bfb6f0a468d.webp",
+"w": 800,
+"h": 1067,
+"c": "#933945"
+},
+"loc:https://covers.openlibrary.org/b/id/574394-L.jpg": {
+"src": "assets/img/01278e54338d440c.webp",
+"w": 287,
+"h": 475,
+"c": "#554b45"
+},
+"loc:https://covers.openlibrary.org/b/id/15030036-L.jpg": {
+"src": "assets/img/1345f8c4bc2ee401.webp",
+"w": 307,
+"h": 500,
+"c": "#a19687"
+},
+"loc:https://covers.openlibrary.org/b/id/10988006-L.jpg": {
+"src": "assets/img/fd47073fa4e6a86b.webp",
+"w": 332,
+"h": 500,
+"c": "#32292a"
+},
+"loc:https://www.moniraalqadiri.com/wp-content/uploads/2019/12/Alien-Technology-Image-courtesy-PinchukArtCentre-©-2019-photo_-Maksym-Bilousov-11.jpg": {
+"failed": true,
+"error": "UnicodeEncodeError: 'ascii' codec can't encode character '\\xa9' in position 81: ordinal not in range(128)"
+},
+"loc:https://covers.openlibrary.org/b/id/10201986-L.jpg": {
+"src": "assets/img/1099526fe75541d8.webp",
+"w": 328,
+"h": 500,
+"c": "#d9cfcd"
+},
+"loc:https://freight.cargo.site/w/1200/i/3166f2da1310f71d060bd8aa24a98636eac826e31000445de1424a8c103090ac/SPACEflag-bw.jpg": {
+"src": "assets/img/e3497f6c62f2bc80.webp",
+"w": 800,
+"h": 450,
+"c": "#2c2c2c"
+},
+"loc:https://freight.cargo.site/w/1200/i/b04565b8cad5d2d7a80e9935a01f65f0f94a2fc21376f9c20d4b47e2699bead5/1_o.jpg": {
+"src": "assets/img/2b4ad3e9e2bfa88e.webp",
+"w": 800,
+"h": 600,
+"c": "#857e74"
+},
+"loc:https://arsenalpulp.com/var/site/storage/images/books/b/buffalo-is-the-new-buffalo/9781551528793_image-front-cover/2653788-1-eng-CA/9781551528793_Image-front-cover_rb_fullcover.jpg": {
+"src": "assets/img/38b4e72b17576b7b.webp",
+"w": 330,
+"h": 440,
+"c": "#3f5573"
+},
+"loc:https://covers.openlibrary.org/b/id/149662-L.jpg": {
+"src": "assets/img/dc74c2ac98b936f4.webp",
+"w": 389,
+"h": 500,
+"c": "#725a46"
+},
+"loc:https://covers.openlibrary.org/b/id/10478145-L.jpg": {
+"src": "assets/img/243df62a090b4315.webp",
+"w": 316,
+"h": 500,
+"c": "#433d34"
+},
+"loc:http://www.susanasoares.com/uploads/pics/02-12-PH.jpg": {
+"src": "assets/img/a8c12809b2a4b547.webp",
+"w": 800,
+"h": 600,
+"c": "#a7a7a7"
+},
+"loc:http://www.loebclassics.com/loeb-facebook-icon.png": {
+"failed": true,
+"error": "HTTPError: HTTP Error 405: Not Allowed"
+},
+"loc:https://www.daisyginsberg.com/img/work/growth-gallery-8.jpg": {
+"src": "assets/img/a329ef16d21cbe2b.webp",
+"w": 800,
+"h": 551,
+"c": "#d0cecd"
+},
+"loc:https://davidbenque.com/projects/the-new-weathermen/cover.jpg": {
+"src": "assets/img/ff2fe7606bd7f711.webp",
+"w": 800,
+"h": 1200,
+"c": "#19201d"
+},
+"loc:https://upress-covers.s3.us-east-1.amazonaws.com/2188.jpg": {
+"src": "assets/img/06877555a9b82a6a.webp",
+"w": 426,
+"h": 648,
+"c": "#5e262b"
+},
+"loc:https://imgservice.suning.cn/uimg1/b2c/image/otEYe_Mkx6lpDCDirup9Iw.jpg_800w_800h_4e": {
+"failed": true,
+"error": "HTTPError: HTTP Error 403: Forbidden"
+},
+"loc:https://covers.openlibrary.org/b/id/15419362-L.jpg": {
+"src": "assets/img/e61e85a1bd983267.webp",
+"w": 320,
+"h": 220,
+"c": "#131313"
+},
+"loc:https://assets-us-01.kc-usercontent.com/f7ca9afb-82c2-002a-a423-84e111d5b498/4f9389af-4fe3-4acd-bf9d-02e17576c3dc/978-0-8223-3774-4_pr.jpg": {
+"src": "assets/img/6e5292850c8d8174.webp",
+"w": 600,
+"h": 882,
+"c": "#431410"
+},
+"loc:https://i.ytimg.com/vi/zohIED-6pqw/maxresdefault.jpg": {
+"failed": true,
+"error": "HTTPError: HTTP Error 404: Not Found"
+},
+"loc:https://commapress.co.uk/uploads/images/content/_large/9781905583669.jpg": {
+"src": "assets/img/f625204cfe0f6eef.webp",
+"w": 800,
+"h": 1228,
+"c": "#d0c097"
+},
+"loc:https://freight.cargo.site/w/1188/i/e752a3f8d2144ed7b0b4844cf80bd99cc5545d5239b34885ce81f7997d7d8589/IntheFuture2bw.jpg": {
+"src": "assets/img/f55aef666a804c4e.webp",
+"w": 800,
+"h": 1055,
+"c": "#5c5c5c"
+},
+"loc:https://covers.openlibrary.org/b/id/41918-L.jpg": {
+"src": "assets/img/67b6b6c0aee610db.webp",
+"w": 314,
+"h": 475,
+"c": "#c1b394"
+},
+"loc:https://covers.openlibrary.org/b/id/7777995-L.jpg": {
+"src": "assets/img/b2a7596ac0f76fa2.webp",
+"w": 259,
+"h": 400,
+"c": "#3c2311"
+},
+"loc:http://static1.squarespace.com/static/53f742fee4b017241942bdbe/53f74970e4b009642c5b2b3f/5fe0bc355809ae34343411dd/1785431118331/9781942173434_RedDeal.jpeg?format=1500w": {
+"src": "assets/img/dc6e35d207d0ad23.webp",
+"w": 800,
+"h": 1120,
+"c": "#bec1bc"
+},
+"loc:https://covers.openlibrary.org/b/id/6010157-L.jpg": {
+"src": "assets/img/49393f726e8ff451.webp",
+"w": 303,
+"h": 500,
+"c": "#e8e8e8"
+},
+"loc:https://covers.openlibrary.org/b/id/8826801-L.jpg": {
+"src": "assets/img/126df8ce9ff97cb8.webp",
+"w": 344,
+"h": 500,
+"c": "#d4d5d4"
+},
+"loc:https://covers.openlibrary.org/b/id/7281575-L.jpg": {
+"src": "assets/img/54621eff613d9be5.webp",
+"w": 230,
+"h": 356,
+"c": "#c5c4b7"
+},
+"loc:https://i1.wp.com/shewhoseestheunknown.com/wp-content/uploads/2019/03/morehshin_allahyari-she_who_sees_the_unknown-1.jpg?fit=1920%2C1080&ssl=1": {
+"src": "assets/img/0f942cb22295caa4.webp",
+"w": 800,
+"h": 450,
+"c": "#0b0b0b"
+},
+"loc:https://covers.openlibrary.org/b/id/8232021-L.jpg": {
+"src": "assets/img/a58021295e535c8e.webp",
+"w": 326,
+"h": 500,
+"c": "#0b0101"
+},
+"loc:https://muse.jhu.edu/book/3976/og_image.jpg": {
+"src": "assets/img/1edd3e41b41445cf.webp",
+"w": 600,
+"h": 857,
+"c": "#373434"
+},
+"loc:https://cdn.prod.website-files.com/65f0380da79777009462a09f/65f98079b117d52cb7742830_Sinofuturism-1839-2046.jpg": {
+"src": "assets/img/3586a0a1c0d582a0.webp",
+"w": 800,
+"h": 450,
+"c": "#594f3b"
+},
+"loc:https://covers.openlibrary.org/b/id/820983-L.jpg": {
+"src": "assets/img/95b1e143475e422e.webp",
+"w": 296,
+"h": 500,
+"c": "#534b4a"
+},
+"loc:https://i.vimeocdn.com/video/460538359-328e648b53d345ceda1be7ff6456d375f4a4a1610efe42e918b8754d503c6167-d?f=webp&region=us": {
+"src": "assets/img/2fccb4d4f1dcb4e4.webp",
+"w": 800,
+"h": 470,
+"c": "#72716f"
+},
+"loc:https://covers.openlibrary.org/b/id/15131738-L.jpg": {
+"src": "assets/img/c0f6b2645292e357.webp",
+"w": 324,
+"h": 500,
+"c": "#a09a87"
+},
+"loc:https://i.ytimg.com/vi/xpMrzFHPnoI/maxresdefault.jpg": {
+"src": "assets/img/1a49c69025a7a49b.webp",
+"w": 800,
+"h": 450,
+"c": "#586567"
+},
+"loc:https://uapress.arizona.edu/app/uploads/2026/12/9780816529827.jpg": {
+"src": "assets/img/7a147397c53acab1.webp",
+"w": 667,
+"h": 1000,
+"c": "#624320"
+},
+"loc:https://assets.cambridge.org/97811089/69239/large_cover/9781108969239i.jpg": {
+"src": "assets/img/2ecd9b597d58cfcd.webp",
+"w": 427,
+"h": 648,
+"c": "#d7e1d1"
+},
+"loc:https://davidbenque.com/projects/blueprints-for-the-unknown/cover.jpg": {
+"src": "assets/img/fb4576d3e5aa8b7c.webp",
+"w": 800,
+"h": 1178,
+"c": "#eff7f4"
+},
+"loc:https://covers.openlibrary.org/b/id/440827-L.jpg": {
+"src": "assets/img/f25800ac4045c595.webp",
+"w": 303,
+"h": 475,
+"c": "#4e9a79"
+},
+"loc:https://covers.openlibrary.org/b/id/12514794-L.jpg": {
+"src": "assets/img/388bc4e281f14843.webp",
+"w": 330,
+"h": 500,
+"c": "#daaa25"
+},
+"loc:https://i.vimeocdn.com/video/401306054-157560bd5957ee5d92a56e751d801fddda15129522c46851280206c84747156e-d?f=webp&region=us": {
+"src": "assets/img/a336f194d868baca.webp",
+"w": 800,
+"h": 450,
+"c": "#0d0d0d"
+},
+"loc:http://noamtoran.com/NT2009/images/73.jpg": {
+"src": "assets/img/494ae037722c845b.webp",
+"w": 574,
+"h": 321,
+"c": "#9d934f"
+},
+"loc:https://covers.openlibrary.org/b/id/3218320-L.jpg": {
+"src": "assets/img/0ade47639b5ce151.webp",
+"w": 255,
+"h": 420,
+"c": "#698187"
+},
+"loc:https://www.guggenheim.org/wp-content/uploads/2016/01/2016.40_ph_web_2.jpg": {
+"src": "assets/img/b4d3dd49a72aaa5c.webp",
+"w": 800,
+"h": 463,
+"c": "#89888d"
+},
+"loc:https://dam-prod.media.mit.edu/thumb/2016/10/24/design-fiction-hero.png.1400x1400.png": {
+"src": "assets/img/c8184f34f7ff9236.webp",
+"w": 800,
+"h": 447,
+"c": "#3e525d"
+},
+"loc:https://covers.openlibrary.org/b/id/15090383-L.jpg": {
+"src": "assets/img/013b788be570059d.webp",
+"w": 318,
+"h": 500,
+"c": "#332a23"
+},
+"loc:https://covers.openlibrary.org/b/id/8573492-L.jpg": {
+"src": "assets/img/15f7d03bee8bf423.webp",
+"w": 333,
+"h": 500,
+"c": "#a26766"
+},
+"loc:https://ijdesign.org/public/journals/1/TOC/492.png": {
+"failed": true,
+"error": "ValueError: too small (85, 84)"
+},
+"loc:https://www.cohenvanbalen.com/wp-content/uploads/2012/09/ventilation-dog.jpg": {
+"src": "assets/img/fff1601e36618485.webp",
+"w": 800,
+"h": 533,
+"c": "#f9f9f9"
+},
+"loc:https://covers.openlibrary.org/b/id/7000388-L.jpg": {
+"src": "assets/img/b7da3cb40ba27894.webp",
+"w": 300,
+"h": 500,
+"c": "#5a4537"
+},
+"loc:https://thenewinquiry.com/app/uploads/2015/01/lindsey-383.png": {
+"src": "assets/img/c6a5d39908511448.webp",
+"w": 383,
+"h": 383,
+"c": "#b8b4be"
+},
+"loc:https://covers.openlibrary.org/b/id/12646537-L.jpg": {
+"src": "assets/img/3a29c8060573d138.webp",
+"w": 328,
+"h": 500,
+"c": "#191818"
+},
+"loc:http://www.burtonnitta.co.uk/RepublicOfSalivation/SalivationBurtonNitta1.jpg": {
+"src": "assets/img/e4229f2b82657372.webp",
+"w": 800,
+"h": 450,
+"c": "#4f827d"
+},
+"loc:https://d3f44jafdqsrtg.cloudfront.net/books/_1000xAUTO_fit_center-center_none/RGB_This-All-Come-Back-Now_9780702265662_Aurealis-update.jpg": {
+"src": "assets/img/406cc74b85098072.webp",
+"w": 800,
+"h": 1195,
+"c": "#7f525a"
+},
+"loc:https://columbiaunipress-new-us.imgix.net/covers/9780231204422.jpg?auto=format&w=298": {
+"src": "assets/img/07efdc4c7ec7bc4e.webp",
+"w": 298,
+"h": 447,
+"c": "#4f4d4b"
+},
+"loc:https://freight.cargo.site/w/1200/i/36308f913fa4aeb92395b0d920b24de7989a6b053a86b4cf1352a783581859ba/4793902125_681d53c3ba_o_o.jpg": {
+"src": "assets/img/1476965f5bdc1a04.webp",
+"w": 800,
+"h": 600,
+"c": "#bfbfbf"
+},
+"loc:https://covers.openlibrary.org/b/id/10098209-L.jpg": {
+"src": "assets/img/5dba961b5d7d33be.webp",
+"w": 324,
+"h": 500,
+"c": "#baabaf"
+},
+"loc:https://vnsmatrix.net/wordpress/wp-content/uploads/cyberfeminist-manifesto-vns-matrix-english-sphere-final-bleed-artwork.jpg": {
+"src": "assets/img/496670a7264dbb69.webp",
+"w": 800,
+"h": 730,
+"c": "#c8becc"
+},
+"loc:http://noamtoran.com/NT2009/images/94.jpg": {
+"src": "assets/img/71f415761c069516.webp",
+"w": 800,
+"h": 533,
+"c": "#b4b4b5"
+},
+"loc:https://covers.openlibrary.org/b/id/14430663-L.jpg": {
+"src": "assets/img/2b0b3705b9640f26.webp",
+"w": 336,
+"h": 500,
+"c": "#eea456"
+},
+"loc:https://freight.cargo.site/w/1198/i/b4d30a52dfae98e51a9237174975ec16de5bcaf3e1c87d8b6987bc896453dcd5/617444322_bcde215a27_o-2.jpg": {
+"src": "assets/img/7ee05a75fec0406f.webp",
+"w": 800,
+"h": 534,
+"c": "#302a25"
+},
+"loc:https://www.wlupress.wlu.ca/var/site/storage/images/books/w/why-indigenous-literatures-matter/9781771121767_image-front-cover/4333582-1-eng-CA/9781771121767_Image-front-cover_rb_fullcover.jpg": {
+"src": "assets/img/3ba3b9dfaf1adaa0.webp",
+"w": 314,
+"h": 440,
+"c": "#dad1cd"
+},
+"loc:https://i.ytimg.com/vi/Lvt-KHsOd0M/maxresdefault.jpg": {
+"src": "assets/img/0072e5f1a0b13fdc.webp",
+"w": 800,
+"h": 450,
+"c": "#381d07"
+},
+"loc:https://beatrizcortez.com/wp-content/uploads/2017/08/mic-2-nicolay-maslov.jpg": {
+"src": "assets/img/cca1a6c1209132b5.webp",
+"w": 800,
+"h": 533,
+"c": "#7c7267"
+},
+"loc:https://covers.openlibrary.org/b/id/10482411-L.jpg": {
+"src": "assets/img/783cebf82af1d1d0.webp",
+"w": 333,
+"h": 500,
+"c": "#f8f9f9"
+},
+"loc:https://mcfarlandbooks.com/wp-content/uploads/978-0-7864-5841-7-1.jpg": {
+"src": "assets/img/4b09b7dadcf5fbf0.webp",
+"w": 500,
+"h": 750,
+"c": "#3e443e"
+},
+"loc:https://covers.openlibrary.org/b/id/1687941-L.jpg": {
+"src": "assets/img/5bbd994792067d7c.webp",
+"w": 381,
+"h": 500,
+"c": "#1a1b1f"
+},
+"loc:https://covers.openlibrary.org/b/id/1550478-L.jpg": {
+"src": "assets/img/0024f165f1089d3d.webp",
+"w": 294,
+"h": 500,
+"c": "#d7d2c9"
+},
+"loc:https://ingram-indiana.imgix.net/covers/9780253222596.jpg?auto=format&w=298": {
+"src": "assets/img/360c43696f325ea5.webp",
+"w": 298,
+"h": 450,
+"c": "#6c514d"
+},
+"loc:https://covers.openlibrary.org/b/id/3941291-L.jpg": {
+"src": "assets/img/1503a9d6ac67e5a0.webp",
+"w": 128,
+"h": 204,
+"c": "#de9470"
+},
+"loc:https://davidbenque.com/projects/fabulous-fabbers/cover.jpg": {
+"src": "assets/img/01c29e2e10c28302.webp",
+"w": 605,
+"h": 681,
+"c": "#d9cfce"
+},
+"loc:https://csi.asu.edu/wp-content/uploads/2019/08/aywaw.jpg": {
+"src": "assets/img/02656e97bba21a09.webp",
+"w": 350,
+"h": 508,
+"c": "#d4d5d4"
+},
+"loc:https://www.daisyginsberg.com/img/work/Synthetic_Aesthetics_crop.jpg": {
+"src": "assets/img/f89497f3b98e50b6.webp",
+"w": 800,
+"h": 512,
+"c": "#babec3"
+},
+"loc:https://www.thomasthwaites.com/folio5/wp-content/uploads/2010/10/Toaster_Project1-PhotoCredit-Daniel_Alexanderx630.jpg": {
+"src": "assets/img/f143cab2e693881b.webp",
+"w": 800,
+"h": 565,
+"c": "#eceae4"
+},
+"loc:https://www.guggenheim.org/wp-content/uploads/2017/11/installation-countryside-the-future-srgm-2020.jpg": {
+"src": "assets/img/1bdec12e8e7c4a41.webp",
+"w": 800,
+"h": 450,
+"c": "#aaa4a4"
+},
+"loc:https://csi.asu.edu/wp-content/uploads/2018/09/solarfutures-cover.png": {
+"src": "assets/img/7957d72c6a98997b.webp",
+"w": 800,
+"h": 1055,
+"c": "#e9ab84"
+},
+"loc:https://covers.openlibrary.org/b/id/4400827-L.jpg": {
+"src": "assets/img/0c155c671b2c0fac.webp",
+"w": 128,
+"h": 195,
+"c": "#f9f9f9"
+},
+"loc:https://covers.openlibrary.org/b/id/11914318-L.jpg": {
+"src": "assets/img/059581c432c7fc6d.webp",
+"w": 323,
+"h": 500,
+"c": "#253242"
+},
+"loc:https://www.julijonasurbonas.lt/media/pages/projects/euthanasia-coaster/b678eb7df8-1793186048/1-1440x-q80.jpg": {
+"src": "assets/img/3b60db095c65fd8d.webp",
+"w": 800,
+"h": 472,
+"c": "#c2c2c4"
+},
+"loc:https://ids.si.edu/ids/deliveryService?id=SAAM-2002.23_1&max=960": {
+"src": "assets/img/8bd26232cba8fa56.webp",
+"w": 800,
+"h": 508,
+"c": "#6d6c6e"
+},
+"loc:https://covers.openlibrary.org/b/id/8993185-L.jpg": {
+"src": "assets/img/38c578429e556fba.webp",
+"w": 312,
+"h": 500,
+"c": "#7d3c1c"
+},
+"loc:https://covers.openlibrary.org/b/id/8882172-L.jpg": {
+"src": "assets/img/322942e9fba0b4d2.webp",
+"w": 322,
+"h": 500,
+"c": "#494eab"
+},
+"loc:https://www.daisyginsberg.com/img/work/extinction-gallery-16.jpg": {
+"src": "assets/img/cbf39f21ac6f47b4.webp",
+"w": 800,
+"h": 551,
+"c": "#29361e"
+},
+"loc:https://commapress.co.uk/uploads/files/pali100.png": {
+"src": "assets/img/5337e68dd9889436.webp",
+"w": 417,
+"h": 540,
+"c": "#d3c1a6"
+},
+"loc:https://i.ytimg.com/vi/zohIED-6pqw/hqdefault.jpg": {
+"src": "assets/img/dc466191d5b8b892.webp",
+"w": 480,
+"h": 360,
+"c": "#756a69"
+},
+"loc:https://covers.openlibrary.org/b/id/4767736-L.jpg": {
+"src": "assets/img/8f9d83cf08753853.webp",
+"w": 128,
+"h": 187,
+"c": "#814b45"
+},
+"loc:https://covers.openlibrary.org/b/id/142459-L.jpg": {
+"src": "assets/img/10e46439651a302c.webp",
+"w": 271,
+"h": 475,
+"c": "#b57779"
+},
+"loc:https://cdn.prod.website-files.com/65f0380da79777009462a09f/65f07369993a1d8408a7c9ef_Geomancer_15_InstallationView02_Credit-AnnaArca.jpg": {
+"src": "assets/img/d44f4fafdfe6e293.webp",
+"w": 800,
+"h": 511,
+"c": "#1d2117"
+},
+"loc:http://www.susanasoares.com/uploads/pics/01-overview_04.jpg": {
+"src": "assets/img/5a33bd0a7dc1b05e.webp",
+"w": 800,
+"h": 600,
+"c": "#322f2b"
+},
+"loc:https://covers.openlibrary.org/b/id/5548267-L.jpg": {
+"src": "assets/img/60c963f15ac96d33.webp",
+"w": 339,
+"h": 500,
+"c": "#383f3b"
+},
+"loc:https://www.cohenvanbalen.com/wp-content/uploads/2012/09/Immortal_3186-web-1440.jpg": {
+"src": "assets/img/673a9e8eec5b55e6.webp",
+"w": 800,
+"h": 533,
+"c": "#888286"
+},
+"loc:https://covers.openlibrary.org/b/id/127211-L.jpg": {
+"src": "assets/img/dc25c06b4a328f3c.webp",
+"w": 310,
+"h": 500,
+"c": "#474d4e"
+},
+"loc:https://dam-prod.media.mit.edu/thumb/2017/11/28/coop.JPG.1400x1400.jpg": {
+"src": "assets/img/6f553199bc78f487.webp",
+"w": 800,
+"h": 533,
+"c": "#6d380b"
+},
+"loc:https://www.additivism.org/wp-content/uploads/2025/03/additivism.jpg": {
+"src": "assets/img/7d295f145e8f2572.webp",
+"w": 800,
+"h": 450,
+"c": "#676767"
+},
+"loc:https://i.ytimg.com/vi/69MO7yU0d70/maxresdefault.jpg": {
+"failed": true,
+"error": "HTTPError: HTTP Error 404: Not Found"
+},
+"loc:https://www.cohenvanbalen.com/wp-content/uploads/2012/09/100403_tuur_5D_0082.jpg": {
+"src": "assets/img/261732393b5bcc73.webp",
+"w": 800,
+"h": 533,
+"c": "#a2a29a"
+},
+"loc:https://covers.openlibrary.org/b/id/9345575-L.jpg": {
+"src": "assets/img/a170a3635c51e24f.webp",
+"w": 275,
+"h": 500,
+"c": "#a29d8d"
+},
+"loc:https://i.ytimg.com/vi/lM_80zVzwpI/hqdefault.jpg": {
+"src": "assets/img/e3b85032ade97ab5.webp",
+"w": 480,
+"h": 360,
+"c": "#737780"
+},
+"loc:https://coyoteandcrow.net/wp-content/uploads/2025/12/Main-Banner-6.png": {
+"src": "assets/img/d9c2e5811d4ede7b.webp",
+"w": 800,
+"h": 483,
+"c": "#65575a"
+},
+"loc:https://covers.openlibrary.org/b/id/493272-L.jpg": {
+"src": "assets/img/088c036f42ba32e2.webp",
+"w": 311,
+"h": 475,
+"c": "#eaeb36"
+},
+"loc:https://covers.openlibrary.org/b/id/358139-L.jpg": {
+"src": "assets/img/37bd1ea2649c267d.webp",
+"w": 348,
+"h": 500,
+"c": "#9e8e76"
+},
+"loc:https://www.carocci.it/wp-content/uploads/2018/10/9788843069743.jpg": {
+"src": "assets/img/80027430209ace02.webp",
+"w": 385,
+"h": 565,
+"c": "#ca8b3e"
+},
+"loc:https://csi.asu.edu/wp-content/uploads/2019/07/Future-Tense-Fiction-Book-Cover.jpg": {
+"src": "assets/img/e673f5fee6338f3f.webp",
+"w": 800,
+"h": 1200,
+"c": "#a88c81"
+},
+"loc:https://www.cohenvanbalen.com/wp-content/uploads/2015/01/IMG_6457-website.jpg": {
+"src": "assets/img/32336868e634324c.webp",
+"w": 800,
+"h": 533,
+"c": "#565255"
+},
+"loc:https://covers.openlibrary.org/b/id/8782569-L.jpg": {
+"src": "assets/img/bbd805320532a11e.webp",
+"w": 328,
+"h": 500,
+"c": "#947c7d"
+},
+"loc:https://covers.openlibrary.org/b/id/14791465-L.jpg": {
+"src": "assets/img/2a5fc786683b3fe1.webp",
+"w": 356,
+"h": 400,
+"c": "#218db4"
+},
+"loc:https://covers.openlibrary.org/b/id/13880856-L.jpg": {
+"src": "assets/img/b65bd68d8d463ab8.webp",
+"w": 500,
+"h": 333,
+"c": "#baadad"
+},
+"loc:https://covers.openlibrary.org/b/id/225108-L.jpg": {
+"src": "assets/img/832909ed4105d8c9.webp",
+"w": 317,
+"h": 475,
+"c": "#a86653"
+},
+"loc:https://images.squarespace-cdn.com/content/v1/63debd46d3ba8f71b9f866e0/1676644017374-YKV13PRNWTHAE7OIYAHG/Cannupa+Hanska+Luger.+We+Survive_You_Billboard_ForFreedoms_Mandan_ND_2021.png": {
+"src": "assets/img/23aa487ce9f838ee.webp",
+"w": 800,
+"h": 526,
+"c": "#b3a59e"
+},
+"loc:https://mcfarlandbooks.com/wp-content/uploads/978-0-7864-4789-3.jpg": {
+"src": "assets/img/0fa094c31dfb6b3f.webp",
+"w": 250,
+"h": 375,
+"c": "#35241f"
+},
+"loc:https://cdn.myportfolio.com/178bb2ff1798d7bc7ce1b636a61cf153/2c9e0040-4b54-494d-b096-773079b42a25_rw_1200.jpg?h=b343917a6fe2a2b4a5aa508af02dd5e5": {
+"src": "assets/img/d96e18b68b8217ed.webp",
+"w": 800,
+"h": 587,
+"c": "#b5b4b5"
+},
+"loc:https://covers.openlibrary.org/b/id/7920076-L.jpg": {
+"src": "assets/img/aa36fd5c4052f487.webp",
+"w": 312,
+"h": 500,
+"c": "#e2ddda"
+},
+"loc:https://covers.openlibrary.org/b/id/10695507-L.jpg": {
+"src": "assets/img/3dc8298e12bb4aa5.webp",
+"w": 289,
+"h": 500,
+"c": "#12141a"
+},
+"loc:https://covers.openlibrary.org/b/id/8471348-L.jpg": {
+"src": "assets/img/6af002ed9aa232e1.webp",
+"w": 316,
+"h": 500,
+"c": "#cfba82"
+},
+"loc:https://assets.cambridge.org/97805216/85573/large_cover/9780521685573i.jpg": {
+"src": "assets/img/a4b89928716ee7b5.webp",
+"w": 432,
+"h": 648,
+"c": "#463a2a"
+},
+"loc:https://covers.openlibrary.org/b/id/9018226-L.jpg": {
+"src": "assets/img/0838ac2565cdf32c.webp",
+"w": 315,
+"h": 500,
+"c": "#d2565a"
+},
+"loc:https://covers.openlibrary.org/b/id/7401343-L.jpg": {
+"src": "assets/img/7b1ac90c737e314b.webp",
+"w": 322,
+"h": 500,
+"c": "#b48859"
+},
+"loc:https://freight.cargo.site/w/1200/i/79e6c95f4787a5930675939bde053420d8839d266d2dcddecdc20cd0ca3d4793/trailer_TSG.jpg": {
+"src": "assets/img/b02d0071a8b06426.webp",
+"w": 800,
+"h": 437,
+"c": "#be8787"
+},
+"loc:https://i.ytimg.com/vi/Lvt-KHsOd0M/hqdefault.jpg": {
+"src": "assets/img/7e3736ae224bd222.webp",
+"w": 480,
+"h": 360,
+"c": "#2a1505"
+},
+"loc:https://covers.openlibrary.org/b/id/255542-L.jpg": {
+"src": "assets/img/01d92120da4e6d36.webp",
+"w": 351,
+"h": 475,
+"c": "#3b4b61"
+},
+"loc:https://ndlsearch.ndl.go.jp/assets/ndls/og.png": {
+"src": "assets/img/6aa28429102943b9.webp",
+"w": 800,
+"h": 420,
+"c": "#fdfdfd"
+},
+"loc:https://www.daisyginsberg.com/img/work/echromi-gallery-1.jpg": {
+"src": "assets/img/bd9289d3a45acb31.webp",
+"w": 800,
+"h": 551,
+"c": "#dbd9d8"
+},
+"loc:https://www.thomasthwaites.com/folio5/wp-content/uploads/2010/09/Police_bees_progressivejpg_840x630.jpg": {
+"src": "assets/img/2ef45a844b6aa260.webp",
+"w": 800,
+"h": 600,
+"c": "#adb2b8"
+},
+"loc:https://storage.googleapis.com/production-os-assets/assets/18f187ff-8e8a-4f0d-9634-d7808c54c4d1": {
+"src": "assets/img/a33f05a767e23ac4.webp",
+"w": 800,
+"h": 450,
+"c": "#6b778a"
+},
+"loc:https://covers.openlibrary.org/b/id/10331687-L.jpg": {
+"src": "assets/img/9158e1fa3ba94955.webp",
+"w": 316,
+"h": 500,
+"c": "#7b9ac8"
+},
+"loc:https://covers.openlibrary.org/b/id/13549118-L.jpg": {
+"src": "assets/img/d2d521a37cd5c3de.webp",
+"w": 300,
+"h": 458,
+"c": "#888680"
+},
+"loc:https://covers.openlibrary.org/b/id/11961673-L.jpg": {
+"src": "assets/img/2a91f597a33d9efa.webp",
+"w": 315,
+"h": 500,
+"c": "#0e0906"
+},
+"loc:https://covers.openlibrary.org/b/id/11288737-L.jpg": {
+"src": "assets/img/272dc02186f20e61.webp",
+"w": 312,
+"h": 500,
+"c": "#6d5d51"
+},
+"loc:https://covers.openlibrary.org/b/id/8860619-L.jpg": {
+"src": "assets/img/625d275ede3017b4.webp",
+"w": 331,
+"h": 500,
+"c": "#82817c"
+},
+"loc:https://covers.openlibrary.org/b/id/340236-L.jpg": {
+"src": "assets/img/2809cd3d81a3fa49.webp",
+"w": 314,
+"h": 500,
+"c": "#3f4046"
+},
+"loc:https://web.archive.org/web/20120719062358im_/http://www.design-interactions.rca.ac.uk/sites/default/files/imagecache/project_image/zoe.papadopoulou/blackboard.jpg": {
+"failed": true,
+"error": "HTTPError: HTTP Error 404: NOT FOUND"
+},
+"loc:https://upload.wikimedia.org/wikipedia/commons/a/a9/William_Lilly.jpg": {
+"src": "assets/img/57fc6b60f7339f39.webp",
+"w": 240,
+"h": 292,
+"c": "#4e4d3f"
+},
+"loc:https://web.archive.org/web/20110627175146im_/http://farm3.static.flickr.com/2617/4097295228_366055c9f8_b.jpg": {
+"src": "assets/img/1a778e01edae6448.webp",
+"w": 800,
+"h": 600,
+"c": "#4e5756"
+},
+"loc:https://web.archive.org/web/20120715015622im_/http://www.nellyben.com/wp-content/uploads/2011/10/SoyuzChair-credit-photo-N-copy-940x468.jpg": {
+"src": "assets/img/02d1d1c4bd3c5c9e.webp",
+"w": 800,
+"h": 398,
+"c": "#dfdfe0"
+},
+"loc:https://upload.wikimedia.org/wikipedia/commons/b/bf/JudithButler2013.jpg": {
+"failed": true,
+"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+},
+"loc:https://web.archive.org/web/20190709164504im_/http://www.auger-loizeau.com//images/173.jpg": {
+"src": "assets/img/8bb12e6158156827.webp",
+"w": 600,
+"h": 897,
+"c": "#8e8e8f"
+},
+"loc:https://upload.wikimedia.org/wikipedia/en/c/c9/Witchcraft%2C_Oracles_and_Magic_Among_the_Azande.png": {
+"failed": true,
+"error": "HTTPError: HTTP Error 429: Too Many Requests (015d12c)"
+},
+"loc:https://web.archive.org/web/20131215030411im_/http://www.pohflepp.com/sites/default/files/images/blinksandbuttons4_0.jpg": {
+"src": "assets/img/b177ffe177df36a2.webp",
+"w": 525,
+"h": 350,
+"c": "#a5aaa9"
+},
+"loc:https://upload.wikimedia.org/wikipedia/commons/e/ef/Christopher_Frayling_University_of_Bath_%28cropped%29.jpg": {
+"failed": true,
+"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+},
+"loc:https://upload.wikimedia.org/wikipedia/commons/a/ad/Quadritpartitum.jpg": {
+"src": "assets/img/187ad8ea880b098c.webp",
+"w": 419,
+"h": 505,
+"c": "#bebaa1"
+},
+"loc:https://web.archive.org/web/20170204123742im_/http://mchrbn.net/wp-content/uploads/2015/01/side.jpg": {
+"src": "assets/img/072e8a6e07e7c62d.webp",
+"w": 800,
+"h": 534,
+"c": "#858482"
+},
+"loc:https://web.archive.org/web/20250817194507im_/https://www.barbieliberation.org/media/4c7a04_60cd78f8b89546f789107cb571200cd2-mv2_png/v1/fill/w_49-h_26-al_c-q_85-usm_0.66_1.00_0.01-blur_2-enc_auto/4c7a04_60cd78f8b89546f789107cb571200cd2-mv2.png": {
+"failed": true,
+"error": "ValueError: too small (49, 26)"
+},
+"loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Iceland_in_2005.jpg/1280px-Iceland_in_2005.jpg": {
+"src": "assets/img/cadbaca827e68b50.webp",
+"w": 800,
+"h": 531,
+"c": "#9d9996"
+},
+"loc:https://web.archive.org/web/20111121114223im_/http://www.nellyben.com/wp-content/uploads/2011/10/FINAL-the-other-volcano-2-copy-940x468.jpg": {
+"src": "assets/img/25e1530ac623c712.webp",
+"w": 800,
+"h": 398,
+"c": "#795a5d"
+},
+"loc:https://web.archive.org/web/20190724084108im_/http://www.auger-loizeau.com//images/69.jpg": {
+"src": "assets/img/e7db1b49bddc3091.webp",
+"w": 600,
+"h": 450,
+"c": "#e1c2bb"
+},
+"loc:http://web.archive.org/web/20170309102135im_/http://www.johannaschmeer.com/wp-content/uploads/2014/01/960x480-bioplastic-2.jpg": {
+"src": "assets/img/be2416f0e791acfe.webp",
+"w": 800,
+"h": 400,
+"c": "#d2d2c8"
+},
+"loc:https://web.archive.org/web/20121001015048im_/http://www.design-interactions.rca.ac.uk/sites/default/files/imagecache/project_image/jaemin.paik/web_Jaemin-01-Renewal_0.jpg": {
+"failed": true,
+"error": "HTTPError: HTTP Error 404: NOT FOUND"
+},
+"loc:https://web.archive.org/web/20190724084117im_/http://www.auger-loizeau.com//images/57.jpg": {
+"src": "assets/img/ab2acb6a5b539c81.webp",
+"w": 600,
+"h": 450,
+"c": "#faf9f9"
+},
+"loc:https://web.archive.org/web/20190724091852im_/http://www.auger-loizeau.com//images/141.jpg": {
+"src": "assets/img/1197fad7f9c086c6.webp",
+"w": 600,
+"h": 450,
+"c": "#727274"
+},
+"loc:https://upload.wikimedia.org/wikipedia/commons/c/c3/Bhbratton.jpg": {
+"failed": true,
+"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
 }
 }

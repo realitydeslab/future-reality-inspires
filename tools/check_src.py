@@ -170,9 +170,15 @@ def main():
     mids = {m["id"] for mm in list(others.values()) + [mod] for m in getattr(mm, "MODELS", [])}
     nodes = getattr(mod, "METHODS", [])
     if nodes:
-        lanes = {x[0] for x in getattr(mod, "LANES", [])}
+        tree_mods = [mod] + [m for k, m in others.items() if k == "methodtree" or k.startswith("methodtree_")]
+        lanes = {x[0] for m in tree_mods for key in ("LANES", "LANES_BEFORE") for x in getattr(m, key, [])}
         nid = Counter(n["id"] for n in nodes)
-        year = {n["id"]: n["year"] for n in nodes}
+        allnodes = {n["id"]: n for m in tree_mods for n in getattr(m, "METHODS", [])}
+        for n in nodes:
+            if any(n["id"] in {x["id"] for x in getattr(m, "METHODS", [])} for m in tree_mods[1:] if m is not mod):
+                errs.append(f"method {n['id']}: id also used in another methodtree file")
+        year = {i: n["year"] for i, n in allnodes.items()}
+        nid = Counter({**{i: 1 for i in allnodes}, **nid})
         for n in nodes:
             i = n["id"]
             if nid[i] > 1:
@@ -228,6 +234,82 @@ def main():
             if rid not in rows:
                 errs.append(f"matrix: scores for unknown row {rid}")
         print(f"methods {len(nodes)} in {len(lanes)} lanes, qualities {len(quals)}, matrix rows {len(matrix)}")
+    schools = getattr(mod, "SCHOOLS", [])
+    if schools:
+        tree = others.get("methodtree")
+        qids = {q["id"] for q in getattr(tree, "QUALITIES", [])}
+        mtids = {n["id"] for k, m in others.items() if k == "methodtree" or k.startswith("methodtree_") for n in getattr(m, "METHODS", [])}
+        voc = {k: {x[0] for x in getattr(mod, k, [])} for k in ("BRANCHES", "TELEOLOGIES", "RTD")}
+        pids = {p["id"] for m in list(others.values()) + [mod] for p in getattr(m, "PEOPLE", [])}
+        oids = {o["id"] for m in list(others.values()) + [mod] for o in getattr(m, "ORGS", [])}
+        sid = Counter(x["id"] for x in schools)
+        syear = {x["id"]: x["year"] for x in schools}
+        for x in schools:
+            i = x["id"]
+            if sid[i] > 1: errs.append(f"school {i}: duplicate id")
+            if x["lane"] not in voc["BRANCHES"]: errs.append(f"school {i}: unknown branch {x['lane']}")
+            for k in ("parents", "weak"):
+                for r in x.get(k) or []:
+                    if r not in sid: errs.append(f"school {i}: {k} → unknown school {r}")
+                    elif syear[r] > x["year"]: warns.append(f"school {i}: {k} {r} is later")
+            for t in x.get("teleology") or []:
+                if t not in voc["TELEOLOGIES"]: errs.append(f"school {i}: unknown teleology {t}")
+            for t in x.get("rtd") or []:
+                if t not in voc["RTD"]: errs.append(f"school {i}: unknown RTD type {t}")
+            for q, v in (x.get("quality") or {}).items():
+                if q not in qids or v not in (0, 1, 2, 3): errs.append(f"school {i}: quality {q}={v} (needs a quality id and 0..3)")
+            for w in x.get("books") or []:
+                if w not in all_ids: errs.append(f"school {i}: book {w} not found")
+            for p_ in x.get("people") or []:
+                if p_ not in pids: errs.append(f"school {i}: person {p_} not found")
+            for o in x.get("orgs") or []:
+                if o not in oids: errs.append(f"school {i}: group {o} not found")
+            for mt in x.get("methods") or []:
+                if mt not in mtids: errs.append(f"school {i}: method {mt} not found")
+            if not x["desc_en"].strip() or not CJK.search(x["desc_zh"] or ""): errs.append(f"school {i}: desc_en / desc_zh missing")
+        ids = set(sid) | pids | oids
+        for l in getattr(mod, "LINKS", []):
+            for e in (l["a"], l["b"]):
+                if e not in ids: errs.append(f"link {l['a']}→{l['b']}: unknown id {e}")
+        print(f"schools {len(schools)} in {len(voc['BRANCHES'])} branches, links {len(getattr(mod, 'LINKS', []))}")
+    if stem == "quality":
+        # the Quality of Speculation chapter: extra qualities, MATRIX_MORE, FAMILIES, CRITERIA, TENSIONS
+        tree = others.get("methodtree")
+        base = [q["id"] for q in getattr(tree, "QUALITIES", [])]
+        extra = getattr(mod, "QUALITIES", [])
+        qids = set(base) | {q["id"] for q in extra}
+        for q in extra:
+            if q["id"] in base: errs.append(f"quality {q['id']}: already in methodtree.py")
+            if not q["def_en"].strip() or not CJK.search(q["def_zh"] or ""): errs.append(f"quality {q['id']}: def_en / def_zh missing")
+            for c in q.get("concepts") or []:
+                if c not in cids: errs.append(f"quality {q['id']}: unknown concept {c}")
+            for wid in q.get("sources") or []:
+                if wid not in all_ids: errs.append(f"quality {q['id']}: source work {wid} not found")
+            if not q.get("sources") and not q.get("cite"): warns.append(f"quality {q['id']}: no sources and no cite")
+        rows = {r[0] for r in getattr(tree, "MATRIX_METHODS", [])}
+        more = getattr(mod, "MATRIX_MORE", {})
+        for rid in rows:
+            sc = more.get(rid)
+            if sc is None: warns.append(f"MATRIX_MORE: no scores for row {rid}")
+            elif len(sc) != len(extra) or any(v not in (0, 1, 2, 3) for v in sc): errs.append(f"MATRIX_MORE {rid}: needs {len(extra)} scores, each 0 to 3")
+        for rid in more:
+            if rid not in rows: errs.append(f"MATRIX_MORE: unknown row {rid}")
+        placed = Counter()
+        for f in getattr(mod, "FAMILIES", []):
+            for q in f.get("qualities") or []:
+                placed[q] += 1
+                if q not in qids: errs.append(f"family {f['id']}: unknown quality {q}")
+        for q in qids - set(placed): warns.append(f"quality {q}: in no family")
+        for c in getattr(mod, "CRITERIA", []):
+            for it in c.get("criteria") or []:
+                if it.get("quality") and it["quality"] not in qids: errs.append(f"criteria {c['id']}: unknown quality {it['quality']}")
+            for wid in c.get("sources") or []:
+                if wid not in all_ids: errs.append(f"criteria {c['id']}: source work {wid} not found")
+            if not c.get("cite") and not c.get("sources"): warns.append(f"criteria {c['id']}: no cite")
+        for t in getattr(mod, "TENSIONS", []):
+            for q in (t["a"], t["b"]):
+                if q not in qids: errs.append(f"tension {t['id']}: unknown quality {q}")
+        print(f"qualities {len(base)}+{len(extra)}, families {len(getattr(mod, 'FAMILIES', []))}, criteria sets {len(getattr(mod, 'CRITERIA', []))}, tensions {len(getattr(mod, 'TENSIONS', []))}")
     if "--quiet" not in sys.argv:
         for fld in sorted({w["field"] for w in works}):
             ws = [w for w in works if w["field"] == fld]

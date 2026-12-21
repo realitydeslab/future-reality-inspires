@@ -25,14 +25,15 @@ LANES = [
 # weak = documented looser influence or family resemblance (dashed line).
 METHODS = [
  # ───── forecast
- N("divination", "forecast", -1200, "Divination", "占卜", "Shang oracle bones (c. 1250–1050 BCE); the oracle at Delphi; the Yijing (I Ching)", [],
+ N("divination", "omens", -2000, "Divination", "占卜", "Shang oracle bones (c. 1250–1050 BCE); the oracle at Delphi; the Yijing (I Ching)", [],
    "A specialist reads signs (cracked bones, entrails, stars, hexagrams) to answer a question about what will happen or what to do. You get a verdict backed by ritual authority, not by evidence.",
    "由专人解读征兆（甲骨裂纹、内脏、星象、卦象），回答“将会怎样”或“该怎么办”。得到的是一个靠仪式权威、而非证据支撑的判断。",
    works=["anonymous-1882-i-ching-book-changes", "cicero-1923-de-divinatione-divination"], concept="divination", key=True,
-   year_note="Oracle-bone inscriptions date from the late Shang (c. 1250–1050 BCE); divination as such is older and found in most cultures."),
+   year_note="The node stands for the whole family and is placed before its oldest dated member (Old Babylonian extispicy, c. 1900 BCE); divination as such is older and found in most cultures. Oracle-bone inscriptions date from the late Shang (c. 1250–1050 BCE)."),
  N("probability", "forecast", 1654, "Probability", "概率论", "Pascal & Fermat (correspondence, 1654); Christiaan Huygens (1657); Jacob Bernoulli, Ars Conjectandi (1713)", [],
    "You put a number between 0 and 1 on each possible outcome and reason with the numbers. You get odds that can be combined, compared and later checked against what happened.",
    "给每一种可能结果一个 0 到 1 之间的数，并用这些数来推理。得到的是可以组合、比较、事后对照实际结果来检验的几率。",
+   weak=["divination-critique"],
    works=["bernoulli-1713-ars-conjectandi", "laplace-1814-essai-philosophique-sur-les"], concept="probable-futures"),
  N("vital-statistics", "forecast", 1662, "Political arithmetic and life tables", "政治算术与生命表", "John Graunt, Bills of Mortality (1662); William Petty; Edmond Halley's life table (1693)", [],
    "You count births, deaths and people in parish and state records and turn the counts into rates and tables. You get expected lifespans and population numbers that states and insurers can plan with.",
@@ -67,11 +68,11 @@ METHODS = [
  N("prediction-markets", "forecast", 1988, "Prediction markets", "预测市场", "Iowa Electronic Markets (1988); Robin Hanson's idea futures (1990–95)", [],
    "People buy and sell contracts that pay out if an event happens; the price reads as the crowd's probability. You get a continuously updated forecast that rewards those who are right.",
    "人们买卖“某事发生就兑付”的合约，价格即可读作群体给出的概率。得到一个持续更新、并奖励猜对者的预测。",
-   weak=["probability"], works=["iowa-tippie-1988-iowa-electronic-markets", "hanson-1995-could-gambling-save-science", "wolfers-2004-prediction-markets", "arrow-2008-promise-prediction-markets", "darpa-2003-policy-analysis-market"], concept="prediction-market"),
+   weak=["probability", "futures-markets", "crowd-aggregation"], works=["iowa-tippie-1988-iowa-electronic-markets", "hanson-1995-could-gambling-save-science", "wolfers-2004-prediction-markets", "arrow-2008-promise-prediction-markets", "darpa-2003-policy-analysis-market"], concept="prediction-market"),
  N("superforecasting", "forecast", 2011, "Forecasting tournaments and superforecasting", "预测竞赛与超级预测", "Philip Tetlock (expert tournaments 1984–2003; Expert Political Judgment, 2005); Good Judgment Project (2011–15); Metaculus (2015)", ["probability"],
    "Many people give numerical probabilities for precise, dated questions; every forecast is scored when the question resolves. You get measured accuracy, the best forecasters, and aggregated forecasts that beat experts.",
    "许多人对表述精确、有截止日期的问题给出数字概率，问题揭晓时逐一计分。得到可测量的准确度、最好的预测者，以及胜过专家的汇总预测。",
-   weak=["delphi", "prediction-markets"], works=["tetlock-2005-expert-political-judgment-how", "tetlock-2011-good-judgment-project", "mellers-2014-psychological-strategies-winning-geopolitical", "tetlock-2015-superforecasting-art-science-prediction", "metaculus-2015-metaculus", "brier-1950-verification-forecasts-expressed-terms"], concept="superforecasting", key=True,
+   weak=["delphi", "prediction-markets", "forecast-verification", "crowd-aggregation"], works=["tetlock-2005-expert-political-judgment-how", "tetlock-2011-good-judgment-project", "mellers-2014-psychological-strategies-winning-geopolitical", "tetlock-2015-superforecasting-art-science-prediction", "metaculus-2015-metaculus", "brier-1950-verification-forecasts-expressed-terms"], concept="superforecasting", key=True,
    year_note="Tetlock's first tournaments ran from 1984; the node is dated to the IARPA tournament won by the Good Judgment Project (2011–15)."),
 
  # ───── systems
@@ -111,11 +112,11 @@ METHODS = [
  N("integrated-assessment", "systems", 1992, "Integrated assessment models", "综合评估模型", "IMAGE (Rotmans, 1990); Nordhaus's DICE (1992); IPCC SRES (2000); the Shared Socioeconomic Pathways (2014–17)", ["world-models"],
    "You couple models of the economy, energy, land and climate and run them under named storylines of social development. You get emission pathways, costs and warming for each storyline, as used by the IPCC.",
    "把经济、能源、土地与气候的模型耦合起来，在若干有名称的社会发展故事线下运行。得到每条故事线的排放路径、成本与升温，供 IPCC 使用。",
-   weak=["shell-scenarios"], works=["nordhaus-1992-optimal-transition-path-controlling", "nakicenovic-2000-special-report-emissions-scenarios", "riahi-2017-shared-socioeconomic-pathways-their", "oneill-2017-roads-ahead-narratives-shared"], concept="ssp", model="ssp-matrix"),
+   weak=["shell-scenarios", "climate-model-projection"], works=["nordhaus-1992-optimal-transition-path-controlling", "nakicenovic-2000-special-report-emissions-scenarios", "riahi-2017-shared-socioeconomic-pathways-their", "oneill-2017-roads-ahead-narratives-shared"], concept="ssp", model="ssp-matrix"),
  N("robust-decision-making", "systems", 2003, "Exploratory modelling and robust decision making", "探索性建模与稳健决策", "Steve Bankes (1993); Lempert, Popper & Bankes, RAND (2003); Dynamic adaptive policy pathways (Haasnoot et al. 2013)", ["systems-analysis"],
    "Instead of predicting, you run a model across thousands of combinations of uncertain assumptions and look for policies that perform acceptably in most of them. You get robust strategies and the conditions under which they fail.",
    "不做预测，而是让模型在成千上万种不确定假设的组合下运行，寻找在多数情形中都表现尚可的政策。得到稳健的策略，以及它们失效的条件。",
-   weak=["shell-scenarios"], works=["bankes-1993-exploratory-modeling-policy-analysis", "lempert-2003-shaping-next-one-hundred", "dewar-2002-assumption-based-planning-tool", "haasnoot-2013-dynamic-adaptive-policy-pathways", "marchau-2019-decision-making-under-deep"], concept="robust-decision"),
+   weak=["shell-scenarios", "monte-carlo-simulation", "decision-analysis"], works=["bankes-1993-exploratory-modeling-policy-analysis", "lempert-2003-shaping-next-one-hundred", "dewar-2002-assumption-based-planning-tool", "haasnoot-2013-dynamic-adaptive-policy-pathways", "marchau-2019-decision-making-under-deep"], concept="robust-decision"),
 
  # ───── scenarios
  N("morphological-analysis", "scenarios", 1948, "Morphological analysis", "形态分析", "Fritz Zwicky (1948; 1969); Russell Rhyne's field anomaly relaxation (1981); Tom Ritchey's general morphological analysis (1998–)", [],
@@ -182,7 +183,7 @@ METHODS = [
  N("wild-cards", "scanning", 1994, "Wild-card analysis", "意外牌分析", "John Rockfellow (1994); John Petersen, Out of the Blue (1997)", [],
    "You list low-probability, high-impact events (pandemics, sudden collapses, breakthroughs), judge their plausibility and consequences, and test plans against them. You get preparedness for discontinuities that trend work leaves out.",
    "列出低概率、高影响的事件（大流行、骤然崩溃、突破），评估其可信度与后果，用它们检验计划。得到对趋势研究所遗漏的断裂的准备。",
-   weak=["weak-signals"], works=["petersen-1997-out-blue-wild-cards", "mendonca-2004-wild-cards-weak-signals", "hiltunen-2006-was-it-wild-card"], concept="wild-card"),
+   weak=["weak-signals", "indications-and-warning"], works=["petersen-1997-out-blue-wild-cards", "mendonca-2004-wild-cards-weak-signals", "hiltunen-2006-was-it-wild-card"], concept="wild-card"),
  N("horizon-scanning", "scanning", 2004, "Horizon scanning", "地平线扫描", "UK Foresight Horizon Scanning Centre (2004); Singapore's Risk Assessment and Horizon Scanning programme (2004–)", ["environmental-scanning", "weak-signals"],
    "A government unit continuously reviews sources for new developments, writes short briefs on each, and clusters them for policy teams. You get a stream of signals and emerging issues tied to public decisions.",
    "政府部门持续浏览各类来源寻找新动向，为每条写简短说明，再归类后交给政策团队。得到一串与公共决策挂钩的信号与新兴议题。",
@@ -209,6 +210,7 @@ METHODS = [
  N("macrohistory", "critical", 1997, "Macrohistory", "宏观历史", "Johan Galtung & Sohail Inayatullah, Macrohistory and Macrohistorians (1997); after Ibn Khaldun, Sima Qian, Vico, Spengler, Toynbee, Sarkar", ["critical-futures"],
    "You compare the grand theories of how civilisations rise, cycle and fall, and use their patterns to place the present and its possible next stages. You get long-run shapes of change instead of short-run trends.",
    "比较关于文明如何兴起、循环与衰落的宏大理论，用它们的模式来定位当下及其可能的下一阶段。得到长时段的变化形态，而非短期趋势。",
+   weak=["asabiyya-cycle", "anacyclosis", "yuga-cycle", "wude-zhongshi"],
    works=["galtung-1997-macrohistory-macrohistorians-perspectives-individual", "inayatullah-1998-macrohistory-futures-studies", "inayatullah-2002-understanding-sarkar-indian-episteme"], concept="macrohistory", model="macrohistory-shapes"),
  N("causal-layered-analysis", "critical", 1998, "Causal layered analysis", "因果层次分析", "Sohail Inayatullah (1998)", ["critical-futures"],
    "You analyse an issue on four layers: the litany of headlines, social causes, worldview, and the myth or metaphor beneath, then rebuild it from a new metaphor. You get futures that change the story, not only the policy.",
@@ -277,7 +279,7 @@ METHODS = [
  N("future-design", "participatory", 2015, "Future Design", "未来设计（Future Design）", "Tatsuyoshi Saijo; Yahaba town, Iwate (2015)", [],
    "Some participants in a deliberation are asked to speak as members of a future generation (for example in 2060) and argue for its interests. You get plans that weigh the long term more, as experiments in Japanese towns reported.",
    "让审议中的部分参与者以未来世代（例如 2060 年）一员的身份发言，为其利益辩护。得到更重视长远的方案，日本多个市町的实验有此报告。",
-   weak=["visioning"], works=["tatsuyoshi-2015-future-design-society-that", "hara-2019-reconciling-intergenerational-conflicts-with", "saijo-2020-future-design-bequeathing-sustainable"], concept="future-design"),
+   weak=["visioning", "seventh-generation", "future-generations-institutions"], works=["saijo-2015-future-design-society-that", "hara-2019-reconciling-intergenerational-conflicts-with", "saijo-2020-future-design-bequeathing-sustainable"], concept="future-design"),
 
  # ───── games
  N("kriegsspiel", "games", 1824, "Kriegsspiel", "兵棋（Kriegsspiel）", "Georg Heinrich Rudolf von Reisswitz, Prussia (1824), after his father's table game (1812)", [],
@@ -312,7 +314,7 @@ METHODS = [
  N("futures-card-games", "games", 2014, "Futures card games", "未来卡牌游戏", "The Thing from the Future (Stuart Candy & Jeff Watson, Situation Lab, 2014); Envisioning Cards (Friedman & Hendry, 2012)", ["experiential-futures"],
    "Players draw cards that set a time horizon, a kind of future, a domain and an object, then each describes an artefact from that future. You get many quick, varied ideas and practice in imagining.",
    "玩家抽牌，确定时间跨度、未来类型、领域与物件，然后每人描述一件来自那个未来的物品。得到许多快速、多样的想法，以及想象的练习。",
-   weak=["simulation-gaming"], works=["candy-2014-thing-from-future", "artefact-2018-tarot-cards-tech", "friedman-2012-envisioning-cards-toolkit-catalyzing", "ballard-2019-judgment-call-game-using"]),
+   weak=["simulation-gaming", "envisioning-cards"], works=["candy-2014-thing-from-future", "artefact-2018-tarot-cards-tech", "friedman-2012-envisioning-cards-toolkit-catalyzing", "ballard-2019-judgment-call-game-using"]),
 
  # ───── design
  N("visionary-architecture", "design", 1914, "Visionary architecture", "幻想建筑", "Étienne-Louis Boullée (1780s); Antonio Sant'Elia's Città Nuova (1914); Constant's New Babylon (1959–74); Archigram (1961–)", [],
@@ -363,11 +365,12 @@ METHODS = [
  N("design-fiction-research", "design", 2014, "Research through design fiction", "通过设计虚构做研究", "Mark Blythe (imaginary abstracts, 2014); Lindley & Coulton (fictional research papers, 2016); CHI alt.chi fictions (2013–)", ["design-fiction"],
    "Researchers write abstracts, papers or studies about technologies and findings that do not exist, to explore their implications inside the conventions of science. You get debate within a research field about where it is heading.",
    "研究者撰写关于并不存在的技术与发现的摘要、论文或研究，在科学写作的惯例内探讨其意涵。得到一个研究领域内部关于自身走向的讨论。",
+   weak=["research-through-design"],
    works=["blythe-2014-research-through-design-fiction", "lindley-2016-pushing-limits-design-fiction", "baumer-2014-chi-2039-speculative-research", "kirman-2013-chi-future-robot-enslavement"], concept="imaginary-abstracts"),
  N("material-speculation", "design", 2015, "Material speculation", "物质思辨", "Ron Wakkary, William Odom, Sabrina Hauser, Garnet Hertz & Henry Lin (2015)", ["speculative-design"],
    "Designers build working artefacts that embody a counterfactual proposition and place them in people's everyday lives for weeks. You get speculation that happens in real use rather than in a gallery or a story.",
    "设计师制作体现某个反事实命题、能真正运作的物件，把它放进人们的日常生活中数周。得到在真实使用中、而非在展厅或故事里发生的思辨。",
-   weak=["design-fiction", "cultural-probes"], works=["wakkary-2015-material-speculation-actual-artifacts", "pierce-2021-tension-with-progression-grasping"]),
+   weak=["design-fiction", "cultural-probes", "research-through-design"], works=["wakkary-2015-material-speculation-actual-artifacts", "pierce-2021-tension-with-progression-grasping"]),
  N("transition-design", "design", 2015, "Transition design", "转型设计", "Terry Irwin, Gideon Kossoff & Cameron Tonkinwise, Carnegie Mellon (2015)", [],
    "Designers map a wicked problem and its stakeholders, envision long-term sustainable futures, and design interventions at several scales and timeframes to move a system towards them. You get design aimed at societal transitions.",
    "设计师梳理一个棘手问题及其利益相关者，构想长期可持续的未来，在多个尺度与时间框架上设计介入，推动系统向其转变。得到以社会转型为目标的设计。",
@@ -395,6 +398,7 @@ METHODS = [
  N("utopia", "fiction", 1516, "Utopia", "乌托邦", "Thomas More (1516); Francis Bacon, New Atlantis (1627); earlier, Tao Yuanming's Peach Blossom Spring (c. 421)", [],
    "You describe in detail an imagined society organised better than your own, usually through a traveller's visit. You get a critique of the present and an image of what a different order could look like.",
    "通常借一位旅人的造访，细致描写一个比自己所处社会组织得更好的想象社会。得到对当下的批判，以及另一种秩序可能的样子。",
+   weak=["millenarian-movements"],
    works=["more-1516-utopia", "bacon-1627-new-atlantis", "tao-421-peach-blossom-spring", "bellamy-1888-looking-backward-20001887", "moylan-1986-demand-impossible-science-fiction"], concept="utopia", key=True),
  N("future-fiction", "fiction", 1733, "The tale of the future", "未来小说", "Samuel Madden, Memoirs of the Twentieth Century (1733); Louis-Sébastien Mercier, L'An 2440 (1771)", ["utopia"],
    "You set a story in a dated future of your own society instead of a distant island, so the better or worse order becomes something history could reach. You get the future as a place in time.",
@@ -455,7 +459,7 @@ METHODS = [
    weak=["agent-based-modelling", "speculative-enactments", "generative-agent-simulation"], works=["rahwan-2025-science-fiction-science-method", "bonnefon-2016-social-dilemma-autonomous-vehicles", "awad-2018-moral-machine-experiment"], concept="science-fiction-science", key=True),
 
  # ───── performative
- N("prophecy", "performative", -750, "Prophecy", "预言（先知之言）", "the Hebrew prophets (Amos, c. 750 BCE); oracles; chenwei (谶纬) in Han China", [],
+ N("prophecy", "prophetic", -750, "Prophecy", "预言（先知之言）", "the Hebrew prophets (Amos, c. 750 BCE); oracles; chenwei (谶纬) in Han China", [],
    "A speaker claims a revelation about what is coming, usually as a warning or promise tied to how people behave now. You get a future that summons action, and sometimes brings itself about or prevents itself.",
    "说话者宣称得到关于将来之事的启示，通常是与人们当下行为挂钩的警告或许诺。得到一个召唤行动的未来，它有时会促成自身，有时会阻止自身。",
    weak=["divination"], works=["minois-1996-histoire-de-l-avenir", "nostradamus-1555-les-propheties", "merton-1948-self-fulfilling-prophecy"], concept="prophecy", key=True),
@@ -472,7 +476,7 @@ METHODS = [
  N("roadmapping", "performative", 1987, "Technology roadmapping", "技术路线图", "Moore's law (1965; 1975); Motorola (Willyard & McClees, 1987); the semiconductor roadmap (NTRS 1992; ITRS 1998)", ["technological-forecasting"],
    "Firms or industries lay out on a timeline which capabilities, products and research are needed when, and coordinate investment around it. You get a shared schedule that tends to make itself true.",
    "企业或行业在时间轴上列出何时需要哪些能力、产品与研究，并围绕它协调投资。得到一份共同的时间表，它往往会让自己成真。",
-   weak=["planning"], works=["moore-1965-cramming-more-components-onto", "galvin-1998-science-roadmaps", "semiconductor-industry-1998-international-technology-roadmap-semiconductors", "phaal-2004-technology-roadmappinga-planning-framework", "energy-2021-net-zero-by-2050"], concept="roadmap", key=True),
+   weak=["planning", "technology-readiness-levels"], works=["moore-1965-cramming-more-components-onto", "galvin-1998-science-roadmaps", "semiconductor-industry-1998-international-technology-roadmap-semiconductors", "phaal-2004-technology-roadmappinga-planning-framework", "energy-2021-net-zero-by-2050"], concept="roadmap", key=True),
  N("vision-video", "performative", 1956, "The vision video", "愿景视频", "GM's Design for Dreaming (1956); Philco-Ford's 1999 A.D. (1967); Apple's Knowledge Navigator (1987); AT&T's You Will (1993); Microsoft's Productivity Future Vision (2009–)", ["worlds-fair-futures"],
    "A company produces a short film in which people use its future products smoothly in everyday scenes. You get a persuasive picture of a desired future, aimed at staff, investors and customers.",
    "企业制作一部短片，片中的人在日常场景里顺畅地使用其未来产品。得到一幅有说服力的期望未来图景，面向员工、投资者与客户。",
@@ -489,7 +493,7 @@ METHODS = [
    weak=["science-fiction", "hyperstition"], works=["kokotajlo-2021-what-2026-looks-like", "aschenbrenner-2024-situational-awareness-decade-ahead", "kokotajlo-2025-ai-2027", "titotal-2025-deep-critique-ai-2027"], concept="ai-timelines"),
 
  # ───── generative
- N("text-mining-scanning", "generative", 2005, "Tech mining and automated scanning", "技术挖掘与自动化扫描", "Alan Porter & Scott Cunningham (2005); machine-learning horizon scanning (2010s–)", ["technological-forecasting"],
+ N("text-mining-scanning", "generative", 2005, "Tech mining and automated scanning", "技术挖掘与自动化扫描", "Alan Porter & Scott Cunningham (2005); machine-learning horizon scanning (2010s–)", ["technological-forecasting", "bibliometric-forecasting"],
    "Software mines patents, papers, news and search data for emerging topics, growth rates and networks of actors. You get scanning at a volume no human team could read, and leads for analysts to check.",
    "用软件挖掘专利、论文、新闻与搜索数据，找出新兴主题、增长率与行动者网络。得到人力团队读不完的扫描量，以及供分析人员核查的线索。",
    weak=["horizon-scanning"], works=["porter-2005-tech-mining-exploiting-new", "technology-futures-2004-technology-futures-analysis-toward", "ginsberg-2009-detecting-influenza-epidemics-using", "lazer-2014-parable-google-flu-traps"]),

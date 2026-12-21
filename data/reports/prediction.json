@@ -1,0 +1,147 @@
+{
+ "richardson-1922-weather-prediction-numerical-process": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "charney-1950-numerical-integration-barotropic-vorticity": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "epstein-1969-stochastic-dynamic-prediction": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "cane-1986-experimental-forecasts-el-nino": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "oneill-2014-new-scenario-framework-climate": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "metropolis-1949-monte-carlo-method": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kermack-1927-mathematical-theory-epidemics": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "kydland-1982-time-build-aggregate-fluctuations": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "cannan-1895-probability-cessation-growth-population": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "raftery-2012-bayesian-probabilistic-population-projections": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "galton-1907-vox-populi": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "pearl-1988-probabilistic-reasoning-intelligent-systems": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "cooke-1991-experts-uncertainty": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ohagan-2006-uncertain-judgements-eliciting-experts": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "myers-1977-determinants-corporate-borrowing": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "fisher-1971-simple-substitution-model-technological": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "duperrin-1975-smic-74-method-constructing": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "godet-1991-actors-moves-strategies-mactor": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "price-1963-little-science-big-science": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "garfield-1955-citation-indexes-science": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "cia-2009-tradecraft-primer-structured-analytic": [
+  {
+   "what": "page-unrelated",
+   "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
+   "got": ""
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "grabo-2002-anticipating-surprise-strategic-warning": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "basel-1996-amendment-capital-accord-market-risks": [
+  {
+   "what": "no-visual"
+  }
+ ]
+}

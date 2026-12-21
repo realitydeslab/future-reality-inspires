@@ -105,7 +105,14 @@ def load_src(stem: str):
 
 CURATED = ("title", "year", "authors", "field", "sub", "kind", "venue", "idea_en", "idea_zh", "also", "modes", "lenses", "collections", "groups",
            "concept", "concept_zh", "description", "description_zh", "note", "note_zh", "featured", "date", "keywords")
-STALE, UNENRICHED, SRC_ORGS = [], [], {}
+STALE, UNENRICHED, SRC_ORGS, HELD = [], [], {}, []
+# works already published (the last build); unenriched source records that were never published are held back, so that
+# half-finished source lists do not reach the site unchecked. --include-unchecked lets them through.
+_PREV = json.loads((D / "entries.json").read_text())["works"] if (D / "entries.json").exists() else []
+_tnorm = lambda t: re.sub(r"\W+", " ", (t or "").lower()).strip()  # noqa: E731
+PUBLISHED = {w["id"] for w in _PREV}
+PUBLISHED_TITLES = {_tnorm(w.get("title")): w["id"] for w in _PREV}
+INCLUDE_UNCHECKED = "--include-unchecked" in sys.argv
 
 
 def v2_stems() -> set:
@@ -159,6 +166,9 @@ def load() -> tuple[list, list, list, list, list, list]:
         for sw in src["works"].values():  # in the source file but not enriched yet: shown without media, marked unchecked
             if sw["id"] not in raw_ids:
                 UNENRICHED.append(f"{f.stem}:{sw['id']}")
+                if PUBLISHED and sw["id"] not in PUBLISHED and _tnorm(sw.get("title")) not in PUBLISHED_TITLES and not INCLUDE_UNCHECKED:
+                    HELD.append(f"{f.stem}:{sw['id']}")  # never published and never checked: held back until enriched
+                    continue
                 w = {k: v for k, v in sw.items() if k not in ("_hint", "img", "video")}
                 works.append({**w, "video": {}, "images": [], "verified": f"curator {date.today()}", "batch": f.stem})
         for k, pool in (("people", people), ("events", None)):
@@ -222,6 +232,8 @@ def _weight(w: dict) -> int:
 
 
 MERGES, ALIAS = [], {}
+# published ids whose record was folded into another one by hand (old id → kept id), so old links keep working
+MANUAL_ALIAS = {"ayewa-2014-black-quantum-futurism": "phillips-2016-black-quantum-futurism-theory"}
 
 
 def dedupe(works: list) -> list:
@@ -453,8 +465,8 @@ def _svg(stem: str) -> str:
 
 
 def load_glossary(work_ids: set, problems: list) -> dict:
-    concepts, dists, models, tree = {}, {}, {}, {}
-    files = sorted(SRC.glob("*.py"), key=lambda p: (not p.stem.startswith(("concepts_", "models_", "methodtree")), p.stem))
+    concepts, dists, models, tree, lineage, meta, quality = {}, {}, {}, {}, {}, {}, {}
+    files = sorted(SRC.glob("*.py"), key=lambda p: (not p.stem.startswith(("concepts_", "models_", "methodtree")), p.stem != "methodtree", p.stem))
     for f in files:
         if f.name.startswith("_"):
             continue
@@ -478,6 +490,40 @@ def load_glossary(work_ids: set, problems: list) -> dict:
                     "qualities": [dict(q) for q in quals if q["def_en"].strip()],
                     "matrix": [{"id": r[0], "en": r[1], "zh": r[2], "methods": r[3], "scores": mod.MATRIX.get(r[0], [])} for r in mod.MATRIX_METHODS]
                     if all(q["def_en"].strip() for q in quals) else []}
+        elif f.stem.startswith("methodtree_") and tree:
+            # extra lanes and nodes kept in their own files (methodtree_<topic>.py); LANES_BEFORE puts lanes above the main ones
+            have = {l["id"] for l in tree["lanes"]}
+            for key, top in (("LANES_BEFORE", True), ("LANES", False)):
+                new = [dict(zip(("id", "en", "zh", "desc_en", "desc_zh"), x)) for x in getattr(mod, key, []) if x[0] not in have]
+                have |= {l["id"] for l in new}
+                tree["lanes"] = new + tree["lanes"] if top else tree["lanes"] + new
+            seen = {n["id"] for n in tree["methods"]}
+            for n in getattr(mod, "METHODS", []):
+                if n["id"] in seen:
+                    problems.append({"id": n["id"], "what": "method-duplicate", "missing": f.stem})
+                    continue
+                tree["all_methods"] += 1
+                if n["desc_en"].strip():
+                    tree["methods"].append(dict(n))
+                    seen.add(n["id"])
+        if f.stem in ("metafuture", "metafuture_b"):  # the Meta Future line: verbs of futuring, the ladder, the orders
+            for k in ("GROUPS", "DIMENSIONS", "VERBS", "LEVELS", "ORDERS"):
+                if getattr(mod, k, None):
+                    meta[k.lower()] = [dict(x) if isinstance(x, dict) else x for x in getattr(mod, k)]
+        if f.stem == "quality" and tree:
+            # the Quality of Speculation chapter: more qualities (appended after the 17 in methodtree.py, with their matrix
+            # scores in MATRIX_MORE), the families that group them, the criteria each tradition uses, and the tensions
+            extra = [dict(q) for q in getattr(mod, "QUALITIES", []) if q["def_en"].strip() and q["id"] not in {x["id"] for x in tree["qualities"]}]
+            more = getattr(mod, "MATRIX_MORE", {})
+            n0 = len(tree["qualities"])
+            tree["qualities"] += extra
+            for r in tree["matrix"]:
+                sc = list(more.get(r["id"], []))
+                r["scores"] = r["scores"][:n0] + (sc + [None] * len(extra))[:len(extra)]
+            quality = {k.lower(): [dict(x) if isinstance(x, dict) else x for x in getattr(mod, k, [])] for k in ("FAMILIES", "CRITERIA", "TENSIONS")}
+        if f.stem == "lineage":
+            lineage = {k.lower(): [dict(x) if isinstance(x, dict) else x for x in getattr(mod, k, [])]
+                       for k in ("BRANCHES", "SCHOOLS", "MASTERS", "LINKS", "TELEOLOGIES", "RTD")}
 
     def wid(x):
         x = ALIAS.get(x, x)
@@ -529,7 +575,7 @@ def load_glossary(work_ids: set, problems: list) -> dict:
             r["methods"] = [i for i in r["methods"] if i in ids]
     fam = [x[0] for x in json.loads((D / "taxonomy.json").read_text())["families"]]
     clist = sorted(concepts.values(), key=lambda c: (fam.index(c["family"]) if c["family"] in fam else 99, c["en"].lower()))
-    return {"concepts": clist, "distinctions": list(dists.values()), "models": list(models.values()), **tree}
+    return {"concepts": clist, "distinctions": list(dists.values()), "models": list(models.values()), **tree, **({"lineage": lineage} if lineage else {}), **({"metafuture": meta} if meta else {}), **({"quality": quality} if quality else {})}
 
 
 def _names(s: str) -> list:
@@ -588,7 +634,7 @@ def write_split(data: dict, gloss: dict) -> None:
     counts = {"concepts": len(gloss["concepts"]), "distinctions": len(gloss["distinctions"]), "models": len(gloss["models"]),
               "methods": len(gloss.get("methods") or []), "qualities": len(gloss.get("qualities") or [])}
     core = {"generated": data["generated"], "taxonomy": data["taxonomy"], "updates": data["updates"], "counts": counts, "works": core_w,
-            "orgs": orgs_core, "people": people_core, "events": events_core, "eras": data["eras"], "meta": data["meta"],
+            "orgs": orgs_core, "people": people_core, "events": events_core, "eras": data["eras"], "meta": data["meta"], "aliases": data.get("aliases", {}),
             "details": f"data/details.json?v={stamp}", "glossary": f"data/glossary.json?v={stamp}"}
     (D / "entries.js").write_text("window.NRI = " + json.dumps(core, ensure_ascii=False, separators=(",", ":")) + ";\n")
     (D / "details.json").write_text(json.dumps({"works": det, "orgs": data["orgs"], "people": data["people"], "events": data["events"]}, ensure_ascii=False, separators=(",", ":")))
@@ -692,9 +738,28 @@ def main() -> None:
     data = {"generated": date.today().isoformat(), "taxonomy": tax, "updates": updates, "works": kept, "orgs": orgs, "people": people,
             "events": evs, "eras": eras, "meta": meta}
     prev = {w["id"] for w in json.loads((D / "entries.json").read_text())["works"]} if (D / "entries.json").exists() else set()
+    by_title = {_tnorm(w.get("title")): w["id"] for w in kept}
+    for old in prev - ids - set(ALIAS):  # an id that changed while the title stayed: keep old links working
+        t = next((_tnorm(w.get("title")) for w in _PREV if w["id"] == old), None)
+        if t and t in by_title:
+            ALIAS[old] = by_title[t]
+            log.info("  id changed: %s -> %s", old, by_title[t])
+    ALIAS.update({k: v for k, v in MANUAL_ALIAS.items() if v in ids and k not in ids})
     removed = sorted(prev - ids - set(ALIAS))
     if removed:
         log.warning("works REMOVED since the last build (%d): %s", len(removed), removed[:20])
+    # old ids that were published and now live under another id: kept across builds so old links keep working
+    old_alias = json.loads((D / "entries.json").read_text()).get("aliases", {}) if (D / "entries.json").exists() else {}
+    aliases = {**old_alias, **{k: v for k, v in ALIAS.items() if k in prev}}
+    for k in list(aliases):
+        v, hops = aliases[k], 0
+        while v in aliases and v not in ids and hops < 10:
+            v, hops = aliases[v], hops + 1
+        if v in ids and k not in ids:
+            aliases[k] = v
+        else:
+            aliases.pop(k)
+    data["aliases"] = dict(sorted(aliases.items()))
     (D / "entries.json").write_text(json.dumps({**data, "glossary": {k: v for k, v in gloss.items()}}, indent=1, ensure_ascii=False))
     write_split(data, gloss)
     (D / "leads.json").write_text(json.dumps(leads, indent=1, ensure_ascii=False))
@@ -723,6 +788,8 @@ def main() -> None:
              sum(bool(w["paper"]) for w in kept), len(orgs), len(people), sum(bool(p.get("image")) for p in people), len(evs), len(dropped), len(MERGES), len(problems))
     log.info("glossary: concepts=%d distinctions=%d models=%d (diagram %d) methods=%d/%d qualities=%d", len(gloss["concepts"]), len(gloss["distinctions"]),
              len(gloss["models"]), sum(bool(m.get("svg")) for m in gloss["models"]), len(gloss.get("methods") or []), gloss.get("all_methods", 0), len(gloss.get("qualities") or []))
+    if HELD:
+        log.info("held back (never published, not enriched yet): %d %s", len(HELD), dict(__import__("collections").Counter(x.split(":")[0] for x in HELD)))
     if STALE or UNENRICHED:
         log.info("stale raw records skipped: %d; source records not enriched yet: %d %s", len(STALE), len(UNENRICHED),
                  dict(__import__("collections").Counter(x.split(":")[0] for x in UNENRICHED)))

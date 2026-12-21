@@ -30,13 +30,14 @@
   <circle class="dot" cx="680" cy="180" r="4"/>
   <text x="110" y="360" text-anchor="middle" class="t-a" data-en="Linear" data-zh="线性">Linear</text>
   <text x="110" y="382" text-anchor="middle" class="t-s" data-en="progress by stages" data-zh="分阶段前进">progress by stages</text>
-  <text x="110" y="404" text-anchor="middle" data-en="Spencer, Comte" data-zh="Spencer、Comte">Spencer, Comte</text>
+  <text x="110" y="404" text-anchor="middle" data-en="Comte, Spencer" data-zh="Comte、Spencer">Comte, Spencer</text>
   <text x="285" y="360" text-anchor="middle" class="t-b" data-en="Cyclical" data-zh="循环">Cyclical</text>
   <text x="285" y="382" text-anchor="middle" class="t-s" data-en="rise and fall" data-zh="兴衰往复">rise and fall</text>
-  <text x="285" y="404" text-anchor="middle" data-en="Spengler, Toynbee" data-zh="Spengler、Toynbee">Spengler, Toynbee</text>
+  <text x="285" y="404" text-anchor="middle" data-en="Ibn Khaldun, Spengler" data-zh="Ibn Khaldun、Spengler">Ibn Khaldun, Spengler</text>
   <text x="475" y="360" text-anchor="middle" class="t-c" data-en="Spiral" data-zh="螺旋">Spiral</text>
   <text x="475" y="382" text-anchor="middle" class="t-s" data-en="some things advance," data-zh="有些向前，">some things advance,</text>
   <text x="475" y="400" text-anchor="middle" class="t-s" data-en="some repeat" data-zh="有些重复">some repeat</text>
+  <text x="475" y="424" text-anchor="middle" data-en="Sarkar" data-zh="Sarkar">Sarkar</text>
   <text x="680" y="360" text-anchor="middle" class="t-d" data-en="Pendulum" data-zh="钟摆">Pendulum</text>
   <text x="680" y="382" text-anchor="middle" class="t-s" data-en="swings between poles" data-zh="在两极间摆动">swings between poles</text>
   <text x="680" y="404" text-anchor="middle" data-en="Sorokin" data-zh="Sorokin">Sorokin</text>

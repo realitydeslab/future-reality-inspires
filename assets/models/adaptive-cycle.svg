@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">The adaptive cycle and panarchy</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="sa" d="M140 390C250 390 330 110 436 110" marker-end="url(#arr)"/>
+  <path class="sb" d="M440 110C540 110 540 390 444 390" marker-end="url(#arr)"/>
+  <path class="sb" d="M440 390C330 390 250 110 144 110" marker-end="url(#arr)"/>
+  <path class="sa" d="M140 110C40 110 40 390 136 390" marker-end="url(#arr)"/>
+  <path class="ln" d="M40 440V60" marker-end="url(#arr)"/>
+  <path class="ln" d="M40 440H540" marker-end="url(#arr)"/>
+  <text x="52" y="66" text-anchor="start" class="t-s" data-en="potential" data-zh="潜力">potential</text>
+  <text x="540" y="462" text-anchor="end" class="t-s" data-en="connectedness" data-zh="连通度">connectedness</text>
+  <text x="140" y="420" text-anchor="middle" class="t-a" data-en="r: exploitation" data-zh="r：开发">r: exploitation</text>
+  <text x="440" y="92" text-anchor="middle" class="t-a" data-en="K: conservation" data-zh="K：保守">K: conservation</text>
+  <text x="440" y="420" text-anchor="middle" class="t-b" data-en="Ω: release" data-zh="Ω：释放">Ω: release</text>
+  <text x="140" y="92" text-anchor="middle" class="t-b" data-en="α: reorganisation" data-zh="α：重组">α: reorganisation</text>
+  <text x="292" y="92" text-anchor="middle" class="t-a" data-en="front loop: slow" data-zh="前环：缓慢">front loop: slow</text>
+  <text x="292" y="420" text-anchor="middle" class="t-b" data-en="back loop: fast" data-zh="后环：迅速">back loop: fast</text>
+  <path class="ln" stroke-width="1.25" d="M606 200C646 200 674 100 713 100"/>
+  <path class="ln" stroke-width="1.25" d="M714 100C750 100 750 200 715 200"/>
+  <path class="ln" stroke-width="1.25" d="M714 200C674 200 646 100 607 100"/>
+  <path class="ln" stroke-width="1.25" d="M606 100C570 100 570 200 605 200"/>
+  <path class="ln" stroke-width="1.25" d="M624 320C650 320 670 252 695 252"/>
+  <path class="ln" stroke-width="1.25" d="M696 252C720 252 720 320 697 320"/>
+  <path class="ln" stroke-width="1.25" d="M696 320C670 320 650 252 625 252"/>
+  <path class="ln" stroke-width="1.25" d="M624 252C600 252 600 320 623 320"/>
+  <path class="ln" stroke-width="1.25" d="M639 400C654 400 666 360 680 360"/>
+  <path class="ln" stroke-width="1.25" d="M681 360C695 360 695 400 682 400"/>
+  <path class="ln" stroke-width="1.25" d="M681 400C666 400 654 360 640 360"/>
+  <path class="ln" stroke-width="1.25" d="M639 360C625 360 625 400 638 400"/>
+  <text x="660" y="52" text-anchor="middle" class="t-h" data-en="Panarchy" data-zh="扰沌">Panarchy</text>
+  <path class="ln-dash" d="M590 384C560 340 560 200 600 150" marker-end="url(#arr-soft)"/>
+  <text x="596" y="412" text-anchor="middle" class="t-s" data-en="revolt" data-zh="反叛">revolt</text>
+  <path class="ln-dash" d="M720 160C760 210 760 330 716 380" marker-end="url(#arr-soft)"/>
+  <text x="60" y="476" text-anchor="start" class="t-s" data-en="after Holling 1986; Gunderson &amp; Holling 2002" data-zh="据 Holling（1986）、Gunderson 与 Holling（2002）重绘">after Holling 1986; Gunderson &amp; Holling 2002</text>
+  <text x="724" y="412" text-anchor="middle" class="t-s" data-en="remember" data-zh="记忆">remember</text>
+</svg>

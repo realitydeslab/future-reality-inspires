@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Four fields of design: commercial, responsible, experimental and discursive</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <circle class="fa" cx="295" cy="160" r="115"/><circle class="sa" cx="295" cy="160" r="115"/>
+  <circle class="fc" cx="505" cy="160" r="115"/><circle class="sc" cx="505" cy="160" r="115"/>
+  <circle class="fd" cx="295" cy="340" r="115"/><circle class="sd" cx="295" cy="340" r="115"/>
+  <circle class="fb" cx="505" cy="340" r="115"/><circle class="sb" cx="505" cy="340" r="115"/>
+  <text x="275" y="122" text-anchor="middle" class="t-a" data-en="Commercial" data-zh="商业设计">Commercial</text>
+  <text x="275" y="142" text-anchor="middle" class="t-s" data-en="to make money" data-zh="为了赚钱">to make money</text>
+  <text x="520" y="122" text-anchor="middle" class="t-c" data-en="Responsible" data-zh="责任设计">Responsible</text>
+  <text x="520" y="142" text-anchor="middle" class="t-s" data-en="to help those in need" data-zh="为了帮助有需要的人">to help those in need</text>
+  <text x="275" y="374" text-anchor="middle" class="t-d" data-en="Experimental" data-zh="实验设计">Experimental</text>
+  <text x="275" y="394" text-anchor="middle" class="t-s" data-en="to explore" data-zh="为了探索">to explore</text>
+  <text x="525" y="364" text-anchor="middle" class="t-b" data-en="Discursive" data-zh="话语设计">Discursive</text>
+  <text x="525" y="384" text-anchor="middle" class="t-s" data-en="to express ideas" data-zh="为了表达观念">to express ideas</text>
+  <text x="525" y="404" text-anchor="middle" class="t-s" data-en="critical, speculative," data-zh="批判、思辨、">critical, speculative,</text>
+  <text x="525" y="420" text-anchor="middle" class="t-s" data-en="alternative things" data-zh="另类之物">alternative things</text>
+  <text x="400" y="256" text-anchor="middle" class="t-h" data-en="why?" data-zh="为何？">why?</text>
+  <text x="24" y="474" text-anchor="start" class="t-s" data-en="four fields, sorted by primary intention; they overlap" data-zh="按首要意图划分的四个领域，彼此重叠">four fields, sorted by primary intention; they overlap</text>
+  <text x="776" y="474" text-anchor="end" class="t-s" data-en="after Tharp &amp; Tharp 2009, 2018" data-zh="据 Tharp 夫妇（2009、2018）绘制">after Tharp &amp; Tharp 2009, 2018</text>
+</svg>

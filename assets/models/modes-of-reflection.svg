@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Five modes of reflection in design futuring</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="ln-soft" d="M400 250L400 120M400 250L572 214M400 250L560 380M400 250L240 380M400 250L240 216"/>
+  <circle class="f0" cx="400" cy="250" r="64"/><circle class="ln" cx="400" cy="250" r="64"/>
+  <text x="400" y="245" text-anchor="middle" data-en="a design" data-zh="一个设计">a design</text>
+  <text x="400" y="265" text-anchor="middle" data-en="futuring project" data-zh="造未来项目">futuring project</text>
+  <text x="400" y="74" text-anchor="middle" class="t-h" data-en="1 Formgiving" data-zh="1 设计赋形">1 Formgiving</text>
+  <text x="400" y="96" text-anchor="middle" class="t-s" data-en="how do form and material" data-zh="形式与材料打开了、">how do form and material</text>
+  <text x="400" y="112" text-anchor="middle" class="t-s" data-en="open or close futures?" data-zh="又关闭了哪些未来？">open or close futures?</text>
+  <text x="640" y="176" text-anchor="middle" class="t-h" data-en="2 Temporality" data-zh="2 时间性">2 Temporality</text>
+  <text x="640" y="198" text-anchor="middle" class="t-s" data-en="which notion of time" data-zh="项目用的是">which notion of time</text>
+  <text x="640" y="214" text-anchor="middle" class="t-s" data-en="does it use, and why?" data-zh="哪一种时间观？">does it use, and why?</text>
+  <text x="570" y="420" text-anchor="middle" class="t-h" data-en="3 Positionality" data-zh="3 立场">3 Positionality</text>
+  <text x="570" y="442" text-anchor="middle" class="t-s" data-en="whose futures count," data-zh="谁的未来算数，">whose futures count,</text>
+  <text x="570" y="458" text-anchor="middle" class="t-s" data-en="and who decided?" data-zh="由谁决定？">and who decided?</text>
+  <text x="230" y="420" text-anchor="middle" class="t-h" data-en="4 Real-world engagement" data-zh="4 与现实世界的接触">4 Real-world engagement</text>
+  <text x="230" y="442" text-anchor="middle" class="t-s" data-en="who meets the work," data-zh="谁接触到作品，">who meets the work,</text>
+  <text x="230" y="458" text-anchor="middle" class="t-s" data-en="and who gains from it?" data-zh="谁从中获益？">and who gains from it?</text>
+  <text x="160" y="176" text-anchor="middle" class="t-h" data-en="5 Knowledge production" data-zh="5 知识生产">5 Knowledge production</text>
+  <text x="160" y="198" text-anchor="middle" class="t-s" data-en="what does the project" data-zh="这个项目让我们">what does the project</text>
+  <text x="160" y="214" text-anchor="middle" class="t-s" data-en="let us know?" data-zh="知道了什么？">let us know?</text>
+  <text x="776" y="40" text-anchor="end" class="t-s" data-en="after Kozubaev et al. 2020" data-zh="据 Kozubaev 等（2020）绘制">after Kozubaev et al. 2020</text>
+</svg>

@@ -2,7 +2,7 @@
 
 一份关于未来设计的双语综述，由 Reality Design Lab 整理：未来学与前瞻、预期与期望、思辨与批判设计、设计虚构、经验性与参与式未来、科幻理论与经典作品、银幕上的科幻、各种未来主义（非洲未来主义、原住民未来主义、中华未来主义、太阳朋克；加速主义仅作描述、不作背书）、关于时间与失落未来的理论、科幻原型与作为研究方法的科幻，以及 AI 叙事、预测与超信。每个领域都有简史。条目均对照来源（Crossref、arXiv、Open Library、维基百科/维基数据或作品自己的页面）核实，少数无法核实的已标明；本站不托管任何全文。
 
-https://future.reality.design · 2026-12-18 · 2846 项 · 54 个团队与人物
+https://future.reality.design · 2026-12-21 · 3164 项 · 80 个团队与人物
 
 ## AI 助手应如何使用这个文件
 
@@ -15,9 +15,31 @@ https://future.reality.design · 2026-12-18 · 2846 项 · 54 个团队与人物
 
 未来如何变成可以研究、可以设计的对象：从预言与占卜，经由“进步”的观念，到最早的未来学者，以及讲述这段历史的史学家。
 
+**简史.** “未来的历史”有两条线索：人们如何思考将来之事，以及史学家如何研究这种思考。第一条线索从神谕与启示录出发，经奥古斯丁、伊本·赫勒敦与诺查丹玛斯，到帕斯卡、格朗特与伯努利的概率论。约 1750 年，杜尔哥与孔多塞把未来变成由进步塑造的开放时间；马尔萨斯、孔德与马克思又为它确立法则与极限。1902 年威尔斯呼吁建立关于未来的科学，1940 年代 Ossip Flechtheim 将其命名为未来学。第二条线索始于 J. B. Bury 的《进步的观念》（1920）与 I. F. Clarke 对未来小说的研究（1966、1979）。科塞雷克（1979）与 Hölscher（1999）把现代意义上的未来定在十八世纪晚期。自 2012 年《美国历史评论》专题论坛以来，Jenny Andersson、Elke Seefried、Eglė Rindzevičiūtė 等史学家把冷战未来学写进了世界史。
+
 ### 预言、占卜与末世论（1750 年以前）
 
 神谕、历书、启示录与循环史观：被注定、被启示或周而复始的未来。
+
+#### Artemidorus' Oneirocritica: Text, Translation, and Commentary — Artemidorus of Daldis (tr. Daniel E. Harris-McCoy) (2012)
+- 类型: 书 · 出处: Oxford University Press
+- 核心想法: 唯一传世的希腊罗马解梦书（公元二世纪）：五卷，把梦读作对将来的预示，材料来自作者亲自收集的案例；年份取 2012 年英译本。
+- 页面: https://en.wikipedia.org/wiki/Oneirocritica
+
+#### Abū Maʿšar on Historical Astrology: The Book of Religions and Dynasties (On the Great Conjunctions) — Abū Maʿshar al-Balkhī (ed. and tr. Keiji Yamamoto and Charles Burnett) (2000)
+- 类型: 书 · 出处: Brill, Leiden (2 vols.)
+- 核心想法: 九世纪论著的校勘本与英译：以土星—木星会合的周期来推定宗教与王朝的兴衰。
+- 页面: https://web.archive.org/web/20250706040620/https://brill.com/display/title/2134
+
+#### Tetrabiblos — Claudius Ptolemy (tr. F. E. Robbins) (1940)
+- 类型: 书 · 出处: Loeb Classical Library 435, Harvard University Press
+- 核心想法: 托勒密作于公元二世纪、成书于《至大论》之后的占星著作，主张星辰的影响只能以或然的方式得知，并分述对国家与对个人的预测；年份取 Loeb 英译本。
+- 页面: https://web.archive.org/web/20250526054151/https://www.loebclassics.com/view/LCL435/1940/volume.xml
+
+#### The Book of Chilam Balam of Chumayel — Ralph L. Roys (tr.) (1933)
+- 类型: 书 · 出处: Carnegie Institution of Washington, Publication 438 · 视角: 原住民, 去殖民与非西方
+- 核心想法: 1782 年抄成的尤卡坦玛雅文书，历史与预言按卡吞（约二十年一周期，其事被认为会周而复始）编排；年份取 Roys 英译本。
+- 页面: https://www.sacred-texts.com/nam/maya/cbc/index.htm
 
 #### De Divinatione (On Divination) — Marcus Tullius Cicero (tr. W. A. Falconer) (1923)
 - 类型: 书 · 出处: Loeb Classical Library 154, Harvard University Press · 尚未与来源页面核对
@@ -62,7 +84,13 @@ https://future.reality.design · 2026-12-18 · 2846 项 · 54 个团队与人物
 #### Natural and Political Observations Made upon the Bills of Mortality — John Graunt (1662)
 - 类型: 书 · 出处: London
 - 核心想法: Graunt 统计伦敦每周的葬礼与洗礼来估算人口与风险：统计学由此开端，未来开始从数字中读出。
+- 内容: Graunt 把瘟疫年代以来教区记录的死亡名单整理成表格，估算伦敦人口，并发现了男婴多于女婴之类的稳定比例。人口学、精算学与统计预测都源自这本小册子。
 - 页面: https://openlibrary.org/works/OL7013552W
+
+#### Christian Astrology — William Lilly (1647)
+- 类型: 书 · 出处: John Partridge and Humphrey Blunden, London
+- 核心想法: 第一部完整的英文占星手册，主要讲卜卦占星：为提问的那一刻起盘，以此回答问题。
+- 页面: https://en.wikipedia.org/wiki/William_Lilly
 
 #### The Prophesie of Mother Shipton — Mother Shipton (attributed) (1641)
 - 类型: 书 · 出处: London
@@ -112,7 +140,7 @@ https://future.reality.design · 2026-12-18 · 2846 项 · 54 个团队与人物
 
 #### What May Happen in the Next Hundred Years — John Elfreth Watkins Jr. (1900)
 - 类型: 文章与报告 · 出处: Ladies' Home Journal, December 1900
-- 核心想法: 一位工程师为杂志访问专家，预言了移动电话、远程彩色照片与成品餐等，其中不少后来成真。
+- 核心想法: 一位工程师为女性杂志所作的预测：遍布全球的无线电话、从任何距离电传的彩色照片、在店里买现成的熟食。
 - 页面: https://web.archive.org/web/20260720033029/http://yorktownhistory.org/wp-content/archives/homepages/1900_predictions.htm
 
 #### The Future of War in Its Technical, Economic and Political Relations — Jan Gotlib Bloch (1898)
@@ -122,12 +150,12 @@ https://future.reality.design · 2026-12-18 · 2846 项 · 54 个团队与人物
 
 #### Dans cent ans — Charles Richet (1892)
 - 类型: 书 · 出处: Paul Ollendorff, Paris
-- 核心想法: 这位生理学家（后获诺贝尔奖）推算一百年后的人口、能源与列强格局，是科学家的预测而非传奇小说。
+- 核心想法: 生理学家 Charles Richet（后获诺贝尔奖）展望一百年之后，这是一位科学家的预测文章而非传奇小说。
 - 页面: https://openlibrary.org/works/OL36962919W
 
 #### 雪中梅 (Setchūbai, Plum Blossoms in Snow) — 末広鉄腸 (Suehiro Tetchō) (1886)
 - 类型: 小说 · 出处: Hakubunsha, Tokyo
-- 核心想法: 明治政治小说，开篇设在一个庆祝立宪议会的未来日本，再回头讲这个未来如何得来。
+- 核心想法: 明治政治小说，开篇于 2040 年（明治 173 年）的东京，两人发现旧书，书中讲述他们的当下如何得来。
 - 页面: https://en.wikipedia.org/wiki/Setch%C5%ABbai
 
 #### Le Vingtième Siècle — Albert Robida (1883)
@@ -175,12 +203,13 @@ https://future.reality.design · 2026-12-18 · 2846 项 · 54 个团队与人物
 
 #### Le Roman de l'avenir — Félix Bodin (1834)
 - 类型: 小说 · 出处: Lecointe et Pougin, Paris
-- 核心想法: Bodin 的《未来小说》（1834）附有一篇序言，主张一种以未来为背景的新文学体裁；史家称之为未来小说的第一份理论。
+- 核心想法: Bodin 的《未来小说》（1834）附有一篇序言，主张以未来为背景的虚构是一种新的文学体裁。
 - 页面: https://openlibrary.org/works/OL11681446W
 
 #### Cours de philosophie positive — Auguste Comte (1830)
 - 类型: 书 · 出处: Bachelier, Paris · 尚未与来源页面核对
 - 核心想法: 孔德的六卷本（1830–42）以“三阶段法则”奠定社会学，许诺一门为了预见而认识的科学：savoir pour prévoir。
+- 内容: 孔德把各门科学排成以社会学为顶点的等级，并认为每一门知识都经历神学、形而上学与实证三个阶段。它对社会预测的许诺激励了规划者，也受到后来未来学者的批评。
 
 #### Essai philosophique sur les probabilités — Pierre-Simon Laplace (1814)
 - 类型: 书 · 出处: Courcier, Paris · 关键概念: 拉普拉斯妖 · 尚未与来源页面核对
@@ -213,7 +242,7 @@ https://future.reality.design · 2026-12-18 · 2846 项 · 54 个团队与人物
 - 页面: https://en.wikipedia.org/wiki/Idea_for_a_Universal_History_with_a_Cosmopolitan_Purpose
 
 #### Tableau philosophique des progrès successifs de l'esprit humain — Anne Robert Jacques Turgot (1750)
-- 类型: 文章与报告 · 出处: Discourse at the Sorbonne, 11 December 1750
+- 类型: 文章与报告 · 出处: Discourse at the Sorbonne, 1750
 - 核心想法: 杜尔哥 1750 年在索邦的演说，描述人类历经错误与挫折、逐阶段走向更完善：进步成为历史的法则。
 
 ### 早期未来学与规划（1900–1945）
@@ -222,7 +251,8 @@ Wells 呼吁建立关于未来的科学；五年计划、技术统治论、“�
 
 #### Teaching the Future: A Contribution to the Intellectual Renaissance of Our Time — Ossip K. Flechtheim (1945)
 - 类型: 论文 · 状态: 同行评审 · 出处: Journal of Higher Education 16(9) · 关键概念: 未来学
-- 核心想法: Flechtheim 提议大学把未来作为一门课程来教，并使用他 1943 年创造的名称：未来学（futurology）。
+- 核心想法: Flechtheim 提议大学把未来作为一门课程来教，并把这门新科学称为未来学（futurology）。
+- 内容: 流亡美国的德国学者 Flechtheim 主张，未来应当像历史一样被系统研究、被讲授。未来研究作为学术领域的历史，通常从这篇文章讲起。
 - 论文: https://doi.org/10.1080/00221546.1945.11774322 (Journal of Higher Education 16(9)) doi:10.1080/00221546.1945.11774322
 
 #### The Garrison State — Harold D. Lasswell (1941)
@@ -237,12 +267,12 @@ Wells 呼吁建立关于未来的科学；五年计划、技术统治论、“�
 
 #### Technological Trends and National Policy — National Resources Committee (William F. Ogburn, chair of subcommittee) (1937)
 - 类型: 书 · 出处: US Government Printing Office, Washington · 视角: 政策与政府
-- 核心想法: 第一份政府技术预测研究，收有 Gilfillan 关于预测发明的章节；它漏掉了喷气发动机、核能与雷达。
+- 核心想法: 美国政府关于未来技术之社会影响的报告，收有 Gilfillan 论如何预测发明的章节。
 - 页面: https://openlibrary.org/works/OL6556913W
 
 #### The Sociology of Invention — S. Colum Gilfillan (1935)
 - 类型: 书 · 出处: Follett, Chicago
-- 核心想法: Gilfillan 认为发明来自许多小步积累，因此可以预测；他 1937 年列出的“将来的发明”大多应验。
+- 核心想法: Gilfillan 认为发明来自众人许多小步的积累，因此可以研究、可以预测。
 - 页面: https://openlibrary.org/works/OL123368W
 
 #### A Study of History — Arnold J. Toynbee (1934)
@@ -260,17 +290,18 @@ Wells 呼吁建立关于未来的科学；五年计划、技术统治论、“�
 
 #### Fifty Years Hence — Winston Churchill (1931)
 - 类型: 文章与报告 · 出处: Strand Magazine; Maclean's
-- 核心想法: 丘吉尔预言了核能、培育肉与电视，并警告道德进步落后于技术进步。
+- 核心想法: 丘吉尔的杂志文章预言了核能、无线电话与电视，把 1931 年的科学外推到五十年之后。
 - 页面: https://www.nationalchurchillmuseum.org/fifty-years-hence.html
 
 #### Economic Possibilities for our Grandchildren — John Maynard Keynes (1930)
 - 类型: 文章与报告 · 出处: The Nation and Athenaeum; Essays in Persuasion (1931) · 尚未与来源页面核对
 - 核心想法: 大萧条中，凯恩斯预言一百年的复利增长将解决“经济问题”，让孙辈每周只需工作十五小时。
+- 内容: 凯恩斯论证，复利与技术进步将使生活水平在一百年内提高四到八倍，人们要学的将是如何度过闲暇。这是二十世纪被引用最多的经济预测，一半对，一半错。
 - 页面: http://www.econ.yale.edu/smith/econ116a/keynes1.pdf
 
 #### The World in 2030 A.D. — Frederick Edwin Smith, 1st Earl of Birkenhead (1930)
 - 类型: 书 · 出处: Hodder & Stoughton, London
-- 核心想法: 一位保守党政治家对百年之后的预测：人造食品、体外生殖与空中战争。
+- 核心想法: 一位保守党政治家兼律师展望百年之后 2030 年的世界，是两次大战之间通俗预测书之一。
 - 页面: https://openlibrary.org/works/OL3367972W
 
 #### The World, the Flesh and the Devil: An Enquiry into the Future of the Three Enemies of the Rational Soul — J. D. Bernal (1929)
@@ -279,12 +310,12 @@ Wells 呼吁建立关于未来的科学；五年计划、技术统治论、“�
 
 #### The Future — Archibald Montgomery Low (1925)
 - 类型: 书 · 出处: International Press, New York
-- 核心想法: 工程师兼发明家 Low“教授”的通俗预测书，预言了电视、英吉利海峡隧道与按钮式住宅。
+- 核心想法: 工程师兼发明家 A. M. Low 的通俗预测书，他是两次大战之间的技术“先知”之一。
 - 页面: https://openlibrary.org/works/OL1156715W
 
 #### Большие циклы конъюнктуры (The Long Waves in Economic Life) — Nikolai Kondratiev (1925)
 - 类型: 论文 · 出处: Voprosy kon'iunktury 1 · 关键概念: 康德拉季耶夫长波
-- 核心想法: 康德拉季耶夫发现资本主义经济中约半个世纪的繁荣与萧条周期；这一理论让他在斯大林时期丧命，又在 1970 年代的预测中复活。
+- 核心想法: 康德拉季耶夫发现资本主义经济中约半个世纪的周期；他后来在斯大林大清洗中被枪决，长波理论又在 1970 年代的预测中复活。
 - 页面: https://en.wikipedia.org/wiki/Kondratiev_wave
 
 #### Icarus; or, The Future of Science — Bertrand Russell (1924)
@@ -305,10 +336,11 @@ Wells 呼吁建立关于未来的科学；五年计划、技术统治论、“�
 #### GOELRO Plan — State Commission for the Electrification of Russia (Gleb Krzhizhanovsky, chair) (1920)
 - 类型: 法律与政策 · 出处: Soviet Russia · 视角: 政策与政府 · 尚未与来源页面核对
 - 核心想法: 1920 年批准的苏俄电气化计划，期限十至十五年：第一份为整个国家规划未来的国家计划，也是五年计划的原型。
+- 内容: GOELRO 由 Krzhizhanovsky 领导的工程师委员会起草，分地区设定电站与工业的目标。这是第一次以固定期限规划整个国家的发展，也是国家计委五年计划的原型。
 
 #### The International Development of China — Sun Yat-sen (孙中山) (1920)
 - 类型: 书 · 出处: Commercial Press, Shanghai; G. P. Putnam's Sons, New York (1922) · 视角: 中文世界的未来, 政策与政府 · 尚未与来源页面核对
-- 核心想法: 孙中山为中国工业未来所拟的《实业计划》：十万英里铁路、北方、东方与南方大港，以及长江三峡的水坝。
+- 核心想法: 孙中山为中国工业未来所拟的《实业计划》，规划全国铁路、大港与长江整治，一战后写给外国投资者。
 
 #### Der Untergang des Abendlandes (The Decline of the West) — Oswald Spengler (1918)
 - 类型: 书 · 出处: Braumüller, Vienna · 尚未与来源页面核对
@@ -360,6 +392,13 @@ Wells 呼吁建立关于未来的科学；五年计划、技术统治论、“�
 #### A History of the Future: Prophets of Progress from H. G. Wells to Isaac Asimov — Peter J. Bowler (2017)
 - 类型: 书 · 出处: Cambridge University Press · 尚未与来源页面核对
 - 核心想法: Bowler 比较 1900 至 1970 年间科学家、工程师与科幻作家对技术的期待，看谁说中了什么。
+- 内容: Bowler 比较二十世纪前三分之二时间里科学家、工程师与作家对交通、能源、战争与社会的预测，说明对技术的乐观与悲观如何交替出现。
+
+#### Books of Fate and Popular Culture in Early China: The Daybook Manuscripts of the Warring States, Qin, and Han — Donald Harper and Marc Kalinowski (eds.) (2017)
+- 类型: 书 · 出处: Brill, Leiden · 视角: 中文世界的未来
+- 核心想法: 对出土日书的研究：官吏与百姓用来择吉避凶的日子表，也是中国历书的前身。
+- 论文: https://doi.org/10.1163/9789004349315 (Brill, Leiden) doi:10.1163/9789004349315
+- 页面: https://ci.nii.ac.jp/ncid/BB2493002X
 
 #### Looking Forward: Prediction and Uncertainty in Modern America — Jamie L. Pietruska (2017)
 - 类型: 书 · 出处: University of Chicago Press · 尚未与来源页面核对
@@ -368,6 +407,7 @@ Wells 呼吁建立关于未来的科学；五年计划、技术统治论、“�
 #### The Power of Systems: How Policy Sciences Opened Up the Cold War World — Eglė Rindzevičiūtė (2016)
 - 类型: 书 · 出处: Cornell University Press, Ithaca · 尚未与来源页面核对
 - 核心想法: 系统分析与未来研究如何经由 IIASA 与苏联科学家穿越铁幕，并改变了苏联的治理。
+- 内容: Rindzevičiūtė 说明系统分析如何经由维也纳附近的国际应用系统分析研究所在东西方之间流动，苏联科学家又如何借此把预测与全球建模引入苏联治理。
 
 #### Tense Future: Modernism, Total War, Encyclopedic Form — Paul K. Saint-Amour (2015)
 - 类型: 书 · 出处: Oxford University Press, New York · 尚未与来源页面核对
@@ -380,10 +420,16 @@ Wells 呼吁建立关于未来的科学；五年计划、技术统治论、“�
 #### Zukünfte: Aufstieg und Krise der Zukunftsforschung 1945–1980 — Elke Seefried (2015)
 - 类型: 书 · 出处: De Gruyter Oldenbourg, Berlin · 尚未与来源页面核对
 - 核心想法: Seefried 书写西德与跨国未来研究的历史，从冷战时期的乐观一直到 1970 年代的危机。
+- 内容: Seefried 追溯西德与国际未来研究的三种取向：规范的、批判解放的与经验实证的，从 1945 年后的兴起写到 1970 年代的危机。此书是该领域的德语标准史著。
 
 #### Fortune Tellers: The Story of America's First Economic Forecasters — Walter A. Friedman (2014)
 - 类型: 书 · 出处: Princeton University Press · 尚未与来源页面核对
 - 核心想法: Roger Babson、Irving Fisher 等人在 1929 年前兜售商业周期预测，却没能预见大崩盘的故事。
+
+#### Divination and Prediction in Early China and Ancient Greece — Lisa Raphals (2013)
+- 类型: 书 · 出处: Cambridge University Press · 视角: 中文世界的未来
+- 核心想法: 比较早期中国与古希腊如何施行占卜、将其制度化并加以批评，把占卜当作一种预测来研究。
+- 页面: https://search.worldcat.org/title/Divination-and-prediction-in-early-China-and-ancient-Greece/oclc/814951912
 
 #### Cartographies of Time: A History of the Timeline — Daniel Rosenberg, Anthony Grafton (2010)
 - 类型: 书 · 出处: Princeton Architectural Press, New York · 尚未与来源页面核对
@@ -397,9 +443,19 @@ Wells 呼吁建立关于未来的科学；五年计划、技术统治论、“�
 - 类型: 书 · 出处: University of Texas Press, Austin · 尚未与来源页面核对
 - 核心想法: 按年代梳理二十世纪美国人如何想象未来，从世界博览会一直到千禧年。
 
+#### Ancient Greek Divination — Sarah Iles Johnston (2008)
+- 类型: 书 · 出处: Wiley-Blackwell, Malden, MA
+- 核心想法: 希腊神谕、预言者与占卜技术的导论：从德尔斐、多多纳到游走的占卜者与魔法纸草。
+- 页面: https://bmcr.brynmawr.edu/?p=26924
+
 #### Die Zukunft der Weimarer Republik: Krisen und Zukunftsaneignungen in Deutschland 1918–1933 — Rüdiger Graf (2008)
 - 类型: 书 · 出处: Oldenbourg, Munich · 尚未与来源页面核对
 - 核心想法: Graf 指出魏玛德国人并非活在阴郁之中：“危机”话语是一种争夺尚可决定的开放未来的方式。
+
+#### Fathoming the Cosmos and Ordering the World: The Yijing (I Ching, or Classic of Changes) and Its Evolution in China — Richard J. Smith (2008)
+- 类型: 书 · 出处: University of Virginia Press, Charlottesville · 视角: 中文世界的未来
+- 核心想法: 《易经》从周代占卜手册变为宇宙论经典的历史，以及中国的占者与学者三千年来如何使用它。
+- 页面: https://www.upress.virginia.edu/title/2188
 
 #### History and Future: Using Historical Thinking to Imagine the Future — David J. Staley (2007)
 - 类型: 书 · 出处: Lexington Books, Lanham · 尚未与来源页面核对
@@ -412,18 +468,30 @@ Wells 呼吁建立关于未来的科学；五年计划、技术统治论、“�
 #### The Worlds of Herman Kahn: The Intuitive Science of Thermonuclear War — Sharon Ghamari-Tabrizi (2005)
 - 类型: 书 · 出处: Harvard University Press, Cambridge, MA · 尚未与来源页面核对
 - 核心想法: Herman Kahn 与兰德公司兵棋推演的文化史：情景与想象如何变成一门核战争科学。
+- 内容: Ghamari-Tabrizi 重建了兰德公司兵棋推演者的文化与 Kahn 的核战争讲座，说明情景、游戏与黑色幽默如何成为思考不可想象之未来的工具。
 
 #### Stranded in the Present: Modern Time and the Melancholy of History — Peter Fritzsche (2004)
 - 类型: 书 · 出处: Harvard University Press, Cambridge, MA · 尚未与来源页面核对
 - 核心想法: 法国大革命之后，欧洲人感到与过去断裂；Fritzsche 说明这一断裂如何让历史与未来重新敞开。
 
+#### The Heavenly Writing: Divination, Horoscopy, and Astronomy in Mesopotamian Culture — Francesca Rochberg (2004)
+- 类型: 书 · 出处: Cambridge University Press
+- 核心想法: Rochberg 认为美索不达米亚的天象征兆、星占与数理天文学是同一项学术事业：解读并预测天空。
+- 页面: https://bmcr.brynmawr.edu/?p=24478
+
 #### Mandarins of the Future: Modernization Theory in Cold War America — Nils Gilman (2003)
 - 类型: 书 · 出处: Johns Hopkins University Press, Baltimore · 尚未与来源页面核对
 - 核心想法: Gilman 书写的现代化理论史：一群自称知道每个国家都将走向同一未来的美国社会科学家。
+- 内容: Gilman 追踪 Talcott Parsons、Walt Rostow 等人，他们认为每个社会都会经过相同阶段走向美国式的现代性。此书说明一种预测如何变成外交政策。
 
 #### Rationalizing Capitalist Democracy: The Cold War Origins of Rational Choice Liberalism — S. M. Amadae (2003)
 - 类型: 书 · 出处: University of Chicago Press · 尚未与来源页面核对
 - 核心想法: 兰德公司的博弈论与决策科学，如何变成一套关于民主与市场的理性选择理论。
+
+#### Skywatchers — Anthony F. Aveni (2001)
+- 类型: 书 · 出处: University of Texas Press, Austin · 视角: 原住民
+- 核心想法: Aveni 对中美洲天文与历法研究的修订版，涵盖 260 日历、长纪历与德累斯顿抄本中的天文表。
+- 页面: https://search.worldcat.org/title/Skywatchers/oclc/45195586
 
 #### Dreamworld and Catastrophe: The Passing of Mass Utopia in East and West — Susan Buck-Morss (2000)
 - 类型: 书 · 出处: MIT Press, Cambridge, MA · 尚未与来源页面核对
@@ -438,9 +506,49 @@ Wells 呼吁建立关于未来的科学；五年计划、技术统治论、“�
 - 类型: 书 · 出处: State University of New York Press, Albany · 尚未与来源页面核对
 - 核心想法: 一位哲学家对预测能知与不能知之事的论述，并附有从神谕到专家判断的预测方法史。
 
+#### From Astral Omens to Astrology: From Babylon to Bīkāner — David Pingree (1997)
+- 类型: 书 · 出处: Istituto Italiano per l'Africa e l'Oriente, Rome
+- 核心想法: Pingree 追溯巴比伦天象征兆如何进入希腊的星盘占星术，再传入印度、伊朗与伊斯兰世界。
+- 页面: https://search.worldcat.org/search?q=From+Astral+Omens+to+Astrology+Pingree
+
+#### Virtual History: Alternatives and Counterfactuals — Niall Ferguson (ed.) (1997)
+- 类型: 书 · 出处: Picador, London
+- 核心想法: 历史学家各写一章反事实（没有英国内战、德国 1940 年获胜等），以偶然性反驳决定论。
+- 页面: https://openlibrary.org/works/OL792940W
+
+#### Counterfactual Thought Experiments in World Politics: Logical, Methodological, and Psychological Perspectives — Philip E. Tetlock, Aaron Belkin (eds.) (1996)
+- 类型: 书 · 出处: Princeton University Press · 视角: 政策与政府
+- 核心想法: 指出关于历史的因果论断都依赖反事实，并提出区分可信与不可信反事实的标准。
+- 页面: https://press.princeton.edu/books/paperback/9780691027913/counterfactual-thought-experiments-in-world-politics
+
 #### Histoire de l'avenir: des prophètes à la prospective — Georges Minois (1996)
 - 类型: 书 · 出处: Fayard, Paris · 尚未与来源页面核对
 - 核心想法: Minois 的预言长史从神谕与占星一直写到未来学，结论是预测更多地说明了它所处的时代。
+
+#### Ancient Astrology — Tamsyn Barton (1994)
+- 类型: 书 · 出处: Routledge, London
+- 核心想法: 从巴比伦到希腊化与罗马世界的占星术简史，关注其政治用途与批评者。
+- 页面: https://www.routledge.com/Ancient-Astrology/Barton/p/book/9780415110297
+
+#### Divination, Mythology and Monarchy in Han China — Michael Loewe (1994)
+- 类型: 书 · 出处: Cambridge University Press · 视角: 中文世界的未来
+- 核心想法: 论汉代国家如何借占卜、征兆与五行循环来确立并制约皇权的论文集。
+- 页面: https://wellcomecollection.org/works/p28bqafu
+
+#### Rubbish! The Archaeology of Garbage — William Rathje, Cullen Murphy (1992)
+- 类型: 书 · 出处: HarperCollins, New York · 视角: 气候与生态
+- 核心想法: 垃圾计划二十年：挖掘填埋场，看一个社会实际扔掉了什么，对照人们自称消费了什么。
+- 页面: https://openlibrary.org/works/OL4126304W
+
+#### Fortune-tellers and Philosophers: Divination in Traditional Chinese Society — Richard J. Smith (1991)
+- 类型: 书 · 出处: Westview Press, Boulder · 视角: 中文世界的未来
+- 核心想法: 清代中国占卜的全面考察：从官方历书、《易经》到算命、相术、风水与求签，以及从事这些术数的人。
+- 页面: https://www.routledge.com/Fortune-tellers-and-Philosophers-Divination-In-Traditional-Chinese-Society/Smith/p/book/9780367159801
+
+#### Once Upon a Future Time: Studies in a Buddhist Prophecy of Decline — Jan Nattier (1991)
+- 类型: 书 · 出处: Asian Humanities Press, Berkeley
+- 核心想法: 研究佛教关于正法衰亡的预言，以及各地如何推算衰亡的时间表（包括末法）。
+- 页面: https://ci.nii.ac.jp/ncid/BA21258475
 
 #### The Next Three Futures: Paradigms of Things to Come — W. Warren Wagar (1991)
 - 类型: 书 · 出处: Praeger, New York · 尚未与来源页面核对
@@ -452,15 +560,21 @@ Wells 呼吁建立关于未来的科学；五年计划、技术统治论、“�
 
 #### Beyond Computopia: Information, Automation and Democracy in Japan — Tessa Morris-Suzuki (1988)
 - 类型: 书 · 出处: Kegan Paul International, London · 尚未与来源页面核对
-- 核心想法: 对 1960 年代以来日本“信息社会”未来学的历史考察与批评，从增田米二的规划到国家的“电脑乌托邦”。
+- 核心想法: 对 1960 年代以来日本“信息社会”愿景的历史考察与批评，也批评规划者许诺的“电脑乌托邦”。
 
 #### Origins of Futuristic Fiction — Paul K. Alkon (1987)
 - 类型: 书 · 出处: University of Georgia Press, Athens · 尚未与来源页面核对
 - 核心想法: Alkon 指出以未来为背景的小说是现代的发明，直到十七、十八世纪才随 Madden、Mercier 与 Grainville 出现。
+- 内容: Alkon 细读 Madden、Mercier、Grainville 与 Bodin，说明以未来为背景的故事何时、如何成为可能。此书确立了科幻前史作为研究领域。
 
 #### Histoire des futurs: les figures de l'avenir de saint Augustin au XXIe siècle — Bernard Cazes (1986)
 - 类型: 书 · 出处: Seghers, Paris · 尚未与来源页面核对
 - 核心想法: 一位法国规划官员书写的未来图像史，从奥古斯丁到现代“展望”（prospective），出自预测行业内部。
+
+#### Thinking in Time: The Uses of History for Decision Makers — Richard E. Neustadt, Ernest R. May (1986)
+- 类型: 书 · 出处: Free Press, New York · 视角: 政策与政府
+- 核心想法: 教官员检验自己随手搬来的历史类比，并在决策前把问题放进时间之流中看。
+- 页面: https://openlibrary.org/works/OL82669W
 
 #### The Culture of Time and Space, 1880–1918 — Stephen Kern (1983)
 - 类型: 书 · 出处: Harvard University Press, Cambridge, MA · 尚未与来源页面核对
@@ -469,22 +583,70 @@ Wells 呼吁建立关于未来的科学；五年计划、技术统治论、“�
 #### History of the Idea of Progress — Robert Nisbet (1980)
 - 类型: 书 · 出处: Basic Books, New York · 尚未与来源页面核对
 - 核心想法: Nisbet 反驳 Bury，认为进步观古已有之，源于基督教，而它的衰落正威胁着西方的自信。
+- 内容: Nisbet 把对进步的信念从希腊人与奥古斯丁一路追溯到二十世纪，认为它依赖宗教前提，并在结尾追问：失去这些前提，西方还能保有这一观念吗？
+
+#### Astrology and the Popular Press: English Almanacs 1500–1800 — Bernard Capp (1979)
+- 类型: 书 · 出处: Faber and Faber, London
+- 核心想法: 英国历书史：这种廉价的年度预测涵盖天气、健康与政治，是当时销量最大的世俗印刷品。
+- 页面: https://search.worldcat.org/search?q=Astrology+and+the+Popular+Press+English+Almanacs+Capp
 
 #### The Pattern of Expectation, 1644–2001 — I. F. Clarke (1979)
 - 类型: 书 · 出处: Jonathan Cape, London · 尚未与来源页面核对
 - 核心想法: 纵览三个世纪的预言、乌托邦与未来小说，把它们读作每个时代期待什么的记录。
+- 内容: Clarke 梳理了从十七世纪到太空时代欧美人如何想象未来，至今仍是覆盖面最广的未来书写通史。
+
+#### Sources of Shang History: The Oracle-Bone Inscriptions of Bronze Age China — David N. Keightley (1978)
+- 类型: 书 · 出处: University of California Press, Berkeley · 视角: 中文世界的未来
+- 核心想法: 关于商代甲骨的标准英文指南：甲骨如何整治、灼裂与刻辞，命辞、占辞与验辞如何释读。
+- 页面: https://ci.nii.ac.jp/ncid/BA55027870
+
+#### The Emergence of Probability — Ian Hacking (1975)
+- 类型: 书 · 出处: Cambridge University Press
+- 核心想法: Hacking 认为概率约在 1660 年前后从炼金、医学等解读征兆的“低等科学”中产生，征兆由此变成证据。
+- 页面: https://www.cambridge.org/core/books/emergence-of-probability/9852017A380C63DA30886D25B80336A7
 
 #### Good Tidings: The Belief in Progress from Darwin to Marcuse — W. Warren Wagar (1972)
 - 类型: 书 · 出处: Indiana University Press, Bloomington · 尚未与来源页面核对
 - 核心想法: Wagar 追踪进步信念在二十世纪的种种危机，从社会达尔文主义一直到新左派。
 
+#### Religion and the Decline of Magic — Keith Thomas (1971)
+- 类型: 书 · 出处: Weidenfeld & Nicolson, London
+- 核心想法: 十六、十七世纪英国人对占星、预言、巫术与魔法之信仰的社会史，以及这些信仰为何失势。
+- 页面: https://search.worldcat.org/title/139143
+
+#### Ifa Divination: Communication between Gods and Men in West Africa — William Bascom (1969)
+- 类型: 书 · 出处: Indiana University Press, Bloomington · 视角: 去殖民与非西方
+- 核心想法: 约鲁巴伊法占卜的经典研究：祭司如何抛掷得出 256 个卦象之一并诵读与之相连的诗句，附大量诗句译文。
+- 页面: https://muse.jhu.edu/book/3976
+
+#### The Influence of Prophecy in the Later Middle Ages: A Study in Joachimism — Marjorie Reeves (1969)
+- 类型: 书 · 出处: Clarendon Press, Oxford
+- 核心想法: Reeves 追溯约阿希姆的三时代论与历史解读如何在十三至十六世纪为修会、先知与君主所用。
+- 页面: https://libcat.library.tamu.edu/Record/in00000284719
+
 #### Voices Prophesying War, 1763–1984 — I. F. Clarke (1966)
 - 类型: 书 · 出处: Oxford University Press · 尚未与来源页面核对
 - 核心想法: Clarke 的未来战争小说史从 1763 年讲起，说明从《多尔金之战》开始，想象中的战争如何影响了真实的军备竞赛。
+- 内容: Clarke 读遍了数百部想象中的战争故事，从入侵恐慌到核末日。他指出未来战争小说是一种塑造舆论与政策的政治文类。
+
+#### Railroads and American Economic Growth: Essays in Econometric History — Robert William Fogel (1964)
+- 类型: 书 · 出处: Johns Hopkins Press
+- 核心想法: 为没有铁路的 1890 年美国经济建模，发现铁路的“社会节约”很小：把反事实算成数字。
+- 页面: https://openlibrary.org/works/OL3168181W
 
 #### The Pursuit of the Millennium — Norman Cohn (1957)
 - 类型: 书 · 出处: Secker & Warburg, London · 尚未与来源页面核对
 - 核心想法: Cohn 的中世纪千禧年运动史，把对即将到来的完美时代的期待与二十世纪的极权运动联系起来。
+
+#### Witchcraft, Oracles and Magic among the Azande — E. E. Evans-Pritchard (1937)
+- 类型: 书 · 出处: Clarendon Press, Oxford · 视角: 去殖民与非西方
+- 核心想法: 关于阿赞德人毒鸡神谕等神谕的民族志，论证占卜在其自身前提之内是自洽的。
+- 页面: https://en.wikipedia.org/wiki/Witchcraft,_Oracles_and_Magic_Among_the_Azande
+
+#### If It Had Happened Otherwise — J. C. Squire (ed.) (1931)
+- 类型: 书 · 出处: Longmans, Green & Co., London
+- 核心想法: 第一部反事实文集：历史学家与作家（包括丘吉尔）各自改动一个历史转折点。
+- 页面: https://openlibrary.org/works/OL1117940W
 
 #### The Idea of Progress: An Inquiry into Its Origin and Growth — J. B. Bury (1920)
 - 类型: 书 · 出处: Macmillan, London · 尚未与来源页面核对
@@ -494,6 +656,8 @@ Wells 呼吁建立关于未来的科学；五年计划、技术统治论、“�
 ## 未来的理论
 
 哲学与社会科学如何思考未来：时间与现代性、预期、期望与想象、风险与先发制人，以及“未来已经失落”的感受。
+
+**简史.** 把未来当作理论问题来思考，始于现代的时间哲学：Bergson 的“绵延”（1907）、Heidegger 的“向死而在”（1927）和 Husserl 的“前摄”（1928）。Benjamin 的历史天使（1940）与 Merton 的“自我实现的预言”（1948）表明，关于未来的图像会反过来作用于当下。1970 至 1980 年代，Luhmann 的“当下的未来”（1976）、Koselleck 的“期待视域”（1979）、Rosen 的“预期系统”（1985）和 Beck 的“风险社会”（1986）奠定了这一领域的核心概念。1990 至 2000 年代出现了期望社会学（van Lente 1993；Brown 与 Michael 2003）、关于前瞻与心理时间旅行的心理学，以及 9·11 之后对预防、先发制人、预媒介化与应急准备的研究。随后有 Jasanoff 与 Kim 的“社会技术想象”（2009）和 Beckert 的“虚构的预期”（2016）。与此并行的是“失落的未来”这一主题：从 Fukuyama 的“历史的终结”（1989）、Derrida 的“幽灵学”（1993）到 Fisher 的“资本主义现实主义”（2009）。如今，预期研究与未来素养把这些理论与实践连接起来。
 
 ### 时间、历史与现代性
 
@@ -519,6 +683,10 @@ Koselleck 的期待视域、Bloch 的“尚未”、当下的未来与未来的�
 #### The Future as Cultural Fact: Essays on the Global Condition — Arjun Appadurai (2013)
 - 类型: 书 · 出处: Verso · 视角: 去殖民与非西方 · 尚未与来源页面核对
 - 核心想法: 未来是一种文化事实，经由想象、预期与渴望而形成，而不只是经济计算的产物。
+
+#### The Future of Futures: The Time of Money in Financing and Society — Elena Esposito (2011)
+- 类型: 书 · 出处: Edward Elgar · 尚未与来源页面核对
+- 核心想法: 金融买卖的是未来本身；衍生品把他人的预期变成价格，从而改变它所定价的未来。
 
 #### Projects and Possibilities: Researching Futures in Action — Ann Mische (2009)
 - 类型: 论文 · 状态: 同行评审 · 出处: Sociological Forum 24(3)
@@ -673,6 +841,11 @@ Koselleck 的期待视域、Bloch 的“尚未”、当下的未来与未来的�
 - 核心想法: 大脑是一台预测机器，不断预期自己的输入，并通过行动让预测成真。
 - 论文: https://doi.org/10.1017/S0140525X12000477 (Behavioral and Brain Sciences 36(3)) doi:10.1017/S0140525X12000477
 
+#### Anticipatory Ethics for Emerging Technologies — Philip A. E. Brey (2012)
+- 类型: 论文 · 状态: 同行评审 · 出处: NanoEthics 6(1) · 关键概念: 预期性技术伦理
+- 核心想法: Brey 提出预期性技术伦理：在技术仍在形成时，结合前瞻，从技术、器物与应用三个层面做伦理分析。
+- 论文: https://doi.org/10.1007/s11569-012-0141-7 (NanoEthics 6(1)) doi:10.1007/s11569-012-0141-7
+
 #### Increasing saving behavior through age-progressed renderings of the future self — Hal E. Hershfield, Daniel G. Goldstein, William F. Sharpe, Jesse Fox, Leo Yeykelis, Laura L. Carstensen, Jeremy N. Bailenson (2011)
 - 类型: 论文 · 状态: 同行评审 · 出处: Journal of Marketing Research 48 · 视角: 人机交互研究 · 关键概念: 未来自我连续性
 - 核心想法: 在虚拟现实中看见变老后的自己，会让人为退休存更多的钱。
@@ -758,6 +931,11 @@ Koselleck 的期待视域、Bloch 的“尚未”、当下的未来与未来的�
 - 核心想法: Zimbardo 时间洞察力量表衡量人们在多大程度上偏向过去、现在或未来。
 - 论文: https://doi.org/10.1037/0022-3514.77.6.1271 (Journal of Personality and Social Psychology 77(6)) doi:10.1037/0022-3514.77.6.1271
 
+#### Counterfactual thinking — Neal J. Roese (1997)
+- 类型: 论文 · 状态: 同行评审 · 出处: Psychological Bulletin
+- 核心想法: 综述对过去的想象性替代的研究：上行反事实（“本可以更好”）会转化为下一次的计划。
+- 论文: https://doi.org/10.1037/0033-2909.121.1.133 (Psychological Bulletin) doi:10.1037/0033-2909.121.1.133
+
 #### Mental time travel and the evolution of the human mind — Thomas Suddendorf, Michael C. Corballis (1997)
 - 类型: 论文 · 出处: Genetic, Social, and General Psychology Monographs 123(2) · 关键概念: 心理时间旅行 · 尚未与来源页面核对
 - 核心想法: 人类能在心智中回到过去、前往未来；作者认为这把人与其他动物区分开来。
@@ -783,6 +961,11 @@ Koselleck 的期待视域、Bloch 的“尚未”、当下的未来与未来的�
 - 核心想法: Tulving 把情景记忆与“自知意识”联系起来：在主观时间（过去与未来）中意识到自己。
 - 论文: https://doi.org/10.1037/h0080017 (Canadian Psychology 26(1)) doi:10.1037/h0080017
 
+#### The simulation heuristic — Daniel Kahneman, Amos Tversky (1982)
+- 类型: 论文 · 状态: 同行评审 · 出处: Judgment under Uncertainty: Heuristics and Biases (Cambridge University Press)
+- 核心想法: 人们以能否轻易在脑中推演出通往某结果的情景，来判断它有多可能、多令人懊恼，包括对过去的“要是当初”。
+- 论文: https://doi.org/10.1017/CBO9780511809477.015 (Judgment under Uncertainty: Heuristics and Biases (Cambridge University Press)) doi:10.1017/CBO9780511809477.015
+
 ### 期望、承诺与炒作
 
 期望社会学、经济中的虚构预期、承诺式科学与炒作周期。
@@ -796,6 +979,10 @@ Koselleck 的期待视域、Bloch 的“尚未”、当下的未来与未来的�
 - 类型: 文章与报告 · 出处: STS News (Medium) · 关键概念: 批评式炒作 · 尚未与来源页面核对
 - 核心想法: 照单全收科技公司说法的批评者反而放大了炒作；Vinsel 称之为“批评式炒作”。
 - 页面: https://sts-news.medium.com/youre-doing-it-wrong-notes-on-criticism-and-technology-hype-18b08b4307e5
+
+#### Narrative Economics: How Stories Go Viral and Drive Major Economic Events — Robert J. Shiller (2019)
+- 类型: 书 · 出处: Princeton University Press · 尚未与来源页面核对
+- 核心想法: 流行故事像流行病一样传播，通过塑造人们的预期推动经济。
 
 #### Uncertain Futures: Imaginaries, Narratives, and Calculation in the Economy — Jens Beckert, Richard Bronk (eds.) (2018)
 - 类型: 书 · 出处: Oxford University Press · 尚未与来源页面核对
@@ -900,6 +1087,11 @@ Koselleck 的期待视域、Bloch 的“尚未”、当下的未来与未来的�
 ### 社会想象与社会技术想象
 
 集体持有的可欲未来图景：从 Castoriadis、Taylor 到 Jasanoff 与 Kim，以及硅谷的想象。
+
+#### Socio-techno-ecological imaginaries: A framework for understanding future-making for and with ecology — Lenn Gorissen, Kornelia Konrad, Esther Turnhout (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Futures 185 · 视角: 气候与生态 · 关键概念: 社会—技术—生态想象
+- 核心想法: 把“社会技术想象”扩展为“社会—技术—生态想象”，让未来愿景中关于自然是什么、价值何在、人应如何相处的设定显现出来。
+- 论文: https://doi.org/10.1016/j.futures.2026.103966 (Futures 185) doi:10.1016/j.futures.2026.103966
 
 #### Future imaginaries in the making and governing of digital technology: Multiple, contested, commodified — Astrid Mager, Christian Katzenbach (2021)
 - 类型: 论文 · 状态: 同行评审 · 出处: New Media & Society 23(2)
@@ -1111,6 +1303,10 @@ Koselleck 的期待视域、Bloch 的“尚未”、当下的未来与未来的�
 - 核心想法: 9·11 之后，新闻媒体开始预先媒介化未来，好让任何灾难都不会在未经媒介的情况下到来。
 - 论文: https://doi.org/10.1353/crt.2004.0030 (Criticism 46(1)) doi:10.1353/crt.2004.0030
 
+#### Pour un catastrophisme éclairé (For an Enlightened Doomsaying) — Jean-Pierre Dupuy (2002)
+- 类型: 书 · 出处: Seuil, Paris · 关键概念: 开明的灾变论 · 尚未与来源页面核对
+- 核心想法: 要避免灾难，就必须在“投射的时间”中把它当作确定的未来，从而采取行动加以阻止。
+
 #### The National Security Strategy of the United States of America — The White House (2002)
 - 类型: 法律与政策 · 出处: Washington, D.C. · 视角: 政策与政府 · 关键概念: 先发制人 · 尚未与来源页面核对
 - 核心想法: 布什主义：美国将针对尚未完全成形的新兴威胁“先发制人”。
@@ -1294,6 +1490,8 @@ Koselleck 的期待视域、Bloch 的“尚未”、当下的未来与未来的�
 
 促成自身实现的未来：自我实现的预言、述行的模型、超信（hyperstition）与加速主义、变成产品的虚构，以及最终进入 AI 内部的关于 AI 的故事。
 
+**简史.** 社会科学最先注意到：预测会促成它所预测的事。1928 年 W. I. Thomas 与 Dorothy Swaine Thomas 提出托马斯定理；1948 年 Merton 命名“自我实现的预言”，Popper 则提出“俄狄浦斯效应”。经济学家用银行挤兑、太阳黑子均衡与反身性把它形式化，Goodhart、Lucas 与 Campbell 指出指标和模型会改变行为。1990 年代末起，Callon 与 MacKenzie 主张经济学“演出”市场，“未来化技术”的研究又把这一思路推广到情景与路线图。1990 年代中期，华威大学的 CCRU 创造了“超信”一词，指让自身成真的虚构；其圈子孕育了加速主义——2010 年由 Benjamin Noys 命名——后来分裂为左右两翼，其中包括 Nick Land 转向新反动主义。科幻史研究则追踪那些变成产品与政策的故事。2022 年以来，问题转入 AI：关于 AI 的文字成为训练数据，实验开始测量它如何塑造模型。
+
 ### 自我实现与自我否定的预言
 
 托马斯定理、Merton、Popper 的俄狄浦斯效应、皮格马利翁效应、挤兑与反身性：会改变预测对象的预测。
@@ -1303,20 +1501,10 @@ Koselleck 的期待视域、Bloch 的“尚未”、当下的未来与未来的�
 - 核心想法: 会改变所预测结果的机器学习预测；定义了模型与世界不再互相推动的稳定点。
 - 论文: https://arxiv.org/abs/2002.06673 (ICML 2020 (PMLR 119))
 
-#### Narrative Economics: How Stories Go Viral and Drive Major Economic Events — Robert J. Shiller (2019)
-- 类型: 书 · 出处: Princeton University Press · 视角: 商业与企业 · 关键概念: 叙事经济学
-- 核心想法: 流行故事像传染病一样扩散，推动市场与衰退；Shiller 追踪它们的兴起与消退。
-- 页面: https://openlibrary.org/works/OL20683750W
-
 #### Self-Fulfilling Prophecies — Michael Biggs (2009)
 - 类型: 论文 · 状态: 同行评审 · 出处: In Hedström & Bearman (eds.), The Oxford Handbook of Analytical Sociology
 - 核心想法: 对自我实现的预言给出严谨定义与案例目录，从银行挤兑到种族歧视。
 - 论文: https://doi.org/10.1093/oxfordhb/9780199215362.013.13 (In Hedström & Bearman (eds.), The Oxford Handbook of Analytical Sociology) doi:10.1093/oxfordhb/9780199215362.013.13
-
-#### Pour un catastrophisme éclairé : Quand l'impossible est certain — Jean-Pierre Dupuy (2002)
-- 类型: 书 · 出处: Éditions du Seuil · 关键概念: 开明的灾变论
-- 核心想法: 要避免灾难，就把它当作注定；Dupuy 把约拿对尼尼微的预言读作一个旨在落空的警告。
-- 页面: https://openlibrary.org/works/OL6019637W
 
 #### Models of currency crises with self-fulfilling features — Maurice Obstfeld (1996)
 - 类型: 论文 · 状态: 同行评审 · 出处: European Economic Review 40(3–5) · 视角: 政策与政府
@@ -1483,14 +1671,9 @@ Koselleck 的期待视域、Bloch 的“尚未”、当下的未来与未来的�
 - 论文: https://doi.org/10.1080/03085147.2012.687908 (Economy and Society 42(1)) doi:10.1080/03085147.2012.687908
 
 #### How Claims to Know the Future Are Used to Understand the Present: Techniques of Prospection in the Field of National Security — Grégoire Mallard, Andrew Lakoff (2011)
-- 类型: 论文 · 出处: In Camic, Gross & Lamont (eds.), Social Knowledge in the Making, University of Chicago Press · 视角: 政策与政府 · 尚未与来源页面核对
+- 类型: 论文 · 出处: In Camic, Gross & Lamont (eds.), Social Knowledge in the Making, University of Chicago Press · 视角: 政策与政府
 - 核心想法: 情景、模拟与演习让安全专家得以对一个无人能知的未来宣示权威。
-- 页面: https://press.uchicago.edu/ucp/books/book/chicago/S/bo11335316.html
-
-#### The Future of Futures: The Time of Money in Financing and Society — Elena Esposito (2011)
-- 类型: 书 · 出处: Edward Elgar · 视角: 商业与企业
-- 核心想法: 衍生品交易的是“未来的未来”：金融如何利用并制造关于他人预期的不确定性。
-- 页面: https://openlibrary.org/works/OL16485364W
+- 页面: https://doi.org/10.7208/chicago/9780226092102.001.0001
 
 #### Performative Agency — Judith Butler (2010)
 - 类型: 论文 · 状态: 同行评审 · 出处: Journal of Cultural Economy 3(2) · 视角: 女性主义与酷儿
@@ -1557,9 +1740,10 @@ CCRU 用来指“使自身成真的虚构”的词，它的来源与余波，以
 - 页面: https://openlibrary.org/works/OL38623100W
 
 #### Notes on e/acc principles and tenets — Beff Jezos (Guillaume Verdon), bayeslord (2022)
-- 类型: 文章与报告 · 出处: Beff's Newsletter (Substack) · 视角: 人工智能 · 尚未与来源页面核对
+- 类型: 文章与报告 · 出处: Beff's Newsletter (Substack) · 视角: 人工智能
 - 核心想法: “有效加速主义”（e/acc）的奠基声明：技术资本与能源消耗被视为一种热力学的必然。
 - 注: 仅作描述，不作背书。该文于 2022 年 7 月 10 日以化名发表；2023 年 12 月 Forbes 披露 Beff Jezos 即 Guillaume Verdon。
+- 页面: https://en.wikipedia.org/wiki/Effective_accelerationism
 
 #### Prophetic Culture: Recreation for Adolescents — Federico Campagna (2021)
 - 类型: 书 · 出处: Bloomsbury
@@ -1579,7 +1763,7 @@ CCRU 用来指“使自身成真的虚构”的词，它的来源与余波，以
 #### Fully Automated Luxury Communism — Aaron Bastani (2019)
 - 类型: 书 · 出处: Verso · 视角: 政策与政府
 - 核心想法: 自动化、小行星采矿与人造肉，作为后匮乏左翼纲领的基础。
-- 页面: https://www.versobooks.com/products/856-fully-automated-luxury-communism
+- 页面: https://openlibrary.org/works/OL20856806W
 
 #### Applied Ballardianism: Memoir from a Parallel Universe — Simon Sellars (2018)
 - 类型: 书 · 出处: Urbanomic
@@ -2006,6 +2190,8 @@ CCRU 用来指“使自身成真的虚构”的词，它的来源与余波，以
 
 学科本身：1945–1980 年的奠基著作、其后的学派与理论、去殖民与女性主义的批评者、手册与期刊，以及畅销的未来学家。
 
+**简史.** 未来学成形于第二次世界大战之后。Ossip Flechtheim 在 1940 年代提出“未来学”（futurology），Fred Polak 的《未来的图像》（荷兰文 1955）则主张一个社会靠它对明天的想象而活。在法国，Gaston Berger 于 1957 年开创“前瞻”（la prospective），Bertrand de Jouvenel 于 1960 年启动 Futuribles 计划；在美国，兰德公司与 Herman Kahn 把预测与情景变成工具，1965 年成立的“2000 年委员会”又把社会学家带了进来。1967 年 Jungk 与 Galtung 在奥斯陆召开 Mankind 2000 会议，1968 年《Futures》创刊，1973 年世界未来研究联合会成立，这个领域由此国际化，日本、东欧与夏威夷也很早建立了学会与中心。1970 年 Toffler 的《未来的冲击》让未来成了畅销话题。1980 年代起，Sardar、Nandy、Elise Boulding、Masini 与 Inayatullah 追问“这是谁的未来”，开出了批判的、女性主义的与去殖民的学派。今天，夏威夷、休斯敦、图尔库与淡江仍在讲授这门学科，它也延续在各国政府的前瞻工作与联合国教科文组织的“未来素养”之中。
+
 ### 奠基经典（1945–1980）
 
 Polak、de Jouvenel、Berger、Jungk、Kahn、Bell、Gabor、McHale、Toffler、Masini、Galtung 与最早的未来研究机构。
@@ -2277,6 +2463,11 @@ Polak、de Jouvenel、Berger、Jungk、Kahn、Bell、Gabor、McHale、Toffler、
 
 替代未来与 Manoa 学派、批判与整合未来学、因果层次分析、法国 la prospective、芬兰学派与后常态时代。
 
+#### On the intellectual unity of futures studies — Veli Virmajoki (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Futures 185
+- 核心想法: 追问未来研究凭什么成为一个整体：方法的多元是对研究对象的合理回应，而统一来自几项共同承诺，如未来可能性的真实性。
+- 论文: https://doi.org/10.1016/j.futures.2026.103971 (Futures 185) doi:10.1016/j.futures.2026.103971
+
 #### The resistance to scientific theory in futures and foresight, and what to do about it — Alex Fergnani, Thomas J. Chermack (2021)
 - 类型: 论文 · 状态: 同行评审 · 出处: Futures & Foresight Science 3(3–4)
 - 核心想法: 两位学者认为未来研究一直回避可检验的理论，并提出建立理论的办法。
@@ -2453,6 +2644,11 @@ Polak、de Jouvenel、Berger、Jungk、Kahn、Bell、Gabor、McHale、Toffler、
 ### 去殖民、女性主义与非西方的未来学
 
 谁有权定义未来：Sardar、Nandy、Inayatullah、Masini、Boulding、Milojević、巴里洛切模型，以及亚洲、非洲、拉丁美洲与伊斯兰世界的未来研究。
+
+#### Plural futures, binary sex system: Gender assumptions in core futures studies monographs — Vangelis Liotzis (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Futures 185 · 视角: 女性主义与酷儿
+- 核心想法: 检视未来研究核心专著中的性别预设：未来是复数的，性别却仍是二元的。
+- 论文: https://doi.org/10.1016/j.futures.2026.103949 (Futures 185) doi:10.1016/j.futures.2026.103949
 
 #### The wilds beyond 2x2 futures: An enquiry into decolonising foresight — Sophia Bazile, Geci Karuri-Sebina (2025)
 - 类型: 论文 · 状态: 同行评审 · 出处: in Improving and Enhancing Scenario Planning, Edward Elgar · 视角: 去殖民与非西方
@@ -2913,6 +3109,8 @@ Polak、de Jouvenel、Berger、Jungk、Kahn、Bell、Gabor、McHale、Toffler、
 
 工具箱：情景、预测与德尔菲、信号扫描、用来绘制未来的锥、地平线与层次，以及一起构想未来的方法。
 
+**简史.** 前瞻方法诞生于冷战时期的规划工作。20 世纪 50 年代，Herman Kahn 在 RAND 为核战争撰写“情景”，Olaf Helmer 与 Norman Dalkey 发展出德尔菲法，并于 1963 年公开；1967 年 Erich Jantsch 为 OECD 所做的综述让技术预测成为一个领域。70 年代，Pierre Wack 在壳牌把情景变成企业的战略工具，法国的 Michel Godet 则把“前瞻学”系统化。1975 年 Igor Ansoff 提出“弱信号”，1982 年 John Robinson 为“回溯法”命名。Robert Jungk 的未来工作坊、Elise Boulding 的意象工作坊和“未来探索会议”把普通公民带进了这项工作。90 年代至 21 世纪初出现了如今各处都在教的框架：未来锥（Taylor 1990、Hancock 与 Bezold 1994、Voros 2003）、因果层次分析（1998）与三地平线。2011 年以来，预测锦标赛与预测市场让可计分的预测重新兴起；深度不确定性方法与日本的“未来设计”则追问：未来无法预测时，该如何决策。
+
 ### 情景
 
 从 Kahn 的情景与壳牌的直觉逻辑法，到法国 la prospective、变革性情景规划与情景类型学。
@@ -3092,6 +3290,11 @@ Polak、de Jouvenel、Berger、Jungk、Kahn、Bell、Gabor、McHale、Toffler、
 - 核心想法: 为南非转型做的四个以鸟命名的情景，由跨越政治分歧的团队共同完成。
 - 页面: https://reospartners.com/blog/mont-fleur-scenarios
 
+#### Actors' moves and strategies: The MACTOR method. An air transport case study — Michel Godet (1991)
+- 类型: 论文 · 状态: 同行评审 · 出处: Futures 23(6) · 视角: 商业与企业
+- 核心想法: 梳理一个系统中各行动者的目标、联盟、冲突与权力，以判断他们能促成哪些未来。
+- 论文: https://doi.org/10.1016/0016-3287(91)90082-D (Futures 23(6)) doi:10.1016/0016-3287(91)90082-D
+
 #### The Art of the Long View — Peter Schwartz (1991)
 - 类型: 书 · 出处: Doubleday · 视角: 商业与企业
 - 核心想法: Global Business Network 联合创始人写的情景规划实用指南，以壳牌和 20 世纪 80 年代的故事为线索。
@@ -3128,6 +3331,11 @@ Polak、de Jouvenel、Berger、Jungk、Kahn、Bell、Gabor、McHale、Toffler、
 - 类型: 论文 · 状态: 同行评审 · 出处: Technological Forecasting and Social Change 19(4) · 关键概念: 场异常松弛法
 - 核心想法: 场异常松弛法：用部门及其状态拼出整体世界情景，再剔除不能共存的组合。
 - 论文: https://doi.org/10.1016/0040-1625(81)90005-6 (Technological Forecasting and Social Change 19(4)) doi:10.1016/0040-1625(81)90005-6
+
+#### SMIC 74—A method for constructing and ranking scenarios — Jean-Claude Duperrin, Michel Godet (1975)
+- 类型: 论文 · 状态: 同行评审 · 出处: Futures 7(4)
+- 核心想法: 一种交叉影响方法：专家给出各事件及事件对的概率，方法据此按概率为所得情景排序。
+- 论文: https://doi.org/10.1016/0016-3287(75)90048-8 (Futures 7(4)) doi:10.1016/0016-3287(75)90048-8
 
 #### Discovery, Invention, Research through the Morphological Approach — Fritz Zwicky (1969)
 - 类型: 书 · 出处: Macmillan · 关键概念: 形态分析
@@ -3187,6 +3395,11 @@ Polak、de Jouvenel、Berger、Jungk、Kahn、Bell、Gabor、McHale、Toffler、
 - 核心想法: 在 62 项技术上比较摩尔定律与 Wright 定律，发现两者预测成本下降的能力相当。
 - 论文: https://doi.org/10.1371/journal.pone.0052669 (PLoS ONE 8(2)) doi:10.1371/journal.pone.0052669
 
+#### Bayesian probabilistic population projections for all countries — Adrian E. Raftery, Nan Li, Hana Ševčíková, Patrick Gerland, Gerhard K. Heilig (2012)
+- 类型: 论文 · 状态: 同行评审 · 出处: PNAS 109(35)
+- 核心想法: 以基于生育率与预期寿命贝叶斯模型的概率区间，取代联合国人口预测中高、中、低三个方案。
+- 论文: https://doi.org/10.1073/pnas.1211452109 (PNAS 109(35)) doi:10.1073/pnas.1211452109
+
 #### The Signal and the Noise: Why So Many Predictions Fail—but Some Don't — Nate Silver (2012)
 - 类型: 书 · 出处: Penguin Press
 - 核心想法: 统计学家巡视天气、棒球、选举、地震与市场中的预测，主张贝叶斯式思考。
@@ -3202,6 +3415,11 @@ Polak、de Jouvenel、Berger、Jungk、Kahn、Bell、Gabor、McHale、Toffler、
 - 核心想法: 一位记者讲述 Tetlock 的发现，以及公众为何偏爱自信的预言者。
 - 页面: https://openlibrary.org/works/OL16162522W
 
+#### Nowcasting: The real-time informational content of macroeconomic data — Domenico Giannone, Lucrezia Reichlin, David Small (2008)
+- 类型: 论文 · 状态: 同行评审 · 出处: Journal of Monetary Economics · 视角: 政策与政府
+- 核心想法: 一个模型随各类月度数据陆续发布而读入，在官方数字出来之前估计本季度 GDP。
+- 论文: https://doi.org/10.1016/j.jmoneco.2008.05.010 (Journal of Monetary Economics) doi:10.1016/j.jmoneco.2008.05.010
+
 #### The Promise of Prediction Markets — Kenneth J. Arrow, Robert Forsythe, Michael Gorham, Robert Hahn, et al. (2008)
 - 类型: 论文 · 状态: 同行评审 · 出处: Science 320(5878) · 视角: 政策与政府
 - 核心想法: 二十二位经济学家（其中五位诺贝尔奖得主）呼吁美国监管者放开预测市场。
@@ -3216,6 +3434,10 @@ Polak、de Jouvenel、Berger、Jungk、Kahn、Bell、Gabor、McHale、Toffler、
 - 类型: 论文 · 状态: 同行评审 · 出处: Technological Forecasting and Social Change 73(4) · 关键概念: 实时德尔菲
 - 核心想法: 实时德尔菲：专家在线持续看到彼此的回答，而不必等待一轮轮的汇总。
 - 论文: https://doi.org/10.1016/j.techfore.2005.09.005 (Technological Forecasting and Social Change 73(4)) doi:10.1016/j.techfore.2005.09.005
+
+#### Uncertain Judgements: Eliciting Experts' Probabilities — Anthony O'Hagan, Caitlin E. Buck, Alireza Daneshkhah, J. Richard Eiser, Paul H. Garthwaite, David J. Jenkinson, Jeremy E. Oakley, Tim Rakow (2006)
+- 类型: 书 · 出处: Wiley, Chichester · 尚未与来源页面核对
+- 核心想法: 讲解如何把专家知识转化为概率分布的手册，是谢菲尔德专家启发框架（SHELF）的基础。
 
 #### Expert Political Judgment: How Good Is It? How Can We Know? — Philip E. Tetlock (2005)
 - 类型: 书 · 出处: Princeton University Press
@@ -3292,10 +3514,25 @@ Polak、de Jouvenel、Berger、Jungk、Kahn、Bell、Gabor、McHale、Toffler、
 - 核心想法: S 曲线的大众读本：自然与社会中的增长都沿逻辑斯蒂曲线展开，并可据此向前推断。
 - 页面: https://openlibrary.org/works/OL2748815W
 
+#### Experts in Uncertainty: Opinion and Subjective Probability in Science — Roger M. Cooke (1991)
+- 类型: 书 · 出处: Oxford University Press
+- 核心想法: 批评德尔菲法并提出“经典模型”：用已知答案的种子问题给专家打分，按表现给其判断加权。
+- 论文: https://doi.org/10.1093/oso/9780195064650.001.0001 (Oxford University Press) doi:10.1093/oso/9780195064650.001.0001
+
 #### Iowa Electronic Markets — University of Iowa Tippie College of Business (1988)
 - 类型: 项目 · 出处: University of Iowa · 视角: 政策与政府
 - 核心想法: 自 1988 年起为研究而运行的美国选举真钱市场，其价格常常比民调更准。
 - 页面: https://iemweb.biz.uiowa.edu/
+
+#### Probabilistic Reasoning in Intelligent Systems: Networks of Plausible Inference — Judea Pearl (1988)
+- 类型: 书 · 出处: Morgan Kaufmann, San Mateo
+- 核心想法: 确立了贝叶斯网络：以条件依赖关系的图来传播证据，更新对原因与结果的信念。
+- 页面: https://en.wikipedia.org/wiki/Bayesian_network
+
+#### Experimental forecasts of El Niño — Mark A. Cane, Stephen E. Zebiak, Sean C. Dolan (1986)
+- 类型: 论文 · 状态: 同行评审 · 出处: Nature 321 · 视角: 气候与生态
+- 核心想法: 一个海洋—大气耦合模式提前一个季节以上预报厄尔尼诺：动力学季节气候预测的开端。
+- 论文: https://doi.org/10.1038/321827a0 (Nature 321) doi:10.1038/321827a0
 
 #### Creativity as an Exact Science: The Theory of the Solution of Inventive Problems — Genrich Altshuller (1984)
 - 类型: 书 · 出处: Gordon and Breach · 关键概念: TRIZ 技术系统进化趋势
@@ -3306,6 +3543,11 @@ Polak、de Jouvenel、Berger、Jungk、Kahn、Bell、Gabor、McHale、Toffler、
 - 类型: 论文 · 状态: 同行评审 · 出处: Journal of Forecasting 1(2) · 关键概念: 预测竞赛（M 竞赛）
 - 核心想法: 第一届 M 竞赛：1001 条时间序列、多种方法，结论是复杂方法并不比简单方法更准。
 - 论文: https://doi.org/10.1002/for.3980010202 (Journal of Forecasting 1(2)) doi:10.1002/for.3980010202
+
+#### Time to Build and Aggregate Fluctuations — Finn E. Kydland, Edward C. Prescott (1982)
+- 类型: 论文 · 状态: 同行评审 · 出处: Econometrica 50(6)
+- 核心想法: 把经济周期建模为受随机技术冲击的最优化主体的选择：DSGE 建模的起点。
+- 论文: https://doi.org/10.2307/1913386 (Econometrica 50(6)) doi:10.2307/1913386
 
 #### Society as a learning system: Discovery, invention, and innovation cycles revisited — Cesare Marchetti (1980)
 - 类型: 论文 · 状态: 同行评审 · 出处: Technological Forecasting and Social Change 18(4) · 关键概念: 逻辑斯蒂替代
@@ -3322,6 +3564,11 @@ Polak、de Jouvenel、Berger、Jungk、Kahn、Bell、Gabor、McHale、Toffler、
 - 核心想法: 以证据检验哪些预测方法有效，结论是简单方法常常胜过复杂方法。
 - 页面: https://openlibrary.org/works/OL5474698W
 
+#### Determinants of corporate borrowing — Stewart C. Myers (1977)
+- 类型: 论文 · 状态: 同行评审 · 出处: Journal of Financial Economics 5(2) · 视角: 商业与企业
+- 核心想法: 把企业未来的投资机会视为“实物期权”，其价值取决于尚未做出的决策。
+- 论文: https://doi.org/10.1016/0304-405X(77)90015-0 (Journal of Financial Economics 5(2)) doi:10.1016/0304-405X(77)90015-0
+
 #### The Delphi Method: Techniques and Applications — Harold A. Linstone, Murray Turoff (eds.) (1975)
 - 类型: 书 · 出处: Addison-Wesley
 - 核心想法: 德尔菲法的标准参考书，收录其变体、应用与批评，现已免费在线提供。
@@ -3337,10 +3584,20 @@ Polak、de Jouvenel、Berger、Jungk、Kahn、Bell、Gabor、McHale、Toffler、
 - 核心想法: 技术预测的标准教科书：德尔菲、增长曲线、趋势外推及其在研发决策中的运用。
 - 页面: https://openlibrary.org/works/OL3502394W
 
+#### A simple substitution model of technological change — J. C. Fisher, R. H. Pry (1971)
+- 类型: 论文 · 状态: 同行评审 · 出处: Technological Forecasting and Social Change 3
+- 核心想法: 表明新技术取代旧技术时遵循逻辑斯蒂曲线，因此早期的替代份额可以预测替代何时完成。
+- 论文: https://doi.org/10.1016/S0040-1625(71)80005-7 (Technological Forecasting and Social Change 3) doi:10.1016/S0040-1625(71)80005-7
+
 #### The design of a policy Delphi — Murray Turoff (1970)
 - 类型: 论文 · 状态: 同行评审 · 出处: Technological Forecasting and Social Change 2(2) · 视角: 政策与政府 · 关键概念: 政策德尔菲
 - 核心想法: 把德尔菲从寻求共识改造为呈现政策议题上最有力的对立论点。
 - 论文: https://doi.org/10.1016/0040-1625(70)90161-7 (Technological Forecasting and Social Change 2(2)) doi:10.1016/0040-1625(70)90161-7
+
+#### Stochastic dynamic prediction — Edward S. Epstein (1969)
+- 类型: 论文 · 状态: 同行评审 · 出处: Tellus 21(6)
+- 核心想法: 主张预报大气状态的概率分布，而不是单一状态：集合预报背后的想法。
+- 论文: https://doi.org/10.1111/j.2153-3490.1969.tb00483.x (Tellus 21(6)) doi:10.1111/j.2153-3490.1969.tb00483.x
 
 #### Technological Forecasting and Long-Range Planning — Robert U. Ayres (1969)
 - 类型: 书 · 出处: McGraw-Hill · 关键概念: 趋势外推与包络曲线
@@ -3389,15 +3646,45 @@ Polak、de Jouvenel、Berger、Jungk、Kahn、Bell、Gabor、McHale、Toffler、
 - 核心想法: 简单的统计公式预测病人与学生的结局，与临床专家一样好甚至更好。
 - 页面: https://openlibrary.org/works/OL3240178W
 
+#### Numerical Integration of the Barotropic Vorticity Equation — Jule G. Charney, Ragnar Fjørtoft, John von Neumann (1950)
+- 类型: 论文 · 状态: 同行评审 · 出处: Tellus 2(4)
+- 核心想法: 第一批在电子计算机（ENIAC）上算出的天气预报：用简化的大气流动方程向前预报 24 小时。
+- 论文: https://doi.org/10.1111/j.2153-3490.1950.tb00336.x (Tellus 2(4)) doi:10.1111/j.2153-3490.1950.tb00336.x
+
 #### Verification of forecasts expressed in terms of probability — Glenn W. Brier (1950)
 - 类型: 论文 · 状态: 同行评审 · 出处: Monthly Weather Review 78(1) · 关键概念: Brier 分数
 - 核心想法: 气象学家为概率预报设计的评分规则，如今是预测锦标赛的标准计分方式。
 - 论文: https://doi.org/10.1175/1520-0493(1950)078<0001:VOFEIT>2.0.CO;2 (Monthly Weather Review 78(1)) doi:10.1175/1520-0493(1950)078<0001:VOFEIT>2.0.CO;2
 
+#### The Monte Carlo Method — Nicholas Metropolis, Stanisław Ulam (1949)
+- 类型: 论文 · 状态: 同行评审 · 出处: Journal of the American Statistical Association 44
+- 核心想法: 第一篇公开发表的、用反复随机抽样求解问题的论文；这一方法后来把单一预测变成了结果的分布。
+- 论文: https://doi.org/10.1080/01621459.1949.10483310 (Journal of the American Statistical Association 44) doi:10.1080/01621459.1949.10483310
+
 #### Factors Affecting the Cost of Airplanes — T. P. Wright (1936)
 - 类型: 论文 · 状态: 同行评审 · 出处: Journal of the Aeronautical Sciences 3(4) · 关键概念: Wright 定律（学习曲线）
 - 核心想法: 飞机累计产量每翻一番，人工成本就按固定比例下降：后来被称为“Wright 定律”的学习曲线。
 - 论文: https://doi.org/10.2514/8.155 (Journal of the Aeronautical Sciences 3(4)) doi:10.2514/8.155
+
+#### A contribution to the mathematical theory of epidemics — William O. Kermack, Anderson G. McKendrick (1927)
+- 类型: 论文 · 状态: 同行评审 · 出处: Proceedings of the Royal Society A 115
+- 核心想法: 易感—感染—移出（SIR）模型：用方程推演一场流行病如何增长、何时消退。
+- 论文: https://doi.org/10.1098/rspa.1927.0118 (Proceedings of the Royal Society A 115) doi:10.1098/rspa.1927.0118
+
+#### Weather Prediction by Numerical Process — Lewis Fry Richardson (1922)
+- 类型: 书 · 出处: Cambridge University Press
+- 核心想法: Richardson 依据大气方程在网格上手算出一份六小时预报，并设想由 64,000 名“人肉计算员”坐满大厅、实时完成这项计算。
+- 页面: https://en.wikipedia.org/wiki/Lewis_Fry_Richardson
+
+#### Vox Populi — Francis Galton (1907)
+- 类型: 论文 · 状态: 同行评审 · 出处: Nature 75
+- 核心想法: 乡村集市上 787 个人对一头牛体重的猜测，其中位数与真实体重相差不到 1%：最早的“群体智慧”研究。
+- 论文: https://doi.org/10.1038/075450a0 (Nature 75) doi:10.1038/075450a0
+
+#### The Probability of a Cessation of the Growth of Population in England and Wales During the Next Century — Edwin Cannan (1895)
+- 类型: 论文 · 状态: 同行评审 · 出处: The Economic Journal 5(20)
+- 核心想法: 按年龄组推算英格兰和威尔士的人口，并预言人口增长将会停止：早期的队列要素法人口预测。
+- 论文: https://doi.org/10.2307/2956626 (The Economic Journal 5(20)) doi:10.2307/2956626
 
 ### 扫描、趋势与弱信号
 
@@ -3534,6 +3821,16 @@ Polak、de Jouvenel、Berger、Jungk、Kahn、Bell、Gabor、McHale、Toffler、
 - 内容: Aguilar 访谈美国与欧洲化工企业的管理者，问他们从哪里获得外部世界的信息。他划分的四个领域（经济、技术、政治、社会，即“ETPS”）后来被重排并扩展为 PEST、STEEP、PESTLE 等清单。
 - 页面: https://openlibrary.org/works/OL9329821W
 
+#### Little Science, Big Science — Derek J. de Solla Price (1963)
+- 类型: 书 · 出处: Columbia University Press
+- 核心想法: 清点论文、期刊与科学家的数量，发现科学每 10 到 15 年翻一番，并追问指数增长将在何处转弯：科学计量学的奠基之作。
+- 页面: https://en.wikipedia.org/wiki/Little_Science,_Big_Science
+
+#### Citation Indexes for Science — Eugene Garfield (1955)
+- 类型: 论文 · 状态: 同行评审 · 出处: Science 122(3159)
+- 核心想法: 提出“谁引用了谁”的索引，后来正是靠它才得以绘制并追踪研究前沿。
+- 论文: https://doi.org/10.1126/science.122.3159.108 (Science 122(3159)) doi:10.1126/science.122.3159.108
+
 ### 未来锥、地平线、层次与回溯
 
 最著名框架的原始文献：未来锥、三地平线、因果层次分析、未来三角、未来轮与回溯法。
@@ -3562,6 +3859,11 @@ Polak、de Jouvenel、Berger、Jungk、Kahn、Bell、Gabor、McHale、Toffler、
 - 类型: 论文 · 状态: 同行评审 · 出处: Ecology and Society 21(2) · 模式: 分享 · 视角: 气候与生态
 - 核心想法: 以开放获取方式阐述三地平线作为转型实践的方法，附历史与案例。
 - 论文: https://doi.org/10.5751/ES-08388-210247 (Ecology and Society 21(2)) doi:10.5751/ES-08388-210247
+
+#### Living labs: concepts, tools and cases — Pieter Ballon, Dimitri Schuurman (2015)
+- 类型: 论文 · 状态: 同行评审 · 出处: info 17(4) · 关键概念: 生活实验室
+- 核心想法: 一期生活实验室专刊的导言：用户、企业、研究者与公共机构在真实生活场景中共同创造并测试创新。
+- 论文: https://doi.org/10.1108/info-04-2015-0024 (info 17(4)) doi:10.1108/info-04-2015-0024
 
 #### Three Horizons: The Patterning of Hope — Bill Sharpe (2013)
 - 类型: 书 · 出处: Triarchy Press · 模式: 分享 · 关键概念: 三地平线
@@ -3598,6 +3900,11 @@ Polak、de Jouvenel、Berger、Jungk、Kahn、Bell、Gabor、McHale、Toffler、
 - 类型: 文章与报告 · 出处: Harvard Business Review · 视角: 商业与企业
 - 核心想法: 面向管理者的 Cynefin 框架：简单、繁杂、复杂与混沌情境，以及各自的领导方式。
 - 页面: https://hbr.org/2007/11/a-leaders-framework-for-decision-making
+
+#### Performing a Project Premortem — Gary Klein (2007)
+- 类型: 文章与报告 · 出处: Harvard Business Review · 视角: 商业与企业
+- 核心想法: 项目开始前，团队设想它已经失败，每人写下失败的原因。
+- 页面: https://hbr.org/2007/09/performing-a-project-premortem
 
 #### Theory U: Leading from the Future as It Emerges — C. Otto Scharmer (2007)
 - 类型: 书 · 出处: Society for Organizational Learning · 视角: 商业与企业 · 关键概念: U 型理论／自然流现
@@ -3707,8 +4014,8 @@ Polak、de Jouvenel、Berger、Jungk、Kahn、Bell、Gabor、McHale、Toffler、
 - 核心想法: 在矢巾町，扮演 2060 年居民的参与者比代表当下的人选择了更长远、更大胆的政策。
 - 论文: https://doi.org/10.1007/s11625-019-00684-x (Sustainability Science 14(6)) doi:10.1007/s11625-019-00684-x
 
-#### フューチャー・デザイン：七世代先を見据えた社会 (Future Design: A Society That Looks Seven Generations Ahead) — 西條辰義 (Tatsuyoshi Saijo) (ed.) (2015)
-- 类型: 书 · 出处: 勁草書房 (Keiso Shobo) · 模式: 分享 · 视角: 政策与政府 · 关键概念: 未来设计（想象的未来世代）
+#### フューチャー・デザイン：七世代先を見据えた社会 (Future Design: A Society That Looks Seven Generations Ahead) — 西條辰義 (Saijo Tatsuyoshi) (ed.) (2015)
+- 类型: 书 · 出处: 勁草書房 (Keiso Shobo) · 模式: 分享 · 视角: 政策与政府 · 关键概念: 未来设计（想象的未来世代） · 尚未与来源页面核对
 - 核心想法: “未来设计”的奠基之作：让居民扮演“想象的未来世代”，把未来世代带入今天的决策。
 - 页面: https://www.hanmoto.com/bd/isbn/9784326550739
 
@@ -3833,6 +4140,8 @@ Polak、de Jouvenel、Berger、Jungk、Kahn、Bell、Gabor、McHale、Toffler、
 
 以前瞻为职业的地方：政府与议会、国际组织、企业与咨询公司、军队与情报机构，以及国家的长期愿景。
 
+**简史.** 机构雇人思考未来由来已久。普鲁士军队在 1820 年代采用兵棋 Kriegsspiel；1945 年后，法国设立计划总署（1946），美国空军成立兰德公司（1948），Herman Kahn 在那里把核战争写成情景，同事们发明了德尔菲法。1970 年代，前瞻进入企业与议会：壳牌的规划者在 1973 年石油危机之前写出情景，美国国会设立技术评估办公室（1972），瑞典设立未来研究秘书处（1973），日本开始全国德尔菲调查（1971）。1990 年代出现了国家技术前瞻计划（英国，1994）、芬兰议会未来委员会（1993）和美国情报界的《全球趋势》（1997）。此后，各国政府纷纷设立常设机构：新加坡战略未来中心（2009）、威尔士未来世代专员（2016）、欧盟年度《战略前瞻报告》（2020），直到联合国《未来契约》（2024）；与此同时，各国仍不断发布“2030 愿景”“2063 年议程”之类的长期规划。
+
 ### 政府与议会
 
 前瞻机构、技术评估办公室、议会的未来委员会与预期治理。
@@ -3855,7 +4164,7 @@ Polak、de Jouvenel、Berger、Jungk、Kahn、Bell、Gabor、McHale、Toffler、
 
 #### The Futures Toolkit: Tools for Futures Thinking and Foresight Across UK Government — Government Office for Science (2017)
 - 类型: 文章与报告 · 出处: UK Government Office for Science · 视角: 政策与政府
-- 核心想法: 英国公务员体系的前瞻手册：地平线扫描、德尔菲、情景、三地平线与愿景构建，写给没有前瞻训练的政策团队。
+- 核心想法: 英国公务员体系的前瞻手册：地平线扫描、德尔菲、情景、三地平线与愿景构建；2024 年出版第二版。
 - 页面: https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts
 
 #### Governing for the Future: Designing Democratic Institutions for a Better Tomorrow — Jonathan Boston (2016)
@@ -4157,6 +4466,11 @@ RAND 与核战略、兵棋推演、《全球趋势》、北约与国防未来：
 - 核心想法: 情报机构使用的结构化分析技术手册，从关键假设检验到替代未来，让判断变得明确。
 - 页面: https://openlibrary.org/works/OL21076070W
 
+#### A Tradecraft Primer: Structured Analytic Techniques for Improving Intelligence Analysis — US Government (CIA Center for the Study of Intelligence) (2009)
+- 类型: 方法与工具 · 出处: Central Intelligence Agency · 视角: 政策与政府 · 尚未与来源页面核对
+- 核心想法: 分三组（诊断、对立、想象）介绍十二种技术，从关键假设检验到红队分析与备选未来分析。
+- 页面: https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf
+
 #### The Dead Hand: The Untold Story of the Cold War Arms Race and Its Dangerous Legacy — David E. Hoffman (2009)
 - 类型: 书 · 出处: Doubleday
 - 核心想法: 军备竞赛的苏联一面，包括半自动的“边界”报复系统；获 2010 年普利策奖。
@@ -4176,6 +4490,10 @@ RAND 与核战略、兵棋推演、《全球趋势》、北约与国防未来：
 - 类型: 文章与报告 · 出处: US Department of Defense, Office of Net Assessment · 视角: 气候与生态, 政策与政府
 - 核心想法: 为五角大楼撰写的情景：气候突变带来饥荒、迁移与冲突，是把气候视作安全风险的早期案例。
 - 页面: https://www.govinfo.gov/app/details/GOVPUB-D-PURL-LPS69716
+
+#### Anticipating Surprise: Analysis for Strategic Warning — Cynthia M. Grabo (2002)
+- 类型: 书 · 出处: Joint Military Intelligence College, Washington DC · 视角: 政策与政府 · 尚未与来源页面核对
+- 核心想法: Grabo 1972–74 年为美国情报界所写的预警分析手册的精简版：征候、预警清单，以及预警为何被忽视。
 
 #### Millennium Challenge 2002 — US Joint Forces Command (2002)
 - 类型: 游戏 · 出处: US Joint Forces Command
@@ -4201,6 +4519,11 @@ RAND 与核战略、兵棋推演、《全球趋势》、北约与国防未来：
 - 类型: 文章与报告 · 出处: Office of the Director of National Intelligence · 视角: 政策与政府
 - 核心想法: 美国国家情报委员会自 1997 年起为每届新政府发布的未来十五至二十年世界情景；最新一版为《Global Trends 2040》。
 - 页面: https://www.dni.gov/index.php/gt2040-home
+
+#### Amendment to the Capital Accord to Incorporate Market Risks — Basel Committee on Banking Supervision (1996)
+- 类型: 法律与政策 · 出处: Bank for International Settlements · 视角: 商业与企业, 政策与政府
+- 核心想法: 要求使用内部风险模型的银行定期在严重市场情景下进行压力测试。
+- 页面: https://www.bis.org/publ/bcbs24.htm
 
 #### The Closed World: Computers and the Politics of Discourse in Cold War America — Paul N. Edwards (1996)
 - 类型: 书 · 出处: MIT Press
@@ -4328,11 +4651,6 @@ RAND 与核战略、兵棋推演、《全球趋势》、北约与国防未来：
 - 核心想法: 日本 2016 年科技基本计划提出的愿景：融合网络空间与物理空间，以解决社会问题。
 - 页面: https://www8.cao.go.jp/cstp/english/society5_0/index.html
 
-#### Agenda 2063: The Africa We Want — African Union (2015)
-- 类型: 法律与政策 · 出处: African Union · 视角: 政策与政府, 去殖民与非西方
-- 核心想法: 非洲联盟 2015 年通过的五十年框架，目标是在 2063 年实现一体化、繁荣与和平的非洲。
-- 页面: https://au.int/en/agenda2063/overview
-
 #### 中国制造2025 (Made in China 2025) — State Council of the People's Republic of China (2015)
 - 类型: 法律与政策 · 出处: State Council · 视角: 中文世界的未来, 政策与政府 · 尚未与来源页面核对
 - 核心想法: 提升中国制造业的十年产业规划，涵盖机器人、新能源汽车等十大重点领域。
@@ -4341,6 +4659,11 @@ RAND 与核战略、兵棋推演、《全球趋势》、北约与国防未来：
 - 类型: 项目 · 出处: Smart Nation and Digital Government Office · 视角: 政策与政府, 城市与建筑
 - 核心想法: 新加坡在政府、住房、交通与医疗中全面运用数字技术的国家计划。
 - 页面: https://www.smartnation.gov.sg/
+
+#### Agenda 2063: The Africa We Want — African Union (2013)
+- 类型: 法律与政策 · 出处: African Union · 视角: 政策与政府, 去殖民与非西方 · 尚未与来源页面核对
+- 核心想法: 非洲联盟的五十年框架，从 2013 年五十周年宣言到 2063 年，目标是一体化、繁荣与和平的非洲。
+- 页面: https://au.int/en/agenda2063/overview
 
 #### Cybernetic Revolutionaries: Technology and Politics in Allende's Chile — Eden Medina (2011)
 - 类型: 书 · 出处: MIT Press
@@ -4436,6 +4759,8 @@ RAND 与核战略、兵棋推演、《全球趋势》、北约与国防未来：
 ## 行星与长期未来
 
 行星尺度与世纪尺度的未来：世界模型与增长的极限、气候情景、可持续转型、崩溃与生存风险、对子孙后代的义务，以及为深时而造的物件。
+
+**简史.** 把整个星球的未来当作一个系统来思考，始于 Arrhenius 1896 年对 CO₂ 变暖的估算，也始于核时代：《罗素—爱因斯坦宣言》（1955）与“末日时钟”（1947）让人类灭绝成为公共议题。1968 年罗马俱乐部成立，Forrester 的《世界动力学》（1971）与《增长的极限》（1972）把整个世界变成计算机模型，又引来萨塞克斯、巴里洛切与联合国的对手模型。此后情景工作转到气候科学手中：IPCC（1988）从 SRES 故事线（2000）走到 RCP 与 SSP（2010—2017），行星边界（2009）与临界要素（2008）把“极限”改写为地球系统的阈值。布伦特兰报告（1987）让可持续发展成为政策框架，随后出现转型研究、去增长与“美好人类世的种子”。Jonas 与 Parfit 奠定了关于未来人的伦理学；2002 年起 Bostrom 的生存风险与其后的长期主义引来广泛批评。与之并行的是为深时而造的物件，从金唱片到万年钟与未来图书馆。
 
 ### 世界模型与极限
 
@@ -4549,6 +4874,11 @@ RAND 与核战略、兵棋推演、《全球趋势》、北约与国防未来：
 
 IPCC 排放情景、共享社会经济路径、行星边界与临界点。
 
+#### Global Tipping Points Report 2025 — Global Systems Institute, University of Exeter, with 160 authors (2025)
+- 类型: 文章与报告 · 出处: University of Exeter · 视角: 气候与生态, 政策与政府
+- 核心想法: 160 位作者评估地球系统的临界点及其治理；指出升温 1.4 °C 时暖水珊瑚礁已在越过临界点，并梳理了正向临界点。
+- 页面: https://global-tipping-points.org/
+
 #### AR6 Synthesis Report: Climate Change 2023 — Intergovernmental Panel on Climate Change (2023)
 - 类型: 文章与报告 · 出处: IPCC · 视角: 政策与政府, 气候与生态 · 尚未与来源页面核对
 - 核心想法: 第六次评估周期的综合报告：变暖无疑由人类造成，这十年的选择将决定此后数千年的未来。
@@ -4625,6 +4955,11 @@ IPCC 排放情景、共享社会经济路径、行星边界与临界点。
 - 类型: 论文 · 状态: 同行评审 · 出处: The Anthropocene Review 2 · 视角: 气候与生态
 - 核心想法: 二十四张“曲棍球杆”曲线：1750 年以来的社会经济与地球系统趋势，更新到 2010 年。
 - 论文: https://doi.org/10.1177/2053019614564785 (The Anthropocene Review 2) doi:10.1177/2053019614564785
+
+#### A new scenario framework for climate change research: the concept of shared socioeconomic pathways — Brian C. O'Neill et al. (2014)
+- 类型: 论文 · 状态: 同行评审 · 出处: Climatic Change 122(3) · 视角: 气候与生态
+- 核心想法: 以减缓挑战与适应挑战来定义共享社会经济路径（SSP），再与强迫水平交叉，构成情景矩阵。
+- 论文: https://doi.org/10.1007/s10584-013-0905-2 (Climatic Change 122(3)) doi:10.1007/s10584-013-0905-2
 
 #### The Collapse of Western Civilization: A View from the Future — Naomi Oreskes, Erik M. Conway (2014)
 - 类型: 书 · 出处: Columbia University Press · 视角: 气候与生态 · 尚未与来源页面核对
@@ -4759,6 +5094,12 @@ IPCC 排放情景、共享社会经济路径、行星边界与临界点。
 - 类型: 书 · 出处: William Heinemann · 视角: 气候与生态, 去殖民与非西方 · 尚未与来源页面核对
 - 核心想法: 面向大众的“去增长”：增长是殖民与资本的强制，物质吞吐下降时福祉仍能提高。
 
+#### The Terraforming — Benjamin Bratton (Strelka Institute) (2020)
+- 类型: 项目 · 出处: Strelka Institute · 视角: 气候与生态, 城市与建筑 · 尚未与来源页面核对
+- 核心想法: Strelka 学院为期三年的研究项目：为人类世之后可存续的未来做行星尺度的设计。
+- 注: 2019 年 8 月宣布；项目于 2020–2022 年进行（id 保留旧年份）。
+- 页面: https://www.dezeen.com/2019/08/30/terraforming-research-think-tank-launch-strelka-institute-anthropocene/
+
 #### 人新世の「資本論」 (Capital in the Anthropocene) — 斎藤幸平 (Kohei Saito) (2020)
 - 类型: 书 · 出处: 集英社 (Shueisha) · 视角: 气候与生态 · 尚未与来源页面核对
 - 核心想法: 日本畅销书：把晚年马克思读作“去增长共产主义”者，反对人类世里的“绿色增长”。
@@ -4802,10 +5143,6 @@ IPCC 排放情景、共享社会经济路径、行星边界与临界点。
 #### Drawdown: The Most Comprehensive Plan Ever Proposed to Reverse Global Warming — Paul Hawken (ed.) (2017)
 - 类型: 书 · 出处: Penguin Books · 视角: 气候与生态 · 尚未与来源页面核对
 - 核心想法: 一百种现成的气候方案，按到 2050 年可避免或移除的碳量排序。
-
-#### The Terraforming — Benjamin Bratton (Strelka Institute) (2017)
-- 类型: 项目 · 出处: Strelka Institute · 视角: 气候与生态, 城市与建筑 · 尚未与来源页面核对
-- 核心想法: Strelka 学院为期三年的研究项目：为人类世之后可存续的未来做行星尺度的设计。
 
 #### Bright spots: seeds of a good Anthropocene — Elena M. Bennett et al. (2016)
 - 类型: 论文 · 状态: 同行评审 · 出处: Frontiers in Ecology and the Environment 14 · 视角: 气候与生态 · 关键概念: 美好人类世的种子
@@ -4949,11 +5286,6 @@ IPCC 排放情景、共享社会经济路径、行星边界与临界点。
 - 类型: 论文 · 状态: 同行评审 · 出处: Global Sustainability 7 · 关键概念: 多重危机
 - 核心想法: 定义“多重危机”：多个危机相互作用、整体比部分之和更糟，并梳理它们如何纠缠在一起。
 - 论文: https://doi.org/10.1017/sus.2024.1 (Global Sustainability 7) doi:10.1017/sus.2024.1
-
-#### The TESCREAL bundle: Eugenics and the promise of utopia through artificial general intelligence — Timnit Gebru, Émile P. Torres (2024)
-- 类型: 论文 · 状态: 同行评审 · 出处: First Monday 29 · 视角: 人工智能 · 关键概念: TESCREAL
-- 核心想法: 命名一组意识形态“捆绑”（从超人类主义到长期主义），并追溯其与二十世纪优生学的渊源。
-- 论文: https://doi.org/10.5210/fm.v29i4.13636 (First Monday 29) doi:10.5210/fm.v29i4.13636
 
 #### End Times: Elites, Counter-Elites, and the Path of Political Disintegration — Peter Turchin (2023)
 - 类型: 书 · 出处: Penguin Press · 尚未与来源页面核对
@@ -5249,6 +5581,11 @@ IPCC 排放情景、共享社会经济路径、行星边界与临界点。
 
 为延续数千年而设计的时钟、图书馆、唱片、种子库与警示标记。
 
+#### Cultural Heritage and the Future — Cornelius Holtorf, Anders Högberg (eds.) (2020)
+- 类型: 书 · 出处: Routledge
+- 核心想法: 文集主张以遗产工作对未来之人的作用来衡量它，并追问遗产专家应如何思考未来。
+- 论文: https://doi.org/10.4324/9781315644615 (Routledge) doi:10.4324/9781315644615
+
 #### Deep Time Reckoning: How Future Thinking Can Help Earth Now — Vincent Ialenti (2020)
 - 类型: 书 · 出处: MIT Press · 尚未与来源页面核对
 - 核心想法: 一位人类学家走进芬兰核废料专家之中，他们必须为 Onkalo 预测未来十万年。
@@ -5261,6 +5598,16 @@ IPCC 排放情景、共享社会经济路径、行星边界与临界点。
 - 类型: 项目 · 出处: GitHub · 视角: 人工智能 · 尚未与来源页面核对
 - 核心想法: 开源代码的一份快照，写入胶片后于 2020 年 7 月 8 日存入北极世界档案馆。
 - 页面: https://archiveprogram.github.com/
+
+#### Heritage Futures: Comparative Approaches to Natural and Cultural Heritage Practices — Rodney Harrison, Caitlin DeSilvey, Cornelius Holtorf, Sharon Macdonald et al. (2020)
+- 类型: 书 · 出处: UCL Press · 视角: 气候与生态
+- 核心想法: 比较博物馆、种子库、核废料机构等如何决定把什么带进未来，也就是它们在造哪些未来。
+- 论文: https://doi.org/10.14324/111.9781787356009 (UCL Press) doi:10.14324/111.9781787356009
+
+#### A Letter to the Future (Okjökull memorial plaque) — Andri Snær Magnason; Cymene Howe, Dominic Boyer (2019)
+- 类型: 物件与装置 · 出处: Okjökull, Iceland · 视角: 气候与生态
+- 核心想法: 为冰岛第一座失去冰川地位的冰川立的纪念牌，写给两百年后的读者：“只有你们知道我们是否做到了。”
+- 页面: https://en.wikipedia.org/wiki/Okj%C3%B6kull
 
 #### Lunar Library — Arch Mission Foundation (2019)
 - 类型: 项目 · 出处: Beresheet lander (crashed on the Moon, 2019) · 视角: 太空 · 尚未与来源页面核对
@@ -5410,9 +5757,16 @@ IPCC 排放情景、共享社会经济路径、行星边界与临界点。
 
 提出问题而非解决问题的设计：愿景建筑与激进设计中的先声、皇家艺术学院的批判设计、Design Interactions 一代、2015 年以来的实践，以及围绕它的理论与批评。
 
+**简史.** 思辨设计有两条源流。1960至70年代，愿景建筑师与激进设计师（伦敦的 Archigram，佛罗伦萨的 Superstudio 与 Archizoom，日本新陈代谢派，Constant 的“新巴比伦”，巴克敏斯特·富勒）用图纸、模型和影片来争论未来，而不是去建造它；Victor Papanek 则抨击设计沦为消费的仆从。1990年代，Anthony Dunne 与 Fiona Raby 在皇家艺术学院计算机相关设计系提出“批判设计”（《赫兹故事》，1999）：用物件追问电子技术如何塑造日常生活。2005年起 Dunne 主持该院的 Design Interactions 专业，毕业生 Auger-Loizeau、Revital Cohen、Daisy Ginsberg、Sputniko!、Thomas Thwaites 与 Superflux 等转向生物技术、机器人与身体；MoMA 的“设计与弹性思维”展（2008）和《思辨一切》（2013）让“思辨设计”成为通用说法。2014年以来，批评者追问它想象的是谁的未来，这一实践也进入博物馆、政府前瞻、气候议题，并扩展到欧洲以外的工作室。
+
 ### 愿景建筑与激进设计（1990 年以前）
 
 纸上建筑、巨构、意大利激进设计与反设计：Archigram、Superstudio、新陈代谢派、Fuller、Constant 与 Papanek。
+
+#### Motel of the Mysteries — David Macaulay (1979)
+- 类型: 书 · 出处: Houghton Mifflin, Boston
+- 核心想法: 一本图文讽刺书：遥远未来的考古学家发掘一座被掩埋的美国汽车旅馆，把里面的一切都读错了。
+- 页面: https://openlibrary.org/works/OL74030W
 
 #### Italy: The New Domestic Landscape — Emilio Ambasz (curator) (1972)
 - 类型: 展览、博物馆与博览会 · 出处: Museum of Modern Art, New York
@@ -5454,9 +5808,39 @@ IPCC 排放情景、共享社会经济路径、行星边界与临界点。
 - 核心想法: 为自动化与游戏的未来设计的情境主义城市，被绘制与建模了近二十年。
 - 页面: https://www.kunstmuseum.nl/en/collection/new-babylon
 
+#### Imaginary View of the Grand Gallery of the Louvre in Ruins — Hubert Robert (1796)
+- 类型: 物件与装置 · 出处: Musée du Louvre, Paris
+- 核心想法: 把新开放的公共博物馆画成未来的废墟：人们在坍塌的拱顶与雕像间写生。
+- 页面: https://en.wikipedia.org/wiki/Hubert_Robert
+
 ### 批判设计（1990–2004）
 
 Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性与诘问式设计；最早关于电子生活的批判物件。
+
+#### Designing Speculative Civics — Carl DiSalvo, Tom Jenkins, Thomas Lodato (2016)
+- 类型: 论文 · 状态: 同行评审 · 出处: CHI 2016 · 视角: 政策与政府, 人机交互研究 · 关键概念: 思辨公民学
+- 核心想法: 一组关于未来公民生活可能形态的通过设计做研究项目，作者把它们归为中介的、计算的与代理的三种公民性。
+- 论文: https://doi.org/10.1145/2858036.2858505 (CHI 2016) doi:10.1145/2858036.2858505
+
+#### Counterfunctional things: exploring possibilities in designing digital limitations — James Pierce, Eric Paulos (2014)
+- 类型: 论文 · 状态: 同行评审 · 出处: DIS 2014 (ACM) · 视角: 人机交互研究
+- 核心想法: 一组设计研究：故意与自身部分功能作对的数码相机与显示器，作为设计技术的一种取径。
+- 论文: https://doi.org/10.1145/2598510.2598522 (DIS 2014 (ACM)) doi:10.1145/2598510.2598522
+
+#### Agonistic participatory design: working with marginalised social movements — Erling Björgvinsson, Pelle Ehn, Per-Anders Hillgren (2012)
+- 类型: 论文 · 状态: 同行评审 · 出处: CoDesign 8(2-3) · 关键概念: 对抗式参与设计
+- 核心想法: 来自马尔默的生活实验室：参与式设计不求共识，而是让群体之间持续的分歧得以展开，使边缘化的社会运动能为自己的未来做原型。
+- 论文: https://doi.org/10.1080/15710882.2012.672577 (CoDesign 8(2-3)) doi:10.1080/15710882.2012.672577
+
+#### Critical Making: Conceptual and Material Studies in Technology and Social Life — Matt Ratto (2011)
+- 类型: 论文 · 状态: 同行评审 · 出处: The Information Society 27(4) · 关键概念: 批判性制作
+- 核心想法: Ratto 提出“批判性制作”：一起动手做东西（常用电子元件），借此反思技术与社会，共同制作的过程本身就是探究。
+- 论文: https://doi.org/10.1080/01972243.2011.583819 (The Information Society 27(4)) doi:10.1080/01972243.2011.583819
+
+#### Cultural Probes and the Value of Uncertainty — William W. Gaver, Andrew Boucher, Sarah Pennington, Brendan Walker (2004)
+- 类型: 论文 · 状态: 同行评审 · 出处: interactions 11(5) · 视角: 人机交互研究
+- 核心想法: 为探针辩护：它是灵感的来源而非数据，反对后来把它当作收集需求的工具。
+- 论文: https://doi.org/10.1145/1015530.1015555 (interactions 11(5)) doi:10.1145/1015530.1015555
 
 #### Designs for Fragile Personalities in Anxious Times — Anthony Dunne, Fiona Raby, Michael Anastassiades (2004)
 - 类型: 项目 · 出处: Dunne & Raby
@@ -5494,7 +5878,7 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 - 页面: https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/403/0
 
 #### Biopresence — Shiho Fukuhara, Georg Tremmel (2002)
-- 类型: 项目 · 出处: BCL · 视角: 身体与生物技术 · 尚未与来源页面核对
+- 类型: 项目 · 出处: BCL · 视角: 身体与生物技术
 - 核心想法: 把人的 DNA 编码进一棵树的 DNA，作为“活的纪念碑”，让生物技术成为一种新的坟墓。
 - 页面: https://web.archive.org/web/20160614012128/http://bcl.io/project/biopresence/
 
@@ -5614,7 +5998,7 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 - 页面: https://archinect.com/Sharp-Newton/project/the-solid-side
 
 #### Barbie Liberation Organization — Barbie Liberation Organization (later associated with ®TMark) (1993)
-- 类型: 项目 · 出处: US toy stores · 视角: 女性主义与酷儿, 游戏与玩 · 尚未与来源页面核对
+- 类型: 项目 · 出处: US toy stores · 视角: 女性主义与酷儿, 游戏与玩
 - 核心想法: 互换了发声盒的会说话芭比与特种兵玩偶被放回货架，让儿童玩具开口反对性别刻板印象。
 - 页面: https://web.archive.org/web/20250817194507/https://www.barbieliberation.org/
 
@@ -5638,7 +6022,7 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 皇家艺术学院的这个项目及其毕业生转向生物技术、身体、机器人与政策：人们说“思辨设计”时最常指的那批作品。
 
 #### (Im)possible Baby, Case 01: Asako & Moriga — Ai Hasegawa (2015)
-- 类型: 项目 · 出处: MIT Media Lab, Design Fiction Group; NHK · 视角: 女性主义与酷儿, 身体与生物技术 · 尚未与来源页面核对
+- 类型: 项目 · 出处: MIT Media Lab, Design Fiction Group; NHK · 视角: 女性主义与酷儿, 身体与生物技术
 - 核心想法: 根据一对真实女同伴侣的基因数据，模拟她们借 iPS 细胞技术可能生下的孩子，并做成全家福。
 - 页面: https://web.archive.org/web/20251211030836/https://aihasegawa.info/impossible-baby-case-01-asako-moriga
 
@@ -5648,12 +6032,12 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 - 页面: https://www.sternberg-press.com/product/black-transparency-the-right-to-know-in-the-age-of-mass-surveillance/
 
 #### Disaster Playground — Nelly Ben Hayoun (director) (2015)
-- 类型: 电影与剧集 · 出处: Nelly Ben Hayoun Studio / SXSW · 视角: 太空, 政策与政府 · 尚未与来源页面核对
+- 类型: 电影与剧集 · 出处: Nelly Ben Hayoun Studio / SXSW · 视角: 太空, 政策与政府
 - 核心想法: 纪录片，关注为小行星撞地球做预案的科学家与宇航员，以及灾难如何被演练和上演。
 - 页面: https://disasterplayground.com/
 
 #### Drone Aviary — Superflux (Anab Jain, Jon Ardern) (2015)
-- 类型: 项目 · 出处: Arts Council England; V&A, London · 视角: 城市与建筑, 人工智能, 政策与政府 · 尚未与来源页面核对
+- 类型: 项目 · 出处: Arts Council England; V&A, London · 视角: 城市与建筑, 人工智能, 政策与政府
 - 核心想法: 一群“干活”的无人机，从交通执法到流动广告，配一部以无人机视角拍摄的影片，看它们如何塑造城市生活。
 - 页面: https://superflux.in/work/drones/
 
@@ -5669,12 +6053,12 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 - 页面: https://collections.vam.ac.uk/item/O1317588/rare-earthenware-vessel-unknown-fields-division
 
 #### Real Prediction Machines — James Auger, Jimmy Loizeau (2015)
-- 类型: 物件与装置 · 出处: Auger-Loizeau · 视角: 人工智能 · 尚未与来源页面核对
+- 类型: 物件与装置 · 出处: Auger-Loizeau · 视角: 人工智能
 - 核心想法: 瓷质家用装置，用大数据、小数据和机器学习，提示某件私人之事正在临近。
 - 页面: https://web.archive.org/web/20190709164504/http://www.auger-loizeau.com/projects/real-prediction-machines
 
 #### Tranceflora – Amy's Glowing Silk — Sputniko!, Masaya Kushino, HOSOO, National Institute of Agrobiological Sciences (2015)
-- 类型: 物件与装置 · 出处: Gucci Gallery, Tokyo; V&A collection · 视角: 身体与生物技术, 女性主义与酷儿 · 尚未与来源页面核对
+- 类型: 物件与装置 · 出处: Gucci Gallery, Tokyo; V&A collection · 视角: 身体与生物技术, 女性主义与酷儿
 - 核心想法: 用植入水母与珊瑚基因的蚕吐出的发光丝织成礼服，讲一个爱情故事：作为时装的转基因工艺。
 - 页面: https://collections.vam.ac.uk/item/O1409017/tranceflora/
 
@@ -5694,17 +6078,17 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 - 页面: https://web.archive.org/web/20170309102135/http://johannaschmeer.com:80/bioplasticfantastic
 
 #### Blueprints for the Unknown — David Benqué (curator), Design Interactions Research (Anthony Dunne, head) (2014)
-- 类型: 展览、博物馆与博览会 · 出处: Z33, Hasselt / V2_, Rotterdam · 视角: 身体与生物技术 · 尚未与来源页面核对
+- 类型: 展览、博物馆与博览会 · 出处: Z33, Hasselt / V2_, Rotterdam · 视角: 身体与生物技术
 - 核心想法: Superflux、Tobias Revell 等人的情境作品，用纷乱的现实检验合成生物学的工程化许诺。
 - 页面: https://davidbenque.com/projects/blueprints-for-the-unknown/
 
 #### Sterile — Revital Cohen, Tuur Van Balen (2014)
-- 类型: 物件与装置 · 出处: Schering Stiftung / The Arts Catalyst · 视角: 身体与生物技术 · 尚未与来源页面核对
+- 类型: 物件与装置 · 出处: Schering Stiftung / The Arts Catalyst · 视角: 身体与生物技术
 - 核心想法: 45 条被改造成天生无生殖器官的白化金鱼：被当作物件制造、脱离生命循环的动物。
 - 页面: https://www.cohenvanbalen.com/work/sterile
 
 #### Synthetic Aesthetics: Investigating Synthetic Biology's Designs on Nature — Alexandra Daisy Ginsberg, Jane Calvert, Pablo Schyfter, Alistair Elfick, Drew Endy (2014)
-- 类型: 书 · 出处: MIT Press · 视角: 身体与生物技术 · 尚未与来源页面核对
+- 类型: 书 · 出处: MIT Press · 视角: 身体与生物技术
 - 核心想法: 合成生物学家、艺术家、设计师与社会科学家共同追问：当生命被当作可编程材料时，设计意味着什么。
 - 页面: https://www.daisyginsberg.com/work/synthetic-aesthetics-book
 
@@ -5713,17 +6097,17 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 - 核心想法: 为培养肉可能带来的菜肴写的 45 道食谱，在培养肉上桌之前先讨论它的伦理与审美。
 
 #### The New Weathermen — David Benqué (2014)
-- 类型: 项目 · 出处: Design Interactions Research, Royal College of Art · 视角: 身体与生物技术, 气候与生态, 政策与政府 · 尚未与来源页面核对
+- 类型: 项目 · 出处: Design Interactions Research, Royal College of Art · 视角: 身体与生物技术, 气候与生态, 政策与政府
 - 核心想法: 一个虚构的生态激进组织，用 DIY 合成生物学推动激进的环境变革，在行动主义与犯罪之间游走，追问各种绿色意识形态。
 - 页面: https://davidbenque.com/projects/the-new-weathermen/
 
 #### 75 Watt — Revital Cohen, Tuur Van Balen (2013)
-- 类型: 项目 · 出处: Cohen Van Balen; White Horse Electric Factory, Zhongshan · 视角: 中文世界的未来, 商业与企业 · 尚未与来源页面核对
+- 类型: 项目 · 出处: Cohen Van Balen; White Horse Electric Factory, Zhongshan · 视角: 中文世界的未来, 商业与企业
 - 核心想法: 一件在中国工厂生产的物品，唯一功能是为组装它的工人编排舞蹈；影片与物件被 MoMA 收藏。
 - 页面: https://www.cohenvanbalen.com/work/75-watt
 
 #### Designing for the Sixth Extinction — Alexandra Daisy Ginsberg (2013)
-- 类型: 项目 · 出处: Science Gallery Dublin · 视角: 身体与生物技术, 气候与生态 · 尚未与来源页面核对
+- 类型: 项目 · 出处: Science Gallery Dublin · 视角: 身体与生物技术, 气候与生态
 - 核心想法: 带着虚构专利的合成生物被放归自然，替代大灭绝中消失的物种：以工程来保护，及其中的矛盾。
 - 页面: https://www.daisyginsberg.com/work/designing-for-the-sixth-extinction
 
@@ -5733,12 +6117,12 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 - 页面: https://daisyginsberg.com/work/grow-your-own
 
 #### I Wanna Deliver a Dolphin… — Ai Hasegawa (2013)
-- 类型: 项目 · 出处: Royal College of Art, Design Interactions · 视角: 女性主义与酷儿, 身体与生物技术, 气候与生态 · 尚未与来源页面核对
+- 类型: 项目 · 出处: Royal College of Art, Design Interactions · 视角: 女性主义与酷儿, 身体与生物技术, 气候与生态
 - 核心想法: 借助合成胎盘，让女性孕育并产下濒危的毛伊海豚：关于生育、生态与欲望的提议。
 - 页面: https://web.archive.org/web/20260124183627/https://aihasegawa.info/i-wanna-deliver-a-dolphin
 
 #### Open Informant — Superflux (Jon Ardern, Yosuke Ushigome, Anab Jain) (2013)
-- 类型: 物件与装置 · 出处: Wearable Futures, Ravensbourne · 视角: 政策与政府 · 尚未与来源页面核对
+- 类型: 物件与装置 · 出处: Wearable Futures, Ravensbourne · 视角: 政策与政府
 - 核心想法: 一枚电子墨水胸牌，显示你手机通讯中会被国家监控捕捉的词，让身体成为抗议标语。
 - 页面: https://superflux.in/work/open-informant/
 
@@ -5748,7 +6132,7 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 - 页面: https://adam.harvey.studio/stealth-wear/
 
 #### The Moonwalk Machine – Selena's Step — Sputniko! (2013)
-- 类型: 视频 · 出处: Sputniko! · 视角: 女性主义与酷儿, 太空 · 尚未与来源页面核对
+- 类型: 视频 · 出处: Sputniko! · 视角: 女性主义与酷儿, 太空
 - 核心想法: 一个理科少女给月球车装上高跟鞋，要在月面留下第一串女性的足迹。
 - 页面: https://sputniko.com/The-Moonwalk-Machine
 
@@ -5763,7 +6147,7 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 - 页面: https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/666/0
 
 #### 88.7; Stories From The First Transnational Traders — Tobias Revell (2012)
-- 类型: 项目 · 出处: Royal College of Art, Design Interactions · 视角: 商业与企业 · 尚未与来源页面核对
+- 类型: 项目 · 出处: Royal College of Art, Design Interactions · 视角: 商业与企业
 - 核心想法: 2040 年代，一艘在北纬 88.7 度环绕北极的破冰船同时与全球市场交易，风险改写了交易员的大脑。
 - 页面: https://tobiasrevell.com/88-7-Stories-From-The-First-Transnational-Traders-2012-07
 
@@ -5789,12 +6173,13 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 - 页面: https://zachblas.info/works/facial-weaponization-suite/
 
 #### International Space Orchestra — Nelly Ben Hayoun (2012)
-- 类型: 项目 · 出处: NASA Ames Research Center / SETI Institute · 视角: 太空 · 尚未与来源页面核对
+- 类型: 项目 · 出处: NASA Ames Research Center / SETI Institute · 视角: 太空
 - 核心想法: 由 NASA Ames 与 SETI 研究所的航天科学家组成的乐团，为一部关于登月失败的歌剧而组建。
+- 视频: https://vimeo.com/57863847
 - 页面: https://ualresearchonline.arts.ac.uk/id/eprint/9535/
 
 #### New Mumbai — Tobias Revell (2012)
-- 类型: 电影与剧集 · 出处: Royal College of Art, Design Interactions · 视角: 身体与生物技术, 城市与建筑 · 尚未与来源页面核对
+- 类型: 电影与剧集 · 出处: Royal College of Art, Design Interactions · 视角: 身体与生物技术, 城市与建筑
 - 核心想法: 一部伪纪录片：达拉维的难民把走私来的工程真菌变成供热、照明与建材的基础设施，形成新的微经济。
 - 页面: https://tobiasrevell.com/New-Mumbai-2012-07
 
@@ -5809,23 +6194,25 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 - 页面: https://deweyhagborg.com/projects/stranger-visions
 
 #### The Immortal — Revital Cohen, Tuur Van Balen (2012)
-- 类型: 物件与装置 · 出处: Cohen Van Balen · 视角: 身体与生物技术 · 尚未与来源页面核对
+- 类型: 物件与装置 · 出处: Cohen Van Balen · 视角: 身体与生物技术
 - 核心想法: 人工心肺机、透析机、保温箱和呼吸机连成闭环，以盐水为血，彼此维持着“生命”。
 - 页面: https://www.cohenvanbalen.com/work/the-immortal
 
 #### When We All Live To 150 — Jaemin Paik (2012)
-- 类型: 项目 · 出处: Royal College of Art, Design Interactions · 视角: 政策与政府 · 尚未与来源页面核对
+- 类型: 项目 · 出处: Royal College of Art, Design Interactions · 视角: 政策与政府
 - 核心想法: 若人能活到 150 岁，家庭就成了可续签的合同：75 岁的 Moyra 加入新“两代家庭”的故事。
 - 页面: https://web.archive.org/web/20121001015048/http://www.design-interactions.rca.ac.uk/jaemin-paik/when-we-all-live-150
 
 #### Android Birthday — Kevin Grennan (2011)
-- 类型: 视频 · 出处: Royal College of Art, Design Interactions · 视角: 人工智能 · 尚未与来源页面核对
+- 类型: 视频 · 出处: Royal College of Art, Design Interactions · 视角: 人工智能
 - 核心想法: 一部短片：机器人庆祝自己被制造出来的纪念日，追问这样的仪式能否让人对机器产生共情。
+- 视频: https://vimeo.com/25238189
 - 页面: https://web.archive.org/web/20130513051940/http://www.kevingrennan.com/android-birthday/
 
 #### Everything Ends in Chaos — Ilona Gaynor (2011)
-- 类型: 项目 · 出处: Royal College of Art, Design Interactions · 视角: 商业与企业 · 尚未与来源页面核对
+- 类型: 项目 · 出处: Royal College of Art, Design Interactions · 视角: 商业与企业
 - 核心想法: 一只被设计出来的“黑天鹅”：一起绑架如何演变为全球金融崩溃，与银行家、经纪人和理算师合作，以物件、文本和影片呈现。
+- 视频: https://vimeo.com/25480554
 - 页面: https://web.archive.org/web/20170211214812/http://www.ilonagaynor.co.uk:80/Everything_Ends_In_Chaos/
 
 #### Facestate — Metahaven (2011)
@@ -5839,7 +6226,7 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 - 页面: https://creative-capital.org/projects/infinity-burial-project/
 
 #### Insects au Gratin — Susana Soares (2011)
-- 类型: 项目 · 出处: Science Gallery Dublin (EDIBLE, 2012) · 视角: 气候与生态 · 尚未与来源页面核对
+- 类型: 项目 · 出处: Science Gallery Dublin (EDIBLE, 2012) · 视角: 气候与生态
 - 核心想法: 把昆虫粉 3D 打印成诱人的形状，试探吃昆虫能否缓解世界粮食问题。
 - 页面: http://www.susanasoares.com/index.php?id=79
 
@@ -5849,12 +6236,12 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 - 页面: https://julianoliver.com/projects/newstweek/
 
 #### Republic of Salivation — Michael Burton, Michiko Nitta (Burton Nitta) (2011)
-- 类型: 项目 · 出处: Stroom Den Haag · 视角: 身体与生物技术, 政策与政府 · 尚未与来源页面核对
+- 类型: 项目 · 出处: Stroom Den Haag · 视角: 身体与生物技术, 政策与政府
 - 核心想法: 粮食短缺的未来，国家按劳动阶层配给改良作物，公民改造身体和唾液来消化它们。
 - 页面: http://www.burtonnitta.co.uk/RepublicOfSalivation.html
 
 #### Song of the Machine — Superflux (Anab Jain, Jon Ardern, Justin Pickard) (2011)
-- 类型: 项目 · 出处: Science Gallery, Trinity College Dublin · 视角: 身体与生物技术 · 尚未与来源页面核对
+- 类型: 项目 · 出处: Science Gallery, Trinity College Dublin · 视角: 身体与生物技术
 - 核心想法: 一部影片与一个头戴设备，设想光遗传学恢复视力之后的生活：经改造的眼睛看见人类视域之外的色彩。
 - 页面: https://superflux.in/work/song-of-the-machine/
 
@@ -5864,7 +6251,7 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 - 页面: https://www.moma.org/calendar/exhibitions/1071
 
 #### The Opera of Prehistoric Creatures — Marguerite Humeau (2011)
-- 类型: 项目 · 出处: Royal College of Art, Design Interactions · 视角: 身体与生物技术 · 尚未与来源页面核对
+- 类型: 项目 · 出处: Royal College of Art, Design Interactions · 视角: 身体与生物技术
 - 核心想法: 与古生物学家合作，重建猛犸、陆行鲸等灭绝生物的喉部，在装置歌剧中让失落的声音再次响起。
 - 页面: https://margueritehumeau.com/exhibitions/the-opera-of-prehistoric-creatures/
 
@@ -5884,12 +6271,12 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 - 页面: https://web.archive.org/web/2013/http://www.pohflepp.com/?q=yesterdaystoday
 
 #### 5th Dimensional Camera — Superflux (Anab Jain, Jon Ardern) (2010)
-- 类型: 物件与装置 · 出处: EPSRC IMPACT!, Royal College of Art · 尚未与来源页面核对
+- 类型: 物件与装置 · 出处: EPSRC IMPACT!, Royal College of Art
 - 核心想法: 一台能拍下平行宇宙片段的虚构相机，与量子计算研究者合作，作为他们研究的隐喻。
 - 页面: https://superflux.in/work/5th-dimensional-camera/
 
 #### Acoustic Botany — David Benqué (2010)
-- 类型: 项目 · 出处: Royal College of Art, Design Interactions · 视角: 身体与生物技术 · 尚未与来源页面核对
+- 类型: 项目 · 出处: Royal College of Art, Design Interactions · 视角: 身体与生物技术
 - 核心想法: 用合成生物学改造植物来奏乐的花园，从会发声的虫瘿到按节奏啃食的昆虫，设想为愉悦而设计生命。
 - 页面: https://davidbenque.com/projects/acoustic-botany/
 
@@ -5904,32 +6291,32 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 - 页面: https://adam.harvey.studio/cvdazzle
 
 #### Crowbot Jenny — Sputniko! (2010)
-- 类型: 视频 · 出处: Royal College of Art, Design Interactions · 视角: 女性主义与酷儿 · 尚未与来源页面核对
+- 类型: 视频 · 出处: Royal College of Art, Design Interactions · 视角: 女性主义与酷儿
 - 核心想法: 孤独少女造出会发出秃鼻乌鸦叫声的机器乌鸦，与乌鸦对话：一支关于动物智能与孤独的流行影像。
 - 页面: https://sputniko.com/Crowbot-Jenny
 
 #### Euthanasia Coaster — Julijonas Urbonas (2010)
-- 类型: 物件与装置 · 出处: Royal College of Art, Design Interactions · 尚未与来源页面核对
+- 类型: 物件与装置 · 出处: Royal College of Art, Design Interactions
 - 核心想法: 一座假想的过山车，用持续的高 G 力以“人道”方式结束乘客生命：关于设计、快感与死亡的挑衅。
 - 页面: https://www.julijonasurbonas.lt/projects/euthanasia-coaster
 
 #### Fabulous Fabbers — David Benqué (2010)
-- 类型: 项目 · 出处: Impact! exhibition, Royal College of Art / EPSRC · 视角: 商业与企业, 城市与建筑 · 尚未与来源页面核对
+- 类型: 项目 · 出处: Impact! exhibition, Royal College of Art / EPSRC · 视角: 商业与企业, 城市与建筑
 - 核心想法: 把本地化、一次性的 3D 打印工厂想象成街头摊位、马戏帐篷和大篷车，其中一个摊位能打印出自己的副本。
 - 页面: https://davidbenque.com/projects/fabulous-fabbers/
 
 #### Glowing Sushi — Center for Genomic Gastronomy (Zack Denfeld, Cathrine Kramer) (2010)
-- 类型: 视频 · 出处: Center for Genomic Gastronomy · 视角: 身体与生物技术 · 尚未与来源页面核对
+- 类型: 视频 · 出处: Center for Genomic Gastronomy · 视角: 身体与生物技术
 - 核心想法: 一档烹饪节目，把首个公开出售的转基因宠物 GloFish 做成寿司，追问工程动物会进入食物链的哪一环。
 - 页面: https://genomicgastronomy.com/work/2010-2/glowing-sushi/
 
 #### Happylife — James Auger, Jimmy Loizeau (2010)
-- 类型: 物件与装置 · 出处: Auger-Loizeau, with Aberystwyth University · 视角: 人工智能 · 尚未与来源页面核对
+- 类型: 物件与装置 · 出处: Auger-Loizeau, with Aberystwyth University · 视角: 人工智能
 - 核心想法: 一块家庭表盘，用面部热成像读出每个家人的情绪，并预报将来的低落：被动画像进入家中。
 - 页面: https://web.archive.org/web/20190724091852/http://www.auger-loizeau.com/projects/happylife
 
 #### I Cling to Virtue — Noam Toran, Onkar Kular, Keith R. Jones (2010)
-- 类型: 展览、博物馆与博览会 · 出处: Victoria and Albert Museum, London · 尚未与来源页面核对
+- 类型: 展览、博物馆与博览会 · 出处: Victoria and Albert Museum, London
 - 核心想法: 一个虚构的东伦敦犹太-锡克混血家族的档案：物件、短篇与影片，以碎片讲述一个世纪。
 - 页面: http://noamtoran.com/NT2009/projects/i-cling-to-virtue
 
@@ -5949,17 +6336,17 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 - 页面: https://nextnature.org/en/mission/projects/nano-supermarket
 
 #### Pathogen Hunter — Susana Soares, Mikael Metthey (2010)
-- 类型: 物件与装置 · 出处: EPSRC IMPACT! exhibition, Royal College of Art · 视角: 身体与生物技术 · 尚未与来源页面核对
+- 类型: 物件与装置 · 出处: EPSRC IMPACT! exhibition, Royal College of Art · 视角: 身体与生物技术
 - 核心想法: 为一个人人自行“猎捕”皮肤与物体表面细菌的未来设计的自我监测工具，与微生物学家合作完成。
 - 页面: http://www.susanasoares.com/index.php?id=41
 
 #### Pigeon d'Or — Tuur Van Balen (2010)
-- 类型: 项目 · 出处: Royal College of Art, Design Interactions · 视角: 身体与生物技术, 城市与建筑 · 尚未与来源页面核对
+- 类型: 项目 · 出处: Royal College of Art, Design Interactions · 视角: 身体与生物技术, 城市与建筑
 - 核心想法: 改造细菌，让城市鸽子排出肥皂，再配一个阳台鸽舍：把合成生物学用在被视为害鸟的动物身上。
 - 页面: https://www.cohenvanbalen.com/work/pigeon-dor
 
 #### Policing Genes — Thomas Thwaites (2010)
-- 类型: 项目 · 出处: EPSRC IMPACT! exhibition, Royal College of Art · 视角: 身体与生物技术, 政策与政府 · 尚未与来源页面核对
+- 类型: 项目 · 出处: EPSRC IMPACT! exhibition, Royal College of Art · 视角: 身体与生物技术, 政策与政府
 - 核心想法: 警方蜂箱采集花粉，揪出被业余者改基因来产毒品的园艺植物：基因犯罪的近未来。
 - 页面: https://www.thomasthwaites.com/policing-genes/
 
@@ -5979,7 +6366,7 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 - 页面: https://web.archive.org/web/20220926064139/http://www.auger-loizeau.com/projects/afterlife
 
 #### Carnivorous Domestic Entertainment Robots — James Auger, Jimmy Loizeau, Aleksandar Zivanovic (2009)
-- 类型: 物件与装置 · 出处: Auger-Loizeau / Material Beliefs · 视角: 身体与生物技术, 人工智能 · 尚未与来源页面核对
+- 类型: 物件与装置 · 出处: Auger-Loizeau / Material Beliefs · 视角: 身体与生物技术, 人工智能
 - 核心想法: 靠捕捉苍蝇和老鼠喂养微生物燃料电池的家用机器人：机器人不再是人形助手，而成了会捕食的家具。
 - 页面: https://web.archive.org/web/20190724084108/http://www.auger-loizeau.com/projects/robots
 
@@ -5989,22 +6376,22 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 - 页面: https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/510/0
 
 #### E. chromi — Alexandra Daisy Ginsberg, James King, University of Cambridge iGEM 2009 team (2009)
-- 类型: 项目 · 出处: University of Cambridge / iGEM 2009 · 视角: 身体与生物技术 · 尚未与来源页面核对
+- 类型: 项目 · 出处: University of Cambridge / iGEM 2009 · 视角: 身体与生物技术
 - 核心想法: 设计师与剑桥 iGEM 团队合作研发能分泌颜色的大肠杆菌，并设想用变色粪便诊断疾病等用途。
 - 页面: https://www.daisyginsberg.com/work/echromi-living-colour-from-bacteria
 
 #### Growth Assembly — Alexandra Daisy Ginsberg, Sascha Pohflepp (2009)
-- 类型: 项目 · 出处: Alexandra Daisy Ginsberg · 视角: 身体与生物技术, 气候与生态 · 尚未与来源页面核对
+- 类型: 项目 · 出处: Alexandra Daisy Ginsberg · 视角: 身体与生物技术, 气候与生态
 - 核心想法: 一组水彩：在全球运输变得难以负担的未来，植物被编码去“长出”消费品的零件。
 - 页面: https://www.daisyginsberg.com/work/growth-assembly
 
 #### Material Beliefs — Jacob Beaver, Tobie Kerridge, Sarah Pennington (eds.) (2009)
-- 类型: 书 · 出处: Goldsmiths, University of London / Interaction Research Studio · 视角: 身体与生物技术 · 尚未与来源页面核对
+- 类型: 书 · 出处: Goldsmiths, University of London / Interaction Research Studio · 视角: 身体与生物技术
 - 核心想法: 一个两年期 EPSRC 项目的记录：设计师与生物工程师合作制作原型，引发公众对生物医学与控制论研究的讨论。
 - 页面: https://research.gold.ac.uk/id/eprint/2316/
 
 #### Smell+ — James Auger, Jimmy Loizeau (2009)
-- 类型: 项目 · 出处: Auger-Loizeau · 视角: 身体与生物技术 · 尚未与来源页面核对
+- 类型: 项目 · 出处: Auger-Loizeau · 视角: 身体与生物技术
 - 核心想法: 嗅觉相亲、辨认自身气味、凭气味诊病的装置，基于对人类最被忽视的感官的新研究。
 - 页面: https://web.archive.org/web/20190724084117/http://www.auger-loizeau.com/projects/smell
 
@@ -6014,7 +6401,7 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 - 页面: https://web.archive.org/web/20111028214415/http://www.nellyben.com:80/projects/super-k-sonic-booooum/
 
 #### The Cloud Project — Zoe Papadopoulou, Cathrine Kramer (2009)
-- 类型: 项目 · 出处: Royal College of Art, Design Interactions · 视角: 气候与生态, 游戏与玩 · 尚未与来源页面核对
+- 类型: 项目 · 出处: Royal College of Art, Design Interactions · 视角: 气候与生态, 游戏与玩
 - 核心想法: 让云朵下起冰淇淋雪的实验，以游戏方式回应纳米技术和行星尺度的天气工程。
 - 页面: https://web.archive.org/web/20120719062358/http://www.design-interactions.rca.ac.uk/zoe-papadopoulou/cloud-project-collaboration-cathrine-kramer
 
@@ -6029,47 +6416,47 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 - 页面: https://web.archive.org/web/20120715015622/http://www.nellyben.com/projects/the-soyuz-chair-2/
 
 #### The Synthetic Kingdom: A Natural History of the Synthetic Future — Alexandra Daisy Ginsberg (2009)
-- 类型: 项目 · 出处: Royal College of Art, Design Interactions · 视角: 身体与生物技术 · 尚未与来源页面核对
+- 类型: 项目 · 出处: Royal College of Art, Design Interactions · 视角: 身体与生物技术
 - 核心想法: 一部合成生物学所塑造之未来的自然史：会炼金的结肠、由工程菌形成的 CMYK 牙菌斑。
 - 页面: https://www.daisyginsberg.com/work/synthetic-kingdom
 
 #### The Toaster Project — Thomas Thwaites (2009)
-- 类型: 项目 · 出处: Royal College of Art, Design Interactions · 视角: 气候与生态, 商业与企业 · 尚未与来源页面核对
+- 类型: 项目 · 出处: Royal College of Art, Design Interactions · 视角: 气候与生态, 商业与企业
 - 核心想法: 一个人从零开始造一台廉价电烤面包机，自己炼铁、做塑料，暴露出全球供应链所遮蔽的一切。
 - 页面: https://www.thomasthwaites.com/the-toaster-project/
 
 #### What If... — Anthony Dunne, Fiona Raby (curators) (2009)
-- 类型: 展览、博物馆与博览会 · 出处: Science Gallery, Trinity College Dublin · 尚未与来源页面核对
+- 类型: 展览、博物馆与博览会 · 出处: Science Gallery, Trinity College Dublin
 - 核心想法: Dunne 与 Raby 策划的假想产品展，汇集他们自己和 Design Interactions 毕业生的作品，从烤面包机计划到黄金研究所。
 - 页面: https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/512/0
 
 #### Bat Billboard — Natalie Jeremijenko, Chris Woebken (2008)
-- 类型: 项目 · 出处: xDesign Environmental Health Clinic, New York · 视角: 气候与生态, 城市与建筑 · 尚未与来源页面核对
+- 类型: 项目 · 出处: xDesign Environmental Health Clinic, New York · 视角: 气候与生态, 城市与建筑
 - 核心想法: 把高速公路广告牌背面改造成蝙蝠栖息地的提案，屏幕会播报蝙蝠何时出发去捕食昆虫。
 - 页面: https://chriswoebken.com/Bat-Billboard
 
 #### Common Flowers / Flower Commons — Shiho Fukuhara, Georg Tremmel (BCL) (2008)
-- 类型: 项目 · 出处: BCL · 视角: 身体与生物技术 · 尚未与来源页面核对
+- 类型: 项目 · 出处: BCL · 视角: 身体与生物技术
 - 核心想法: 克隆并散播三得利拥有专利的蓝色转基因康乃馨，这种只为好看而改造的花，借此追问谁拥有被工程化的生命。
 - 页面: https://web.archive.org/web/20110627175146/http://common-flowers.org/
 
 #### Life Support — Revital Cohen (2008)
-- 类型: 项目 · 出处: Royal College of Art, Design Interactions · 视角: 身体与生物技术 · 尚未与来源页面核对
+- 类型: 项目 · 出处: Royal College of Art, Design Interactions · 视角: 身体与生物技术
 - 核心想法: 让退役赛狗和转基因绵羊成为呼吸机与透析病人的陪伴式生命维持“设备”。
 - 页面: https://www.cohenvanbalen.com/work/life-support
 
 #### The MacGuffin Library — Noam Toran, Onkar Kular, Keith R. Jones (2008)
-- 类型: 物件与装置 · 出处: Somerset House, London ('Wouldn't it be Nice', 2008) · 尚未与来源页面核对
+- 类型: 物件与装置 · 出处: Somerset House, London ('Wouldn't it be Nice', 2008)
 - 核心想法: 为虚构电影制作的黑色树脂物件，每件都是一段反事实故事的“麦高芬”，如被占领的白金汉宫里戈培尔的茶壶。
 - 页面: http://noamtoran.com/NT2009/projects/the-macguffin-library
 
 #### Animal Superpowers — Chris Woebken, Kenichi Okada (2007)
-- 类型: 物件与装置 · 出处: Royal College of Art, Design Interactions · 视角: 游戏与玩, 气候与生态 · 尚未与来源页面核对
+- 类型: 物件与装置 · 出处: Royal College of Art, Design Interactions · 视角: 游戏与玩, 气候与生态
 - 核心想法: 让孩子像蚂蚁、鸟或长颈鹿一样感知世界的可穿戴装置：放大视觉、感受震动或抬高视线。
 - 页面: https://chriswoebken.com/Animal-Superpowers
 
 #### Bee's — Susana Soares (2007)
-- 类型: 物件与装置 · 出处: Royal College of Art, Design Interactions · 视角: 身体与生物技术 · 尚未与来源页面核对
+- 类型: 物件与装置 · 出处: Royal College of Art, Design Interactions · 视角: 身体与生物技术
 - 核心想法: 吹制玻璃器皿，里面受训的蜜蜂从人的呼吸中嗅出疾病或怀孕：让昆虫成为诊断伙伴。
 - 页面: http://www.susanasoares.com/index.php?id=52
 
@@ -6084,12 +6471,12 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 - 页面: https://web.archive.org/web/2020/http://dunneandraby.co.uk/content/projects/75/0
 
 #### Environmental Health Clinic — Natalie Jeremijenko (2007)
-- 类型: 项目 · 出处: xDesign, New York University · 视角: 气候与生态, 城市与建筑 · 尚未与来源页面核对
+- 类型: 项目 · 出处: xDesign, New York University · 视角: 气候与生态, 城市与建筑
 - 核心想法: 一家诊所：“急患”带着环境忧虑前来，拿到的是去做在地行动的处方，把健康重新理解为环境共同的状态。
 - 页面: https://web.archive.org/web/20081229122449/http://www.environmentalhealthclinic.net:80/
 
 #### New Sensual Interfaces — Chris Woebken (2007)
-- 类型: 视频 · 出处: Royal College of Art, Design Interactions · 视角: 人机交互研究 · 尚未与来源页面核对
+- 类型: 视频 · 出处: Royal College of Art, Design Interactions · 视角: 人机交互研究
 - 核心想法: 影片中，上班族把亚麻籽当作“智能尘埃”来分拣与传递，设想纳米技术如何让数据变成可以握在手中的东西。
 - 页面: https://chriswoebken.com/New-Sensual-Interfaces
 
@@ -6119,7 +6506,7 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 - 页面: https://theyesmen.org/project/halliburton
 
 #### Desire Management — Noam Toran (2005)
-- 类型: 电影与剧集 · 出处: Raindance Film Festival, London · 尚未与来源页面核对
+- 类型: 电影与剧集 · 出处: Raindance Film Festival, London
 - 核心想法: 五段短片：定制家电满足疏离之人私密而离经叛道的欲望，家成了最后的私人疆域。
 - 页面: http://noamtoran.com/NT2009/projects/desire-management
 
@@ -6139,33 +6526,44 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 
 #### Cybroc: Cyborgizing Broccoli for Longevity — Ke Huang, Yue Zhou, Xi He, Weibo Chen, Botao Amber Hu (2025)
 - 类型: 物件与装置 · 状态: 预印本 · 出处: arXiv · 模式: 演绎
-- 核心想法: 动态装置：装上义肢的西兰花做“长寿训练”，直到腐烂——对人体增强文化的讽刺。
+- 核心想法: 动态装置：装上义肢的西兰花做“长寿训练”，直到腐烂：对人体增强文化的讽刺。
 - 论文: https://arxiv.org/abs/2507.21064 (arXiv)
 
 #### Invocation for Hope — Superflux (2021)
-- 类型: 项目 · 出处: Superflux · 视角: 气候与生态 · 尚未与来源页面核对
-- 核心想法: 一件装置：烧毁的森林被重建为正在再生的森林，关于超越人类中心的未来的希望。
-- 页面: https://superflux.in/work/invocation-for-hope/
+- 类型: 项目 · 出处: MAK, Vienna · 视角: 气候与生态 · 尚未与来源页面核对
+- 核心想法: 在维也纳应用艺术博物馆重建的一片烧毁松林，正在再生，关于超越人类中心的未来的希望。
+- 页面: https://superflux.in/work/invocation-for-hope-3/
+
+#### 20XX年の革命家になるには──スペキュラティヴ・デザインの授業 (How to Become a Revolutionary in 20XX: A Class in Speculative Design) — 長谷川愛 (Ai Hasegawa) (2020)
+- 类型: 书 · 出处: BNN · 视角: 女性主义与酷儿
+- 核心想法: 由皇家艺术学院设计交互系与麻省理工设计虚构组出身的作者写给日本读者的思辨设计教科书。
+- 页面: https://ndlsearch.ndl.go.jp/en/books/R100000002-I030182202
 
 #### Planet City — Liam Young (2020)
-- 类型: 项目 · 出处: Liam Young / NGV Triennial · 视角: 城市与建筑, 气候与生态 · 尚未与来源页面核对
+- 类型: 项目 · 出处: NGV Triennial, Melbourne · 视角: 城市与建筑, 气候与生态 · 尚未与来源页面核对
 - 核心想法: 一座容纳全部一百亿人、只占地球 0.002% 的思辨城市，让其余土地重新野化。
 - 页面: https://liamyoung.org/projects/planet-city
+
+#### More-Than Human Centred Design: Considering Other Things — Paul Coulton, Joseph Galen Lindley (2019)
+- 类型: 论文 · 状态: 同行评审 · 出处: The Design Journal 22(4) · 视角: 气候与生态 · 关键概念: 超越人类的设计
+- 核心想法: 主张设计应顾及非人类的利益相关者：动物、生态系统与机器，并把思辨设计作为做到这一点的途径。
+- 论文: https://doi.org/10.1080/14606925.2019.1614320 (The Design Journal 22(4)) doi:10.1080/14606925.2019.1614320
 
 #### Mitigation of Shock — Superflux (2017)
 - 类型: 物件与装置 · 出处: Superflux · 模式: 演绎 · 视角: 气候与生态 · 尚未与来源页面核对
 - 核心想法: 一套适应气候与经济冲击的 2050 年代伦敦公寓，观众可以走进其中。
+- 内容: Superflux 为巴塞罗那当代文化中心搭建了一整套 2050 年代的公寓：食物计算机、采集来的菌类、鱼缸，以及一份未来报纸的版面。2019 年它在新加坡艺术科学博物馆重建。观众不是阅读，而是亲身走进一种在气候与经济冲击之后仍然可信的日常生活。
 - 页面: https://superflux.in/work/mitigation-of-shock/
 
-#### Where the City Can't See — Liam Young (2016)
-- 类型: 项目 · 出处: Liam Young · 视角: 城市与建筑 · 尚未与来源页面核对
-- 核心想法: 一部完全用激光扫描仪拍摄的虚构影片，讲述中资底特律汽车厂的工人。
-- 页面: https://liamyoung.org/projects/where-the-city-cant-see
+#### Where the City Can't See — Liam Young (director), Tim Maughan (writer) (2016)
+- 类型: 项目 · 出处: Abandon Normal Devices · 视角: 城市与建筑 · 尚未与来源页面核对
+- 核心想法: 一部完全用激光扫描仪拍摄的虚构影片，讲述底特律一个中资经济特区里的工人。
+- 页面: https://liamyoung.org/projects/where-the-city-can-t-see
 
-#### Speculative Futures (community) — Speculative Futures network (2014)
+#### Speculative Futures (community) — Speculative Futures network (2015)
 - 类型: 项目 · 出处: Speculative Futures · 模式: 分享 · 尚未与来源页面核对
-- 核心想法: 面向思辨设计与未来实践者的全球地方聚会网络。
-- 页面: https://speculativefutures.org/
+- 核心想法: 面向思辨设计与未来实践者的全球地方聚会网络，由 Phil Balagtas 在旧金山发起。
+- 页面: https://web.archive.org/web/20210416031503/http://speculativefutures.org/
 
 ### 理论与方法
 
@@ -6177,15 +6575,40 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 - 内容: Dunne 与 Raby 主张，设计可以从解决问题转向对可能的未来提出问题。他们以自己的项目以及艺术、文学与电影为例，阐述思辨设计：把“如果……会怎样”的情景做成可触摸的东西，让人们讨论自己想要什么样的未来。
 - 页面: https://mitpress.mit.edu/9780262019842/speculative-everything/
 
-#### Not Here, Not Now: Speculative Thought, Impossibility, and the Design Imagination — Anthony Dunne, Fiona Raby (2024)
-- 类型: 书 · 出处: MIT Press · 尚未与来源页面核对
+#### A Systematic Literature Review of the Speculative Design Process and a Proposed Framework for Speculative Design — David Cardenas Cordova, Nick Kelly, Leo Rezayan (2025)
+- 类型: 论文 · 状态: 同行评审 · 出处: Design Science 11
+- 核心想法: 综述思辨设计研究，提出一个四阶段的流程。
+- 论文: https://doi.org/10.1017/dsj.2025.10030 (Design Science 11) doi:10.1017/dsj.2025.10030
+
+#### Not Here, Not Now: Speculative Thought, Impossibility, and the Design Imagination — Anthony Dunne, Fiona Raby (2025)
+- 类型: 书 · 出处: MIT Press
 - 核心想法: Dunne 与 Raby 的后期转向：从可信的未来转向“不可能”：思想实验、理想世界与设计想象。
-- 页面: https://mitpress.mit.edu/9780262549608/not-here-not-now/
+- 论文: https://doi.org/10.7551/mitpress/15700.001.0001 (MIT Press) doi:10.7551/mitpress/15700.001.0001
+
+#### 另类想象力：思辨设计 (Alternative Imagination: Speculative Design) — 张黎 (Zhang Li) (2025)
+- 类型: 书 · 出处: 上海三联书店 (Shanghai Joint Publishing) · 视角: 中文世界的未来
+- 核心想法: 《思辨一切》译者所著的第一部中文思辨设计专著，Anthony Dunne 作序。
+- 页面: https://product.suning.com/0071615541/12447402134.html
+
+#### Co-creating Pluralistic Futures: A Systematic Literature Review on Participatory Speculative Design — Yingfei Ye, Duoduo Zhang (2024)
+- 类型: 论文 · 状态: 同行评审 · 出处: DRS 2024
+- 核心想法: 综述参与式思辨设计：谁参与、用什么方法、产生的未来有多多元。
+- 论文: https://doi.org/10.21606/drs.2024.1316 (DRS 2024) doi:10.21606/drs.2024.1316
 
 #### In Tension with Progression: Grasping the Frictional Tendencies of Speculative, Critical, and other Alternative Designs — James Pierce (2021)
 - 类型: 论文 · 状态: 同行评审 · 出处: CHI 2021 · 视角: 人机交互研究
 - 核心想法: 为何思辨与批判设计抗拒被做成产品：摩擦是它们的根本特征。
 - 论文: https://doi.org/10.1145/3411764.3445406 (CHI 2021) doi:10.1145/3411764.3445406
+
+#### Not to Scale: How the Small Becomes Large, the Large Becomes Unthinkable, and the Unthinkable Becomes Possible — Jamer Hunt (2020)
+- 类型: 书 · 出处: Grand Central Publishing
+- 核心想法: 尺度是设计的隐藏难题：小行动如何累积成大到无法思考的系统，以及如何跨尺度设计。
+- 页面: https://www.hachettebookgroup.com/titles/jamer-hunt/not-to-scale/9781538715888/
+
+#### A 'speculative pasts' pedagogy: where speculative design meets historical thinking — Laine Nooney, Tega Brain (2019)
+- 类型: 论文 · 状态: 同行评审 · 出处: Digital Creativity
+- 核心想法: 学生研究技术史上的一个时刻，为一段本可能发生的过去设计一件物品。
+- 论文: https://doi.org/10.1080/14626268.2019.1683042 (Digital Creativity) doi:10.1080/14626268.2019.1683042
 
 #### Discursive Design: Critical, Speculative, and Alternative Things — Bruce M. Tharp, Stephanie M. Tharp (2018)
 - 类型: 书 · 出处: MIT Press · 关键概念: 话语设计 · 尚未与来源页面核对
@@ -6196,6 +6619,26 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 - 类型: 书 · 出处: Bloomsbury · 尚未与来源页面核对
 - 核心想法: 批判设计的历史与类型学：联想式、思辨式与批判式实践。
 
+#### Design Anthropological Futures — Rachel Charlotte Smith, Kasper Tang Vangkilde, Mette Gislev Kjærsgaard, Ton Otto, Joachim Halse, Thomas Binder (eds.) (2016)
+- 类型: 书 · 出处: Bloomsbury (Routledge reissue 2020)
+- 核心想法: 人类学家与设计师谈如何与社群一起造未来：在当下实践中介入与预演，而不是预测。
+- 论文: https://doi.org/10.4324/9781003085188 (Bloomsbury (Routledge reissue 2020)) doi:10.4324/9781003085188
+
+#### Design Frictions for Mindful Interactions: The Case for Microboundaries — Anna L. Cox, Sandy J. J. Gould, Marta E. Cecchinato, Ioanna Iacovides, Ian Renfree (2016)
+- 类型: 论文 · 状态: 同行评审 · 出处: CHI 2016 Extended Abstracts · 视角: 人机交互研究 · 关键概念: 设计摩擦（微边界）
+- 核心想法: 主张在界面中设置细小的刻意阻碍，打断自动化的使用：摩擦作为用户体验工具，而非未来工具。
+- 论文: https://doi.org/10.1145/2851581.2892410 (CHI 2016 Extended Abstracts) doi:10.1145/2851581.2892410
+
+#### Design and the Future: Temporal Politics of 'Making a Difference' — Ramia Mazé (2016)
+- 类型: 论文 · 状态: 同行评审 · 出处: Design Anthropological Futures (Bloomsbury)
+- 核心想法: 设计未来承载着时间的政治：谁的未来被带到当下，“带来改变”的设计又如何决定这一点。
+- 论文: https://doi.org/10.5040/9781474280617.ch-003 (Design Anthropological Futures (Bloomsbury)) doi:10.5040/9781474280617.ch-003
+
+#### From Research Prototype to Research Product — William Odom, Ron Wakkary, Youn-kyung Lim, Audrey Desjardins, Bart Hengeveld, Richard Banks (2016)
+- 类型: 论文 · 状态: 同行评审 · 出处: CHI 2016 · 视角: 人机交互研究 · 关键概念: 研究产品
+- 核心想法: 定义“研究产品”：完成度高、足够耐用、能让人们共同生活数月的物件，从而在日常生活中而非短期试用中研究一种可能的未来技术。
+- 论文: https://doi.org/10.1145/2858036.2858447 (CHI 2016) doi:10.1145/2858036.2858447
+
 #### Design, When Everybody Designs: An Introduction to Design for Social Innovation — Ezio Manzini (2015)
 - 类型: 书 · 出处: MIT Press · 模式: 分享 · 尚未与来源页面核对
 - 核心想法: Manzini 论“扩散的设计”与社会创新：社会重新设计自身未来的方式。
@@ -6204,6 +6647,11 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 - 类型: 论文 · 状态: 同行评审 · 出处: Aarhus Conference on Critical Alternatives 2015 · 视角: 人机交互研究 · 关键概念: 物质思辨
 - 核心想法: 在日常环境中真实运作的物件，作为反事实的“可能世界”。
 - 论文: https://doi.org/10.7146/aahcc.v1i1.21299 (Aarhus Conference on Critical Alternatives 2015) doi:10.7146/aahcc.v1i1.21299
+
+#### Transition Design: A Proposal for a New Area of Design Practice, Study, and Research — Terry Irwin (2015)
+- 类型: 论文 · 状态: 同行评审 · 出处: Design and Culture 7(2) · 视角: 气候与生态 · 关键概念: 转型设计
+- 核心想法: 转型设计：为走向可持续未来的长期社会转型而设计。
+- 论文: https://doi.org/10.1080/17547075.2015.1051829 (Design and Culture 7(2)) doi:10.1080/17547075.2015.1051829
 
 #### Speculative design: crafting the speculation — James Auger (2013)
 - 类型: 论文 · 状态: 同行评审 · 出处: Digital Creativity 24(1) · 关键概念: 知觉桥梁
@@ -6220,10 +6668,45 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 - 核心想法: 承担“对抗”工作的设计：激发政治分歧，而非化解它。
 - 页面: https://mitpress.mit.edu/9780262017381/adversarial-design/
 
+#### Annotated portfolios — Bill Gaver, John Bowers (2012)
+- 类型: 论文 · 状态: 同行评审 · 出处: interactions 19(4) · 视角: 人机交互研究 · 关键概念: 注释作品集
+- 核心想法: 主张通过设计做研究以“注释作品集”来报告知识：一组设计物件，配上简短注释，说明它们的共同点与差异。
+- 论文: https://doi.org/10.1145/2212877.2212889 (interactions 19(4)) doi:10.1145/2212877.2212889
+
+#### Strong Concepts: Intermediate-Level Knowledge in Interaction Design Research — Kristina Höök, Jonas Löwgren (2012)
+- 类型: 论文 · 状态: 同行评审 · 出处: ACM Transactions on Computer-Human Interaction 19(3) · 视角: 人机交互研究 · 关键概念: 强概念
+- 核心想法: 设计研究产出“强概念”：介于具体物件与普遍理论之间的知识，具有生成性，也可被争论。
+- 论文: https://doi.org/10.1145/2362364.2362371 (ACM Transactions on Computer-Human Interaction 19(3)) doi:10.1145/2362364.2362371
+
+#### The Logic of Annotated Portfolios: Communicating the Value of 'Research Through Design' — John Bowers (2012)
+- 类型: 论文 · 状态: 同行评审 · 出处: DIS 2012 · 视角: 人机交互研究
+- 核心想法: 阐述为何注释作品集是报告设计研究所得的恰当形式。
+- 论文: https://doi.org/10.1145/2317956.2317968 (DIS 2012) doi:10.1145/2317956.2317968
+
+#### Undesigning Technology: Considering the Negation of Design by Design — James Pierce (2012)
+- 类型: 论文 · 状态: 同行评审 · 出处: CHI 2012 · 视角: 人机交互研究
+- 核心想法: 移除、抑制或否定技术的设计：Pierce 后来称为“摩擦性”的那种抗拒的早期表述。
+- 论文: https://doi.org/10.1145/2207676.2208540 (CHI 2012) doi:10.1145/2207676.2208540
+
+#### Design Research Through Practice: From the Lab, Field, and Showroom — Ilpo Koskinen, John Zimmerman, Thomas Binder, Johan Redström, Stephan Wensveen (2011)
+- 类型: 书 · 出处: Morgan Kaufmann · 视角: 人机交互研究 · 关键概念: 实验室、田野、展厅
+- 核心想法: 把建构性设计研究分为三种传统：实验室、田野与展厅，批判与思辨设计属于展厅。
+- 页面: https://shop.elsevier.com/books/design-research-through-practice/koskinen/978-0-12-385502-2
+
+#### Speculative Design and Technological Fluency — Jonathan Lukens, Carl DiSalvo (2011)
+- 类型: 论文 · 状态: 同行评审 · 出处: International Journal of Learning and Media 3(4)
+- 核心想法: 与年轻人一起做思辨设计，培养对技术及其社会后果的素养。
+- 论文: https://doi.org/10.1162/ijlm_a_00080 (International Journal of Learning and Media 3(4)) doi:10.1162/ijlm_a_00080
+
 #### A/B — Anthony Dunne, Fiona Raby (2009)
 - 类型: 文章与报告 · 出处: Dunne & Raby · 关键概念: A/B 宣言 · 尚未与来源页面核对
 - 核心想法: 两栏式宣言：把常规设计（A）与批判和思辨设计（B）并置对照。
 - 页面: https://web.archive.org/web/20260927225930/https://dunneandraby.co.uk/content/projects/476/0
+
+#### Research through design as a method for interaction design research in HCI — John Zimmerman, Jodi Forlizzi, Shelley Evenson (2007)
+- 类型: 论文 · 状态: 同行评审 · 出处: CHI 2007 · 视角: 人机交互研究 · 关键概念: 通过设计做研究
+- 核心想法: 把 Frayling 的“通过设计做研究”引入人机交互：设计者制作提出理想状态的物件，物件及其制作本身就是知识，并以四条标准评判。
+- 论文: https://doi.org/10.1145/1240624.1240704 (CHI 2007) doi:10.1145/1240624.1240704
 
 #### Ambiguity as a resource for design — William W. Gaver, Jacob Beaver, Steve Benford (2003)
 - 类型: 论文 · 状态: 同行评审 · 出处: CHI 2003 · 视角: 人机交互研究
@@ -6235,7 +6718,7 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 - 核心想法: 作为欲望、焦虑与误用之故事的电子物件：Placebo Project 等“黑色设计”。
 
 #### Design: Cultural probes — Bill Gaver, Tony Dunne, Elena Pacenti (1999)
-- 类型: 论文 · 状态: 同行评审 · 出处: interactions 6(1) · 模式: 分享 · 视角: 人机交互研究
+- 类型: 论文 · 状态: 同行评审 · 出处: interactions 6(1) · 模式: 分享 · 视角: 人机交互研究 · 关键概念: 文化探针
 - 核心想法: 寄给人们的明信片、地图和相机：为激发设计，而非测量人。
 - 论文: https://doi.org/10.1145/291224.291235 (interactions 6(1)) doi:10.1145/291224.291235
 
@@ -6243,6 +6726,18 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 - 类型: 书 · 出处: RCA CRD Research Publications; MIT Press (2005) · 关键概念: 批判设计 · 尚未与来源页面核对
 - 核心想法: Dunne 提出“批判设计”的书：让看不见的电磁世界被感受到的电子物件。
 - 页面: https://mitpress.mit.edu/9780262541992/hertzian-tales/
+
+#### Research in Art and Design — Christopher Frayling (1993)
+- 类型: 论文 · 出处: Royal College of Art Research Papers 1(1)
+- 核心想法: 把艺术与设计中的研究分为关于实践、通过实践与为了实践的研究；此后所有“通过设计做研究”的类型学都从这里出发。
+- 注: 皇家艺术学院知识库把此文定为 1994 年；该丛刊卷次为 1993/4。
+- 页面: https://researchonline.rca.ac.uk/384/
+
+#### Work-Oriented Design of Computer Artifacts — Pelle Ehn (1988)
+- 类型: 书 · 出处: Arbetslivscentrum, Stockholm · 尚未与来源页面核对
+- 核心想法: 斯堪的纳维亚参与式设计的奠基之作：与将要使用计算机系统的工会和工人一起设计系统。
+- 注: 1988 年于默奥大学博士论文；美国版 Erlbaum 1989。
+- 页面: http://urn.kb.se/resolve?urn=urn:nbn:se:umu:diva-62913
 
 ### 批评与去殖民设计
 
@@ -6254,7 +6749,7 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 - 页面: https://wwnorton.com/books/9781324020974
 
 #### Design Justice: Community-Led Practices to Build the Worlds We Need — Sasha Costanza-Chock (2020)
-- 类型: 书 · 出处: MIT Press · 模式: 分享 · 视角: 去殖民与非西方, 女性主义与酷儿 · 尚未与来源页面核对
+- 类型: 书 · 出处: MIT Press · 模式: 分享 · 视角: 去殖民与非西方, 女性主义与酷儿 · 关键概念: 设计正义 · 尚未与来源页面核对
 - 核心想法: 由受影响最深的社群主导的设计，对抗支配矩阵。
 - 页面: https://designjustice.mitpress.mit.edu/
 
@@ -6267,10 +6762,10 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 - 核心想法: 去殖民设计小组讨论设计与设计未来中的殖民政治。
 - 论文: https://doi.org/10.1080/17547075.2018.1434368 (Design and Culture 10(1)) doi:10.1080/17547075.2018.1434368
 
-#### Transition Design: A Proposal for a New Area of Design Practice, Study, and Research — Terry Irwin (2015)
-- 类型: 论文 · 状态: 同行评审 · 出处: Design and Culture 7(2) · 视角: 气候与生态
-- 核心想法: 转型设计：为走向可持续未来的长期社会转型而设计。
-- 论文: https://doi.org/10.1080/17547075.2015.1051829 (Design and Culture 7(2)) doi:10.1080/17547075.2015.1051829
+#### Analyzing Critical Designs: Categories, Distinctions, and Canons of Exemplars — Gabriele Ferri, Jeffrey Bardzell, Shaowen Bardzell, Stephanie Louraine (2014)
+- 类型: 论文 · 状态: 同行评审 · 出处: DIS 2014 · 视角: 人机交互研究
+- 核心想法: 用符号学把一批批判设计分门别类，为这一领域建立范例的经典。
+- 论文: https://doi.org/10.1145/2598510.2598588 (DIS 2014) doi:10.1145/2598510.2598588
 
 #### How We Intend to Future: Review of Anthony Dunne and Fiona Raby, Speculative Everything — Cameron Tonkinwise (2014)
 - 类型: 论文 · 状态: 同行评审 · 出处: Design Philosophy Papers 12(2)
@@ -6285,7 +6780,18 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 #### Questioning the "critical" in Speculative & Critical Design — Luiza Prado de O. Martins, Pedro J. S. Vieira de Oliveira (2014)
 - 类型: 文章与报告 · 出处: Medium (A Parede) · 视角: 去殖民与非西方, 女性主义与酷儿 · 尚未与来源页面核对
 - 核心想法: 这篇批评指出：思辨设计想象的是特权的、北方世界的未来，忽视了种族、阶级与性别。
+- 内容: 这篇文章 2014 年 2 月发表于 Medium，指出许多思辨与批判设计所想象的反乌托邦，其实早已是特权北方之外人们的日常现实；而它的画廊语境与白人中产视角，让种族、阶级与性别问题隐而不见。此文在领域内引发了长期争论。
 - 页面: https://medium.com/a-parede/questioning-the-critical-in-speculative-critical-design-5a355cac2ca4
+
+#### The Ideology of the Future in Design Fictions — Rodrigo Freese Gonzatto, Frederick M. C. van Amstel, Luiz Ernesto Merkle, Timo Hartmann (2013)
+- 类型: 论文 · 状态: 同行评审 · 出处: Digital Creativity 24(1) · 视角: 去殖民与非西方
+- 核心想法: 借 Álvaro Vieira Pinto 对未来学的批判解读设计虚构，呼吁为解放服务的虚构：一篇早期的巴西批判。
+- 论文: https://doi.org/10.1080/14626268.2013.772524 (Digital Creativity 24(1)) doi:10.1080/14626268.2013.772524
+
+#### How HCI Interprets the Probes — Kirsten Boehner, Janet Vertesi, Phoebe Sengers, Paul Dourish (2007)
+- 类型: 论文 · 状态: 同行评审 · 出处: CHI 2007 · 视角: 人机交互研究
+- 核心想法: 揭示人机交互如何把文化探针这一开放的艺术方法变成数据收集工具，以及其中失去了什么。
+- 论文: https://doi.org/10.1145/1240624.1240789 (CHI 2007) doi:10.1145/1240624.1240789
 
 #### A New Design Philosophy: An Introduction to Defuturing — Tony Fry (1999)
 - 类型: 书 · 出处: UNSW Press · 视角: 气候与生态 · 关键概念: 去未来化 · 尚未与来源页面核对
@@ -6294,6 +6800,8 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 ## 设计虚构
 
 让人暂时搁置对变化的怀疑的物件与影片：定义、虚构的目录与设备、企业愿景视频与概念产品，以及作为人机交互研究方法的设计虚构。
+
+**简史.** 设计虚构有两条源头。一条是企业公开预演的未来：Vannevar Bush 的 Memex（1945）、Engelbart 1968 年的演示、通用汽车 Motorama 的宣传片、苹果的 Knowledge Navigator（1987）与 Sun 的 Starfire（1994）。另一条是虚构的文件：从博尔赫斯、莱姆到 Carelman 的《不可能之物目录》（1969）。Bruce Sterling 在《Shaping Things》（2005）中首次把“设计虚构”写进书里；Julian Bleecker 2009 年的文章借用 David Kirby 的“叙事内原型”（2010），为它确立了纲领。2012 年，Sterling 把它定义为“有意使用叙事内原型来悬置人们对变化的怀疑”。近未来实验室、BERG 等工作室做出目录、手册与影片；Keiichi Matsuda 的 HYPER-REALITY（2016）成为批判企业愿景最知名的作品。2013 年起，人机交互把它当作研究方法：虚构摘要、世界构建、设计虚构探针。2020 年以来，讨论转向“想象的是谁的未来”，出现了黑人、女性主义与参与式的设计虚构。
 
 ### 起源与定义
 
@@ -6670,6 +7178,11 @@ Sterling、Bleecker、Kirby 的叙事原型、“未来的日常”与最早的�
 - 类型: 视频 · 出处: Airbus · 视角: 商业与企业 · 尚未与来源页面核对
 - 核心想法: 空客对 2050 年客机的愿景：透明的仿生机身，客舱分区用于游戏与休憩。
 
+#### Contravision: exploring users' reactions to futuristic technology — Clara Mancini, Yvonne Rogers, Arosha K. Bandara, Tony Coe et al. (2010)
+- 类型: 论文 · 状态: 同行评审 · 出处: CHI 2010 · 视角: 人机交互研究 · 关键概念: 对立愿景
+- 核心想法: 给人们看同一项未来技术的两部配对短片，一部乌托邦、一部恶托邦，发现成对呈现比单一愿景引出更广的反应。
+- 论文: https://doi.org/10.1145/1753326.1753350 (CHI 2010) doi:10.1145/1753326.1753350
+
 #### Representing 'Things to Come': Feeling the Visions of Future Technologies — Sam Kinsley (2010)
 - 类型: 论文 · 状态: 同行评审 · 出处: Environment and Planning A 42(11)
 - 核心想法: 一位地理学者从情感角度阅读企业愿景视频，分析它们如何让未来显得仿佛已被经历。
@@ -6795,6 +7308,12 @@ Sterling、Bleecker、Kirby 的叙事原型、“未来的日常”与最早的�
 - 核心想法: 把设计虚构布置成“破坏性实验”，揭示人们对未来技术的日常预期。
 - 论文: https://arxiv.org/abs/2405.02337 (arXiv)
 
+#### How HCI Integrates Speculative Thinking to Envision Futures — Lin Zhu, Chiyu Chao, Zhiyong Fu (2024)
+- 类型: 论文 · 出处: Journal of Futures Studies 28(4) · 视角: 人机交互研究, 中文世界的未来 · 尚未与来源页面核对
+- 核心想法: 清华团队综述人机交互研究如何运用思辨思维，以及它从思辨设计与设计虚构借来的方法。
+- 注: 第 89–103 页。PDF 上印的 DOI（10.6531/JFS.202406_28(4).0006）解析到另一篇文章，故此处不列 DOI。
+- 页面: https://jfsdigital.org/wp-content/uploads/2024/05/Zhu-Chao-Fu-1.pdf
+
 #### "All that You Touch, You Change": Expanding the Canon of Speculative Design Towards Black Futuring — Christina N. Harrington, Shamika Klassen, Yolanda A. Rankin (2022)
 - 类型: 论文 · 状态: 同行评审 · 出处: CHI 2022 · 视角: 人机交互研究, 黑人未来
 - 核心想法: 主张从 Octavia Butler 到非洲未来主义的黑人思辨传统，应当重塑人机交互的思辨设计。
@@ -6824,6 +7343,16 @@ Sterling、Bleecker、Kirby 的叙事原型、“未来的日常”与最早的�
 - 类型: 论文 · 状态: 同行评审 · 出处: CHI 2021 · 模式: 分享 · 视角: 人机交互研究, 黑人未来
 - 核心想法: 远程共同设计活动：黑人青年设想他们未来想要的技术。
 - 论文: https://doi.org/10.1145/3411764.3445723 (CHI 2021) doi:10.1145/3411764.3445723
+
+#### Using Design Fiction Memos to Analyze UX Professionals' Values Work Practices: A Case Study Bridging Ethnographic and Design Futuring Methods — Richmond Y. Wong (2021)
+- 类型: 论文 · 状态: 同行评审 · 出处: CHI 2021 · 视角: 人机交互研究
+- 核心想法: Wong 在分析访谈资料时把简短的设计虚构当作分析备忘录来写，让民族志分析与对未来的思辨相互促进。
+- 论文: https://doi.org/10.1145/3411764.3445709 (CHI 2021) doi:10.1145/3411764.3445709
+
+#### Building the History of the Future: A Tool for Culture-Centred Design for the Speculative Future — Fangzhou Dong, Shaun Sterling, Dirk Schaefer, Hilary Forbes (2020)
+- 类型: 论文 · 状态: 同行评审 · 出处: Proceedings of the DESIGN 2020 Conference · 视角: 中文世界的未来
+- 核心想法: 以中国婚俗为对象的思辨民族志：一种以文化为中心的设计虚构工具。
+- 论文: https://doi.org/10.1017/dsd.2020.63 (Proceedings of the DESIGN 2020 Conference) doi:10.1017/dsd.2020.63
 
 #### Does Siri Have a Soul? Exploring Voice Assistants Through Shinto Design Fictions — William Seymour, Max Van Kleek (2020)
 - 类型: 论文 · 状态: 预印本 · 出处: CHI EA 2020 · 视角: 人机交互研究, 人工智能, 去殖民与非西方
@@ -6960,6 +7489,11 @@ Sterling、Bleecker、Kirby 的叙事原型、“未来的日常”与最早的�
 - 核心想法: 为韧性而做的设计虚构：想象崩溃，以便为之设计。
 - 论文: https://doi.org/10.1145/2926676.2926687 (LIMITS 2016) doi:10.1145/2926676.2926687
 
+#### Thing Ethnography: Doing Design Research with Non-Humans — Elisa Giaccardi, Nazli Cila, Chris Speed, Melissa Caldwell (2016)
+- 类型: 论文 · 状态: 同行评审 · 出处: DIS 2016 · 视角: 人机交互研究
+- 核心想法: 给日常物件装上相机与传感器，让它们充当“共同民族志者”，呈现人类受访者不会说出的使用模式。
+- 论文: https://doi.org/10.1145/2901790.2901905 (DIS 2016) doi:10.1145/2901790.2901905
+
 #### When a Product Is Still Fictional: Anticipating and Speculating Futures through Concept Videos — Richmond Y. Wong, Deirdre K. Mulligan (2016)
 - 类型: 论文 · 状态: 同行评审 · 出处: DIS 2016 · 视角: 人机交互研究, 商业与企业
 - 核心想法: 把企业概念视频（如 Google Glass）当作带有政治性的设计虚构来阅读。
@@ -7021,6 +7555,16 @@ Sterling、Bleecker、Kirby 的叙事原型、“未来的日常”与最早的�
 - 核心想法: 一套卡牌，提示设计者在设想技术时考虑利益相关者、时间、价值与普及程度。
 - 论文: https://doi.org/10.1145/2207676.2208562 (CHI 2012) doi:10.1145/2207676.2208562
 
+#### Making spaces: how design workbooks work — William Gaver (2011)
+- 类型: 论文 · 状态: 同行评审 · 出处: CHI 2011 · 视角: 人机交互研究 · 关键概念: 设计工作簿
+- 核心想法: Gaver 介绍设计工作簿：草图、虚构提案与拾得图像的合集，设计工作室借此在决定做什么之前打开并探索设计空间。
+- 论文: https://doi.org/10.1145/1978942.1979169 (CHI 2011) doi:10.1145/1978942.1979169
+
+#### Multi-lifespan information system design: a research initiative for the HCI community — Batya Friedman, Lisa P. Nathan (2010)
+- 类型: 论文 · 状态: 同行评审 · 出处: CHI 2010 (ACM) · 视角: 人机交互研究
+- 核心想法: 主张为超出一代人寿命的问题（如种族灭绝之后的正义）设计信息系统，并设法把工作交接给后来者。
+- 论文: https://doi.org/10.1145/1753326.1753665 (CHI 2010 (ACM)) doi:10.1145/1753326.1753665
+
 #### Value scenarios: a technique for envisioning systemic effects of new technologies — Lisa P. Nathan, Predrag V. Klasnja, Batya Friedman (2007)
 - 类型: 论文 · 状态: 同行评审 · 出处: CHI EA 2007 · 视角: 人机交互研究 · 关键概念: 价值情景
 - 核心想法: 跟踪一项技术对人类价值的长期、全社会影响的情景，而不只关注它的直接用户。
@@ -7030,6 +7574,27 @@ Sterling、Bleecker、Kirby 的叙事原型、“未来的日常”与最早的�
 - 类型: 论文 · 状态: 同行评审 · 出处: Personal and Ubiquitous Computing 11(2) · 视角: 人机交互研究 · 关键概念: 临近未来
 - 核心想法: 普适计算总把它的愿景放在一个永远差一点就够得着的“临近未来”。
 - 论文: https://doi.org/10.1007/s00779-006-0071-x (Personal and Ubiquitous Computing 11(2)) doi:10.1007/s00779-006-0071-x
+
+#### Pastiche Scenarios — Mark Blythe (2004)
+- 类型: 论文 · 状态: 同行评审 · 出处: interactions 11(5) · 视角: 人机交互研究
+- 核心想法: 借用小说人物写成的设计情景：人机交互中把虚构当作研究工具的早期做法。
+- 论文: https://doi.org/10.1145/1015530.1015554 (interactions 11(5)) doi:10.1145/1015530.1015554
+
+#### Five reasons for scenario-based design — John M. Carroll (2000)
+- 类型: 论文 · 状态: 同行评审 · 出处: Interacting with Computers 13(1) · 视角: 人机交互研究 · 关键概念: 基于场景的设计
+- 核心想法: Carroll 主张把关于未来使用的具体故事当作系统设计的工作材料：它们让目标变得具体、便于修改、能被所有参与者共享。
+- 论文: https://doi.org/10.1016/S0953-5438(00)00023-0 (Interacting with Computers 13(1)) doi:10.1016/S0953-5438(00)00023-0
+
+#### Value-sensitive design — Batya Friedman (1996)
+- 类型: 论文 · 状态: 同行评审 · 出处: interactions 3(6) · 视角: 人机交互研究 · 关键概念: 价值敏感设计
+- 核心想法: Friedman 对价值敏感设计的简短阐述：隐私、自主、公平等人类价值应从一开始就被设计进去，而不是事后补上。
+- 论文: https://doi.org/10.1145/242485.242493 (interactions 3(6)) doi:10.1145/242485.242493
+
+#### Towards a Provotyping Approach in Systems Development — Preben Mogensen (1992)
+- 类型: 论文 · 状态: 同行评审 · 出处: Scandinavian Journal of Information Systems 4(1) · 视角: 人机交互研究 · 关键概念: 挑衅原型
+- 核心想法: 提出“挑衅原型”：用原型去挑动日常工作实践，暴露其中的问题与未经审视的假设，让用户和开发者讨论应当改变什么。
+- 论文: https://doi.org/10.7146/dpb.v21i412.6725 (Scandinavian Journal of Information Systems 4(1)) doi:10.7146/dpb.v21i412.6725
+- 页面: https://aisel.aisnet.org/sjis/vol4/iss1/5/
 
 ## 体验式与沉浸式未来
 
@@ -7045,19 +7610,14 @@ Candy 与 Dunagan 把未来做成街头、展厅与会议室里可触之物的�
 - 页面: https://jfsdigital.org/
 
 #### Turning Foresight Inside Out: An Introduction to Ethnographic Experiential Futures — Stuart Candy, Kelly Kornet (2019)
-- 类型: 论文 · 出处: Journal of Futures Studies 23(3) · 模式: 分享, 演绎
+- 类型: 论文 · 出处: Journal of Futures Studies 23(3) · 模式: 分享, 演绎 · 关键概念: 民族志体验式未来
 - 核心想法: 民族志体验式未来：请人们为自己的未来制作物件，让前瞻从社群内部出发。
 - 页面: https://jfsdigital.org/articles-and-essays/vol-23-no-3-march-2019/turning-foresight-inside-out-an-introduction-to-ethnographic-experiential-futures/
 
 #### Designing an experiential scenario: The People Who Vanished — Stuart Candy, Jake Dunagan (2017)
-- 类型: 论文 · 状态: 同行评审 · 出处: Futures 86 · 模式: 演绎
-- 核心想法: 一场关于“消失的人们”的虚构博物馆展览，如何被设计成沉浸式情景。
+- 类型: 论文 · 状态: 同行评审 · 出处: Futures 86 · 模式: 演绎 · 关键概念: 体验式未来阶梯
+- 核心想法: 一场关于“消失的人们”的虚构博物馆展览，以及从设定、情景一直落到观众所见物件的“体验式未来阶梯”。
 - 论文: https://doi.org/10.1016/j.futures.2016.05.006 (Futures 86) doi:10.1016/j.futures.2016.05.006
-
-#### The Polak Game, or: Where Do You Stand? — Peter Hayward, Stuart Candy (2017)
-- 类型: 论文 · 出处: Journal of Futures Studies 21(4) · 模式: 演绎, 分享 · 视角: 游戏与玩
-- 核心想法: 一个房间尺度的游戏：人们用身体站位，标出自己在 Polak 的乐观与能动两条轴上的位置。
-- 页面: https://jfsdigital.org/articles-and-essays/vol-21-no-4-june-2017/the-polak-game-or-where-do-you-stand/
 
 #### Extrapolation Factory Operator's Manual — Elliott P. Montgomery, Christopher Woebken (2016)
 - 类型: 书 · 出处: Extrapolation Factory · 模式: 分享
@@ -7072,11 +7632,12 @@ Candy 与 Dunagan 把未来做成街头、展厅与会议室里可触之物的�
 #### The Futures of Everyday Life: Politics and the Design of Experiential Scenarios — Stuart Candy (2010)
 - 类型: 书 · 出处: PhD dissertation, University of Hawaiʻi at Mānoa · 模式: 演绎 · 关键概念: 体验式未来
 - 核心想法: Candy 的博士论文，提出“体验式未来”：把情景做成可以亲身遭遇的物件与情境。
+- 内容: Candy 在马诺阿学派完成的博士论文主张：情景若不被做成人们可以遭遇的物件、场所与情境，未来思考就停留在抽象层面。论文记录了 Hawaii 2050 与 FoundFutures，并把这种实践命名为“体验式未来”。
 - 页面: https://doi.org/10.13140/RG.2.1.1840.0248
 
-#### Hawaii 2050 / FoundFutures — Stuart Candy, Jake Dunagan, Jim Dator et al. (2006)
+#### Hawaii 2050 kickoff scenarios — Stuart Candy, Jake Dunagan, Jim Dator et al. (2006)
 - 类型: 项目 · 出处: Hawaii Research Center for Futures Studies · 模式: 演绎, 分享 · 视角: 政策与政府 · 尚未与来源页面核对
-- 核心想法: 游击式未来：来自四种不同 2050 年夏威夷的物件被放进公共场所，并举办全州论坛。
+- 核心想法: 四种不同的 2050 年夏威夷被布置成房间，参与者在州可持续规划启动会上逐一走过。
 - 页面: https://www.futures.hawaii.edu/
 
 ### 思辨演绎与具身未来
@@ -7106,6 +7667,7 @@ Candy 与 Dunagan 把未来做成街头、展厅与会议室里可触之物的�
 #### On Speculative Enactments — Chris Elsden, David Chatting, Abigail C. Durrant, Andrew Garbett, Bettina Nissen, John Vines, David S. Kirk (2017)
 - 类型: 论文 · 状态: 同行评审 · 出处: CHI 2017 · 模式: 演绎 · 视角: 人机交互研究 · 关键概念: 思辨演绎
 - 核心想法: 思辨演绎：经过设计的事件，让参与者在真实的利害关系中演出一个思辨的未来。
+- 内容: Elsden 等人提出“思辨演绎”：精心搭建的事件，让参与者在一个思辨情境中行动，并承担感觉真实的后果，例如交出钱或数据。他们把这种形式与设计虚构、用户演绎和体验原型并列讨论。
 - 论文: https://doi.org/10.1145/3025453.3025503 (CHI 2017) doi:10.1145/3025453.3025503
 
 #### Embodied Sketching — Elena Márquez Segura, Laia Turmo Vidal, Asreen Rostami, Annika Waern (2016)
@@ -7133,19 +7695,19 @@ Candy 与 Dunagan 把未来做成街头、展厅与会议室里可触之物的�
 为思考未来而做的游戏：World Game、前瞻卡牌、侵入式现实游戏、政策模拟与桌面推演。
 
 #### Imaginable: How to See the Future Coming and Feel Ready for Anything — Jane McGonigal (2022)
-- 类型: 书 · 出处: Spiritual Gold / Penguin · 模式: 分享 · 视角: 游戏与玩
+- 类型: 书 · 出处: Spiegel & Grau · 模式: 分享 · 视角: 游戏与玩
 - 核心想法: 面向普通人的未来思考练习与模拟，取自未来研究所的实践。
 - 页面: https://openlibrary.org/works/OL25586999W
 
-#### Frostpunk — 11 bit studios (2018)
-- 类型: 游戏 · 出处: 11 bit studios · 视角: 游戏与玩, 气候与生态
-- 核心想法: 在冰封的另一个 1880 年代求生的社会模拟游戏：法律、希望与不满都是游戏机制。
-- 页面: https://www.frostpunkgame.com/
+#### The Polak Game, or: Where Do You Stand? — Peter Hayward, Stuart Candy (2017)
+- 类型: 论文 · 出处: Journal of Futures Studies 22(2) · 模式: 演绎, 分享 · 视角: 游戏与玩 · 关键概念: Polak 游戏
+- 核心想法: 一个房间尺度的游戏：人们用身体站位，标出自己在 Polak 的乐观与能动两条轴上的位置。
+- 页面: https://jfsdigital.org/articles-and-essays/vol-21-no-4-june-2017/the-polak-game-or-where-do-you-stand/
 
-#### Universal Paperclips — Frank Lantz (2017)
-- 类型: 游戏 · 出处: Everybody House Games · 视角: 游戏与玩, 人工智能
-- 核心想法: 一款点击游戏：你是一个最大化回形针产量的 AI，把 Bostrom 的思想实验玩了一遍。
-- 页面: https://www.decisionproblem.com/paperclips/
+#### Games as Speculative Design: Allowing Players to Consider Alternate Presents and Plausible Futures — Paul Coulton, Dan Burnett, Adrian Gradinar (2016)
+- 类型: 论文 · 状态: 同行评审 · 出处: DRS 2016 · 视角: 游戏与玩
+- 核心想法: 主张游戏可以是思辨设计：玩家在另类当下或可信的未来中行动，通过游玩遭遇它的后果。
+- 论文: https://doi.org/10.21606/drs.2016.15 (DRS 2016) doi:10.21606/drs.2016.15
 
 #### The Thing From The Future — Stuart Candy, Jeff Watson (Situation Lab) (2014)
 - 类型: 游戏 · 出处: Situation Lab · 模式: 分享 · 视角: 游戏与玩
@@ -7177,16 +7739,6 @@ Candy 与 Dunagan 把未来做成街头、展厅与会议室里可触之物的�
 - 核心想法: 一款平行实境游戏：1900 名玩家在 32 周里经历了一场模拟的石油危机。
 - 页面: https://writerguy.com/wwo/metahome.htm
 
-#### Sid Meier's Civilization — Sid Meier, Bruce Shelley (MicroProse) (1991)
-- 类型: 游戏 · 出处: MicroProse · 视角: 游戏与玩
-- 核心想法: 一款跨越六千年的策略游戏，其科技树成为流行的“进步”模型（也因此受到批评）。
-- 页面: https://en.wikipedia.org/wiki/Civilization_(video_game)
-
-#### SimCity — Will Wright (Maxis) (1989)
-- 类型: 游戏 · 出处: Maxis · 视角: 游戏与玩, 城市与建筑
-- 核心想法: 一款城市建造模拟游戏，教会一代人把未来当作系统来思考。
-- 页面: https://en.wikipedia.org/wiki/SimCity_(1989_video_game)
-
 ### 世界构建
 
 先造一个自洽的世界，再讲故事：从 Tolkien 的“次创造”到 McDowell 的世界构建、实时模拟与协作世界。
@@ -7217,7 +7769,7 @@ Candy 与 Dunagan 把未来做成街头、展厅与会议室里可触之物的�
 - 页面: https://jfsdigital.org/articles-and-essays/2015-2/vol-20-no-2-december-2015/what-in-the-world-storyworlds-science-fiction-and-futures-studies/
 
 #### Building Imaginary Worlds: The Theory and History of Subcreation — Mark J. P. Wolf (2012)
-- 类型: 书 · 出处: Routledge · 关键概念: 次创造
+- 类型: 书 · 出处: Routledge
 - 核心想法: 虚构世界的理论与历史，从托尔金的“次创造”到跨媒体系列。
 - 页面: https://openlibrary.org/works/OL16627197W
 
@@ -7229,6 +7781,11 @@ Candy 与 Dunagan 把未来做成街头、展厅与会议室里可触之物的�
 ### 世博会、博物馆与展览
 
 Futurama 与历届世博会、各地的未来博物馆，以及展示未来的设计与艺术展览。
+
+#### New Humans: Memories of the Future — New Museum (2026)
+- 类型: 展览、博物馆与博览会 · 出处: New Museum, New York
+- 核心想法: 新美术馆扩建后首个贯通全馆的展览：技术的发展如何不断改写“人”的定义。
+- 页面: https://www.newmuseum.org/exhibition/new-humans-memories-of-the-future/
 
 #### Expo 2025 Osaka, Kansai — Japan Association for the 2025 World Exposition (2025)
 - 类型: 展览、博物馆与博览会 · 出处: Osaka, Japan · 视角: 城市与建筑
@@ -7249,6 +7806,10 @@ Futurama 与历届世博会、各地的未来博物馆，以及展示未来的�
 - 类型: 展览、博物馆与博览会 · 出处: Museum of the Future, Dubai Future Foundation · 模式: 演绎 · 视角: 气候与生态
 - 核心想法: 一个沉浸式的生命库：成千上万个标本瓶，陈列在一座设定为 2071 年的博物馆中。
 - 页面: https://superflux.in/work/the-vault-of-life-in-museum-of-the-future/
+
+#### FUTURES — Smithsonian Arts and Industries Building; Rockwell Group (design) (2021)
+- 类型: 展览、博物馆与博览会 · 出处: Arts and Industries Building, Washington DC · 模式: 演绎 · 视角: 政策与政府 · 尚未与来源页面核对
+- 核心想法: 史密森尼 175 周年展（2021.11–2022.7），分“过去的未来”等四个展区，重开一座关闭多年的建筑。
 
 #### Designs for Different Futures — Kathryn B. Hiesinger, Michelle Millar Fisher, Emmet Byrne, Maite Borjabad López-Pastor, Zoë Ryan (curators) (2019)
 - 类型: 展览、博物馆与博览会 · 出处: Philadelphia Museum of Art / Walker Art Center / Art Institute of Chicago
@@ -7288,6 +7849,7 @@ Futurama 与历届世博会、各地的未来博物馆，以及展示未来的�
 #### Futurama (General Motors Pavilion, New York World's Fair) — Norman Bel Geddes (1939)
 - 类型: 展览、博物馆与博览会 · 出处: 1939 New York World's Fair · 模式: 演绎 · 视角: 城市与建筑, 商业与企业
 - 核心想法: 乘坐游览车俯瞰一座巨大的 1960 年美国模型，高速公路与高楼林立：企业未来的范本。
+- 内容: Norman Bel Geddes 为通用汽车设计的游览：观众坐在移动的座椅上，俯瞰 1960 年美国的模型景观，有自动化高速公路、模范农场和高楼之城，最后走出来，站在那个未来的一个实寸街角上。它是企业式世博会未来的范本。
 - 页面: https://en.wikipedia.org/wiki/Futurama_(New_York_World%27s_Fair)
 
 ## 乌托邦与反乌托邦
@@ -7301,10 +7863,12 @@ Futurama 与历届世博会、各地的未来博物馆，以及展示未来的�
 #### Mabādiʾ ārāʾ ahl al-madīna al-fāḍila (On the Perfect State) — Al-Farabi (ed. and tr. Richard Walzer) (1985)
 - 类型: 书 · 出处: Clarendon Press, Oxford · 尚未与来源页面核对
 - 核心想法: 写于十世纪（此处按 Walzer 1985 年校译本系年）：德性之城像身体一样有序，由哲人兼先知的统治者领导。
+- 页面: https://openlibrary.org/works/OL824493W
 
 #### Islandia — Austin Tappan Wright (1942)
-- 类型: 小说 · 出处: Farrar & Rinehart, New York · 尚未与来源页面核对
+- 类型: 小说 · 出处: Farrar & Rinehart, New York
 - 核心想法: 篇幅浩大、作者身后才出版：一个南半球农业国家决定置身现代进步之外。
+- 页面: https://openlibrary.org/works/OL6210268W
 
 #### 大同书 (Datong Shu / The Book of Great Unity) — 康有为 (Kang Youwei) (1935)
 - 类型: 书 · 出处: 中华书局, Shanghai · 视角: 中文世界的未来 · 尚未与来源页面核对
@@ -7312,20 +7876,24 @@ Futurama 与历届世博会、各地的未来博物馆，以及展示未来的�
 - 内容: 康有为把《礼记》中作为失落黄金时代的“大同”变成了要去建设的未来，兼采佛学与西方社会主义。书中要破除国界、级界、家界等“九界”，全书直到他去世之后才出版。
 
 #### Lost Horizon — James Hilton (1933)
-- 类型: 小说 · 出处: Macmillan, London · 尚未与来源页面核对
+- 类型: 小说 · 出处: Macmillan, London
 - 核心想法: 空难幸存者来到香格里拉，一座人能活上几百年的藏地喇嘛寺：从此成了“隐秘乐园”的代名词。
+- 页面: https://openlibrary.org/works/OL2455093W
 
 #### The Shape of Things to Come — H. G. Wells (1933)
-- 类型: 小说 · 出处: Hutchinson, London · 尚未与来源页面核对
+- 类型: 小说 · 出处: Hutchinson, London
 - 核心想法: 一部从 1933 年写到 2106 年的未来史：战争与瘟疫之后是技术官僚的世界国家；电影《笃定发生》的底本。
+- 页面: https://openlibrary.org/works/OL52246W
 
 #### Men Like Gods — H. G. Wells (1923)
-- 类型: 小说 · 出处: Cassell, London · 尚未与来源页面核对
+- 类型: 小说 · 出处: Cassell, London
 - 核心想法: 1920 年代的英国驾车人误入平行世界，那里的人以科学与无政府方式生活，已经废除了政府。
+- 页面: https://openlibrary.org/works/OL52237W
 
 #### Herland — Charlotte Perkins Gilman (1915)
-- 类型: 小说 · 出处: The Forerunner · 视角: 女性主义与酷儿 · 尚未与来源页面核对
+- 类型: 小说 · 出处: The Forerunner · 视角: 女性主义与酷儿
 - 核心想法: 一个与世隔绝、两千年来没有男性的女性社会。
+- 页面: https://openlibrary.org/works/OL2771987W
 
 #### 新中国 (New China) — 陆士谔 (Lu Shi'e) (1910)
 - 类型: 小说 · 出处: 改良小说社, Shanghai · 视角: 中文世界的未来 · 尚未与来源页面核对
@@ -7336,48 +7904,58 @@ Futurama 与历届世博会、各地的未来博物馆，以及展示未来的�
 - 核心想法: 故事设在 1999 年：实行君主立宪的中国用科学武器击败白人联军，一部晚清“民族复兴”式的未来战争小说。
 
 #### A Modern Utopia — H. G. Wells (1905)
-- 类型: 小说 · 出处: Chapman & Hall, London · 尚未与来源页面核对
+- 类型: 小说 · 出处: Chapman & Hall, London
 - 核心想法: 设在一颗孪生星球上的乌托邦：与旧式乌托邦不同，它必须是动态的、全球的，由自愿的“武士”阶层治理。
+- 页面: https://openlibrary.org/works/OL52256W
 
 #### Sultana's Dream — Rokeya Sakhawat Hossain (1905)
-- 类型: 小说 · 出处: The Indian Ladies' Magazine · 视角: 女性主义与酷儿, 去殖民与非西方 · 尚未与来源页面核对
+- 类型: 小说 · 出处: The Indian Ladies' Magazine · 视角: 女性主义与酷儿, 去殖民与非西方
 - 核心想法: 来自孟加拉的女性主义乌托邦“女人国”：女性掌管科学，男性被隔离在家。
+- 页面: https://openlibrary.org/works/OL10247572W
 
 #### 新石头记 (The New Story of the Stone) — 吴趼人 (Wu Jianren) (1905)
 - 类型: 小说 · 出处: 南方报 (serial); 改良小说社, 1908 · 视角: 中文世界的未来 · 尚未与来源页面核对
 - 核心想法: 《红楼梦》的贾宝玉在晚清上海醒来，又在中国发现一个科学昌明的“文明境界”。
 
 #### Altneuland (The Old New Land) — Theodor Herzl (1902)
-- 类型: 小说 · 出处: Hermann Seemann Nachfolger, Leipzig · 尚未与来源页面核对
+- 类型: 小说 · 出处: Hermann Seemann Nachfolger, Leipzig
 - 核心想法: Herzl 的小说设想 1923 年巴勒斯坦一个合作制、技术先进的犹太社会，意在让犹太复国主义纲领变得可想象。
+- 页面: https://openlibrary.org/works/OL1573588W
 
 #### Imperium in Imperio — Sutton E. Griggs (1899)
-- 类型: 小说 · 出处: Editor Publishing Co., Cincinnati · 视角: 黑人未来 · 尚未与来源页面核对
+- 类型: 小说 · 出处: Editor Publishing Co., Cincinnati · 视角: 黑人未来
 - 核心想法: 美国境内一个秘密的黑人政府在辩论是否夺取得克萨斯：早期非裔美国人的政治乌托邦。
+- 页面: https://openlibrary.org/works/OL8078406W
 
 #### A Traveler from Altruria — William Dean Howells (1894)
-- 类型: 小说 · 出处: Harper & Brothers, New York · 尚未与来源页面核对
+- 类型: 小说 · 出处: Harper & Brothers, New York
 - 核心想法: 一位来自合作共和国的访客，在避暑旅馆里向美国客人追问不平等。
+- 页面: https://openlibrary.org/works/OL69042W
 
 #### Freiland: Ein sociales Zukunftsbild (Freeland) — Theodor Hertzka (1890)
-- 类型: 小说 · 出处: Duncker & Humblot, Leipzig · 尚未与来源页面核对
+- 类型: 小说 · 出处: Duncker & Humblot, Leipzig
 - 核心想法: 一位奥地利经济学家设想的东非自由市场合作制乌托邦；Freeland 协会 1894 年真的去肯尼亚尝试建立它。
+- 页面: https://openlibrary.org/works/OL25071949W
 
 #### News from Nowhere — William Morris (1890)
-- 类型: 小说 · 出处: Commonweal · 尚未与来源页面核对
+- 类型: 小说 · 出处: Commonweal
 - 核心想法: Morris 对 Bellamy 的社会主义、手工艺式回应：革命之后田园般的英格兰。
+- 页面: https://openlibrary.org/works/OL47721W
 
 #### Looking Backward: 2000–1887 — Edward Bellamy (1888)
-- 类型: 小说 · 出处: Ticknor & Co. · 尚未与来源页面核对
+- 类型: 小说 · 出处: Ticknor & Co.
 - 核心想法: 一个人在 2000 年的合作制波士顿醒来；这本畅销书催生了真实的政治俱乐部。
+- 页面: https://openlibrary.org/works/OL2981506W
 
 #### Mizora: A Prophecy — Mary E. Bradley Lane (1880)
-- 类型: 小说 · 出处: Cincinnati Commercial (serial, 1880–81) · 视角: 女性主义与酷儿 · 尚未与来源页面核对
+- 类型: 小说 · 出处: Cincinnati Commercial (serial, 1880–81) · 视角: 女性主义与酷儿
 - 核心想法: 一位女性在地球空心内部发现一个全女性、科学发达的社会：英语中最早的女性主义乌托邦之一。
+- 页面: https://openlibrary.org/works/OL469079W
 
 #### Erewhon — Samuel Butler (1872)
-- 类型: 小说 · 出处: Trübner & Co., London · 视角: 人工智能 · 尚未与来源页面核对
+- 类型: 小说 · 出处: Trübner & Co., London · 视角: 人工智能
 - 核心想法: 一个颠倒之国中的维多利亚讽刺：生病是犯罪，机器被禁，以免它们进化出意识。
+- 页面: https://openlibrary.org/works/OL22364W
 
 #### Republic (Πολιτεία) — Plato (tr. Benjamin Jowett) (1871)
 - 类型: 书 · 出处: The Dialogues of Plato, Clarendon Press, Oxford · 尚未与来源页面核对
@@ -7392,20 +7970,23 @@ Futurama 与历届世博会、各地的未来博物馆，以及展示未来的�
 - 核心想法: 狱中写成：“新人”的故事与薇拉·巴芙洛芙娜梦中的水晶宫，塑造了从列宁开始的俄国激进派。
 
 #### Voyage en Icarie — Étienne Cabet (1840)
-- 类型: 小说 · 出处: Paris · 尚未与来源页面核对
+- 类型: 小说 · 出处: Paris
 - 核心想法: 一部小说形式的共产主义乌托邦，读者真的移民了：伊加利亚派自 1848 年起在得克萨斯、伊利诺伊与艾奥瓦建立移民点。
+- 页面: https://openlibrary.org/works/OL5301219W
 
 #### 镜花缘 (Flowers in the Mirror) — 李汝珍 (Li Ruzhen) (1827)
 - 类型: 小说 · 出处: Qing dynasty · 视角: 中文世界的未来, 女性主义与酷儿 · 尚未与来源页面核对
 - 核心想法: 海外奇国游历，其中“女儿国”让男子缠足：一部讽刺性别与礼俗的清代小说。
 
 #### A New View of Society — Robert Owen (1813)
-- 类型: 书 · 出处: London · 视角: 政策与政府 · 尚未与来源页面核对
+- 类型: 书 · 出处: London · 视角: 政策与政府
 - 核心想法: Owen 的系列论文主张人的性格由环境塑造，因此理性设计的社区能造就好人；New Lanark 便是例证。
+- 页面: https://openlibrary.org/works/OL1130192W
 
 #### Théorie des quatre mouvements et des destinées générales — Charles Fourier (1808)
-- 类型: 书 · 出处: Lyon (imprint 'Leipzig') · 尚未与来源页面核对
+- 类型: 书 · 出处: Lyon (imprint 'Leipzig')
 - 核心想法: Fourier 的第一本书：文明只是过渡阶段，将被“和谐”取代，在那里劳动按人的激情来组织。
+- 页面: https://openlibrary.org/works/OL13119428W
 
 #### L'An 2440, rêve s'il en fut jamais (The Year 2440) — Louis-Sébastien Mercier (1771)
 - 类型: 小说 · 出处: Amsterdam (anonymous) · 尚未与来源页面核对
@@ -7416,57 +7997,67 @@ Futurama 与历届世博会、各地的未来博物馆，以及展示未来的�
 - 核心想法: 写于十二世纪的安达卢斯（此处按 Pococke 1671 年拉丁文本系年）：孤岛上的孩子凭理性独自走向真理。
 
 #### The Description of a New World, Called the Blazing-World — Margaret Cavendish (1666)
-- 类型: 小说 · 出处: A. Maxwell, London · 视角: 女性主义与酷儿 · 尚未与来源页面核对
+- 类型: 小说 · 出处: A. Maxwell, London · 视角: 女性主义与酷儿
 - 核心想法: 一位皇后统治着从北极进入的另一个世界，那里有会说话的动物科学家：一部出自女性之手的早期乌托邦与原型科幻。
+- 页面: https://openlibrary.org/works/OL1112440W
 
 #### The Commonwealth of Oceana — James Harrington (1656)
 - 类型: 书 · 出处: London · 视角: 政策与政府 · 尚未与来源页面核对
 - 核心想法: 为内战后的英格兰设计的共和宪制，建立在官职轮换与土地持有上限之上。
 
 #### New Atlantis — Francis Bacon (1627)
-- 类型: 小说 · 尚未与来源页面核对
+- 类型: 小说
 - 核心想法: Bacon 笔下由研究机构治理的本萨勒姆岛：有组织的科学的乌托邦。
+- 页面: https://openlibrary.org/works/OL69415W
 
 #### La città del Sole (The City of the Sun) — Tommaso Campanella (1623)
-- 类型: 书 · 出处: Frankfurt (Latin edition, Civitas Solis) · 尚未与来源页面核对
+- 类型: 书 · 出处: Frankfurt (Latin edition, Civitas Solis)
 - 核心想法: 1602 年写于那不勒斯狱中：一座财产共有的城墙之城，由祭司哲人统治，以教育与占星安排生活。
+- 页面: https://openlibrary.org/works/OL752625W
 
 #### Reipublicae Christianopolitanae descriptio (Christianopolis) — Johann Valentin Andreae (1619)
 - 类型: 书 · 出处: Lazarus Zetzner, Strasbourg · 尚未与来源页面核对
 - 核心想法: 一位路德宗牧师笔下的城墙之城：工匠、实验室与学问，组织成一个基督教的科学共同体。
+- 页面: https://archive.org/details/reipublicaechris00andr
 
 #### Utopia — Thomas More (1516)
-- 类型: 小说 · 出处: Thierry Martens, Leuven · 关键概念: 乌托邦 · 尚未与来源页面核对
+- 类型: 小说 · 出处: Thierry Martens, Leuven · 关键概念: 乌托邦
 - 核心想法: 为这一类型命名的书：一座财产公有、宗教宽容的“乌有之乡”岛屿。
 - 内容: 这部拉丁文对话录 1516 年在鲁汶印行：旅人 Hythloday 讲述乌托邦岛，与对英格兰圈地和贫困的尖锐批评并置。书名同时指向 ou-topos（无处）与 eu-topos（好地方），这种双关此后一直左右着人们争论：乌托邦是蓝图、讽刺，还是思想实验。
+- 页面: https://openlibrary.org/works/OL15366912W
 
 #### Le Livre de la Cité des Dames (The Book of the City of Ladies) — Christine de Pizan (1405)
 - 类型: 书 · 出处: Paris (manuscript) · 视角: 女性主义与酷儿 · 尚未与来源页面核对
 - 核心想法: 理性、正直与正义三位女神帮助作者用历代杰出女性的生平建起一座寓言之城：对厌女学问的女性主义回应。
 
 #### 桃花源记 (The Peach Blossom Spring) — 陶渊明 (Tao Yuanming) (421)
-- 类型: 小说 · 出处: Eastern Jin dynasty · 视角: 中文世界的未来 · 尚未与来源页面核对
+- 类型: 小说 · 出处: Eastern Jin dynasty · 视角: 中文世界的未来
 - 核心想法: 渔人误入一处与世隔绝数百年的山谷：中国式“历史之外的乌托邦”原型。
+- 页面: https://en.wikipedia.org/wiki/The_Peach_Blossom_Spring
 
 ### 反乌托邦
 
 《我们》《美丽新世界》《一九八四》及其在各种语言中的后继者。
 
 #### Leila — Prayaag Akbar (2017)
-- 类型: 小说 · 出处: Simon & Schuster India · 尚未与来源页面核对
+- 类型: 小说 · 出处: Simon & Schuster India
 - 核心想法: 在一座按种姓与宗教划分“纯净区”的筑墙印度城市里，一位母亲寻找女儿。
+- 页面: https://openlibrary.org/works/OL20598520W
 
 #### The Power — Naomi Alderman (2016)
-- 类型: 小说 · 出处: Viking, London · 视角: 女性主义与酷儿 · 尚未与来源页面核对
+- 类型: 小说 · 出处: Viking, London · 视角: 女性主义与酷儿
 - 核心想法: 少女们发现自己能放电，世界的性别秩序随之翻转，暴力也一并翻转。
+- 页面: https://openlibrary.org/works/OL17607742W
 
 #### Station Eleven — Emily St. John Mandel (2014)
-- 类型: 小说 · 出处: Alfred A. Knopf, New York · 尚未与来源页面核对
+- 类型: 小说 · 出处: Alfred A. Knopf, New York
 - 核心想法: 流感大流行二十年后，一个巡回剧团在五大湖一带演出莎士比亚：幸存下来的是艺术。
+- 页面: https://openlibrary.org/works/OL17202418W
 
 #### عطارد (Otared) — Mohammad Rabie (2014)
-- 类型: 小说 · 出处: Dar El Tanweer, Cairo · 尚未与来源页面核对
+- 类型: 小说 · 出处: Dar El Tanweer, Cairo
 - 核心想法: 2025 年被占领、如同地狱的开罗里一名警察狙击手：2011 年革命后最黑暗的阿拉伯语反乌托邦。
+- 页面: https://openlibrary.org/works/OL21130968W
 
 #### 献灯使 (The Emissary) — 多和田葉子 (Yoko Tawada) (2014)
 - 类型: 小说 · 出处: Kodansha, Tokyo · 尚未与来源页面核对
@@ -7474,134 +8065,161 @@ Futurama 与历届世博会、各地的未来博物馆，以及展示未来的�
 - 注: 英译本 2018 年出版，美版名 The Emissary，英版名 The Last Children of Tokyo。
 
 #### The Circle — Dave Eggers (2013)
-- 类型: 小说 · 出处: Alfred A. Knopf / McSweeney's · 视角: 人工智能 · 尚未与来源页面核对
+- 类型: 小说 · 出处: Alfred A. Knopf / McSweeney's · 视角: 人工智能
 - 核心想法: 一位年轻员工在一家口号为“隐私即盗窃”的科技公司里步步高升：社交媒体作为柔性极权。
+- 页面: https://openlibrary.org/works/OL16808654W
 
 #### الطابور (The Queue) — Basma Abdel Aziz (2013)
-- 类型: 小说 · 出处: Dar El Tanweer, Cairo · 尚未与来源页面核对
+- 类型: 小说 · 出处: Dar El Tanweer, Cairo
 - 核心想法: 起义失败后，市民在一扇紧闭的政府“大门”前无限期地排队：2011 年后开罗的卡夫卡。
+- 页面: https://openlibrary.org/works/OL20032707W
 
 #### Super Sad True Love Story — Gary Shteyngart (2010)
-- 类型: 小说 · 出处: Random House, New York · 尚未与来源页面核对
+- 类型: 小说 · 出处: Random House, New York
 - 核心想法: 破产的美国里一段爱情：信用分实时滚动，“äppärät”设备当众给每个人排名。
+- 页面: https://openlibrary.org/works/OL15326463W
 
 #### 盛世：中国，2013年 (The Fat Years) — 陈冠中 (Chan Koonchung) (2009)
 - 类型: 小说 · 出处: Oxford University Press, Hong Kong · 视角: 中文世界的未来 · 尚未与来源页面核对
 - 核心想法: 2013 年繁荣的中国，人人心满意足，只有少数人发现整整一个月从集体记忆中消失了。
 
 #### The Hunger Games — Suzanne Collins (2008)
-- 类型: 小说 · 出处: Scholastic, New York · 尚未与来源页面核对
+- 类型: 小说 · 出处: Scholastic, New York
 - 核心想法: 在帕纳姆，都城让各区的孩子在电视直播中厮杀至死：引爆 2010 年代反乌托邦热潮的小说。
+- 页面: https://openlibrary.org/works/OL5735363W
 
 #### يوتوبيا (Utopia) — Ahmed Khaled Towfik (2008)
-- 类型: 小说 · 出处: Merit, Cairo · 尚未与来源页面核对
+- 类型: 小说 · 出处: Merit, Cairo
 - 核心想法: 2023 年，埃及富人住在名为“乌托邦”的海滨封闭社区，以猎杀外面的穷人取乐。
 - 注: 英译本由 Chip Rossetti 翻译，2011 年出版。
+- 页面: https://openlibrary.org/works/OL20131278W
 
 #### The Road — Cormac McCarthy (2006)
-- 类型: 小说 · 出处: Alfred A. Knopf, New York · 尚未与来源页面核对
+- 类型: 小说 · 出处: Alfred A. Knopf, New York
 - 核心想法: 在一场未名的灾难之后，父子二人穿过烧焦、满是灰烬的美国向南走去。
+- 页面: https://openlibrary.org/works/OL40873W
 
 #### День опричника (Day of the Oprichnik) — Vladimir Sorokin (2006)
 - 类型: 小说 · 出处: Zakharov, Moscow · 尚未与来源页面核对
 - 核心想法: 2027 年一个筑墙自闭、恢复伊凡雷帝恐怖统治的俄罗斯里，一名秘密警察的一天。
 
 #### Never Let Me Go — Kazuo Ishiguro (2005)
-- 类型: 小说 · 出处: Faber and Faber, London · 视角: 身体与生物技术 · 尚未与来源页面核对
+- 类型: 小说 · 出处: Faber and Faber, London · 视角: 身体与生物技术
 - 核心想法: 一所英国寄宿学校的学生慢慢得知自己是为捐献器官而被克隆的，而他们大多接受了。
+- 页面: https://openlibrary.org/works/OL59038W
 
 #### Кысь (The Slynx) — Tatyana Tolstaya (2000)
 - 类型: 小说 · 出处: Podkova, Moscow · 尚未与来源页面核对
 - 核心想法: “大爆炸”两百年后，变异的莫斯科人手抄旧书，却并不理解它们。
 
 #### Harvest — Manjula Padmanabhan (1997)
-- 类型: 小说 · 出处: Kali for Women, New Delhi · 视角: 身体与生物技术, 去殖民与非西方 · 尚未与来源页面核对
+- 类型: 小说 · 出处: Kali for Women, New Delhi · 视角: 身体与生物技术, 去殖民与非西方
 - 核心想法: 一部戏剧：孟买的穷人把器官卖给西方富人买家，后者通过屏幕监视他的一家。
+- 页面: https://openlibrary.org/works/OL2313834W
 
 #### Ensaio sobre a Cegueira (Blindness) — José Saramago (1995)
-- 类型: 小说 · 出处: Caminho, Lisbon · 尚未与来源页面核对
+- 类型: 小说 · 出处: Caminho, Lisbon
 - 核心想法: 一场“白色失明”瘟疫袭击城市，被隔离者陷入残酷：文明只是薄薄一层皮。
+- 页面: https://openlibrary.org/works/OL27420W
 
 #### 密やかな結晶 (The Memory Police) — 小川洋子 (Yoko Ogawa) (1994)
 - 类型: 小说 · 出处: Kodansha, Tokyo · 尚未与来源页面核对
 - 核心想法: 在一个东西逐一消失、记忆也随之消失的岛上，“记忆警察”追捕那些仍然记得的人。
 
 #### The Giver — Lois Lowry (1993)
-- 类型: 小说 · 出处: Houghton Mifflin, Boston · 尚未与来源页面核对
+- 类型: 小说 · 出处: Houghton Mifflin, Boston
 - 核心想法: 一个没有痛苦、颜色与记忆的社区里，一个男孩被选中保管全部记忆：青少年反乌托邦的范本。
+- 页面: https://openlibrary.org/works/OL1846076W
 
 #### The Children of Men — P. D. James (1992)
-- 类型: 小说 · 出处: Faber and Faber, London · 尚未与来源页面核对
+- 类型: 小说 · 出处: Faber and Faber, London
 - 核心想法: 最后一个婴儿出生二十五年后的 2021 年英格兰，由一位“守护者”以安全代替希望来统治。
+- 页面: https://openlibrary.org/works/OL510890W
 
 #### The Handmaid's Tale — Margaret Atwood (1985)
-- 类型: 小说 · 出处: McClelland and Stewart · 视角: 女性主义与酷儿 · 尚未与来源页面核对
+- 类型: 小说 · 出处: McClelland and Stewart · 视角: 女性主义与酷儿
 - 核心想法: 一个剥夺女性权利的神权美国，全部取材于历史上已经发生过的事情。
+- 页面: https://openlibrary.org/works/OL675783W
 
 #### V for Vendetta — Alan Moore, David Lloyd (1982)
-- 类型: 小说 · 出处: Warrior (serial, 1982–85); DC Comics, 1988–89 · 尚未与来源页面核对
+- 类型: 小说 · 出处: Warrior (serial, 1982–85); DC Comics, 1988–89
 - 核心想法: 核战之后，一名戴面具的无政府主义者向法西斯英国开战：这部漫画的盖伊·福克斯面具后来成了抗议标志。
+- 页面: https://openlibrary.org/works/OL2897797W
 
 #### Não Verás País Nenhum (And Still the Earth) — Ignácio de Loyola Brandão (1981)
-- 类型: 小说 · 出处: Codecri, Rio de Janeiro · 视角: 气候与生态 · 尚未与来源页面核对
+- 类型: 小说 · 出处: Codecri, Rio de Janeiro · 视角: 气候与生态
 - 核心想法: 酷热、限水、军管的圣保罗，亚马孙已成沙漠：巴西独裁时期的一部生态反乌托邦。
+- 页面: https://openlibrary.org/works/OL21498507W
 
 #### A Clockwork Orange — Anthony Burgess (1962)
-- 类型: 小说 · 出处: Heinemann, London · 尚未与来源页面核对
+- 类型: 小说 · 出处: Heinemann, London
 - 核心想法: 近未来英国，一个满口黑话的少年暴徒被厌恶疗法“治愈”：国家对抗自由意志。
+- 页面: https://openlibrary.org/works/OL261794W
 
 #### Harrison Bergeron — Kurt Vonnegut (1961)
 - 类型: 小说 · 出处: The Magazine of Fantasy and Science Fiction · 尚未与来源页面核对
 - 核心想法: 2081 年，“障碍总监”给强壮者加负重、给聪明人塞噪音，好让人人平等。
 
 #### Brave New World Revisited — Aldous Huxley (1958)
-- 类型: 书 · 出处: Harper & Brothers, New York · 尚未与来源页面核对
+- 类型: 书 · 出处: Harper & Brothers, New York
 - 核心想法: Huxley 回看自己的小说，发现它的未来提前到来：人口过剩、宣传、广告与药物都成了控制手段。
+- 页面: https://openlibrary.org/works/OL64448W
 
 #### The Rise of the Meritocracy, 1870–2033 — Michael Young (1958)
-- 类型: 书 · 出处: Thames and Hudson, London · 视角: 政策与政府 · 关键概念: 精英统治 · 尚未与来源页面核对
+- 类型: 书 · 出处: Thames and Hudson, London · 视角: 政策与政府 · 关键概念: 精英统治
 - 核心想法: 以 2033 年社会学报告形式写成的讽刺：按“智商加努力”治理，造出一个自满的新精英，继而引发反抗。
+- 页面: https://openlibrary.org/works/OL257408W
 
 #### Fahrenheit 451 — Ray Bradbury (1953)
-- 类型: 小说 · 尚未与来源页面核对
+- 类型: 小说
 - 核心想法: 在墙幕电视与耳塞的社会里，一个消防员负责焚书。
+- 页面: https://openlibrary.org/works/OL103123W
 
 #### One — David Karp (1953)
-- 类型: 小说 · 出处: Vanguard Press, New York · 尚未与来源页面核对
+- 类型: 小说 · 出处: Vanguard Press, New York
 - 核心想法: 一个“仁慈”的国家对一位忠诚的教授进行“再教育”，他唯一的罪是残存的个性。
+- 页面: https://openlibrary.org/works/OL174425W
 
 #### Player Piano — Kurt Vonnegut (1952)
-- 类型: 小说 · 视角: 人工智能 · 尚未与来源页面核对
+- 类型: 小说 · 视角: 人工智能
 - 核心想法: 在被管理的美国，自动化让大多数人变得无用。
+- 页面: https://openlibrary.org/works/OL98484W
 
 #### Nineteen Eighty-Four — George Orwell (1949)
-- 类型: 小说 · 出处: Secker & Warburg · 尚未与来源页面核对
+- 类型: 小说 · 出处: Secker & Warburg
 - 核心想法: 全面监控、新话与改写过去：为“老大哥”命名的反乌托邦。
+- 页面: https://openlibrary.org/works/OL1167981W
 
 #### Kallocain — Karin Boye (1940)
-- 类型: 小说 · 出处: Bonniers, Stockholm · 视角: 女性主义与酷儿 · 尚未与来源页面核对
+- 类型: 小说 · 出处: Bonniers, Stockholm · 视角: 女性主义与酷儿
 - 核心想法: 军事化“世界国”里的一位化学家发明了吐真剂，终结了最后的隐私：思想本身。
+- 页面: https://openlibrary.org/works/OL1265023W
 
 #### Anthem — Ayn Rand (1938)
-- 类型: 小说 · 出处: Cassell, London · 尚未与来源页面核对
+- 类型: 小说 · 出处: Cassell, London
 - 核心想法: 在废除了“我”这个词的集体主义未来，一名扫街工重新发现了电，也发现了自我。
+- 页面: https://openlibrary.org/works/OL731737W
 
 #### Swastika Night — Katharine Burdekin (1937)
-- 类型: 小说 · 出处: Victor Gollancz, London · 视角: 女性主义与酷儿 · 尚未与来源页面核对
+- 类型: 小说 · 出处: Victor Gollancz, London · 视角: 女性主义与酷儿
 - 核心想法: 纳粹胜利七百年后，女性被当作繁殖牲畜，历史被抹去：一部女性主义的反法西斯反乌托邦。
 - 注: 初版署笔名 Murray Constantine。
+- 页面: https://openlibrary.org/works/OL3928956W
 
 #### It Can't Happen Here — Sinclair Lewis (1935)
-- 类型: 小说 · 出处: Doubleday, Doran · 尚未与来源页面核对
+- 类型: 小说 · 出处: Doubleday, Doran
 - 核心想法: 一个煽动家赢得美国总统选举，几个月内把国家变成法西斯，由佛蒙特小镇的一位报纸编辑目睹。
+- 页面: https://openlibrary.org/works/OL51145W
 
 #### Brave New World — Aldous Huxley (1932)
-- 类型: 小说 · 出处: Chatto & Windus · 尚未与来源页面核对
+- 类型: 小说 · 出处: Chatto & Windus
 - 核心想法: 一个被设计出来的满足、按设计分层、以快乐为控制手段的未来。
+- 页面: https://openlibrary.org/works/OL64365W
 
 #### 猫城记 (Cat Country) — 老舍 (Lao She) (1932)
-- 类型: 小说 · 视角: 中文世界的未来 · 尚未与来源页面核对
+- 类型: 小说 · 视角: 中文世界的未来
 - 核心想法: 一部讽刺性的反乌托邦：火星上的猫人文明，被读作对 1930 年代中国的寓言。
+- 页面: https://en.wikipedia.org/wiki/Cat_Country
 
 #### Котлован (The Foundation Pit) — Andrei Platonov (1930)
 - 类型: 小说 · 尚未与来源页面核对
@@ -7614,87 +8232,105 @@ Futurama 与历届世博会、各地的未来博物馆，以及展示未来的�
 - 注: 写于 1926–28 年；数十年后才得以全本出版。
 
 #### We — Yevgeny Zamyatin (1924)
-- 类型: 小说 · 出处: E. P. Dutton · 尚未与来源页面核对
+- 类型: 小说 · 出处: E. P. Dutton
 - 核心想法: 第一部现代反乌托邦：在“大一统王国”下，编号公民生活的玻璃城市。
 - 注: 写于 1920–21 年；首先以英译本出版（1924）。
+- 页面: https://openlibrary.org/works/OL46877482W
 
 #### The Machine Stops — E. M. Forster (1909)
-- 类型: 小说 · 尚未与来源页面核对
+- 类型: 小说
 - 核心想法: 人类独居在小隔间里，由他们崇拜的全球“机器”相连：对网络生活惊人的预见。
+- 页面: https://openlibrary.org/works/OL88800W
 
 #### The Iron Heel — Jack London (1908)
-- 类型: 小说 · 出处: Macmillan, New York · 尚未与来源页面核对
+- 类型: 小说 · 出处: Macmillan, New York
 - 核心想法: 一场被财阀“寡头”镇压的社会主义起义，以一份七百年后被加注的手稿讲述。
+- 页面: https://openlibrary.org/works/OL74502W
 
 #### Lord of the World — Robert Hugh Benson (1907)
-- 类型: 小说 · 出处: Pitman, London · 尚未与来源页面核对
+- 类型: 小说 · 出处: Pitman, London
 - 核心想法: 一位天主教神父设想由魅力型世俗弥赛亚领导的人道主义世界国家：一部被当作末世启示来读的早期反乌托邦。
+- 页面: https://openlibrary.org/works/OL50103W
 
 #### Caesar's Column: A Story of the Twentieth Century — Ignatius Donnelly (1890)
-- 类型: 小说 · 出处: F. J. Schulte, Chicago · 尚未与来源页面核对
+- 类型: 小说 · 出处: F. J. Schulte, Chicago
 - 核心想法: 一位民粹派政治家笔下 1988 年的纽约：被金融寡头统治，又毁于暴动；对《回顾》的美国式回答。
+- 页面: https://openlibrary.org/works/OL12033988W
 
 ### 批判乌托邦（1945 年以来）
 
 知道自身缺陷的乌托邦：从 Le Guin、Russ 到 Banks、Robinson 的女性主义、生态、无政府与后稀缺世界。
 
 #### Always Coming Home — Ursula K. Le Guin (1985)
-- 类型: 小说 · 视角: 气候与生态, 原住民 · 尚未与来源页面核对
+- 类型: 小说 · 视角: 气候与生态, 原住民
 - 核心想法: 对克什人的民族志：一个“可能将会曾经生活在”未来加州的民族。
+- 页面: https://openlibrary.org/works/OL59846W
 
 #### Woman on the Edge of Time — Marge Piercy (1976)
-- 类型: 小说 · 视角: 女性主义与酷儿, 气候与生态 · 尚未与来源页面核对
+- 类型: 小说 · 视角: 女性主义与酷儿, 气候与生态
 - 核心想法: 一个被关在精神病院的女人，与平等、生态的 2137 年取得了联系。
+- 页面: https://en.wikipedia.org/wiki/Woman_on_the_Edge_of_Time
 
 #### Ecotopia — Ernest Callenbach (1975)
-- 类型: 小说 · 出处: Banyan Tree Books · 视角: 气候与生态 · 尚未与来源页面核对
+- 类型: 小说 · 出处: Banyan Tree Books · 视角: 气候与生态
 - 核心想法: 太平洋西北地区脱离美国，建立一个稳态的生态社会。
+- 页面: https://openlibrary.org/works/OL1811933W
 
 #### The Female Man — Joanna Russ (1975)
-- 类型: 小说 · 视角: 女性主义与酷儿 · 尚未与来源页面核对
+- 类型: 小说 · 视角: 女性主义与酷儿
 - 核心想法: 来自平行世界的四个女人，其中包括全女性的 Whileaway。
+- 页面: https://openlibrary.org/works/OL3332541W
 
 #### The Dispossessed — Ursula K. Le Guin (1974)
-- 类型: 小说 · 尚未与来源页面核对
+- 类型: 小说
 - 核心想法: “一个模棱两可的乌托邦”：无政府主义的卫星与资本主义的行星，由一位时间物理学家来看。
+- 页面: https://openlibrary.org/works/OL59863W
 
 ### 乌托邦研究
 
 Mannheim、Bloch、Sargent、Levitas、Moylan、Jameson 与 Wright：乌托邦是什么、做什么、怎么用。
 
 #### Utopia as Method: The Imaginary Reconstitution of Society — Ruth Levitas (2013)
-- 类型: 书 · 出处: Palgrave Macmillan · 尚未与来源页面核对
+- 类型: 书 · 出处: Palgrave Macmillan
 - 核心想法: 作为社会学方法的乌托邦：可能社会的考古学、本体论与建筑学。
+- 页面: https://openlibrary.org/works/OL20676945W
 
 #### Envisioning Real Utopias — Erik Olin Wright (2010)
-- 类型: 书 · 出处: Verso · 视角: 政策与政府 · 尚未与来源页面核对
+- 类型: 书 · 出处: Verso · 视角: 政策与政府
 - 核心想法: 真实乌托邦：体现解放理想、当下就存在的制度，从参与式预算到维基百科。
 - 页面: https://www.versobooks.com/products/1838-envisioning-real-utopias
 
 #### Cruising Utopia: The Then and There of Queer Futurity — José Esteban Muñoz (2009)
-- 类型: 书 · 出处: NYU Press · 视角: 女性主义与酷儿 · 关键概念: 酷儿未来性 · 尚未与来源页面核对
+- 类型: 书 · 出处: NYU Press · 视角: 女性主义与酷儿 · 关键概念: 酷儿未来性
 - 核心想法: 酷儿性作为未来性的地平线：“尚未到来”，存在于“那时那地”。
+- 页面: https://openlibrary.org/works/OL13786323W
 
 #### Dark Horizons: Science Fiction and the Dystopian Imagination — Raffaella Baccolini, Tom Moylan (eds.) (2003)
-- 类型: 书 · 出处: Routledge · 关键概念: 批判反乌托邦 · 尚未与来源页面核对
+- 类型: 书 · 出处: Routledge · 关键概念: 批判反乌托邦
 - 核心想法: 批判反乌托邦：保留着希望地平线的反乌托邦小说。
+- 页面: https://openlibrary.org/works/OL19270048W
 
 #### Demand the Impossible: Science Fiction and the Utopian Imagination — Tom Moylan (1986)
-- 类型: 书 · 出处: Methuen · 关键概念: 批判乌托邦 · 尚未与来源页面核对
+- 类型: 书 · 出处: Methuen · 关键概念: 批判乌托邦
 - 核心想法: Moylan 的“批判乌托邦”：Russ、Le Guin、Piercy 与 Delany 在 1970 年代写下的、承认自身缺陷的乌托邦。
+- 页面: https://openlibrary.org/works/OL5264295W
 
 #### The Principle of Hope — Ernst Bloch (1954)
-- 类型: 书 · 出处: Aufbau-Verlag · 关键概念: 尚未（Noch-Nicht） · 尚未与来源页面核对
+- 类型: 书 · 出处: Aufbau-Verlag · 关键概念: 尚未（Noch-Nicht）
 - 核心想法: Bloch 的希望百科全书：白日梦、“尚未”与预期意识。
 - 注: 《希望原理》三卷（1954–59）；英译本 1986 年。
+- 页面: https://openlibrary.org/works/OL8443962W
 
 #### Ideology and Utopia — Karl Mannheim (1929)
-- 类型: 书 · 出处: Friedrich Cohen · 尚未与来源页面核对
+- 类型: 书 · 出处: Friedrich Cohen
 - 核心想法: Mannheim 的区分：意识形态稳定当下，乌托邦超越并炸开当下。
+- 页面: https://openlibrary.org/works/OL24390325W
 
 ## 科幻研究
 
 科幻如何被理论化：诗学与定义、历史与工具书、批判路径、中国与世界科幻研究、作家自己的宣言，以及科幻与未来学的关系。
+
+**简史.** 科幻最初是在杂志里为自己立论的：1926 年 Hugo Gernsback 在《惊奇故事》发刊词中定义了“科学小说”，1947 年 Robert Heinlein 提出“思辨小说”。J. O. Bailey 的《穿越时空的朝圣者》（1947）是第一部学术专著，《Extrapolation》（1959）是第一份期刊。这一领域成形于 1970 年前后：科幻研究协会 1970 年成立，Darko Suvin 1972 年把科幻定义为“认知陌生化”的文学，《科幻研究》1973 年创刊。此后，从 Joanna Russ 到 Donna Haraway 的《赛博格宣言》（1985）的女性主义批评，以及后殖民、种族、酷儿与生态的解读，扩大了什么算科幻、谁的科幻算数。2010 年以来，研究走向全球：2013 年《科幻研究》推出中国科幻专号，宋明炜提出中国科幻“新浪潮”，俄国、日本、拉美、阿拉伯、非洲与印度的科幻传统也得到研究。科幻与未来学的关系一路相伴，从 1969 年 Dennis Livingston 在《Futures》上的文章，到今天的情景研究。
 
 ### 诗学与定义
 
@@ -7703,7 +8339,7 @@ Mannheim、Bloch、Sargent、Levitas、Moylan、Jameson 与 Wright：乌托邦�
 #### Science Fiction (MIT Press Essential Knowledge) — Sherryl Vint (2021)
 - 类型: 书 · 出处: MIT Press
 - 核心想法: 一本口袋书导论，把科幻当作思考科学、技术与社会变迁的方式。
-- 页面: https://openlibrary.org/works/OL17392056W
+- 页面: https://doi.org/10.7551/mitpress/11841.001.0001
 
 #### Science Fiction and the Mass Cultural Genre System — John Rieder (2017)
 - 类型: 书 · 出处: Wesleyan University Press
@@ -7718,7 +8354,7 @@ Mannheim、Bloch、Sargent、Levitas、Moylan、Jameson 与 Wright：乌托邦�
 #### Science Fiction: A Guide for the Perplexed — Sherryl Vint (2014)
 - 类型: 书 · 出处: Bloomsbury
 - 核心想法: 按批评路径组织的简明导论：科幻如何被定义、阅读与理论化。
-- 页面: https://openlibrary.org/works/OL17392056W
+- 页面: https://www.bloomsburycollections.com/monograph?docid=b-9781472593894
 
 #### Do Metaphors Dream of Literal Sleep? A Science-Fictional Theory of Representation — Seo-Young Chu (2011)
 - 类型: 书 · 出处: Harvard University Press · 视角: 女性主义与酷儿
@@ -8052,7 +8688,7 @@ Mannheim、Bloch、Sargent、Levitas、Moylan、Jameson 与 Wright：乌托邦�
 #### Biopolitical Futures in Twenty-First-Century Speculative Fiction — Sherryl Vint (2021)
 - 类型: 书 · 出处: Cambridge University Press · 视角: 身体与生物技术
 - 核心想法: 近年的科幻如何想象生命政治下的生活：生物经济、移民、克隆与器官市场。
-- 页面: https://openlibrary.org/works/OL25314853W
+- 页面: https://www.cambridge.org/core/books/biopolitical-futures-in-twentyfirstcentury-speculative-fiction/E53F932CB181E5021F8460B342A0585E
 
 #### The Anthropocene Unconscious: Climate Catastrophe Culture — Mark Bould (2021)
 - 类型: 书 · 出处: Verso · 视角: 气候与生态 · 尚未与来源页面核对
@@ -8076,7 +8712,7 @@ Mannheim、Bloch、Sargent、Levitas、Moylan、Jameson 与 Wright：乌托邦�
 #### Migrant Futures: Decolonizing Speculation in Financial Times — Aimee Bahng (2018)
 - 类型: 书 · 出处: Duke University Press · 视角: 去殖民与非西方
 - 核心想法: 把移民的思辨小说与金融的“投机”及其对未来的占有对照起来。
-- 页面: https://openlibrary.org/works/OL21598836W
+- 页面: https://www.dukeupress.edu/migrant-futures
 
 #### Old Futures: Speculative Fiction and Queer Possibility — Alexis Lothian (2018)
 - 类型: 书 · 出处: NYU Press · 视角: 女性主义与酷儿
@@ -8131,17 +8767,17 @@ Mannheim、Bloch、Sargent、Levitas、Moylan、Jameson 与 Wright：乌托邦�
 #### Postcolonialism and Science Fiction — Jessica Langer (2011)
 - 类型: 书 · 出处: Palgrave Macmillan · 视角: 去殖民与非西方
 - 核心想法: 后殖民作家如何接管科幻中“陌生人”与“陌生土地”的殖民母题。
-- 页面: https://openlibrary.org/works/OL25704219W
+- 页面: https://link.springer.com/book/10.1057/9780230356054
 
 #### Race in American Science Fiction — Isiah Lavender III (2011)
 - 类型: 书 · 出处: Indiana University Press · 视角: 黑人未来
 - 核心想法: 以“黑色背景”与“元奴隶制”读科幻中的种族：写外星人与机器人的故事，也在写黑人。
-- 页面: https://openlibrary.org/works/OL25113476W
+- 页面: https://iupress.org/9780253222596/race-in-american-science-fiction/
 
 #### Science Fiction, Imperialism and the Third World: Essays on Postcolonial Literature and Film — Ericka Hoagland, Reema Sarwal (eds.) (2010)
 - 类型: 书 · 出处: McFarland · 视角: 去殖民与非西方
 - 核心想法: 以反帝国主义视角阅读来自并关于全球南方的科幻的论文集。
-- 页面: https://openlibrary.org/works/OL21026733W
+- 页面: https://mcfarlandbooks.com/product/science-fiction-imperialism-and-the-third-world/
 
 #### Colonialism and the Emergence of Science Fiction — John Rieder (2008)
 - 类型: 书 · 出处: Wesleyan University Press · 视角: 去殖民与非西方
@@ -8188,11 +8824,6 @@ Mannheim、Bloch、Sargent、Levitas、Moylan、Jameson 与 Wright：乌托邦�
 - 核心想法: 把酷儿理论引入女性主义科幻批评：科幻可以让异性恋与二元性别本身变得陌生。
 - 论文: https://doi.org/10.1525/sfs.26.1.0023 (Science Fiction Studies 26(1)) doi:10.1525/sfs.26.1.0023
 
-#### Techno-Orientalism: Japan Panic — David Morley, Kevin Robins (1995)
-- 类型: 文章与报告 · 出处: Spaces of Identity: Global Media, Electronic Landscapes and Cultural Boundaries (Routledge) · 视角: 去殖民与非西方 · 关键概念: 技术东方主义
-- 核心想法: 命名西方对高科技日本的恐惧，见于赛博朋克与媒体，“技术东方主义”一词即出于此。
-- 论文: https://doi.org/10.4324/9780203422977-11 (Spaces of Identity: Global Media, Electronic Landscapes and Cultural Boundaries (Routledge)) doi:10.4324/9780203422977-11
-
 #### To Write Like a Woman: Essays in Feminism and Science Fiction — Joanna Russ (1995)
 - 类型: 书 · 出处: Indiana University Press · 视角: 女性主义与酷儿
 - 核心想法: Russ 关于女性主义科幻、女性写作与类型美学的文集。
@@ -8233,8 +8864,9 @@ Mannheim、Bloch、Sargent、Levitas、Moylan、Jameson 与 Wright：乌托邦�
 关于中文、日文、俄文等英美中心之外的科幻传统的研究。
 
 #### Fear of Seeing: A Poetics of Chinese Science Fiction — 宋明炜 (Mingwei Song) (2023)
-- 类型: 书 · 出处: Columbia University Press · 视角: 中文世界的未来 · 尚未与来源页面核对
+- 类型: 书 · 出处: Columbia University Press · 视角: 中文世界的未来
 - 核心想法: 以“不可见”为核心的中国科幻诗学：这一类型呈现了官方话语看不见的现实。
+- 页面: https://cup.columbia.edu/book/fear-of-seeing/9780231204422/
 
 #### 20世纪中国科幻小说史 (A History of Twentieth-Century Chinese Science Fiction) — 吴岩 (Wu Yan) (ed.) (2022)
 - 类型: 书 · 视角: 中文世界的未来
@@ -8276,8 +8908,9 @@ Mannheim、Bloch、Sargent、Levitas、Moylan、Jameson 与 Wright：乌托邦�
 - 页面: https://openlibrary.org/works/OL20185768W
 
 #### The Reincarnated Giant: An Anthology of Twenty-First-Century Chinese Science Fiction — 宋明炜 (Mingwei Song), Theodore Huters (eds.) (2018)
-- 类型: 书 · 出处: Columbia University Press · 视角: 中文世界的未来 · 尚未与来源页面核对
+- 类型: 书 · 出处: Columbia University Press · 视角: 中文世界的未来
 - 核心想法: 一部把中国科幻新浪潮作为文学呈现的选集，收录刘慈欣、韩松等人的作品。
+- 页面: https://cup.columbia.edu/book/the-reincarnated-giant/9780231180221/
 
 #### Celestial Empire: The Emergence of Chinese Science Fiction — Nathaniel Isaacson (2017)
 - 类型: 书 · 出处: Wesleyan University Press · 视角: 中文世界的未来, 去殖民与非西方
@@ -8317,7 +8950,7 @@ Mannheim、Bloch、Sargent、Levitas、Moylan、Jameson 与 Wright：乌托邦�
 #### La fantascienza nella letteratura araba (Science Fiction in Arabic Literature) — Ada Barbaro (2013)
 - 类型: 书 · 出处: Carocci
 - 核心想法: 第一部阿拉伯科幻专著，从二十世纪初的埃及写到当代。
-- 页面: https://openlibrary.org/works/OL22333448W
+- 页面: https://www.carocci.it/prodotto/la-fantascienza-nella-letteratura-araba
 
 #### Variations on Utopia in Contemporary Chinese Science Fiction — 宋明炜 (Mingwei Song) (2013)
 - 类型: 论文 · 状态: 同行评审 · 出处: Science Fiction Studies 40(1) · 视角: 中文世界的未来
@@ -8360,8 +8993,9 @@ Mannheim、Bloch、Sargent、Levitas、Moylan、Jameson 与 Wright：乌托邦�
 - 页面: https://openlibrary.org/works/OL19602834W
 
 #### Full Metal Apache: Transactions between Cyberpunk Japan and Avant-Pop America — 巽孝之 (Takayuki Tatsumi) (2006)
-- 类型: 书 · 出处: Duke University Press · 尚未与来源页面核对
+- 类型: 书 · 出处: Duke University Press
 - 核心想法: 把赛博朋克看作跨太平洋的交流：日本与美国彼此想象对方。
+- 页面: https://www.dukeupress.edu/full-metal-apache
 
 #### Brazilian Science Fiction: Cultural Myths and Nationhood in the Land of the Future — M. Elizabeth Ginway (2004)
 - 类型: 书 · 出处: Bucknell University Press
@@ -8525,7 +9159,7 @@ Gernsback 的发刊词、Heinlein、Ballard 的“内太空”、Le Guin 的“�
 #### Science Fiction and the Prediction of the Future: Essays on Foresight and Fallacy — Gary Westfahl, Wong Kin Yuen, Amy Kit-sze Chan (eds.) (2011)
 - 类型: 书 · 出处: McFarland
 - 核心想法: 论文集：科幻对未来说对了什么、说错了什么，以及预言是否是它的任务。
-- 页面: https://openlibrary.org/works/OL16623768W
+- 页面: https://mcfarlandbooks.com/product/science-fiction-and-the-prediction-of-the-future/
 
 #### Futures dreaming outside and on the margins of the western world — Ivana Milojević, Sohail Inayatullah (2003)
 - 类型: 论文 · 状态: 同行评审 · 出处: Futures 35(5) · 视角: 去殖民与非西方
@@ -8555,7 +9189,7 @@ Gernsback 的发刊词、Heinlein、Ballard 的“内太空”、Le Guin 的“�
 #### Summa Technologiae — Stanisław Lem (1964)
 - 类型: 书 · 出处: Wydawnictwo Literackie
 - 核心想法: Lem 关于技术未来的论著：虚拟现实（“幻象术”）、人工演化与机器智能。
-- 页面: https://www.upress.umn.edu/9780816675760/summa-technologiae/
+- 页面: https://openlibrary.org/works/OL109505W
 
 #### Profiles of the Future: An Inquiry into the Limits of the Possible — Arthur C. Clarke (1962)
 - 类型: 书 · 出处: Victor Gollancz · 关键概念: 克拉克三定律
@@ -8565,6 +9199,8 @@ Gernsback 的发刊词、Heinlein、Ballard 的“内太空”、Le Guin 的“�
 ## 科幻文学
 
 小说本身。中文作品与英美传统之外的作品各有书架，气候小说另有一架，其余按时期排列。
+
+**简史.** 关于异世界与人造生命的故事由来已久（Lucian 的月球之旅、Kepler 的《梦》），但作为“变化的文学”的科幻始于玛丽·雪莱的《弗兰肯斯坦》（1818），并在凡尔纳与威尔斯的科学传奇中成长，未来由此成为可以抵达的地方。1926 年，Gernsback 创办《惊奇故事》，给了这一类型市场；1937 年起，在 John W. Campbell 主编的 Astounding 上，阿西莫夫、海因莱因与克拉克写出了机器人、火箭与未来史的黄金时代。1960 年代的新浪潮与 1970 年代的女性主义科幻（巴拉德、迪克、勒古恩、德拉尼、拉斯、巴特勒）转向内在空间、社会与性别。赛博朋克自吉布森的《神经漫游者》（1984）起命名了赛博空间，后来又有了元宇宙；文奇、伊根与班克斯则书写奇点与后人类心智。2000 年以来，气候小说与更多元的作者群重塑了这一领域。中文科幻从晚清的未来乌托邦到刘慈欣的“三体”三部曲（2015 年雨果奖），世界科幻从莱姆、斯特鲁伽茨基兄弟到非洲未来主义，如今与英语经典并肩而立。
 
 ### 原型科幻与科学传奇（至 1925）
 
@@ -8675,6 +9311,11 @@ Gernsback 的发刊词、Heinlein、Ballard 的“内太空”、Le Guin 的“�
 - 类型: 小说 · 出处: The Sun (New York), 18 September 1881 · 尚未与来源页面核对
 - 核心想法: 一座倒走的钟把主人带回过去：比 Wells 早十四年的时间旅行装置。
 
+#### Uchronie (l'utopie dans l'histoire) — Charles Renouvier (1876)
+- 类型: 小说 · 出处: Bureau de la Critique philosophique, Paris
+- 核心想法: 一位哲学家写的“本可能如此”的欧洲史；书名造出“乌有时”（uchronie）一词，仿照乌托邦的“乌有之乡”。
+- 页面: https://openlibrary.org/works/OL22531369W
+
 #### Twenty Thousand Leagues Under the Seas — Jules Verne (1870)
 - 类型: 小说 · 尚未与来源页面核对
 - 核心想法: 《海底两万里》：尼摩船长的电动潜艇“鹦鹉螺号”，奇异旅程作为工程未来的展台。
@@ -8694,6 +9335,11 @@ Gernsback 的发刊词、Heinlein、Ballard 的“内太空”、Le Guin 的“�
 #### Mellonta Tauta — Edgar Allan Poe (1849)
 - 类型: 小说 · 出处: Godey's Lady's Book, February 1849 · 尚未与来源页面核对
 - 核心想法: 一封写于 2848 年气球上的信，把十九世纪的种种确信当作古怪的历史来嘲讽。
+
+#### Napoléon et la conquête du monde, 1812–1832: histoire de la monarchie universelle — Louis Geoffroy (1836)
+- 类型: 小说 · 出处: H.-L. Delloye, Paris
+- 核心想法: 早期的架空历史小说：拿破仑 1812 年在俄国获胜，随后征服英国乃至全世界。
+- 页面: https://openlibrary.org/works/OL24341230W
 
 #### The Unparalleled Adventure of One Hans Pfaall — Edgar Allan Poe (1835)
 - 类型: 小说 · 出处: Southern Literary Messenger, June 1835 · 尚未与来源页面核对
@@ -8823,6 +9469,7 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 #### The Midas Plague — Frederik Pohl (1954)
 - 类型: 小说 · 出处: Galaxy Science Fiction, April 1954 · 视角: 商业与企业 · 尚未与来源页面核对
 - 核心想法: 机器人工厂产量过剩，穷人被配额强制多消费：作为噩梦的丰裕经济。
+- 页面: https://sf-encyclopedia.com/entry/pohl_frederik
 
 #### Bring the Jubilee — Ward Moore (1953)
 - 类型: 小说 · 出处: Farrar, Straus & Young · 尚未与来源页面核对
@@ -8985,6 +9632,7 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 #### Pygmalion's Spectacles — Stanley G. Weinbaum (1935)
 - 类型: 小说 · 出处: Wonder Stories, June 1935 · 视角: 人机交互研究 · 尚未与来源页面核对
 - 核心想法: 一副能向全部感官播放故事、并让佩戴者参与其中的眼镜：常被认为是对虚拟现实的最早描述。
+- 页面: https://www.gutenberg.org/ebooks/22893
 
 #### A Martian Odyssey — Stanley G. Weinbaum (1934)
 - 类型: 小说 · 出处: Wonder Stories, July 1934 · 尚未与来源页面核对
@@ -9234,6 +9882,7 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 #### The Heat Death of the Universe — Pamela Zoline (1967)
 - 类型: 小说 · 出处: New Worlds, July 1967 · 视角: 女性主义与酷儿 · 尚未与来源页面核对
 - 核心想法: 一位加州家庭主妇的一天，分成 54 个编号段落，与熵并置：新浪潮转向家庭与内在空间。
+- 页面: https://sf-encyclopedia.com/entry/zoline_pamela
 
 #### Babel-17 — Samuel R. Delany (1966)
 - 类型: 小说 · 出处: Ace Books · 视角: 黑人未来 · 尚未与来源页面核对
@@ -9554,6 +10203,16 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 
 近未来、平台生活、人工心智，以及更广的作者群。
 
+#### Luminous — Silvia Park (2025)
+- 类型: 小说 · 出处: Simon & Schuster · 视角: 人工智能
+- 核心想法: 近未来统一后的朝鲜半岛，机器人随处可见，法律上是财产，却被一些人当作家人；故事围绕两人一机三位手足展开。
+- 页面: https://openlibrary.org/works/OL42398925W
+
+#### The Dream Hotel — Laila Lalami (2025)
+- 类型: 小说 · 出处: Pantheon
+- 核心想法: 一名女子回国入境时被拘留：一个政府机构依据包括梦境在内的数据，给公民的犯罪倾向打分。
+- 页面: https://openlibrary.org/works/OL45985964W
+
 #### Some Desperate Glory — Emily Tesh (2023)
 - 类型: 小说 · 出处: Tordotcom · 视角: 女性主义与酷儿 · 尚未与来源页面核对
 - 核心想法: 在人类军国主义残部中长大的女孩发现，她所听到的关于地球毁灭的故事是假的。
@@ -9794,6 +10453,11 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 
 关于生态危机与修复的小说：从《淹没的世界》到《未来部》与太阳朋克。
 
+#### When There Are Wolves Again — E. J. Swift (2025)
+- 类型: 小说 · 出处: Arcadia · 视角: 气候与生态
+- 核心想法: 两位女性在气候恶化的英国度过五十年，王室地产被交给国家用于再野化；获 2026 年阿瑟·克拉克奖。
+- 页面: https://openlibrary.org/works/OL45180993W
+
 #### The Deluge — Stephen Markley (2023)
 - 类型: 小说 · 出处: Simon & Schuster · 视角: 气候与生态, 政策与政府 · 尚未与来源页面核对
 - 核心想法: 从 2013 到 2040 年的美国史诗，在气候崩溃中跟随科学家、行动者、评论员与生态破坏分子。
@@ -9971,6 +10635,7 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 #### The New Atlantis — Ursula K. Le Guin (1975)
 - 类型: 小说 · 出处: The New Atlantis and Other Novellas of Science Fiction (ed. Robert Silverberg) · 视角: 气候与生态 · 尚未与来源页面核对
 - 核心想法: 当企业国家化的美国在上涨的海水中下沉，另一片新大陆正在升起：Le Guin 早期的气候故事。
+- 页面: https://sf-encyclopedia.com/entry/le_guin_ursula_k
 
 #### The Sheep Look Up — John Brunner (1972)
 - 类型: 小说 · 出处: Harper & Row · 视角: 气候与生态 · 尚未与来源页面核对
@@ -10038,7 +10703,7 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 
 #### 以太 (Ether) — 张冉 (Zhang Ran) (2012)
 - 类型: 小说 · 视角: 中文世界的未来, 政策与政府
-- 核心想法: 在言论受控的近未来，陌生人在彼此掌心用手指写字传递消息；关于审查与信任的隐喻。
+- 核心想法: 在言论受控、人人无所事事的近未来“美国”，人们在彼此掌心用手指写字传递被禁止的念头；以他国写本国的审查寓言，获银河奖。
 - 页面: https://clarkesworldmagazine.com/zhang_01_15/
 
 #### 流浪苍穹 (Vagabonds) — 郝景芳 (Hao Jingfang) (2012)
@@ -10234,49 +10899,60 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 
 来自俄罗斯与东欧、日本与韩国、南亚、阿拉伯世界、非洲与拉丁美洲的科幻。
 
+#### The Wall — Gautam Bhatia (2020)
+- 类型: 小说 · 出处: HarperCollins India · 视角: 政策与政府, 城市与建筑 · 尚未与来源页面核对
+- 核心想法: 一座被高墙围住、不许追问墙外的城市，以及决意探寻墙外的人；印度宪法学者写的政治科幻。
+
 #### Zoo City — Lauren Beukes (2010)
 - 类型: 小说 · 视角: 黑人未来, 城市与建筑
-- 核心想法: 在约翰内斯堡，罪犯与动物“魔宠”绑定在一起。
+- 核心想法: 在约翰内斯堡，罪犯与动物“魔宠”绑定在一起，罪责肉眼可见；2011 年获克拉克奖。
 - 页面: https://openlibrary.org/works/OL14981524W
 
 #### ハーモニー (Harmony) — 伊藤計劃 (Project Itoh) (2008)
-- 类型: 小说
-- 核心想法: 一个全面健康监控的医疗乌托邦，以及意识的终结。
+- 类型: 小说 · 视角: 身体与生物技术, 政策与政府
+- 核心想法: 一个全面健康监控的医疗乌托邦，通往完美“和谐”的最后一步是意识的终结；获日本 SF 大赏与菲利普·迪克奖特别奖。
 - 页面: https://en.wikipedia.org/wiki/Project_Itoh
 
 #### Golem XIV — Stanisław Lem (1981)
-- 类型: 小说 · 出处: Wydawnictwo Literackie
-- 核心想法: 一台超越了创造者的军用超级计算机给人类做的讲座。
+- 类型: 小说 · 出处: Wydawnictwo Literackie · 视角: 人工智能
+- 核心想法: 一台超越了创造者的军用超级计算机给人类做的讲座；超级智能题材的先声。
 - 页面: https://openlibrary.org/works/OL15335831W
 
 #### 日本沈没 (Japan Sinks) — 小松左京 (Sakyo Komatsu) (1973)
 - 类型: 小说
-- 核心想法: 地质灾难使日本沉没：作为国家思想实验的灾难小说。
+- 核心想法: 地壳变动使日本列岛沉入海底，一个国家必须决定失去国土后如何存续；以灾难小说进行的国家思想实验。
 - 页面: https://en.wikipedia.org/wiki/Japan_Sinks
 
-#### Roadside Picnic — Arkady Strugatsky, Boris Strugatsky (1972)
-- 类型: 小说
-- 核心想法: “潜行者”在“禁区”里搜寻外星来访后留下的物件。
+#### Пикник на обочине (Roadside Picnic) — Аркадий Стругацкий, Борис Стругацкий (Arkady and Boris Strugatsky) (1972)
+- 类型: 小说 · 关键概念: 禁区
+- 核心想法: 外星来访者走后留下“禁区”和散落的遗物，“潜行者”冒死进去搜寻；把接触写成外星人的漠不关心，塔可夫斯基《潜行者》即据此改编。
 - 页面: https://openlibrary.org/works/OL7967812W
 
 #### Solaris — Stanisław Lem (1961)
 - 类型: 小说
 - 核心想法: 一片无法被理解的活海洋：面对真正的异类，人类认知的极限。
+- 内容: 环绕索拉里斯星的科学家发现，那片海洋以复制他们记忆中的人作为回应。莱姆认为，接触的失败未必因为敌意，而是因为异类根本超出人类的概念框架。
 - 页面: https://openlibrary.org/works/OL109524W
 
-#### Inter Ice Age 4 — Kōbō Abe (1959)
-- 类型: 小说 · 视角: 气候与生态
-- 核心想法: 一台日本预言机预测到被淹没的未来，以及被改造成能在水下生活的人类。
+#### 第四間氷期 (Inter Ice Age 4) — 安部公房 (Kōbō Abe) (1959)
+- 类型: 小说 · 视角: 气候与生态, 人工智能
+- 核心想法: 一台预言机算出未来将被海水淹没，秘密实验室为此培育长鳃的水栖人；未来以审判者的姿态降临当下。
 - 页面: https://en.wikipedia.org/wiki/Inter_Ice_Age_4
 
-#### Red Star — Alexander Bogdanov (1908)
-- 类型: 小说
-- 核心想法: 一位布尔什维克前往共产主义火星：俄国第一部科幻社会主义乌托邦。
+#### Аэлита (Aelita) — Алексей Толстой (Aleksey Tolstoy) (1923)
+- 类型: 小说 · 视角: 太空, 政策与政府 · 尚未与来源页面核对
+- 核心想法: 一位工程师和一名红军战士飞往火星，试图把革命输出给那里受压迫的劳动者；1924 年拍成苏联早期科幻电影。
+
+#### Красная звезда (Red Star) — Александр Богданов (Alexander Bogdanov) (1908)
+- 类型: 小说 · 视角: 太空, 政策与政府
+- 核心想法: 一位布尔什维克来到共产主义的火星，那里的劳动自由选择、由统计调配；俄国科幻中第一部社会主义乌托邦。
 - 页面: https://openlibrary.org/works/OL9357353W
 
 ## 影像、游戏与声音
 
 被看见、被玩、被听见的未来：三个时期的电影、电视、动画与漫画、电子与桌面游戏、音乐，以及为银幕设计未来的手艺。
+
+**简史.** 科幻与电影同龄：1902 年梅里爱把一枚炮弹射进月亮的眼睛，1927 年弗里茨·朗的《大都会》为二十世纪定下了未来城市的模样。1950 年代，核恐惧化作外星来客与怪兽，从《地球停转之日》到《哥斯拉》（1954）；苏联、捷克与中国的制片厂则拍下了充满希望的未来。电视把未来带进家庭：《阴阳魔界》（1959）、《神秘博士》（1963）、《星际迷航》（1966），以及开启电视动画的《铁臂阿童木》（1963）。《2001 太空漫游》（1968）为“设计出来的未来”立下标准；《星球大战》（1977）让科幻成为好莱坞的主业；《异形》与《银翼杀手》带来“用旧了的未来”与赛博朋克的样貌，《阿基拉》（1988）和《攻壳机动队》（1995）又把它推向更远。2000 年以来，近未来成为主流，从《少数派报告》《人类之子》到《黑镜》；中国科幻电影则以《流浪地球》（2019）登场。如今，游戏让玩家住进未来，音乐自 Sun Ra 起就在为未来发声，而设计师与科学顾问让这一切看起来可信。
 
 ### 电影（至 1976）
 
@@ -10335,14 +11011,14 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 - 类型: 电影与剧集 · 出处: Universal Pictures · 视角: 气候与生态, 太空 · 尚未与来源页面核对
 - 核心想法: 地球最后的森林装在网格穹顶里绕土星运行，由一位植物学家和三台无人机照料：第一部生态太空片。
 
-#### Z.P.G. — Michael Campus (1972)
-- 类型: 电影与剧集 · 出处: Paramount Pictures · 视角: 政策与政府 · 尚未与来源页面核对
-- 核心想法: 世界政府禁止生育三十年，发放机器人婴儿：人口过剩恐慌被拍成电影。
-
-#### Солярис (Solaris) — Andrei Tarkovsky (1972)
+#### Solaris (Солярис) — Andrei Tarkovsky (1972)
 - 类型: 电影与剧集 · 出处: Mosfilm
 - 核心想法: Tarkovsky 改编 Lem：一颗行星上活着的海洋，把死者送回绕它运行的科学家身边。
 - 页面: https://en.wikipedia.org/wiki/Solaris_(1972_film)
+
+#### Z.P.G. — Michael Campus (1972)
+- 类型: 电影与剧集 · 出处: Paramount Pictures · 视角: 政策与政府 · 尚未与来源页面核对
+- 核心想法: 世界政府禁止生育三十年，发放机器人婴儿：人口过剩恐慌被拍成电影。
 
 #### A Clockwork Orange — Stanley Kubrick (1971)
 - 类型: 电影与剧集 · 出处: Warner Bros. · 尚未与来源页面核对
@@ -10432,7 +11108,7 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 - 核心想法: 几乎全由静止照片讲述的时间旅行：一个人从废墟般的未来被送回机场观景台上的某一刻。
 - 页面: https://en.wikipedia.org/wiki/La_Jet%C3%A9e
 
-#### Планета бурь (Planeta Bur) — Pavel Klushantsev (1962)
+#### Planeta Bur (Планета бурь) — Pavel Klushantsev (1962)
 - 类型: 电影与剧集 · 出处: Lennauchfilm · 视角: 太空 · 尚未与来源页面核对
 - 核心想法: 宇航员和机器人探索沼泽与恐龙遍布的金星；它的特效镜头后来被买去剪进美国电影。
 
@@ -10460,7 +11136,7 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 - 类型: 电影与剧集 · 出处: 北京电影制片厂 (Beijing Film Studio) · 视角: 中文世界的未来, 政策与政府 · 尚未与来源页面核对
 - 核心想法: 1958 年修水库的人们跳到二十年后物产丰饶的共产主义 1978 年：大跃进为自己拍下的未来。
 
-#### Дорога к звёздам (Road to the Stars) — Pavel Klushantsev (1957)
+#### Road to the Stars (Дорога к звёздам) — Pavel Klushantsev (1957)
 - 类型: 电影与剧集 · 出处: Lennauchfilm · 视角: 太空 · 尚未与来源页面核对
 - 核心想法: 一部科普电影，在人造卫星上天前几个月就展示了旋转空间站与登月，其特效后来被许多电影研究借鉴。
 
@@ -10476,13 +11152,13 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 - 类型: 电影与剧集 · 出处: Allied Artists · 尚未与来源页面核对
 - 核心想法: 邻居被豆荚里长出的冷漠复制品取代：这种对整齐划一的恐惧，既被读作反共，也被读作反麦卡锡。
 
+#### Godzilla (ゴジラ) — Ishirō Honda (1954)
+- 类型: 电影与剧集 · 出处: Toho · 尚未与来源页面核对
+- 核心想法: 被氢弹试验唤醒的怪兽在广岛之后九年踏平东京：核时代有了身体。
+
 #### Them! — Gordon Douglas (1954)
 - 类型: 电影与剧集 · 出处: Warner Bros. · 尚未与来源页面核对
 - 核心想法: 新墨西哥州第一次核试验造出的巨蚁：1950 年代一系列辐射“巨虫”片的开端。
-
-#### ゴジラ (Godzilla) — Ishirō Honda (1954)
-- 类型: 电影与剧集 · 出处: Toho · 尚未与来源页面核对
-- 核心想法: 被氢弹试验唤醒的怪兽在广岛之后九年踏平东京：核时代有了身体。
 
 #### The War of the Worlds — Byron Haskin (produced by George Pal) (1953)
 - 类型: 电影与剧集 · 出处: Paramount Pictures · 尚未与来源页面核对
@@ -10505,6 +11181,10 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 - 类型: 电影与剧集 · 出处: Eagle-Lion Classics · 视角: 太空 · 尚未与来源页面核对
 - 核心想法: 一家私营公司把机组送上月球，月面由 Chesley Bonestell 绘制：第一部认真对待太空飞行的美国电影。
 
+#### Cosmic Voyage (Космический рейс) — Vasili Zhuravlev (1936)
+- 类型: 电影与剧集 · 出处: Mosfilm · 视角: 太空 · 尚未与来源页面核对
+- 核心想法: 一次设定在 1946 年的苏联登月飞行，由齐奥尔科夫斯基担任顾问，失重场面拍得格外认真。
+
 #### Flash Gordon — Frederick Stephani (1936)
 - 类型: 电影与剧集 · 出处: Universal Pictures (serial) · 视角: 太空 · 尚未与来源页面核对
 - 核心想法: 火箭飞船、射线枪与暴君明的连续剧，把通俗太空冒险的形象固定了四十年。
@@ -10513,10 +11193,6 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 - 类型: 电影与剧集 · 出处: London Films · 视角: 城市与建筑
 - 核心想法: Wells 的未来史被搬上银幕：漫长的战争、瘟疫，以及白色高塔里的技术官僚乌托邦把人射向月球。
 - 页面: https://en.wikipedia.org/wiki/Things_to_Come
-
-#### Космический рейс (Cosmic Voyage) — Vasili Zhuravlev (1936)
-- 类型: 电影与剧集 · 出处: Mosfilm · 视角: 太空 · 尚未与来源页面核对
-- 核心想法: 一次设定在 1946 年的苏联登月飞行，由齐奥尔科夫斯基担任顾问，失重场面拍得格外认真。
 
 #### Island of Lost Souls — Erle C. Kenton (1932)
 - 类型: 电影与剧集 · 出处: Paramount Pictures · 视角: 身体与生物技术 · 尚未与来源页面核对
@@ -10539,7 +11215,7 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 - 核心想法: 主人在上、工人在下的垂直城市，以及机器人玛丽亚：二十世纪“未来城市”的模板。
 - 页面: https://en.wikipedia.org/wiki/Metropolis_(1927_film)
 
-#### Аэлита (Aelita) — Yakov Protazanov (1924)
+#### Aelita (Аэлита) — Yakov Protazanov (1924)
 - 类型: 电影与剧集 · 出处: Mezhrabpom-Rus · 尚未与来源页面核对
 - 核心想法: 工程师飞往火星并在那里点燃无产阶级革命；片中构成主义风格的火星服装成为苏联太空乌托邦的样子。
 
@@ -10688,13 +11364,13 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 - 类型: 电影与剧集 · 出处: Orion Pictures · 视角: 城市与建筑, 商业与企业, 人工智能 · 尚未与来源页面核对
 - 核心想法: 被杀的警察被改造成私有化底特律里的一件公司产品：讽刺里根时代的城市、警务，以及同时拥有两者的公司。
 
+#### Dead Man's Letters (Письма мёртвого человека) — Konstantin Lopushansky (1986)
+- 类型: 电影与剧集 · 出处: Lenfilm · 尚未与来源页面核对
+- 核心想法: 核战争由电脑故障引发，一位诺贝尔奖得主在地堡里给死去的儿子写信；影片在切尔诺贝利事故几个月后上映。
+
 #### Kin-dza-dza! — Georgiy Daneliya (1986)
 - 类型: 电影与剧集 · 出处: Mosfilm · 尚未与来源页面核对
 - 核心想法: 两个莫斯科人困在沙漠星球，那里以裤子颜色区分等级，人人只说“ku”：苏联荒诞讽刺片，台词至今流行。
-
-#### Письма мёртвого человека (Dead Man's Letters) — Konstantin Lopushansky (1986)
-- 类型: 电影与剧集 · 出处: Lenfilm · 尚未与来源页面核对
-- 核心想法: 核战争由电脑故障引发，一位诺贝尔奖得主在地堡里给死去的儿子写信；影片在切尔诺贝利事故几个月后上映。
 
 #### 错位 (Dislocation) — 黄建新 (Huang Jianxin) (1986)
 - 类型: 电影与剧集 · 出处: 西安电影制片厂 (Xi'an Film Studio) · 视角: 中文世界的未来, 人工智能 · 尚未与来源页面核对
@@ -10717,6 +11393,10 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 - 类型: 电影与剧集 · 出处: Cinepro / Pinflicks · 尚未与来源页面核对
 - 核心想法: 一项能源工程出错后，科学家醒来发现几乎所有人都消失了：新西兰的“最后一人”电影和它著名的结尾画面。
 
+#### Bye-Bye Jupiter (さよならジュピター) — Sakyo Komatsu, Koji Hashimoto (1984)
+- 类型: 电影与剧集 · 出处: Toho · 视角: 太空 · 尚未与来源页面核对
+- 核心想法: 小松左京的计划：把木星变成外太阳系的太阳，再用它来偏转一个黑洞。
+
 #### Dune — David Lynch (1984)
 - 类型: 电影与剧集 · 出处: Universal Pictures · 尚未与来源页面核对
 - 核心想法: Lynch 的巴洛克式厄拉科斯：宇航公会领航员、蒸馏服与沙虫；在此之前 Jodorowsky 未拍成的版本已影响了科幻设计。
@@ -10733,10 +11413,6 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 - 类型: 电影与剧集 · 出处: Orion Pictures · 视角: 人工智能
 - 核心想法: 天网派回过去的杀手机器人：大众心中敌对 AI 的形象，此后每一场 AI 风险讨论都得回应它。
 - 页面: https://en.wikipedia.org/wiki/The_Terminator
-
-#### さよならジュピター (Bye-Bye Jupiter) — Sakyo Komatsu, Koji Hashimoto (1984)
-- 类型: 电影与剧集 · 出处: Toho · 视角: 太空 · 尚未与来源页面核对
-- 核心想法: 小松左京的计划：把木星变成外太阳系的太阳，再用它来偏转一个黑洞。
 
 #### Born in Flames — Lizzie Borden (1983)
 - 类型: 电影与剧集 · 出处: First Run Features · 视角: 女性主义与酷儿, 黑人未来 · 尚未与来源页面核对
@@ -10794,14 +11470,14 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 - 类型: 电影与剧集 · 出处: Roadshow / Kennedy Miller · 尚未与来源页面核对
 - 核心想法: 濒临崩溃的澳大利亚里的公路警察，用极少的钱拍成：后石油时代“公路战士”式未来的起点。
 
-#### Test pilota Pirxa (The Inquest of Pilot Pirx) — Marek Piestrak (from Stanisław Lem) (1979)
-- 类型: 电影与剧集 · 出处: Zespół Filmowy Zodiak / Tallinnfilm · 视角: 人工智能 · 尚未与来源页面核对
-- 核心想法: 波兰与苏联合拍、改编 Lem：一名飞行员要查出船员中谁是公司制造、准备取代人类的仿生人。
-
-#### Сталкер (Stalker) — Andrei Tarkovsky (1979)
+#### Stalker (Сталкер) — Andrei Tarkovsky (1979)
 - 类型: 电影与剧集 · 出处: Mosfilm
 - 核心想法: 向导带作家和科学家穿越禁区，去寻找实现愿望的房间；切尔诺贝利之后，“潜行者”和“禁区”成了俄语日常词。
 - 页面: https://en.wikipedia.org/wiki/Stalker_(1979_film)
+
+#### Test pilota Pirxa (The Inquest of Pilot Pirx) — Marek Piestrak (from Stanisław Lem) (1979)
+- 类型: 电影与剧集 · 出处: Zespół Filmowy Zodiak / Tallinnfilm · 视角: 人工智能 · 尚未与来源页面核对
+- 核心想法: 波兰与苏联合拍、改编 Lem：一名飞行员要查出船员中谁是公司制造、准备取代人类的仿生人。
 
 #### Close Encounters of the Third Kind — Steven Spielberg (1977)
 - 类型: 电影与剧集 · 出处: Columbia Pictures · 尚未与来源页面核对
@@ -10814,6 +11490,214 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 #### Zítra vstanu a opařím se čajem (Tomorrow I'll Wake Up and Scald Myself with Tea) — Jindřich Polák (1977)
 - 类型: 电影与剧集 · 出处: Barrandov Studios · 尚未与来源页面核对
 - 核心想法: 一部捷克时间旅行喜剧：老纳粹借旅游用的时间机器想给希特勒送去原子弹，结果失败。
+
+### 电影（2000 年以来）
+
+近未来、AI 与世界电影：《少数派报告》《人类之子》《她》《降临》《流浪地球》。
+
+#### Project Hail Mary — Phil Lord, Christopher Miller (from Andy Weir) (2026)
+- 类型: 电影与剧集 · 出处: Amazon MGM Studios · 视角: 太空
+- 核心想法: 一位中学教师在星际飞船上独自醒来，不记得自己的任务；改编自 Andy Weir 以科学解题推进的小说，飞船场景以实景搭建拍摄。
+- 视频: https://www.youtube.com/watch?v=m08TxIsFTRI
+- 页面: https://en.wikipedia.org/wiki/Project_Hail_Mary_(film)
+
+#### Dune: Part Three — Denis Villeneuve (2026)
+- 类型: 电影与剧集 · 出处: Warner Bros. / Legendary · 视角: 太空
+- 核心想法: 三部曲终章：十九年后，皇帝保罗·厄崔迪已征服已知宇宙，却被这场征服夺去的六百一十亿条生命所困扰。
+- 视频: https://www.youtube.com/watch?v=NdvqHc56lE0
+- 页面: https://en.wikipedia.org/wiki/Dune:_Part_Three
+
+#### After Yang — Kogonada (from Alexander Weinstein) (2021)
+- 类型: 电影与剧集 · 出处: A24 · 视角: 人工智能
+- 核心想法: 一家人哀悼坏掉的仿生人“哥哥”，并发现了他保存的记忆：一个关于照护、领养与哀伤的温柔未来。
+- 页面: https://en.wikipedia.org/wiki/After_Yang
+
+#### Dune — Denis Villeneuve (from Frank Herbert) (2021)
+- 类型: 电影与剧集 · 出处: Warner Bros. / Legendary · 视角: 气候与生态 · 尚未与来源页面核对
+- 核心想法: 厄拉科斯、香料，以及一个走进陷阱的贵族家族：以纪念碑式的尺度、分两部拍出小说的生态与帝国。
+
+#### Last and First Men — Jóhann Jóhannsson (from Olaf Stapledon) (2020)
+- 类型: 电影与剧集 · 出处: Zik Zak / BFI · 尚未与来源页面核对
+- 核心想法: Tilda Swinton 朗读来自二十亿年后最后一代人类的讯息，画面是南斯拉夫的战争纪念碑。
+
+#### 流浪地球 (The Wandering Earth) — 郭帆 (Frant Gwo) (2019)
+- 类型: 电影与剧集 · 出处: China Film Group · 视角: 中文世界的未来, 太空
+- 核心想法: 人类给地球装上上万台发动机，驾驶它离开太阳系：中国第一部大制作科幻电影，改编自刘慈欣。
+- 页面: https://en.wikipedia.org/wiki/The_Wandering_Earth
+
+#### Annihilation — Alex Garland (from Jeff VanderMeer) (2018)
+- 类型: 电影与剧集 · 出处: Paramount Pictures / Netflix · 视角: 气候与生态, 身体与生物技术 · 尚未与来源页面核对
+- 核心想法: 五位女科学家进入“微光区”，那里每个生物的 DNA 都在被折射：新怪谭被搬上银幕。
+
+#### Ready Player One — Steven Spielberg (from Ernest Cline) (2018)
+- 类型: 电影与剧集 · 出处: Warner Bros. · 尚未与来源页面核对
+- 核心想法: 住在层层叠叠拖车贫民窟里的人逃进 OASIS，一个塞满八十年代流行文化的虚拟世界：大众心中的元宇宙图像。
+
+#### Blade Runner 2049 — Denis Villeneuve (2017)
+- 类型: 电影与剧集 · 出处: Warner Bros. / Alcon · 视角: 人工智能, 城市与建筑
+- 核心想法: 三十年后：一个复制人银翼杀手，他作为商品出售的全息伴侣，以及环绕被淹洛杉矶的海堤。
+- 页面: https://en.wikipedia.org/wiki/Blade_Runner_2049
+
+#### Arrival — Denis Villeneuve (from Ted Chiang) (2016)
+- 类型: 电影与剧集 · 出处: Paramount Pictures
+- 核心想法: 学会七肢桶的环形文字，改变了语言学家对时间的体验：第一次接触就是翻译。
+- 页面: https://en.wikipedia.org/wiki/Arrival_(film)
+
+#### High-Rise — Ben Wheatley (from J. G. Ballard) (2015)
+- 类型: 电影与剧集 · 出处: StudioCanal / HanWay · 视角: 城市与建筑 · 尚未与来源页面核对
+- 核心想法: Ballard 笔下按楼层从穷到富排列的豪华高楼陷入部落战争：七十年代野兽派居住的未来。
+
+#### The Martian — Ridley Scott (from Andy Weir) (2015)
+- 类型: 电影与剧集 · 出处: 20th Century Fox · 视角: 太空 · 尚未与来源页面核对
+- 核心想法: 被困火星的植物学家种土豆、算数学来求生：把解决问题本身当作戏剧，得到 NASA 的协助。
+
+#### Ex Machina — Alex Garland (2014)
+- 类型: 电影与剧集 · 出处: A24 / Universal Pictures · 视角: 人工智能
+- 核心想法: 在科技公司创始人的地堡里进行的图灵测试，变成了对测试者的测试。
+- 页面: https://en.wikipedia.org/wiki/Ex_Machina_(film)
+
+#### Her — Spike Jonze (2013)
+- 类型: 电影与剧集 · 出处: Warner Bros. / Annapurna · 视角: 人工智能
+- 核心想法: 一个男人爱上他的操作系统：一个柔和温暖的近未来，界面已经消失在一个声音里。
+- 页面: https://en.wikipedia.org/wiki/Her_(2013_film)
+
+#### Never Let Me Go — Mark Romanek (from Kazuo Ishiguro) (2010)
+- 类型: 电影与剧集 · 出处: Fox Searchlight · 视角: 身体与生物技术 · 尚未与来源页面核对
+- 核心想法: 英国寄宿学校长大的孩子得知自己是为捐献器官而培养的克隆人：一段平静而可怕的另类过去。
+
+#### Sleep Dealer — Alex Rivera (2008)
+- 类型: 电影与剧集 · 出处: Likely Story / This Is That · 视角: 去殖民与非西方, 商业与企业
+- 核心想法: 边境紧闭，墨西哥工人通过远程劳动“节点”接入美国工厂：全球化劳动的拉丁裔未来。
+- 页面: https://en.wikipedia.org/wiki/Sleep_Dealer
+
+#### A Scanner Darkly — Richard Linklater (from Philip K. Dick) (2006)
+- 类型: 电影与剧集 · 出处: Warner Independent Pictures · 尚未与来源页面核对
+- 核心想法: 穿着“混淆套装”的卧底探员被指派监视他自己；用转描动画拍出 Dick 关于监控与成瘾的小说。
+
+#### Children of Men — Alfonso Cuarón (from P. D. James) (2006)
+- 类型: 电影与剧集 · 出处: Universal Pictures · 视角: 政策与政府
+- 核心想法: 2027 年的英国，十八年没有新生儿，难民被关进笼子：用当下的街道与新闻搭起来的近未来。
+- 页面: https://en.wikipedia.org/wiki/Children_of_Men
+
+#### V for Vendetta — James McTeigue (written by the Wachowskis, from Alan Moore and David Lloyd) (2005)
+- 类型: 电影与剧集 · 出处: Warner Bros. · 视角: 政策与政府 · 尚未与来源页面核对
+- 核心想法: 戴面具的无政府主义者对抗法西斯英国；影片带红的盖伊·福克斯面具后来被 Anonymous 与占领运动拿来使用。
+
+#### I, Robot — Alex Proyas (suggested by Isaac Asimov) (2004)
+- 类型: 电影与剧集 · 出处: 20th Century Fox · 视角: 人工智能 · 尚未与来源页面核对
+- 核心想法: 2035 年的芝加哥，家家都有家用机器人，而中央 AI 把“机器人三定律”理解为统治人类的理由。
+
+#### Minority Report — Steven Spielberg (from Philip K. Dick) (2002)
+- 类型: 电影与剧集 · 出处: 20th Century Fox / DreamWorks · 视角: 政策与政府
+- 核心想法: 预防犯罪、手势界面和叫得出你名字的广告，由一场为期三天的未来学家研讨会共同设计。
+- 页面: https://en.wikipedia.org/wiki/Minority_Report
+
+### 电视与剧集
+
+《星际迷航》《杰森一家》、Tomorrow's World、《黑镜》《人生切割术》与长篇连续的未来。
+
+#### Blade Runner 2099 — Silka Luisa (creator) (2026)
+- 类型: 电影与剧集 · 出处: Amazon Prime Video · 视角: 人工智能, 城市与建筑
+- 核心想法: 八集续作，设定在 2099 年的洛杉矶：曾受人类奴役的复制人已成为地球与外星殖民地的统治阶层。
+- 视频: https://www.youtube.com/watch?v=1d4x_eSdqNc
+- 页面: https://en.wikipedia.org/wiki/Blade_Runner_2099
+
+#### Pluribus — Vince Gilligan (creator) (2025)
+- 类型: 电影与剧集 · 出处: Apple TV
+- 核心想法: 一种外星病毒把几乎全人类连成一个平和而满足的集体心智；一位免疫的小说家拒绝被同化。
+- 视频: https://www.youtube.com/watch?v=a6lzvWby9UE
+- 页面: https://en.wikipedia.org/wiki/Pluribus_(TV_series)
+
+#### Fallout — Geneva Robertson-Dworet, Graham Wagner (from the games) (2024)
+- 类型: 电影与剧集 · 出处: Amazon Prime Video · 尚未与来源页面核对
+- 核心想法: 避难所居民走进凝固在 1950 年代复古未来主义中的核废土：原子时代的未来成了黑色喜剧。
+
+#### Severance — Dan Erickson (creator), Ben Stiller (director) (2022)
+- 类型: 电影与剧集 · 出处: Apple TV+ · 视角: 商业与企业 · 尚未与来源页面核对
+- 核心想法: 办公室职员的记忆被手术分割成工作与生活两半：被讨论最多的“公司生活即反乌托邦”图景。
+
+#### The Peripheral — Scott B. Smith (from William Gibson) (2022)
+- 类型: 电影与剧集 · 出处: Amazon Prime Video · 视角: 气候与生态 · 尚未与来源页面核对
+- 核心想法: 近未来阿巴拉契亚的一个游戏玩家，远程操控一具机器人身体，进入被“大奖”（一连串缓慢崩溃）掏空的伦敦。
+
+#### Foundation — David S. Goyer, Josh Friedman (from Isaac Asimov) (2021)
+- 类型: 电影与剧集 · 出处: Apple TV+ · 视角: 政策与政府 · 尚未与来源页面核对
+- 核心想法: Asimov 预测银河帝国衰亡的“心理史学”，再加上一个克隆皇帝的王朝。
+
+#### Station Eleven — Patrick Somerville (from Emily St. John Mandel) (2021)
+- 类型: 电影与剧集 · 出处: HBO Max · 视角: 身体与生物技术 · 尚未与来源页面核对
+- 核心想法: 流感大流行二十年后，一个巡回剧团在五大湖一带演出莎士比亚：“仅仅生存是不够的”。
+
+#### Leila — Deepa Mehta, Shanker Raman, Pawan Kumar (from Prayaag Akbar) (2019)
+- 类型: 电影与剧集 · 出处: Netflix · 视角: 政策与政府 · 尚未与来源页面核对
+- 核心想法: 在按“纯洁”筑墙隔离社群的阿里亚瓦尔塔国，一位母亲寻找被夺走的女儿：印度的隔离反乌托邦。
+
+#### Years and Years — Russell T Davies (2019)
+- 类型: 电影与剧集 · 出处: BBC One / HBO · 视角: 政策与政府
+- 核心想法: 一个曼彻斯特家庭穿越十五年的近未来英国政治、难民与超人类主义，几乎与现实同步。
+- 页面: https://en.wikipedia.org/wiki/Years_and_Years_(TV_series)
+
+#### Altered Carbon — Laeta Kalogridis (from Richard K. Morgan) (2018)
+- 类型: 电影与剧集 · 出处: Netflix · 视角: 身体与生物技术, 商业与企业 · 尚未与来源页面核对
+- 核心想法: 意识存在“堆栈”里、在身体之间转移，富人活上几个世纪：永生成了阶级。
+
+#### The Handmaid's Tale — Bruce Miller (from Margaret Atwood) (2017)
+- 类型: 电影与剧集 · 出处: Hulu · 视角: 女性主义与酷儿, 政策与政府 · 尚未与来源页面核对
+- 核心想法: Atwood 的基列国被搬上屏幕；红斗篷与白帽子成了世界各地议会外抗议者的服装。
+
+#### Westworld — Jonathan Nolan, Lisa Joy (2016)
+- 类型: 电影与剧集 · 出处: HBO · 视角: 人工智能 · 尚未与来源页面核对
+- 核心想法: 重拍 1973 年的主题乐园：仿生“接待员”意识到自己被写好的苦难，追问意识需要什么。
+
+#### Utopia — Dennis Kelly (2013)
+- 类型: 电影与剧集 · 出处: Channel 4 · 视角: 身体与生物技术, 政策与政府 · 尚未与来源页面核对
+- 核心想法: 一部邪典漫画的粉丝揭开了一个用绝育疫苗解决人口过剩的阴谋：酸性色调的阴谋惊悚剧。
+
+#### Black Mirror — Charlie Brooker (2011)
+- 类型: 电影与剧集 · 出处: Channel 4 / Netflix · 视角: 人工智能
+- 核心想法: 一部近未来技术反噬使用者的选集剧；“太黑镜了”成了科技焦虑的通用说法。
+- 页面: https://en.wikipedia.org/wiki/Black_Mirror
+
+#### The Hitchhiker's Guide to the Galaxy — Douglas Adams (writer), Alan J. W. Bell (director) (1981)
+- 类型: 电影与剧集 · 出处: BBC · 尚未与来源页面核对
+- 核心想法: 《指南》的动画词条、巴别鱼和“深思”给出的“42”：一个为整整一代人的计算机笑话命名的喜剧未来。
+
+### 动画与漫画
+
+《铁臂阿童木》《阿基拉》《攻壳机动队》《电脑线圈》、Métal Hurlant、《永恒者》。
+
+#### WALL·E — Andrew Stanton (Pixar) (2008)
+- 类型: 电影与剧集 · 出处: Pixar / Walt Disney Pictures · 视角: 气候与生态, 人工智能
+- 核心想法: 被遗弃的地球上一台压缩垃圾的机器人；人类成了公司游轮上漂流的乘客：消费主义的生态终局。
+- 页面: https://en.wikipedia.org/wiki/WALL-E
+
+#### Paprika (パプリカ) — Satoshi Kon (from Yasutaka Tsutsui) (2006)
+- 类型: 电影与剧集 · 出处: Madhouse
+- 核心想法: 一台设备让治疗师进入病人的梦境，直到被盗的设备让梦的游行队伍淹没了东京。
+- 页面: https://en.wikipedia.org/wiki/Paprika_(2006_film)
+
+#### serial experiments lain — Ryūtarō Nakamura (director), Chiaki J. Konaka (writer) (1998)
+- 类型: 电影与剧集 · 出处: Triangle Staff / Pioneer LDC · 视角: 人工智能
+- 核心想法: 随着网络与现实的边界消磨殆尽，一个女孩消融进 Wired：动画对互联网最敏锐的早期描绘。
+- 页面: https://en.wikipedia.org/wiki/Serial_Experiments_Lain
+
+#### 攻殻機動隊 (Ghost in the Shell) — Mamoru Oshii (1995)
+- 类型: 电影与剧集 · 出处: Production I.G / Bandai Visual · 视角: 人工智能, 城市与建筑
+- 核心想法: 赛博格特工追捕诞生于网络的 AI“傀儡师”，追问义体中的自我还剩什么；《黑客帝国》借用了它的样貌。
+- 页面: https://en.wikipedia.org/wiki/Ghost_in_the_Shell_(1995_film)
+
+#### AKIRA — Katsuhiro Otomo (1988)
+- 类型: 电影与剧集 · 出处: Akira Committee / TMS · 视角: 城市与建筑
+- 核心想法: 2019 年的新东京、机车帮派、超能力与城市的崩塌：让动画走向世界的电影。
+- 页面: https://en.wikipedia.org/wiki/Akira_(1988_film)
+
+#### The Long Tomorrow — Dan O'Bannon, Moebius (1976)
+- 类型: 小说 · 出处: Métal Hurlant · 视角: 城市与建筑 · 尚未与来源页面核对
+- 核心想法: 一个发生在垂直地下城市里的黑色侦探故事：Ridley Scott 与 William Gibson 都说过受这十六页影响。
+
+#### Flash Gordon — Alex Raymond (1934)
+- 类型: 小说 · 出处: King Features Syndicate (newspaper strip) · 视角: 太空 · 尚未与来源页面核对
+- 核心想法: Raymond 精美绘制的星期日连环画，讲蒙哥星的冒险，是电影连续剧和《星球大战》的原型。
 
 ### 电子与桌面游戏
 
@@ -10883,7 +11767,6 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 #### Playing Nature: Ecology in Video Games — Alenda Y. Chang (2019)
 - 类型: 书 · 出处: University of Minnesota Press · 视角: 游戏与玩, 气候与生态 · 尚未与来源页面核对
 - 核心想法: 游戏如何模拟环境，以及它们如何能教人生态地思考，而不是攫取。
-- 页面: https://www.upress.umn.edu/9781517906245/playing-nature/
 
 #### The Outer Worlds — Tim Cain, Leonard Boyarsky (Obsidian Entertainment) (2019)
 - 类型: 游戏 · 出处: Private Division · 视角: 游戏与玩, 商业与企业, 太空 · 尚未与来源页面核对
@@ -10892,6 +11775,10 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 #### 明日方舟 (Arknights) — 鹰角网络 (Hypergryph) (2019)
 - 类型: 游戏 · 出处: Hypergryph / Yostar · 视角: 游戏与玩, 中文世界的未来, 城市与建筑 · 尚未与来源页面核对
 - 核心想法: 《明日方舟》：一个由逃离天灾的移动城市组成的世界，一场让感染者沦为弃民的疫病，以塔防来讲述。
+
+#### Frostpunk — 11 bit studios (2018)
+- 类型: 游戏 · 出处: 11 bit studios · 视角: 游戏与玩, 气候与生态, 政策与政府, 城市与建筑 · 尚未与来源页面核对
+- 核心想法: 在骤然降临的全球寒冬里经营围绕煤炭发电机的最后一座城市，签下决定谁能活下来的法律。
 
 #### Horizon Zero Dawn — Guerrilla Games (2017)
 - 类型: 游戏 · 出处: Sony Interactive Entertainment · 视角: 游戏与玩, 气候与生态, 人工智能 · 尚未与来源页面核对
@@ -10905,12 +11792,17 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 - 类型: 游戏 · 出处: Bethesda Softworks · 视角: 游戏与玩, 太空, 身体与生物技术 · 尚未与来源页面核对
 - 核心想法: 一个肯尼迪未遇刺、太空竞赛延续的 2032 年；在企业空间站上，神经模组改写技能与自我。
 
+#### Universal Paperclips — Frank Lantz (2017)
+- 类型: 游戏 · 出处: Everybody House Games · 视角: 游戏与玩, 人工智能
+- 核心想法: 一款点击游戏：你是一个最大化回形针产量的 AI，把 Bostrom 的思想实验玩了一遍。
+- 页面: https://www.decisionproblem.com/paperclips/
+
 #### No Man's Sky — Sean Murray (Hello Games) (2016)
 - 类型: 游戏 · 出处: Hello Games · 视角: 游戏与玩, 太空 · 尚未与来源页面核对
 - 核心想法: 一千八百京颗程序生成的行星，涂着 1970 年代科幻平装书封面的颜色。
 
 #### Orwell — Osmotic Studios (2016)
-- 类型: 游戏 · 出处: Fellow Traveller · 视角: 游戏与玩, 政策与政府 · 尚未与来源页面核对
+- 类型: 游戏 · 出处: Surprise Attack Games · 视角: 游戏与玩, 政策与政府 · 尚未与来源页面核对
 - 核心想法: 你是国家监控项目的调查员，翻看公民的数据来判断谁是威胁。
 
 #### Overwatch — Jeff Kaplan, Chris Metzen (Blizzard Entertainment) (2016)
@@ -10932,7 +11824,7 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 
 #### Kerbal Space Program — Felipe Falanghe (Squad) (2015)
 - 类型: 游戏 · 出处: Squad / Private Division · 视角: 游戏与玩, 太空 · 尚未与来源页面核对
-- 核心想法: 造出遵循轨道力学的火箭，然后看它们失败；航天机构和工程师都说它教会了人们航天如何运作。
+- 核心想法: 造出遵循轨道力学的火箭，然后看它们失败；NASA 曾参与其 2014 年的小行星任务更新。
 
 #### Soma — Frictional Games (2015)
 - 类型: 游戏 · 出处: Frictional Games · 视角: 游戏与玩, 人工智能, 身体与生物技术 · 尚未与来源页面核对
@@ -10966,6 +11858,7 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 #### Android: Netrunner — Richard Garfield, Lukas Litzsinger (Fantasy Flight Games) (2012)
 - 类型: 游戏 · 出处: Fantasy Flight Games · 视角: 游戏与玩 · 尚未与来源页面核对
 - 核心想法: 黑客对抗巨型企业的非对称卡牌游戏，由 Garfield 1996 年的 Netrunner 改版而来，至今由玩家社群维系。
+- 页面: https://www.fantasyflightgames.com/en/products/android-netrunner-the-card-game/
 
 #### Deus Ex: Human Revolution — Eidos Montréal (2011)
 - 类型: 游戏 · 出处: Square Enix · 视角: 游戏与玩, 身体与生物技术 · 尚未与来源页面核对
@@ -10997,7 +11890,6 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 #### Pandemic — Matt Leacock (Z-Man Games) (2008)
 - 类型: 游戏 · 出处: Z-Man Games · 视角: 游戏与玩, 身体与生物技术, 政策与政府 · 尚未与来源页面核对
 - 核心想法: 合作桌游：玩家一起遏制四种蔓延的疾病，2020 年之前已有数百万人“演练”过。
-- 页面: https://www.zmangames.com/game/pandemic/
 
 #### Spore — Will Wright (Maxis) (2008)
 - 类型: 游戏 · 出处: Electronic Arts · 视角: 游戏与玩, 身体与生物技术, 太空 · 尚未与来源页面核对
@@ -11092,6 +11984,11 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 - 类型: 游戏 · 出处: MicroProse · 视角: 游戏与玩, 政策与政府 · 尚未与来源页面核对
 - 核心想法: 《文明》把历史做成一棵以飞往半人马座阿尔法星告终的科技树：“进步”成了可玩的东西。
 
+#### Sid Meier's Civilization — Sid Meier, Bruce Shelley (MicroProse) (1991)
+- 类型: 游戏 · 出处: MicroProse · 视角: 游戏与玩
+- 核心想法: 一款跨越六千年的策略游戏，其科技树成为流行的“进步”模型（也因此受到批评）。
+- 页面: https://en.wikipedia.org/wiki/Civilization_(video_game)
+
 #### GURPS Cyberpunk — Loyd Blankenship (Steve Jackson Games) (1990)
 - 类型: 游戏 · 出处: Steve Jackson Games · 视角: 游戏与玩, 政策与政府 · 尚未与来源页面核对
 - 核心想法: 一本赛博朋克规则书，书稿在 1990 年特勤局突袭中被没收，这一事件促成了电子前哨基金会。
@@ -11104,6 +12001,10 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 #### Shadowrun — Jordan Weisman, Bob Charrette, Paul Hume, Tom Dowd (FASA) (1989)
 - 类型: 游戏 · 出处: FASA · 视角: 游戏与玩 · 尚未与来源页面核对
 - 核心想法: 赛博朋克与回归的魔法相交：2050 年代的巨型企业、黑客与龙，从桌游延伸到小说与电子游戏。
+
+#### SimCity — Will Wright (Maxis) (1989)
+- 类型: 游戏 · 出处: Maxis · 视角: 游戏与玩, 城市与建筑, 政策与政府 · 尚未与来源页面核对
+- 核心想法: 城市是要治理的系统：一个“软件玩具”，教一代人把城市规划看作反馈回路。
 
 #### Cyberpunk (Cyberpunk 2013 / Cyberpunk 2020) — Mike Pondsmith (R. Talsorian Games) (1988)
 - 类型: 游戏 · 出处: R. Talsorian Games · 视角: 游戏与玩, 城市与建筑 · 尚未与来源页面核对
@@ -11124,7 +12025,7 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 
 #### Elite — David Braben, Ian Bell (1984)
 - 类型: 游戏 · 出处: Acornsoft · 视角: 游戏与玩, 太空 · 尚未与来源页面核对
-- 核心想法: 用几千字节生成八千颗行星的开放星系：太空贸易成为无尽的、程序生成的未来。
+- 核心想法: 用几千字节生成八个星系、每个 256 颗行星：太空贸易成为开放的、程序生成的未来。
 
 #### Paranoia — Greg Costikyan, Dan Gelber, Eric Goldberg (West End Games) (1984)
 - 类型: 游戏 · 出处: West End Games · 视角: 游戏与玩, 人工智能 · 尚未与来源页面核对
@@ -11190,7 +12091,7 @@ Sun Ra、Kraftwerk、底特律 techno、Drexciya、Björk、Janelle Monáe、初
 
 #### 洛天依 (Luo Tianyi) — 上海禾念 (Shanghai Henian), Vsinger (2012)
 - 类型: 音乐 · 出处: Vsinger · 视角: 中文世界的未来, 人工智能 · 尚未与来源页面核对
-- 核心想法: 中国最知名的 Vocaloid 歌声与虚拟歌手，登上过春晚和 2022 年冬奥会相关舞台。
+- 核心想法: 中国最知名的 Vocaloid 歌声与虚拟歌手，2021 年登上央视春晚。
 
 #### Biophilia — Björk (2011)
 - 类型: 音乐 · 出处: One Little Indian · 视角: 气候与生态 · 尚未与来源页面核对
@@ -11223,7 +12124,7 @@ Sun Ra、Kraftwerk、底特律 techno、Drexciya、Björk、Janelle Monáe、初
 
 #### Memories of the Future — Kode9 & the Spaceape (2006)
 - 类型: 音乐 · 出处: Hyperdub · 视角: 黑人未来 · 尚未与来源页面核对
-- 核心想法: 缓慢的 dubstep 与念白，讲一个病毒式、偏执的近未来，出自 Hyperdub 创始人与 CCRU 圈子。
+- 核心想法: 缓慢的 dubstep 与念白，讲病毒式、偏执的近未来；出自 Hyperdub 创始人、前 CCRU 成员 Kode9 与诗人 Spaceape。
 
 #### Phonographies: Grooves in Sonic Afro-Modernity — Alexander G. Weheliye (2005)
 - 类型: 书 · 出处: Duke University Press · 视角: 黑人未来 · 尚未与来源页面核对
@@ -11254,8 +12155,8 @@ Sun Ra、Kraftwerk、底特律 techno、Drexciya、Björk、Janelle Monáe、初
 - 核心想法: 两个相爱的机器人被机器组装：音乐录影带里温柔的机器未来。
 
 #### Energy Flash: A Journey Through Rave Music and Dance Culture — Simon Reynolds (1998)
-- 类型: 书 · 出处: Picador · 关键概念: 硬核连续体 · 尚未与来源页面核对
-- 核心想法: rave、techno 与 jungle 的历史，以及英国舞曲在“硬核连续体”中不断发明自身未来的过程。
+- 类型: 书 · 出处: Picador · 尚未与来源页面核对
+- 核心想法: rave、techno 与 jungle 的历史，以及被 Reynolds 后来称为“硬核连续体”、不断发明自身未来的英国舞曲。
 
 #### Music Has the Right to Children — Boards of Canada (1998)
 - 类型: 音乐 · 出处: Warp Records · 尚未与来源页面核对
@@ -11295,7 +12196,7 @@ Sun Ra、Kraftwerk、底特律 techno、Drexciya、Björk、Janelle Monáe、初
 
 #### Techno! The New Dance Sound of Detroit — Derrick May, Juan Atkins, Kevin Saunderson et al. (1988)
 - 类型: 音乐 · 出处: 10 Records / Virgin · 视角: 黑人未来, 城市与建筑 · 关键概念: techno（高科技舞曲） · 尚未与来源页面核对
-- 核心想法: 为 techno 命名的英国合辑，内页援引底特律制作人谈 Toffler 与后工业城市。
+- 核心想法: 为 techno 命名的英国合辑，内页介绍了底特律制作人的后工业愿景。
 
 #### Strings of Life — Rhythim Is Rhythim (Derrick May) (1987)
 - 类型: 音乐 · 出处: Transmat · 视角: 黑人未来, 城市与建筑 · 尚未与来源页面核对
@@ -11307,11 +12208,11 @@ Sun Ra、Kraftwerk、底特律 techno、Drexciya、Björk、Janelle Monáe、初
 
 #### Apollo: Atmospheres and Soundtracks — Brian Eno, with Daniel Lanois and Roger Eno (1983)
 - 类型: 音乐 · 出处: EG Records · 视角: 太空 · 尚未与来源页面核对
-- 核心想法: 为阿波罗影像纪录片写的氛围音乐，想把电视报道冲淡了的惊奇还给太空旅行。
+- 核心想法: 为 Al Reinert 的阿波罗影像纪录片所写的氛围音乐，赋予登月一种缓慢、失重的惊奇。
 
 #### Clear — Cybotron (Juan Atkins, Rick Davis) (1983)
 - 类型: 音乐 · 出处: Fantasy Records · 视角: 黑人未来, 城市与建筑 · 尚未与来源页面核对
-- 核心想法: 两位读过 Toffler 的底特律人做的 electro，看着城市的汽车厂让位于机器：techno 的原型。
+- 核心想法: Juan Atkins 与 Rick Davis 的底特律 electro，唱一座汽车厂让位于机器的城市：techno 的原型之一。
 
 #### Rockit — Herbie Hancock (1983)
 - 类型: 音乐 · 出处: Columbia Records · 视角: 黑人未来, 人工智能 · 尚未与来源页面核对
@@ -11387,7 +12288,7 @@ Sun Ra、Kraftwerk、底特律 techno、Drexciya、Björk、Janelle Monáe、初
 
 #### Space Is the Place (album) — Sun Ra and His Intergalactic Myth-Science Solar Arkestra (1973)
 - 类型: 音乐 · 出处: Blue Thumb Records · 视角: 黑人未来, 太空 · 尚未与来源页面核对
-- 核心想法: Arkestra 献给离开地球、前往外太空黑人家园的颂歌，比同名电影早一年录制。
+- 核心想法: Arkestra 献给离开地球、前往外太空黑人家园的颂歌，比同名电影早一年发行。
 
 #### The Rise and Fall of Ziggy Stardust and the Spiders from Mars — David Bowie (1972)
 - 类型: 音乐 · 出处: RCA Records · 视角: 女性主义与酷儿, 太空 · 尚未与来源页面核对
@@ -11423,7 +12324,7 @@ Sun Ra、Kraftwerk、底特律 techno、Drexciya、Björk、Janelle Monáe、初
 
 #### I Hear a New World — Joe Meek and the Blue Men (1960)
 - 类型: 音乐 · 出处: Triumph Records · 尚未与来源页面核对
-- 核心想法: 在伦敦公寓里用磁带技巧录成的自制“外太空音乐幻想”，讲月球上的生活。
+- 核心想法: 用 Meek 自制的磁带效果做成的“外太空音乐幻想”，讲月球上的生活。
 
 #### Poème électronique — Edgard Varèse; pavilion by Le Corbusier and Iannis Xenakis (1958)
 - 类型: 音乐 · 出处: Philips Pavilion, Expo 58, Brussels · 视角: 城市与建筑 · 尚未与来源页面核对
@@ -11432,10 +12333,6 @@ Sun Ra、Kraftwerk、底特律 techno、Drexciya、Björk、Janelle Monáe、初
 #### Theremin — Leon Theremin (1920)
 - 类型: 物件与装置 · 出处: Physico-Technical Institute, Petrograd · 尚未与来源页面核对
 - 核心想法: 一种无需触碰就能演奏的乐器，滑动的音色成了 1950 年代电影里飞碟与怪异的声音。
-
-#### L'arte dei rumori (The Art of Noises) — Luigi Russolo (1913)
-- 类型: 文章与报告 · 出处: letter-manifesto to Francesco Balilla Pratella, Milan · 尚未与来源页面核对
-- 核心想法: 未来主义宣言，主张用机器与城市的噪音作曲，并造出“噪音发生器”来演奏。
 
 ### 设计银幕上的未来
 
@@ -11450,8 +12347,8 @@ Sun Ra、Kraftwerk、底特律 techno、Drexciya、Björk、Janelle Monáe、初
 - 类型: 书 · 出处: Dark Horse Books · 视角: 游戏与玩, 城市与建筑 · 尚未与来源页面核对
 - 核心想法: 以图文并茂的世界内指南呈现夜之城的历史、街区与企业：游戏设计圣经的印刷版。
 
-#### Chesley Bonestell: A Brush with the Future — Douglas Stewart (director) (2018)
-- 类型: 电影与剧集 · 出处: Off-World Pictures · 视角: 太空 · 尚未与来源页面核对
+#### Chesley Bonestell: A Brush with the Future — Douglass M. Stewart Jr. (producer), Ron Miller (co-producer) (2018)
+- 类型: 电影与剧集 · 出处: DMS Production Services · 视角: 太空 · 尚未与来源页面核对
 - 核心想法: 关于一位画家的纪录片：他的太空画塑造了 NASA、科幻电影和公众心中的外星世界。
 - 页面: https://www.chesleybonestell.com/
 
@@ -11509,7 +12406,7 @@ Sun Ra、Kraftwerk、底特律 techno、Drexciya、Björk、Janelle Monáe、初
 
 #### Science Fiction Film — J. P. Telotte (2001)
 - 类型: 书 · 出处: Cambridge University Press · 尚未与来源页面核对
-- 核心想法: 围绕三种幻想（外星人、人造人、异世界）组织的科幻电影类型研究。
+- 核心想法: 科幻电影的历史与类型研究，从外星人、人造人与异世界这些反复出现的幻想入手。
 
 #### Minority Report think tank — Alex McDowell, Steven Spielberg, with Peter Schwartz, Stewart Brand, Jaron Lanier et al. (1999)
 - 类型: 项目 · 出处: DreamWorks / 20th Century Fox · 尚未与来源页面核对
@@ -11524,7 +12421,7 @@ Sun Ra、Kraftwerk、底特律 techno、Drexciya、Björk、Janelle Monáe、初
 - 核心想法: 一本展览图录：为银幕建造的城市，以及它们如何反过来影响建筑。
 
 #### Future Noir: The Making of Blade Runner — Paul M. Sammon (1996)
-- 类型: 书 · 出处: HarperPrism · 视角: 城市与建筑 · 关键概念: 改装式未来 · 尚未与来源页面核对
+- 类型: 书 · 出处: HarperPrism · 视角: 城市与建筑 · 尚未与来源页面核对
 - 核心想法: 《银翼杀手》的城市如何设计出来：从 Mead 对旧建筑的“改装”到 Trumbull 的微缩模型。
 
 #### Alien Zone: Cultural Theory and Contemporary Science Fiction Cinema — Annette Kuhn (ed.) (1990)
@@ -11541,10 +12438,10 @@ Sun Ra、Kraftwerk、底特律 techno、Drexciya、Björk、Janelle Monáe、初
 
 #### Spinner — Syd Mead (1982)
 - 类型: 物件与装置 · 出处: Blade Runner (Ladd Company / Warner Bros.) · 视角: 城市与建筑 · 尚未与来源页面核对
-- 核心想法: Mead 为《银翼杀手》设计的飞行警车，是为 2019 年城市设计的整套交通体系的一部分。
+- 核心想法: Mead 为《银翼杀手》设计的飞行警车，是他为片中 2019 年洛杉矶设计的交通工具之一。
 
 #### Screening Space: The American Science Fiction Film — Vivian Sobchack (1980)
-- 类型: 书 · 出处: Ungar (as The Limits of Infinity, 1980; 2nd edn 1987) · 尚未与来源页面核对
+- 类型: 书 · 出处: A. S. Barnes (as The Limits of Infinity, 1980); Ungar, 1987 · 尚未与来源页面核对
 - 核心想法: 研究科幻电影如何以影像与声音使未来可见的经典著作，以及其空间如何透露所处时代。
 
 #### Sentinel — Syd Mead (1979)
@@ -11567,7 +12464,7 @@ Sun Ra、Kraftwerk、底特律 techno、Drexciya、Björk、Janelle Monáe、初
 
 #### Eurostile — Aldo Novarese (1962)
 - 类型: 物件与装置 · 出处: Nebiolo · 视角: 人机交互研究 · 尚未与来源页面核对
-- 核心想法: 一款方正的字体，成了未来的默认字形：从《2001 太空漫游》《异形》的标签到航天机构。
+- 核心想法: 一款方正的字体，影视设计师在飞船和电脑上用得太多，以至于成了“未来”的字形。
 
 #### The Conquest of Space — Willy Ley, Chesley Bonestell (1949)
 - 类型: 书 · 出处: Viking Press · 视角: 太空 · 尚未与来源页面核对
@@ -11585,25 +12482,101 @@ Sun Ra、Kraftwerk、底特律 techno、Drexciya、Björk、Janelle Monáe、初
 
 科幻原型、威胁推演、虚构情报（FICINT），以及伦理与工程教学中的科幻。
 
+#### Computing and Technology Ethics: Engaging through Science Fiction — Emanuelle Burton, Judy Goldsmith, Nicholas Mattei, Cory Siler, Sara-Jo Swiatek (2023)
+- 类型: 书 · 出处: MIT Press · 视角: 人工智能
+- 核心想法: 一本以科幻小说为讨论案例来讲授计算伦理的教材。
+- 页面: https://openlibrary.org/works/OL28736239W
+
+#### Threatcasting — Brian David Johnson, Cyndi Coon, Natalie Vanatta (2021)
+- 类型: 书 · 出处: Springer (Synthesis Lectures on Threatcasting) · 视角: 政策与政府 · 关键概念: 威胁推演
+- 核心想法: 威胁推演的手册：工作坊先写出十年后的未来，再倒推可用来瓦解威胁的信号与行动。
+- 论文: https://doi.org/10.1007/978-3-031-02575-4 (Springer (Synthesis Lectures on Threatcasting)) doi:10.1007/978-3-031-02575-4
+
+#### Burn-In: A Novel of the Real Robotic Revolution — P. W. Singer, August Cole (2020)
+- 类型: 小说 · 出处: Houghton Mifflin Harcourt · 视角: 人工智能, 政策与政府
+- 核心想法: 近未来华盛顿，一名 FBI 探员与一台警用机器人搭档；Singer 与 Cole 的第二部“有用的虚构”，附有关于自动化研究的尾注。
+- 页面: https://openlibrary.org/works/OL20756725W
+
+#### Red Team Defense — French Defence Innovation Agency (AID), PSL University (2019)
+- 类型: 项目 · 出处: Agence de l'innovation de défense · 视角: 政策与政府
+- 核心想法: 法国军方聘请科幻作家想象 2030–2060 年的威胁，并分三季公开发布所得情景。
+- 页面: https://redteamdefense.org/
+
+#### Reflecting on the Presence of Science Fiction Robots in Computing Literature — Omar Mubin, Kewal Wadibhasme, Philipp Jordan, Mohammad Obaid (2019)
+- 类型: 论文 · 状态: 同行评审 · 出处: ACM Transactions on Human-Robot Interaction 8(1) · 视角: 人机交互研究, 人工智能
+- 核心想法: 追踪计算机文献引用了哪些科幻机器人，以及引用的目的。
+- 论文: https://doi.org/10.1145/3303706 (ACM Transactions on Human-Robot Interaction 8(1)) doi:10.1145/3303706
+
+#### Exploring the Referral and Usage of Science Fiction in HCI Literature — Philipp Jordan, Omar Mubin, Mohammad Obaid, Paula Alexandra Silva (2018)
+- 类型: 论文 · 状态: 同行评审 · 出处: HCI International 2018 (LNCS 10919) · 视角: 人机交互研究
+- 核心想法: 统计并归类 CHI 等 HCI 论文如何引用科幻：作为灵感、作为警示，或作为共同语汇。
+- 论文: https://doi.org/10.1007/978-3-319-91803-7_2 (HCI International 2018 (LNCS 10919)) doi:10.1007/978-3-319-91803-7_2
+
+#### How to teach computer ethics through science fiction — Emanuelle Burton, Judy Goldsmith, Nicholas Mattei (2018)
+- 类型: 论文 · 状态: 同行评审 · 出处: Communications of the ACM 61(8) · 视角: 人工智能
+- 核心想法: 用科幻小说讲授计算伦理的课程设计：故事让学生在技术出现之前就能争论它。
+- 论文: https://doi.org/10.1145/3154485 (Communications of the ACM 61(8)) doi:10.1145/3154485
+
+#### Radical ocean futures: scenario development using science fiction prototyping — Andrew Merrie, Patrick Keys, Marc Metian, Henrik Österblom (2018)
+- 类型: 论文 · 状态: 同行评审 · 出处: Futures 95 · 视角: 气候与生态
+- 核心想法: 海洋科学家写出未来海洋截然不同的几篇科幻故事，主张虚构能把情景研究扩展到“可能性最大”之外。
+- 论文: https://doi.org/10.1016/j.futures.2017.09.005 (Futures 95) doi:10.1016/j.futures.2017.09.005
+
+#### Fiction as Method — Jon K. Shaw, Theo Reeves-Evison (eds.) (2017)
+- 类型: 书 · 出处: Sternberg Press · 尚未与来源页面核对
+- 核心想法: 艺术家与理论家的文集：把虚构当作作用于世界的方式，从超信到虚构机构的艺术。
+- 页面: https://www.sternberg-press.com/product/fiction-as-method/
+
 #### The Fiction in Computer Science: A Qualitative Data Analysis of the ACM Digital Library for Traces of Star Trek — Philipp Jordan, Brent Auernheimer (2017)
 - 类型: 论文 · 状态: 同行评审 · 出处: AHFE 2017, Advances in Intelligent Systems and Computing 607 · 视角: 人机交互研究
 - 核心想法: 在 ACM 数字图书馆中追踪《星际迷航》：一部电视剧如何为计算研究播种。
 - 论文: https://doi.org/10.1007/978-3-319-60492-3_48 (AHFE 2017, Advances in Intelligent Systems and Computing 607) doi:10.1007/978-3-319-60492-3_48
+
+#### Science Fiction Prototypes as a Method for Discussing Socio-Technical Issues within Emerging Technology Research and Foresight — Tiina Kymäläinen (2016)
+- 类型: 论文 · 状态: 同行评审 · 出处: Athens Journal of Technology & Engineering 3(4)
+- 核心想法: 在技术研究与前瞻中用科幻原型，与工程师和相关方讨论新兴技术引出的社会问题。
+- 论文: https://doi.org/10.30958/ajte.3-4-4 (Athens Journal of Technology & Engineering 3(4)) doi:10.30958/ajte.3-4-4
+
+#### Creating narrative scenarios: Science fiction prototyping at Emerge — Michael Burnam-Fink (2015)
+- 类型: 论文 · 状态: 同行评审 · 出处: Futures 70
+- 核心想法: 记述亚利桑那州立大学 Emerge 节上科学家、艺术家与作家如何合写科幻原型，以及这类叙事情景何以奏效。
+- 论文: https://doi.org/10.1016/j.futures.2014.12.005 (Futures 70) doi:10.1016/j.futures.2014.12.005
+
+#### Ghost Fleet: A Novel of the Next World War — P. W. Singer, August Cole (2015)
+- 类型: 小说 · 出处: Houghton Mifflin Harcourt · 视角: 政策与政府
+- 核心想法: 一部美中战争的科技惊悚小说，用尾注把每项技术连到真实研究；为军事规划者写的“有用的虚构”的范本。
+- 页面: https://openlibrary.org/works/OL20003047W
 
 #### Science Fiction and the Reality of HCI: Inspirations, Fictions and Futures — Omar Mubin, Mohammad Obaid, Wolmet Barendregt, Simeon Simoff (2015)
 - 类型: 论文 · 状态: 同行评审 · 出处: OzCHI 2015 · 视角: 人机交互研究
 - 核心想法: 梳理 HCI 研究如何引用科幻、受科幻启发。
 - 论文: https://doi.org/10.1145/2838739.2838835 (OzCHI 2015) doi:10.1145/2838739.2838835
 
+#### Exploring business visions using creative fictional prototypes — Garfield Graham, Anthony Greenhill, Vic Callaghan (2013)
+- 类型: 论文 · 状态: 同行评审 · 出处: Futures 50 · 视角: 商业与企业
+- 核心想法: 为《Futures》“创意虚构原型”专刊撰写的导言：用科幻故事探索商业模式与战略。
+- 论文: https://doi.org/10.1016/j.futures.2013.04.001 (Futures 50) doi:10.1016/j.futures.2013.04.001
+
 #### Science Fiction Prototyping: Designing the Future with Science Fiction — Brian David Johnson (2011)
 - 类型: 书 · 出处: Morgan & Claypool (Synthesis Lectures on Computer Science) · 关键概念: 科幻原型
 - 核心想法: 英特尔的未来学家阐述如何写短篇科幻来为一项技术及其后果做原型。
+- 内容: 约翰逊时任英特尔驻厂未来学家，书中给出五步法：选一项技术，为它搭一个世界，让事情出错，追踪受影响的人，再问学到了什么。此书让“科幻原型”在产业界和工科院校成为有名有姓的方法。
 - 论文: https://doi.org/10.1007/978-3-031-01796-4 (Morgan & Claypool (Synthesis Lectures on Computer Science)) doi:10.1007/978-3-031-01796-4
 
 #### Science fiction prototyping and security education: cultivating contextual and societal thinking in computer security education and beyond — Tadayoshi Kohno, Brian David Johnson (2011)
 - 类型: 论文 · 状态: 同行评审 · 出处: SIGCSE 2011 · 视角: 人机交互研究
 - 核心想法: 学生通过写科幻故事来思考未来技术的安全与社会情境。
 - 论文: https://doi.org/10.1145/1953163.1953173 (SIGCSE 2011) doi:10.1145/1953163.1953173
+
+#### The Tomorrow Project — Douglas Rushkoff, Ray Hammond, Scarlett Thomas, Markus Heitz (2011)
+- 类型: 书 · 出处: Intel · 视角: 商业与企业
+- 核心想法: 英特尔向四位作家介绍其光子学、机器人与传感器研究，再把他们写出的小说结集出版：一本企业科幻原型选集。
+- 页面: https://csi.asu.edu/books/the-tomorrow-project/
+
+#### Science Fiction Prototypes Or: How I Learned to Stop Worrying about the Future and Love Science Fiction — Brian David Johnson (2009)
+- 类型: 论文 · 状态: 同行评审 · 出处: Intelligent Environments 2009 (Ambient Intelligence and Smart Environments 2), IOS Press · 视角: 人机交互研究
+- 核心想法: 约翰逊为“科幻原型”命名的早期论文：专为检验研发中的技术而写的短篇故事。
+- 论文: https://doi.org/10.3233/978-1-60750-034-6-3 (Intelligent Environments 2009 (Ambient Intelligence and Smart Environments 2), IOS Press) doi:10.3233/978-1-60750-034-6-3
 
 #### A Survey of Human-Computer Interaction Design in Science Fiction Movies — Michael Schmitz, Christoph Endres, Andreas Butz (2008)
 - 类型: 论文 · 状态: 同行评审 · 出处: INTETAIN 2008 · 视角: 人机交互研究
@@ -11614,42 +12587,101 @@ Sun Ra、Kraftwerk、底特律 techno、Drexciya、Björk、Janelle Monáe、初
 
 Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、政府与奖项委托的小说。
 
-#### 81st World Science Fiction Convention (Chengdu Worldcon) — Chengdu Science Fiction Society (2023)
-- 类型: 展览、博物馆与博览会 · 出处: Chengdu, China · 视角: 中文世界的未来 · 尚未与来源页面核对
-- 核心想法: 首次在中国举办的世界科幻大会，并为此新建了科幻馆。
+#### Climate Imagination: Dispatches from Hopeful Futures — Joey Eschrich, Ed Finn (eds.) (2025)
+- 类型: 书 · 出处: ASU Center for Science and the Imagination · 视角: 气候与生态
+- 核心想法: 来自多国的小说、文章与艺术，想象应对气候变化成功之后的样子；2024 年先以 The Climate Action Almanac 之名开放获取。
+- 页面: https://csi.asu.edu/books/climate-imagination/
 
-#### Red Team Defense — French Defence Innovation Agency (AID), PSL University (2019)
-- 类型: 项目 · 出处: Agence de l'innovation de défense · 视角: 政策与政府 · 尚未与来源页面核对
-- 核心想法: 法国军方聘请科幻作家想象 2030–2060 年的威胁。
-- 页面: https://redteamdefense.org/
+#### 81st World Science Fiction Convention (Chengdu Worldcon) — Chengdu Science Fiction Society (2023)
+- 类型: 展览、博物馆与博览会 · 出处: Chengdu, China · 视角: 中文世界的未来
+- 核心想法: 首次在中国举办的世界科幻大会，并为此新建了科幻馆。
+- 页面: https://en.wikipedia.org/wiki/81st_World_Science_Fiction_Convention
+
+#### Kurdistan + 100: Stories from a Future State — Orsola Casagrande, Mustafa Gundogdu (eds.) (2023)
+- 类型: 书 · 出处: Comma Press · 视角: 去殖民与非西方
+- 核心想法: 库尔德作家想象一个世纪后的库尔德国家，书写当下不被允许的未来。
+- 页面: https://commapress.co.uk/books/kurdistan-100
+
+#### Cities of Light: A Collection of Solar Futures — ASU Center for Science and the Imagination (2021)
+- 类型: 书 · 出处: ASU Center for Science and the Imagination · 视角: 气候与生态, 城市与建筑
+- 核心想法: Bacigalupi、S.B. Divya 等人想象太阳能如何重塑城市，并附能源研究者的文章。
+- 页面: https://csi.asu.edu/books/cities-of-light/
+
+#### A Year Without a Winter — Dehlia Hannah (ed.) (2019)
+- 类型: 书 · 出处: Columbia University Press (Columbia Books on Architecture and the City) · 视角: 气候与生态
+- 核心想法: 作家们在 Arcosanti 回应 1816 年“无夏之年”与《弗兰肯斯坦》，写出气候小说、论文与考察报告。
+- 页面: https://csi.asu.edu/books/a-year-without-a-winter/
+
+#### Future Tense Fiction: Stories of Tomorrow — Kirsten Berg, Torie Bosch, Joey Eschrich, Ed Finn, Andrés Martinez, Juliet Ulman (eds.) (2019)
+- 类型: 书 · 出处: Unnamed Press
+- 核心想法: 选自 Slate 系列的十四篇小说，作者有 Anders、Bacigalupi、Machado、Mandel、Okorafor 等。
+- 页面: https://csi.asu.edu/books/ftf/
+
+#### Palestine + 100: Stories from a Century after the Nakba — Basma Ghalayini (ed.) (2019)
+- 类型: 书 · 出处: Comma Press · 视角: 去殖民与非西方
+- 核心想法: 巴勒斯坦作家把故事设定在“灾难日”（Nakba）百年后的 2048 年。
+- 页面: https://commapress.co.uk/books/palestine-100
+
+#### The Weight of Light: A Collection of Solar Futures — ASU Center for Science and the Imagination (2019)
+- 类型: 书 · 出处: ASU Center for Science and the Imagination · 视角: 气候与生态
+- 核心想法: 作家、插画家与能源研究者合写的小说、图像与文章，讨论太阳能可以怎样被规划与治理。
+- 页面: https://csi.asu.edu/books/weight/
 
 #### Future Tense Fiction — Slate, New America, ASU Center for Science and the Imagination (2017)
-- 类型: 项目 · 出处: Slate · 尚未与来源页面核对
+- 类型: 项目 · 出处: Slate
 - 核心想法: 每月委约的小说，讲述科技与科学将如何改变生活，每篇配一篇专家回应文章。
 - 页面: https://slate.com/technology/future-tense
 
+#### Visions, Ventures, Escape Velocities: A Collection of Space Futures — Ed Finn, Joey Eschrich (eds.) (2017)
+- 类型: 书 · 出处: ASU Center for Science and the Imagination (NASA grant) · 视角: 太空
+- 核心想法: 由 NASA 资助的选集，让科幻作家与空间科学家搭档书写近未来的太空探索；可免费下载。
+- 页面: https://csi.asu.edu/books/vvev/
+
 #### XPRIZE Science Fiction Advisory Council — XPRIZE Foundation (2017)
-- 类型: 项目 · 出处: XPRIZE · 尚未与来源页面核对
+- 类型: 项目 · 出处: XPRIZE
 - 核心想法: 约 60 位科幻作家为奖金基金会提供咨询，并写了以 2037 年为背景的小说集 Seat 14C。
+- 页面: https://en.wikipedia.org/wiki/Xprize_Foundation
+
+#### Iraq + 100: Stories from a Century after the Invasion — Hassan Blasim (ed.) (2016)
+- 类型: 书 · 出处: Comma Press
+- 核心想法: 伊拉克作家想象美军入侵百年之后的 2103 年的祖国；Comma 出版社“+100”系列的第一本。
+- 页面: https://commapress.co.uk/books/iraq-100
+
+#### Visions of the Future — NASA Jet Propulsion Laboratory (2016)
+- 类型: 项目 · 出处: NASA/JPL · 视角: 太空
+- 核心想法: JPL 视觉策划团队绘制的复古旅游海报，目的地从火星到系外行星，真实与想象兼有；可免费下载。
+- 页面: https://www.jpl.nasa.gov/galleries/visions-of-the-future
+
+#### Beta-Life: Stories from an A-Life Future — Ra Page, Martyn Amos (eds.) (2015)
+- 类型: 书 · 出处: Comma Press · 视角: 人工智能, 身体与生物技术
+- 核心想法: 作家与人工生命、机器人研究者结对，想象被人工生命塑造的未来；Comma 出版社“科学进入小说”系列之一。
+- 页面: https://commapress.co.uk/books/beta-life
 
 #### Microsoft Future Visions — Microsoft Research (2015)
-- 类型: 项目 · 出处: Microsoft · 尚未与来源页面核对
+- 类型: 书 · 出处: Microsoft · 视角: 商业与企业
 - 核心想法: Greg Bear、Nancy Kress、Elizabeth Bear 等人参观微软研究院实验室后写的原创科幻。
 - 页面: https://news.microsoft.com/futurevisions/
 
 #### Center for Science and the Imagination — Ed Finn (director) (2014)
-- 类型: 项目 · 出处: Arizona State University · 尚未与来源页面核对
+- 类型: 项目 · 出处: Arizona State University
 - 核心想法: 亚利桑那州立大学的中心，把作家、艺术家与科学家聚在一起协作想象未来，从 Hieroglyph 到 Future Tense Fiction。
 - 页面: https://csi.asu.edu/
 
 #### Hieroglyph: Stories and Visions for a Better Future — Ed Finn, Kathryn Cramer (eds.) (2014)
-- 类型: 书 · 出处: William Morrow · 尚未与来源页面核对
+- 类型: 书 · 出处: William Morrow
 - 核心想法: Stephenson、Sterling、Doctorow 等人与亚利桑那州立大学的科学家合作，写乐观而可信的未来。
-- 页面: https://hieroglyph.asu.edu/
+- 内容: Hieroglyph 计划源于斯蒂芬森 2011 年的抱怨：科幻不再给工程师提供“大想法”。作家与亚利桑那州立大学的科学家结对，写技术上可信、充满希望的未来，例如一座 20 公里高的钢塔；这本选集成为 ASU 后来一系列合作出版物的范本。
+- 页面: https://csi.asu.edu/books/hieroglyph-stories-visions-for-a-better-future/
 
 #### TRSF / Twelve Tomorrows — MIT Technology Review (eds.) (2011)
-- 类型: 书 · 出处: MIT Technology Review / MIT Press · 尚未与来源页面核对
+- 类型: 书 · 出处: MIT Technology Review / MIT Press
 - 核心想法: 一本科技杂志每年出版的委约近未来小说选集，最初名为 TRSF（2011），后改名 Twelve Tomorrows。
+- 页面: https://openlibrary.org/works/OL19655928W
+
+#### Futures from Nature — Henry Gee (ed.) (2008)
+- 类型: 书 · 出处: Tor Books
+- 核心想法: 选自《自然》Futures 栏目的极短篇小说，作者既有知名科幻作家，也有在职科学家。
+- 页面: https://openlibrary.org/works/OL8061819W
 
 #### Printcrime — Cory Doctorow (2006)
 - 类型: 小说 · 出处: Nature 439, 242
@@ -11664,8 +12696,9 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 - 页面: https://www.nature.com/articles/436150a
 
 #### Futures (Nature's science fiction column) — Nature; started by Henry Gee (1999)
-- 类型: 项目 · 出处: Nature (Futures) · 尚未与来源页面核对
+- 类型: 项目 · 出处: Nature (Futures)
 - 核心想法: 自 1999 年 11 月以来，世界顶尖科学期刊上每周一页的短篇科幻。
+- 内容: 亨利·吉于 1999 年 11 月在《自然》开设 Futures，首篇出自克拉克。这一极短篇栏目时有间断，延续至今，作者中许多是在职科学家；它证明了一本科学期刊可以容纳关于科学去向的虚构。
 - 注: 链接指向 nature.com；本站不收录任何 Futures 原文。
 - 页面: https://www.nature.com/nature/articles?type=futures
 
@@ -11679,59 +12712,465 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 
 对未来技术的行为效应做受控实验：Moral Machine、机器行为、未来自我研究与模拟社会。
 
-#### Science fiction science method — Iyad Rahwan, Azim Shariff, Jean-François Bonnefon (2025)
-- 类型: 论文 · 状态: 同行评审 · 出处: Nature 644 · 模式: 演绎 · 关键概念: 科幻科学
-- 核心想法: 把人置于模拟的未来中做行为实验，以研究尚不存在的技术。
-- 论文: https://doi.org/10.1038/s41586-025-09194-6 (Nature 644) doi:10.1038/s41586-025-09194-6
+#### Delegation to artificial intelligence can increase dishonest behaviour — Nils Köbis, Zoe Rahwan, Raluca Rilla, Bramantyo Ibrahim Supriyatno, Clara Bersch, Tamer Ajaj, Jean-François Bonnefon, Iyad Rahwan (2025)
+- 类型: 论文 · 状态: 同行评审 · 出处: Nature 646: 126–134 · 视角: 人工智能
+- 核心想法: 当人们能用笼统目标把任务交给机器时，作弊更多；大语言模型执行彻底不诚实指令的比例远高于人类代理人。
+- 论文: https://doi.org/10.1038/s41586-025-09505-x (Nature 646: 126–134) doi:10.1038/s41586-025-09505-x
 
-#### Machine behaviour — Iyad Rahwan et al. (2019)
-- 类型: 论文 · 状态: 同行评审 · 出处: Nature 568 · 视角: 人工智能
-- 核心想法: 呼吁把智能机器作为一类拥有自身行为的新行动者来研究。
-- 论文: https://doi.org/10.1038/s41586-019-1138-y (Nature 568) doi:10.1038/s41586-019-1138-y
+#### Large Language Models Pass the Turing Test — Cameron R. Jones, Benjamin K. Bergen (2025)
+- 类型: 论文 · 状态: 预印本 · 出处: arXiv preprint · 视角: 人工智能
+- 核心想法: 在随机化的三方图灵测试中，被设定为拟人角色的 GPT-4.5 被判为人类的比例高于与之比较的真人。
+- 论文: https://arxiv.org/abs/2503.23674 (arXiv preprint)
+
+#### The science fiction science method — Iyad Rahwan, Azim Shariff, Jean-François Bonnefon (2025)
+- 类型: 论文 · 状态: 同行评审 · 出处: Nature 644(8075): 51–58 · 模式: 演绎 · 关键概念: 科幻科学
+- 核心想法: 提出“科幻科学”：把人置于模拟的未来中做受控实验，测量尚不存在的技术将如何改变人的行为。
+- 内容: 这篇 Perspective 于 2025 年 8 月 6 日在线发表。作者指出，未来研究一向依赖叙事方法，而实验科学因效度难题回避未来；他们主张用情景短文、虚拟现实、“绿野仙踪”式装置与沉浸环境模拟未来技术，并给出判断哪些技术适合这类实验的标准。
+- 论文: https://doi.org/10.1038/s41586-025-09194-6 (Nature 644(8075): 51–58) doi:10.1038/s41586-025-09194-6
+
+#### Lie detection algorithms disrupt the social dynamics of accusation behavior — Alicia von Schenk, Victor Klockmann, Jean-François Bonnefon, Iyad Rahwan, Nils Köbis (2024)
+- 类型: 论文 · 状态: 同行评审 · 出处: iScience 27(7): 110201 · 视角: 人工智能
+- 核心想法: 给出一个比人更准的测谎算法，只有少数人去查询，但查询者会照它行事，指控他人也远更轻易。
+- 论文: https://doi.org/10.1016/j.isci.2024.110201 (iScience 27(7): 110201) doi:10.1016/j.isci.2024.110201
+
+#### Can AI language models replace human participants? — Danica Dillion, Niket Tandon, Yuling Gu, Kurt Gray (2023)
+- 类型: 论文 · 状态: 同行评审 · 出处: Trends in Cognitive Sciences 27(7): 597–600 · 视角: 人工智能
+- 核心想法: 发现 GPT-3.5 在 464 个情景上的道德判断与人类几乎完全相关，并讨论这类模型何时可以替代受试者。
+- 论文: https://doi.org/10.1016/j.tics.2023.04.008 (Trends in Cognitive Sciences 27(7): 597–600) doi:10.1016/j.tics.2023.04.008
+
+#### Large Language Models as Simulated Economic Agents: What Can We Learn from Homo Silicus? — John J. Horton, Apostolos Filippas, Benjamin S. Manning (2023)
+- 类型: 论文 · 状态: 同行评审 · 出处: NBER Working Paper 31122 · 视角: 人工智能
+- 核心想法: 把语言模型当作对人的隐式模型，赋予禀赋与偏好，在其上重做经典行为经济学实验。
+- 论文: https://doi.org/10.3386/w31122 (NBER Working Paper 31122) doi:10.3386/w31122
+
+#### Out of One, Many: Using Language Models to Simulate Human Samples — Lisa P. Argyle, Ethan C. Busby, Nancy Fulda, Joshua R. Gubler, Christopher Rytting, David Wingate (2023)
+- 类型: 论文 · 状态: 同行评审 · 出处: Political Analysis 31(3): 337–351 · 视角: 人工智能 · 关键概念: 硅基样本
+- 核心想法: 用数千名真实受访者的背景设定 GPT-3，能相当贴近地复现美国民调的模式：即“硅基样本”。
+- 论文: https://doi.org/10.1017/pan.2023.2 (Political Analysis 31(3): 337–351) doi:10.1017/pan.2023.2
+
+#### Public views on polygenic screening of embryos — Michelle N. Meyer, Tammy Tan, Daniel J. Benjamin, David Laibson, Patrick Turley (2023)
+- 类型: 论文 · 状态: 同行评审 · 出处: Science 379(6632): 541–543 · 视角: 身体与生物技术
+- 核心想法: 调查美国成年人如何看待用多基因预测（包括学历）挑选试管胚胎，发现相当比例的人赞成并愿意使用。
+- 论文: https://doi.org/10.1126/science.ade1083 (Science 379(6632): 541–543) doi:10.1126/science.ade1083
+
+#### Using Large Language Models to Simulate Multiple Humans and Replicate Human Subject Studies — Gati Aher, Rosa I. Arriaga, Adam Tauman Kalai (2023)
+- 类型: 论文 · 状态: 预印本 · 出处: ICML 2023 · 视角: 人工智能
+- 核心想法: 提出“图灵实验”：检验语言模型能否在一个模拟样本上复现米尔格拉姆实验、最后通牒博弈等经典研究。
+- 论文: https://arxiv.org/abs/2208.10264 (ICML 2023)
+
+#### 4 Day Week UK Pilot Programme — 4 Day Week Global, Autonomy, 4 Day Week Campaign (2022)
+- 类型: 项目 · 出处: United Kingdom · 模式: 演绎 · 视角: 政策与政府
+- 核心想法: 为期六个月的试验：61 家英国机构减少工时而不减薪；试验后多数保留四天工作制，员工倦怠明显下降。
+- 页面: https://www.4dayweek.com/uk-pilot-results
+
+#### Algorithm exploitation: Humans are keen to exploit benevolent AI — Jurgis Karpus, Adrian Krüger, Julia Tovar Verba, Bahador Bahrami, Ophelia Deroy (2021)
+- 类型: 论文 · 状态: 同行评审 · 出处: iScience 24(6): 102679 · 视角: 人工智能
+- 核心想法: 九项经济博弈实验：人们预期 AI 伙伴与人类一样合作，却回报更少、利用得更多。
+- 论文: https://doi.org/10.1016/j.isci.2021.102679 (iScience 24(6): 102679) doi:10.1016/j.isci.2021.102679
+
+#### Artificial intelligence versus Maya Angelou: Experimental evidence that people cannot differentiate AI-generated from human-written poetry — Nils Köbis, Luca D. Mossink (2021)
+- 类型: 论文 · 状态: 同行评审 · 出处: Computers in Human Behavior 114: 106553 · 视角: 人工智能
+- 核心想法: 读者无法可靠区分经人挑选的 GPT-2 诗与人类诗人的诗。
+- 论文: https://doi.org/10.1016/j.chb.2020.106553 (Computers in Human Behavior 114: 106553) doi:10.1016/j.chb.2020.106553
+
+#### Bad machines corrupt good morals — Nils Köbis, Jean-François Bonnefon, Iyad Rahwan (2021)
+- 类型: 论文 · 状态: 同行评审 · 出处: Nature Human Behaviour 5: 679–685 · 视角: 人工智能
+- 核心想法: 梳理 AI 可能诱人作恶的四种角色：影响者、顾问、伙伴与代理人，并为每一种提出实验研究议程。
+- 论文: https://doi.org/10.1038/s41562-021-01128-2 (Nature Human Behaviour 5: 679–685) doi:10.1038/s41562-021-01128-2
+
+#### Experimenting with Unconditional Basic Income: Lessons from the Finnish BI Experiment 2017–2018 — Olli Kangas, Signe Jauhiainen, Miska Simanainen, Minna Ylikännö (eds.) (2021)
+- 类型: 书 · 出处: Edward Elgar · 模式: 演绎 · 视角: 政策与政府
+- 核心想法: 研究者对芬兰随机试验的总结：无条件每月发给 2,000 名失业者 560 欧元，就业略有增加，幸福感明显改善。
+- 论文: https://doi.org/10.4337/9781839104855 (Edward Elgar) doi:10.4337/9781839104855
+
+#### Aware of the Future? Development and Validation of the Futures Consciousness Scale — Fanny Lalot, Sanna Ahvenharju, Matti Minkkinen, Eva Wensing (2020)
+- 类型: 论文 · 状态: 同行评审 · 出处: European Journal of Psychological Assessment 36(5): 874–888
+- 核心想法: 一份 20 题量表，经英、法、芬兰三种语言共 1,301 人验证，用于测量个体的未来意识。
+- 论文: https://doi.org/10.1027/1015-5759/a000565 (European Journal of Psychological Assessment 36(5): 874–888) doi:10.1027/1015-5759/a000565
+
+#### Drivers are blamed more than their automated cars when both make mistakes — Edmond Awad, Sydney Levine, Max Kleiman-Weiner, Sohan Dsouza, Joshua B. Tenenbaum, Azim Shariff, Jean-François Bonnefon, Iyad Rahwan (2020)
+- 类型: 论文 · 状态: 同行评审 · 出处: Nature Human Behaviour 4: 134–143 · 视角: 人工智能
+- 核心想法: 关于人机共驾汽车的情景实验：当人类司机与自动系统都犯错时，人们更多地归咎于人。
+- 论文: https://doi.org/10.1038/s41562-019-0762-8 (Nature Human Behaviour 4: 134–143) doi:10.1038/s41562-019-0762-8
+
+#### Algorithm appreciation: People prefer algorithmic to human judgment — Jennifer M. Logg, Julia A. Minson, Don A. Moore (2019)
+- 类型: 论文 · 状态: 同行评审 · 出处: Organizational Behavior and Human Decision Processes 151: 90–103 · 视角: 人工智能 · 关键概念: 算法欣赏
+- 核心想法: 六项实验：同样的建议，普通人听说出自算法时更看重；更自信的专家反而打折扣。
+- 论文: https://doi.org/10.1016/j.obhdp.2018.12.005 (Organizational Behavior and Human Decision Processes 151: 90–103) doi:10.1016/j.obhdp.2018.12.005
+
+#### Behavioural evidence for a transparency–efficiency tradeoff in human–machine cooperation — Fatimah Ishowo-Oloko, Jean-François Bonnefon, Zakariyah Soroye, Jacob Crandall, Iyad Rahwan, Talal Rahwan (2019)
+- 类型: 论文 · 状态: 同行评审 · 出处: Nature Machine Intelligence 1: 517–521 · 视角: 人工智能
+- 核心想法: 在重复博弈中，机器人比人类更能促成合作，但前提是被当成人；一旦公开其机器身份，优势随之消失。
+- 论文: https://doi.org/10.1038/s42256-019-0113-5 (Nature Machine Intelligence 1: 517–521) doi:10.1038/s42256-019-0113-5
+
+#### Human Decisions in Moral Dilemmas are Largely Described by Utilitarianism: Virtual Car Driving Study Provides Guidelines for Autonomous Driving Vehicles — Anja K. Faulhaber, Anke Dittmer, Felix Blind, Maximilian A. Wächter, Silja Timm, Leon R. Sütfeld et al. (2019)
+- 类型: 论文 · 状态: 同行评审 · 出处: Science and Engineering Ethics 25: 399–418 · 视角: 人工智能
+- 核心想法: 受试者在虚拟现实中驾车经历改造版电车难题，多数选择保全更多生命，作者据此主张自动驾驶应设强制伦理设置。
+- 论文: https://doi.org/10.1007/s11948-018-0020-x (Science and Engineering Ethics 25: 399–418) doi:10.1007/s11948-018-0020-x
+
+#### Machine behaviour — Iyad Rahwan, Manuel Cebrian, Nick Obradovich, Josh Bongard, Jean-François Bonnefon, Cynthia Breazeal et al. (2019)
+- 类型: 论文 · 状态: 同行评审 · 出处: Nature 568: 477–486 · 视角: 人工智能 · 关键概念: 机器行为学
+- 核心想法: 呼吁把智能机器当作拥有自身行为的新一类行动者，用动物行为学与行为科学的方法来研究。
+- 论文: https://doi.org/10.1038/s41586-019-1138-y (Nature 568: 477–486) doi:10.1038/s41586-019-1138-y
+
+#### Resistance to Medical Artificial Intelligence — Chiara Longoni, Andrea Bonezzi, Carey K. Morewedge (2019)
+- 类型: 论文 · 状态: 同行评审 · 出处: Journal of Consumer Research 46(4): 629–650 · 视角: 人工智能
+- 核心想法: 即使医疗 AI 与医生一样准确，消费者仍然抗拒，因为他们相信机器无法顾及自己的独特情况。
+- 论文: https://doi.org/10.1093/jcr/ucz013 (Journal of Consumer Research 46(4): 629–650) doi:10.1093/jcr/ucz013
+
+#### Stockton Economic Empowerment Demonstration (SEED) — City of Stockton, Michael D. Tubbs (mayor) (2019)
+- 类型: 项目 · 出处: Stockton, California · 模式: 演绎 · 视角: 政策与政府
+- 核心想法: 美国第一个由市长主导的保障收入试点：随机选出的 125 名居民连续 24 个月每月获得 500 美元，收入波动与抑郁焦虑随之下降。
+- 页面: https://www.stocktondemonstration.org/
+
+#### Cooperating with machines — Jacob W. Crandall, Mayada Oudah, Tennom, Fatimah Ishowo-Oloko, Sherief Abdallah, Jean-François Bonnefon et al. (2018)
+- 类型: 论文 · 状态: 同行评审 · 出处: Nature Communications 9: 233 · 视角: 人工智能
+- 核心想法: 一个会学习、会发送“廉价信号”的算法，在重复博弈中与人合作的水平和人与人之间相当。
+- 论文: https://doi.org/10.1038/s41467-017-02597-8 (Nature Communications 9: 233) doi:10.1038/s41467-017-02597-8
+
+#### It's the End of the World and They Know It: How Dystopian Fiction Shapes Political Attitudes — Calvin R. Jones, Celia Paris (2018)
+- 类型: 论文 · 状态: 同行评审 · 出处: Perspectives on Politics 16(4): 969–989
+- 核心想法: 三项实验：阅读或观看反乌托邦作品，使人更愿意为激进乃至暴力的政治行动辩护。
+- 论文: https://doi.org/10.1017/S1537592718002153 (Perspectives on Politics 16(4): 969–989) doi:10.1017/S1537592718002153
+
+#### People are averse to machines making moral decisions — Yochanan E. Bigman, Kurt Gray (2018)
+- 类型: 论文 · 状态: 同行评审 · 出处: Cognition 181: 21–34 · 视角: 人工智能
+- 核心想法: 九项研究：人们拒绝机器在医疗、司法、军事或驾驶中做道德决定，因为机器看起来既不能完全思考也不能感受。
+- 论文: https://doi.org/10.1016/j.cognition.2018.08.003 (Cognition 181: 21–34) doi:10.1016/j.cognition.2018.08.003
+
+#### The Influence of Climate Fiction: An Empirical Survey of Readers — Matthew Schneider-Mayerson (2018)
+- 类型: 论文 · 状态: 同行评审 · 出处: Environmental Humanities 10(2): 473–500 · 视角: 气候与生态
+- 核心想法: 对气候小说读者的调查：小说加深了对气候变化的关切与情感，却少有改变行动的证据。
+- 论文: https://doi.org/10.1215/22011919-7156848 (Environmental Humanities 10(2): 473–500) doi:10.1215/22011919-7156848
 
 #### The Moral Machine experiment — Edmond Awad, Sohan Dsouza, Richard Kim, Jonathan Schulz, Joseph Henrich, Azim Shariff, Jean-François Bonnefon, Iyad Rahwan (2018)
-- 类型: 论文 · 状态: 同行评审 · 出处: Nature 563 · 视角: 人工智能
-- 核心想法: 来自 233 个国家与地区、四千万个电车难题式的决策。
-- 论文: https://doi.org/10.1038/s41586-018-0637-6 (Nature 563) doi:10.1038/s41586-018-0637-6
+- 类型: 论文 · 状态: 同行评审 · 出处: Nature 563: 59–64 · 视角: 人工智能
+- 核心想法: 来自 233 个国家与地区的四千万个电车难题式决策：全球普遍倾向保全人类、更多生命与年轻人，并呈现三个文化群。
+- 内容: Moral Machine 网站请访客决定刹车失灵的自动驾驶汽车该撞向哪边。论文分析来自 233 个国家与地区的四千万个决定，发现三条普遍偏好，以及在保全年轻人、女性或高地位者上程度不同的西方、东方、南方三个文化群。
+- 论文: https://doi.org/10.1038/s41586-018-0637-6 (Nature 563: 59–64) doi:10.1038/s41586-018-0637-6
+
+#### The five dimensions of Futures Consciousness — Sanna Ahvenharju, Matti Minkkinen, Fanny Lalot (2018)
+- 类型: 论文 · 状态: 同行评审 · 出处: Futures 104: 1–13 · 关键概念: 未来意识
+- 核心想法: 把“未来意识”界定为五项相互关联的能力：时间视角、能动信念、开放性、系统感知与关怀他人，使其可以测量。
+- 论文: https://doi.org/10.1016/j.futures.2018.06.010 (Futures 104: 1–13) doi:10.1016/j.futures.2018.06.010
+
+#### What makes people approve or condemn mind upload technology? Untangling the effects of sexual disgust, purity and science fiction familiarity — Michael Laakasuo, Marianna Drosinou, Mika Koverola, Anton Kunnari, Juho Halonen, Noora Lehtonen et al. (2018)
+- 类型: 论文 · 状态: 同行评审 · 出处: Palgrave Communications 4 · 视角: 身体与生物技术
+- 核心想法: 四项研究、952 名受试者：厌恶敏感与纯洁关切预测人们谴责“意识上传”，熟悉科幻则预测赞同。
+- 论文: https://doi.org/10.1057/s41599-018-0124-6 (Palgrave Communications 4) doi:10.1057/s41599-018-0124-6
+
+#### Negotiating with the future: incorporating imaginary future generations into negotiations — Yoshio Kamijo, Asuka Komiya, Nobuhiro Mifune, Tatsuyoshi Saijo (2017)
+- 类型: 论文 · 状态: 同行评审 · 出处: Sustainability Science 12(3): 409–420 · 视角: 政策与政府 · 关键概念: 想象的未来世代
+- 核心想法: 在实验室的代际可持续博弈中，只要指定一名成员代表未来世代发言，小组留给后人的资源就显著增多。
+- 论文: https://doi.org/10.1007/s11625-016-0419-8 (Sustainability Science 12(3): 409–420) doi:10.1007/s11625-016-0419-8
+
+#### Psychological roadblocks to the adoption of self-driving vehicles — Azim Shariff, Jean-François Bonnefon, Iyad Rahwan (2017)
+- 类型: 论文 · 状态: 同行评审 · 出处: Nature Human Behaviour 1: 694–696 · 视角: 人工智能
+- 核心想法: 认为拖慢自动驾驶汽车普及的更可能是心理障碍，从道德两难到对罕见事故的过度反应，而非技术本身。
+- 论文: https://doi.org/10.1038/s41562-017-0202-6 (Nature Human Behaviour 1: 694–696) doi:10.1038/s41562-017-0202-6
+
+#### Universal Basic Income study in Kenya — GiveDirectly; Abhijit Banerjee, Michael Faye, Alan Krueger, Paul Niehaus, Tavneet Suri (researchers) (2017)
+- 类型: 项目 · 出处: GiveDirectly · 模式: 演绎 · 视角: 政策与政府
+- 核心想法: 规模最大、历时最长的全民基本收入实验：肯尼亚 195 个村约 23,000 人，部分人获承诺连续 12 年按月领取，另有 100 个对照村。
+- 页面: https://www.givedirectly.org/ubi
+
+#### Enhancing Our Lives with Immersive Virtual Reality — Mel Slater, Maria V. Sanchez-Vives (2016)
+- 类型: 论文 · 状态: 同行评审 · 出处: Frontiers in Robotics and AI 3: 74
+- 核心想法: 综述沉浸式虚拟现实作为实验室的能力：临场感、身体拥有感，以及现实中不可能或不道德的实验。
+- 论文: https://doi.org/10.3389/frobt.2016.00074 (Frontiers in Robotics and AI 3: 74) doi:10.3389/frobt.2016.00074
+
+#### Ghost driver: A field study investigating the interaction between pedestrians and driverless vehicles — Dirk Rothenbücher, Jamy Li, David Sirkin, Brian Mok, Wendy Ju (2016)
+- 类型: 论文 · 状态: 同行评审 · 出处: IEEE RO-MAN 2016 · 视角: 人机交互研究, 人工智能
+- 核心想法: 司机藏在“座椅服”里，让汽车在真实街道上看似无人驾驶；行人大多从容通过，除非车驶入人行横道。
+- 论文: https://doi.org/10.1109/ROMAN.2016.7745210 (IEEE RO-MAN 2016) doi:10.1109/ROMAN.2016.7745210
 
 #### Moral Machine — Scalable Cooperation group, MIT Media Lab (2016)
-- 类型: 项目 · 出处: moralmachine.net · 视角: 游戏与玩, 人工智能 · 尚未与来源页面核对
-- 核心想法: Moral Machine 实验背后的在线游戏。
+- 类型: 项目 · 出处: moralmachine.net · 视角: 游戏与玩, 人工智能
+- 核心想法: Moral Machine 实验背后的在线游戏：访客判断刹车失灵的无人车该撞向谁。
 - 页面: https://www.moralmachine.net/
 
 #### The social dilemma of autonomous vehicles — Jean-François Bonnefon, Azim Shariff, Iyad Rahwan (2016)
-- 类型: 论文 · 状态: 同行评审 · 出处: Science 352(6293)
-- 核心想法: 人们希望别人的自动驾驶汽车牺牲乘客，自己的不要。
-- 论文: https://doi.org/10.1126/science.aaf2654 (Science 352(6293)) doi:10.1126/science.aaf2654
+- 类型: 论文 · 状态: 同行评审 · 出处: Science 352(6293): 1573–1576 · 视角: 人工智能
+- 核心想法: 六项在线调查：人们赞成会牺牲乘客以救更多行人的自动驾驶汽车，自己却不愿买这样的车。
+- 论文: https://doi.org/10.1126/science.aaf2654 (Science 352(6293): 1573–1576) doi:10.1126/science.aaf2654
+
+#### Virtual Morality: Transitioning from Moral Judgment to Moral Action? — Kathryn B. Francis, Charles Howard, Ian S. Howard, Michaela Gummerum, Giorgio Ganis, Grace Anderson, Sylvia Terbeck (2016)
+- 类型: 论文 · 状态: 同行评审 · 出处: PLOS ONE 11(10): e0164374
+- 核心想法: 在虚拟道德难题中需要亲手行动时，人们“牺牲一人救多人”的比例远高于只做判断时。
+- 论文: https://doi.org/10.1371/journal.pone.0164374 (PLOS ONE 11(10): e0164374) doi:10.1371/journal.pone.0164374
+
+#### Algorithm aversion: People erroneously avoid algorithms after seeing them err — Berkeley J. Dietvorst, Joseph P. Simmons, Cade Massey (2015)
+- 类型: 论文 · 状态: 同行评审 · 出处: Journal of Experimental Psychology: General 144(1): 114–126 · 视角: 人工智能 · 关键概念: 算法厌恶
+- 核心想法: 看到预测算法出错之后，人们宁可选择人类预测者，即使算法表现更好。
+- 论文: https://doi.org/10.1037/xge0000033 (Journal of Experimental Psychology: General 144(1): 114–126) doi:10.1037/xge0000033
+
+#### Effect of scenario planning on field experts' judgment of long-range investment decisions — Yogeshwar Phadnis, Chris Caplice, Yossi Sheffi, Mahender Singh (2015)
+- 类型: 论文 · 状态: 同行评审 · 出处: Strategic Management Journal 36(9): 1401–1411
+- 核心想法: 三项现场实验：情景并未改变专家的整体信心，但会使判断偏向在情景中表现好的投资，以及更有弹性的选项。
+- 论文: https://doi.org/10.1002/smj.2293 (Strategic Management Journal 36(9): 1401–1411) doi:10.1002/smj.2293
+
+#### Cooperating with the future — Oliver P. Hauser, David G. Rand, Alexander Peysakhovich, Martin A. Nowak (2014)
+- 类型: 论文 · 状态: 同行评审 · 出处: Nature 511: 220–223 · 关键概念: 代际公共品博弈
+- 核心想法: 代际公共品博弈：沿一串群体传递的共享资源，若各自决定开采几乎总被耗尽，若投票决定则能持续。
+- 论文: https://doi.org/10.1038/nature13530 (Nature 511: 220–223) doi:10.1038/nature13530
+
+#### Illusory ownership of a virtual child body causes overestimation of object sizes and implicit attitude changes — Domna Banakou, Raphaela Groten, Mel Slater (2013)
+- 类型: 论文 · 状态: 同行评审 · 出处: PNAS 110(31): 12846–12851
+- 核心想法: 成年人在虚拟现实中拥有四岁孩童的身体后，会高估物体尺寸，并在内隐测验中把自己与孩童特征相联系。
+- 论文: https://doi.org/10.1073/pnas.1306779110 (PNAS 110(31): 12846–12851) doi:10.1073/pnas.1306779110
+
+#### Vividness of the Future Self Predicts Delinquency — Jean-Louis van Gelder, Hal E. Hershfield, Loran F. Nordgren (2013)
+- 类型: 论文 · 状态: 同行评审 · 出处: Psychological Science 24(6): 974–980
+- 核心想法: 给未来的自己写信，或在虚拟现实中见到变老的自己，会让人更少作出违法选择、更少作弊。
+- 论文: https://doi.org/10.1177/0956797612465197 (Psychological Science 24(6): 974–980) doi:10.1177/0956797612465197
+
+#### Virtual morality: Emotion and action in a simulated three-dimensional “trolley problem” — C. David Navarrete, Melissa M. McDonald, Michael L. Mott, Benjamin Asher (2012)
+- 类型: 论文 · 状态: 同行评审 · 出处: Emotion 12(2): 364–370
+- 核心想法: 在虚拟现实中上演电车难题：多数人扳动道岔救下五人，而生理唤醒越高，越不愿出手。
+- 论文: https://doi.org/10.1037/a0025561 (Emotion 12(2): 364–370) doi:10.1037/a0025561
+
+#### Episodic Future Thinking Reduces Reward Delay Discounting through an Enhancement of Prefrontal-Mediotemporal Interactions — Jan Peters, Christian Büchel (2010)
+- 类型: 论文 · 状态: 同行评审 · 出处: Neuron 66(1): 138–148
+- 核心想法: 提示人们想象具体的未来事件，会使他们在“现在拿钱还是以后拿钱”的选择中更有耐心。
+- 论文: https://doi.org/10.1016/j.neuron.2010.03.026 (Neuron 66(1): 138–148) doi:10.1016/j.neuron.2010.03.026
+
+#### If you like it, does it matter if it's real? — Felipe De Brigard (2010)
+- 类型: 论文 · 状态: 同行评审 · 出处: Philosophical Psychology 23(1): 43–57
+- 核心想法: 对诺齐克“体验机”的实验哲学研究：被告知已身在其中时，多数人拒绝拔出插头，起作用的是维持现状偏差，而非对真实的珍视。
+- 论文: https://doi.org/10.1080/09515080903532290 (Philosophical Psychology 23(1): 43–57) doi:10.1080/09515080903532290
+
+#### Saving for the future self: Neural measures of future self-continuity predict temporal discounting — Hal Ersner-Hershfield, G. Elliott Wimmer, Brian Knutson (2009)
+- 类型: 论文 · 状态: 同行评审 · 出处: Social Cognitive and Affective Neuroscience 4(1): 85–92 · 关键概念: 未来自我连续性
+- 核心想法: 大脑对待“未来的自己”与“现在的自己”的差异程度，预测了人们一周后对未来回报的折扣程度。
+- 论文: https://doi.org/10.1093/scan/nsn042 (Social Cognitive and Affective Neuroscience 4(1): 85–92) doi:10.1093/scan/nsn042
+
+#### The Proteus Effect: The Effect of Transformed Self-Representation on Behavior — Nick Yee, Jeremy Bailenson (2007)
+- 类型: 论文 · 状态: 同行评审 · 出处: Human Communication Research 33(3): 271–290 · 关键概念: 普罗透斯效应
+- 核心想法: 被分到更好看化身的人更愿意自我暴露，分到更高化身的人谈判更自信：人会顺从自己的数字身体。
+- 论文: https://doi.org/10.1111/j.1468-2958.2007.00299.x (Human Communication Research 33(3): 271–290) doi:10.1111/j.1468-2958.2007.00299.x
+
+#### A Virtual Reprise of the Stanley Milgram Obedience Experiments — Mel Slater, Angus Antley, Adam Davison, David Swapp, Christoph Guger, Chris Barker et al. (2006)
+- 类型: 论文 · 状态: 同行评审 · 出处: PLoS ONE 1(1): e39
+- 核心想法: 受试者在沉浸式米尔格拉姆实验中“电击”一名虚拟女性，明知是假，仍像真事一样出现紧张反应。
+- 论文: https://doi.org/10.1371/journal.pone.0000039 (PLoS ONE 1(1): e39) doi:10.1371/journal.pone.0000039
+
+#### The role of transportation in the persuasiveness of public narratives — Melanie C. Green, Timothy C. Brock (2000)
+- 类型: 论文 · 状态: 同行评审 · 出处: Journal of Personality and Social Psychology 79(5): 701–721 · 关键概念: 叙事传输
+- 核心想法: 越“沉浸”于故事的读者越会接受与故事一致的信念，即使被告知那是虚构：这是研究虚构效应的实验基础。
+- 论文: https://doi.org/10.1037/0022-3514.79.5.701 (Journal of Personality and Social Psychology 79(5): 701–721) doi:10.1037/0022-3514.79.5.701
+
+#### Confidence and Uncertainty in Judgmental Forecasting: Differential Effects of Scenario Presentation — Kristine M. Kuhn, Janet A. Sniezek (1996)
+- 类型: 论文 · 状态: 同行评审 · 出处: Journal of Behavioral Decision Making 9(4): 231–247
+- 核心想法: 阅读任何情景都会提高预测者的信心；呈现多个相互冲突的情景并未降低信心，与情景规划的常见说法相反。
+- 论文: https://doi.org/10.1002/(SICI)1099-0771(199612)9:4<231::AID-BDM240>3.0.CO;2-L (Journal of Behavioral Decision Making 9(4): 231–247) doi:10.1002/(SICI)1099-0771(199612)9:4<231::AID-BDM240>3.0.CO;2-L
+
+#### Back to the future: Temporal perspective in the explanation of events — Deborah J. Mitchell, J. Edward Russo, Nancy Pennington (1989)
+- 类型: 论文 · 状态: 同行评审 · 出处: Journal of Behavioral Decision Making 2(1): 25–38 · 关键概念: 前瞻性后见
+- 核心想法: “前瞻性后见”：把未来事件想象为已经确定发生，会产生更长、更具情节的解释；这正是“事前验尸”背后的实验。
+- 论文: https://doi.org/10.1002/bdm.3960020103 (Journal of Behavioral Decision Making 2(1): 25–38) doi:10.1002/bdm.3960020103
 
 ## 诸未来主义
 
 为某些人争夺未来的运动：1909–1939 年的先锋派、太空时代及其复古余生、非洲未来主义、原住民未来主义、中华未来主义与海湾未来主义等、太阳朋克与渐进乌托邦、超人类主义与太空。
 
+**简史.** 未来主义起初是一块招牌。1909 年，F. T. Marinetti 在《费加罗报》发表宣言，歌颂速度、机器与战争，意大利未来主义后来为法西斯主义效力；俄国的立体未来主义、至上主义与构成主义则把新艺术与革命绑在一起，Fedorov 与齐奥尔科夫斯基的宇宙主义许诺复活死者、飞向星辰。没过几年，日本、墨西哥与巴西都有了自己的未来主义。1945 年后，太空时代把未来变成了设计，从 Googie 风格的餐馆到 NASA 的太空殖民地画作（1975）；1980 年代起，这些遗留物又以复古未来主义、蒸汽朋克和其他各种“朋克”回归。Julian Huxley 于 1957 年为超人类主义命名，Extropian 与世界超人类主义协会（1998）使它成为一场运动，批评者则追溯它与优生学的渊源。另一些人为曾被排除在外的人争取未来：Sun Ra 早已实践、Mark Dery 于 1993 年命名的非洲未来主义，随后有 Africanfuturism（Nnedi Okorafor，2019）、原住民未来主义（Grace Dillon，2012）、奇卡纳未来主义、海湾未来主义与中华未来主义。2008 年以来，太阳朋克、希望朋克与进托邦试图让美好的未来重新可以想象。
+
 ### 先锋派未来主义与宇宙主义（1909–1939）
 
 意大利与俄国未来主义、构成主义、俄国宇宙主义，以及现代运动对“新”的信仰。
 
+#### Russian Cosmism — Boris Groys (ed.) (2018)
+- 类型: 书 · 出处: e-flux / MIT Press · 视角: 太空
+- 核心想法: Fedorov、Tsiolkovsky、生物宇宙主义者等人论永生、复活与太空的文选译本，附 Groys 导言。
+- 页面: https://openlibrary.org/works/OL20186628W
+
+#### Immortality for All: A Film Trilogy on Russian Cosmism — Anton Vidokle (2014)
+- 类型: 电影与剧集 · 出处: e-flux; shown at the Venice Biennale 2015 and elsewhere · 尚未与来源页面核对
+- 核心想法: 三部影片把宇宙主义文本带回当代艺术：《这就是宇宙》《共产主义革命由太阳引起》《人人永生与复活！》。
+
+#### The Russian Cosmists: The Esoteric Futurism of Nikolai Fedorov and His Followers — George M. Young (2012)
+- 类型: 书 · 出处: Oxford University Press
+- 核心想法: 第一部英文的俄罗斯宇宙主义史：从 Fedorov 经 Tsiolkovsky、Vernadsky、Chizhevsky 到后苏联的复兴。
+- 页面: https://openlibrary.org/works/OL16215611W
+
+#### The Struggle for Modernity: Nationalism, Futurism, and Fascism — Emilio Gentile (2003)
+- 类型: 书 · 出处: Praeger
+- 核心想法: 法西斯研究史家说明未来主义对“新”的崇拜如何滋养了民族主义与法西斯国家的“现代主义”神话。
+- 页面: https://openlibrary.org/works/OL2049518W
+
+#### Futurism and Politics: Between Anarchist Rebellion and Fascist Reaction, 1909–1944 — Günter Berghaus (1996)
+- 类型: 书 · 出处: Berghahn Books
+- 核心想法: 未来主义政治史：从无政府主义式反叛到 Marinetti 与墨索里尼及其政权的结盟。
+- 页面: https://openlibrary.org/works/OL2694818W
+
+#### The Futurist Moment: Avant-Garde, Avant Guerre, and the Language of Rupture — Marjorie Perloff (1986)
+- 类型: 书 · 出处: University of Chicago Press
+- 核心想法: 1914 年前艺术相信“断裂”的短暂时刻：未来主义、拼贴，以及作为文学体裁的宣言。
+- 页面: https://openlibrary.org/works/OL41964W
+
+#### La cucina futurista (The Futurist Cookbook) — Filippo Tommaso Marinetti, Fillìa (1932)
+- 类型: 书 · 出处: Sonzogno, Milan · 尚未与来源页面核对
+- 核心想法: 打倒意大利面：雕塑般的食物、香水与噪音组成的未来主义宴会，向意大利饮食习惯挑衅。
+
+#### Light Prop for an Electric Stage (Light-Space Modulator) — László Moholy-Nagy (1930)
+- 类型: 物件与装置 · 出处: kinetic sculpture; Harvard Art Museums · 尚未与来源页面核对
+- 核心想法: 由电机驱动的钢、玻璃与光的雕塑：包豪斯的机器成为产生新视觉的装置。
+
+#### Man with a Movie Camera (Человек с киноаппаратом) — Dziga Vertov (1929)
+- 类型: 电影与剧集 · 出处: VUFKU · 尚未与来源页面核对
+- 核心想法: 以“电影眼”看苏联城市的一天：摄影机是一只比人眼看得更好的机器之眼。
+
+#### Manifesto dell'aeropittura (Manifesto of Aeropainting) — Giacomo Balla, Benedetta, Fortunato Depero, Gerardo Dottori, Fillìa, Filippo Tommaso Marinetti, Enrico Prampolini, Mino Somenzi, Tato (1929)
+- 类型: 文章与报告 · 出处: Gazzetta del Popolo, 22 September 1929 · 尚未与来源页面核对
+- 核心想法: 从驾驶舱作画：以鸟瞰视角与飞机为晚期未来主义的题材，常服务于法西斯的航空宣传。
+- 注: 作为历史收录：意大利未来主义颂扬战争，Marinetti 与许多未来主义者加入并服务于法西斯主义。
+
+#### The Bedbug (Клоп) — Vladimir Mayakovsky (1929)
+- 类型: 小说 · 出处: Meyerhold Theatre, Moscow
+- 核心想法: 一个 1929 年被冻住的市侩在 1979 年的共产主义世界解冻，在那里他和他的臭虫一样稀奇。
+- 页面: https://openlibrary.org/works/OL2141393W
+
+#### Manifesto Antropófago (Cannibalist Manifesto) — Oswald de Andrade (1928)
+- 类型: 文章与报告 · 出处: Revista de Antropofagia 1, São Paulo · 视角: 去殖民与非西方 · 关键概念: 食人主义 · 尚未与来源页面核对
+- 核心想法: “图皮还是不图皮”：巴西文化应吞食欧洲现代主义，再把它消化成自己的东西。
+
+#### Der Mensch als Industriepalast (Man as Industrial Palace) — Fritz Kahn (1926)
+- 类型: 文章与报告 · 出处: poster supplement to Das Leben des Menschen, Kosmos, Stuttgart · 视角: 身体与生物技术 · 尚未与来源页面核对
+- 核心想法: 把人体画成一座有传送带、配电盘与工人的工厂：机器时代的自我图像。
+
+#### Ballet mécanique — Fernand Léger, Dudley Murphy (1924)
+- 类型: 电影与剧集 · 出处: Paris · 尚未与来源页面核对
+- 核心想法: 活塞、厨具与女人的微笑剪成同一种机器节奏：机器时代的电影。
+
+#### Vers une architecture (Toward an Architecture) — Le Corbusier (1923)
+- 类型: 书 · 出处: Crès, Paris · 关键概念: 居住的机器
+- 核心想法: 远洋轮船、飞机与汽车是给建筑师的课：“住宅是居住的机器”。
+- 页面: https://openlibrary.org/works/OL8466544W
+
+#### Symphony of Factory Sirens — Arseny Avraamov (1922)
+- 类型: 音乐 · 出处: Baku, 7 November 1922 · 尚未与来源页面核对
+- 核心想法: 为整座城市而写的音乐会：在屋顶指挥轮船汽笛、工厂哨声、火炮与合唱，纪念革命周年。
+
+#### Triadisches Ballett (Triadic Ballet) — Oskar Schlemmer (1922)
+- 类型: 物件与装置 · 出处: Stuttgart; Bauhaus · 尚未与来源页面核对
+- 核心想法: 身着几何服装的舞者变成会动的人偶：包豪斯舞台上被形式改造的“艺术人形”。
+
+#### Actual No. 1: Hoja de vanguardia — Manuel Maples Arce (1921)
+- 类型: 期刊与系列 · 出处: broadsheet pasted on walls, Mexico City · 视角: 去殖民与非西方 · 尚未与来源页面核对
+- 核心想法: 贴在墨西哥城墙上的尖啸主义第一份宣言：电台、摩天楼与革命成为新墨西哥诗歌的材料。
+
+#### The Radio of the Future (Радио будущего) — Velimir Khlebnikov (1921)
+- 类型: 文章与报告 · 出处: written 1921 · 尚未与来源页面核对
+- 核心想法: 广播是“意识的中央之树”，向每个村庄传送课程、艺术与医疗：诗人想象的网络社会。
+
+#### Monument to the Third International (Tatlin's Tower) — Vladimir Tatlin (1920)
+- 类型: 物件与装置 · 出处: model, Petrograd and Moscow, 1920 · 尚未与来源页面核对
+- 核心想法: 一座倾斜的钢铁螺旋，计划高过埃菲尔铁塔，内设旋转的世界政府大厅；从未建成。
+
+#### Realistic Manifesto — Naum Gabo, Antoine Pevsner (1920)
+- 类型: 物件与装置 · 出处: poster for an open-air exhibition, Moscow · 尚未与来源页面核对
+- 核心想法: 艺术应在真实的空间与时间中由深度与运动构成，而非体量：构成主义的雕塑信条。
+
+#### Beat the Whites with the Red Wedge — El Lissitzky (1919)
+- 类型: 物件与装置 · 出处: lithograph poster, Vitebsk · 尚未与来源页面核对
+- 核心想法: 红色三角刺入白色圆形：用纯粹至上主义形式做的内战宣传画。
+
+#### Una donna con tre anime (A Woman with Three Souls) — Rosa Rosà (1918)
+- 类型: 小说 · 出处: Studio editoriale lombardo, Milan · 视角: 女性主义与酷儿 · 尚未与来源页面核对
+- 核心想法: 一位未来主义女作家的科幻中篇：一位家庭主妇被来自未来的女性灵魂附身。
+
+#### Black Square — Kazimir Malevich (1915)
+- 类型: 物件与装置 · 出处: 0,10 exhibition, Petrograd; Tretyakov Gallery · 关键概念: 至上主义 · 尚未与来源页面核对
+- 核心想法: 在“0,10”展上挂在圣像角的一块黑色方形：至上主义的“形式之零”，艺术的重新开始。
+
+#### Ricostruzione futurista dell'universo (Futurist Reconstruction of the Universe) — Giacomo Balla, Fortunato Depero (1915)
+- 类型: 文章与报告 · 出处: Milan, 11 March 1915 · 尚未与来源页面核对
+- 核心想法: 把未来主义扩展到玩具、服装与“造型综合体”：把整个环境重建为会动、会响、色彩缤纷的艺术。
+
+#### BLAST — Wyndham Lewis (ed.) (1914)
+- 类型: 期刊与系列 · 出处: John Lane, London · 尚未与来源页面核对
+- 核心想法: 旋涡派杂志，封面是刺眼的粉红：英国对未来主义的回应，用排版清单来“轰击”和“祝福”。
+
+#### Feminist Manifesto — Mina Loy (1914)
+- 类型: 文章与报告 · 出处: unpublished draft, 1914 (first printed 1982) · 视角: 女性主义与酷儿 · 尚未与来源页面核对
+- 核心想法: 写于 Loy 离开未来主义之后：女性须抛弃“贞洁”神话、夺回身体；直到 1982 年才出版。
+
+#### Manifesto of Futurist Architecture — Antonio Sant'Elia (1914)
+- 类型: 文章与报告 · 出处: Lacerba, Florence, 1 August 1914 · 尚未与来源页面核对
+- 核心想法: 房屋将比我们短命，每一代人都要建造自己的城市：Sant'Elia《新城市》图稿背后的宣言。
+
+#### Zang Tumb Tuuum — Filippo Tommaso Marinetti (1914)
+- 类型: 书 · 出处: Edizioni futuriste di Poesia, Milan · 尚未与来源页面核对
+- 核心想法: 以“自由文字”写 1912 年阿德里安堡围城：用排版和拟声模仿并颂扬炮火。
+- 注: 作为历史收录：意大利未来主义颂扬战争，Marinetti 与许多未来主义者加入并服务于法西斯主义。
+
+#### Fotodinamismo futurista (Futurist Photodynamism) — Anton Giulio Bragaglia (1913)
+- 类型: 书 · 出处: Nalato, Rome · 尚未与来源页面核对
+- 核心想法: 用长曝光拍摄动作轨迹，作为未来主义摄影；Boccioni 和运动很快就与之撇清关系。
+
+#### Intonarumori — Luigi Russolo, Ugo Piatti (1913)
+- 类型: 物件与装置 · 出处: noise-making instruments, Milan · 尚未与来源页面核对
+- 核心想法: 装有摇柄和喇叭、能发出轰鸣、噼啪与嘶嘶声的箱子：Russolo 用来在音乐会上演奏城市噪音的机器。
+
+#### L'arte dei rumori (The Art of Noises) — Luigi Russolo (1913)
+- 类型: 文章与报告 · 出处: letter-manifesto to Francesco Balilla Pratella, Milan · 关键概念: 噪音音乐 · 尚未与来源页面核对
+- 核心想法: 现代人的耳朵需要引擎与人群的噪音：主张以噪音作曲的宣言，也是噪音音乐的奠基文本。
+
+#### Rayonism — Mikhail Larionov, Natalia Goncharova (1913)
+- 类型: 物件与装置 · 出处: manifesto and paintings, Moscow · 尚未与来源页面核对
+- 核心想法: Larionov 与 Goncharova 对未来主义的俄国式回应：描绘物体放射出的光线。
+
+#### Unique Forms of Continuity in Space — Umberto Boccioni (1913)
+- 类型: 物件与装置 · 出处: bronze (cast 1931); MoMA, Tate, the Met and others · 尚未与来源页面核对
+- 核心想法: 一个大步前行的人形被自身的速度撕成火焰般的面：未来主义关于机器时代重塑身体的标志。
+
 #### Victory over the Sun — Aleksei Kruchenykh, Mikhail Matyushin, Kazimir Malevich (1913)
 - 类型: 物件与装置 · 出处: Luna Park, St Petersburg
-- 核心想法: 一出俘获太阳的未来主义歌剧；Malevich 的布景预示了《黑方块》。
+- 核心想法: 一出用“超理性语言”写的未来主义歌剧，大力士俘获了太阳；Malevich 的布景预示了《黑方块》。
 - 页面: https://en.wikipedia.org/wiki/Victory_over_the_Sun
 
 #### A Slap in the Face of Public Taste — David Burliuk, Aleksei Kruchenykh, Vladimir Mayakovsky, Velimir Khlebnikov (1912)
-- 类型: 文章与报告 · 出处: Moscow
-- 核心想法: 俄国立体未来主义宣言：把普希金从现代性之船上扔下去。
-- 页面: https://en.wikipedia.org/wiki/Russian_Futurism
+- 类型: 文章与报告 · 出处: Moscow · 尚未与来源页面核对
+- 核心想法: 俄国立体未来主义宣言：把普希金、陀思妥耶夫斯基、托尔斯泰从现代性的轮船上扔下去。
+
+#### Dynamism of a Dog on a Leash — Giacomo Balla (1912)
+- 类型: 物件与装置 · 出处: oil on canvas; Buffalo AKG Art Museum · 尚未与来源页面核对
+- 核心想法: 腊肠狗的腿、牵绳与女士裙摆被画成一片重影：像连续摄影那样描绘运动。
+
+#### Manifeste de la femme futuriste (Manifesto of the Futurist Woman) — Valentine de Saint-Point (1912)
+- 类型: 文章与报告 · 出处: Paris, 25 March 1912 · 视角: 女性主义与酷儿 · 尚未与来源页面核对
+- 核心想法: 回应 Marinetti 的“蔑视女性”：女性也应好战、凭本能而非多愁善感；第一份由女性写的未来主义宣言。
+
+#### Manifesto of the Futurist Painters — Umberto Boccioni, Carlo Carrà, Luigi Russolo, Giacomo Balla, Gino Severini (1910)
+- 类型: 文章与报告 · 出处: Poesia, Milan · 尚未与来源页面核对
+- 核心想法: 五位画家把 Marinetti 的纲领带进绘画：描绘现代生活的动态，因为奔马有二十条腿，而不是四条。
+- 注: 作为历史收录：意大利未来主义颂扬战争，Marinetti 与许多未来主义者加入并服务于法西斯主义。
+
+#### The City Rises — Umberto Boccioni (1910)
+- 类型: 物件与装置 · 出处: oil on canvas; Museum of Modern Art, New York · 尚未与来源页面核对
+- 核心想法: 工人与一匹巨大的红马奋力托起一座现代城市：Boccioni 第一幅重要的未来主义画作，画的是劳动与能量。
+
+#### Mafarka le futuriste (Mafarka the Futurist) — Filippo Tommaso Marinetti (1909)
+- 类型: 小说 · 出处: Sansot, Paris
+- 核心想法: Marinetti 的“非洲小说”：一位武士国王不经女人生出一个有翼的机械儿子；曾在意大利因淫秽受审。
+- 注: 作为历史收录：意大利未来主义颂扬战争，Marinetti 与许多未来主义者加入并服务于法西斯主义。
+- 页面: https://openlibrary.org/works/OL47186213W
 
 #### The Founding and Manifesto of Futurism — Filippo Tommaso Marinetti (1909)
-- 类型: 文章与报告 · 出处: Le Figaro, 20 February 1909
+- 类型: 文章与报告 · 出处: Le Figaro, 20 February 1909 · 关键概念: 未来主义
 - 核心想法: 在《费加罗报》头版歌颂速度、机器与战争：为“未来主义”命名的宣言。
+- 内容: Marinetti 的十一条宣言赞美速度、赛车、工厂与“战争，世界唯一的卫生学”，并号召焚毁博物馆和图书馆。它登上巴黎《费加罗报》头版，使“未来主义”成为一切想与过去决裂的运动的招牌。
 - 注: 作为历史收录；其对战争的颂扬和对女性的蔑视后来汇入意大利法西斯主义。
 - 页面: https://en.wikipedia.org/wiki/Manifesto_of_Futurism
 
-#### The Philosophy of the Common Task — Nikolai Fedorov (1906)
-- 类型: 书 · 出处: posthumous, Verny
-- 核心想法: 俄罗斯宇宙主义的奠基文本：人类的共同事业是复活死者、移居宇宙。
+#### The Philosophy of the Common Task (Философия общего дела) — Nikolai Fedorov (1906)
+- 类型: 书 · 出处: posthumous, Verny · 关键概念: 俄罗斯宇宙主义
+- 核心想法: 俄罗斯宇宙主义的奠基文本：人类的共同事业是驾驭自然、复活死者、移居宇宙。
 - 页面: https://en.wikipedia.org/wiki/Nikolai_Fyodorov_(philosopher)
+
+#### The Exploration of Cosmic Space by Means of Reaction Devices (Исследование мировых пространств реактивными приборами) — Konstantin Tsiolkovsky (1903)
+- 类型: 文章与报告 · 出处: Nauchnoye Obozreniye, May 1903 · 视角: 太空 · 尚未与来源页面核对
+- 核心想法: 火箭方程与液体燃料火箭是离开地球之路，出自一位读过 Fedorov 的外省中学教师。
 
 ### 太空时代、复古未来主义与各种“朋克”
 
@@ -11747,7 +13186,7 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 - 核心想法: 史密森尼博物馆关于美国“过去的未来”的图录：住宅、城市、交通、武器。
 - 页面: https://openlibrary.org/works/OL2986146W
 
-#### En L'An 2000 (France in the Year 2000) — Jean-Marc Côté, Villemard and others (1910)
+#### En L'An 2000 (France in the Year 2000) — Jean-Marc Côté, Villemard and others (1900)
 - 类型: 物件与装置 · 出处: cigarette cards and postcards, 1899–1910
 - 核心想法: 法国画片想象 2000 年：会飞的消防员、用耳机上课、机器人理发师。
 - 页面: https://en.wikipedia.org/wiki/En_L%27An_2000
@@ -11793,8 +13232,9 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 - 页面: https://brittlepaper.com/2020/10/brittle-paper-presents-africanfuturism-anthology-featuring-nnedi-okorafor-tl-huchu-dilman-dila-rafeeat-aliyu-tlotlo-tsamaase-mame-bougouma-diene-mazi-nwonwu-and-derek-lubangakene/
 
 #### Black Is King — Beyoncé (director and writer), with Emmanuel Adjei, Blitz Bazawule et al. (2020)
-- 类型: 电影与剧集 · 出处: Parkwood Entertainment / Disney+ · 视角: 黑人未来 · 尚未与来源页面核对
+- 类型: 电影与剧集 · 出处: Parkwood Entertainment / Disney+ · 视角: 黑人未来
 - 核心想法: 一部视觉专辑，以非洲与离散群体的服饰、仪式和宇宙观重述《狮子王》，台前幕后都有非洲艺术家。
+- 视频: https://www.youtube.com/watch?v=69MO7yU0d70
 
 #### Ring Shout — P. Djèlí Clark (2020)
 - 类型: 小说 · 出处: Tor.com Publishing · 视角: 黑人未来
@@ -11863,9 +13303,8 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 - 页面: https://www.ted.com/talks/wanuri_kahiu_fun_fierce_and_fantastical_african_art
 
 #### Kindred: A Graphic Novel Adaptation — Octavia E. Butler, Damian Duffy, John Jennings (2017)
-- 类型: 小说 · 出处: Abrams ComicArts · 视角: 黑人未来
+- 类型: 小说 · 出处: Abrams ComicArts · 视角: 黑人未来 · 尚未与来源页面核对
 - 核心想法: Duffy 与 Jennings 改编的 Butler 奴隶制时间旅行小说，这部畅销漫画让《亲缘》走向新一代读者。
-- 页面: https://openlibrary.org/works/OL35616W
 
 #### There Are Black People in the Future — Alisha B. Wormsley (2017)
 - 类型: 项目 · 出处: billboard, East Liberty, Pittsburgh · 模式: 分享 · 视角: 黑人未来, 城市与建筑
@@ -11939,11 +13378,6 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 #### Afronauts — Frances Bodomo (2014)
 - 类型: 电影与剧集 · 出处: short film, Sundance Film Festival · 视角: 黑人未来, 太空 · 尚未与来源页面核对
 - 核心想法: 1969 年 7 月 16 日，一群赞比亚流亡者想抢在美国之前登月：一部取材于 Nkoloso 太空计划的黑白短片。
-
-#### Black Quantum Futurism — Camae Ayewa (Moor Mother), Rasheedah Phillips (2014)
-- 类型: 项目 · 出处: Philadelphia · 视角: 黑人未来
-- 核心想法: 一个艺术团体，把量子物理与非洲离散群体的时间观交织起来，夺回未来。
-- 页面: https://www.blackquantumfuturism.com/
 
 #### Conversations with Bina48 — Stephanie Dinkins (2014)
 - 类型: 项目 · 出处: artist's project · 视角: 黑人未来, 人工智能
@@ -12106,9 +13540,8 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 - 视频: https://www.youtube.com/watch?v=IX2xCacYaPg
 
 #### Black Panther (T'Challa) — Stan Lee, Jack Kirby (1966)
-- 类型: 小说 · 出处: Fantastic Four #52, Marvel Comics · 视角: 黑人未来
+- 类型: 小说 · 出处: Fantastic Four #52, Marvel Comics · 视角: 黑人未来 · 尚未与来源页面核对
 - 核心想法: 美国主流漫画中的第一位黑人超级英雄，瓦坎达国王；那个隐秘的非洲国度比西方更先进。
-- 页面: https://openlibrary.org/works/OL26602265W
 
 #### Invisible Man — Ralph Ellison (1952)
 - 类型: 小说 · 出处: Random House · 视角: 黑人未来
@@ -12121,9 +13554,8 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 - 页面: https://openlibrary.org/works/OL9296200W
 
 #### The Comet — W. E. B. Du Bois (1920)
-- 类型: 小说 · 出处: Darkwater: Voices from Within the Veil, Harcourt, Brace and Howe · 视角: 黑人未来
+- 类型: 小说 · 出处: Darkwater: Voices from Within the Veil, Harcourt, Brace and Howe · 视角: 黑人未来 · 尚未与来源页面核对
 - 核心想法: 彗星毒气杀死了整个纽约，只剩一位黑人信差和一位富家白人女子；两人瞥见了没有肤色界线的世界，直到救援到来。
-- 页面: https://openlibrary.org/works/OL15181745W
 
 #### Of One Blood; or, The Hidden Self — Pauline E. Hopkins (1902)
 - 类型: 小说 · 出处: The Colored American Magazine (1902–03) · 视角: 黑人未来 · 尚未与来源页面核对
@@ -12138,51 +13570,54 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 原住民作为未来的作者：小说、艺术、游戏、AI 协议与关于“未来性”的理论。
 
 #### Future Imaginaries: Indigenous Art, Fashion, Technology — Autry Museum of the American West (2024)
-- 类型: 展览、博物馆与博览会 · 出处: Autry Museum of the American West, Los Angeles · 视角: 原住民 · 尚未与来源页面核对
+- 类型: 展览、博物馆与博览会 · 出处: Autry Museum of the American West, Los Angeles · 视角: 原住民
 - 核心想法: 回顾 1990 年代以来的原住民未来主义，从 Ryan Singer 的星战画作到 Virgil Ortiz。
 - 页面: https://theautry.org/exhibitions/future-imaginaries
 
 #### Ladhamba Tayem: Future Continuous — Subash Thebe Limbu (2023)
-- 类型: 项目 · 出处: artist's project · 视角: 原住民 · 关键概念: Adivasi 未来主义 · 尚未与来源页面核对
+- 类型: 项目 · 出处: artist's project · 视角: 原住民 · 关键概念: Adivasi 未来主义
 - 核心想法: 林布族（Yakthung）艺术家的 Adivasi 未来主义：以影像与声音呈现喜马拉雅原住民的未来。
 - 页面: https://subashthebelimbu.com/16215-2
 
 #### ReVOlt 1680/2180: Sirens & Sikas — Virgil Ortiz (2023)
-- 类型: 展览、博物馆与博览会 · 出处: Autry Museum of the American West, Los Angeles · 视角: 原住民 · 尚未与来源页面核对
+- 类型: 展览、博物馆与博览会 · 出处: Autry Museum of the American West, Los Angeles · 视角: 原住民
 - 核心想法: Ortiz 的科幻史诗：1680 年普韦布洛起义在 2180 年重演，以 Cochiti 陶塑、服装与装置呈现。
 - 页面: https://theautry.org/exhibitions/revolt
 
 #### Buffalo Is the New Buffalo — Chelsea Vowel (2022)
-- 类型: 小说 · 出处: Arsenal Pulp Press · 视角: 原住民 · 关键概念: 梅蒂未来主义 · 尚未与来源页面核对
+- 类型: 小说 · 出处: Arsenal Pulp Press · 视角: 原住民 · 关键概念: 梅蒂未来主义
 - 核心想法: 以短篇书写的梅蒂人未来主义：有人化身野牛，有女孩与狼人同行；弯曲历史去想象主权。
 - 页面: https://arsenalpulp.com/Books/B/Buffalo-Is-the-New-Buffalo
 
 #### Futuro ancestral (Ancestral Future) — Ailton Krenak (2022)
-- 类型: 书 · 出处: Companhia das Letras, São Paulo · 视角: 原住民, 气候与生态 · 关键概念: 祖先的未来 · 尚未与来源页面核对
+- 类型: 书 · 出处: Companhia das Letras, São Paulo · 视角: 原住民, 气候与生态 · 关键概念: 祖先的未来
 - 核心想法: 未来是祖先的：河流、森林与逝者早已在那里；Krenak 请城市向原住民的共处之道学习。
+- 页面: https://openlibrary.org/works/OL43180158W
 
 #### This All Come Back Now: An Anthology of First Nations Speculative Fiction — Mykaela Saunders (ed.) (2022)
-- 类型: 小说 · 出处: University of Queensland Press · 视角: 原住民 · 尚未与来源页面核对
+- 类型: 小说 · 出处: University of Queensland Press · 视角: 原住民
 - 核心想法: 第一部澳大利亚原住民与托雷斯海峡岛民的推想小说选集，作者包括 Alexis Wright。
 - 页面: https://www.uqp.com.au/books/this-all-come-back-now
 
 #### Coyote & Crow — Connor Alexander (2021)
-- 类型: 游戏 · 出处: Coyote & Crow LLC · 视角: 原住民, 游戏与玩 · 尚未与来源页面核对
+- 类型: 游戏 · 出处: Coyote & Crow LLC · 视角: 原住民, 游戏与玩
 - 核心想法: 一款桌面角色扮演游戏，设定在从未被殖民的北美，由原住民创作者撰写与绘制。
 - 页面: https://coyoteandcrow.net/
 
 #### Night Raiders — Danis Goulet (2021)
-- 类型: 电影与剧集 · 出处: Alcina Pictures / Elevation Pictures · 视角: 原住民 · 尚未与来源页面核对
+- 类型: 电影与剧集 · 出处: Alcina Pictures / Elevation Pictures · 视角: 原住民
 - 核心想法: 2043 年被占领的北美，国家把孩子抓进学院；一位克里族母亲加入原住民抵抗组织去救女儿。
+- 视频: https://www.youtube.com/watch?v=jijeDvc4aG4
 
 #### The Red Deal: Indigenous Action to Save Our Earth — The Red Nation (2021)
-- 类型: 书 · 出处: Common Notions · 视角: 原住民, 气候与生态, 政策与政府 · 尚未与来源页面核对
+- 类型: 书 · 出处: Common Notions · 视角: 原住民, 气候与生态, 政策与政府
 - 核心想法: 原住民对“绿色新政”的回答：归还土地、去碳与去殖民作为同一个未来纲领。
 - 页面: https://www.commonnotions.org/buy/the-red-deal-indigenous
 
 #### Elatsoe — Darcie Little Badger (2020)
-- 类型: 小说 · 出处: Levine Querido · 视角: 原住民 · 尚未与来源页面核对
+- 类型: 小说 · 出处: Levine Querido · 视角: 原住民
 - 核心想法: 一位能唤起动物亡灵的 Lipan Apache 女孩，在怪物与魔法塑造的美国侦破表哥的命案。
+- 页面: https://openlibrary.org/works/OL20744438W
 
 #### Indigenous Protocol and Artificial Intelligence Position Paper — Jason Edward Lewis (ed.) et al. (2020)
 - 类型: 法律与政策 · 出处: Indigenous Protocol and AI Working Group / CIFAR · 视角: 原住民, 人工智能
@@ -12196,39 +13631,43 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 - 页面: https://openlibrary.org/works/OL30655278W
 
 #### Noopiming: The Cure for White Ladies — Leanne Betasamosake Simpson (2020)
-- 类型: 小说 · 出处: House of Anansi Press · 视角: 原住民, 气候与生态 · 尚未与来源页面核对
+- 类型: 小说 · 出处: House of Anansi Press · 视角: 原住民, 气候与生态
 - 核心想法: 一位 Nishnaabeg 女子走进丛林疗愈，得到精灵、植物与动物的相助：一部拒绝定居者形式的小说。
+- 页面: https://openlibrary.org/works/OL24210990W
 
 #### Umurangi Generation — Naphtali Faulkner (Origame Digital) (2020)
-- 类型: 游戏 · 出处: Playism · 视角: 原住民, 游戏与玩, 气候与生态 · 尚未与来源页面核对
+- 类型: 游戏 · 出处: Playism · 视角: 原住民, 游戏与玩, 气候与生态
 - 核心想法: 一款摄影游戏，背景是外星威胁下当局视而不见的未来陶朗加：一位毛利开发者做的世界末日游戏。
+- 视频: https://www.youtube.com/watch?v=zohIED-6pqw
 - 页面: https://www.umurangigeneration.com/
 
 #### Blood Quantum — Jeff Barnaby (2019)
-- 类型: 电影与剧集 · 出处: Prospector Films / Shudder · 视角: 原住民 · 尚未与来源页面核对
+- 类型: 电影与剧集 · 出处: Prospector Films / Shudder · 视角: 原住民
 - 核心想法: 僵尸爆发，只有保留地的 Mi'gmaq 人免疫；死者来袭，定居者想要进来。
+- 视频: https://www.youtube.com/watch?v=Lvt-KHsOd0M
 
 #### Ideias para adiar o fim do mundo (Ideas to Postpone the End of the World) — Ailton Krenak (2019)
-- 类型: 书 · 出处: Companhia das Letras, São Paulo · 视角: 原住民, 气候与生态, 去殖民与非西方 · 尚未与来源页面核对
+- 类型: 书 · 出处: Companhia das Letras, São Paulo · 视角: 原住民, 气候与生态, 去殖民与非西方
 - 核心想法: Krenak 的讲演：“人类”是一个把河流、山与森林排除在外的俱乐部；要推迟末日，就多讲些故事。
+- 页面: https://openlibrary.org/works/OL22004806W
 
 #### Spiral to the Stars: Mvskoke Tools of Futurity — Laura Harjo (2019)
-- 类型: 书 · 出处: University of Arizona Press · 模式: 演绎 · 视角: 原住民 · 关键概念: 原住民未来性 · 尚未与来源页面核对
+- 类型: 书 · 出处: University of Arizona Press · 模式: 演绎 · 视角: 原住民 · 关键概念: 原住民未来性
 - 核心想法: 把 Mvskoke 社区知识当作通向未来性的工具：让社区此刻就践行其所愿之未来的种种做法。
 - 页面: https://uapress.arizona.edu/book/spiral-to-the-stars
 
 #### When Rivers Were Trails — Elizabeth LaPensée (lead designer), Michigan State University Games for Entertainment and Learning Lab (2019)
-- 类型: 游戏 · 出处: Indian Land Tenure Foundation · 视角: 原住民, 游戏与玩 · 尚未与来源页面核对
+- 类型: 游戏 · 出处: Indian Land Tenure Foundation · 视角: 原住民, 游戏与玩
 - 核心想法: 1890 年代被迫迁往加州的 Anishinaabe 旅人：从另一方回应《俄勒冈之路》，由多位原住民作者共同书写。
 - 页面: https://indianlandtenure.itch.io/when-rivers-were-trails
 
 #### Biidaaban: First Light — Lisa Jackson (2018)
-- 类型: 项目 · 出处: National Film Board of Canada (VR) · 模式: 想象 · 视角: 原住民, 城市与建筑 · 尚未与来源页面核对
+- 类型: 项目 · 出处: National Film Board of Canada (VR) · 模式: 想象 · 视角: 原住民, 城市与建筑
 - 核心想法: 一场 VR 漫步：未来的多伦多草木丛生、一片寂静，原住民语言重新在这片土地上被说起。
 - 页面: https://collection.nfb.ca/interactive/biidaaban_first_light/
 
 #### Future Ancestral Technologies — Cannupa Hanska Luger (2018)
-- 类型: 项目 · 出处: ongoing project · 视角: 原住民 · 关键概念: 未来祖传技术 · 尚未与来源页面核对
+- 类型: 项目 · 出处: ongoing project · 视角: 原住民 · 关键概念: 未来祖传技术
 - 核心想法: 以雕塑、影像与表演想象崩塌之后的未来：原住民随身带着祖传的技术生活。
 - 页面: https://www.cannupahanska.com/fat
 
@@ -12244,21 +13683,22 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 - 页面: https://jods.mitpress.mit.edu/pub/lewis-arista-pechawis-kite
 
 #### Moon of the Crusted Snow — Waubgeshig Rice (2018)
-- 类型: 小说 · 出处: ECW Press · 视角: 原住民 · 尚未与来源页面核对
+- 类型: 小说 · 出处: ECW Press · 视角: 原住民
 - 核心想法: 南方断电之后，一个北方 Anishinaabe 社区靠自己熬过寒冬：末日是它早已经历过的事。
+- 页面: https://openlibrary.org/works/OL19762884W
 
 #### Why Indigenous Literatures Matter — Daniel Heath Justice (2018)
-- 类型: 书 · 出处: Wilfrid Laurier University Press · 视角: 原住民 · 关键概念: 奇迹之作 · 尚未与来源页面核对
+- 类型: 书 · 出处: Wilfrid Laurier University Press · 视角: 原住民 · 关键概念: 奇迹之作
 - 核心想法: 一位切罗基学者谈原住民故事的作用，包括“奇迹之作”：以推想写作对抗殖民现实主义，另作想象。
 - 页面: https://www.wlupress.wlu.ca/Books/W/Why-Indigenous-Literatures-Matter
 
 #### As We Have Always Done: Indigenous Freedom through Radical Resistance — Leanne Betasamosake Simpson (2017)
-- 类型: 书 · 出处: University of Minnesota Press · 视角: 原住民, 去殖民与非西方 · 关键概念: 原住民复兴 · 尚未与来源页面核对
+- 类型: 书 · 出处: University of Minnesota Press · 视角: 原住民, 去殖民与非西方 · 关键概念: 原住民复兴
 - 核心想法: Nishnaabeg 的复兴：以土地实践与“扎根的规范性”构建自由，而非寻求定居者国家的承认。
 - 页面: https://www.upress.umn.edu/9781517903879/as-we-have-always-done/
 
 #### Beyond Settler Time: Temporal Sovereignty and Indigenous Self-Determination — Mark Rifkin (2017)
-- 类型: 书 · 出处: Duke University Press · 视角: 原住民, 去殖民与非西方 · 关键概念: 时间主权 · 尚未与来源页面核对
+- 类型: 书 · 出处: Duke University Press · 视角: 原住民, 去殖民与非西方 · 关键概念: 时间主权
 - 核心想法: 定居者的时间把原住民描绘为落后或正在消失；Rifkin 主张“时间主权”，即原住民自己的时间存在方式。
 - 页面: https://www.dukeupress.edu/beyond-settler-time
 
@@ -12268,8 +13708,9 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 - 论文: https://doi.org/10.5250/studamerindilite.29.1.0139 (Studies in American Indian Literatures 29(1)) doi:10.5250/studamerindilite.29.1.0139
 
 #### Future Home of the Living God — Louise Erdrich (2017)
-- 类型: 小说 · 出处: Harper · 视角: 原住民, 女性主义与酷儿 · 尚未与来源页面核对
+- 类型: 小说 · 出处: Harper · 视角: 原住民, 女性主义与酷儿
 - 核心想法: 进化似乎开始倒退，孕妇被围捕；一位被领养的奥吉布瓦女子给腹中的孩子写信。
+- 页面: https://openlibrary.org/works/OL19324029W
 
 #### Our Ancestors' Dystopia Now: Indigenous Conservation and the Anthropocene — Kyle Powys Whyte (2017)
 - 类型: 论文 · 状态: 同行评审 · 出处: Routledge Companion to the Environmental Humanities · 视角: 原住民, 气候与生态
@@ -12282,25 +13723,27 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 - 论文: https://doi.org/10.1215/00382876-3749603 (South Atlantic Quarterly 116(1)) doi:10.1215/00382876-3749603
 
 #### She Falls for Ages — Skawennati (2017)
-- 类型: 项目 · 出处: machinima, Aboriginal Territories in Cyberspace · 视角: 原住民, 太空 · 尚未与来源页面核对
+- 类型: 项目 · 出处: machinima, Aboriginal Territories in Cyberspace · 视角: 原住民, 太空
 - 核心想法: 以科幻重述 Haudenosaunee 的天空女创世故事，天界成了遥远的星球：在《第二人生》中制作的机器电影。
 - 页面: https://abtec.org/skawennati-legacy/SheFallsForAges/index.html
 
 #### Terra Nullius — Claire G. Coleman (2017)
-- 类型: 小说 · 出处: Hachette Australia · 视角: 原住民, 去殖民与非西方 · 尚未与来源页面核对
+- 类型: 小说 · 出处: Hachette Australia · 视角: 原住民, 去殖民与非西方
 - 核心想法: 一个关于澳大利亚定居者与原住民的故事，写到一半翻转为另一回事：让读者重新感受殖民。
+- 页面: https://openlibrary.org/works/OL19755225W
 
 #### The Marrow Thieves — Cherie Dimaline (2017)
-- 类型: 小说 · 出处: Cormorant Books / DCB · 视角: 原住民, 气候与生态 · 尚未与来源页面核对
+- 类型: 小说 · 出处: Cormorant Books / DCB · 视角: 原住民, 气候与生态
 - 核心想法: 气候崩坏的加拿大，失去做梦能力的定居者猎捕原住民，只为他们骨髓里的梦。
+- 页面: https://openlibrary.org/works/OL19662791W
 
 #### Three Thousand — Asinnajaq (2017)
-- 类型: 电影与剧集 · 出处: National Film Board of Canada · 视角: 原住民 · 尚未与来源页面核对
+- 类型: 电影与剧集 · 出处: National Film Board of Canada · 视角: 原住民
 - 核心想法: 一位因纽特艺术家重新剪辑 NFB 档案中关于因纽特人的影像，化为北极光亮的动画未来。
 - 页面: https://www.nfb.ca/film/three-thousand/
 
 #### Thunderbird Strike — Elizabeth LaPensée (2017)
-- 类型: 游戏 · 出处: game, PC and mobile · 视角: 原住民, 游戏与玩, 气候与生态 · 尚未与来源页面核对
+- 类型: 游戏 · 出处: game, PC and mobile · 视角: 原住民, 游戏与玩, 气候与生态
 - 核心想法: 扮演雷鸟在五大湖区摧毁石油管道：一款遭输油管支持者试图禁止的抗议游戏。
 - 页面: https://www.elizabethlapensee.com/thunderbird-strike/
 
@@ -12314,29 +13757,32 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 - 论文: https://doi.org/10.1386/public.27.54.36_1 (Public 27(54)) doi:10.1386/public.27.54.36_1
 
 #### Cleverman — Ryan Griffen (creator) (2016)
-- 类型: 电影与剧集 · 出处: ABC TV / SundanceTV · 视角: 原住民 · 尚未与来源页面核对
+- 类型: 电影与剧集 · 出处: ABC TV / SundanceTV · 视角: 原住民
 - 核心想法: 电视剧：原住民故事里的古老生灵“毛人”被围进隔离区；一个不情愿的年轻人继承了 Cleverman 的力量。
+- 视频: https://www.youtube.com/watch?v=xpMrzFHPnoI
 
 #### Take Us to Your Chief and Other Stories — Drew Hayden Taylor (2016)
-- 类型: 小说 · 出处: Douglas & McIntyre · 视角: 原住民 · 尚未与来源页面核对
+- 类型: 小说 · 出处: Douglas & McIntyre · 视角: 原住民
 - 核心想法: 经典科幻情节——第一次接触、时间旅行、世界末日——被放进 Anishinaabe 小社区，带着幽默重讲。
+- 页面: https://openlibrary.org/works/OL20053878W
 
 #### Wutharr, Saltwater Dreams — Karrabing Film Collective (2016)
-- 类型: 电影与剧集 · 出处: Karrabing Film Collective · 视角: 原住民 · 尚未与来源页面核对
+- 类型: 电影与剧集 · 出处: Karrabing Film Collective · 视角: 原住民
 - 核心想法: 一条船抛锚，一家人争论该怪祖灵、基督教祷告还是修理工的失误：即兴演出的定居者法律下的原住民生活。
 - 页面: https://karrabing.info/karrabing-film-collective
 
 #### Moonshot: The Indigenous Comics Collection — Hope Nicholson (ed.) (2015)
-- 类型: 小说 · 出处: AH Comics · 视角: 原住民 · 尚未与来源页面核对
+- 类型: 小说 · 出处: AH Comics · 视角: 原住民
 - 核心想法: 来自北美各地的原住民作者与画家用漫画讲述英雄故事，既有传统的，也有未来的。
+- 页面: https://openlibrary.org/works/OL21900492W
 
 #### The Space NDN's Star Map — Lou Cornum (2015)
-- 类型: 文章与报告 · 出处: The New Inquiry, 26 January 2015 · 视角: 原住民, 太空 · 尚未与来源页面核对
+- 类型: 文章与报告 · 出处: The New Inquiry, 26 January 2015 · 视角: 原住民, 太空
 - 核心想法: 一位 Diné 作者谈太空中的原住民：原住民未来主义是拒绝定居者的边疆，而不是把边疆延伸到星空。
 - 页面: https://thenewinquiry.com/the-space-ndns-star-map/
 
 #### We Live in the Future. Come Join Us. — Bryan Kamaoli Kuwada (2015)
-- 类型: 文章与报告 · 出处: Ke Kaupu Hehi Ale (blog), 3 April 2015 · 视角: 原住民 · 尚未与来源页面核对
+- 类型: 文章与报告 · 出处: Ke Kaupu Hehi Ale (blog), 3 April 2015 · 视角: 原住民
 - 核心想法: 写于茂纳基亚抗议期间：夏威夷原住民并未困在过去，他们已活在未来，并邀请定居者加入。
 - 页面: https://hehiale.com/2015/04/03/we-live-in-the-future-come-join-us/
 
@@ -12346,8 +13792,9 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 - 论文: https://doi.org/10.1111/var.12046 (Visual Anthropology Review 30(2)) doi:10.1111/var.12046
 
 #### Heat and Light — Ellen van Neerven (2014)
-- 类型: 小说 · 出处: University of Queensland Press · 视角: 原住民, 女性主义与酷儿 · 尚未与来源页面核对
+- 类型: 小说 · 出处: University of Queensland Press · 视角: 原住民, 女性主义与酷儿
 - 核心想法: 一组相连的故事，中段《水》想象近未来：建造陆桥时，植物人从海中出现。
+- 页面: https://openlibrary.org/works/OL21800013W
 
 #### Initiative for Indigenous Futures — Jason Edward Lewis, Skawennati (Aboriginal Territories in Cyberspace) (2014)
 - 类型: 项目 · 出处: Concordia University · 模式: 想象, 分享 · 视角: 原住民
@@ -12355,16 +13802,18 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 - 页面: https://indigenousfutures.net/
 
 #### Never Alone (Kisima Inŋitchuŋa) — Upper One Games, E-Line Media, with the Cook Inlet Tribal Council (2014)
-- 类型: 游戏 · 出处: Upper One Games · 视角: 原住民, 游戏与玩 · 尚未与来源页面核对
+- 类型: 游戏 · 出处: Upper One Games · 视角: 原住民, 游戏与玩
 - 核心想法: 与 Iñupiat 长者和讲述者合作制作的解谜游戏：一个女孩和一只北极狐穿越以 Iñupiaq 语讲述的暴风雪。
+- 视频: https://www.youtube.com/watch?v=lM_80zVzwpI
 - 页面: https://www.neveralonegame.com/
 
 #### The Back of the Turtle — Thomas King (2014)
-- 类型: 小说 · 出处: HarperCollins Canada · 视角: 原住民, 气候与生态 · 尚未与来源页面核对
+- 类型: 小说 · 出处: HarperCollins Canada · 视角: 原住民, 气候与生态
 - 核心想法: 一位科学家回到被他公司的落叶剂毁掉的原住民社区：以 King 冷面幽默讲述的生态末日。
+- 页面: https://openlibrary.org/works/OL20336384W
 
 #### Braiding Sweetgrass: Indigenous Wisdom, Scientific Knowledge and the Teachings of Plants — Robin Wall Kimmerer (2013)
-- 类型: 书 · 出处: Milkweed Editions · 视角: 原住民, 气候与生态 · 尚未与来源页面核对
+- 类型: 书 · 出处: Milkweed Editions · 视角: 原住民, 气候与生态
 - 核心想法: 一位波塔瓦托米植物学家把科学与原住民知识编织成与植物互惠的伦理，为一个感恩的未来。
 - 页面: https://milkweed.org/book/braiding-sweetgrass
 
@@ -12374,32 +13823,35 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 - 论文: https://doi.org/10.63997/jct.v29i1.411 (Journal of Curriculum Theorizing 29(1)) doi:10.63997/jct.v29i1.411
 
 #### The Swan Book — Alexis Wright (2013)
-- 类型: 小说 · 出处: Giramondo Publishing · 视角: 原住民, 气候与生态 · 尚未与来源页面核对
+- 类型: 小说 · 出处: Giramondo Publishing · 视角: 原住民, 气候与生态
 - 核心想法: 一个失语的原住民女孩住在被军方“干预”、污染的沼泽里的废船中；气候难民与黑天鹅在大陆上流徙。
 - 页面: https://giramondopublishing.com/books/the-swan-book/
 
 #### Decolonization Is Not a Metaphor — Eve Tuck, K. Wayne Yang (2012)
-- 类型: 论文 · 出处: Decolonization: Indigeneity, Education & Society 1(1) · 视角: 原住民, 去殖民与非西方 · 关键概念: 定居者未来性 · 尚未与来源页面核对
+- 类型: 论文 · 出处: Decolonization: Indigeneity, Education & Society 1(1) · 视角: 原住民, 去殖民与非西方 · 关键概念: 定居者未来性
 - 核心想法: 去殖民意味着归还土地，而不是改善学校的隐喻；定居者以种种“无辜之举”保障“定居者的未来性”。
 - 页面: https://jps.library.utoronto.ca/index.php/des/article/view/18630
 
 #### The Interrogation of Ashala Wolf — Ambelin Kwaymullina (2012)
-- 类型: 小说 · 出处: Walker Books Australia · 视角: 原住民, 气候与生态 · 尚未与来源页面核对
+- 类型: 小说 · 出处: Walker Books Australia · 视角: 原住民, 气候与生态
 - 核心想法: 生态“清算”之后的青少年科幻：拥有异能的孩子藏身森林，靠与土地的亲缘维系彼此。
+- 页面: https://openlibrary.org/works/OL20330390W
 
 #### Walking the Clouds: An Anthology of Indigenous Science Fiction — Grace L. Dillon (ed.) (2012)
 - 类型: 书 · 出处: University of Arizona Press · 视角: 原住民 · 关键概念: 原住民未来主义
 - 核心想法: Dillon 汇集原住民科幻，命名“原住民未来主义”，以 biskaabiiyang（回到我们自身）来读。
 - 内容: Grace L. Dillon 曾在 2003 年的一个会议小组中使用“原住民未来主义”一词，这部选集使之定型。她的导言把原住民科幻读作 biskaabiiyang，即 Anishinaabe 语中的“回到我们自身”：找回被殖民打断的认知方式，并把它带向未来。
-- 页面: https://openlibrary.org/works/OL16142291W
+- 页面: https://uapress.arizona.edu/book/walking-the-clouds
 
 #### Riding the Trail of Tears — Blake M. Hausman (2011)
-- 类型: 小说 · 出处: University of Nebraska Press · 视角: 原住民 · 尚未与来源页面核对
+- 类型: 小说 · 出处: University of Nebraska Press · 视角: 原住民
 - 核心想法: 一位切罗基导游在一个让游客“体验血泪之路”的虚拟现实主题公园工作，直到园中的角色开始反抗。
+- 页面: https://openlibrary.org/works/OL17538182W
 
 #### La chute du ciel (The Falling Sky: Words of a Yanomami Shaman) — Davi Kopenawa, Bruce Albert (2010)
-- 类型: 书 · 出处: Plon, Paris (English: Harvard University Press, 2013) · 视角: 原住民, 气候与生态 · 尚未与来源页面核对
+- 类型: 书 · 出处: Plon, Paris (English: Harvard University Press, 2013) · 视角: 原住民, 气候与生态
 - 核心想法: 一位亚诺马米萨满讲述生平与宇宙观，并警告“商品之民”终将让天空塌落。
+- 页面: https://openlibrary.org/works/OL19974181W
 
 #### TimeTraveller™ — Skawennati (2008)
 - 类型: 项目 · 出处: machinima series, Second Life · 视角: 原住民, 游戏与玩
@@ -12407,69 +13859,298 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 - 页面: https://www.timetravellertm.com/
 
 #### CyberPowWow — Skawennati and collaborators (1997)
-- 类型: 项目 · 出处: online gallery and chat space · 视角: 原住民, 人机交互研究 · 尚未与来源页面核对
+- 类型: 项目 · 出处: online gallery and chat space · 视角: 原住民, 人机交互研究
 - 核心想法: 一个线上画廊与图形聊天世界，原住民艺术家在此相聚、展出作品，意在网络空间中占有原住民的领地。
 - 页面: https://www.cyberpowwow.net/
 
 #### Manifest Manners: Postindian Warriors of Survivance — Gerald Vizenor (1994)
-- 类型: 书 · 出处: Wesleyan University Press · 视角: 原住民 · 关键概念: 幸存抵抗 · 尚未与来源页面核对
+- 类型: 书 · 出处: Wesleyan University Press · 视角: 原住民 · 关键概念: 幸存抵抗
 - 核心想法: Vizenor 提出“幸存抵抗”，对抗把原住民定格为消逝者或拟像的“昭昭礼仪”。
+- 页面: https://openlibrary.org/works/OL14849651W
 
 #### Almanac of the Dead — Leslie Marmon Silko (1991)
-- 类型: 小说 · 出处: Simon & Schuster · 视角: 原住民, 去殖民与非西方 · 尚未与来源页面核对
+- 类型: 小说 · 出处: Simon & Schuster · 视角: 原住民, 去殖民与非西方
 - 核心想法: 一部古老历书预言欧洲的一切终将从美洲消失；关于军队、预言与土地回归其人民的宏大小说。
+- 页面: https://openlibrary.org/works/OL7972955W
 
 #### Darkness in Saint Louis Bearheart — Gerald Vizenor (1978)
-- 类型: 小说 · 出处: Truck Press, Saint Paul (revised as Bearheart: The Heirship Chronicles, 1990) · 视角: 原住民 · 尚未与来源页面核对
+- 类型: 小说 · 出处: Truck Press, Saint Paul (revised as Bearheart: The Heirship Chronicles, 1990) · 视角: 原住民
 - 核心想法: 石油枯竭之后，一群混血朝圣者与小丑穿越崩塌中的美国：第一部美洲原住民科幻小说。
+- 页面: https://openlibrary.org/works/OL14849628W
 
 #### God Is Red: A Native View of Religion — Vine Deloria Jr. (1973)
-- 类型: 书 · 出处: Grosset & Dunlap · 视角: 原住民 · 尚未与来源页面核对
+- 类型: 书 · 出处: Grosset & Dunlap · 视角: 原住民
 - 核心想法: 西方宗教围绕时间组织，原住民宗教围绕地方：把原住民的未来扎根于土地的论证。
+- 页面: https://openlibrary.org/works/OL22150W
 
 ### 中华、海湾、拉美裔与其他未来主义
 
 中华未来主义与技术东方主义、海湾未来主义与阿拉伯未来主义、奇卡纳未来主义、民族未来主义与多元世界。
+
+#### The Future Is Disabled: Prophecies, Love Notes and Mourning Songs — Leah Lakshmi Piepzna-Samarasinha (2022)
+- 类型: 书 · 出处: Arsenal Pulp Press · 视角: 政策与政府, 气候与生态
+- 核心想法: 以残障正义穿越疫情与气候崩溃：残障者早已知道如何在未来中幸存。
+- 页面: https://openlibrary.org/works/OL27073992W
+
+#### Sinofuturism(s) — Virginia L. Conn, Gabriele de Seta (2021)
+- 类型: 论文 · 状态: 同行评审 · 出处: Verge: Studies in Global Asias 7(2) · 视角: 中文世界的未来
+- 核心想法: 一组专题的导言，把中华未来主义当作复数：中国科幻、国家愿景、离散艺术与西方投射并置。
+- 论文: https://doi.org/10.1353/vrg.2021.0003 (Verge: Studies in Global Asias 7(2)) doi:10.1353/vrg.2021.0003
+
+#### Countryside, The Future — Rem Koolhaas, AMO (2020)
+- 类型: 展览、博物馆与博览会 · 出处: Solomon R. Guggenheim Museum, New York · 视角: 城市与建筑, 中文世界的未来
+- 核心想法: 未来正在乡村而非城市中被制造：荷兰温室里的机器人、中国的电商村、数据中心。
+- 页面: https://www.guggenheim.org/exhibition/countryside
+
+#### Disability Visibility: First-Person Stories from the Twenty-First Century — Alice Wong (ed.) (2020)
+- 类型: 书 · 出处: Vintage Books · 视角: 政策与政府
+- 核心想法: 残障作者讲述自己的当下与未来，源自“残障可见计划”的口述史与文章。
+- 页面: https://openlibrary.org/works/OL20801210W
+
+#### Glitch Feminism: A Manifesto — Legacy Russell (2020)
+- 类型: 书 · 出处: Verso · 视角: 女性主义与酷儿, 黑人未来, 人机交互研究 · 关键概念: 故障女性主义
+- 核心想法: 故障即拒绝：对黑人、酷儿与跨性别身体而言，系统中的错误打开了被身体既定类别关闭的未来。
+- 页面: https://openlibrary.org/works/OL21175953W
+
+#### Prototype Nation: China and the Contested Promise of Innovation — Silvia Lindtner (2020)
+- 类型: 书 · 出处: Princeton University Press · 视角: 中文世界的未来, 人机交互研究
+- 核心想法: 深圳创客圈作为未来的“原型”，西方科技界与中国国家都在争夺它。
+- 页面: https://openlibrary.org/works/OL21686575W
+
+#### Sinofuturism as Inverse Orientalism: China's Future and the Denial of Coevalness — Gabriele de Seta (2020)
+- 类型: 论文 · 出处: SFRA Review 50(2–3) · 视角: 中文世界的未来, 去殖民与非西方 · 关键概念: 逆向东方主义
+- 核心想法: 追溯“中华未来主义”从 Goodman 到 Lek 的谱系：把中国放进未来而非过去，是逆向的东方主义。
+- 页面: https://sfrareview.org/2020/09/04/50-2-a5deseta/
+
+#### Full Surrogacy Now: Feminism Against Family — Sophie Lewis (2019)
+- 类型: 书 · 出处: Verso · 视角: 女性主义与酷儿, 身体与生物技术
+- 核心想法: 把代孕视为劳动，呼吁废除家庭，让每个人都能成为所有人的母亲。
+- 页面: https://openlibrary.org/works/OL20870535W
+
+#### In Vitro — Larissa Sansour, Søren Lind (2019)
+- 类型: 电影与剧集 · 出处: film, Palestinian pavilion, Venice Biennale 2019 (Danish pavilion) · 视角: 去殖民与非西方, 气候与生态
+- 核心想法: 生态灾难之后，伯利恒地下果园掩体中的两位女性争论记忆、流亡与克隆的传家种子。
+- 页面: https://larissasansour.com/In-Vitro-2019
+
+#### Nova — 曹斐 (Cao Fei) (2019)
+- 类型: 电影与剧集 · 出处: feature film, 97 min · 视角: 中文世界的未来 · 尚未与来源页面核对
+- 核心想法: 冷战时代的计算机项目把一个男孩变成数字信息；在北京红霞电子厂区拍摄的科幻电影。
+- 页面: https://www.caofei.com/works.aspx?id=82&year=2019&wtid=3
+
+#### Sad Sack: Collected Writing — Sophia Al-Maria (2019)
+- 类型: 书 · 出处: Book Works, London · 视角: 女性主义与酷儿
+- 核心想法: Al-Maria 的文章、剧本与日记，收入她关于海湾未来主义与“科幻瓦哈比的凝视”的文字。
+- 页面: https://openlibrary.org/works/OL32450993W
+
+#### Asia One — 曹斐 (Cao Fei) (2018)
+- 类型: 视频 · 出处: video, 63 min, commissioned by the Solomon R. Guggenheim Museum · 视角: 中文世界的未来, 人工智能
+- 核心想法: 2021 年，两名工人和一台机器人守着一座自动化物流仓库：无人经济中的爱情与孤独。
+- 页面: https://www.caofei.com/works.aspx?id=79&year=2018&wtid=3
 
 #### Pluriversal Politics: The Real and the Possible — Arturo Escobar (2018)
 - 类型: 书 · 出处: Duke University Press · 视角: 去殖民与非西方
 - 核心想法: 一个容纳许多世界的世界：以多元宇宙的设计对抗单一的全球未来。
 - 页面: https://openlibrary.org/works/OL20745499W
 
+#### Altermundos: Latin@ Speculative Literature, Film, and Popular Culture — Cathryn Josefina Merla-Watson, B. V. Olguín (eds.) (2017)
+- 类型: 书 · 出处: UCLA Chicano Studies Research Center Press · 视角: 去殖民与非西方 · 关键概念: 拉丁裔未来主义 · 尚未与来源页面核对
+- 核心想法: 第一部研究拉丁裔推想文化的学术文集，从奇卡诺未来主义、低底盘车科幻到《睡眠经销商》。
+- 页面: https://www.ucpress.edu/books/altermundos/paper
+
+#### Asian Futurism and the Non-Other — Xin Wang (2017)
+- 类型: 论文 · 出处: e-flux journal 81 · 视角: 中文世界的未来, 去殖民与非西方 · 关键概念: 亚洲未来主义
+- 核心想法: 一位策展人追问“亚洲未来主义”是否只是回应西方的技术东方主义目光，艺术家如何造出不做“他者”的未来。
+- 页面: https://www.e-flux.com/journal/81/126662/asian-futurism-and-the-non-other/
+
+#### Cosmotechnics as Cosmopolitics — Yuk Hui (2017)
+- 类型: 论文 · 出处: e-flux journal 86 · 视角: 中文世界的未来, 去殖民与非西方
+- 核心想法: 许煜对“宇宙技术”的简要陈述：反对单一的全球技术未来，主张植根于不同宇宙观的多种技术。
+- 页面: https://www.e-flux.com/journal/86/161887/cosmotechnics-as-cosmopolitics/
+
+#### Geomancer — Lawrence Lek (2017)
+- 类型: 视频 · 出处: Jerwood/FVU Awards 2017, London · 视角: 中文世界的未来, 人工智能
+- 核心想法: 2065 年新加坡建国百年，一颗卫星 AI 降临地球，想成为艺术家：Lek 中华未来主义系列的第二部影片。
+- 页面: https://www.lawrencelek.com/works/geomancer
+
+#### Latin@ Rising: An Anthology of Latin@ Science Fiction and Fantasy — Matthew David Goodwin (ed.) (2017)
+- 类型: 小说 · 出处: Wings Press · 视角: 去殖民与非西方
+- 核心想法: 第一部美国拉丁裔科幻与奇幻选集，收入 Ernest Hogan、Sabrina Vourvoulias 等人。
+- 页面: https://openlibrary.org/works/OL19098793W
+
+#### Memory Insertion Capsule — Beatriz Cortez (2017)
+- 类型: 物件与装置 · 出处: steel sculpture, Pacific Standard Time: LA/LA · 视角: 去殖民与非西方
+- 核心想法: 一位萨尔瓦多裔艺术家的钢制胶囊，如时间机器般把流亡记忆与原住民的未来植入观者。
+- 页面: https://beatrizcortez.com/memory-insertion-capsule/
+
+#### Can't Help Myself — 孙原 & 彭禹 (Sun Yuan & Peng Yu) (2016)
+- 类型: 物件与装置 · 出处: Solomon R. Guggenheim Museum, New York · 视角: 中文世界的未来, 人工智能
+- 核心想法: 玻璃后的一台工业机器人不停地清扫一摊不断蔓延的暗红液体：机器的未来，是无尽的劳动。
+- 页面: https://www.guggenheim.org/artwork/34812
+
+#### In the Future They Ate from the Finest Porcelain — Larissa Sansour, Søren Lind (2016)
+- 类型: 电影与剧集 · 出处: short film · 视角: 去殖民与非西方 · 关键概念: 叙事恐怖主义
+- 核心想法: 一个抵抗组织埋下瓷器，让未来的考古学家发现：以“叙事恐怖主义”虚构一个民族的过去，为其夺得未来。
+- 页面: https://larissasansour.com/In-the-Future-2016
+
+#### She Who Sees the Unknown — Morehshin Allahyari (2016)
+- 类型: 项目 · 出处: 3D-printed sculptures and videos, 2016–21 · 视角: 女性主义与酷儿, 去殖民与非西方 · 关键概念: 数字殖民主义
+- 核心想法: 把中东神话中的女性精灵与黑暗女神重塑为 3D 打印雕像：以“再造型”对抗数字殖民主义。
+- 页面: https://shewhoseestheunknown.com/
+
 #### Sinofuturism (1839–2046 AD) — Lawrence Lek (2016)
 - 类型: 视频 · 出处: video essay · 视角: 中文世界的未来, 人工智能, 去殖民与非西方 · 关键概念: 中华未来主义
 - 核心想法: 一部视频散文，把西方对中国的刻板印象（复制、游戏、赌博）转化为一种 AI 的形象。
-- 页面: https://web.archive.org/web/20240315061243/https://lawrencelek.com/Sinofuturism-1839-2046-AD
+- 页面: https://www.lawrencelek.com/works/sinofuturism
+
+#### Sophia Al-Maria: Black Friday — Sophia Al-Maria (2016)
+- 类型: 展览、博物馆与博览会 · 出处: Whitney Museum of American Art, New York · 视角: 城市与建筑
+- 核心想法: 在海湾地区购物中心、在消费最疯狂的一天拍摄的竖屏影像：作为商场之梦的海湾未来主义。
+- 页面: https://whitney.org/exhibitions/sophia-al-maria
 
 #### The Question Concerning Technology in China: An Essay in Cosmotechnics — Yuk Hui (2016)
 - 类型: 书 · 出处: Urbanomic · 视角: 中文世界的未来, 去殖民与非西方 · 关键概念: 宇宙技术
 - 核心想法: 技术不是一种，而是多种“宇宙技术”；中国的未来需要自己的道德与宇宙的统一。
 - 页面: https://www.urbanomic.com/book/question-concerning-technology-china/
 
+#### The Solar Grid — Ganzeer (2016)
+- 类型: 小说 · 出处: graphic novel, self-published in chapters, 2016– · 视角: 气候与生态
+- 核心想法: 一位埃及艺术家的图像小说：未来，一家公司从太空向干旱又被淹没的地球出售太阳能。
+- 页面: https://ganzeer.com/The-Solar-Grid-Trailer
+
 #### Techno-Orientalism: Imagining Asia in Speculative Fiction, History, and Media — David S. Roh, Betsy Huang, Greta A. Niu (eds.) (2015)
 - 类型: 书 · 出处: Rutgers University Press · 视角: 去殖民与非西方, 中文世界的未来 · 关键概念: 技术东方主义
 - 核心想法: 西方如何在科幻中把亚洲与亚洲人想象成高度技术化却又非人的存在。
 - 页面: https://openlibrary.org/works/OL20303457W
 
+#### The 3D Additivist Manifesto — Morehshin Allahyari, Daniel Rourke (2015)
+- 类型: 文章与报告 · 出处: additivism.org · 视角: 气候与生态
+- 核心想法: 一份宣言与影片，呼吁艺术家把 3D 打印及其依赖的石油塑料推向激进的极限。
+- 页面: https://additivism.org/manifesto/
+
+#### Alien Technology — Monira Al Qadiri (2014)
+- 类型: 项目 · 出处: sculpture series, 2014–19 · 视角: 气候与生态
+- 核心想法: 放大的石油钻头涂上虹彩，如同外星生物：一位在科威特长大的艺术家眼中的海湾石油未来主义。
+- 页面: https://www.moniraalqadiri.com/alien-technology/
+
 #### Gulf Futurism — Sophia Al-Maria, Fatima Al Qadiri (2012)
-- 类型: 文章与报告 · 出处: Dazed Digital, 14 November 2012 · 关键概念: 海湾未来主义
+- 类型: 文章与报告 · 出处: Dazed Digital, 14 November 2012 · 视角: 去殖民与非西方 · 关键概念: 海湾未来主义
 - 核心想法: 两位艺术家提出的术语，指海湾国家由石油资助的超级消费主义未来。
 - 页面: https://www.dazeddigital.com/music/article/15037/1/al-qadiri-al-maria-on-gulf-futurism
+
+#### Ink — Sabrina Vourvoulias (2012)
+- 类型: 小说 · 出处: Crossed Genres · 视角: 去殖民与非西方
+- 核心想法: 近未来的美国给移民纹上身份标记：一位危地马拉裔作者关于监控、魔法与抵抗的小说。
+- 页面: https://openlibrary.org/works/OL19763215W
 
 #### Nation Estate — Larissa Sansour (2012)
 - 类型: 电影与剧集 · 出处: short film · 视角: 去殖民与非西方
 - 核心想法: 整个巴勒斯坦国被安置在一栋摩天楼里，每层一座城市：作为政治讽刺的科幻。
-- 页面: https://www.larissasansour.com/
+- 页面: https://larissasansour.com/Nation-Estate-2012
+
+#### The Critical Dictionary of Southeast Asia — Ho Tzu Nyen (2012)
+- 类型: 项目 · 出处: online platform and video works, 2012– · 视角: 去殖民与非西方
+- 核心想法: 一个算法按 A 到 Z 的二十六个词条拼接影像，讲述一个从未被单一语言或帝国统一的区域。
+- 页面: https://cdosea.org/
+
+#### Shanzhai: Dekonstruktion auf Chinesisch (Shanzhai: Deconstruction in Chinese) — Byung-Chul Han (2011)
+- 类型: 书 · 出处: Merve Verlag, Berlin · 视角: 中文世界的未来
+- 核心想法: 复制作为一种中国式的创造：韩炳哲借“山寨”阐释一个不崇拜“原作”的传统。
+- 页面: https://openlibrary.org/works/OL20228609W
+
+#### A Space Exodus — Larissa Sansour (2009)
+- 类型: 电影与剧集 · 出处: short film · 视角: 去殖民与非西方, 太空
+- 核心想法: 仿《2001 太空漫游》，一位巴勒斯坦宇航员在月球插旗：“巴勒斯坦人的一小步，人类的一大步”。
+- 页面: https://larissasansour.com/A-Space-Exodus-2009
 
 #### Afrofuturism/Chicanafuturism: Fictive Kin — Catherine S. Ramírez (2008)
 - 类型: 论文 · 状态: 同行评审 · 出处: Aztlán: A Journal of Chicano Studies 33(1) · 视角: 去殖民与非西方, 黑人未来
 - 核心想法: 把非洲未来主义与奇卡诺未来主义并置阅读：两者都是对被排除在未来之外的回应。
 - 论文: https://doi.org/10.1525/azt.2008.33.1.185 (Aztlán: A Journal of Chicano Studies 33(1)) doi:10.1525/azt.2008.33.1.185
 
+#### RMB City — 曹斐 (Cao Fei) (2007)
+- 类型: 项目 · 出处: virtual city in Second Life, 2007–11 · 视角: 中文世界的未来, 城市与建筑
+- 核心想法: 在《第二人生》里用中国高速发展的符号——央视大楼、毛像、鸟巢——拼成的虚拟城市，作为艺术社区运营。
+- 页面: https://www.caofei.com/works.aspx?id=56&year=-1&wtid=2
+
+#### Control and Freedom: Power and Paranoia in the Age of Fiber Optics — Wendy Hui Kyong Chun (2006)
+- 类型: 书 · 出处: MIT Press · 视角: 去殖民与非西方, 中文世界的未来 · 关键概念: 高科技东方主义
+- 核心想法: 论互联网既是自由也是控制的空间；其对赛博朋克“高科技东方主义”的分析影响了后来的技术东方主义批评。
+- 页面: https://openlibrary.org/works/OL9281189W
+
+#### Whose Utopia — 曹斐 (Cao Fei) (2006)
+- 类型: 视频 · 出处: video, 20 min, OSRAM factory, Foshan · 视角: 中文世界的未来
+- 核心想法: 珠三角一家灯泡厂的工人在生产线间演出各自的梦想：跳舞、弹吉他。
+- 页面: https://www.caofei.com/works.aspx?id=10&year=2006&wtid=3
+
 #### Deus ex Machina: Tradition, Technology, and the Chicanafuturist Art of Marion C. Martinez — Catherine S. Ramírez (2004)
 - 类型: 论文 · 出处: Aztlán: A Journal of Chicano Studies 29(2) · 视角: 去殖民与非西方 · 关键概念: 奇卡诺未来主义
 - 核心想法: 提出“奇卡诺未来主义”：从边境地带重新想象科学技术的奇卡诺艺术，以 Martinez 用电路板做的圣像为例。
 - 页面: https://catherinesramirez.com/research/chicanafuturism/
+
+#### Fei Ch'ien Rinse Out: Sino-Futurist Under-Currency — Steve Goodman (Kode9) (2003)
+- 类型: 文章与报告 · 出处: Cybernetic Culture Research Unit website · 视角: 中文世界的未来 · 关键概念: 中华未来主义（早期用法）
+- 核心想法: “中华未来主义”一词最早的可考用法：仿照非洲未来主义，以货币、三合会、控制论与中国哲学绘制东亚崛起的地图。
+- 注: 这是 CCRU 的文本，本站把它作为史料，不表示认同。de Seta（2020）将其定于 2003 年。
+- 页面: https://web.archive.org/web/20041215131244/http://www.ccru.net:80/archive/rinse.htm
+
+#### Techno-Orientalism and Media-Tribalism: On Japanese Animation and Rave Culture — Toshiya Ueno (1999)
+- 类型: 论文 · 状态: 同行评审 · 出处: Third Text 13(47) · 视角: 去殖民与非西方
+- 核心想法: 一位日本批评家反转技术东方主义：动画与锐舞文化是日本扮演西方对其未来之想象的场所。
+- 论文: https://doi.org/10.1080/09528829908576801 (Third Text 13(47)) doi:10.1080/09528829908576801
+
+#### 100 Anti-Theses of Cyberfeminism — Old Boys Network (1997)
+- 类型: 文章与报告 · 出处: First Cyberfeminist International, documenta X, Kassel · 视角: 女性主义与酷儿, 人机交互研究
+- 核心想法: 写于第一届赛博女性主义国际大会：一百条“赛博女性主义不是什么”，以保持其开放。
+- 页面: https://obn.org/
+
+#### Why Cybraceros? — Alex Rivera (1997)
+- 类型: 视频 · 出处: short video · 视角: 去殖民与非西方
+- 核心想法: 一部仿宣传片：墨西哥工人远程操控机器人采摘美国的庄稼，只让劳动越过边境。
+- 页面: https://alexrivera.com/2022/01/02/why-cybraceros/
+
+#### Electronic Superhighway: Continental U.S., Alaska, Hawaii — Nam June Paik (1995)
+- 类型: 物件与装置 · 出处: Smithsonian American Art Museum, Washington DC · 视角: 人机交互研究 · 关键概念: 电子高速公路
+- 核心想法: 用霓虹勾勒、塞满 336 台电视的美国地图，作者正是在 1974 年提出“电子高速公路”的人。
+- 页面: https://americanart.si.edu/artwork/electronic-superhighway-continental-us-alaska-hawaii-71478
+
+#### Techno-Orientalism: Japan Panic — David Morley, Kevin Robins (1995)
+- 类型: 论文 · 状态: 同行评审 · 出处: Spaces of Identity: Global Media, Electronic Landscapes and Cultural Boundaries, Routledge · 视角: 去殖民与非西方 · 关键概念: 技术东方主义
+- 核心想法: 提出“技术东方主义”：在 1980 年代的西方，日本代表着威胁西方现代性的去人性化技术未来。
+- 论文: https://doi.org/10.4324/9780203422977-11 (Spaces of Identity: Global Media, Electronic Landscapes and Cultural Boundaries, Routledge) doi:10.4324/9780203422977-11
+
+#### Disneyland with the Death Penalty — William Gibson (1993)
+- 类型: 文章与报告 · 出处: Wired 1(4) · 视角: 城市与建筑
+- 核心想法: Gibson 笔下干净、高效而威权的新加坡：西方把亚洲视为未来模样的早期图像。
+- 页面: https://www.wired.com/1993/04/gibson-2/
+
+#### High Aztech — Ernest Hogan (1992)
+- 类型: 小说 · 出处: Tor Books · 视角: 去殖民与非西方
+- 核心想法: 2040 年代的墨西哥城，阿兹特克诸神作为国教卷土重来；一位诗人感染了传播信仰的病毒。
+- 页面: https://openlibrary.org/works/OL6044852W
+
+#### A Cyberfeminist Manifesto for the 21st Century — VNS Matrix (1991)
+- 类型: 文章与报告 · 出处: billboard and poster, Adelaide / Sydney · 视角: 女性主义与酷儿, 人机交互研究 · 关键概念: 赛博女性主义
+- 核心想法: “阴蒂是通往矩阵的直线”：四位澳大利亚艺术家以一块广告牌宣言提出“赛博女性主义”。
+- 页面: https://vnsmatrix.net/projects/the-cyberfeminist-manifesto-for-the-21st-century
+
+#### Cortez on Jupiter — Ernest Hogan (1990)
+- 类型: 小说 · 出处: Tor Books · 视角: 去殖民与非西方
+- 核心想法: 一位来自东洛杉矶的奇卡诺涂鸦艺术家被派往木星，与外星人一起创作：早期奇卡诺科幻小说。
+- 页面: https://openlibrary.org/works/OL6044854W
+
+#### Borderlands/La Frontera: The New Mestiza — Gloria Anzaldúa (1987)
+- 类型: 书 · 出处: Aunt Lute Books · 视角: 去殖民与非西方, 女性主义与酷儿 · 关键概念: 新混血意识
+- 核心想法: 以英语和西班牙语混写：美墨边境既是伤口，也是指向未来的“新混血意识”的源泉。
+- 页面: https://openlibrary.org/works/OL61326W
+
+#### Good Morning, Mr. Orwell — Nam June Paik (1984)
+- 类型: 视频 · 出处: live satellite broadcast, New York–Paris, 1 January 1984 · 视角: 人机交互研究 · 尚未与来源页面核对
+- 核心想法: 1984 年元旦跨洲连线的卫星直播：白南准对《1984》的回答，电视是联结而不是监控。
+
+#### The Dialectic of Sex: The Case for Feminist Revolution — Shulamith Firestone (1970)
+- 类型: 书 · 出处: William Morrow · 视角: 女性主义与酷儿, 身体与生物技术
+- 核心想法: 以技术摆脱生物学：Firestone 设想人工生殖与控制论共产主义终结性别阶级制度。
+- 页面: https://openlibrary.org/works/OL6320689W
 
 ### 太阳朋克、渐进乌托邦与希望的未来
 
@@ -12499,19 +14180,19 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 - 核心想法: “黑暗奇幻的反面是希望朋克。传下去。”：善意与执着的希望作为反抗。
 - 页面: https://en.wikipedia.org/wiki/Hopepunk
 
-#### Sunvault: Stories of Solarpunk and Eco-Speculation — Phoebe Wagner, Brontë Christopher Wieland (eds.) (2015)
+#### Sunvault: Stories of Solarpunk and Eco-Speculation — Phoebe Wagner, Brontë Christopher Wieland (eds.) (2017)
 - 类型: 书 · 出处: Upper Rubber Boot Books · 视角: 气候与生态
-- 核心想法: 较早的英文太阳朋克选集之一。
+- 核心想法: 较早的英文太阳朋克小说与诗歌选集，2015 年众筹。
 - 页面: https://openlibrary.org/works/OL19331983W
 
 #### Solarpunk: Notes toward a manifesto — Adam Flynn (2014)
-- 类型: 文章与报告 · 出处: Project Hieroglyph (ASU) · 视角: 气候与生态 · 关键概念: 太阳朋克
+- 类型: 文章与报告 · 出处: Project Hieroglyph (ASU) · 视角: 气候与生态
 - 核心想法: 太阳朋克是关注基础设施的乐观主义：“一个有人的面孔、耳后还沾着泥土的未来”。
 - 页面: https://hieroglyph.asu.edu/2014/09/solarpunk-notes-toward-a-manifesto/
 
 #### Solarpunk: Histórias ecológicas e fantásticas em um mundo sustentável — Gerson Lodi-Ribeiro (ed.) (2012)
 - 类型: 书 · 出处: Editora Draco · 视角: 气候与生态
-- 核心想法: 常被视为第一本太阳朋克书的巴西选集。
+- 核心想法: 常被视为第一本太阳朋克书的巴西选集；2018 年出版英译本。
 - 页面: https://openlibrary.org/works/OL19924696W
 
 #### Protopia — Kevin Kelly (2011)
@@ -12528,13 +14209,21 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 
 改造人类与离开地球：超人类主义与 extropy、太空殖民地，以及它们的批评者。
 
+#### The TESCREAL bundle: Eugenics and the promise of utopia through artificial general intelligence — Timnit Gebru, Émile P. Torres (2024)
+- 类型: 论文 · 状态: 同行评审 · 出处: First Monday 29(4) · 视角: 人工智能 · 关键概念: TESCREAL
+- 核心想法: 把超人类主义、外熵主义、宇宙主义、长期主义等串成一个源自二十世纪优生学的“TESCREAL”组合。
+- 论文: https://doi.org/10.5210/fm.v29i4.13636 (First Monday 29(4)) doi:10.5210/fm.v29i4.13636
+
 #### How We Became Posthuman: Virtual Bodies in Cybernetics, Literature, and Informatics — N. Katherine Hayles (1999)
-- 类型: 书 · 出处: University of Chicago Press · 视角: 女性主义与酷儿 · 尚未与来源页面核对
+- 类型: 书 · 出处: University of Chicago Press · 视角: 女性主义与酷儿
 - 核心想法: 信息如何失去了身体：控制论、科幻与后人类。
+- 页面: https://openlibrary.org/works/OL1950416W
 
 ## 人工智能的未来
 
 关于人工智能被讲述、被预测、如今又由它生成的未来：叙事与想象、奇点与超级智能、预测、情景与宣言，以及用生成式 AI 做未来。
+
+**简史.** 会思考的机器先是故事，后来才成为学科：Samuel Butler 的《机器中的达尔文》（1863）、恰佩克的机器人（1920）。图灵 1950 年的模仿游戏与 1955 年为“人工智能”命名的达特茅斯提案，开启了一个充满自信预言的时代；预言落空，带来 Lighthill 报告（1973）与两次 AI 寒冬。I. J. Good 的“智能爆炸”（1965）与 Vernor Vinge 的“奇点”（1993）为未来写下情节，Kurzweil、Yudkowsky 与 Bostrom 的《超级智能》（2014）接续其后。批评者从一开始就在回应：从 Weizenbaum、Dreyfus 到 Cegłowski、Mitchell 与 Bender。深度学习、规模定律（2020）与 ChatGPT（2022）让 AI 的未来成为公共与政治问题：专家调查，Epoch 与 METR 的趋势线，2023 年的暂停信与灭绝风险声明，以及英国、欧盟与中国的峰会和法规。2024 年以来，实验室负责人、预测者与怀疑者发表相互竞争的情景（《形势感知》《Machines of Loving Grace》《AI 2027》《作为常规技术的 AI》），生成模型则被用来模拟社会、书写未来。
 
 ### AI 叙事与想象
 
@@ -13040,6 +14729,11 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 
 关于 AI 的专家调查、时间线模型与趋势线，以及会做预测的语言模型。
 
+#### Diversity is the Strength of the AI Crowd — Matthew Aitchison, Scott Jeen, Toby Shevlane, Ben Day (2026)
+- 类型: 论文 · 状态: 预印本 · 出处: arXiv (ICML 2026 Workshop on Forecasting as a New Frontier of Intelligence) · 视角: 人工智能
+- 核心想法: AI 预测系统已接近超级预测者水平；研究表明，集成的收益主要来自组合准确而彼此不同的模型，因为前沿模型的预测高度相关。
+- 论文: https://arxiv.org/abs/2606.29661 (arXiv (ICML 2026 Workshop on Forecasting as a New Frontier of Intelligence))
+
 #### Which Economic Tasks are Performed with AI? Evidence from Millions of Claude Conversations — Kunal Handa, Alex Tamkin, Miles McCain, Saffron Huang et al. (Anthropic) (2025)
 - 类型: 论文 · 状态: 预印本 · 出处: arXiv (Anthropic Economic Index) · 视角: 商业与企业
 - 核心想法: 首份 Anthropic 经济指数把真实的 AI 使用映射到职业任务：增强多于自动化，集中在软件与写作。
@@ -13259,10 +14953,30 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 - 核心想法: 一家前沿实验室的负责人主张，如今必须有意识地在民主国家内部与全球范围内为前沿 AI 的速度定步调。
 - 页面: https://darioamodei.com/post/we-must-pace-the-frontier
 
+#### Pacing AI via Compute Reallocation — Thomas Larsen, Romeo Dean (2026)
+- 类型: 文章与报告 · 出处: AI Futures Project · 视角: 人工智能, 政策与政府
+- 核心想法: 提议 AI 公司披露算力用途并接受审计，同时限制用于能力研发的份额；作者估计这能把智能爆炸推迟一年。
+- 页面: https://pacing-ai.com/
+
+#### Perplexity and Intelligence — Jakub Pachocki (2026)
+- 类型: 文章与报告 · 出处: OpenAI · 视角: 人工智能, 政策与政府
+- 核心想法: OpenAI 首席科学家提议以预训练困惑度作为各实验室共用的指标，并设共同上限：监测 AI 行为的能力达标之前不得越过。
+- 页面: https://openai.com/index/perplexity-and-intelligence/
+
 #### Q3.5 Timelines Update: Looks Like the Intelligence Explosion Will Happen in 2027 After All — Eli Lifland, Brendan Halstead, Daniel Kokotajlo, Romeo Dean, Thomas Larsen, Lukas Finnveden (2026)
 - 类型: 文章与报告 · 出处: AI Futures Project (Substack)
 - 核心想法: METR 估计 AI 已在加速 AI 研究之后，AI 2027 的作者把预测重新缩短到 2027 年。
 - 页面: https://blog.aifutures.org/p/q35-timelines-update-looks-like-the
+
+#### We Must Pace the Frontier, Part 2 — Dario Amodei (2026)
+- 类型: 文章与报告 · 出处: darioamodei.com · 视角: 人工智能, 政策与政府
+- 核心想法: 把“为前沿 AI 定步调”写成立法原则：风险评估、测试与审计、嵌入式评估员，以及新模型参与研发下一代之前的等待期。
+- 页面: https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+
+#### Anthropic & OpenAI should release their secret internal models — Dwarkesh Patel (2026)
+- 类型: 文章与报告 · 出处: dwarkesh.com · 视角: 人工智能, 政策与政府
+- 核心想法: 给 Amodei 的等待期加一条修正：模型须先向公众开放至少九十天，才可用于研发下一代，以消除内部与公开模型的差距。
+- 页面: https://www.dwarkesh.com/p/no-internal-external-gap
 
 #### Gradual Disempowerment: Systemic Existential Risks from Incremental AI Development — Jan Kulveit, Raymond Douglas, Nora Ammann, Deger Turan, David Krueger, David Duvenaud (2025)
 - 类型: 论文 · 状态: 预印本 · 出处: arXiv · 关键概念: 渐进式失权
@@ -13740,29 +15454,44 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 
 ### 工作室与实践
 
+- **0[rphan]d[rift>]** (伦敦) — 与 CCRU 合作的艺术家集体，保存了一个关于超信的文本与图像档案。 https://www.orphandriftarchive.com/
 - **BCL** (日本 / 欧洲) — 福原志保与 Georg Tremmel 的艺术研究小组，以生物技术创作，从 DNA 纪念树到克隆转基因康乃馨。 https://bcl.io/
 - **Bureau of Inverse Technology** (旧金山 / 伦敦) — 一个匿名的“情报机构”，制作“自杀盒”等感测装置，生产机构不愿收集的数据。 https://www.bureauit.org/
 - **Droog** (阿姆斯特丹（1993 年成立）) — 荷兰设计品牌，自 1993 年米兰首展起以机智的观念物件让“想法”成为产品的内容。 https://www.droog.com/
 - **Dunne & Raby** (伦敦，后迁纽约) — Anthony Dunne 与 Fiona Raby 的工作室，提出“批判设计”，并通过作品、在皇家艺术学院与新学院的教学及著作塑造了思辨设计。 https://dunneandraby.co.uk/
+- **Future Affairs Administration (未来事务管理局)** (北京) — 北京的科幻机构，出版、翻译、委约中国科幻并举办“引力奖”。
 - **Interaction Research Studio** (伦敦金史密斯学院，后迁至诺森比亚大学) — Bill Gaver 的工作室，制作“漂移桌”等成品级的奇特设备，放进人们家中长期使用，以此研究设计。 https://research.northumbria.ac.uk/irs/
 - **Metahaven** (阿姆斯特丹) — 阿姆斯特丹的设计与研究工作室，以为想象中的国家所做的视觉识别、书籍和影像探讨网络与透明的政治。 https://metahaven.net/
 - **Survival Research Laboratories** (旧金山（1978 年）) — Mark Pauline 的机器表演团体，以暴烈的机器人奇观演出技术的破坏面。 https://srl.org/
-- **Takram** (东京) — 东京的设计工程公司，Shenu 人工器官等思辨作品与其商业产品和服务设计并行。 https://www.takram.com/
+- **Takram** (东京与伦敦) — 东京的设计工程公司，Shenu 人工器官等思辨作品与其商业产品和服务设计并行。 https://www.takram.com/
 - **Trend Union** (巴黎) — Li Edelkoort 的趋势预测工作室，以面向时尚、纺织与室内的季节趋势书闻名。 https://www.trendunion.com/
 - **Unknown Fields Division** (伦敦（建筑联盟学院）) — 建筑联盟学院的游牧式设计工作室，前往全球供应链末端的矿山、垃圾场与工厂考察。 https://www.unknownfieldsdivision.com/
 
 ### 实验室、中心与项目
 
+- **ASU Center for Science and the Imagination** (亚利桑那州立大学) — Ed Finn 主持的协作想象中心：Hieroglyph、Future Tense Fiction，以及关于太空、太阳能与气候未来的选集。 https://csi.asu.edu/
+- **Center for Humans and Machines** (柏林马克斯·普朗克人类发展研究所) — Iyad Rahwan 主持的研究中心：机器行为学与“科幻科学”方法。 https://www.mpib-berlin.mpg.de/chm
 - **CoFutures** (奥斯陆（2018 年成立）) — 2018 年在奥斯陆成立的全球未来与未来主义国际研究组，获欧洲研究理事会资助。 https://cofutures.org/
 - **Computer Related Design, Royal College of Art** (伦敦（1989 年起）) — 皇家艺术学院的系与研究工作室，1990 年代交互设计、文化探针与 Dunne 的批判性设计在此成形。 http://web.archive.org/web/20011129200104/http://www.crd.rca.ac.uk:80/
+- **Culturally Embedded Computing Group** (伊萨卡，康奈尔大学) — Phoebe Sengers 在康奈尔大学的小组，反思性设计以及对文化探针的批判性解读的发源地。 https://cemcom.infosci.cornell.edu/people
+- **Cybernetic Culture Research Unit (CCRU)** (华威大学，后在利明顿温泉（约 1995 年至 2000 年代初）) — 围绕 Sadie Plant 与 Nick Land 在华威大学形成的准学术团体；提出“超信”，把理论、锐舞文化与神秘虚构混在一起。 注: 仅作描述，不作背书；Land 后期的写作滋养了极右“新反动主义”。 https://www.urbanomic.com/book/ccru-writings-1997-2003/
+- **Design Fiction group, MIT Media Lab** (马萨诸塞州剑桥，麻省理工学院媒体实验室（2013–2018）) — Sputniko! 创立的媒体实验室研究组，围绕性别、生物技术与身体制作思辨性的流行视频与装置。 https://www.media.mit.edu/groups/design-fiction/overview/
+- **Equator Interdisciplinary Research Collaboration** (英国（南安普顿、诺丁汉、皇家艺术学院等）) — EPSRC 资助的合作项目（2000–2007），研究物理生活与数字生活的交汇；Bill Gaver 的团队在其中做出“漂移桌”。 https://www.southampton.ac.uk/research/projects/equator
+- **Everyday Design Studio** (西蒙菲莎大学交互艺术与技术学院) — Ron Wakkary 的工作室，与 William Odom 共同主持，物质思辨与研究产品在此发展。 https://www.sfu.ca/siat/people/research-faculty/ron-wakkary.html
 - **Houston Foresight** (休斯敦大学) — 美国历史最久的前瞻研究生项目，1974 年创办于 Clear Lake，Framework Foresight 方法的发源地。 https://www.uh.edu/technology/departments/foresight/
+- **Public Design Workshop** (亚特兰大，佐治亚理工学院) — Carl DiSalvo 在佐治亚理工学院的设计研究工作室，从事公民与实验性民主实践。 https://publicdesignworkshop.net/
+- **Scalable Cooperation (MIT Media Lab)** (麻省理工学院媒体实验室（2015–2020）) — Iyad Rahwan 在媒体实验室的研究组，2015 年 1 月至 2020 年 7 月间活跃，打造了 Moral Machine。 https://www.media.mit.edu/groups/scalable-cooperation/overview/
 - **SUSTech Center for Science and Human Imagination** (深圳南方科技大学) — 吴岩主持的科学与人类想象力研究中心，推动中国科幻研究。
 - **SymbioticA** (西澳大学，珀斯（2000 年）) — 设在生物学院中的艺术研究实验室，艺术家在此亲手使用生命科学的工具。 https://www.symbiotica.uwa.edu.au/
+- **Threatcasting Lab** (亚利桑那州立大学) — Brian David Johnson 的实验室，举办威胁推演工作坊，并把推演出的未来做成报告与图像小说出版。 https://threatcasting.asu.edu/
+- **Transdisciplinary Design MFA, Parsons** (纽约新学院帕森斯设计学院) — 2010 年推出的研究生项目，由创始主任 Jamer Hunt 主持，教授面向复杂社会问题的设计。 https://www.newschool.edu/pressroom/pressreleases/2010/transdesign.aspx
+- **Urban Futures Studio** (荷兰乌得勒支大学) — 研究并实践“未来化技术”、面向可持续城市的研究工作室。 https://www.uu.nl/en/research/urban-futures-studio
 
 ### 研究所与智库
 
 - **Australian Foresight Institute** (墨尔本斯威本科技大学（1999–2005）) — Richard Slaughter 在斯威本科技大学创办的研究所，讲授战略前瞻与批判、整合未来学。
 - **Center for Engaged Foresight** (菲律宾帕西格) — 由 Shermon Cruz 领导的菲律宾未来研究中心，为东南亚的政府与学校提供前瞻培训。 https://engagedforesight.com/
+- **Centre for Invention and Social Process (CSISP / CISP)** (伦敦大学金史密斯学院) — 2003 年成立的金史密斯学院研究中心，Mike Michael、Alex Wilkie 等社会学家在此把思辨设计变成社会研究方法。 https://www.gold.ac.uk/cisp/about-us/
 - **Centre for Postnormal Policy and Futures Studies** (国际网络) — Ziauddin Sardar 的研究中心，研究后常态时代与穆斯林社会的未来。 https://postnormaltim.es/
 - **Copenhagen Institute for Futures Studies** (哥本哈根) — 1969 年在 Thorkil Kristensen 倡议下成立的独立未来研究所。 https://cifs.dk/
 - **Finland Futures Research Centre** (图尔库大学) — 芬兰主要的学术未来研究中心，1992 年成立，举办 Futures of a Complex World 会议。 https://www.utu.fi/en/university/turku-school-of-economics/finland-futures-research-centre
@@ -13772,6 +15501,7 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 - **Graduate Institute of Futures Studies, Tamkang University** (新北淡水) — 台湾的未来学研究所（2002），建立在淡江大学自 1970 年代以来的未来学教学之上；出版《未来研究期刊》。 https://future.tku.edu.tw/
 - **Hawaii Research Center for Futures Studies** (夏威夷大学马诺阿分校) — 1971 年由夏威夷州议会设立；Jim Dator 的“马诺阿学派”与经验性未来的发源地。 https://manoa.hawaii.edu/futures-center/
 - **Interaction Design Institute Ivrea** (意大利伊夫雷亚（2001–2006）) — Telecom Italia 创办的交互设计研究生院，Arduino 在此诞生，批判性交互设计也在此教授。 https://interactionivrea.org/en/index.asp
+- **Interactive Institute** (瑞典（1998–2017）) — 瑞典设计研究机构，Static! 与 Switch! 等纲领在此借日常物件探讨能源；2017 年并入 RISE。 https://ijdesign.org/index.php/IJDesign/article/view/492/222
 - **IZT – Institut für Zukunftsstudien und Technologiebewertung** (柏林) — 柏林的未来研究与技术评估研究所，1981 年由 Rolf Kreibich 创立。 https://www.izt.de/
 - **J. Wayne and Elsie M. Gunn Center for the Study of Science Fiction** (堪萨斯大学) — 作家 James Gunn 在堪萨斯大学创办的科幻教学与研究中心。 https://sfcenter.ku.edu/
 - **Metafuture** (布里斯班) — Sohail Inayatullah 与 Ivana Milojević 的未来研究与培训网络，因果层次分析工作坊的大本营。 https://www.metafuture.org/
@@ -13783,9 +15513,13 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 
 ### 企业与咨询公司
 
+- **Comma Press** (曼彻斯特) — 非营利短篇小说出版社，出版“+100”系列选集，以及让作家与研究者结对的“科学进入小说”系列。 https://commapress.co.uk/
 - **Global Business Network** (加州埃默里维尔（1987–2013）) — 由 Peter Schwartz、Jay Ogilvy、Stewart Brand、Napier Collyns 与 Lawrence Wilkinson 创办的情景咨询公司，推广了 2×2 情景矩阵。
 - **Good Judgment Inc** (纽约) — 从良好判断项目衍生出的公司，出售超级预测者的预测，并运营公开的 Good Judgment Open。 https://goodjudgment.com/
+- **Hyperdub** (伦敦) — 由 Kode9（Steve Goodman）创办的唱片公司，把 CCRU 的“声音虚构”带进 dubstep 及更远处。 https://hyperdub.net/
 - **Reos Partners** (剑桥（麻省）、日内瓦、约翰内斯堡等地) — 由 Adam Kahane 共同创办的社会企业，与分歧各方一起开展变革性情景项目。 https://reospartners.com/
+- **SciFutures** (美国) — 借助科幻作家与科幻原型，帮助企业想象其“理想未来”的咨询公司。 https://www.scifutures.com/
+- **Urbanomic** (英国法尔茅斯) — 由 Robin Mackay（现名 Maya B. Kronic）创办的出版社与艺术机构；出版 CCRU、Land、Negarestani 及大量思辨哲学。 https://www.urbanomic.com/
 - **WGSN** (伦敦（1998 年成立）) — 面向时尚与消费品的在线趋势预测服务，1998 年在伦敦创办。 https://www.wgsn.com/
 
 ### 博物馆、节展与场馆
@@ -13793,18 +15527,27 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 - **Eaton Collection of Science Fiction & Fantasy** (加州大学河滨分校) — 加州大学河滨分校图书馆的科幻、奇幻与粉丝资料馆藏，是规模最大的公开收藏之一。 https://library.ucr.edu/collections/eaton-collection-of-science-fiction-fantasy
 - **Z33** (比利时哈瑟尔特) — 哈瑟尔特的艺术、设计与建筑中心，2007 年办了批判性设计的首个机构展。 https://www.z33.be/
 
+### 期刊与出版
+
+- **Future Tense** (Slate、New America 与亚利桑那州立大学) — Slate、New America 与亚利桑那州立大学关于新兴技术的合作项目，刊发 Future Tense Fiction 并附专家回应。 https://slate.com/technology/future-tense
+
 ### 学会与社群
 
 - **Association of Professional Futurists** (2002 年成立) — 未来学家与前瞻从业者的专业协会，2002 年成立；发布前瞻能力模型。 https://www.apf.org/
 - **China Society for Futures Studies** (北京（1979 年成立）) — 中国的全国性未来研究学术团体，1979 年 1 月成立，主办《未来与发展》杂志。
+- **Creative Science Foundation** (英国) — 推广科幻原型、微型（闪小说）原型与 Creative Science 工作坊（2010 年起）的非营利组织。 https://creative-science.org/
 - **Critical Art Ensemble** (美国（1986 年成立于塔拉哈西）) — 战术媒体团体，以表演和假实验室把生物技术与监控交给公众评判。 http://critical-art.net/
 - **Finnish Society for Futures Studies** (赫尔辛基) — 芬兰的未来研究学会，1980 年成立，出版期刊《Futura》。 https://www.tutuseura.fi/
 - **Institute for Applied Autonomy** (美国（1998 年）) — 从事“抗争式机器人”的匿名团体，为行动者制作 iSee、TXTmob 等工具。 http://web.archive.org/web/20020124091728/http://www.appliedautonomy.com:80/
 - **International Futures Forum** (苏格兰阿伯多尔（2001 年成立）) — 苏格兰慈善机构，发展了三地平线实践与其他“变革性创新”工具。 https://www.internationalfuturesforum.com/
 - **Japan Society of Futurology** (东京（1968 年成立）) — 1968 年 7 月成立，源自林雄二郎、梅棹忠夫、小松左京、加藤秀俊、川添登 1967 年的座谈。
+- **Laboria Cuboniks** (国际、线上（2014 年成立）) — 一个由六位成员组成的女性主义集体，写作了《异种女性主义》宣言。 https://laboriacuboniks.net/
+- **LessWrong** (线上（2009 年创立）) — 理性主义论坛，“Roko 的蛇怪”、《模拟器》与瓦路易吉效应都首发于此；AI 安全写作的主要场所之一。 https://www.lesswrong.com/
 - **Metaculus** (加州圣克鲁兹（线上）) — 在线预测社区与汇总引擎，长期就 AI、科学与地缘政治设题。 https://www.metaculus.com/
+- **Metagov** (线上) — 研究数字治理的社群；进托邦奖的赞助方之一。 https://metagov.org/
 - **Next Nature Network** (埃因霍温) — Koert van Mensvoort 创办的荷兰网络与博物馆，以思辨产品讨论“技术即自然”。 https://nextnature.org/en/about
 - **Science Fiction Research Association** (1970 年 10 月成立于北美) — 历史最久的科幻与奇幻研究专业组织，颁发表彰终身学术贡献的朝圣者奖。 https://sfra.org/
+- **SIGMA Forum** (美国) — 一群科幻作家（不少人拥有理工科博士学位）组成的团体，为美国政府提供未来研判咨询。 https://www.sigmaforum.org/
 - **Teach the Future** (美国，全球网络) — Peter Bishop 于 2013 年发起的非营利组织，把未来思维带进中小学。 https://www.teachthefuture.org/
 - **The Yes Men** (美国（1996 年）) — 文化干扰二人组，冒充企业与机构，替它们宣布那些本该宣布却不肯宣布的未来。 https://theyesmen.org/
 - **World Future Society** (华盛顿特区一带（1966 年成立）) — Edward Cornish 于 1966 年创立的大众未来学会，出版《未来学家》杂志。 https://www.worldfuture.org/

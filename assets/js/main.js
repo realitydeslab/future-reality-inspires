@@ -5,8 +5,8 @@
   const { esc, D, TAX, $, $$ } = F;
 
   /* ---------- navigation ---------- */
-  const NAV = [["atlas", "#/"], ["history", "#/history"], ["concepts", "#/concepts"], ["models", "#/models"], ["methods", "#/methods"], ["fields", ""], ["people", "#/people"], ["groups", "#/groups"], ["works", "#/works"], ["papers", "#/papers"], ["starred", "#/starred"]];
-  const navOf = { "": "atlas", concept: "concepts", distinction: "concepts", model: "models", method: "methods", qualities: "methods", field: "fields", person: "people", group: "groups", new: "atlas" };
+  const NAV = [["atlas", "#/"], ["history", "#/history"], ["concepts", "#/concepts"], ["models", "#/models"], ["methods", "#/methods"], ["meta", "#/meta"], ["quality", "#/quality"], ["fields", ""], ["people", "#/people"], ["groups", "#/groups"], ["works", "#/works"], ["papers", "#/papers"], ["starred", "#/starred"]];
+  const navOf = { "": "atlas", concept: "concepts", distinction: "concepts", model: "models", method: "methods", qualities: "quality", lineage: "methods", school: "methods", verb: "meta", field: "fields", person: "people", group: "groups", new: "atlas" };
   function renderNav() {
     const S = F.S();
     $("#nav").innerHTML = `<ul class="nav__list" role="list">${NAV.map(([k, href]) => k === "fields"
@@ -199,7 +199,7 @@
   addEventListener("hashchange", route);
 
   /* the lazy files arrive: refresh what depends on them */
-  const NEEDS = new Set(["", "concepts", "concept", "distinction", "models", "model", "methods", "method", "qualities", "field", "person", "group", "history"]);
+  const NEEDS = new Set(["", "concepts", "concept", "distinction", "models", "model", "methods", "method", "qualities", "lineage", "school", "meta", "verb", "quality", "field", "person", "group", "history"]);
   F.onData.push(() => {
     applyStatic();
     if (cur && (NEEDS.has(cur.name) || cur.q.get("q"))) F.rerender();

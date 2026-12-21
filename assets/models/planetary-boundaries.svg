@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Planetary boundaries: nine Earth-system processes around a safe operating space; six of them beyond their boundary in 2023</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="fc" d="M208 250a92 92 0 1 0 184 0a92 92 0 1 0 -184 0z"/>
+  <circle class="ln-soft" cx="300" cy="250" r="185"/>
+  <path class="fc" d="M300 250L274.6 161.6A92 92 0 0 1 325.4 161.6z"/>
+  <path class="fb" d="M274.6 161.6L263.6 123.1A132 132 0 0 1 336.4 123.1L325.4 161.6A92 92 0 0 0 274.6 161.6z"/>
+  <path class="fd" d="M263.6 123.1L256.4 98.1A158 158 0 0 1 343.6 98.1L336.4 123.1A132 132 0 0 0 263.6 123.1z"/>
+  <path class="ln" d="M300 250L256.4 98.1A158 158 0 0 1 343.6 98.1z" stroke-width="1"/>
+  <text x="300" y="50" text-anchor="middle" font-size="14" data-en="Climate change" data-zh="气候变化">Climate change</text>
+  <path class="fc" d="M300 250L337.4 166.0A92 92 0 0 1 376.3 198.6z"/>
+  <path class="fb" d="M337.4 166.0L353.7 129.4A132 132 0 0 1 409.4 176.2L376.3 198.6A92 92 0 0 0 337.4 166.0z"/>
+  <path class="fd" d="M353.7 129.4L368.3 96.5A168 168 0 0 1 439.3 156.1L409.4 176.2A132 132 0 0 0 353.7 129.4z"/>
+  <path class="ln" d="M300 250L368.3 96.5A168 168 0 0 1 439.3 156.1z" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="429" y="93" text-anchor="start" font-size="14" data-en="Novel" data-zh="新型">Novel</text>
+  <text x="429" y="110" text-anchor="start" font-size="14" data-en="entities" data-zh="实体">entities</text>
+  <path class="fc" d="M300 250L346.7 227.2A52 52 0 0 1 351.7 255.4z"/>
+  <path class="ln" d="M300 250L346.7 227.2A52 52 0 0 1 351.7 255.4z" stroke-width="1"/>
+  <text x="498" y="212" text-anchor="start" font-size="14" data-en="Stratospheric" data-zh="平流层">Stratospheric</text>
+  <text x="498" y="229" text-anchor="start" font-size="14" data-en="ozone" data-zh="臭氧">ozone</text>
+  <path class="fc" d="M300 250L367.9 266.9A70 70 0 0 1 348.6 300.4z"/>
+  <path class="ln" d="M300 250L367.9 266.9A70 70 0 0 1 348.6 300.4z" stroke-width="1"/>
+  <text x="474" y="347" text-anchor="start" font-size="14" data-en="Aerosol" data-zh="大气">Aerosol</text>
+  <text x="474" y="364" text-anchor="start" font-size="14" data-en="loading" data-zh="气溶胶">loading</text>
+  <path class="fc" d="M300 250L351.7 321.2A88 88 0 0 1 306.1 337.8z"/>
+  <path class="ln" d="M300 250L351.7 321.2A88 88 0 0 1 306.1 337.8z" stroke-width="1"/>
+  <text x="369" y="445" text-anchor="middle" font-size="14" data-en="Ocean" data-zh="海洋">Ocean</text>
+  <text x="369" y="462" text-anchor="middle" font-size="14" data-en="acidification" data-zh="酸化">acidification</text>
+  <path class="fc" d="M300 250L293.6 341.8A92 92 0 0 1 245.9 324.4z"/>
+  <path class="fb" d="M293.6 341.8L290.8 381.7A132 132 0 0 1 222.4 356.8L245.9 324.4A92 92 0 0 0 293.6 341.8z"/>
+  <path class="fd" d="M290.8 381.7L287.6 427.6A178 178 0 0 1 195.4 394.0L222.4 356.8A132 132 0 0 0 290.8 381.7z"/>
+  <path class="ln" d="M300 250L287.6 427.6A178 178 0 0 1 195.4 394.0z" stroke-width="1"/>
+  <text x="231" y="445" text-anchor="middle" font-size="14" data-en="Biogeochemical" data-zh="生物地球">Biogeochemical</text>
+  <text x="231" y="462" text-anchor="middle" font-size="14" data-en="flows" data-zh="化学流动">flows</text>
+  <path class="fc" d="M300 250L236.1 316.2A92 92 0 0 1 210.7 272.3z"/>
+  <path class="fb" d="M236.1 316.2L212.5 340.6A126 126 0 0 1 177.7 280.5L210.7 272.3A92 92 0 0 0 236.1 316.2z"/>
+  <path class="ln" d="M300 250L212.5 340.6A126 126 0 0 1 177.7 280.5z" stroke-width="1"/>
+  <text x="126" y="347" text-anchor="end" font-size="14" data-en="Freshwater" data-zh="淡水">Freshwater</text>
+  <text x="126" y="364" text-anchor="end" font-size="14" data-en="change" data-zh="变化">change</text>
+  <path class="fc" d="M300 250L208.5 259.6A92 92 0 0 1 217.3 209.7z"/>
+  <path class="fb" d="M208.5 259.6L180.7 262.5A120 120 0 0 1 192.1 197.4L217.3 209.7A92 92 0 0 0 208.5 259.6z"/>
+  <path class="ln" d="M300 250L180.7 262.5A120 120 0 0 1 192.1 197.4z" stroke-width="1"/>
+  <text x="102" y="212" text-anchor="end" font-size="14" data-en="Land-system" data-zh="土地系统">Land-system</text>
+  <text x="102" y="229" text-anchor="end" font-size="14" data-en="change" data-zh="变化">change</text>
+  <path class="fc" d="M300 250L223.7 198.6A92 92 0 0 1 262.6 166.0z"/>
+  <path class="fb" d="M223.7 198.6L190.6 176.2A132 132 0 0 1 246.3 129.4L262.6 166.0A92 92 0 0 0 223.7 198.6z"/>
+  <path class="fd" d="M190.6 176.2L150.8 149.3A180 180 0 0 1 226.8 85.6L246.3 129.4A132 132 0 0 0 190.6 176.2z"/>
+  <path class="ln" d="M300 250L150.8 149.3A180 180 0 0 1 226.8 85.6z" stroke-width="1"/>
+  <text x="171" y="93" text-anchor="end" font-size="14" data-en="Biosphere" data-zh="生物圈">Biosphere</text>
+  <text x="171" y="110" text-anchor="end" font-size="14" data-en="integrity" data-zh="完整性">integrity</text>
+  <circle class="ln" cx="300" cy="250" r="92" stroke-width="2"/>
+  <circle class="ln-dash" cx="300" cy="250" r="132"/>
+  <circle class="dot" cx="300" cy="250" r="3"/>
+  <rect class="fc" x="580" y="120" width="18" height="18" rx="3"/>
+  <text x="608" y="134" text-anchor="start" class="t-c" data-en="safe operating space" data-zh="安全操作空间">safe operating space</text>
+  <text x="608" y="152" text-anchor="start" class="t-s" data-en="inside the boundary" data-zh="边界之内">inside the boundary</text>
+  <rect class="fb" x="580" y="180" width="18" height="18" rx="3"/>
+  <text x="608" y="194" text-anchor="start" class="t-b" data-en="increasing risk" data-zh="风险递增区">increasing risk</text>
+  <text x="608" y="212" text-anchor="start" class="t-s" data-en="boundary crossed" data-zh="已越过边界">boundary crossed</text>
+  <rect class="fd" x="580" y="240" width="18" height="18" rx="3"/>
+  <text x="608" y="254" text-anchor="start" class="t-d" data-en="high risk" data-zh="高风险区">high risk</text>
+  <text x="608" y="272" text-anchor="start" class="t-s" data-en="far past the boundary" data-zh="远超边界">far past the boundary</text>
+  <path class="ln" stroke-width="1" stroke-dasharray="4 3" d="M580 318h18v-18h-18z"/>
+  <text x="608" y="314" text-anchor="start" data-en="not quantified" data-zh="尚未量化">not quantified</text>
+  <text x="580" y="372" text-anchor="start" class="t-s" data-en="wedge length: state in 2023" data-zh="扇区长度：2023 年的状态">wedge length: state in 2023</text>
+  <text x="776" y="456" text-anchor="end" class="t-s" data-en="schematic; status after Richardson et al. 2023" data-zh="示意；状态据 Richardson 等（2023）">schematic; status after Richardson et al. 2023</text>
+  <text x="776" y="474" text-anchor="end" class="t-s" data-en="after Rockström et al. 2009" data-zh="据 Rockström 等（2009）重绘">after Rockström et al. 2009</text>
+</svg>

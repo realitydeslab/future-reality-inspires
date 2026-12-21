@@ -12,6 +12,7 @@
   /* ---------- indexes ---------- */
   const by = (list, k = "id") => Object.fromEntries(list.map((x) => [x[k], x]));
   F.workById = by(D.works);
+  Object.entries(D.aliases || {}).forEach(([old, cur]) => { if (!F.workById[old] && F.workById[cur]) F.workById[old] = F.workById[cur]; });  // old ids keep working
   F.fieldById = by(TAX.fields);
   F.partById = by(TAX.field_groups);
   F.eraById = by(TAX.eras);
@@ -133,7 +134,7 @@
 
   function indexGlossary(g) {
     const G = { concepts: g.concepts || [], distinctions: g.distinctions || [], models: g.models || [], lanes: g.lanes || [], methods: g.methods || [],
-      all_methods: g.all_methods || 0, qualities: g.qualities || [], matrix: g.matrix || [] };
+      all_methods: g.all_methods || 0, qualities: g.qualities || [], matrix: g.matrix || [], lineage: g.lineage || null, metafuture: g.metafuture || null, qdata: g.quality || null };
     // the futures cone goes first
     G.models.sort((a, b) => (b.id === "futures-cone") - (a.id === "futures-cone"));
     G.concept = by(G.concepts); G.dist = by(G.distinctions); G.model = by(G.models); G.method = by(G.methods); G.quality = by(G.qualities); G.lane = by(G.lanes);

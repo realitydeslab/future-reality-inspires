@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Stages of history: Comte’s three stages of knowledge and Rostow’s five stages of economic growth drawn as staircases</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <rect class="fa" x="24" y="335" width="86" height="85"/>
+  <path class="ln" d="M24 335H110"/>
+  <text x="67" y="355" text-anchor="middle" class="t-a" font-size="12.5" data-en="theological" data-zh="神学阶段">theological</text>
+  <text x="67" y="371" text-anchor="middle" class="t-s" data-en="fetishism," data-zh="拜物教、">fetishism,</text>
+  <text x="67" y="387" text-anchor="middle" class="t-s" data-en="polytheism," data-zh="多神教、">polytheism,</text>
+  <text x="67" y="403" text-anchor="middle" class="t-s" data-en="monotheism" data-zh="一神教">monotheism</text>
+  <rect class="fa" x="116" y="250" width="86" height="170"/>
+  <path class="ln" d="M116 250H202"/>
+  <text x="159" y="270" text-anchor="middle" class="t-a" font-size="12.5" data-en="metaphysical" data-zh="形而上学阶段">metaphysical</text>
+  <text x="159" y="286" text-anchor="middle" class="t-s" data-en="abstract" data-zh="抽象的">abstract</text>
+  <text x="159" y="302" text-anchor="middle" class="t-s" data-en="forces" data-zh="本质与力">forces</text>
+  <rect class="fa" x="208" y="165" width="86" height="255"/>
+  <path class="ln" d="M208 165H294"/>
+  <text x="251" y="185" text-anchor="middle" class="t-a" font-size="12.5" data-en="positive" data-zh="实证阶段">positive</text>
+  <text x="251" y="201" text-anchor="middle" class="t-s" data-en="observed laws" data-zh="观察到的">observed laws</text>
+  <text x="251" y="217" text-anchor="middle" class="t-s" data-en="(science)" data-zh="规律（科学）">(science)</text>
+  <text x="159" y="446" text-anchor="middle" class="t-a" data-en="Comte (1822; 1830–42)" data-zh="孔德（1822；1830–42）">Comte (1822; 1830–42)</text>
+  <rect class="fb" x="324" y="358" width="84" height="62"/>
+  <path class="ln" d="M324 358H408"/>
+  <text x="366" y="378" text-anchor="middle" class="t-b" font-size="12.5" data-en="traditional" data-zh="传统社会">traditional</text>
+  <rect class="fb" x="414" y="296" width="84" height="124"/>
+  <path class="ln" d="M414 296H498"/>
+  <text x="456" y="316" text-anchor="middle" class="t-b" font-size="12.5" data-en="preconditions" data-zh="起飞的">preconditions</text>
+  <text x="456" y="332" text-anchor="middle" class="t-s" data-en="for take-off" data-zh="前提条件">for take-off</text>
+  <rect class="fb" x="504" y="234" width="84" height="186"/>
+  <path class="ln" d="M504 234H588"/>
+  <text x="546" y="254" text-anchor="middle" class="t-b" font-size="12.5" data-en="take-off" data-zh="起飞">take-off</text>
+  <rect class="fb" x="594" y="172" width="84" height="248"/>
+  <path class="ln" d="M594 172H678"/>
+  <text x="636" y="192" text-anchor="middle" class="t-b" font-size="12.5" data-en="drive to" data-zh="走向">drive to</text>
+  <text x="636" y="208" text-anchor="middle" class="t-s" data-en="maturity" data-zh="成熟">maturity</text>
+  <rect class="fb" x="684" y="110" width="84" height="310"/>
+  <path class="ln" d="M684 110H768"/>
+  <text x="726" y="130" text-anchor="middle" class="t-b" font-size="12.5" data-en="high mass" data-zh="大众高">high mass</text>
+  <text x="726" y="146" text-anchor="middle" class="t-s" data-en="consumption" data-zh="消费时代">consumption</text>
+  <text x="546" y="446" text-anchor="middle" class="t-b" data-en="Rostow (1959; 1960)" data-zh="罗斯托（1959；1960）">Rostow (1959; 1960)</text>
+  <text x="400" y="40" text-anchor="middle" class="t-s" data-en="history as a staircase: every society climbs the same steps" data-zh="把历史看作阶梯：每个社会都爬同样的台阶">history as a staircase: every society climbs the same steps</text>
+  <text x="776" y="474" text-anchor="end" class="t-s" data-en="after Comte 1830–42; Rostow 1960" data-zh="据孔德（1830–42）、罗斯托（1960）重绘">after Comte 1830–42; Rostow 1960</text>
+</svg>

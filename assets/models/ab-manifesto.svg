@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">A/B: design as usually understood (A) beside critical and speculative design (B)</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <rect class="fb" x="410" y="58" width="290" height="390" rx="6"/>
+  <path class="ln" d="M400 58V448"/>
+  <text x="255" y="84" text-anchor="middle" class="t-h" data-en="A" data-zh="A">A</text>
+  <text x="555" y="84" text-anchor="middle" class="t-h" data-en="B" data-zh="B">B</text>
+  <path class="ln" d="M100 98H700"/>
+  <text x="255" y="122" text-anchor="middle" data-en="Affirmative" data-zh="肯定的">Affirmative</text>
+  <text x="555" y="122" text-anchor="middle" class="t-b" data-en="Critical" data-zh="批判的">Critical</text>
+  <path class="ln-soft" d="M110 131H690"/>
+  <text x="255" y="148" text-anchor="middle" data-en="Problem solving" data-zh="解决问题">Problem solving</text>
+  <text x="555" y="148" text-anchor="middle" class="t-b" data-en="Problem finding" data-zh="发现问题">Problem finding</text>
+  <path class="ln-soft" d="M110 157H690"/>
+  <text x="255" y="174" text-anchor="middle" data-en="Provides answers" data-zh="提供答案">Provides answers</text>
+  <text x="555" y="174" text-anchor="middle" class="t-b" data-en="Asks questions" data-zh="提出问题">Asks questions</text>
+  <path class="ln-soft" d="M110 183H690"/>
+  <text x="255" y="200" text-anchor="middle" data-en="Design for production" data-zh="为生产而设计">Design for production</text>
+  <text x="555" y="200" text-anchor="middle" class="t-b" data-en="Design for debate" data-zh="为辩论而设计">Design for debate</text>
+  <path class="ln-soft" d="M110 209H690"/>
+  <text x="255" y="226" text-anchor="middle" data-en="Design as solution" data-zh="设计作为解决方案">Design as solution</text>
+  <text x="555" y="226" text-anchor="middle" class="t-b" data-en="Design as medium" data-zh="设计作为媒介">Design as medium</text>
+  <path class="ln-soft" d="M110 235H690"/>
+  <text x="255" y="252" text-anchor="middle" data-en="In the service of industry" data-zh="服务于产业">In the service of industry</text>
+  <text x="555" y="252" text-anchor="middle" class="t-b" data-en="In the service of society" data-zh="服务于社会">In the service of society</text>
+  <path class="ln-soft" d="M110 261H690"/>
+  <text x="255" y="278" text-anchor="middle" data-en="For how the world is" data-zh="为世界的现状">For how the world is</text>
+  <text x="555" y="278" text-anchor="middle" class="t-b" data-en="For how the world could be" data-zh="为世界可能的样子">For how the world could be</text>
+  <path class="ln-soft" d="M110 287H690"/>
+  <text x="255" y="304" text-anchor="middle" data-en="Science fiction" data-zh="科学幻想">Science fiction</text>
+  <text x="555" y="304" text-anchor="middle" class="t-b" data-en="Social fiction" data-zh="社会幻想">Social fiction</text>
+  <path class="ln-soft" d="M110 313H690"/>
+  <text x="255" y="330" text-anchor="middle" data-en="Futures" data-zh="未来">Futures</text>
+  <text x="555" y="330" text-anchor="middle" class="t-b" data-en="Parallel worlds" data-zh="平行世界">Parallel worlds</text>
+  <path class="ln-soft" d="M110 339H690"/>
+  <text x="255" y="356" text-anchor="middle" data-en="Applications" data-zh="应用">Applications</text>
+  <text x="555" y="356" text-anchor="middle" class="t-b" data-en="Implications" data-zh="意涵">Implications</text>
+  <path class="ln-soft" d="M110 365H690"/>
+  <text x="255" y="382" text-anchor="middle" data-en="Innovation" data-zh="创新">Innovation</text>
+  <text x="555" y="382" text-anchor="middle" class="t-b" data-en="Provocation" data-zh="激发">Provocation</text>
+  <path class="ln-soft" d="M110 391H690"/>
+  <text x="255" y="408" text-anchor="middle" data-en="Consumer" data-zh="消费者">Consumer</text>
+  <text x="555" y="408" text-anchor="middle" class="t-b" data-en="Citizen" data-zh="公民">Citizen</text>
+  <path class="ln-soft" d="M110 417H690"/>
+  <text x="255" y="434" text-anchor="middle" data-en="Makes us buy" data-zh="让我们购买">Makes us buy</text>
+  <text x="555" y="434" text-anchor="middle" class="t-b" data-en="Makes us think" data-zh="让我们思考">Makes us think</text>
+  <text x="400" y="474" text-anchor="middle" class="t-s" data-en="13 of the 22 pairs" data-zh="22 对中的 13 对">13 of the 22 pairs</text>
+  <text x="776" y="474" text-anchor="end" class="t-s" data-en="after Dunne &amp; Raby 2009, 2013" data-zh="据 Dunne 与 Raby（2009、2013）">after Dunne &amp; Raby 2009, 2013</text>
+</svg>

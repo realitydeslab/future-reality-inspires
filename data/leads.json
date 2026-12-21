@@ -50,9 +50,39 @@
   "batch": "institutions"
  },
  {
+  "title": "Singapore, Risk Assessment and Horizon Scanning (RAHS, 2004)",
+  "why": "Launch year and host office not confirmed against an official page (csf.gov.sg does not say); kept only as a mention in the CSF group.",
+  "batch": "institutions"
+ },
+ {
   "title": "Atlantic Storm (2005)",
   "why": "Wikipedia page exists but has no description; organiser page could not be loaded. Left out for now.",
   "batch": "institutions"
+ },
+ {
+  "title": "Taejun (David) Lee, 'Rethinking anticipation in the age of generative AI: Toward a theory of hybrid anticipation', Futures 185 (doi 10.1016/j.futures.2026.103958)",
+  "why": "DOI and title confirmed on Crossref, but no abstract could be read (publisher page refuses automated requests), so no one-line idea was written.",
+  "batch": "latest_2026_12"
+ },
+ {
+  "title": "Atlantic Council, Global Foresight 2036 (April 2026)",
+  "why": "The report page did not load for an automated request; add to institutions/security once the page is checked by hand.",
+  "batch": "latest_2026_12"
+ },
+ {
+  "title": "Disclosure Day (Steven Spielberg, 2026) and Good Luck, Have Fun, Don't Die (Gore Verbinski, 2025)",
+  "why": "Both confirmed on Wikipedia; left out of this batch as less central to futures than the four screen works entered.",
+  "batch": "latest_2026_12"
+ },
+ {
+  "title": "UNEP, Emissions Gap Report 2026: The Point of Return (21 Oct 2026); EU Strategic Foresight Report 2026; International AI Safety Report 2026",
+  "why": "Yearly editions of series that already have one entry each (planetary/climate, institutions/international, ai/singularity); not entered again.",
+  "batch": "latest_2026_12"
+ },
+ {
+  "title": "Neuromancer (Apple TV series)",
+  "why": "Wikipedia gives the premiere as 22 January 2027; add after release.",
+  "batch": "latest_2026_12"
  },
  {
   "title": "George Chaplin, Glenn D. Paige (eds.), Hawaii 2000: Continuing Experiment in Anticipatory Democracy (University Press of Hawaii)",
@@ -272,6 +302,146 @@
  {
   "title": "Biopresence: image",
   "why": "Drafted with sub 'critical', 2002 (BCL's own 'Since 2002'; the seed said 2004), but no image was found.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Nanotopia (Michael Burton)",
+  "why": "Year (seed 2006) not confirmed: his old site (michael-burton.co.uk, Wayback) is image-only; Burton Nitta history page omits it.",
+  "batch": "speculative"
+ },
+ {
+  "title": "The Race (Michael Burton, 2007)",
+  "why": "Year confirmed on burtonnitta.co.uk news/history, but no project page with text or image found (old site image-only); could be drafted with url=burtonnitta newsandhistory and no image.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Circumventive Organs (Agi Haines)",
+  "why": "Project page https://www.agihaines.com/circumventive-organs loads (og image is a sitewide Wix image) but gives no year; seed 2013 unconfirmed.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Attenborough Design Group (James Chambers, 2010)",
+  "why": "Core77 (20 July 2010) and MoMA Talk to Me confirm it, but the MoMA object page is 403 to scripts and jameschambers.co.uk is now his chair workshop; no designer page.",
+  "batch": "speculative"
+ },
+ {
+  "title": "All That I Am (Koby Barhad, 2012)",
+  "why": "kobybarhad.com is a JS app with no project route; no DI Wayback page; web search budget ran out before another source was found.",
+  "batch": "speculative"
+ },
+ {
+  "title": "The Superstitious Fund (Shing Tat Chung, 2012)",
+  "why": "DI Wayback lists shing-tat-chung/superstitious-fund-project but the page itself is not archived.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Biophilia: Organ Crafting (Veronica Ranner, 2011)",
+  "why": "DI Wayback lists veronica-ranner/b-i-o-p-h-i-l-i but the page is not archived.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Sixth Sense Propagator / Commoditised Warfare (Yosuke Ushigome)",
+  "why": "DI Wayback page for Sixth Sense Propagator exists (first-year work, no year); Commoditised Warfare not found.",
+  "batch": "speculative"
+ },
+ {
+  "title": "The Minutine Space (Mikael Metthey)",
+  "why": "No DI Wayback page for mikael-metthey; Metthey drafted only as co-author of Pathogen Hunter (2010).",
+  "batch": "speculative"
+ },
+ {
+  "title": "The Monopoly of Legitimate Use (Tobias Revell, 2014)",
+  "why": "Confirmed at https://tobiasrevell.com/The-Monopoly-of-Legitimate-Use-2014-05, but og:image is a 480px gif; left out to keep two per designer. Easy add with img=Bumper5web_o.jpg.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Hacking Yoghurt (Tuur Van Balen)",
+  "why": "No page on cohenvanbalen.com (404); not found elsewhere.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Near Future Algae Symbiosis Suit (Burton Nitta)",
+  "why": "Part of Algaculture, which is already in speculative.py.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Uninvited Guests (Superflux, 2015)",
+  "why": "Elsewhere: designfiction.py.",
+  "batch": "speculative"
+ },
+ {
+  "title": "E. chromi Wikipedia page",
+  "why": "Not checked (Wikipedia API rate-limited during this run); add wiki= if 'E. chromi' exists.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Swallowable Parfum (Lucy McRae, with Sheref Mansy)",
+  "why": "Own page https://www.lucymcrae.net/swallowable-parfum confirms title and collaborator but gives no year; Wikipedia gives none; the cited Live Lab is 2013 and her Vimeo 'Swallowable Parfum – The Lab.' (83456125) is from Jan 2014. 2011 (seed) unconfirmed. Page og:image is a generic site image; use img https://images.squarespace-cdn.com/content/v1/59070617ebbd1a679b87f1de/1497503053218-QSZ7WC4WL9132SE0YG4J/LucyMcRae_Swallowable+Parfum_1900x1200px_07.jpg once the year is confirmed.",
+  "batch": "speculative"
+ },
+ {
+  "title": "LucyandBart (Lucy McRae, Bart Hess)",
+  "why": "Own page https://www.lucymcrae.net/lucyandbart: a photographic collaboration with no dated single work; Wikipedia cites a Yatzer piece of 4 May 2008 only. No title+year for one work.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Walden Note-Money / Electric Money / Crime Pays / 2 Million and 1AD (Austin Houldsworth)",
+  "why": "Archived austinhouldsworth.co.uk pages confirm titles and content (Electric Money from an Intel brief at DI; Walden Note-Money part of a 3-year 'counter-fictional design' research project) but state no years. Born 1983 (his site).",
+  "batch": "speculative"
+ },
+ {
+  "title": "Under Black Carpets (Ilona Gaynor)",
+  "why": "Archived ilonagaynor.co.uk page says 'the project is currently ongoing' (LA bank heists around One Wilshire, with FBI/LAPD archives); no year stated.",
+  "batch": "speculative"
+ },
+ {
+  "title": "OpenSurgery (Frank Kolkman, 2015)",
+  "why": "frankkolkman.com is an unconnected Cargo domain and no archived project page exists; web search budget exhausted before another source was found.",
+  "batch": "speculative"
+ },
+ {
+  "title": "The One-Way Ticket (Joseph Popper, 2012)",
+  "why": "RCA DI page (Popper 2010–12) names it his thesis project, but the project page was not archived and josephpopper.com is parked; no image or film found.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Belief Systems / Hello World (Bernd Hopfengärtner)",
+  "why": "No RCA DI page under the usual slugs; hopfengaertner.com archive is empty. Not verified.",
+  "batch": "speculative"
+ },
+ {
+  "title": "The Energy Pilots (Elliott P. Montgomery)",
+  "why": "RCA DI page (Montgomery 2009–11) lists The Energy Pilots, Symbiotic Households, Vehicular Acoustics Monitoring, Voices of Keystrokes; no project page or year archived (epmid.com is JS-only).",
+  "batch": "speculative"
+ },
+ {
+  "title": "Human Hyena (Paul Gong)",
+  "why": "No designer site or archived DI page found; not verified.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Biomaids (Raphael Kim)",
+  "why": "Archived DI page confirms the film (synthetic biology, 2nd year c. 2011–12) but no exact year; lower standing.",
+  "batch": "speculative"
+ },
+ {
+  "title": "A New Scottish Enlightenment (Mohammed J. Ali)",
+  "why": "DI page (first year 2013) lists only 'Part 1: Energy'; title not found.",
+  "batch": "speculative"
+ },
+ {
+  "title": "LED Eyelash (Soomi Park); Hwang Kim; Dash MacDonald; Nitipak Samsen",
+  "why": "Not in the archived DI project lists checked (Soomi Park: Vauxhall Through Teeth!, The Soul Catcher, Striving for 100% Privacy); not verified.",
+  "batch": "speculative"
+ },
+ {
+  "title": "Prospectus for a Future Body (Sascha Pohflepp?)",
+  "why": "Not among the works listed on pohflepp.com/pohflepp.net archives; probably misremembered.",
+  "batch": "speculative"
+ },
+ {
+  "title": "New Survivalism (Jessica Charlesworth & Tim Parsons)",
+  "why": "Not checked: web search budget exhausted.",
   "batch": "speculative"
  }
 ]

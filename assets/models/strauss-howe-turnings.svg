@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">The Strauss–Howe turnings: a saeculum of about 80–90 years divided into High, Awakening, Unraveling and Crisis</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="fc" d="M301.2 180.0L303.0 80.0A170 170 0 0 1 470.0 247.0L370.0 248.8A70 70 0 0 0 301.2 180.0z"/>
+  <text x="385" y="163" text-anchor="middle" class="t-c" font-size="16" data-en="High" data-zh="高潮">High</text>
+  <text x="385" y="181" text-anchor="middle" class="t-s" data-en="spring" data-zh="春">spring</text>
+  <text x="441" y="109" text-anchor="start" class="t-s" data-en="Prophets born" data-zh="先知型一代出生">Prophets born</text>
+  <path class="fb" d="M370.0 251.2L470.0 253.0A170 170 0 0 1 303.0 420.0L301.2 320.0A70 70 0 0 0 370.0 251.2z"/>
+  <text x="385" y="333" text-anchor="middle" class="t-b" font-size="16" data-en="Awakening" data-zh="觉醒">Awakening</text>
+  <text x="385" y="351" text-anchor="middle" class="t-s" data-en="summer" data-zh="夏">summer</text>
+  <text x="441" y="397" text-anchor="start" class="t-s" data-en="Nomads born" data-zh="游牧型一代出生">Nomads born</text>
+  <path class="fd" d="M298.8 320.0L297.0 420.0A170 170 0 0 1 130.0 253.0L230.0 251.2A70 70 0 0 0 298.8 320.0z"/>
+  <text x="215" y="333" text-anchor="middle" class="t-d" font-size="16" data-en="Unraveling" data-zh="瓦解">Unraveling</text>
+  <text x="215" y="351" text-anchor="middle" class="t-s" data-en="autumn" data-zh="秋">autumn</text>
+  <text x="159" y="397" text-anchor="end" class="t-s" data-en="Heroes born" data-zh="英雄型一代出生">Heroes born</text>
+  <path class="fa" d="M230.0 248.8L130.0 247.0A170 170 0 0 1 297.0 80.0L298.8 180.0A70 70 0 0 0 230.0 248.8z"/>
+  <text x="215" y="163" text-anchor="middle" class="t-a" font-size="16" data-en="Crisis" data-zh="危机">Crisis</text>
+  <text x="215" y="181" text-anchor="middle" class="t-s" data-en="winter" data-zh="冬">winter</text>
+  <text x="159" y="109" text-anchor="end" class="t-s" data-en="Artists born" data-zh="艺术家型一代出生">Artists born</text>
+  <circle class="ln" cx="300" cy="250" r="170"/>
+  <circle class="ln" cx="300" cy="250" r="70"/>
+  <path class="ln" d="M300 180L300 80"/>
+  <path class="ln" d="M370 250L470 250"/>
+  <path class="ln" d="M300 320L300 420"/>
+  <path class="ln" d="M230 250L130 250"/>
+  <path class="ln" d="M330 64A186 186 0 0 1 393 89" marker-end="url(#arr)"/>
+  <text x="300" y="246" text-anchor="middle" class="t-h" data-en="saeculum" data-zh="世纪轮回">saeculum</text>
+  <text x="300" y="266" text-anchor="middle" class="t-s" data-en="≈ 80–90 years" data-zh="约 80–90 年">≈ 80–90 years</text>
+  <text x="560" y="200" text-anchor="start" class="t-s" data-en="each turning ≈ 20–25 years," data-zh="每个转折约 20–25 年，">each turning ≈ 20–25 years,</text>
+  <text x="560" y="220" text-anchor="start" class="t-s" data-en="the length of a generation" data-zh="约为一代人的长度">the length of a generation</text>
+  <text x="560" y="260" text-anchor="start" class="t-s" data-en="a new generation is born" data-zh="每个转折中出生的一代人">a new generation is born</text>
+  <text x="560" y="280" text-anchor="start" class="t-s" data-en="into each turning and" data-zh="形成一种原型，">into each turning and</text>
+  <text x="560" y="300" text-anchor="start" class="t-s" data-en="forms an archetype" data-zh="在下一轮中扮演相应角色">forms an archetype</text>
+  <text x="776" y="474" text-anchor="end" class="t-s" data-en="after Strauss &amp; Howe 1991, 1997" data-zh="据 Strauss 与 Howe（1991、1997）重绘">after Strauss &amp; Howe 1991, 1997</text>
+</svg>

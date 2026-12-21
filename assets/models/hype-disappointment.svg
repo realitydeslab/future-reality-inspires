@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Hype and disappointment: expectations rise and fall in repeated waves, driven by the promise–requirement cycle</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="ln" d="M60 250H744" marker-end="url(#arr)"/>
+  <path class="ln" d="M60 250V50" marker-end="url(#arr)"/>
+  <text x="68" y="60" text-anchor="start" class="t-s" data-en="expectations" data-zh="期望">expectations</text>
+  <text x="744" y="272" text-anchor="end" class="t-s" data-en="time" data-zh="时间">time</text>
+  <path class="sb" d="M70 230C120 225 150 80 190 80C230 80 240 215 290 215C330 215 360 120 400 118C440 116 450 205 500 205C540 205 570 150 610 148C650 146 670 190 730 192"/>
+  <text x="190" y="70" text-anchor="middle" class="t-b" data-en="hype" data-zh="热潮">hype</text>
+  <text x="290" y="238" text-anchor="middle" class="t-b" data-en="disappointment" data-zh="失望">disappointment</text>
+  <text x="400" y="106" text-anchor="middle" class="t-b" data-en="a new promise" data-zh="新的承诺">a new promise</text>
+  <text x="610" y="136" text-anchor="middle" class="t-s" data-en="and again" data-zh="如此反复">and again</text>
+  <path class="ln-soft" d="M60 282H740"/>
+  <text x="400" y="308" text-anchor="middle" font-weight="600" data-en="The promise–requirement cycle (van Lente 1993)" data-zh="承诺—要求循环（van Lente 1993）">The promise–requirement cycle (van Lente 1993)</text>
+  <text x="130" y="400" text-anchor="middle" class="t-a" data-en="promise" data-zh="承诺">promise</text>
+  <text x="130" y="418" text-anchor="middle" class="t-s" data-en="“this will be possible”" data-zh="“这将会成为可能”">“this will be possible”</text>
+  <text x="310" y="360" text-anchor="middle" class="t-a" data-en="resources" data-zh="资源">resources</text>
+  <text x="310" y="378" text-anchor="middle" class="t-s" data-en="money, attention, agendas" data-zh="资金、关注、议程">money, attention, agendas</text>
+  <text x="490" y="360" text-anchor="middle" class="t-a" data-en="requirement" data-zh="要求">requirement</text>
+  <text x="490" y="378" text-anchor="middle" class="t-s" data-en="milestones, obligations" data-zh="里程碑与义务">milestones, obligations</text>
+  <text x="670" y="400" text-anchor="middle" class="t-a" data-en="work to deliver" data-zh="努力兑现">work to deliver</text>
+  <text x="670" y="418" text-anchor="middle" class="t-s" data-en="or a replacement promise" data-zh="或换上新的承诺">or a replacement promise</text>
+  <path class="ln" d="M190 384C220 368 240 362 250 360" marker-end="url(#arr)"/>
+  <path class="ln" d="M380 354H420" marker-end="url(#arr)"/>
+  <path class="ln" d="M560 360C590 364 610 372 630 382" marker-end="url(#arr)"/>
+  <path class="ln-dash" d="M640 432C560 462 260 462 160 432" marker-end="url(#arr-soft)"/>
+  <text x="740" y="60" text-anchor="end" class="t-s" data-en="schematic, after Borup, Brown, Konrad &amp; van Lente 2006" data-zh="示意，据 Borup、Brown、Konrad 与 van Lente（2006）">schematic, after Borup, Brown, Konrad &amp; van Lente 2006</text>
+</svg>

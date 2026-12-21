@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">The Thing From The Future: arc, terrain, object and mood combine into a prompt</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <rect class="fa" x="50" y="70" width="140" height="180" rx="8"/><rect class="sa" x="50" y="70" width="140" height="180" rx="8"/>
+  <text x="120" y="100" text-anchor="middle" class="t-a" data-en="Arc" data-zh="时间弧">Arc</text>
+  <text x="120" y="124" text-anchor="middle" class="t-s" data-en="type of future" data-zh="未来的类型">type of future</text>
+  <text x="120" y="140" text-anchor="middle" class="t-s" data-en="+ time horizon" data-zh="与时间跨度">+ time horizon</text>
+  <path class="ln-soft" d="M66 158H174"/>
+  <text x="120" y="196" text-anchor="middle" data-en="grow," data-zh="增长，">grow,</text>
+  <text x="120" y="216" text-anchor="middle" data-en="a few years on" data-zh="几年之后">a few years on</text>
+  <path class="ln" d="M120 254L319 316" marker-end="url(#arr)"/>
+  <rect class="fc" x="230" y="70" width="140" height="180" rx="8"/><rect class="sc" x="230" y="70" width="140" height="180" rx="8"/>
+  <text x="300" y="100" text-anchor="middle" class="t-c" data-en="Terrain" data-zh="领域">Terrain</text>
+  <text x="300" y="124" text-anchor="middle" class="t-s" data-en="a place or" data-zh="地点或">a place or</text>
+  <text x="300" y="140" text-anchor="middle" class="t-s" data-en="a domain" data-zh="活动领域">a domain</text>
+  <path class="ln-soft" d="M246 158H354"/>
+  <text x="300" y="206" text-anchor="middle" data-en="a zoo" data-zh="动物园">a zoo</text>
+  <path class="ln" d="M300 254L373 316" marker-end="url(#arr)"/>
+  <rect class="fd" x="410" y="70" width="140" height="180" rx="8"/><rect class="sd" x="410" y="70" width="140" height="180" rx="8"/>
+  <text x="480" y="100" text-anchor="middle" class="t-d" data-en="Object" data-zh="物件">Object</text>
+  <text x="480" y="124" text-anchor="middle" class="t-s" data-en="the kind of" data-zh="未来之物">the kind of</text>
+  <text x="480" y="140" text-anchor="middle" class="t-s" data-en="future thing" data-zh="的类别">future thing</text>
+  <path class="ln-soft" d="M426 158H534"/>
+  <text x="480" y="206" text-anchor="middle" data-en="a beverage" data-zh="饮料">a beverage</text>
+  <path class="ln" d="M480 254L427 316" marker-end="url(#arr)"/>
+  <rect class="fb" x="590" y="70" width="140" height="180" rx="8"/><rect class="sb" x="590" y="70" width="140" height="180" rx="8"/>
+  <text x="660" y="100" text-anchor="middle" class="t-b" data-en="Mood" data-zh="情绪">Mood</text>
+  <text x="660" y="124" text-anchor="middle" class="t-s" data-en="how it feels" data-zh="与之相遇">how it feels</text>
+  <text x="660" y="140" text-anchor="middle" class="t-s" data-en="to meet it" data-zh="的感受">to meet it</text>
+  <path class="ln-soft" d="M606 158H714"/>
+  <text x="660" y="206" text-anchor="middle" data-en="disgust" data-zh="厌恶">disgust</text>
+  <path class="ln" d="M660 254L481 316" marker-end="url(#arr)"/>
+  <rect class="f0" x="150" y="320" width="500" height="64" rx="8"/><rect class="ln" x="150" y="320" width="500" height="64" rx="8"/>
+  <text x="400" y="346" text-anchor="middle" class="t-h" data-en="describe a thing from that future" data-zh="描述一件来自那个未来的东西">describe a thing from that future</text>
+  <text x="400" y="368" text-anchor="middle" class="t-s" data-en="one card from each suit makes a prompt" data-zh="每种花色各抽一张，组成一个题目">one card from each suit makes a prompt</text>
+  <path class="ln" d="M400 388V416" marker-end="url(#arr)"/>
+  <text x="400" y="440" text-anchor="middle" data-en="e.g. ZooShooters: a drink that lets you feel" data-zh="例如 ZooShooters：一种饮料，">e.g. ZooShooters: a drink that lets you feel</text>
+  <text x="400" y="460" text-anchor="middle" data-en="the suffering of a caged animal" data-zh="喝下去便能体会笼中动物的痛苦">the suffering of a caged animal</text>
+  <text x="776" y="40" text-anchor="end" class="t-s" data-en="after Candy &amp; Watson 2014; Candy 2018" data-zh="据 Candy 与 Watson（2014）、Candy（2018）绘制">after Candy &amp; Watson 2014; Candy 2018</text>
+</svg>

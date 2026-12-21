@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Secular cycles: population rises and stalls in an integrative phase, then instability peaks and population falls in a disintegrative phase</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="ln" d="M70 400H752" marker-end="url(#arr)"/>
+  <text x="752" y="424" text-anchor="end" class="t-s" data-en="time: one cycle ≈ 200–300 years" data-zh="时间：一个周期约 200–300 年">time: one cycle ≈ 200–300 years</text>
+  <rect class="fc" x="80" y="110" width="350" height="290"/>
+  <rect class="fb" x="430" y="110" width="300" height="290"/>
+  <text x="185" y="132" text-anchor="middle" font-size="14" data-en="expansion" data-zh="扩张">expansion</text>
+  <text x="360" y="132" text-anchor="middle" font-size="14" data-en="stagflation" data-zh="滞胀">stagflation</text>
+  <path class="ln-soft" d="M290 110V400"/>
+  <text x="495" y="132" text-anchor="middle" font-size="14" data-en="crisis" data-zh="危机">crisis</text>
+  <path class="ln-soft" d="M430 110V400"/>
+  <text x="645" y="132" text-anchor="middle" font-size="14" data-en="depression" data-zh="萧条">depression</text>
+  <path class="ln-soft" d="M560 110V400"/>
+  <text x="255" y="96" text-anchor="middle" class="t-c" data-en="integrative phase" data-zh="整合阶段">integrative phase</text>
+  <text x="580" y="96" text-anchor="middle" class="t-b" data-en="disintegrative phase" data-zh="瓦解阶段">disintegrative phase</text>
+  <path class="sa" d="M80.0 321.9L85.0 320.9L90.0 319.8L95.0 318.5L100.0 317.1L105.0 315.5L110.0 313.8L115.0 311.9L120.0 309.7L125.0 307.4L130.0 304.8L135.0 302.0L140.0 299.0L145.0 295.7L150.0 292.1L155.0 288.3L160.0 284.3L165.0 280.0L170.0 275.5L175.0 270.7L180.0 265.8L185.0 260.8L190.0 255.6L195.0 250.3L200.0 245.0L205.0 239.7L210.0 234.4L215.0 229.2L220.0 224.2L225.0 219.3L230.0 214.5L235.0 210.0L240.0 205.7L245.0 201.7L250.0 197.9L255.0 194.3L260.0 191.0L265.0 188.0L270.0 185.2L275.0 182.6L280.0 180.3L285.0 178.1L290.0 176.2L295.0 174.5L300.0 172.9L305.0 171.5L310.0 170.2L315.0 169.1L320.0 168.1L325.0 167.2L330.0 166.4L335.0 165.7L340.0 165.1L345.0 164.5L350.0 164.1L355.0 163.6L360.0 163.3L365.0 163.0L370.0 162.8L375.0 162.6L380.0 162.5L385.0 162.4L390.0 162.4L395.0 162.5L400.0 162.6L405.0 162.8L410.0 163.2L415.0 163.7L420.0 164.3L425.0 165.1L430.0 166.1L435.0 167.4L440.0 169.0L445.0 171.0L450.0 173.4L455.0 176.3L460.0 179.8L465.0 183.9L470.0 188.7L475.0 194.2L480.0 200.3L485.0 207.1L490.0 214.4L495.0 222.1L500.0 230.0L505.0 237.9L510.0 245.6L515.0 252.9L520.0 259.7L525.0 265.8L530.0 271.3L535.0 276.0L540.0 280.1L545.0 283.6L550.0 286.4L555.0 288.8L560.0 290.7L565.0 292.2L570.0 293.4L575.0 294.4L580.0 295.0L585.0 295.5L590.0 295.8L595.0 295.9L600.0 295.9L605.0 295.8L610.0 295.5L615.0 295.1L620.0 294.6L625.0 294.0L630.0 293.3L635.0 292.4L640.0 291.4L645.0 290.3L650.0 289.1L655.0 287.8L660.0 286.3L665.0 284.8L670.0 283.2L675.0 281.6L680.0 280.0L685.0 278.3L690.0 276.7L695.0 275.1L700.0 273.6L705.0 272.1L710.0 270.7L715.0 269.5L720.0 268.3L725.0 267.3L730.0 266.4"/>
+  <text x="205" y="205" text-anchor="end" class="t-a" data-en="population" data-zh="人口">population</text>
+  <path class="sd" d="M80.0 375.0L84.0 375.0L88.0 375.0L92.0 375.0L96.0 375.0L100.0 375.0L104.0 375.0L108.0 375.0L112.0 375.0L116.0 375.0L120.0 375.0L124.0 375.0L128.0 375.0L132.0 375.0L136.0 375.0L140.0 375.0L144.0 375.0L148.0 375.0L152.0 375.0L156.0 375.0L160.0 375.0L164.0 375.0L168.0 375.0L172.0 375.0L176.0 375.0L180.0 375.0L184.0 375.0L188.0 375.0L192.0 375.0L196.0 375.0L200.0 375.0L204.0 375.0L208.0 375.0L212.0 375.0L216.0 375.0L220.0 375.0L224.0 375.0L228.0 375.0L232.0 375.0L236.0 375.0L240.0 375.0L244.0 375.0L248.0 375.0L252.0 375.0L256.0 375.0L260.0 375.0L264.0 375.0L268.0 375.0L272.0 375.0L276.0 375.0L280.0 375.0L284.0 375.0L288.0 375.0L292.0 375.0L296.0 375.0L300.0 375.0L304.0 375.0L308.0 375.0L312.0 375.0L316.0 375.0L320.0 375.0L324.0 375.0L328.0 375.0L332.0 375.0L336.0 375.0L340.0 374.9L344.0 374.9L348.0 374.9L352.0 374.8L356.0 374.7L360.0 374.6L364.0 374.5L368.0 374.3L372.0 374.0L376.0 373.6L380.0 373.1L384.0 372.4L388.0 371.6L392.0 370.5L396.0 369.1L400.0 367.4L404.0 365.3L408.0 362.7L412.0 359.6L416.0 355.9L420.0 351.6L424.0 346.7L428.0 341.0L432.0 334.6L436.0 327.5L440.0 319.8L444.0 311.5L448.0 302.7L452.0 293.6L456.0 284.3L460.0 274.9L464.0 265.8L468.0 257.1L472.0 249.1L476.0 241.9L480.0 235.8L484.0 230.9L488.0 227.4L492.0 225.4L496.0 225.0L500.0 226.2L504.0 229.0L508.0 233.2L512.0 238.7L516.0 245.3L520.0 253.0L524.0 261.4L528.0 270.3L532.0 279.6L536.0 288.9L540.0 298.2L544.0 307.2L548.0 315.7L552.0 323.7L556.0 331.0L560.0 337.5L564.0 343.1L568.0 347.5L572.0 350.4L576.0 351.3L580.0 349.8L584.0 345.3L588.0 337.5L592.0 326.7L596.0 313.9L600.0 300.5L604.0 288.8L608.0 280.9L612.0 278.4L616.0 281.9L620.0 290.9L624.0 303.8L628.0 318.6L632.0 333.1L636.0 345.7L640.0 355.7L644.0 362.6L648.0 366.6L652.0 367.9L656.0 366.8L660.0 363.3L664.0 357.3L668.0 349.1L672.0 339.1L676.0 328.3L680.0 318.1L684.0 310.0L688.0 305.6L692.0 305.6L696.0 310.0L700.0 318.1L704.0 328.3L708.0 339.2L712.0 349.2L716.0 357.7L720.0 364.1L724.0 368.6L728.0 371.5"/>
+  <text x="452" y="268" text-anchor="end" class="t-d" data-en="instability" data-zh="动荡">instability</text>
+  <text x="650" y="166" text-anchor="middle" class="t-s" data-en="“fathers-and-sons”" data-zh="“父与子”">“fathers-and-sons”</text>
+  <text x="650" y="182" text-anchor="middle" class="t-s" data-en="waves of violence" data-zh="式的暴力起伏">waves of violence</text>
+  <text x="776" y="474" text-anchor="end" class="t-s" data-en="schematic; after Turchin &amp; Nefedov 2009" data-zh="示意；据 Turchin 与 Nefedov（2009）重绘">schematic; after Turchin &amp; Nefedov 2009</text>
+</svg>

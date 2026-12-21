@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Gott's delta t argument and the Lindy effect: predicting how long something will last from how long it has lasted</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <text x="210" y="60" text-anchor="middle" class="t-h" data-en="Gott’s delta t (1993)" data-zh="Gott 的 Δt 论证（1993）">Gott’s delta t (1993)</text>
+  <rect class="f0" x="50" y="130" width="320" height="34" rx="4"/>
+  <rect class="fa" x="58" y="130" width="304" height="34"/>
+  <path class="ln" d="M50 130V164M370 130V164"/>
+  <text x="50" y="186" text-anchor="middle" class="t-s" data-en="start" data-zh="开始">start</text>
+  <text x="370" y="186" text-anchor="middle" class="t-s" data-en="end" data-zh="结束">end</text>
+  <text x="210" y="152" text-anchor="middle" class="t-a" data-en="95% of the lifetime" data-zh="寿命的中间 95%">95% of the lifetime</text>
+  <text x="210" y="116" text-anchor="middle" class="t-s" data-en="you are probably not at the very edge" data-zh="你多半不在两端">you are probably not at the very edge</text>
+  <path class="ln" d="M130 120V176" stroke-width="2.5"/>
+  <text x="130" y="202" text-anchor="middle" font-weight="600" data-en="now" data-zh="现在">now</text>
+  <path class="sb" d="M52 220H130"/>
+  <path class="sc" d="M130 220H370" stroke-dasharray="6 5"/>
+  <text x="90" y="242" text-anchor="middle" class="t-b" data-en="past: t" data-zh="已过：t">past: t</text>
+  <text x="250" y="242" text-anchor="middle" class="t-c" data-en="future: ?" data-zh="未来：？">future: ?</text>
+  <text x="210" y="290" text-anchor="middle" font-size="14" data-en="95%: future between t ÷ 39 and 39 × t" data-zh="95% 置信：未来在 t÷39 与 39×t 之间">95%: future between t ÷ 39 and 39 × t</text>
+  <text x="210" y="314" text-anchor="middle" font-size="14" data-en="50%: between t ÷ 3 and 3 × t" data-zh="50% 置信：在 t÷3 与 3×t 之间">50%: between t ÷ 3 and 3 × t</text>
+  <text x="210" y="360" text-anchor="middle" class="t-s" data-en="Berlin Wall, 1969: 8 years old" data-zh="柏林墙，1969：已立 8 年">Berlin Wall, 1969: 8 years old</text>
+  <text x="210" y="378" text-anchor="middle" class="t-s" data-en="→ 50%: another 2⅔ to 24 years" data-zh="→ 50%：再立 2⅔ 至 24 年">→ 50%: another 2⅔ to 24 years</text>
+  <text x="210" y="396" text-anchor="middle" class="t-s" data-en="it fell in 1989, 20 years later" data-zh="它在 20 年后的 1989 年倒下">it fell in 1989, 20 years later</text>
+  <path class="ln-soft" d="M400 60V440"/>
+  <path class="ln" d="M450 400H750" marker-end="url(#arr)"/>
+  <path class="ln" d="M450 400V90" marker-end="url(#arr)"/>
+  <text x="600" y="60" text-anchor="middle" class="t-h" data-en="The Lindy effect" data-zh="林迪效应">The Lindy effect</text>
+  <text x="744" y="426" text-anchor="end" class="t-s" data-en="age so far" data-zh="已存在的时长">age so far</text>
+  <text x="458" y="100" text-anchor="start" class="t-s" data-en="expected remaining life" data-zh="预期剩余寿命">expected remaining life</text>
+  <path class="sa" d="M450 390L720 150"/>
+  <path class="sb" d="M450 240C560 250 640 320 720 385"/>
+  <text x="640" y="160" text-anchor="end" class="t-a" data-en="non-perishable" data-zh="不易朽的">non-perishable</text>
+  <text x="640" y="178" text-anchor="end" class="t-s" data-en="books, ideas, technologies" data-zh="书、观念、技术">books, ideas, technologies</text>
+  <text x="585" y="362" text-anchor="middle" class="t-b" data-en="perishable" data-zh="易朽的">perishable</text>
+  <text x="585" y="380" text-anchor="middle" class="t-s" data-en="people, animals" data-zh="人、动物">people, animals</text>
+  <text x="740" y="476" text-anchor="end" class="t-s" data-en="schematic, after Gott 1993; Goldman 1964, Mandelbrot 1982, Taleb 2012" data-zh="示意，据 Gott（1993）；Goldman（1964）、Mandelbrot（1982）、Taleb（2012）">schematic, after Gott 1993; Goldman 1964, Mandelbrot 1982, Taleb 2012</text>
+</svg>

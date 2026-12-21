@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Hindcast and forecast: a model is run over the past and compared with observations, then run forward into a widening forecast</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="ln" d="M60 420H744" marker-end="url(#arr)"/>
+  <path class="ln" d="M60 420V70" marker-end="url(#arr)"/>
+  <rect class="f0" x="300" y="80" width="160" height="330"/>
+  <path class="ln-dash" d="M460 80V410"/>
+  <g class="dot"><circle cx="80" cy="330" r="3"/><circle cx="100" cy="318" r="3"/><circle cx="120" cy="326" r="3"/><circle cx="140" cy="305" r="3"/><circle cx="160" cy="312" r="3"/><circle cx="180" cy="296" r="3"/><circle cx="200" cy="300" r="3"/><circle cx="220" cy="284" r="3"/><circle cx="240" cy="290" r="3"/><circle cx="260" cy="270" r="3"/><circle cx="280" cy="276" r="3"/><circle cx="300" cy="262" r="3"/><circle cx="320" cy="268" r="3"/><circle cx="340" cy="250" r="3"/><circle cx="360" cy="256" r="3"/><circle cx="380" cy="238" r="3"/><circle cx="400" cy="244" r="3"/><circle cx="420" cy="228" r="3"/><circle cx="440" cy="232" r="3"/><circle cx="460" cy="218" r="3"/></g>
+  <path class="sa" d="M80 326C200 302 300 276 460 224"/>
+  <path class="fa" d="M460 224L740 110V250z"/>
+  <path class="sa" d="M460 224L740 180" stroke-dasharray="7 6"/>
+  <text x="60" y="60" text-anchor="start" class="t-s" data-en="the quantity modelled" data-zh="被模拟的量">the quantity modelled</text>
+  <text x="744" y="446" text-anchor="end" class="t-s" data-en="time" data-zh="时间">time</text>
+  <text x="460" y="446" text-anchor="middle" class="t-s" data-en="now" data-zh="现在">now</text>
+  <text x="180" y="120" text-anchor="middle" class="t-s" data-en="fitting (tuning) period" data-zh="拟合（调参）期">fitting (tuning) period</text>
+  <text x="380" y="104" text-anchor="middle" class="t-s" data-en="held-out test period" data-zh="留出的检验期">held-out test period</text>
+  <text x="180" y="360" text-anchor="middle" data-en="observations" data-zh="观测值">observations</text>
+  <text x="170" y="222" text-anchor="middle" class="t-a" data-en="hindcast: the model" data-zh="回报：模型">hindcast: the model</text>
+  <text x="170" y="240" text-anchor="middle" class="t-a" data-en="run over the past" data-zh="在过去上运行">run over the past</text>
+  <text x="610" y="120" text-anchor="middle" class="t-a" data-en="forecast" data-zh="预报">forecast</text>
+  <text x="640" y="290" text-anchor="middle" class="t-s" data-en="the range widens" data-zh="范围随时间变宽">the range widens</text>
+  <text x="380" y="470" text-anchor="middle" class="t-s" data-en="does the model reproduce what it was not tuned on?" data-zh="模型能否重现它没有被调过的那一段？">does the model reproduce what it was not tuned on?</text>
+  <text x="740" y="476" text-anchor="end" class="t-s" data-en="schematic" data-zh="示意">schematic</text>
+</svg>

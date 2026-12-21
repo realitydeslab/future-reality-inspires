@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Point of divergence: a timeline forks at one small change into an alternate history; with Tetlock and Belkin's tests of a plausible counterfactual</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="ln-dash" d="M520 70V300"/>
+  <path class="ln" d="M60 230H520"/>
+  <path class="ln" d="M520 230H690" stroke-dasharray="2 6"/>
+  <path class="sb" d="M240 230C300 228 330 140 420 128H520"/>
+  <path class="sb" d="M520 128H690" stroke-dasharray="2 6"/>
+  <circle class="dot" cx="520" cy="230" r="5"/>
+  <circle cx="520" cy="128" r="5" fill="var(--m-b)"/>
+  <circle cx="240" cy="230" r="7" fill="var(--m-b)"/>
+  <text x="520" y="60" text-anchor="middle" class="t-s" data-en="now" data-zh="现在">now</text>
+  <text x="130" y="216" text-anchor="middle" data-en="actual history" data-zh="实际的历史">actual history</text>
+  <text x="240" y="262" text-anchor="middle" class="t-b" data-en="point of divergence" data-zh="分歧点">point of divergence</text>
+  <text x="240" y="280" text-anchor="middle" class="t-s" data-en="one small change" data-zh="一处小改动">one small change</text>
+  <text x="370" y="104" text-anchor="middle" class="t-b" data-en="alternate history" data-zh="架空历史">alternate history</text>
+  <text x="605" y="114" text-anchor="middle" class="t-b" data-en="alternate present" data-zh="另一个现在">alternate present</text>
+  <text x="605" y="218" text-anchor="middle" data-en="our present" data-zh="我们的现在">our present</text>
+  <text x="700" y="150" text-anchor="end" class="t-s" data-en="counterfactual futures" data-zh="反事实的未来">counterfactual futures</text>
+  <text x="700" y="252" text-anchor="end" class="t-s" data-en="futures from here" data-zh="由此出发的未来">futures from here</text>
+  <path class="ln-soft" d="M60 318H740"/>
+  <text x="60" y="346" text-anchor="start" class="t-h" data-en="Is the counterfactual plausible? (Tetlock &amp; Belkin)" data-zh="这个反事实可信吗？（Tetlock 与 Belkin）">Is the counterfactual plausible? (Tetlock &amp; Belkin)</text>
+  <text x="60" y="376" text-anchor="start" font-size="14" data-en="1. clarity: one cause, one effect" data-zh="1. 清晰：一个原因，一个结果">1. clarity: one cause, one effect</text>
+  <text x="60" y="400" text-anchor="start" font-size="14" data-en="2. cotenability: the links hang together" data-zh="2. 共存性：各环节彼此相容">2. cotenability: the links hang together</text>
+  <text x="60" y="424" text-anchor="start" class="t-b" font-size="14" data-en="3. minimal rewrite: change few facts" data-zh="3. 最小改写：尽量少改史实">3. minimal rewrite: change few facts</text>
+  <text x="420" y="376" text-anchor="start" font-size="14" data-en="4. theoretical consistency" data-zh="4. 与公认的理论一致">4. theoretical consistency</text>
+  <text x="420" y="400" text-anchor="start" font-size="14" data-en="5. statistical consistency" data-zh="5. 与公认的统计规律一致">5. statistical consistency</text>
+  <text x="420" y="424" text-anchor="start" font-size="14" data-en="6. projectability: testable implications" data-zh="6. 可推演：有可检验的推论">6. projectability: testable implications</text>
+  <text x="740" y="476" text-anchor="end" class="t-s" data-en="after Williamson 1938 (the Jonbar hinge) and Tetlock &amp; Belkin 1996" data-zh="据 Williamson（1938，Jonbar 铰点）与 Tetlock、Belkin（1996）重绘">after Williamson 1938 (the Jonbar hinge) and Tetlock &amp; Belkin 1996</text>
+</svg>

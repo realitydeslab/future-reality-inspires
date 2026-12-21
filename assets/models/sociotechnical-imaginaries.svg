@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Sociotechnical imaginaries: a vision of one or a few actors becomes collective through origins, embedding, resistance and extension</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="ln" d="M60 400H744" marker-end="url(#arr)"/>
+  <text x="744" y="424" text-anchor="end" class="t-s" data-en="time: a vision becomes collective" data-zh="时间：一个愿景变为集体的">time: a vision becomes collective</text>
+  <text x="400" y="60" text-anchor="middle" class="t-s" font-size="12" data-en="“collectively held, institutionally stabilized, and publicly performed visions of desirable futures”" data-zh="“集体持有、制度上稳定、公开展演的可欲未来愿景”">“collectively held, institutionally stabilized, and publicly performed visions of desirable futures”</text>
+  <circle class="fa" cx="110" cy="230" r="18"/><circle class="sa" cx="110" cy="230" r="18" stroke-width="1.5"/><circle class="dot" cx="110" cy="230" r="3"/>
+  <circle class="fa" cx="290" cy="230" r="52"/><circle class="sa" cx="290" cy="230" r="52" stroke-width="1.5"/>
+  <rect class="ln" x="262" y="206" width="20" height="16"/><rect class="ln" x="292" y="214" width="22" height="18"/><rect class="ln" x="270" y="238" width="24" height="14"/>
+  <circle class="fa" cx="480" cy="230" r="62"/><circle class="sa" cx="480" cy="230" r="62" stroke-width="1.5"/>
+  <circle class="fb" cx="530" cy="300" r="26"/><circle class="sb" cx="530" cy="300" r="26" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <path class="ln" d="M574 318L557 312" marker-end="url(#arr)"/>
+  <circle class="fa" cx="660" cy="230" r="50"/><circle class="sa" cx="660" cy="230" r="50" stroke-width="1.5"/>
+  <path class="ln" d="M700 200L730 160" marker-end="url(#arr)"/><path class="ln" d="M700 262L730 300" marker-end="url(#arr)"/>
+  <circle class="fa" cx="740" cy="146" r="12"/><circle class="fa" cx="740" cy="314" r="12"/>
+  <path class="ln-soft" d="M140 230H232M346 230H414M546 230H606" stroke-width="1.5"/>
+  <text x="110" y="140" text-anchor="middle" class="t-h" data-en="origins" data-zh="起源">origins</text>
+  <text x="290" y="140" text-anchor="middle" class="t-h" data-en="embedding" data-zh="嵌入">embedding</text>
+  <text x="480" y="140" text-anchor="middle" class="t-h" data-en="resistance" data-zh="抵抗">resistance</text>
+  <text x="660" y="140" text-anchor="middle" class="t-h" data-en="extension" data-zh="扩展">extension</text>
+  <text x="110" y="300" text-anchor="middle" class="t-s" data-en="the vision of" data-zh="一个或少数">the vision of</text>
+  <text x="110" y="316" text-anchor="middle" class="t-s" data-en="one or a few" data-zh="行动者的愿景">one or a few</text>
+  <text x="290" y="312" text-anchor="middle" class="t-s" data-en="built into institutions," data-zh="被建入制度、">built into institutions,</text>
+  <text x="290" y="328" text-anchor="middle" class="t-s" data-en="laws, infrastructure" data-zh="法律与基础设施">laws, infrastructure</text>
+  <text x="540" y="360" text-anchor="middle" class="t-b" data-en="counter-imaginaries" data-zh="反想象">counter-imaginaries</text>
+  <text x="540" y="378" text-anchor="middle" class="t-s" data-en="push back" data-zh="与之抗衡">push back</text>
+  <text x="650" y="312" text-anchor="middle" class="t-s" data-en="travels to other" data-zh="传播到其他">travels to other</text>
+  <text x="650" y="328" text-anchor="middle" class="t-s" data-en="places and scales" data-zh="地方与尺度">places and scales</text>
+  <text x="60" y="476" text-anchor="start" class="t-s" data-en="after Jasanoff &amp; Kim 2009; four phases from Jasanoff 2015" data-zh="据 Jasanoff 与 Kim（2009）；四个阶段据 Jasanoff（2015）">after Jasanoff &amp; Kim 2009; four phases from Jasanoff 2015</text>
+</svg>

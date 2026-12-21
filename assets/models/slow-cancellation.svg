@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">The slow cancellation of the future: futurity rises through the twentieth century, then flattens into retro loops, leaving a gap of lost futures</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="ln" d="M60 420H744" marker-end="url(#arr)"/>
+  <path class="ln-soft" d="M80 414V426"/>
+  <text x="80" y="444" text-anchor="middle" class="t-s" data-en="1900" data-zh="1900">1900</text>
+  <path class="ln-soft" d="M340 414V426"/>
+  <text x="340" y="444" text-anchor="middle" class="t-s" data-en="1950" data-zh="1950">1950</text>
+  <path class="ln-soft" d="M600 414V426"/>
+  <text x="600" y="444" text-anchor="middle" class="t-s" data-en="2000" data-zh="2000">2000</text>
+  <path class="fb" d="M470 176C560 150 640 112 720 86V232C640 218 560 200 470 176z"/>
+  <path class="sb" d="M90 392C200 380 320 250 470 176"/>
+  <path class="sb" d="M470 176C560 200 640 218 720 232"/>
+  <path class="ln-dash" d="M470 176C560 150 640 112 720 86"/>
+  <circle class="sb" cx="575" cy="184" r="9" stroke-width="1.5"/>
+  <circle class="sb" cx="625" cy="196" r="9" stroke-width="1.5"/>
+  <circle class="sb" cx="675" cy="208" r="9" stroke-width="1.5"/>
+  <path class="ln-soft" d="M127 386V452"/><circle class="dot" cx="127" cy="384" r="3"/>
+  <text x="127" y="470" text-anchor="middle" class="t-s" data-en="1909 Futurist Manifesto" data-zh="1909《未来主义宣言》">1909 Futurist Manifesto</text>
+  <path class="ln-soft" d="M480 190V452"/>
+  <text x="480" y="470" text-anchor="middle" class="t-s" data-en="1977 punk: “No future”" data-zh="1977 朋克：“没有未来”">1977 punk: “No future”</text>
+  <text x="200" y="200" text-anchor="middle" class="t-b" data-en="futurity:" data-zh="未来性：">futurity:</text>
+  <text x="200" y="218" text-anchor="middle" class="t-s" data-en="belief that the future" data-zh="相信未来">belief that the future</text>
+  <text x="200" y="234" text-anchor="middle" class="t-s" data-en="will be new and better" data-zh="会是全新的、更好的">will be new and better</text>
+  <text x="650" y="72" text-anchor="middle" class="t-s" data-en="the future once expected" data-zh="曾被期待的未来">the future once expected</text>
+  <text x="668" y="166" text-anchor="middle" class="t-b" data-en="lost futures" data-zh="失落的未来">lost futures</text>
+  <text x="668" y="184" text-anchor="middle" class="t-s" data-en="(hauntology)" data-zh="（幽灵学）">(hauntology)</text>
+  <text x="625" y="262" text-anchor="middle" class="t-b" data-en="slow cancellation:" data-zh="缓慢的取消：">slow cancellation:</text>
+  <text x="625" y="280" text-anchor="middle" class="t-s" data-en="retro, pastiche, loops" data-zh="复古、拼贴、循环">retro, pastiche, loops</text>
+  <text x="60" y="60" text-anchor="start" class="t-s" data-en="schematic: no data, after Berardi 2011 and Fisher 2014" data-zh="示意，无数据，据 Berardi（2011）与 Fisher（2014）">schematic: no data, after Berardi 2011 and Fisher 2014</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Alternative presents and speculative futures: two ways out of a product lineage</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <!-- here and now -->
+  <path class="ln-dash" d="M440 92V420"/>
+  <circle class="dot" cx="440" cy="250" r="5"/>
+  <text x="440" y="80" text-anchor="middle" class="t-h" data-en="here and now" data-zh="此时此地">here and now</text>
+  <!-- emerging technologies and their domestication -->
+  <text x="60" y="104" text-anchor="start" class="t-s" data-en="emerging technologies" data-zh="新兴技术">emerging technologies</text>
+  <text x="60" y="120" text-anchor="start" class="t-s" data-en="(higher = more emergent)" data-zh="（越高越新）">(higher = more emergent)</text>
+  <circle class="dot" cx="150" cy="140" r="3.5"/><circle class="dot" cx="150" cy="168" r="3.5"/><circle class="dot" cx="150" cy="196" r="3.5"/>
+  <path class="ln-soft" d="M150 140L400 246" marker-end="url(#arr-soft)"/><path class="ln-soft" d="M150 168L340 246" marker-end="url(#arr-soft)"/><path class="ln-soft" d="M150 196L280 246" marker-end="url(#arr-soft)"/>
+  <text x="330" y="176" text-anchor="middle" class="t-s" data-en="domestication" data-zh="驯化：走进日常">domestication</text>
+  <!-- product lineage -->
+  <path class="ln" d="M60 250H440"/>
+  <text x="60" y="240" text-anchor="start" class="t-s" data-en="product lineage" data-zh="产品谱系">product lineage</text>
+  <!-- 1. speculative futures -->
+  <path class="sa" d="M440 250H740" stroke-dasharray="8 5" marker-end="url(#arr)"/>
+  <text x="600" y="236" text-anchor="middle" class="t-a" data-en="1. speculative futures" data-zh="1. 思辨的未来">1. speculative futures</text>
+  <text x="600" y="278" text-anchor="middle" class="t-s" data-en="extrapolate the lineage" data-zh="沿谱系外推">extrapolate the lineage</text>
+  <!-- 2. alternative presents -->
+  <path class="sb" d="M200 252V360H432" marker-end="url(#arr)"/>
+  <circle class="dot" cx="200" cy="250" r="4"/>
+  <text x="190" y="286" text-anchor="end" class="t-s" data-en="step out at a" data-zh="在过去某一刻">step out at a</text>
+  <text x="190" y="302" text-anchor="end" class="t-s" data-en="past moment" data-zh="脱离谱系">past moment</text>
+  <text x="600" y="356" text-anchor="middle" class="t-b" data-en="2. alternative presents" data-zh="2. 另类当下">2. alternative presents</text>
+  <text x="600" y="376" text-anchor="middle" class="t-s" data-en="today's technology, other values" data-zh="今天的技术，另一套价值">today's technology, other values</text>
+  <!-- time -->
+  <path class="ln" d="M60 440H740" marker-end="url(#arr)"/>
+  <text x="60" y="464" text-anchor="start" class="t-s" data-en="past" data-zh="过去">past</text>
+  <text x="440" y="464" text-anchor="middle" class="t-s" data-en="now" data-zh="现在">now</text>
+  <text x="740" y="464" text-anchor="end" class="t-s" data-en="future" data-zh="未来">future</text>
+  <text x="776" y="40" text-anchor="end" class="t-s" data-en="after Auger 2010" data-zh="据 Auger（2010）重绘">after Auger 2010</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">The X-curve of transitions</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="sb" d="M80 100C260 100 320 120 400 250C480 380 540 400 720 400"/>
+  <path class="sa" d="M80 400C260 400 320 380 400 250C480 120 540 100 720 100"/>
+  <text x="130" y="86" text-anchor="middle" class="t-b" data-en="optimisation" data-zh="优化">optimisation</text>
+  <text x="300" y="184" text-anchor="end" class="t-b" data-en="destabilisation" data-zh="失稳">destabilisation</text>
+  <text x="446" y="300" text-anchor="start" class="t-b" data-en="chaos" data-zh="混沌">chaos</text>
+  <text x="556" y="350" text-anchor="start" class="t-b" data-en="breakdown" data-zh="崩解">breakdown</text>
+  <text x="680" y="426" text-anchor="middle" class="t-b" data-en="phase-out" data-zh="退出">phase-out</text>
+  <text x="130" y="428" text-anchor="middle" class="t-a" data-en="experimentation" data-zh="实验">experimentation</text>
+  <text x="300" y="330" text-anchor="end" class="t-a" data-en="acceleration" data-zh="加速">acceleration</text>
+  <text x="446" y="214" text-anchor="start" class="t-a" data-en="emergence" data-zh="涌现">emergence</text>
+  <text x="560" y="168" text-anchor="start" class="t-a" data-en="institutionalisation" data-zh="制度化">institutionalisation</text>
+  <text x="680" y="86" text-anchor="middle" class="t-a" data-en="stabilisation" data-zh="稳定">stabilisation</text>
+  <text x="60" y="40" text-anchor="start" class="t-b" data-en="breakdown pattern: the old system" data-zh="崩解模式：旧系统">breakdown pattern: the old system</text>
+  <text x="60" y="470" text-anchor="start" class="t-a" data-en="build-up pattern: the new system" data-zh="建构模式：新系统">build-up pattern: the new system</text>
+  <text x="776" y="476" text-anchor="end" class="t-s" data-en="after Loorbach et al. 2017; Hebinck et al. 2022" data-zh="据 Loorbach 等（2017）、Hebinck 等（2022）重绘">after Loorbach et al. 2017; Hebinck et al. 2022</text>
+</svg>

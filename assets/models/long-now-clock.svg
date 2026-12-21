@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">The long now: nested spans of the present on a log scale, from one year to the 10,000 years either side that the Clock of the Long Now is built for</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="ln" d="M40 300H760"/>
+  <path class="ln" d="M400 292V308" stroke-width="2.5"/>
+  <path class="ln-soft" d="M340 300V260H460V300" stroke-width="1.5"/>
+  <path class="ln-soft" d="M268 300V220H532V300" stroke-width="1.5"/>
+  <path class="ln-soft" d="M196 300V180H604V300" stroke-width="1.5"/>
+  <path class="ln-soft" d="M124 300V140H676V300" stroke-width="1.5"/>
+  <path class="sa" d="M52 300V100H748V300"/>
+  <text x="460" y="324" text-anchor="middle" class="t-s" data-en="1" data-zh="1">1</text>
+  <text x="532" y="324" text-anchor="middle" class="t-s" data-en="10" data-zh="10">10</text>
+  <text x="604" y="324" text-anchor="middle" class="t-s" data-en="100" data-zh="100">100</text>
+  <text x="676" y="324" text-anchor="middle" class="t-s" data-en="1,000" data-zh="1,000">1,000</text>
+  <text x="748" y="324" text-anchor="middle" class="t-s" data-en="10,000" data-zh="10,000">10,000</text>
+  <path class="ln-soft" d="M52 300V308"/>
+  <text x="748" y="342" text-anchor="middle" class="t-s" data-en="years" data-zh="年">years</text>
+  <text x="400" y="324" text-anchor="middle" font-weight="600" data-en="now" data-zh="现在">now</text>
+  <text x="200" y="342" text-anchor="middle" class="t-s" data-en="← past" data-zh="← 过去">← past</text>
+  <text x="560" y="342" text-anchor="middle" class="t-s" data-en="future →" data-zh="未来 →">future →</text>
+  <text x="400" y="254" text-anchor="middle" class="t-s" data-en="the short now" data-zh="短暂的此刻">the short now</text>
+  <text x="400" y="174" text-anchor="middle" class="t-s" data-en="most plans: ten or a hundred years" data-zh="多数计划：十年或百年">most plans: ten or a hundred years</text>
+  <text x="400" y="92" text-anchor="middle" class="t-a" data-en="the long now: 10,000 years either side" data-zh="长远的此刻：前后各一万年">the long now: 10,000 years either side</text>
+  <text x="400" y="386" text-anchor="middle" font-weight="600" data-en="Clock of the Long Now:" data-zh="长远此刻之钟：">Clock of the Long Now:</text>
+  <text x="400" y="408" text-anchor="middle" class="t-s" data-en="ticks once a year · century hand · cuckoo once a millennium" data-zh="一年一响 · 世纪针 · 千年一次布谷">ticks once a year · century hand · cuckoo once a millennium</text>
+  <text x="400" y="430" text-anchor="middle" class="t-s" data-en="built to run for 10,000 years; dates written 02026" data-zh="设计运行一万年；年份写作 02026">built to run for 10,000 years; dates written 02026</text>
+  <text x="60" y="476" text-anchor="start" class="t-s" data-en="log scale, after Eno 2000, Hillis 1995 and Brand 1999" data-zh="对数刻度，据 Eno（2000）、Hillis（1995）与 Brand（1999）">log scale, after Eno 2000, Hillis 1995 and Brand 1999</text>
+</svg>

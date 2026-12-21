@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">The four quadrants in integral futures</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <rect class="fa" x="170" y="70" width="276" height="170" rx="10"/>
+  <rect class="fb" x="454" y="70" width="276" height="170" rx="10"/>
+  <rect class="fc" x="170" y="248" width="276" height="170" rx="10"/>
+  <rect class="fd" x="454" y="248" width="276" height="170" rx="10"/>
+  <text x="308" y="52" text-anchor="middle" class="t-h" data-en="Interior" data-zh="内在">Interior</text>
+  <text x="592" y="52" text-anchor="middle" class="t-h" data-en="Exterior" data-zh="外在">Exterior</text>
+  <text x="150" y="160" text-anchor="end" class="t-h" data-en="Individual" data-zh="个体">Individual</text>
+  <text x="150" y="338" text-anchor="end" class="t-h" data-en="Collective" data-zh="集体">Collective</text>
+  <text x="308" y="138" text-anchor="middle" class="t-a" data-en="I: intentional" data-zh="我：意向">I: intentional</text>
+  <text x="308" y="166" text-anchor="middle" data-en="values, meanings," data-zh="价值、意义、">values, meanings,</text>
+  <text x="308" y="186" text-anchor="middle" data-en="inner images of the future" data-zh="内心的未来图像">inner images of the future</text>
+  <text x="592" y="138" text-anchor="middle" class="t-b" data-en="It: behavioural" data-zh="它：行为">It: behavioural</text>
+  <text x="592" y="166" text-anchor="middle" data-en="behaviour, bodies," data-zh="行为、身体、">behaviour, bodies,</text>
+  <text x="592" y="186" text-anchor="middle" data-en="tools and technologies" data-zh="工具与技术">tools and technologies</text>
+  <text x="308" y="316" text-anchor="middle" class="t-c" data-en="We: cultural" data-zh="我们：文化">We: cultural</text>
+  <text x="308" y="344" text-anchor="middle" data-en="worldviews, shared stories," data-zh="世界观、共有的故事、">worldviews, shared stories,</text>
+  <text x="308" y="364" text-anchor="middle" data-en="collective images" data-zh="集体的未来图像">collective images</text>
+  <text x="592" y="316" text-anchor="middle" class="t-d" data-en="Its: social" data-zh="它们：社会">Its: social</text>
+  <text x="592" y="344" text-anchor="middle" data-en="systems, institutions," data-zh="系统、制度、">systems, institutions,</text>
+  <text x="592" y="364" text-anchor="middle" data-en="economies, infrastructure" data-zh="经济、基础设施">economies, infrastructure</text>
+  <text x="450" y="452" text-anchor="middle" class="t-s" data-en="conventional scanning looks mostly at the right-hand side" data-zh="常规扫描多半只看右半边">conventional scanning looks mostly at the right-hand side</text>
+  <text x="776" y="476" text-anchor="end" class="t-s" data-en="after Wilber 1995; Slaughter 1998; Voros 2001" data-zh="据 Wilber（1995）、Slaughter（1998）、Voros（2001）重绘">after Wilber 1995; Slaughter 1998; Voros 2001</text>
+</svg>

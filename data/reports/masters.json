@@ -1,0 +1,721 @@
+{
+ "frayling-1993-research-art-design": [
+  {
+   "what": "crossref",
+   "error": "no Crossref match",
+   "candidates": [
+    [
+     "The Crafts in the 1990s",
+     "10.1111/j.1476-8070.1990.tb00755.x"
+    ],
+    [
+     "The New Bauhaus: an art education for the 21st century",
+     "10.1017/s0307472200014838"
+    ],
+    [
+     "The art of oncology",
+     "10.1016/s1470-2045(06)70972-x"
+    ]
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "koskinen-2011-design-research-through-practice": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  }
+ ],
+ "hook-2012-strong-concepts": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "bowers-2012-logic-annotated-portfolios": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "gaver-2004-cultural-probes-value-uncertainty": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "boehner-2007-how-hci-interprets": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "pierce-2012-undesigning-technology": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "lukens-2011-speculative-design-technological-fluency": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "cox-2016-design-frictions-mindful-interactions": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ehn-1988-work-oriented-design-computer": [
+  {
+   "what": "page-unrelated",
+   "url": "http://urn.kb.se/resolve?urn=urn:nbn:se:umu:diva-62913",
+   "got": "KB URN resolver"
+  },
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "blythe-2004-pastiche-scenarios": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "gonzatto-2013-ideology-future-design-fictions": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ferri-2014-analyzing-critical-designs": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "maze-2016-design-future-temporal-politics": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "cardenas-2025-systematic-review-speculative-design": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "ye-2024-co-creating-pluralistic-futures": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "dong-2020-building-history-future-tool": [
+  {
+   "what": "no-visual"
+  }
+ ],
+ "zhu-2024-how-hci-integrates-speculative": [
+  {
+   "what": "page-unrelated",
+   "url": "https://jfsdigital.org/wp-content/uploads/2024/05/Zhu-Chao-Fu-1.pdf",
+   "got": ""
+  },
+  {
+   "what": "crossref",
+   "error": "no Crossref match",
+   "candidates": [
+    [
+     "Speculative Artifacts in HCI",
+     "10.1201/9781032693606-11"
+    ],
+    [
+     "Exploring the Roles of Artifacts in Speculative Futures: Perspectives in HCI",
+     "10.3390/systems12060194"
+    ],
+    [
+     "Speculative Design Meets AI: Exploring Creative Dynamics Through Co-speculative ",
+     "10.1007/978-3-032-13187-4_7"
+    ]
+   ]
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "zhang-2025-alternative-imagination-speculative": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  }
+ ],
+ "hasegawa-2020-20xx-revolutionary": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  }
+ ],
+ "hunt-2020-not-scale": [
+  {
+   "what": "openlibrary",
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "candidates": null
+  },
+  {
+   "what": "no-visual"
+  }
+ ],
+ "person:john-zimmerman": [
+  {
+   "what": "not-a-person",
+   "asked": "John Zimmerman",
+   "got": "John Zimmerman",
+   "description": "Topics referred to by the same term"
+  },
+  {
+   "what": "person-wiki",
+   "title": "John Zimmerman",
+   "error": "not a person page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:jodi-forlizzi": [
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:shelley-evenson": [
+  {
+   "what": "person-wiki",
+   "title": "Shelley Evenson",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:ilpo-koskinen": [
+  {
+   "what": "person-wiki",
+   "title": "Ilpo Koskinen",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:stephan-wensveen": [
+  {
+   "what": "person-wiki",
+   "title": "Stephan Wensveen",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:johan-redstrom": [
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:thomas-binder": [
+  {
+   "what": "person-wiki",
+   "title": "Thomas Binder",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:kristina-hook": [
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:jonas-lowgren": [
+  {
+   "what": "person-wiki",
+   "title": "Jonas Löwgren",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:pelle-ehn": [
+  {
+   "what": "person-wiki",
+   "title": "Pelle Ehn",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:erling-bjorgvinsson": [
+  {
+   "what": "person-wiki",
+   "title": "Erling Björgvinsson",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:per-anders-hillgren": [
+  {
+   "what": "person-wiki",
+   "title": "Per-Anders Hillgren",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:christian-dindler": [
+  {
+   "what": "person-wiki",
+   "title": "Christian Dindler",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:ole-sejer-iversen": [
+  {
+   "what": "person-wiki",
+   "title": "Ole Sejer Iversen",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:jonathan-lukens": [
+  {
+   "what": "person-wiki",
+   "title": "Jonathan Lukens",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:laura-forlano": [
+  {
+   "what": "person-wiki",
+   "title": "Laura Forlano",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:anijo-mathew": [
+  {
+   "what": "person-wiki",
+   "title": "Anijo Mathew",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:anna-cox": [
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:john-bowers": [
+  {
+   "what": "not-a-person",
+   "asked": "John Bowers",
+   "got": "John Bowers",
+   "description": "Topics referred to by the same term"
+  },
+  {
+   "what": "person-wiki",
+   "title": "John Bowers",
+   "error": "not a person page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:andy-boucher": [
+  {
+   "what": "person-wiki",
+   "title": "Andy Boucher",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:elena-pacenti": [
+  {
+   "what": "person-wiki",
+   "title": "Elena Pacenti",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:kirsten-boehner": [
+  {
+   "what": "person-wiki",
+   "title": "Kirsten Boehner",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:jofish-kaye": [
+  {
+   "what": "person-wiki",
+   "title": "Jofish Kaye",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:vera-khovanskaya": [
+  {
+   "what": "person-wiki",
+   "title": "Vera Khovanskaya",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:erik-stolterman": [
+  {
+   "what": "person-wiki",
+   "title": "Erik Stolterman",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:gabriele-ferri": [
+  {
+   "what": "person-wiki",
+   "title": "Gabriele Ferri",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:james-pierce": [
+  {
+   "what": "person-wiki",
+   "title": "James Pierce",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:lisa-nathan": [
+  {
+   "what": "person-wiki",
+   "title": "Lisa P. Nathan",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:david-hendry": [
+  {
+   "what": "person-wiki",
+   "title": "David G. Hendry",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:sandjar-kozubaev": [
+  {
+   "what": "person-wiki",
+   "title": "Sandjar Kozubaev",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:noura-howell": [
+  {
+   "what": "person-wiki",
+   "title": "Noura Howell",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:marie-louise-juul-sondergaard": [
+  {
+   "what": "person-wiki",
+   "title": "Marie Louise Juul Søndergaard",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:david-kirk": [
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:john-vines": [
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:miriam-sturdee": [
+  {
+   "what": "person-wiki",
+   "title": "Miriam Sturdee",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:michael-stead": [
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:audrey-desjardins": [
+  {
+   "what": "person-wiki",
+   "title": "Audrey Desjardins",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:garnet-hertz": [
+  {
+   "what": "person-wiki",
+   "title": "Garnet Hertz",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:eric-baumer": [
+  {
+   "what": "person-wiki",
+   "title": "Eric P. S. Baumer",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:jennifer-mankoff": [
+  {
+   "what": "person-wiki",
+   "title": "Jennifer Mankoff",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:enrique-encinas": [
+  {
+   "what": "person-wiki",
+   "title": "Enrique Encinas",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "dead-link",
+   "url": "https://nrl.northumbria.ac.uk/id/eprint/39978",
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:matt-malpass": [
+  {
+   "what": "person-wiki",
+   "title": "Matt Malpass",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:bruce-tharp": [
+  {
+   "what": "person-wiki",
+   "title": "Bruce M. Tharp",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:stephanie-tharp": [
+  {
+   "what": "person-wiki",
+   "title": "Stephanie M. Tharp",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:ivica-mitrovic": [
+  {
+   "what": "person-wiki",
+   "title": "Ivica Mitrović",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:anne-burdick": [
+  {
+   "what": "person-wiki",
+   "title": "Anne Burdick",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:jamer-hunt": [
+  {
+   "what": "person-wiki",
+   "title": "Jamer Hunt",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:phil-balagtas": [
+  {
+   "what": "person-wiki",
+   "title": "Phil Balagtas",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:anne-galloway": [
+  {
+   "what": "person-wiki",
+   "title": "Anne Galloway",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:alex-wilkie": [
+  {
+   "what": "person-wiki",
+   "title": "Alex Wilkie",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:cher-potter": [
+  {
+   "what": "person-wiki",
+   "title": "Cher Potter",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:ahmed-ansari": [
+  {
+   "what": "person-wiki",
+   "title": "Ahmed Ansari",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:mahmoud-keshavarz": [
+  {
+   "what": "person-wiki",
+   "title": "Mahmoud Keshavarz",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:tristan-schultz": [
+  {
+   "what": "person-wiki",
+   "title": "Tristan Schultz",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:ece-canli": [
+  {
+   "what": "person-wiki",
+   "title": "Ece Canlı",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:zhang-li": [
+  {
+   "what": "person-wiki",
+   "title": "张黎 (Zhang Li)",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ],
+ "person:fu-zhiyong": [
+  {
+   "what": "person-wiki",
+   "title": "付志勇 (Fu Zhiyong)",
+   "error": "no such Wikipedia page"
+  },
+  {
+   "what": "no-portrait"
+  }
+ ]
+}

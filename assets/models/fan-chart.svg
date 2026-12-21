@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Fan chart and ensemble plume: two ways of drawing a forecast as a spread that widens with time</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="ln" d="M60 380H380" marker-end="url(#arr)"/>
+  <path class="ln" d="M60 380V80" marker-end="url(#arr)"/>
+  <text x="380" y="404" text-anchor="end" class="t-s" data-en="time" data-zh="时间">time</text>
+  <text x="50" y="72" text-anchor="start" class="t-s" data-en="inflation" data-zh="通胀率">inflation</text>
+  <path class="ln" d="M70 250L84 262L98 271L112 275L126 273L140 265L154 253L168 238L182 224L196 212L210 205" stroke-width="2"/>
+  <path class="fb" d="M210 205L218 193L226 184L233 175L241 167L249 159L256 152L264 145L272 138L280 131L288 125L295 118L303 112L311 105L318 99L326 93L334 87L342 81L350 75L357 69L365 63L365 303L357 299L350 295L342 291L334 288L326 284L318 279L311 275L303 271L295 267L288 262L280 258L272 253L264 249L256 244L249 239L241 233L233 228L226 222L218 215L210 205z"/>
+  <path class="fb" d="M210 205L218 197L226 190L233 184L241 178L249 172L256 167L264 162L272 157L280 152L288 147L295 142L303 138L311 133L318 128L326 124L334 119L342 115L350 111L357 106L365 102L365 270L357 268L350 265L342 262L334 260L326 257L318 255L311 252L303 249L295 246L288 243L280 240L272 237L264 234L256 231L249 228L241 224L233 220L226 216L218 212L210 205z"/>
+  <path class="fb" d="M210 205L218 199L226 195L233 191L241 187L249 183L256 179L264 176L272 172L280 169L288 166L295 162L303 159L311 156L318 153L326 150L334 147L342 144L350 140L357 137L365 135L365 243L357 241L350 240L342 238L334 237L326 235L318 234L311 232L303 231L295 229L288 228L280 226L272 224L264 222L256 221L249 219L241 217L233 214L226 212L218 209L210 205z"/>
+  <path class="fb" d="M210 205L218 202L226 200L233 198L241 196L249 194L256 192L264 190L272 188L280 186L288 184L295 182L303 181L311 179L318 177L326 175L334 174L342 172L350 170L357 169L365 167L365 215L357 215L350 214L342 214L334 214L326 214L318 213L311 213L303 213L295 212L288 212L280 211L272 211L264 211L256 210L249 210L241 209L233 208L226 208L218 207L210 205z"/>
+  <path class="ln-soft" d="M210 90V380"/>
+  <text x="210" y="86" text-anchor="middle" class="t-s" data-en="now" data-zh="现在">now</text>
+  <text x="371" y="67.017" text-anchor="start" class="t-s" data-en="90%" data-zh="90%">90%</text>
+  <text x="170" y="150" text-anchor="middle" font-size="14" data-en="history" data-zh="历史">history</text>
+  <text x="220" y="450" text-anchor="middle" class="t-b" font-size="16" data-en="fan chart" data-zh="扇形图">fan chart</text>
+  <text x="220" y="470" text-anchor="middle" class="t-s" data-en="Bank of England, 1996" data-zh="英格兰银行，1996">Bank of England, 1996</text>
+  <path class="ln" d="M440 380H760" marker-end="url(#arr)"/>
+  <path class="ln" d="M440 380V80" marker-end="url(#arr)"/>
+  <text x="760" y="404" text-anchor="end" class="t-s" data-en="forecast lead time" data-zh="预报时效">forecast lead time</text>
+  <text x="430" y="72" text-anchor="start" class="t-s" data-en="temperature" data-zh="气温">temperature</text>
+  <path class="sa" d="M455 230L466 230L476 230L486 230L497 229L508 228L518 228L528 229L539 232L550 234L560 236L570 238L581 236L592 237L602 238L612 240L623 238L634 231L644 224L654 217L665 213L676 209L686 208L696 206L707 205L718 205L728 203L738 209L749 215" stroke-width="1" opacity=".55"/>
+  <path class="sa" d="M455 230L466 230L476 230L486 229L497 229L508 229L518 230L528 229L539 228L550 226L560 226L570 225L581 225L592 226L602 223L612 221L623 223L634 219L644 215L654 211L665 206L676 204L686 202L696 196L707 194L718 195L728 200L738 209L749 218" stroke-width="1" opacity=".55"/>
+  <path class="sa" d="M455 230L466 229L476 229L486 229L497 228L508 226L518 224L528 221L539 221L550 218L560 213L570 209L581 210L592 211L602 208L612 200L623 194L634 188L644 181L654 178L665 179L676 181L686 182L696 185L707 193L718 202L728 210L738 219L749 218" stroke-width="1" opacity=".55"/>
+  <path class="sa" d="M455 230L466 231L476 232L486 231L497 230L508 230L518 228L528 226L539 226L550 224L560 226L570 228L581 229L592 230L602 233L612 235L623 240L634 242L644 242L654 245L665 247L676 246L686 249L696 256L707 259L718 257L728 254L738 252L749 249" stroke-width="1" opacity=".55"/>
+  <path class="sa" d="M455 230L466 230L476 231L486 231L497 230L508 229L518 231L528 233L539 235L550 236L560 238L570 240L581 242L592 243L602 246L612 248L623 251L634 255L644 264L654 271L665 275L676 277L686 279L696 283L707 285L718 288L728 298L738 294L749 287" stroke-width="1" opacity=".55"/>
+  <path class="sa" d="M455 230L466 230L476 231L486 231L497 231L508 232L518 232L528 235L539 238L550 239L560 240L570 240L581 240L592 234L602 229L612 227L623 223L634 219L644 219L654 222L665 229L676 228L686 227L696 224L707 225L718 229L728 222L738 221L749 214" stroke-width="1" opacity=".55"/>
+  <path class="sa" d="M455 230L466 230L476 229L486 230L497 230L508 231L518 232L528 233L539 234L550 237L560 241L570 244L581 251L592 254L602 258L612 261L623 263L634 267L644 270L654 275L665 273L676 267L686 265L696 260L707 252L718 241L728 237L738 238L749 244" stroke-width="1" opacity=".55"/>
+  <path class="sa" d="M455 230L466 229L476 229L486 228L497 230L508 230L518 232L528 235L539 236L550 235L560 236L570 236L581 236L592 236L602 237L612 241L623 242L634 246L644 253L654 262L665 269L676 271L686 277L696 281L707 285L718 293L728 298L738 292L749 287" stroke-width="1" opacity=".55"/>
+  <path class="sa" d="M455 229L466 229L476 229L486 229L497 229L508 229L518 230L528 232L539 234L550 236L560 241L570 248L581 251L592 256L602 255L612 252L623 244L634 241L644 236L654 232L665 228L676 225L686 221L696 219L707 223L718 227L728 232L738 240L749 245" stroke-width="1" opacity=".55"/>
+  <path class="sa" d="M455 230L466 229L476 229L486 228L497 227L508 227L518 228L528 228L539 230L550 232L560 231L570 227L581 223L592 222L602 220L612 217L623 212L634 204L644 198L654 190L665 185L676 174L686 167L696 159L707 146L718 139L728 133L738 119L749 105" stroke-width="1" opacity=".55"/>
+  <path class="sa" d="M455 230L466 230L476 230L486 231L497 232L508 234L518 236L528 239L539 242L550 240L560 241L570 244L581 245L592 246L602 250L612 249L623 250L634 257L644 259L654 263L665 272L676 278L686 285L696 293L707 296L718 297L728 300L738 305L749 309" stroke-width="1" opacity=".55"/>
+  <path class="sa" d="M455 230L466 229L476 229L486 229L497 229L508 229L518 227L528 229L539 233L550 236L560 235L570 234L581 235L592 239L602 244L612 246L623 250L634 247L644 248L654 250L665 249L676 253L686 262L696 263L707 262L718 262L728 263L738 262L749 257" stroke-width="1" opacity=".55"/>
+  <path class="sa" d="M455 231L466 232L476 232L486 231L497 232L508 233L518 237L528 240L539 242L550 243L560 240L570 237L581 234L592 234L602 231L612 229L623 229L634 230L644 232L654 234L665 235L676 238L686 241L696 240L707 237L718 235L728 232L738 231L749 231" stroke-width="1" opacity=".55"/>
+  <path class="sa" d="M455 230L466 230L476 229L486 229L497 230L508 231L518 231L528 232L539 232L550 228L560 226L570 222L581 221L592 217L602 209L612 200L623 198L634 195L644 189L654 182L665 178L676 177L686 177L696 182L707 189L718 193L728 199L738 210L749 223" stroke-width="1" opacity=".55"/>
+  <path class="sa" d="M455 230L466 230L476 230L486 230L497 230L508 231L518 233L528 235L539 237L550 242L560 248L570 252L581 255L592 263L602 268L612 274L623 281L634 286L644 287L654 288L665 290L676 295L686 301L696 306L707 313L718 320L728 326L738 331L749 334" stroke-width="1" opacity=".55"/>
+  <path class="sa" d="M455 230L466 230L476 229L486 229L497 227L508 225L518 222L528 218L539 216L550 216L560 215L570 215L581 211L592 212L602 215L612 219L623 220L634 220L644 215L654 214L665 215L676 211L686 207L696 206L707 200L718 187L728 174L738 162L749 147" stroke-width="1" opacity=".55"/>
+  <path class="ln" d="M455 230L466 230L476 230L486 230L497 230L508 230L518 230L528 231L539 232L550 233L560 233L570 234L581 234L592 235L602 235L612 235L623 235L634 234L644 233L654 233L665 234L676 233L686 234L696 235L707 235L718 236L728 236L738 237L749 236" stroke-width="2.5"/>
+  <circle class="dot" cx="455" cy="230" r="4"/>
+  <text x="449" y="196" text-anchor="start" class="t-s" data-en="today&#x27;s analysis" data-zh="今天的分析场">today&#x27;s analysis</text>
+  <text x="600" y="450" text-anchor="middle" class="t-a" font-size="16" data-en="ensemble plume" data-zh="集合预报羽图">ensemble plume</text>
+  <text x="600" y="470" text-anchor="middle" class="t-s" data-en="ECMWF and NCEP, 1992" data-zh="ECMWF 与 NCEP，1992">ECMWF and NCEP, 1992</text>
+  <text x="776" y="30" text-anchor="end" class="t-s" data-en="schematic" data-zh="示意">schematic</text>
+</svg>

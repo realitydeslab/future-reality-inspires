@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Hiltunen’s future sign: three dimensions, signal, issue and interpretation, with a weak signal near the origin</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="ln" d="M250 370L600 370" marker-end="url(#arr)"/>
+  <path class="ln" d="M250 370L250 70" marker-end="url(#arr)"/>
+  <path class="ln" d="M250 370L130 460" marker-end="url(#arr)"/>
+  <path class="ln-soft" d="M530 370L530 145"/>
+  <path class="ln-soft" d="M250 145L530 145"/>
+  <path class="ln-soft" d="M530 145L444 210"/>
+  <path class="ln-soft" d="M530 370L444 435"/>
+  <path class="ln-soft" d="M164 435L444 435"/>
+  <path class="ln-soft" d="M444 435L444 210"/>
+  <path class="ln-soft" d="M250 145L164 210"/>
+  <path class="ln-soft" d="M164 435L164 210"/>
+  <path class="ln-soft" d="M164 210L444 210"/>
+  <path class="ln-dash" d="M279 350L436 216" marker-end="url(#arr-soft)"/>
+  <circle class="fb" cx="279" cy="350" r="9"/><circle class="sb" cx="279" cy="350" r="9"/>
+  <circle class="fa" cx="444" cy="210" r="9"/><circle class="sa" cx="444" cy="210" r="9"/>
+  <text x="299.04" y="393.72" text-anchor="start" class="t-b" data-en="weak signal" data-zh="弱信号">weak signal</text>
+  <text x="459.6" y="199.8" text-anchor="start" class="t-a" data-en="strong signal" data-zh="强信号">strong signal</text>
+  <text x="608" y="375" text-anchor="start" font-size="16" data-en="signal" data-zh="信号">signal</text>
+  <text x="608" y="393" text-anchor="start" class="t-s" data-en="the visible sign" data-zh="可见的征兆">the visible sign</text>
+  <text x="250" y="40" text-anchor="middle" font-size="16" data-en="issue" data-zh="议题">issue</text>
+  <text x="250" y="58" text-anchor="middle" class="t-s" data-en="the change behind it" data-zh="背后的变化">the change behind it</text>
+  <text x="150" y="456" text-anchor="start" font-size="16" data-en="interpretation" data-zh="解读">interpretation</text>
+  <text x="150" y="474" text-anchor="start" class="t-s" data-en="meaning to a receiver" data-zh="对接收者的意义">meaning to a receiver</text>
+  <text x="640" y="120" text-anchor="start" class="t-s" data-en="after Peirce’s sign" data-zh="对应 Peirce 的符号三元">after Peirce’s sign</text>
+  <text x="640" y="142" text-anchor="start" class="t-s" data-en="signal ↔ representamen" data-zh="信号 ↔ 表征">signal ↔ representamen</text>
+  <text x="640" y="160" text-anchor="start" class="t-s" data-en="issue ↔ object" data-zh="议题 ↔ 对象">issue ↔ object</text>
+  <text x="640" y="178" text-anchor="start" class="t-s" data-en="interpretation ↔" data-zh="解读 ↔ 解释项">interpretation ↔</text>
+  <text x="640" y="196" text-anchor="start" class="t-s" data-en="interpretant" data-zh=" ">interpretant</text>
+  <text x="776" y="474" text-anchor="end" class="t-s" data-en="after Hiltunen 2008" data-zh="据 Hiltunen（2008）重绘">after Hiltunen 2008</text>
+</svg>

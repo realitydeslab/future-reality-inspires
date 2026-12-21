@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Lab, field and showroom: three approaches to constructive design research</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <text x="400" y="56" text-anchor="middle" class="t-s" data-en="constructive design research: three approaches" data-zh="建构式设计研究的三种取向">constructive design research: three approaches</text>
+  <!-- Lab -->
+  <rect class="fa" x="70" y="100" width="180" height="150" rx="4"/><rect class="sa" x="70" y="100" width="180" height="150" rx="4"/>
+  <rect class="ln" x="146" y="160" width="28" height="28" rx="3"/>
+  <circle class="dot" cx="110" cy="220" r="4"/><circle class="dot" cx="210" cy="220" r="4"/>
+  <path class="ln-dash" d="M110 216L144 190M210 216L176 190"/>
+  <text x="160" y="130" text-anchor="middle" class="t-s" data-en="controlled room" data-zh="受控的房间">controlled room</text>
+  <text x="160" y="290" text-anchor="middle" class="t-a" data-en="Lab" data-zh="实验室">Lab</text>
+  <text x="160" y="318" text-anchor="middle" class="t-s" data-en="roots: experimental science" data-zh="根源：实验科学">roots: experimental science</text>
+  <text x="160" y="338" text-anchor="middle" class="t-s" data-en="control, comparison," data-zh="控制、比较、">control, comparison,</text>
+  <text x="160" y="356" text-anchor="middle" class="t-s" data-en="testable hypotheses" data-zh="可检验的假设">testable hypotheses</text>
+  <!-- Field -->
+  <path class="fc" d="M310 250Q300 160 360 112Q440 84 480 130Q510 180 490 250z"/><path class="sc" d="M310 250Q300 160 360 112Q440 84 480 130Q510 180 490 250z" stroke-dasharray="7 5"/>
+  <rect class="ln" x="386" y="170" width="28" height="28" rx="3"/>
+  <circle class="dot" cx="350" cy="160" r="4"/><circle class="dot" cx="352" cy="222" r="4"/><circle class="dot" cx="446" cy="150" r="4"/><circle class="dot" cx="455" cy="218" r="4"/><circle class="dot" cx="400" cy="232" r="4"/><circle class="dot" cx="400" cy="132" r="4"/>
+  <text x="400" y="290" text-anchor="middle" class="t-c" data-en="Field" data-zh="田野">Field</text>
+  <text x="400" y="318" text-anchor="middle" class="t-s" data-en="roots: social science, co-design" data-zh="根源：社会科学、协同设计">roots: social science, co-design</text>
+  <text x="400" y="338" text-anchor="middle" class="t-s" data-en="living with people;" data-zh="在人们的生活中；">living with people;</text>
+  <text x="400" y="356" text-anchor="middle" class="t-s" data-en="props, interpretation" data-zh="道具、诠释">props, interpretation</text>
+  <!-- Showroom -->
+  <path class="ln" d="M560 250H740"/>
+  <rect class="fb" x="610" y="190" width="80" height="60"/><rect class="sb" x="610" y="190" width="80" height="60"/>
+  <rect class="ln" x="636" y="158" width="28" height="28" rx="3"/>
+  <circle class="dot" cx="580" cy="130" r="4"/><circle class="dot" cx="650" cy="112" r="4"/><circle class="dot" cx="720" cy="130" r="4"/>
+  <path class="ln-dash" d="M586 136L630 160M650 120V152M714 136L670 160"/>
+  <text x="650" y="290" text-anchor="middle" class="t-b" data-en="Showroom" data-zh="展厅">Showroom</text>
+  <text x="650" y="318" text-anchor="middle" class="t-s" data-en="roots: art and design" data-zh="根源：艺术与设计">roots: art and design</text>
+  <text x="650" y="338" text-anchor="middle" class="t-s" data-en="exhibition, provocation," data-zh="展览、激发、">exhibition, provocation,</text>
+  <text x="650" y="356" text-anchor="middle" class="t-s" data-en="design for debate" data-zh="为辩论而设计">design for debate</text>
+  <!-- shared -->
+  <text x="400" y="420" text-anchor="middle" data-en="the same designed thing, three ways of making it count as research" data-zh="同一件被设计之物，三种让它成为研究的方式">the same designed thing, three ways of making it count as research</text>
+  <text x="776" y="474" text-anchor="end" class="t-s" data-en="after Koskinen et al. 2011" data-zh="据 Koskinen 等（2011）绘制">after Koskinen et al. 2011</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">The yuga cycle: four ages in the ratio 4:3:2:1</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <rect class="fa" x="70" y="138" width="264" height="232"/>
+  <path class="sa" d="M70 370V138H334V370" stroke-width="1.5"/>
+  <text x="202.0" y="164" text-anchor="middle" class="t-a" data-en="Kṛta" data-zh="圆满时">Kṛta</text>
+  <text x="202.0" y="184" text-anchor="middle" class="t-s" data-en="dharma 4/4" data-zh="法 4/4">dharma 4/4</text>
+  <text x="202.0" y="392" text-anchor="middle" class="t-s" data-en="1,728,000" data-zh="1,728,000">1,728,000</text>
+  <rect class="fa" x="334" y="196" width="198" height="174"/>
+  <path class="sa" d="M334 370V196H532V370" stroke-width="1.5"/>
+  <text x="433.0" y="222" text-anchor="middle" class="t-a" data-en="Tretā" data-zh="三分时">Tretā</text>
+  <text x="433.0" y="242" text-anchor="middle" class="t-s" data-en="dharma 3/4" data-zh="法 3/4">dharma 3/4</text>
+  <text x="433.0" y="392" text-anchor="middle" class="t-s" data-en="1,296,000" data-zh="1,296,000">1,296,000</text>
+  <rect class="fa" x="532" y="254" width="132" height="116"/>
+  <path class="sa" d="M532 370V254H664V370" stroke-width="1.5"/>
+  <text x="598.0" y="280" text-anchor="middle" class="t-a" data-en="Dvāpara" data-zh="二分时">Dvāpara</text>
+  <text x="598.0" y="300" text-anchor="middle" class="t-s" data-en="dharma 2/4" data-zh="法 2/4">dharma 2/4</text>
+  <text x="598.0" y="392" text-anchor="middle" class="t-s" data-en="864,000" data-zh="864,000">864,000</text>
+  <rect class="fb" x="664" y="312" width="66" height="58"/>
+  <path class="sb" d="M664 370V312H730V370" stroke-width="1.5"/>
+  <text x="697.0" y="338" text-anchor="middle" class="t-b" data-en="Kali" data-zh="争斗时">Kali</text>
+  <text x="697.0" y="358" text-anchor="middle" class="t-s" data-en="1/4" data-zh="1/4">1/4</text>
+  <text x="697.0" y="392" text-anchor="middle" class="t-s" data-en="432,000" data-zh="432,000">432,000</text>
+  <path class="ln" d="M70 370H744" marker-end="url(#arr)"/>
+  <text x="744" y="392" text-anchor="start" class="t-s" data-en="years" data-zh="年">years</text>
+  <circle class="dot" cx="667" cy="312" r="4"/>
+  <path class="ln-soft" d="M667 306V112"/>
+  <text x="760" y="102" text-anchor="end" class="t-b" data-en="now: Kali since 3102 BCE" data-zh="当下：争斗时，始于公元前 3102 年">now: Kali since 3102 BCE</text>
+  <path class="ln-soft" d="M70 406V414H730V406"/>
+  <text x="400" y="434" text-anchor="middle" data-en="one mahāyuga = 4,320,000 years (ratio 4 : 3 : 2 : 1)" data-zh="一摩诃由伽 = 4,320,000 年（比例 4 : 3 : 2 : 1）">one mahāyuga = 4,320,000 years (ratio 4 : 3 : 2 : 1)</text>
+  <text x="70" y="476" class="t-s" data-en="the four ages repeat; 1,000 mahāyugas make one kalpa (4.32 billion years)" data-zh="四个时代周而复始；一千个摩诃由伽为一劫（43.2 亿年）">the four ages repeat; 1,000 mahāyugas make one kalpa (4.32 billion years)</text>
+  <text x="70" y="60" class="t-s" data-en="height: dharma, in quarters" data-zh="高度：法（以四分计）">height: dharma, in quarters</text>
+  <text x="70" y="80" class="t-s" data-en="width: length of the age" data-zh="宽度：时代的长度">width: length of the age</text>
+  <text x="760" y="60" text-anchor="end" class="t-s" data-en="after the Manusmṛti and the Purāṇas" data-zh="据《摩奴法论》与往世书重绘">after the Manusmṛti and the Purāṇas</text>
+</svg>

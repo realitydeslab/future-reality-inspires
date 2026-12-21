@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Dynamic adaptive policy pathways</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <path class="ln-soft" d="M160 90V330"/>
+  <path class="ln-soft" d="M262 90V330"/>
+  <path class="ln-soft" d="M560 90V330"/>
+  <path class="ln" d="M90 210H160" stroke-width="3"/>
+  <path class="ln" d="M160 201V219" stroke-width="3.5"/>
+  <path class="sa" d="M160 90H680" stroke-width="4"/>
+  <path class="sb" d="M160 150H262" stroke-width="4"/>
+  <path class="ln" d="M262 141V159" stroke-width="3.5"/>
+  <path class="sc" d="M160 270H560" stroke-width="4"/>
+  <path class="ln" d="M560 261V279" stroke-width="3.5"/>
+  <path class="sc" d="M560 270H680" stroke-width="4" stroke-dasharray="8 7"/>
+  <path class="sd" d="M160 330H680" stroke-width="4"/>
+  <circle class="f0" cx="160" cy="90" r="6"/><circle class="ln" cx="160" cy="90" r="6"/>
+  <circle class="f0" cx="160" cy="150" r="6"/><circle class="ln" cx="160" cy="150" r="6"/>
+  <circle class="f0" cx="160" cy="270" r="6"/><circle class="ln" cx="160" cy="270" r="6"/>
+  <circle class="f0" cx="160" cy="330" r="6"/><circle class="ln" cx="160" cy="330" r="6"/>
+  <circle class="f0" cx="262" cy="90" r="6"/><circle class="ln" cx="262" cy="90" r="6"/>
+  <circle class="f0" cx="262" cy="270" r="6"/><circle class="ln" cx="262" cy="270" r="6"/>
+  <circle class="f0" cx="262" cy="330" r="6"/><circle class="ln" cx="262" cy="330" r="6"/>
+  <circle class="f0" cx="560" cy="90" r="6"/><circle class="ln" cx="560" cy="90" r="6"/>
+  <circle class="f0" cx="560" cy="330" r="6"/><circle class="ln" cx="560" cy="330" r="6"/>
+  <text x="692" y="95" text-anchor="start" class="t-a" data-en="Action A" data-zh="行动 A">Action A</text>
+  <text x="274" y="138" text-anchor="start" class="t-b" data-en="Action B" data-zh="行动 B">Action B</text>
+  <text x="692" y="275" text-anchor="start" class="t-c" data-en="Action C" data-zh="行动 C">Action C</text>
+  <text x="692" y="335" text-anchor="start" class="t-d" data-en="Action D" data-zh="行动 D">Action D</text>
+  <text x="90" y="196" text-anchor="start" data-en="current policy" data-zh="现行政策">current policy</text>
+  <path class="ln" d="M90 380H700" marker-end="url(#arr)"/>
+  <path class="ln" d="M90 380V386"/>
+  <text x="90" y="402" text-anchor="middle" class="t-s" data-en="0" data-zh="0">0</text>
+  <path class="ln" d="M238 380V386"/>
+  <text x="238" y="402" text-anchor="middle" class="t-s" data-en="25" data-zh="25">25</text>
+  <path class="ln" d="M385 380V386"/>
+  <text x="385" y="402" text-anchor="middle" class="t-s" data-en="50" data-zh="50">50</text>
+  <path class="ln" d="M532 380V386"/>
+  <text x="532" y="402" text-anchor="middle" class="t-s" data-en="75" data-zh="75">75</text>
+  <path class="ln" d="M680 380V386"/>
+  <text x="680" y="402" text-anchor="middle" class="t-s" data-en="100" data-zh="100">100</text>
+  <text x="700" y="402" text-anchor="start" class="t-s" data-en="years" data-zh="年">years</text>
+  <text x="90" y="426" text-anchor="start" class="t-s" data-en="or: sea-level rise, warming, demand" data-zh="或：海平面上升、升温、需求">or: sea-level rise, warming, demand</text>
+  <circle class="f0" cx="100" cy="456" r="6"/><circle class="ln" cx="100" cy="456" r="6"/>
+  <text x="114" y="461" text-anchor="start" class="t-s" data-en="transfer station" data-zh="换乘站">transfer station</text>
+  <path class="ln" d="M250 447V465" stroke-width="3.5"/>
+  <text x="262" y="461" text-anchor="start" class="t-s" data-en="adaptation tipping point" data-zh="适应临界点">adaptation tipping point</text>
+  <path class="sc" d="M440 456H480" stroke-width="3" stroke-dasharray="8 7"/>
+  <text x="488" y="461" text-anchor="start" class="t-s" data-en="fails in some scenarios" data-zh="在某些情景中失效">fails in some scenarios</text>
+  <text x="776" y="30" text-anchor="end" class="t-s" data-en="after Haasnoot et al. 2013" data-zh="据 Haasnoot 等（2013）重绘">after Haasnoot et al. 2013</text>
+</svg>

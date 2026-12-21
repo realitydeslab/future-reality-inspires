@@ -1,0 +1,1720 @@
+{
+ "batch": "masters",
+ "works": [
+  {
+   "id": "frayling-1993-research-art-design",
+   "title": "Research in Art and Design",
+   "year": 1993,
+   "authors": "Christopher Frayling",
+   "field": "speculative",
+   "sub": "theory",
+   "kind": "paper",
+   "venue": "Royal College of Art Research Papers 1(1)",
+   "source_url": "https://researchonline.rca.ac.uk/384/",
+   "idea_en": "Splits research in art and design into research into, through and for practice; every later research-through-design typology starts here.",
+   "idea_zh": "把艺术与设计中的研究分为关于实践、通过实践与为了实践的研究；此后所有“通过设计做研究”的类型学都从这里出发。",
+   "note": "The RCA repository dates the paper 1994; the series volume is 1993/4.",
+   "note_zh": "皇家艺术学院知识库把此文定为 1994 年；该丛刊卷次为 1993/4。",
+   "status": "other",
+   "images": [],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "Research in Art and Design (Royal College of Art Research Papers, Vol 1, No 1, 1993/4) - RCA Research Repository",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "koskinen-2011-design-research-through-practice",
+   "title": "Design Research Through Practice: From the Lab, Field, and Showroom",
+   "year": 2011,
+   "authors": "Ilpo Koskinen, John Zimmerman, Thomas Binder, Johan Redström, Stephan Wensveen",
+   "field": "speculative",
+   "sub": "theory",
+   "kind": "book",
+   "venue": "Morgan Kaufmann",
+   "source_url": "https://shop.elsevier.com/books/design-research-through-practice/koskinen/978-0-12-385502-2",
+   "idea_en": "Sorts constructive design research into three traditions: the lab, the field and the showroom, where critical and speculative design sits.",
+   "idea_zh": "把建构性设计研究分为三种传统：实验室、田野与展厅，批判与思辨设计属于展厅。",
+   "lenses": [
+    "hci"
+   ],
+   "concept": "lab, field, showroom",
+   "concept_zh": "实验室、田野、展厅",
+   "status": "other",
+   "isbn": "9780123855022",
+   "images": [
+    {
+     "url": "https://secure-ecsd.elsevier.com/covers/80/Tango2/largest/9780123855022.jpg",
+     "kind": "cover",
+     "credit": "© Elsevier Shop",
+     "licence": "© Elsevier Shop, from the publisher page",
+     "source": "https://shop.elsevier.com/books/design-research-through-practice/koskinen/978-0-12-385502-2"
+    }
+   ],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "Design Research Through Practice - 1st Edition | Elsevier Shop",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "hook-2012-strong-concepts",
+   "title": "Strong Concepts: Intermediate-Level Knowledge in Interaction Design Research",
+   "year": 2012,
+   "authors": "Kristina Höök, Jonas Löwgren",
+   "field": "speculative",
+   "sub": "theory",
+   "kind": "paper",
+   "venue": "ACM Transactions on Computer-Human Interaction 19(3)",
+   "source_url": "",
+   "idea_en": "Design research produces 'strong concepts': knowledge between particular artefacts and general theory, generative and contestable.",
+   "idea_zh": "设计研究产出“强概念”：介于具体物件与普遍理论之间的知识，具有生成性，也可被争论。",
+   "lenses": [
+    "hci"
+   ],
+   "concept": "strong concept",
+   "concept_zh": "强概念",
+   "paper": {
+    "doi": "10.1145/2362364.2362371",
+    "arxiv": "",
+    "venue": "ACM Transactions on Computer-Human Interaction 19(3)",
+    "title": "Strong Concepts: Intermediate-Level Knowledge in Interaction Design Research",
+    "url": "https://doi.org/10.1145/2362364.2362371"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "bowers-2012-logic-annotated-portfolios",
+   "title": "The Logic of Annotated Portfolios: Communicating the Value of 'Research Through Design'",
+   "year": 2012,
+   "authors": "John Bowers",
+   "field": "speculative",
+   "sub": "theory",
+   "kind": "paper",
+   "venue": "DIS 2012",
+   "source_url": "",
+   "idea_en": "Sets out why annotated portfolios are a proper form for reporting what design research has found.",
+   "idea_zh": "阐述为何注释作品集是报告设计研究所得的恰当形式。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1145/2317956.2317968",
+    "arxiv": "",
+    "venue": "DIS 2012",
+    "title": "The Logic of Annotated Portfolios: Communicating the Value of 'Research Through Design'",
+    "url": "https://doi.org/10.1145/2317956.2317968"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "gaver-2004-cultural-probes-value-uncertainty",
+   "title": "Cultural Probes and the Value of Uncertainty",
+   "year": 2004,
+   "authors": "William W. Gaver, Andrew Boucher, Sarah Pennington, Brendan Walker",
+   "field": "speculative",
+   "sub": "critical",
+   "kind": "paper",
+   "venue": "interactions 11(5)",
+   "source_url": "",
+   "idea_en": "Defends probes as a source of inspiration, not data, against their later use as a requirements-gathering tool.",
+   "idea_zh": "为探针辩护：它是灵感的来源而非数据，反对后来把它当作收集需求的工具。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1145/1015530.1015555",
+    "arxiv": "",
+    "venue": "interactions 11(5)",
+    "title": "Cultural Probes and the Value of Uncertainty",
+    "url": "https://doi.org/10.1145/1015530.1015555"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "boehner-2007-how-hci-interprets",
+   "title": "How HCI Interprets the Probes",
+   "year": 2007,
+   "authors": "Kirsten Boehner, Janet Vertesi, Phoebe Sengers, Paul Dourish",
+   "field": "speculative",
+   "sub": "critique",
+   "kind": "paper",
+   "venue": "CHI 2007",
+   "source_url": "",
+   "idea_en": "Shows how HCI turned the cultural probes, an open artistic method, into a data-collection tool, and what was lost.",
+   "idea_zh": "揭示人机交互如何把文化探针这一开放的艺术方法变成数据收集工具，以及其中失去了什么。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1145/1240624.1240789",
+    "arxiv": "",
+    "venue": "CHI 2007",
+    "title": "How HCI Interprets the Probes",
+    "url": "https://doi.org/10.1145/1240624.1240789"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "pierce-2012-undesigning-technology",
+   "title": "Undesigning Technology: Considering the Negation of Design by Design",
+   "year": 2012,
+   "authors": "James Pierce",
+   "field": "speculative",
+   "sub": "theory",
+   "kind": "paper",
+   "venue": "CHI 2012",
+   "source_url": "",
+   "idea_en": "Designs that remove, inhibit or negate technology: an early statement of the resistance Pierce later calls frictional.",
+   "idea_zh": "移除、抑制或否定技术的设计：Pierce 后来称为“摩擦性”的那种抗拒的早期表述。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1145/2207676.2208540",
+    "arxiv": "",
+    "venue": "CHI 2012",
+    "title": "Undesigning Technology: Considering the Negation of Design by Design",
+    "url": "https://doi.org/10.1145/2207676.2208540"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "lukens-2011-speculative-design-technological-fluency",
+   "title": "Speculative Design and Technological Fluency",
+   "year": 2011,
+   "authors": "Jonathan Lukens, Carl DiSalvo",
+   "field": "speculative",
+   "sub": "theory",
+   "kind": "paper",
+   "venue": "International Journal of Learning and Media 3(4)",
+   "source_url": "",
+   "idea_en": "Uses speculative design with young people to build fluency with technology and its social consequences.",
+   "idea_zh": "与年轻人一起做思辨设计，培养对技术及其社会后果的素养。",
+   "paper": {
+    "doi": "10.1162/ijlm_a_00080",
+    "arxiv": "",
+    "venue": "International Journal of Learning and Media 3(4)",
+    "title": "Speculative Design and Technological Fluency",
+    "url": "https://doi.org/10.1162/ijlm_a_00080"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "cox-2016-design-frictions-mindful-interactions",
+   "title": "Design Frictions for Mindful Interactions: The Case for Microboundaries",
+   "year": 2016,
+   "authors": "Anna L. Cox, Sandy J. J. Gould, Marta E. Cecchinato, Ioanna Iacovides, Ian Renfree",
+   "field": "speculative",
+   "sub": "theory",
+   "kind": "paper",
+   "venue": "CHI 2016 Extended Abstracts",
+   "source_url": "",
+   "idea_en": "Argues for small, deliberate obstacles in interfaces that interrupt automatic use: friction as a user-experience tool, not a futures one.",
+   "idea_zh": "主张在界面中设置细小的刻意阻碍，打断自动化的使用：摩擦作为用户体验工具，而非未来工具。",
+   "lenses": [
+    "hci"
+   ],
+   "concept": "design frictions",
+   "concept_zh": "设计摩擦（微边界）",
+   "paper": {
+    "doi": "10.1145/2851581.2892410",
+    "arxiv": "",
+    "venue": "CHI 2016 Extended Abstracts",
+    "title": "Design Frictions for Mindful Interactions: The Case for Microboundaries",
+    "url": "https://doi.org/10.1145/2851581.2892410"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "ehn-1988-work-oriented-design-computer",
+   "title": "Work-Oriented Design of Computer Artifacts",
+   "year": 1988,
+   "authors": "Pelle Ehn",
+   "field": "speculative",
+   "sub": "theory",
+   "kind": "book",
+   "venue": "Arbetslivscentrum, Stockholm",
+   "source_url": "http://urn.kb.se/resolve?urn=urn:nbn:se:umu:diva-62913",
+   "idea_en": "The founding book of Scandinavian participatory design: computer systems designed with the trade unions and workers who will use them.",
+   "idea_zh": "斯堪的纳维亚参与式设计的奠基之作：与将要使用计算机系统的工会和工人一起设计系统。",
+   "note": "Umeå PhD thesis 1988; US edition Erlbaum 1989.",
+   "note_zh": "1988 年于默奥大学博士论文；美国版 Erlbaum 1989。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "blythe-2004-pastiche-scenarios",
+   "title": "Pastiche Scenarios",
+   "year": 2004,
+   "authors": "Mark Blythe",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "interactions 11(5)",
+   "source_url": "",
+   "idea_en": "Design scenarios written with characters borrowed from novels: an early use of fiction as a research tool in HCI.",
+   "idea_zh": "借用小说人物写成的设计情景：人机交互中把虚构当作研究工具的早期做法。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1145/1015530.1015554",
+    "arxiv": "",
+    "venue": "interactions 11(5)",
+    "title": "Pastiche Scenarios",
+    "url": "https://doi.org/10.1145/1015530.1015554"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "gonzatto-2013-ideology-future-design-fictions",
+   "title": "The Ideology of the Future in Design Fictions",
+   "year": 2013,
+   "authors": "Rodrigo Freese Gonzatto, Frederick M. C. van Amstel, Luiz Ernesto Merkle, Timo Hartmann",
+   "field": "speculative",
+   "sub": "critique",
+   "kind": "paper",
+   "venue": "Digital Creativity 24(1)",
+   "source_url": "",
+   "idea_en": "Reads design fictions through Álvaro Vieira Pinto's critique of futurology and asks for fictions that serve liberation: an early Brazilian critique.",
+   "idea_zh": "借 Álvaro Vieira Pinto 对未来学的批判解读设计虚构，呼吁为解放服务的虚构：一篇早期的巴西批判。",
+   "lenses": [
+    "decolonial"
+   ],
+   "paper": {
+    "doi": "10.1080/14626268.2013.772524",
+    "arxiv": "",
+    "venue": "Digital Creativity 24(1)",
+    "title": "The Ideology of the Future in Design Fictions",
+    "url": "https://doi.org/10.1080/14626268.2013.772524"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "ferri-2014-analyzing-critical-designs",
+   "title": "Analyzing Critical Designs: Categories, Distinctions, and Canons of Exemplars",
+   "year": 2014,
+   "authors": "Gabriele Ferri, Jeffrey Bardzell, Shaowen Bardzell, Stephanie Louraine",
+   "field": "speculative",
+   "sub": "critique",
+   "kind": "paper",
+   "venue": "DIS 2014",
+   "source_url": "",
+   "idea_en": "Uses semiotics to sort a corpus of critical designs into categories, toward a canon of exemplars for the field.",
+   "idea_zh": "用符号学把一批批判设计分门别类，为这一领域建立范例的经典。",
+   "lenses": [
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.1145/2598510.2598588",
+    "arxiv": "",
+    "venue": "DIS 2014",
+    "title": "Analyzing Critical Designs: Categories, Distinctions, and Canons of Exemplars",
+    "url": "https://doi.org/10.1145/2598510.2598588"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "maze-2016-design-future-temporal-politics",
+   "title": "Design and the Future: Temporal Politics of 'Making a Difference'",
+   "year": 2016,
+   "authors": "Ramia Mazé",
+   "field": "speculative",
+   "sub": "theory",
+   "kind": "paper",
+   "venue": "Design Anthropological Futures (Bloomsbury)",
+   "source_url": "",
+   "idea_en": "Design futures carry a politics of time: whose futures are made present, and how design 'making a difference' decides it.",
+   "idea_zh": "设计未来承载着时间的政治：谁的未来被带到当下，“带来改变”的设计又如何决定这一点。",
+   "paper": {
+    "doi": "10.5040/9781474280617.ch-003",
+    "arxiv": "",
+    "venue": "Design Anthropological Futures (Bloomsbury)",
+    "title": "Design and the Future: Temporal Politics of 'Making a Difference'",
+    "url": "https://doi.org/10.5040/9781474280617.ch-003"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "cardenas-2025-systematic-review-speculative-design",
+   "title": "A Systematic Literature Review of the Speculative Design Process and a Proposed Framework for Speculative Design",
+   "year": 2025,
+   "authors": "David Cardenas Cordova, Nick Kelly, Leo Rezayan",
+   "field": "speculative",
+   "sub": "theory",
+   "kind": "paper",
+   "venue": "Design Science 11",
+   "source_url": "",
+   "idea_en": "Reviews speculative design studies and proposes a four-phase process for doing it.",
+   "idea_zh": "综述思辨设计研究，提出一个四阶段的流程。",
+   "paper": {
+    "doi": "10.1017/dsj.2025.10030",
+    "arxiv": "",
+    "venue": "Design Science 11",
+    "title": "A Systematic Literature Review of the Speculative Design Process and a Proposed Framework for Speculative Design",
+    "url": "https://doi.org/10.1017/dsj.2025.10030"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "ye-2024-co-creating-pluralistic-futures",
+   "title": "Co-creating Pluralistic Futures: A Systematic Literature Review on Participatory Speculative Design",
+   "year": 2024,
+   "authors": "Yingfei Ye, Duoduo Zhang",
+   "field": "speculative",
+   "sub": "theory",
+   "kind": "paper",
+   "venue": "DRS 2024",
+   "source_url": "",
+   "idea_en": "Reviews participatory speculative design: who takes part, with what methods, and how plural the resulting futures are.",
+   "idea_zh": "综述参与式思辨设计：谁参与、用什么方法、产生的未来有多多元。",
+   "paper": {
+    "doi": "10.21606/drs.2024.1316",
+    "arxiv": "",
+    "venue": "DRS 2024",
+    "title": "Co-creating Pluralistic Futures: A Systematic Literature Review on Participatory Speculative Design",
+    "url": "https://doi.org/10.21606/drs.2024.1316"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "dong-2020-building-history-future-tool",
+   "title": "Building the History of the Future: A Tool for Culture-Centred Design for the Speculative Future",
+   "year": 2020,
+   "authors": "Fangzhou Dong, Shaun Sterling, Dirk Schaefer, Hilary Forbes",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "Proceedings of the DESIGN 2020 Conference",
+   "source_url": "",
+   "idea_en": "Speculative ethnography of Chinese wedding customs: a tool for culture-centred design fiction.",
+   "idea_zh": "以中国婚俗为对象的思辨民族志：一种以文化为中心的设计虚构工具。",
+   "lenses": [
+    "chinese"
+   ],
+   "paper": {
+    "doi": "10.1017/dsd.2020.63",
+    "arxiv": "",
+    "venue": "Proceedings of the DESIGN 2020 Conference",
+    "title": "Building the History of the Future: A Tool for Culture-Centred Design for the Speculative Future",
+    "url": "https://doi.org/10.1017/dsd.2020.63"
+   },
+   "status": "peer-reviewed",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "zhu-2024-how-hci-integrates-speculative",
+   "title": "How HCI Integrates Speculative Thinking to Envision Futures",
+   "year": 2024,
+   "authors": "Lin Zhu, Chiyu Chao, Zhiyong Fu",
+   "field": "designfiction",
+   "sub": "hci",
+   "kind": "paper",
+   "venue": "Journal of Futures Studies 28(4)",
+   "source_url": "https://jfsdigital.org/wp-content/uploads/2024/05/Zhu-Chao-Fu-1.pdf",
+   "idea_en": "A Tsinghua review of how HCI research uses speculative thinking, and of the methods it borrows from speculative design and design fiction.",
+   "idea_zh": "清华团队综述人机交互研究如何运用思辨思维，以及它从思辨设计与设计虚构借来的方法。",
+   "lenses": [
+    "hci",
+    "chinese"
+   ],
+   "note": "Pages 89–103. The DOI printed on the PDF (10.6531/JFS.202406_28(4).0006) resolves to another article, so none is given here.",
+   "note_zh": "第 89–103 页。PDF 上印的 DOI（10.6531/JFS.202406_28(4).0006）解析到另一篇文章，故此处不列 DOI。",
+   "status": "other",
+   "images": [],
+   "verified": "curator 2026-12-21",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "zhang-2025-alternative-imagination-speculative",
+   "title": "另类想象力：思辨设计 (Alternative Imagination: Speculative Design)",
+   "year": 2025,
+   "authors": "张黎 (Zhang Li)",
+   "field": "speculative",
+   "sub": "theory",
+   "kind": "book",
+   "venue": "上海三联书店 (Shanghai Joint Publishing)",
+   "source_url": "https://product.suning.com/0071615541/12447402134.html",
+   "idea_en": "The first Chinese monograph on speculative design, by the translator of Speculative Everything, with a preface by Anthony Dunne.",
+   "idea_zh": "《思辨一切》译者所著的第一部中文思辨设计专著，Anthony Dunne 作序。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "isbn": "9787542688880",
+   "images": [
+    {
+     "url": "https://imgservice.suning.cn/uimg1/b2c/image/otEYe_Mkx6lpDCDirup9Iw.jpg_800w_800h_4e",
+     "kind": "cover",
+     "credit": "© product.suning.com",
+     "licence": "© product.suning.com, from the publisher page",
+     "source": "https://product.suning.com/0071615541/12447402134.html"
+    }
+   ],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "《另类想象力 思辨思辨设计 张黎 著 文艺其他 艺术 上海三联书店》张黎著【摘要 书评 在线阅读】-苏宁易购图书",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "hasegawa-2020-20xx-revolutionary",
+   "title": "20XX年の革命家になるには──スペキュラティヴ・デザインの授業 (How to Become a Revolutionary in 20XX: A Class in Speculative Design)",
+   "year": 2020,
+   "authors": "長谷川愛 (Ai Hasegawa)",
+   "field": "speculative",
+   "sub": "after",
+   "kind": "book",
+   "venue": "BNN",
+   "source_url": "https://ndlsearch.ndl.go.jp/en/books/R100000002-I030182202",
+   "idea_en": "A speculative design textbook for Japanese readers by an RCA Design Interactions and MIT Design Fiction alumna.",
+   "idea_zh": "由皇家艺术学院设计交互系与麻省理工设计虚构组出身的作者写给日本读者的思辨设计教科书。",
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "isbn": "9784802511711",
+   "images": [
+    {
+     "url": "https://ndlsearch.ndl.go.jp/assets/ndls/og.png",
+     "kind": "cover",
+     "credit": "© NDL Search",
+     "licence": "© NDL Search, from the publisher page",
+     "source": "https://ndlsearch.ndl.go.jp/en/books/R100000002-I030182202"
+    }
+   ],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "20XX年の革命家になるには : スペキュラティヴ・デザインの授業 | NDL Search | National Diet Library",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "hunt-2020-not-scale",
+   "title": "Not to Scale: How the Small Becomes Large, the Large Becomes Unthinkable, and the Unthinkable Becomes Possible",
+   "year": 2020,
+   "authors": "Jamer Hunt",
+   "field": "speculative",
+   "sub": "theory",
+   "kind": "book",
+   "venue": "Grand Central Publishing",
+   "source_url": "https://www.hachettebookgroup.com/titles/jamer-hunt/not-to-scale/9781538715888/",
+   "idea_en": "Scale as the hidden problem of design: how small actions add up to systems too large to think, and how to design across them.",
+   "idea_zh": "尺度是设计的隐藏难题：小行动如何累积成大到无法思考的系统，以及如何跨尺度设计。",
+   "status": "other",
+   "isbn": "9781538715888",
+   "images": [],
+   "verified": "page 2026-12-21",
+   "_check": {
+    "page_title": "Not to Scale | Hachette Book Group",
+    "ol": null,
+    "wiki": null
+   }
+  }
+ ],
+ "people": [
+  {
+   "id": "christopher-frayling",
+   "name": "Christopher Frayling",
+   "born": 1946,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "theorist",
+    "writer"
+   ],
+   "fields": [
+    "speculative",
+    "screen"
+   ],
+   "description": "Cultural historian, Rector of the Royal College of Art 1996–2009; his 1993/4 paper split research into, through and for art and design.",
+   "description_zh": "文化史学者，1996–2009 年任皇家艺术学院院长；他 1993/4 年的论文把艺术与设计研究分为关于、通过与为了三种。",
+   "wiki": "https://en.wikipedia.org/wiki/Christopher_Frayling",
+   "qid": "Q1086668",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Christopher_Frayling_University_of_Bath_%28cropped%29.jpg",
+    "kind": "portrait",
+    "credit": "Christopher Frayling, photo: University of Bath from Bath, England",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Christopher_Frayling_University_of_Bath_(cropped).jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "john-zimmerman",
+   "name": "John Zimmerman",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "theorist",
+    "designer"
+   ],
+   "fields": [
+    "speculative",
+    "designfiction"
+   ],
+   "description": "Professor at Carnegie Mellon's HCI Institute and School of Design; first author of the 2007 paper that made research through design an HCI method.",
+   "description_zh": "卡内基梅隆大学人机交互研究所与设计学院教授；2007 年使“通过设计做研究”成为人机交互方法的论文的第一作者。",
+   "url": "https://design.cmu.edu/people/faculty/john-zimmerman",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "jodi-forlizzi",
+   "name": "Jodi Forlizzi",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "theorist",
+    "designer"
+   ],
+   "fields": [
+    "speculative",
+    "designfiction"
+   ],
+   "description": "Interaction design researcher at Carnegie Mellon's HCI Institute (from 2000); co-author of the 2007 research-through-design paper.",
+   "description_zh": "卡内基梅隆大学人机交互研究所的交互设计研究者（2000 年起）；2007 年“通过设计做研究”论文的合著者。",
+   "wiki": "https://en.wikipedia.org/wiki/Jodi_Forlizzi",
+   "qid": "Q51643211",
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "shelley-evenson",
+   "name": "Shelley Evenson",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "designer",
+    "theorist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Interaction and service designer, in 2007 at Carnegie Mellon's School of Design; third author of the research-through-design paper; later at Microsoft, Fjord and Accenture.",
+   "description_zh": "交互与服务设计师，2007 年在卡内基梅隆大学设计学院；“通过设计做研究”论文的第三作者；后任职于微软、Fjord 与埃森哲。",
+   "url": "https://www.ciid.dk/community/shelley-evenson",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "ilpo-koskinen",
+   "name": "Ilpo Koskinen",
+   "born": null,
+   "died": null,
+   "country": "Finland",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Design researcher, formerly head of industrial design at Aalto University; first author of Design Research Through Practice (2011), which named lab, field and showroom.",
+   "description_zh": "设计研究者，曾任阿尔托大学工业设计系主任；《通过实践做设计研究》（2011）的第一作者，提出实验室、田野与展厅。",
+   "url": "https://www.westernsydney.edu.au/ics/people/institute-associates",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "stephan-wensveen",
+   "name": "Stephan Wensveen",
+   "born": null,
+   "died": null,
+   "country": "Netherlands",
+   "roles": [
+    "theorist",
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Professor of constructive design research at TU Eindhoven's Industrial Design department; co-author of Design Research Through Practice.",
+   "description_zh": "埃因霍温理工大学工业设计系建构性设计研究教授；《通过实践做设计研究》合著者。",
+   "url": "https://www.tue.nl/onderzoek/researchers/stephan-wensveen",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "johan-redstrom",
+   "name": "Johan Redström",
+   "born": 1973,
+   "died": null,
+   "country": "Sweden",
+   "roles": [
+    "theorist",
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Design researcher at the Interactive Institute (1998–2012), then Umeå Institute of Design (rector 2015–18) and HDK-Valand; author of Making Design Theory.",
+   "description_zh": "设计研究者，曾在瑞典交互研究所（1998–2012），后任于默奥设计学院（2015–2018 年任院长）与 HDK-Valand；著有《制造设计理论》。",
+   "wiki": "https://en.wikipedia.org/wiki/Johan_Redstr%C3%B6m",
+   "qid": "Q6215322",
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "thomas-binder",
+   "name": "Thomas Binder",
+   "born": null,
+   "died": null,
+   "country": "Denmark",
+   "roles": [
+    "theorist",
+    "designer"
+   ],
+   "fields": [
+    "speculative",
+    "experiential"
+   ],
+   "description": "Co-design researcher in Copenhagen, head of the Center for Design Research and now at the IT University; co-author of Design Things and Rehearsing the Future.",
+   "description_zh": "哥本哈根的协同设计研究者，曾任设计研究中心负责人，现任职于哥本哈根信息技术大学；《设计之物》与《排演未来》合著者。",
+   "url": "https://en.itu.dk/About-ITU/Press/News-from-ITU/2025/Professor-portrait-Thomas-Binders-research-connects-to-a-changing-world",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "kristina-hook",
+   "name": "Kristina Höök",
+   "born": 1964,
+   "died": null,
+   "country": "Sweden",
+   "roles": [
+    "theorist",
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Professor of interaction design at KTH, former director of Mobile Life; with Jonas Löwgren she named 'strong concepts'; somaesthetic design.",
+   "description_zh": "瑞典皇家理工学院交互设计教授，曾任 Mobile Life 中心主任；与 Jonas Löwgren 提出“强概念”；身体美学设计。",
+   "wiki": "https://en.wikipedia.org/wiki/Kristina_H%C3%B6%C3%B6k",
+   "qid": "Q93383973",
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "jonas-lowgren",
+   "name": "Jonas Löwgren",
+   "born": 1964,
+   "died": null,
+   "country": "Sweden",
+   "roles": [
+    "theorist",
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Interaction design professor, formerly at Malmö University and now at Linköping; co-author of strong concepts and, with Erik Stolterman, Thoughtful Interaction Design.",
+   "description_zh": "交互设计教授，曾在马尔默大学，现任林雪平大学；“强概念”合著者，并与 Erik Stolterman 合著《深思的交互设计》。",
+   "url": "https://liu.se/en/employee/jonlo66",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "pelle-ehn",
+   "name": "Pelle Ehn",
+   "born": 1948,
+   "died": null,
+   "country": "Sweden",
+   "roles": [
+    "theorist",
+    "designer"
+   ],
+   "fields": [
+    "speculative",
+    "experiential"
+   ],
+   "description": "A founder of Scandinavian participatory design (the UTOPIA project; Work-Oriented Design of Computer Artifacts, 1988), professor at Malmö's K3 from 1998.",
+   "description_zh": "斯堪的纳维亚参与式设计的奠基者之一（UTOPIA 项目；《面向工作的计算机制品设计》，1988），1998 年起任马尔默大学 K3 教授。",
+   "url": "https://sv.wikipedia.org/wiki/Pelle_Ehn",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "erling-bjorgvinsson",
+   "name": "Erling Björgvinsson",
+   "born": null,
+   "died": null,
+   "country": "Sweden",
+   "roles": [
+    "theorist",
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Interaction design researcher, formerly at Malmö University, now professor at HDK, University of Gothenburg; first author of 'Agonistic participatory design' (2012).",
+   "description_zh": "交互设计研究者，曾在马尔默大学，现为哥德堡大学 HDK 教授；《争胜式参与设计》（2012）第一作者。",
+   "url": "https://livingarchives.mau.se/?p=3503",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "per-anders-hillgren",
+   "name": "Per-Anders Hillgren",
+   "born": null,
+   "died": null,
+   "country": "Sweden",
+   "roles": [
+    "designer",
+    "theorist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Professor of interaction design at Malmö University's K3 and initiator of Malmö Living Labs; co-author of 'Agonistic participatory design'.",
+   "description_zh": "马尔默大学 K3 交互设计教授，马尔默生活实验室的发起人；《争胜式参与设计》合著者。",
+   "url": "https://mau.se/en/persons/per-anders.hillgren",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "christian-dindler",
+   "name": "Christian Dindler",
+   "born": null,
+   "died": null,
+   "country": "Denmark",
+   "roles": [
+    "theorist",
+    "designer"
+   ],
+   "fields": [
+    "experiential"
+   ],
+   "description": "Associate professor of digital design at Aarhus University; first author, with Ole Sejer Iversen, of Fictional Inquiry (2007).",
+   "description_zh": "奥胡斯大学数字设计副教授；与 Ole Sejer Iversen 合著《虚构探究》（2007），为第一作者。",
+   "url": "https://cc.au.dk/en/about-the-school/staff/show/person/dindler@cavi.au.dk",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "ole-sejer-iversen",
+   "name": "Ole Sejer Iversen",
+   "born": null,
+   "died": null,
+   "country": "Denmark",
+   "roles": [
+    "theorist",
+    "designer"
+   ],
+   "fields": [
+    "experiential"
+   ],
+   "description": "Professor of digital design at Aarhus University; co-author of Fictional Inquiry, a participatory method built on a shared fictional frame.",
+   "description_zh": "奥胡斯大学数字设计教授；《虚构探究》合著者，这是一种建立在共享虚构框架上的参与式方法。",
+   "url": "https://www.au.dk/en/show/person/oiversen@cc.au.dk",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "jonathan-lukens",
+   "name": "Jonathan Lukens",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "theorist",
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Digital media researcher, Georgia Tech PhD (2013) with Carl DiSalvo; co-author of 'Speculative design and technological fluency' (2011).",
+   "description_zh": "数字媒体研究者，2013 年在佐治亚理工学院随 Carl DiSalvo 获博士学位；《思辨设计与技术素养》（2011）合著者。",
+   "url": "https://dm.lmc.gatech.edu/phd-dissertations/",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "laura-forlano",
+   "name": "Laura Forlano",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Design and STS scholar, formerly at IIT's Institute of Design, now professor at Northeastern University; design friction (2014), posthumanism and design, speculative histories.",
+   "description_zh": "设计与科学技术研究学者，曾在伊利诺伊理工学院设计学院，现为东北大学教授；设计摩擦（2014）、后人类主义与设计、思辨历史。",
+   "url": "https://camd.northeastern.edu/people/laura-forlano",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "anijo-mathew",
+   "name": "Anijo Mathew",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "designer",
+    "theorist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Urban technology designer, at IIT's Institute of Design from 2008 and its dean 2022–2026; co-author of 'From design fiction to design friction'.",
+   "description_zh": "城市技术设计者，2008 年起任教于伊利诺伊理工学院设计学院，2022–2026 年任院长；《从设计虚构到设计摩擦》合著者。",
+   "url": "https://id.iit.edu/story/anijo-mathew-ends-term-as-dean/",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "anna-cox",
+   "name": "Anna Cox",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "scientist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "HCI professor at the UCL Interaction Centre; first author of 'Design frictions for mindful interactions' (2016), on deliberate small obstacles in interfaces.",
+   "description_zh": "伦敦大学学院交互中心的人机交互教授；《为正念交互设计摩擦》（2016）第一作者，讨论界面中刻意设置的小阻碍。",
+   "wiki": "https://en.wikipedia.org/wiki/Anna_Cox",
+   "qid": "Q92014661",
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "john-bowers",
+   "name": "John Bowers",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "theorist",
+    "musician"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Researcher of the Interaction Research Studio who set out the logic of annotated portfolios (2012) and co-wrote with Bill Gaver.",
+   "description_zh": "交互研究工作室的研究者，阐述了注释作品集的逻辑（2012），并与 Bill Gaver 合作写作。",
+   "url": "https://impact.ref.ac.uk/casestudies/CaseStudy.aspx?Id=42652",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "andy-boucher",
+   "name": "Andy Boucher",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Designer and engineer of the Interaction Research Studio's deployed devices, such as the Drift Table; co-author of 'Cultural probes and the value of uncertainty'.",
+   "description_zh": "交互研究工作室部署设备（如“漂移桌”）的设计者与工程师；《文化探针与不确定性的价值》合著者。",
+   "url": "https://impact.ref.ac.uk/casestudies/CaseStudy.aspx?Id=42652",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "elena-pacenti",
+   "name": "Elena Pacenti",
+   "born": null,
+   "died": null,
+   "country": "Italy",
+   "roles": [
+    "designer",
+    "theorist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Service and interaction designer from Domus Academy, Milan; third author of 'Cultural probes' (1999); later at the NewSchool of Architecture & Design and CCA.",
+   "description_zh": "来自米兰多莫斯设计学院的服务与交互设计者；《文化探针》（1999）第三作者；后任职于圣地亚哥 NewSchool 建筑与设计学院及加州艺术学院。",
+   "url": "https://dnda.design/2024/en/node/speakerprofile-elena-pacenti",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "kirsten-boehner",
+   "name": "Kirsten Boehner",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "HCI researcher, Cornell PhD (2006); co-author of Reflective Design and first author of 'How HCI interprets the probes' (2007).",
+   "description_zh": "人机交互研究者，2006 年获康奈尔大学博士学位；《反思性设计》合著者，《人机交互如何解读探针》（2007）第一作者。",
+   "url": "https://ecommons.cornell.edu/handle/1813/3244",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "jofish-kaye",
+   "name": "Jofish Kaye",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "scientist",
+    "theorist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Joseph 'Jofish' Kaye, Cornell PhD in information science with Phoebe Sengers; co-author of Reflective Design (2005) and theorist of experience-focused HCI.",
+   "description_zh": "Joseph “Jofish” Kaye，在康奈尔大学随 Phoebe Sengers 获信息科学博士；《反思性设计》（2005）合著者，以体验为中心的人机交互的理论者。",
+   "url": "https://alumni.media.mit.edu/~jofish/resume/index.htm",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "vera-khovanskaya",
+   "name": "Vera Khovanskaya",
+   "born": null,
+   "died": null,
+   "country": "Canada",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "HCI historian of labour and data, Cornell PhD with Phoebe Sengers, now at the University of Toronto; co-author of 'Speculative design in HCI' (2018).",
+   "description_zh": "研究劳动与数据的人机交互史学者，在康奈尔随 Phoebe Sengers 获博士，现任多伦多大学；《人机交互中的思辨设计》（2018）合著者。",
+   "url": "https://verakhovanskaya.github.io",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "erik-stolterman",
+   "name": "Erik Stolterman",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Design theorist at Indiana University's HCI/d programme; co-author of 'Reading critical designs' (2014) and, with Jonas Löwgren, Thoughtful Interaction Design.",
+   "description_zh": "印第安纳大学 HCI/d 项目的设计理论家；《阅读批判设计》（2014）合著者，并与 Jonas Löwgren 合著《深思的交互设计》。",
+   "url": "https://liu.se/en/employee/jonlo66",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "gabriele-ferri",
+   "name": "Gabriele Ferri",
+   "born": null,
+   "died": null,
+   "country": "Netherlands",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Semiotician and design researcher, a postdoc at Indiana from 2013, now at TU Eindhoven; first author of 'Analyzing critical designs' (2014).",
+   "description_zh": "符号学者与设计研究者，2013 年起在印第安纳大学做博士后，现任埃因霍温理工大学；《分析批判设计》（2014）第一作者。",
+   "url": "https://www.tue.nl/onderzoek/researchers/gabriele-ferri",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "james-pierce",
+   "name": "James Pierce",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "theorist",
+    "designer"
+   ],
+   "fields": [
+    "speculative",
+    "designfiction"
+   ],
+   "description": "Critical HCI designer, CMU PhD, now associate professor of interaction design at the University of Washington; undesigning technology and the 'frictional' tendencies of speculative design.",
+   "description_zh": "批判性人机交互设计者，卡内基梅隆博士，现为华盛顿大学交互设计副教授；提出“去设计化技术”与思辨设计的“摩擦性”倾向。",
+   "url": "https://www.jamesjpierce.com/long-bio",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "lisa-nathan",
+   "name": "Lisa P. Nathan",
+   "born": null,
+   "died": null,
+   "country": "Canada",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "designfiction"
+   ],
+   "description": "Information scholar at the University of British Columbia, UW PhD in value sensitive design; first author of 'Value scenarios' (2007).",
+   "description_zh": "不列颠哥伦比亚大学的信息学者，在华盛顿大学获价值敏感设计方向博士；《价值情景》（2007）第一作者。",
+   "url": "https://ischool.ubc.ca/profile/lisa-nathan/",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "david-hendry",
+   "name": "David G. Hendry",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "theorist",
+    "designer"
+   ],
+   "fields": [
+    "designfiction"
+   ],
+   "description": "Associate professor at the University of Washington Information School; co-author with Batya Friedman of the Envisioning Cards and Value Sensitive Design (2019).",
+   "description_zh": "华盛顿大学信息学院副教授；与 Batya Friedman 合著“设想卡”与《价值敏感设计》（2019）。",
+   "url": "https://ischool.uw.edu/people/faculty/dhendry",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "sandjar-kozubaev",
+   "name": "Sandjar Kozubaev",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "designer",
+    "theorist"
+   ],
+   "fields": [
+    "designfiction"
+   ],
+   "description": "Design researcher, Georgia Tech PhD (2021) with Carl DiSalvo; first author of 'Expanding modes of reflection in design futuring' (2020).",
+   "description_zh": "设计研究者，2021 年在佐治亚理工学院随 Carl DiSalvo 获博士；《拓展设计未来化中的反思模式》（2020）第一作者。",
+   "url": "https://dm.lmc.gatech.edu/phd-dissertations/",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "noura-howell",
+   "name": "Noura Howell",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "designer",
+    "theorist"
+   ],
+   "fields": [
+    "designfiction"
+   ],
+   "description": "Assistant professor of digital media at Georgia Tech, Berkeley PhD; first author of 'Calling for a plurality of perspectives on design futuring' (2021).",
+   "description_zh": "佐治亚理工学院数字媒体助理教授，伯克利博士；《呼吁对设计未来化持多元视角》（2021）第一作者。",
+   "url": "https://bcnm.berkeley.edu/news-research/4773/noura-howell-joins-georgia-tech",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "marie-louise-juul-sondergaard",
+   "name": "Marie Louise Juul Søndergaard",
+   "born": null,
+   "died": null,
+   "country": "Denmark",
+   "roles": [
+    "designer",
+    "theorist"
+   ],
+   "fields": [
+    "designfiction"
+   ],
+   "description": "Designer and researcher of critical-feminist design of intimate technology (Aarhus PhD, 2018); Intimate Futures; co-author of the modes of reflection paper.",
+   "description_zh": "研究亲密技术的批判—女性主义设计的设计者与研究者（奥胡斯大学博士，2018）；“亲密未来”；反思模式论文合著者。",
+   "url": "https://cc.au.dk/en/news-and-events/events/event/artikel/phd-defence-marie-louise-juul-soendergaard-1",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "david-kirk",
+   "name": "David Kirk",
+   "born": 1960,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "scientist",
+    "designer"
+   ],
+   "fields": [
+    "experiential"
+   ],
+   "description": "David S. Kirk, professor of HCI at Newcastle University; senior author of 'On speculative enactments' (2017).",
+   "description_zh": "David S. Kirk，纽卡斯尔大学人机交互教授；《论思辨性演绎》（2017）的通讯作者。",
+   "url": "https://www.ncl.ac.uk/computing/people/profile/davidkirk.html",
+   "wiki": "https://en.wikipedia.org/wiki/David_Kirk",
+   "qid": "Q1174996",
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "john-vines",
+   "name": "John Vines",
+   "born": 1949,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "scientist",
+    "designer"
+   ],
+   "fields": [
+    "experiential"
+   ],
+   "description": "HCI researcher, at Northumbria University in 2017; co-author of 'On speculative enactments' and of 'Questionable concepts' (2012).",
+   "description_zh": "人机交互研究者，2017 年在诺森比亚大学；《论思辨性演绎》与《可疑的概念》（2012）合著者。",
+   "url": "https://api.crossref.org/works/10.1145/3025453.3025503",
+   "wiki": "https://en.wikipedia.org/wiki/John_R._Vines",
+   "qid": "Q6262024",
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "miriam-sturdee",
+   "name": "Miriam Sturdee",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "designer",
+    "theorist"
+   ],
+   "fields": [
+    "designfiction"
+   ],
+   "description": "HCI researcher of sketching and design fiction, formerly at Lancaster, now senior lecturer at St Andrews; co-author of 'Design fiction as world building'.",
+   "description_zh": "研究草图与设计虚构的人机交互学者，曾在兰卡斯特，现为圣安德鲁斯大学高级讲师；《作为世界构建的设计虚构》合著者。",
+   "url": "https://st-andrews.ac.uk/computer-science/people/ms535",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "michael-stead",
+   "name": "Michael Stead",
+   "born": 1969,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "designer",
+    "theorist"
+   ],
+   "fields": [
+    "designfiction"
+   ],
+   "description": "Lecturer in sustainable design futures at Lancaster University's ImaginationLancaster; design fiction and the sustainability of the Internet of Things.",
+   "description_zh": "兰卡斯特大学 ImaginationLancaster 可持续设计未来讲师；设计虚构与物联网的可持续性。",
+   "url": "https://imagination.lancaster.ac.uk/person/dr-michael-stead/",
+   "wiki": "https://en.wikipedia.org/wiki/Michael_Stead",
+   "qid": "Q28911768",
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "audrey-desjardins",
+   "name": "Audrey Desjardins",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "designer",
+    "theorist"
+   ],
+   "fields": [
+    "speculative",
+    "designfiction"
+   ],
+   "description": "Interaction designer, SFU PhD (2016) in the Everyday Design Studio, then at the University of Washington; research products, bespoke booklets, living with prototypes.",
+   "description_zh": "交互设计者，2016 年在西蒙菲莎大学日常设计工作室获博士，后在华盛顿大学；研究产品、定制小册子、与原型共同生活。",
+   "url": "https://art.washington.edu/people/audrey-desjardins",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "garnet-hertz",
+   "name": "Garnet Hertz",
+   "born": 1973,
+   "died": null,
+   "country": "Canada",
+   "roles": [
+    "artist",
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Artist and critical-making researcher, editor of the Critical Making booklets (2012), former Canada Research Chair at Emily Carr; co-author of 'Material speculation'.",
+   "description_zh": "艺术家与批判制作研究者，《批判制作》小册子（2012）编者，曾任艾米丽·卡尔大学加拿大研究讲席；《物质思辨》合著者。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "eric-baumer",
+   "name": "Eric P. S. Baumer",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "scientist",
+    "theorist"
+   ],
+   "fields": [
+    "designfiction"
+   ],
+   "description": "HCI researcher at Lehigh University; organiser of CHI 2039 (2014) and first author of 'Evaluating design fiction' (2020).",
+   "description_zh": "理海大学人机交互研究者；CHI 2039（2014）的组织者，《评估设计虚构》（2020）第一作者。",
+   "url": "https://engineering.lehigh.edu/node/5748",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "jennifer-mankoff",
+   "name": "Jennifer Mankoff",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "scientist"
+   ],
+   "fields": [
+    "designfiction"
+   ],
+   "description": "HCI professor at CMU (2004–2017) and the University of Washington; first author of 'Looking past yesterday's tomorrow' (2013), bringing futures methods into HCI.",
+   "description_zh": "卡内基梅隆（2004–2017）与华盛顿大学的人机交互教授；《越过昨日的明天》（2013）第一作者，把未来学方法带进人机交互。",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "enrique-encinas",
+   "name": "Enrique Encinas",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "designer",
+    "theorist"
+   ],
+   "fields": [
+    "designfiction"
+   ],
+   "description": "Design researcher, Northumbria PhD 'The Offject' (2018) with Mark Blythe; co-author of 'The co-ordinates of design fiction' (2016).",
+   "description_zh": "设计研究者，在诺森比亚大学随 Mark Blythe 以《Offject》获博士（2018）；《设计虚构的坐标》（2016）合著者。",
+   "url": "https://nrl.northumbria.ac.uk/id/eprint/39978",
+   "verified": "curator 2026-12-21"
+  },
+  {
+   "id": "matt-malpass",
+   "name": "Matt Malpass",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Professor of critical design practice at Central Saint Martins; author of Critical Design in Context (2017) and the associative / speculative / critical triad.",
+   "description_zh": "中央圣马丁学院批判设计实践教授；著有《语境中的批判设计》（2017），提出联想式／思辨式／批判式三分。",
+   "url": "https://www.arts.ac.uk/research/ual-staff-researchers/matt-malpass",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "bruce-tharp",
+   "name": "Bruce M. Tharp",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "designer",
+    "theorist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Professor at the University of Michigan's Stamps School and co-founder of the studio Materious; co-author of Discursive Design (2018).",
+   "description_zh": "密歇根大学斯坦普斯学院教授，Materious 工作室联合创始人；《话语设计》（2018）合著者。",
+   "url": "https://clotmag.com/?p=18496",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "stephanie-tharp",
+   "name": "Stephanie M. Tharp",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "designer",
+    "theorist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Professor at the University of Michigan's Stamps School and co-founder of Materious; co-author of Discursive Design (2018).",
+   "description_zh": "密歇根大学斯坦普斯学院教授，Materious 联合创始人；《话语设计》（2018）合著者。",
+   "url": "https://clotmag.com/?p=18496",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "ivica-mitrovic",
+   "name": "Ivica Mitrović",
+   "born": null,
+   "died": null,
+   "country": "Croatia",
+   "roles": [
+    "designer",
+    "theorist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Design educator at the Arts Academy, University of Split; coordinator of SpeculativeEdu and co-editor of Beyond Speculative Design (2021).",
+   "description_zh": "斯普利特大学艺术学院的设计教育者；SpeculativeEdu 协调人，《超越思辨设计》（2021）合编者。",
+   "url": "https://speculativeedu.eu/",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "anne-burdick",
+   "name": "Anne Burdick",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "designer",
+    "theorist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Designer and educator, chair of ArtCenter's Media Design Practices (2006–2018), where the Lab and Field tracks taught design futures.",
+   "description_zh": "设计者与教育者，2006–2018 年任 ArtCenter 媒体设计实践系主任，该系的“实验室”与“田野”路线教授设计未来。",
+   "url": "https://artcenter.edu/about/get-to-know-artcenter/people/provost.html",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "jamer-hunt",
+   "name": "Jamer Hunt",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "designer",
+    "theorist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Founding director of Parsons' Transdisciplinary Design MFA (2009–2015); author of Not to Scale (2020), on scale as a design problem.",
+   "description_zh": "帕森斯跨学科设计艺术硕士项目创始主任（2009–2015）；著有《不按比例》（2020），讨论作为设计问题的尺度。",
+   "url": "https://www.newschool.edu/parsons/profile/jamer-hunt/",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "benjamin-bratton",
+   "name": "Benjamin H. Bratton",
+   "born": 1968,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "speculative",
+    "planetary"
+   ],
+   "description": "Philosopher of technology at UC San Diego; directed Strelka's The New Normal and The Terraforming (2016–2022); author of The Stack.",
+   "description_zh": "加州大学圣迭戈分校的技术哲学家；主持 Strelka 的“新常态”与“地球化”项目（2016–2022）；著有《堆栈》。",
+   "wiki": "https://en.wikipedia.org/wiki/Benjamin_H._Bratton",
+   "qid": "Q4888739",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Bhbratton.jpg",
+    "kind": "portrait",
+    "credit": "Benjamin H. Bratton, photo: Techtheory68",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bhbratton.jpg"
+   },
+   "verified": "wikipedia 2026-12-21"
+  },
+  {
+   "id": "phil-balagtas",
+   "name": "Phil Balagtas",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "designer",
+    "organiser"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Designer who founded the Speculative Futures meetup in San Francisco (2015) and organised PRIMER (2017), the first conference on speculative futures.",
+   "description_zh": "设计师，2015 年在旧金山创立 Speculative Futures 线下聚会，并组织首个思辨未来大会 PRIMER（2017）。",
+   "url": "https://www.core77.com/posts/63489/Primer-2017-A-Speculative-Futures-Conference",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "anne-galloway",
+   "name": "Anne Galloway",
+   "born": null,
+   "died": null,
+   "country": "New Zealand",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Design ethnographer at Victoria University of Wellington, founder of its More-Than-Human Lab; speculative design as a research method.",
+   "description_zh": "惠灵顿维多利亚大学的设计民族志学者，创立该校“多于人类”实验室；把思辨设计作为研究方法。",
+   "url": "https://www.savageminds.org/2014/02/27/anthropology-design-anne-galloway/",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "alex-wilkie",
+   "name": "Alex Wilkie",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Professor of design at Goldsmiths and a director of its Centre for Invention and Social Process; co-editor of Speculative Research (2017).",
+   "description_zh": "金史密斯学院设计教授，曾任该校发明与社会过程中心主任；《思辨性研究》（2017）合编者。",
+   "url": "https://gold.ac.uk/design/staff/wilkie",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "cher-potter",
+   "name": "Cher Potter",
+   "born": null,
+   "died": null,
+   "country": "United Kingdom",
+   "roles": [
+    "curator",
+    "theorist"
+   ],
+   "fields": [
+    "speculative",
+    "experiential"
+   ],
+   "description": "Design futures researcher and curator (UAL and V&A, then the Design Museum's Future Observatory); co-editor with Stuart Candy of JFS 'Design and Futures' (2019).",
+   "description_zh": "设计未来研究者与策展人（伦敦艺术大学与 V&A，后为设计博物馆 Future Observatory）；与 Stuart Candy 合编《未来研究期刊》“设计与未来”专刊（2019）。",
+   "url": "https://www.arts.ac.uk/colleges/london-college-of-fashion/people/cher-potter",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "ahmed-ansari",
+   "name": "Ahmed Ansari",
+   "born": null,
+   "died": null,
+   "country": "United States",
+   "roles": [
+    "theorist",
+    "designer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Design theorist from Karachi, CMU PhD in design studies (2019), at NYU Tandon; co-founder of Decolonising Design, on South Asian philosophies of technology.",
+   "description_zh": "来自卡拉奇的设计理论家，2019 年获卡内基梅隆设计研究博士，任教于纽约大学坦登工学院；去殖民设计联合创始人，研究南亚技术哲学。",
+   "url": "https://engineering.nyu.edu/faculty/ahmed-ansari",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "mahmoud-keshavarz",
+   "name": "Mahmoud Keshavarz",
+   "born": null,
+   "died": null,
+   "country": "Sweden",
+   "roles": [
+    "theorist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Design studies scholar at the University of Gothenburg; co-founder of Decolonising Design; Design and Dissensus (with Mazé) and The Design Politics of the Passport.",
+   "description_zh": "哥德堡大学设计研究学者；去殖民设计联合创始人；与 Mazé 合著《设计与异议》，著有《护照的设计政治》。",
+   "url": "https://futuress.org/learning/design-anthropology-of-what/",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "tristan-schultz",
+   "name": "Tristan Schultz",
+   "born": null,
+   "died": null,
+   "country": "Australia",
+   "roles": [
+    "designer",
+    "theorist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Gamilaraay design researcher in Queensland (Griffith University, Relative Creative); co-founder of Decolonising Design and first author of its 2018 roundtable.",
+   "description_zh": "昆士兰的 Gamilaraay 族设计研究者（格里菲斯大学、Relative Creative）；去殖民设计联合创始人，其 2018 年圆桌讨论的第一作者。",
+   "url": "https://doi.org/10.1080/17547075.2018.1434368",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "ece-canli",
+   "name": "Ece Canlı",
+   "born": null,
+   "died": null,
+   "country": "Portugal",
+   "roles": [
+    "designer",
+    "theorist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Designer and researcher (Porto PhD 'Queerying Design', 2018; CECS, University of Minho); co-founder of Decolonising Design.",
+   "description_zh": "设计者与研究者（波尔图大学博士《酷儿化设计》，2018；米尼奥大学 CECS）；去殖民设计联合创始人。",
+   "url": "https://www.kunstinstituutmelly.nl/en/people/4409-ece-canli",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "zhang-li",
+   "name": "张黎 (Zhang Li)",
+   "born": null,
+   "died": null,
+   "country": "China",
+   "roles": [
+    "theorist",
+    "writer"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Chinese translator of Dunne & Raby's Speculative Everything (《思辨一切》, 2017), which fixed the term 思辨设计, and author of a monograph on speculative design (2025).",
+   "description_zh": "Dunne 与 Raby《思辨一切》（2017）的中文译者，此书确立了“思辨设计”这一译名；著有思辨设计专著（2025）。",
+   "zh": "张黎",
+   "url": "https://product.suning.com/0071615541/12447402134.html",
+   "verified": "page 2026-12-21"
+  },
+  {
+   "id": "fu-zhiyong",
+   "name": "付志勇 (Fu Zhiyong)",
+   "born": null,
+   "died": null,
+   "country": "China",
+   "roles": [
+    "designer",
+    "theorist"
+   ],
+   "fields": [
+    "speculative"
+   ],
+   "description": "Associate professor at Tsinghua University's Academy of Arts & Design (information art and design); senior author of a 2024 review of speculative thinking in HCI.",
+   "description_zh": "清华大学美术学院副教授（信息艺术设计）；2024 年一篇关于人机交互中思辨思维的综述的通讯作者。",
+   "zh": "付志勇",
+   "url": "https://www.tsinghua.edu.cn/info/1365/81221.htm",
+   "verified": "page 2026-12-21"
+  }
+ ],
+ "events": [],
+ "concepts": [],
+ "distinctions": [],
+ "models": [],
+ "methods": [],
+ "qualities": [],
+ "meta": {},
+ "leads": [],
+ "dropped": []
+}

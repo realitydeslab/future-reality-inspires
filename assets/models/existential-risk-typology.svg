@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" class="model" aria-labelledby="m-title">
+  <title id="m-title">Bostrom’s typology of risk: scope against severity, with examples in each cell and existential risk in the far corner</title>
+  <style>
+    .model{--m-ink:#1c1c1e;--m-soft:#77777d;--m-line:#c8c8ce;--m-fill:#f3f3f5;--m-a:#3b5bdb;--m-b:#e8590c;--m-c:#0c8f7f;--m-d:#8b4fd6;
+      font-family:Inter,"Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+    .model .ln{fill:none;stroke:var(--m-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .model .ln-soft{fill:none;stroke:var(--m-line);stroke-width:1.25}
+    .model .ln-dash{fill:none;stroke:var(--m-soft);stroke-width:1.25;stroke-dasharray:5 5}
+    .model .f0{fill:var(--m-fill);stroke:none}
+    .model .fa{fill:var(--m-a);fill-opacity:.14}.model .fb{fill:var(--m-b);fill-opacity:.14}
+    .model .fc{fill:var(--m-c);fill-opacity:.14}.model .fd{fill:var(--m-d);fill-opacity:.14}
+    .model .sa{fill:none;stroke:var(--m-a);stroke-width:2.25;stroke-linecap:round}.model .sb{fill:none;stroke:var(--m-b);stroke-width:2.25;stroke-linecap:round}
+    .model .sc{fill:none;stroke:var(--m-c);stroke-width:2.25;stroke-linecap:round}.model .sd{fill:none;stroke:var(--m-d);stroke-width:2.25;stroke-linecap:round}
+    .model .dot{fill:var(--m-ink)}.model .mk{fill:var(--m-ink)}.model .mk-soft{fill:var(--m-soft)}
+    .model text{fill:var(--m-ink);font-size:15px}
+    .model .t-s{fill:var(--m-soft);font-size:12.5px}
+    .model .t-h{font-size:17px;font-weight:600}
+    .model .t-a{fill:var(--m-a);font-weight:600}.model .t-b{fill:var(--m-b);font-weight:600}
+    .model .t-c{fill:var(--m-c);font-weight:600}.model .t-d{fill:var(--m-d);font-weight:600}
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0 0L10 5L0 10z"/></marker>
+    <marker id="arr-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-soft" d="M0 0L10 5L0 10z"/></marker>
+  </defs>
+  <rect class="fb" x="350" y="90" width="300" height="180"/>
+  <rect class="fd" x="500" y="90" width="150" height="60"/>
+  <rect class="fd" x="500" y="90" width="150" height="60"/>
+  <rect class="fd" x="500" y="90" width="150" height="60"/>
+  <path class="ln-dash" d="M200 56H720V390"/>
+  <text x="188" y="78" text-anchor="end" class="t-s" data-en="(cosmic)" data-zh="（宇宙）">(cosmic)</text>
+  <text x="685" y="412" text-anchor="middle" class="t-s" data-en="(hellish)" data-zh="（地狱般）">(hellish)</text>
+  <path class="ln" d="M200 90H650"/>
+  <path class="ln-soft" d="M200 150H650"/>
+  <path class="ln-soft" d="M200 210H650"/>
+  <path class="ln-soft" d="M200 270H650"/>
+  <path class="ln-soft" d="M200 330H650"/>
+  <path class="ln" d="M200 390H650"/>
+  <path class="ln" d="M200 90V390"/>
+  <path class="ln-soft" d="M350 90V390"/>
+  <path class="ln-soft" d="M500 90V390"/>
+  <path class="ln" d="M650 90V390"/>
+  <text x="188" y="125" text-anchor="end" font-size="14" data-en="pan-generational" data-zh="泛世代">pan-generational</text>
+  <text x="188" y="185" text-anchor="end" font-size="14" data-en="trans-generational" data-zh="跨世代">trans-generational</text>
+  <text x="188" y="245" text-anchor="end" font-size="14" data-en="global" data-zh="全球">global</text>
+  <text x="188" y="305" text-anchor="end" font-size="14" data-en="local" data-zh="局部">local</text>
+  <text x="188" y="365" text-anchor="end" font-size="14" data-en="personal" data-zh="个人">personal</text>
+  <text x="275" y="412" text-anchor="middle" font-size="14" data-en="imperceptible" data-zh="难以察觉">imperceptible</text>
+  <text x="425" y="412" text-anchor="middle" font-size="14" data-en="endurable" data-zh="可承受">endurable</text>
+  <text x="575" y="412" text-anchor="middle" font-size="14" data-en="crushing" data-zh="毁灭性">crushing</text>
+  <text x="275" y="116" text-anchor="middle" class="t-s" data-en="a Picasso original" data-zh="一幅毕加索原作">a Picasso original</text>
+  <text x="275" y="132" text-anchor="middle" class="t-s" data-en="destroyed" data-zh="被毁">destroyed</text>
+  <text x="425" y="116" text-anchor="middle" class="t-s" data-en="destruction of" data-zh="文化遗产">destruction of</text>
+  <text x="425" y="132" text-anchor="middle" class="t-s" data-en="cultural heritage" data-zh="被毁">cultural heritage</text>
+  <text x="575" y="128" text-anchor="middle" class="t-h" font-size="24" data-en="X" data-zh="X">X</text>
+  <text x="275" y="176" text-anchor="middle" class="t-s" data-en="one species of" data-zh="少了">one species of</text>
+  <text x="275" y="192" text-anchor="middle" class="t-s" data-en="beetle lost" data-zh="一种甲虫">beetle lost</text>
+  <text x="425" y="184" text-anchor="middle" class="t-s" data-en="dark age" data-zh="黑暗时代">dark age</text>
+  <text x="575" y="184" text-anchor="middle" class="t-s" data-en="aging" data-zh="衰老">aging</text>
+  <text x="275" y="236" text-anchor="middle" class="t-s" data-en="global warming" data-zh="全球升温">global warming</text>
+  <text x="275" y="252" text-anchor="middle" class="t-s" data-en="by 0.01 °C" data-zh="0.01 °C">by 0.01 °C</text>
+  <text x="425" y="236" text-anchor="middle" class="t-s" data-en="thinning of" data-zh="臭氧层">thinning of</text>
+  <text x="425" y="252" text-anchor="middle" class="t-s" data-en="the ozone layer" data-zh="变薄">the ozone layer</text>
+  <text x="575" y="236" text-anchor="middle" class="t-s" data-en="ephemeral" data-zh="短暂的">ephemeral</text>
+  <text x="575" y="252" text-anchor="middle" class="t-s" data-en="global tyranny" data-zh="全球暴政">global tyranny</text>
+  <text x="275" y="296" text-anchor="middle" class="t-s" data-en="congestion from" data-zh="多一辆车">congestion from</text>
+  <text x="275" y="312" text-anchor="middle" class="t-s" data-en="one extra vehicle" data-zh="造成的拥堵">one extra vehicle</text>
+  <text x="425" y="296" text-anchor="middle" class="t-s" data-en="recession in" data-zh="一国的">recession in</text>
+  <text x="425" y="312" text-anchor="middle" class="t-s" data-en="one country" data-zh="经济衰退">one country</text>
+  <text x="575" y="304" text-anchor="middle" class="t-s" data-en="genocide" data-zh="种族灭绝">genocide</text>
+  <text x="275" y="364" text-anchor="middle" class="t-s" data-en="loss of one hair" data-zh="掉一根头发">loss of one hair</text>
+  <text x="425" y="364" text-anchor="middle" class="t-s" data-en="car is stolen" data-zh="汽车被盗">car is stolen</text>
+  <text x="575" y="364" text-anchor="middle" class="t-s" data-en="fatal car crash" data-zh="致命车祸">fatal car crash</text>
+  <text x="188" y="46" text-anchor="end" class="t-s" data-en="scope ↑" data-zh="范围 ↑">scope ↑</text>
+  <text x="720" y="436" text-anchor="end" class="t-s" data-en="severity →" data-zh="严重程度 →">severity →</text>
+  <rect class="fb" x="24" y="436" width="16" height="16"/>
+  <text x="48" y="449" text-anchor="start" class="t-b" data-en="global catastrophic risk" data-zh="全球性灾难风险">global catastrophic risk</text>
+  <rect class="fd" x="24" y="460" width="16" height="16"/>
+  <rect class="fd" x="24" y="460" width="16" height="16"/>
+  <rect class="fd" x="24" y="460" width="16" height="16"/>
+  <text x="48" y="473" text-anchor="start" class="t-d" data-en="existential risk" data-zh="生存风险">existential risk</text>
+  <text x="776" y="474" text-anchor="end" class="t-s" data-en="after Bostrom 2002, 2013" data-zh="据 Bostrom（2002、2013）重绘">after Bostrom 2002, 2013</text>
+</svg>
