@@ -135,14 +135,26 @@ def llms_txt(data: dict) -> str:
         f"({sum(w.get('status') == 'preprint' for w in works)} preprints), {len(data['orgs'])} groups and people; updated {data['generated']}. "
         "Bilingual (English / Simplified Chinese).",
         "",
+        "Compiled by Reality Design Lab (https://reality.design). The four modes of futuring (imagining, sharing, enacting, "
+        "generating) are a lens by Botao Amber Hu.",
+        "",
+        f"How to cite: Reality Design Lab. Future Reality Inspire: a bilingual survey of designing futures. {SITE}/ (updated {data['generated']}).",
+        "",
         "## Full catalog",
         "",
         f"- [English catalog]({SITE}/catalog.md): every field and sub-field with all works, then groups & people",
         f"- [Chinese catalog]({SITE}/catalog.zh.md): 中文版完整目录",
+        f"- [llms-full.txt]({SITE}/llms-full.txt): the English catalog as one plain-text file",
         f"- [Raw data (JSON)]({SITE}/data/entries.json)",
+        "",
+        "## Fields",
+        "",
+        *[f"- [{f['en']} / {f['zh']}]({SITE}/fields/{f['id']}.html): {f['desc_en']} ({sum(w['field'] == f['id'] for w in works)} works)"
+          for f in data["taxonomy"]["fields"]],
         "",
         "## Website",
         "",
-        f"- [{SITE}]({SITE}): images and videos, field histories and key concepts, a timeline, filters by field, mode of futuring, lens, type and status; starring and SKILL.md export",
+        f"- [{SITE}]({SITE}/): images and videos, field histories and key concepts, a timeline, filters by field, mode of futuring, lens, type and status; starring and SKILL.md export",
+        f"- Deep links: a field is {SITE}/fields/<field>.html (static) or {SITE}/#/field/<field>; a work is {SITE}/fields/<field>.html#<work id> or {SITE}/#/work/<work id>",
         "",
     ])

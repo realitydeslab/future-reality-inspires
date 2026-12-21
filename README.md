@@ -34,6 +34,12 @@ Each entry was checked against an authoritative source where one could be reache
 - [`llms.txt`](llms.txt): index
 - [`catalog.md`](catalog.md) / [`catalog.zh.md`](catalog.zh.md): full catalog in English / Chinese
 - [`data/entries.json`](data/entries.json): raw data
+- [`llms-full.txt`](llms-full.txt): the English catalog as one file
+- [`fields/*.html`](fields/): one static page per field with every work (title, authors, year, one-line idea in both languages, link, a `#<work id>` anchor)
+
+## Search engines and AI crawlers
+
+The site is a JavaScript app, so `tools/seo_export.py` also writes plain HTML for crawlers that do not run JavaScript: the static home page inside `<main>` of `index.html` (about, how to cite, fields, highlights; `app.js` replaces it on load), the `<!-- seo:head -->` block (canonical, Open Graph, Twitter card, JSON-LD), `fields/*.html`, `sitemap.xml`, `robots.txt` (search and AI crawlers allowed) and `llms-full.txt`. `build_data.py` runs it after every build; run it alone with `python3 tools/seo_export.py`. The share image `assets/og.png` comes from `python3 tools/og_image.py`.
 
 ## Maintain it with AI
 
@@ -57,6 +63,7 @@ Open this folder in [Claude Code](https://claude.com/claude-code) and run:
 | `python3 tools/validate.py data/raw/<file>.json` (or `--all`) | Check a batch and the org files |
 | `python3 tools/build_data.py [--recheck] [--offline]` | Merge batches, verify DOIs, arXiv ids and videos, write `data/entries.*`, `data/details.json`, catalogs and `llms.txt` |
 | `python3 tools/mktax.py` | Regenerate `data/taxonomy.json` |
+| `python3 tools/seo_export.py` | Static home and field pages, sitemap, robots.txt, JSON-LD, llms-full.txt (also run by `build_data.py`) |
 | `tools/publish.sh "<message>"` | Validate all, rebuild, refuse on errors or unexpected removals, commit and push |
 
 ## Run locally

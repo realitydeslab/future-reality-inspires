@@ -898,3 +898,11 @@ tr.lazy-sentinel td { padding: 0; border: 0; }
 .qten p { margin: 0 0 6px; line-height: 1.5; }
 .dial__src summary { cursor: pointer; display: block; }
 .matrix--meta thead th { height: auto; vertical-align: bottom; padding: 8px 6px; font-size: 12.5px; line-height: 1.25; min-width: 110px; }
+
+/* static rendering (tools/seo_export.py): the home page before app.js replaces <main>, and the fields/*.html pages */
+.pre { max-width: 72rem; margin: 0 auto; padding: 24px var(--pad, 20px) 60px; }
+.pre h1 { font: 400 clamp(32px, 5vw, 64px)/1.02 var(--sans); letter-spacing: -.03em; margin: 28px 0 12px; }
+.pre h2 { font-size: 22px; margin: 36px 0 10px; } .pre h3 { font-size: 16px; margin: 24px 0 8px; }
+.pre p, .pre li { max-width: 80ch; } .pre ul { padding-left: 1.2em; } .pre li { margin: 6px 0; }
+.pre li span, .pre small, .pre .zh { color: var(--muted); } .pre a { color: var(--ink); } .pre .open { font-size: 12px; color: var(--accent-text); }
+.pre nav ul { display: flex; flex-wrap: wrap; gap: 4px 14px; list-style: none; padding: 0; }

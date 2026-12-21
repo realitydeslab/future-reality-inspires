@@ -52,6 +52,7 @@
   }
 
   /* ---------- router ---------- */
+  const HOME_TITLE = document.title; // index.html's own <title>
   let cur = null; // the rendered route (never a work route)
   let curHash = "";
   let workPushed = false;
@@ -88,7 +89,7 @@
     F.currentList = out.list || [];
     document.body.classList.toggle("is-home", !r.name);
     setNavCurrent(out.nav || navOf[r.name] || r.name || "atlas", r.name === "field" ? r.args[0] : "");
-    document.title = out.title ? `${out.title} · Future Reality Inspire` : "Future Reality Inspire";
+    document.title = out.title ? `${out.title} · Future Reality Inspire` : HOME_TITLE;
     if (out.after) { try { out.after(); } catch (e) { console.error(e); } }
     if (keep || (same && out.keepScroll) || (cur && r.name === cur.name && out.keepScroll && r.name !== "method")) window.scrollTo(0, y);
     else if (cur) window.scrollTo(0, 0);

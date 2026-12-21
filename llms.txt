@@ -4,12 +4,38 @@
 
 4547 works (History of the Future (138), Theory of the Future (241), Self-fulfilling Futures & Hyperstition (134), Futures Studies (237), Foresight Methods (198), Foresight in Institutions (138), Planetary & Long-term Futures (211), Speculative & Critical Design (422), Design Fiction (207), Experiential & Immersive Futures (217), Utopia & Dystopia (188), Science Fiction Studies (169), Science Fiction Literature (709), Screen, Games & Sound (647), Science Fiction as Method (99), Futurisms (354), AI Futures (238)); 813 with papers (64 preprints), 252 groups and people; updated 2026-12-21. Bilingual (English / Simplified Chinese).
 
+Compiled by Reality Design Lab (https://reality.design). The four modes of futuring (imagining, sharing, enacting, generating) are a lens by Botao Amber Hu.
+
+How to cite: Reality Design Lab. Future Reality Inspire: a bilingual survey of designing futures. https://future.reality.design/ (updated 2026-12-21).
+
 ## Full catalog
 
 - [English catalog](https://future.reality.design/catalog.md): every field and sub-field with all works, then groups & people
 - [Chinese catalog](https://future.reality.design/catalog.zh.md): 中文版完整目录
+- [llms-full.txt](https://future.reality.design/llms-full.txt): the English catalog as one plain-text file
 - [Raw data (JSON)](https://future.reality.design/data/entries.json)
+
+## Fields
+
+- [History of the Future / 未来的历史](https://future.reality.design/fields/history.html): How the future became something people study and design: from prophecy and divination, through the idea of progress, to the first futurologists, and the historians who have told this story. (138 works)
+- [Theory of the Future / 未来的理论](https://future.reality.design/fields/theory.html): How philosophy and the social sciences think about the future: time and modernity, anticipation, expectations and imaginaries, risk and pre-emption, and the sense that the future has been lost. (241 works)
+- [Self-fulfilling Futures & Hyperstition / 自我实现的未来与超信](https://future.reality.design/fields/hyperstition.html): Futures that help bring themselves about: self-fulfilling prophecies, performative models, hyperstition and accelerationism, fictions that became products, and stories about AI that end up inside AI. (134 works)
+- [Futures Studies / 未来学](https://future.reality.design/fields/futures.html): The discipline itself: the founding books of 1945–1980, the schools and theories that followed, its decolonial and feminist critics, its handbooks and journals, and the best-selling futurists. (237 works)
+- [Foresight Methods / 前瞻方法](https://future.reality.design/fields/methods.html): The working tools: scenarios, forecasting and Delphi, scanning for signals, the cones, horizons and layers used to map futures, and ways of envisioning futures together. (198 works)
+- [Foresight in Institutions / 机构中的前瞻](https://future.reality.design/fields/institutions.html): Where foresight is done for a living: governments and parliaments, international organisations, companies and consultancies, the military and intelligence services, and the long-range visions of states. (138 works)
+- [Planetary & Long-term Futures / 行星与长期未来](https://future.reality.design/fields/planetary.html): Futures at the scale of the planet and of centuries: world models and limits, climate scenarios, sustainability transitions, collapse and existential risk, obligations to future generations, and objects built for deep time. (211 works)
+- [Speculative & Critical Design / 思辨与批判设计](https://future.reality.design/fields/speculative.html): Design that asks questions instead of solving problems: its precursors in visionary architecture and radical design, critical design at the Royal College of Art, the Design Interactions generation, practice since 2015, and the theory and critique around it. (422 works)
+- [Design Fiction / 设计虚构](https://future.reality.design/fields/designfiction.html): Objects and films that suspend disbelief about change: the definitions, the made-up catalogues and devices, corporate vision videos and concept products, and design fiction as a research method in HCI. (207 works)
+- [Experiential & Immersive Futures / 体验式与沉浸式未来](https://future.reality.design/fields/experiential.html): Futures you can walk into: experiential futures, speculative enactments and embodied methods, futures games and simulations, worldbuilding, and the world's fairs and museums that stage tomorrow. (217 works)
+- [Utopia & Dystopia / 乌托邦与反乌托邦](https://future.reality.design/fields/utopia.html): The oldest way of designing another world: utopian texts, dystopias, the critical utopias written since 1945, utopias that were actually built, and utopian studies. (188 works)
+- [Science Fiction Studies / 科幻研究](https://future.reality.design/fields/sfstudies.html): How science fiction has been theorised: its poetics and definitions, histories and reference works, critical approaches, the study of Chinese and world SF, writers' own manifestos, and SF's relation to futures studies. (169 works)
+- [Science Fiction Literature / 科幻文学](https://future.reality.design/fields/sflit.html): The fiction itself. Works in Chinese and works from outside the Anglo-American tradition have their own shelves; climate fiction has one too; everything else is shelved by period. (709 works)
+- [Screen, Games & Sound / 影像、游戏与声音](https://future.reality.design/fields/screen.html): Futures seen, played and heard: cinema in three periods, television, anime and comics, video and tabletop games, music, and the craft of designing futures for the screen. (647 works)
+- [Science Fiction as Method / 作为方法的科幻](https://future.reality.design/fields/sfmethod.html): Science fiction put to work: prototyping and 'useful fiction', stories commissioned by journals, labs, companies and armies, and science fiction science, which runs experiments on futures that do not exist yet. (99 works)
+- [Futurisms / 诸未来主义](https://future.reality.design/fields/futurisms.html): Movements that claim the future for someone: the avant-gardes of 1909–1939, the Space Age and its retro afterlives, Afrofuturism, Indigenous futurisms, Sino-, Gulf and other futurisms, solarpunk and protopia, transhumanism and space. (354 works)
+- [AI Futures / 人工智能的未来](https://future.reality.design/fields/ai.html): The future as told about, forecast for and now generated by artificial intelligence: narratives and imaginaries, the singularity and superintelligence, forecasting, scenarios and manifestos, and futuring with generative AI. (238 works)
 
 ## Website
 
-- [https://future.reality.design](https://future.reality.design): images and videos, field histories and key concepts, a timeline, filters by field, mode of futuring, lens, type and status; starring and SKILL.md export
+- [https://future.reality.design](https://future.reality.design/): images and videos, field histories and key concepts, a timeline, filters by field, mode of futuring, lens, type and status; starring and SKILL.md export
+- Deep links: a field is https://future.reality.design/fields/<field>.html (static) or https://future.reality.design/#/field/<field>; a work is https://future.reality.design/fields/<field>.html#<work id> or https://future.reality.design/#/work/<work id>

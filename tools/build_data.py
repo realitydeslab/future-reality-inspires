@@ -782,6 +782,11 @@ def main() -> None:
         (ROOT / "llms.txt").write_text(llms_txt(data))
     except Exception as e:  # noqa: BLE001
         log.error("catalog export failed: %s: %s", type(e).__name__, e)
+    try:  # static pages, sitemap, robots, JSON-LD and the prerendered home page for search engines and AI crawlers
+        import seo_export  # noqa: PLC0415
+        seo_export.main()
+    except Exception as e:  # noqa: BLE001
+        log.error("seo export failed: %s: %s", type(e).__name__, e)
     index = ROOT / "index.html"
     if index.exists():
         stamp = str(int(time.time()))
