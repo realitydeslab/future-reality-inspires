@@ -65,6 +65,7 @@ Open this folder in [Claude Code](https://claude.com/claude-code) and run:
 | `python3 tools/mktax.py` | Regenerate `data/taxonomy.json` |
 | `python3 tools/seo_export.py` | Static home and field pages, sitemap, robots.txt, JSON-LD, llms-full.txt (also run by `build_data.py`) |
 | `tools/publish.sh "<message>"` | Validate all, rebuild, refuse on errors or unexpected removals, commit and push |
+| `python3 tools/indexnow.py` | Optional, a few minutes after publishing: send the live sitemap's URLs to IndexNow (Bing, Yandex, Seznam, Naver); the key file is `3270cca7e9ed6df965bbdca2cbdec689.txt` |
 
 ## Run locally
 
