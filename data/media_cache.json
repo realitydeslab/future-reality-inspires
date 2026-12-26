@@ -20947,8 +20947,10 @@
 "c": "#dfdfe0"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/b/bf/JudithButler2013.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/97a0a2298730181d.webp",
+"w": 800,
+"h": 1157,
+"c": "#5d4a3d"
 },
 "loc:https://web.archive.org/web/20190709164504im_/http://www.auger-loizeau.com//images/173.jpg": {
 "src": "assets/img/8bb12e6158156827.webp",
@@ -25776,8 +25778,21 @@
 "doi": "10.1145/1094562.1094569",
 "ok": true,
 "type": "doi",
-"error": "HTTPError: HTTP Error 429: Too Many Requests",
-"unverified": true
+"title": "Reflective design",
+"authors": [
+"Phoebe Sengers",
+"Kirsten Boehner",
+"Shay David",
+"Joseph 'Jofish' Kaye"
+],
+"n_authors": 4,
+"year": 2005,
+"venue": "Proceedings of the 4th decennial conference on Critical computing: between sense and sensibility",
+"crossref_type": "proceedings-article",
+"preprint": false,
+"licence": "https://www.acm.org/publications/policies/copyright_policy#Background",
+"is_cc": false,
+"url": "https://doi.org/10.1145/1094562.1094569"
 },
 "doi:10.2752/144871306x13966268131514": {
 "doi": "10.2752/144871306x13966268131514",
@@ -25798,10 +25813,9 @@
 },
 "doi:10.6531/jfs.201903_23(3).0012": {
 "doi": "10.6531/jfs.201903_23(3).0012",
-"ok": true,
+"ok": false,
 "type": "doi",
-"error": "HTTPError: HTTP Error 429: Too Many Requests",
-"unverified": true
+"error": "HTTPError: HTTP Error 404: Not Found"
 },
 "doi:10.1093/mind/xvii.4.457": {
 "doi": "10.1093/mind/xvii.4.457",
@@ -27394,8 +27408,19 @@
 "doi": "10.1145/1120212.1120434",
 "ok": true,
 "type": "doi",
-"error": "HTTPError: HTTP Error 429: Too Many Requests",
-"unverified": true
+"title": "The pillow",
+"authors": [
+"Anthony Dunne",
+"William W. Gaver"
+],
+"n_authors": 2,
+"year": 1997,
+"venue": "CHI '97 extended abstracts on Human factors in computing systems looking to the future - CHI '97",
+"crossref_type": "proceedings-article",
+"preprint": false,
+"licence": "https://www.acm.org/publications/policies/copyright_policy#Background",
+"is_cc": false,
+"url": "https://doi.org/10.1145/1120212.1120434"
 },
 "doi:10.1162/07479360152383796": {
 "doi": "10.1162/07479360152383796",
@@ -27636,8 +27661,20 @@
 "doi": "10.1111/1467-954x.12168",
 "ok": true,
 "type": "doi",
-"error": "HTTPError: HTTP Error 429: Too Many Requests",
-"unverified": true
+"title": "Speculative Method and Twitter: Bots, Energy and Three Conceptual Characters",
+"authors": [
+"Alex Wilkie",
+"Mike Michael",
+"Matthew Plummer-Fernandez"
+],
+"n_authors": 3,
+"year": 2015,
+"venue": "The Sociological Review",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://journals.sagepub.com/page/policies/text-and-data-mining-license",
+"is_cc": false,
+"url": "https://doi.org/10.1111/1467-954x.12168"
 },
 "doi:10.5040/9781474245890.part-002": {
 "doi": "10.5040/9781474245890.part-002",
@@ -37752,8 +37789,10 @@
 "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/d/d5/When_Worlds_Collide_%281951%29_trailer_1.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/a99c1ed0ff42473b.webp",
+"w": 785,
+"h": 599,
+"c": "#40353f"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Irvin_-_La_Cit%C3%A9_des_enfants_perdus_%281%29.jpg/1280px-Irvin_-_La_Cit%C3%A9_des_enfants_perdus_%281%29.jpg": {
 "src": "assets/img/1088a2517eea8205.webp",
@@ -37802,8 +37841,10 @@
 "c": "#d6bd9d"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/e/e0/Utopia_-_Capture_d%27%C3%A9cran.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/832d7d86816f5dd8.webp",
+"w": 250,
+"h": 105,
+"c": "#f3de23"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/c/cc/Walter_Benjamin_vers_1928.jpg": {
 "src": "assets/img/ae035d4e9597514d.webp",
@@ -37822,8 +37863,10 @@
 "c": "#839494"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/c/c5/Soumission_%28fran%C3%A7ais%29%2C_Michel_Houellebecq.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/62985b2535b4a0b3.webp",
+"w": 400,
+"h": 623,
+"c": "#cf8b81"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/0/07/Lord_of_the_World_book_cover_1907.jpg": {
 "src": "assets/img/be3c8dcbbfb01519.webp",
@@ -37832,8 +37875,10 @@
 "c": "#777d62"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/b/bc/ARATA_ISOZAKI%2C_ARCHITECT_01.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/15771eb1fdc5461d.webp",
+"w": 800,
+"h": 606,
+"c": "#2a2a2a"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/a/a0/Oblivion-2013-Movie-Title.jpg": {
 "src": "assets/img/0ff8e3085512ca13.webp",
@@ -37860,8 +37905,10 @@
 "c": "#b88969"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/5/59/Pierre_Cardin.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/2ee7afcd0fba553a.webp",
+"w": 271,
+"h": 421,
+"c": "#554641"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Stanford_Torus_cutaway.jpg/1280px-Stanford_Torus_cutaway.jpg": {
 "src": "assets/img/82362dbf4b52362d.webp",
@@ -37904,8 +37951,10 @@
 "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/0/02/1951_South_Bank_Exhibition.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/ab6419a5fa4b38c8.webp",
+"w": 640,
+"h": 481,
+"c": "#8d8d8d"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/e/ee/Paris_Exposition_rolling_platform%2C_Paris%2C_France%2C_1900.jpg": {
 "failed": true,
@@ -37936,8 +37985,10 @@
 "c": "#0f0808"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/5/56/Moebius_Lodz_2008.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/1c5e3b2f9110a8cb.webp",
+"w": 682,
+"h": 842,
+"c": "#9e8575"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/2018_Nakagin_Capsule_Tower_02.jpg/960px-2018_Nakagin_Capsule_Tower_02.jpg": {
 "src": "assets/img/ec9db6cf931d832c.webp",
@@ -38092,8 +38143,10 @@
 "c": "#505050"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/5/58/Science_Gallery_Dublin_on_Pearse_Street_at_Night.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/e0a0fcb63e96c695.webp",
+"w": 555,
+"h": 327,
+"c": "#805a32"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/c/c7/The_Maze_Runner_%28no%29.jpg": {
 "failed": true,
@@ -38368,8 +38421,10 @@
 "c": "#ededed"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/c/ca/Cover_Das_Sein_und_das_Nichts.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/60b98de94e2a0b57.webp",
+"w": 276,
+"h": 207,
+"c": "#db5a51"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/7/70/How_to_Avoid_a_Climate_Disaster_%28Bill_Gates%29.png": {
 "failed": true,
@@ -38430,20 +38485,26 @@
 "c": "#675a4d"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/5/57/FilippoTommasoMarinetti.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/9d7a336fb1a9f9be.webp",
+"w": 354,
+"h": 486,
+"c": "#8b847b"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/a/a1/Snatcher_-_MSX_2_Screen.png": {
 "failed": true,
 "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/2/2f/Eml%C3%A9kek_film_1995_f%C5%91c%C3%ADm.png": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/414aa0640ed31889.webp",
+"w": 704,
+"h": 396,
+"c": "#121010"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/a/ae/Bundesarchiv_Bild_183-R06610%2C_Oswald_Spengler.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/93f1fef2fe4d728d.webp",
+"w": 583,
+"h": 792,
+"c": "#3b3b3b"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Japanese_Illustrator_Naoyuki_Kato_in_Hsinchu_County%2C_Taiwan.JPG/1280px-Japanese_Illustrator_Naoyuki_Kato_in_Hsinchu_County%2C_Taiwan.JPG": {
 "src": "assets/img/1dd49bdfb4be2032.webp",
@@ -38470,8 +38531,10 @@
 "c": "#c1c2c6"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/0/04/David_Deutsch.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/5ccbe198f6965959.webp",
+"w": 800,
+"h": 641,
+"c": "#917a60"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/c/c8/SRA_logo.png": {
 "failed": true,
@@ -38514,8 +38577,10 @@
 "c": "#3a3f40"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/d/d6/USA%2C_New_York_Fortepan_16943.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/4257ecaf26fec5db.webp",
+"w": 800,
+"h": 523,
+"c": "#a7a7a7"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/2/23/Dragon_Con_2013_-_Dredd_%289659524071%29.jpg": {
 "failed": true,
@@ -38532,8 +38597,10 @@
 "c": "#514f4a"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/d/d3/Studio_GAINAX.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/b81b6353dc88fb12.webp",
+"w": 800,
+"h": 600,
+"c": "#808283"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/c/c4/Tov%C3%A1rna_na_absolutno_-_Josef_%C4%8Capek_01.png": {
 "failed": true,
@@ -38704,8 +38771,10 @@
 "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/e/e2/Aliette_de_Bodard_2021-12-29.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/4169ad7a274ae123.webp",
+"w": 790,
+"h": 1024,
+"c": "#887869"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Erewhon-1872-001.jpg/1280px-Erewhon-1872-001.jpg": {
 "src": "assets/img/28d9f6e9982c0305.webp",
@@ -38762,8 +38831,10 @@
 "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/e/ec/Orwell_video_game_header_B_capsule.png": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/b475f003bfc37254.webp",
+"w": 616,
+"h": 353,
+"c": "#999fa9"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Hao-Jingfang-2017.jpg/1280px-Hao-Jingfang-2017.jpg": {
 "src": "assets/img/3443dc1825fa4a2e.webp",
@@ -38812,8 +38883,10 @@
 "c": "#3d3b34"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/8/8e/Divergent.png": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/c511d9a2ce4b95ed.webp",
+"w": 656,
+"h": 102,
+"c": "#dae1e9"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/8/8b/Expo_2010_Shanghai_flags_and_China_Pavilion.jpg": {
 "failed": true,
@@ -38858,8 +38931,10 @@
 "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/f/f4/Flash_Gordon_Strange_Adventures_December_1936.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/fb236d56a0499ace.webp",
+"w": 588,
+"h": 831,
+"c": "#6a706c"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/7/7f/DestinationMoonFawcett2.png": {
 "failed": true,
@@ -38928,5 +39003,241 @@
 "w": 800,
 "h": 1323,
 "c": "#c8ac92"
+},
+"video:youtube:VL-xjzQFWsY": {
+"url": "https://www.youtube.com/watch?v=VL-xjzQFWsY",
+"ok": true,
+"platform": "youtube",
+"id": "VL-xjzQFWsY",
+"title": "Ray Gunn | Official Trailer | Netflix",
+"author": "Netflix",
+"thumbnail": "https://i.ytimg.com/vi/VL-xjzQFWsY/hqdefault.jpg"
+},
+"video:youtube:Nm4WbapDzDQ": {
+"url": "https://www.youtube.com/watch?v=Nm4WbapDzDQ",
+"ok": true,
+"platform": "youtube",
+"id": "Nm4WbapDzDQ",
+"title": "GOOD LUCK, HAVE FUN, DON'T DIE | Official Trailer | February 13 - Only in Theaters",
+"author": "Briarcliff Entertainment",
+"thumbnail": "https://i.ytimg.com/vi/Nm4WbapDzDQ/hqdefault.jpg"
+},
+"doi:10.1016/j.futures.2026.103998": {
+"doi": "10.1016/j.futures.2026.103998",
+"ok": true,
+"type": "doi",
+"title": "Maintaining the future: Preserving the allure of predictions in bureaucratic organizations",
+"authors": [
+"Maximilian Heimstädt",
+"Simon Egbert"
+],
+"n_authors": 2,
+"year": 2026,
+"venue": "Futures",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.1016/j.futures.2026.103998"
+},
+"doi:10.1016/j.futures.2026.103993": {
+"doi": "10.1016/j.futures.2026.103993",
+"ok": true,
+"type": "doi",
+"title": "Foresight without trends: How marketing practitioners reject and replace formal forecasting",
+"authors": [
+"Patrik Stoopendahl"
+],
+"n_authors": 1,
+"year": 2027,
+"venue": "Futures",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.1016/j.futures.2026.103993"
+},
+"doi:10.1016/j.futures.2026.103995": {
+"doi": "10.1016/j.futures.2026.103995",
+"ok": true,
+"type": "doi",
+"title": "Credibility and legitimacy work in the construction of sufficiency futures: Evidence from French mitigation scenario-building",
+"authors": [
+"Thomas Le Gallic",
+"Emma Drago",
+"Christophe Cassen"
+],
+"n_authors": 3,
+"year": 2027,
+"venue": "Futures",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.1016/j.futures.2026.103995"
+},
+"doi:10.1002/ffo2.70065": {
+"doi": "10.1002/ffo2.70065",
+"ok": true,
+"type": "doi",
+"title": "How Science Fiction Writers Think (And Why It Matters for Futures Studies)",
+"authors": [
+"Helen Marshall"
+],
+"n_authors": 1,
+"year": 2027,
+"venue": "FUTURES &amp; FORESIGHT SCIENCE",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.1002/ffo2.70065"
+},
+"doi:10.3828/extr.2026.10": {
+"doi": "10.3828/extr.2026.10",
+"ok": true,
+"type": "doi",
+"title": "On the Uses of Science Fiction in Contemporary Art as the Planet Burns Down",
+"authors": [
+"Roger Luckhurst"
+],
+"n_authors": 1,
+"year": 2026,
+"venue": "Extrapolation",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.3828/extr.2026.10"
+},
+"doi:10.3828/extr.2026.14": {
+"doi": "10.3828/extr.2026.14",
+"ok": true,
+"type": "doi",
+"title": "Growing Up with Magnetrine Ships and Cooling Towers",
+"authors": [
+"Tom Lubek"
+],
+"n_authors": 1,
+"year": 2026,
+"venue": "Extrapolation",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.3828/extr.2026.14"
+},
+"doi:10.3828/extr.2026.12": {
+"doi": "10.3828/extr.2026.12",
+"ok": true,
+"type": "doi",
+"title": "Countervisualizing Science Fiction and Dispossession in Contemporary Puerto Rican Art",
+"authors": [
+"Joseph M. Sussi"
+],
+"n_authors": 1,
+"year": 2026,
+"venue": "Extrapolation",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.3828/extr.2026.12"
+},
+"doi:10.3828/extr.2026.11": {
+"doi": "10.3828/extr.2026.11",
+"ok": true,
+"type": "doi",
+"title": "“The Future Is Always Vulnerable and Unused”",
+"authors": [
+"Aurea Klarskov"
+],
+"n_authors": 1,
+"year": 2026,
+"venue": "Extrapolation",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.3828/extr.2026.11"
+},
+"arxiv:2612.33534": {
+"arxiv": "2612.33534",
+"ok": true,
+"type": "arxiv",
+"title": "Can language models forecast inductively?",
+"authors": [
+"d'Aliberti, Liv G.",
+"Mok, Lillio",
+"Sieck, Kate",
+"Ribeiro, Manoel Horta"
+],
+"n_authors": 4,
+"year": 2026,
+"date": "2026-12-20",
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"journal_ref": "",
+"url": "https://arxiv.org/abs/2612.33534"
+},
+"loc:https://i.ytimg.com/vi/VL-xjzQFWsY/hqdefault.jpg": {
+"src": "assets/img/f144cd26c5fbb768.webp",
+"w": 480,
+"h": 360,
+"c": "#3b2d2b"
+},
+"loc:https://images3.penguinrandomhouse.com/smedia/9780262056120": {
+"src": "assets/img/d6bfd9846b5d7f5e.webp",
+"w": 800,
+"h": 420,
+"c": "#e7e1d4"
+},
+"loc:https://substackcdn.com/image/fetch/$s_!Kllx!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0760964c-b2da-4b81-8b21-4f410a5384c2_1920x1080.png": {
+"src": "assets/img/65697c80ff49774a.webp",
+"w": 800,
+"h": 450,
+"c": "#eeede6"
+},
+"loc:https://i.ytimg.com/vi/VL-xjzQFWsY/maxresdefault.jpg": {
+"src": "assets/img/d6b1767a0fe85208.webp",
+"w": 800,
+"h": 450,
+"c": "#4f3c3a"
+},
+"loc:https://i.ytimg.com/vi/Nm4WbapDzDQ/hqdefault.jpg": {
+"src": "assets/img/30c6616d52870ef6.webp",
+"w": 480,
+"h": 360,
+"c": "#3f5a5e"
+},
+"loc:https://i.ytimg.com/vi/Nm4WbapDzDQ/maxresdefault.jpg": {
+"src": "assets/img/d0a67795debad372.webp",
+"w": 800,
+"h": 450,
+"c": "#52767c"
+},
+"loc:https://superflux.in/img/2026/04/The-Craftocene_three-rooms-001.jpg": {
+"src": "assets/img/77ed781d7ab021eb.webp",
+"w": 800,
+"h": 533,
+"c": "#423e37"
+},
+"loc:https://www.atlanticcouncil.org/wp-content/uploads/2026/01/Web-0210-SCSS-Global-Foresight-2036.png": {
+"src": "assets/img/b9fee26889d6455d.webp",
+"w": 800,
+"h": 601,
+"c": "#a5a6a0"
+},
+"loc:https://covers.openlibrary.org/b/id/15771528-L.jpg": {
+"src": "assets/img/6596bcbd48abce75.webp",
+"w": 310,
+"h": 500,
+"c": "#505e71"
+},
+"loc:https://covers.openlibrary.org/b/id/15164053-L.jpg": {
+"src": "assets/img/be6651c451079a54.webp",
+"w": 325,
+"h": 500,
+"c": "#35716d"
 }
 }

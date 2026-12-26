@@ -2,7 +2,7 @@
 
 一份关于未来设计的双语综述，由 Reality Design Lab 整理：未来学与前瞻、预期与期望、思辨与批判设计、设计虚构、经验性与参与式未来、科幻理论与经典作品、银幕上的科幻、各种未来主义（非洲未来主义、原住民未来主义、中华未来主义、太阳朋克；加速主义仅作描述、不作背书）、关于时间与失落未来的理论、科幻原型与作为研究方法的科幻，以及 AI 叙事、预测与超信。每个领域都有简史。条目均对照来源（Crossref、arXiv、Open Library、维基百科/维基数据或作品自己的页面）核实，少数无法核实的已标明；本站不托管任何全文。
 
-https://future.reality.design · 2026-12-21 · 4547 项 · 252 个团队与人物
+https://future.reality.design · 2026-12-26 · 4572 项 · 252 个团队与人物
 
 ## AI 助手应如何使用这个文件
 
@@ -2101,6 +2101,11 @@ Koselleck 的期待视域、Bloch 的“尚未”、当下的未来与未来的�
 
 模型、路线图与预期是引擎而非照相机：Austin、Callon、MacKenzie、摩尔定律，以及让某个未来变得权威的实践。
 
+#### Maintaining the future: Preserving the allure of predictions in bureaucratic organizations — Maximilian Heimstädt, Simon Egbert (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Futures · 视角: 人工智能, 政策与政府
+- 核心想法: 对德国预测性警务的民族志研究：分析员把分数转成彩色地图，同时也在维护“未来可以精确预知”这一脆弱信念。
+- 论文: https://doi.org/10.1016/j.futures.2026.103998 (Futures) doi:10.1016/j.futures.2026.103998
+
 #### Artificial Communication: How Algorithms Produce Social Intelligence — Elena Esposito (2022)
 - 类型: 书 · 出处: MIT Press · 视角: 人工智能
 - 核心想法: 算法不思考，而是在沟通；它们的个性化预测塑造了人们所遇到的未来。
@@ -2954,6 +2959,11 @@ Polak、de Jouvenel、Berger、Jungk、Kahn、Bell、Gabor、McHale、Toffler、
 - 核心想法: 追问未来研究凭什么成为一个整体：方法的多元是对研究对象的合理回应，而统一来自几项共同承诺，如未来可能性的真实性。
 - 论文: https://doi.org/10.1016/j.futures.2026.103971 (Futures 185) doi:10.1016/j.futures.2026.103971
 
+#### The Internal Architecture of Futures Literacy: Anticipatory Dimensions Reconstructed through Historical Speculative Foresight — Mehmet Uymaz (2026)
+- 类型: 论文 · 出处: Journal of Futures Studies (in press)
+- 核心想法: 重读阿瑟·克拉克的 Profiles of the Future（1962），从中归纳出未来素养的七个维度，由感知、策略到行动力分层排列。
+- 页面: https://jfsdigital.org/the-internal-architecture-of-futures-literacy-anticipatory-dimensions-reconstructed-through-historical-speculative-foresight/
+
 #### The resistance to scientific theory in futures and foresight, and what to do about it — Alex Fergnani, Thomas J. Chermack (2021)
 - 类型: 论文 · 状态: 同行评审 · 出处: Futures & Foresight Science 3(3–4)
 - 核心想法: 两位学者认为未来研究一直回避可检验的理论，并提出建立理论的办法。
@@ -3135,6 +3145,21 @@ Polak、de Jouvenel、Berger、Jungk、Kahn、Bell、Gabor、McHale、Toffler、
 - 类型: 论文 · 状态: 同行评审 · 出处: Futures 185 · 视角: 女性主义与酷儿
 - 核心想法: 检视未来研究核心专著中的性别预设：未来是复数的，性别却仍是二元的。
 - 论文: https://doi.org/10.1016/j.futures.2026.103949 (Futures 185) doi:10.1016/j.futures.2026.103949
+
+#### Futures that Travel by Footpath: Cultural Anchoring and Pathways of Change in Papua New Guinea's Taro Communities — Kimberly Gleason (2026)
+- 类型: 论文 · 出处: Journal of Futures Studies (in press) · 视角: 原住民, 气候与生态
+- 核心想法: 与巴布亚新几内亚的芋头种植者一起做参与式前瞻，得出四种未来，并说明 wantok 互惠关系本身就是一种预期方式，正式规划须与之契合。
+- 页面: https://jfsdigital.org/futures-that-travel-by-footpath-cultural-anchoring-and-pathways-of-change-in-papua-new-guineas-taro-communities/
+
+#### Myth in CLA: A Cross-Cultural Challenge — Kai-jie Tang (2026)
+- 类型: 论文 · 出处: Journal of Futures Studies 31(2) · 视角: 中文世界的未来
+- 核心想法: 指出因果层次分析中的 myth 一层在中文语境里难以理解和运用，建议译为“核心信念”与“英雄神话”。
+- 页面: https://jfsdigital.org/2026-2/vol-31-no-2-december-2026/myth-in-cla-a-cross-cultural-challenge/
+
+#### The Tale of Three Futures: Conquest, Reverence or Reconciliation? — Shermon Cruz (2026)
+- 类型: 论文 · 出处: Journal of Futures Studies 31(2) · 视角: 去殖民与非西方, 气候与生态, 城市与建筑
+- 核心想法: 以因果层次分析解读城市河流治理：河流是资源，是拥有权利的生命，还是在两者之间寻求和解的“跨殖民”视角。
+- 页面: https://jfsdigital.org/2026-2/vol-31-no-2-december-2026/the-tale-of-three-futures-conquest-reverence-or-reconciliation/
 
 #### The wilds beyond 2x2 futures: An enquiry into decolonising foresight — Sophia Bazile, Geci Karuri-Sebina (2025)
 - 类型: 论文 · 状态: 同行评审 · 出处: in Improving and Enhancing Scenario Planning, Edward Elgar · 视角: 去殖民与非西方
@@ -3887,6 +3912,11 @@ Polak、de Jouvenel、Berger、Jungk、Kahn、Bell、Gabor、McHale、Toffler、
 
 从 Kahn 的情景与壳牌的直觉逻辑法，到法国 la prospective、变革性情景规划与情景类型学。
 
+#### Credibility and legitimacy work in the construction of sufficiency futures: Evidence from French mitigation scenario-building — Thomas Le Gallic, Emma Drago, Christophe Cassen (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Futures · 视角: 气候与生态, 政策与政府
+- 核心想法: 考察法国四次气候情景编制，分析建模者如何论证“够用即可”的生活假设，如人均驾车里程与居住面积。
+- 论文: https://doi.org/10.1016/j.futures.2026.103995 (Futures) doi:10.1016/j.futures.2026.103995
+
 #### Defining scenario — Matthew J. Spaniol, Nicholas J. Rowland (2019)
 - 类型: 论文 · 状态: 同行评审 · 出处: Futures & Foresight Science 1(1)
 - 核心想法: 从文献中提炼“情景”的工作定义：面向未来、可信、系统、成组出现、以叙事呈现。
@@ -4461,6 +4491,11 @@ Polak、de Jouvenel、Berger、Jungk、Kahn、Bell、Gabor、McHale、Toffler、
 ### 扫描、趋势与弱信号
 
 环境扫描与地平线扫描、弱信号、新兴议题、大趋势、黑天鹅式的意外与趋势预测。
+
+#### Foresight without trends: How marketing practitioners reject and replace formal forecasting — Patrik Stoopendahl (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Futures · 视角: 商业与企业
+- 核心想法: 对瑞典营销从业者的十五次访谈：他们以预判为业，却拒绝正式的前瞻方法乃至“趋势”一词，转而依靠团队检验的假设与个人判断力。
+- 论文: https://doi.org/10.1016/j.futures.2026.103993 (Futures) doi:10.1016/j.futures.2026.103993
 
 #### Horizon Scanning in Foresight – Why Horizon Scanning is only a part of the game — Kerstin Cuhls (2020)
 - 类型: 论文 · 状态: 同行评审 · 出处: Futures & Foresight Science 2(1)
@@ -5051,6 +5086,11 @@ Polak、de Jouvenel、Berger、Jungk、Kahn、Bell、Gabor、McHale、Toffler、
 
 联合国、联合国教科文组织、经合组织与欧盟：未来素养、战略前瞻报告与未来峰会。
 
+#### From Risk to Resilience: Shaping the Future of Dual-Use Research in One Health. Four Scenarios for 2040 — World Health Organization, with FAO, UNEP and WOAH (2026)
+- 类型: 法律与政策 · 出处: World Health Organization · 视角: 政策与政府, 身体与生物技术
+- 核心想法: 以地平线扫描和四个 2040 年情景，探讨可能被滥用的生命科学研究该如何治理，提出同意、沟通、协作与共享四块基石。
+- 页面: https://www.who.int/news/item/21-12-2026-new-foresight-report-explores-future-of-dual-use-research
+
 #### Strategic Foresight Toolkit for Resilient Public Policy — OECD Strategic Foresight Unit (2025)
 - 类型: 方法与工具 · 出处: OECD · 视角: 政策与政府
 - 核心想法: 经合组织用于检验政策能否经受新兴威胁与颠覆的方法：从变化驱动力到有韧性的选项。
@@ -5256,6 +5296,11 @@ Polak、de Jouvenel、Berger、Jungk、Kahn、Bell、Gabor、McHale、Toffler、
 ### 安全、军事与情报前瞻
 
 RAND 与核战略、兵棋推演、《全球趋势》、北约与国防未来：情景方法最老的客户。
+
+#### Global Foresight 2036 — Scowcroft Center for Strategy and Security, Atlantic Council (2026)
+- 类型: 法律与政策 · 出处: Atlantic Council Strategy Papers · 视角: 政策与政府, 人工智能
+- 核心想法: 就未来十年调查近 450 位战略与前瞻专家，列出六只易被忽视的“雪豹”，并追问人工智能能否预测国际事务。
+- 页面: https://www.atlanticcouncil.org/content-series/atlantic-council-strategy-paper-series/global-foresight-2036/
 
 #### Global Strategic Trends: Out to 2055 — UK Ministry of Defence, Development, Concepts and Doctrine Centre (2024)
 - 类型: 文章与报告 · 出处: UK Ministry of Defence · 视角: 政策与政府
@@ -6427,6 +6472,11 @@ IPCC 排放情景、共享社会经济路径、行星边界与临界点。
 ### 深时物件与讯息
 
 为延续数千年而设计的时钟、图书馆、唱片、种子库与警示标记。
+
+#### “The Future Is Always Vulnerable and Unused”: Ecological and Social Futures in Agnes Denes's Pyramid Series and Large-Scale Environmental Works — Aurea Klarskov (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Extrapolation 67 · 视角: 女性主义与酷儿, 气候与生态
+- 核心想法: 梳理艾格尼丝·丹尼斯从僵硬金字塔走向开放系统的过程，把 Tree Mountain 等以数百年计的造林作品读作女性主义乌托邦策略。
+- 论文: https://doi.org/10.3828/extr.2026.11 (Extrapolation 67) doi:10.3828/extr.2026.11
 
 #### Cultural Heritage and the Future — Cornelius Holtorf, Anders Högberg (eds.) (2020)
 - 类型: 书 · 出处: Routledge
@@ -7700,6 +7750,11 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 
 沉浸式装置、思辨建筑与影像、气候未来、政府与产业中的思辨设计，以及欧洲之外的实践。
 
+#### Speculating the City: Designing Istanbul's Amphibious Futures — Guliz Ozorhon, Özge Keskin, Eda Nur Kış (2026)
+- 类型: 论文 · 出处: Journal of Futures Studies (in press) · 视角: 城市与建筑, 气候与生态
+- 核心想法: 提出把城市未来与思辨设计结合的五步流程，并在 Terraqua 项目中设想水陆两栖的伊斯坦布尔，以揭示行政与政治上的盲区。
+- 页面: https://jfsdigital.org/speculating-the-city-designing-istanbuls-amphibious-futures/
+
 #### Cybroc: Cyborgizing Broccoli for Longevity — Ke Huang, Yue Zhou, Xi He, Weibo Chen, Botao Amber Hu (2025)
 - 类型: 物件与装置 · 状态: 预印本 · 出处: arXiv · 模式: 演绎
 - 核心想法: 动态装置：装上义肢的西兰花做“长寿训练”，直到腐烂：对人体增强文化的讽刺。
@@ -8189,6 +8244,11 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 - 内容: Dunne 与 Raby 主张，设计可以从解决问题转向对可能的未来提出问题。他们以自己的项目以及艺术、文学与电影为例，阐述思辨设计：把“如果……会怎样”的情景做成可触摸的东西，让人们讨论自己想要什么样的未来。
 - 页面: https://mitpress.mit.edu/9780262019842/speculative-everything/
 
+#### Futures in the Making: Speculative Art for a Burning World — Theo Reeves-Evison (2026)
+- 类型: 书 · 出处: MIT Press · 视角: 气候与生态
+- 核心想法: 追溯情景规划、勘探与地球工程等制造环境未来的工具，主张艺术能拓宽“制造未来”的含义。
+- 页面: https://penguinrandomhouse.com/books/830506/futures-in-the-making-by-theo-reeves-evison
+
 #### A Systematic Literature Review of the Speculative Design Process and a Proposed Framework for Speculative Design — David Cardenas Cordova, Nick Kelly, Leo Rezayan (2025)
 - 类型: 论文 · 状态: 同行评审 · 出处: Design Science 11
 - 核心想法: 综述思辨设计研究，提出一个四阶段的流程。
@@ -8594,7 +8654,7 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 #### A Manifesto for Decolonising Design — Danah Abdulla, Ahmed Ansari, Ece Canlı, Mahmoud Keshavarz, Matthew Kiem, Pedro Oliveira, Luiza Prado, Tristan Schultz (2019)
 - 类型: 论文 · 状态: 同行评审 · 出处: Journal of Futures Studies 23(3) · 视角: 去殖民与非西方
 - 核心想法: 一份简短宣言，呼吁设计理论、实践与教育直面自身的殖民政治。
-- 论文: https://doi.org/10.6531/JFS.201903_23(3).0012 (Journal of Futures Studies 23(3)) doi:10.6531/JFS.201903_23(3).0012
+- 论文: https://doi.org/10.6531/JFS.201903_23(3).0012 (Journal of Futures Studies 23(3))
 - 页面: https://jfsdigital.org/articles-and-essays/vol-23-no-3-march-2019/a-manifesto-for-decolonising-design/
 
 #### Calling for a More-Than-Human Politics — Anab Jain (2019)
@@ -10527,6 +10587,16 @@ Futurama 与历届世博会、各地的未来博物馆，以及展示未来的�
 - 核心想法: 新美术馆扩建后首个贯通全馆的展览：技术的发展如何不断改写“人”的定义。
 - 页面: https://www.newmuseum.org/exhibition/new-humans-memories-of-the-future/
 
+#### The Craftocene — Superflux (2026)
+- 类型: 展览、博物馆与博览会 · 出处: Weltmuseum Wien, Vienna · 视角: 气候与生态
+- 核心想法: Superflux 的首个大型个展，把三件作品置于民族志藏品之间；新作 Relics of Abundance 设想后人把球鞋与智能手机奉为圣物。
+- 页面: https://superflux.in/index.php/work/the-craftocene/
+
+#### Curating Public Futures: Local Knowledge, Cultural Sustainability, and Anticipatory Governance—A Case of the “Futures City Museum Project” — Chunta Chiu (2026)
+- 类型: 论文 · 出处: Journal of Futures Studies 31(2) · 视角: 政策与政府, 城市与建筑
+- 核心想法: 与台湾淡水、凤山两所社区大学合作的行动研究，主张以策展而非一次性工作坊，让未来思考进入公众并持续下去。
+- 页面: https://jfsdigital.org/2026-2/vol-31-no-2-december-2026/curating-public-futures-local-knowledge-cultural-sustainability-and-anticipatory-governance-a-case-of-the-futures-city-museum-project/
+
 #### Expo 2025 Osaka, Kansai — Japan Association for the 2025 World Exposition (2025)
 - 类型: 展览、博物馆与博览会 · 出处: Osaka, Japan · 视角: 城市与建筑
 - 核心想法: 主题为“构想未来社会，闪耀生命光辉”的世博会，由藤本壮介的“大屋顶环”环绕。
@@ -12149,6 +12219,16 @@ Mannheim、Bloch、Sargent、Levitas、Moylan、Jameson 与 Wright：乌托邦�
 ### 批判路径：性别、种族、帝国、生态
 
 对科幻的女性主义、酷儿、后殖民、种族批判与生态解读：从赛博格宣言到气候小说批评。
+
+#### Growing Up with Magnetrine Ships and Cooling Towers: Visualizing the Capitalocene in Simon Stålenhag's Tales from the Loop and Things from the Flood — Tom Lubek (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Extrapolation 67 · 视角: 气候与生态
+- 核心想法: 把西蒙·斯塔伦哈格笔下的另一个瑞典读作资本主义重塑自然的图景，并质疑技术乌托邦式的怀旧能否通向更公正的未来。
+- 论文: https://doi.org/10.3828/extr.2026.14 (Extrapolation 67) doi:10.3828/extr.2026.14
+
+#### On the Uses of Science Fiction in Contemporary Art as the Planet Burns Down — Roger Luckhurst (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Extrapolation 67 · 视角: 气候与生态
+- 核心想法: 解释当代艺术为何转向科幻来把握气候危机，从非洲未来主义、海湾未来主义一直谈到 2024 年巴黎的 Arabofuture 展。
+- 论文: https://doi.org/10.3828/extr.2026.10 (Extrapolation 67) doi:10.3828/extr.2026.10
 
 #### Biopolitical Futures in Twenty-First-Century Speculative Fiction — Sherryl Vint (2021)
 - 类型: 书 · 出处: Cambridge University Press · 视角: 身体与生物技术
@@ -14214,6 +14294,16 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 ### 当代科幻（2006 年以来）
 
 近未来、平台生活、人工心智，以及更广的作者群。
+
+#### The End of Everything — M. John Harrison (2026)
+- 类型: 小说 · 出处: Serpent's Tail
+- 核心想法: 近未来的英格兰被来历不明的外星巨柱扰乱，一名拾荒者靠贩卖它们留下的器物为生；获 2026 年布克奖。
+- 页面: https://openlibrary.org/works/OL45793279W
+
+#### Children of Strife — Adrian Tchaikovsky (2026)
+- 类型: 小说 · 出处: Tor · 视角: 太空, 身体与生物技术
+- 核心想法: 《时间之子》系列第四部：一位人类科学家、一位螳螂虾船长和飞船 AI，在数千年前被一支失控的地球化团队改造过的行星上搜寻同伴。
+- 页面: https://www.panmacmillan.com/authors/adrian-tchaikovsky/children-of-strife/9781035057801
 
 #### Luminous — Silvia Park (2025)
 - 类型: 小说 · 出处: Simon & Schuster · 视角: 人工智能
@@ -16533,6 +16623,12 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 - 视频: https://www.youtube.com/watch?v=NdvqHc56lE0
 - 页面: https://en.wikipedia.org/wiki/Dune:_Part_Three
 
+#### Ray Gunn — Brad Bird (2026)
+- 类型: 电影与剧集 · 出处: Skydance Animation / Netflix · 视角: 城市与建筑
+- 核心想法: 布拉德·伯德的动画黑色电影：最后一位人类私家侦探穿行于 1930—40 年代想象中的未来城市 Metropia，外星人在那里是二等公民。
+- 视频: https://www.youtube.com/watch?v=VL-xjzQFWsY
+- 页面: https://en.wikipedia.org/wiki/Ray_Gunn
+
 #### Companion — Drew Hancock (director and writer) (2025)
 - 类型: 电影与剧集 · 出处: Warner Bros. · 视角: 人工智能, 女性主义与酷儿
 - 核心想法: 一个女人在周末出游时发现，自己是租来的陪伴机器人，男友调高了她的智能，好拿她去犯罪。
@@ -16552,6 +16648,12 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 - 类型: 电影与剧集 · 出处: Walt Disney Studios · 视角: 人工智能, 商业与企业
 - 核心想法: 一个被造成一次性士兵的程序被“打印”进现实世界，几家公司争夺能让它永久存在的代码。
 - 视频: https://www.youtube.com/watch?v=YShVEXb7-ic
+
+#### Good Luck, Have Fun, Don't Die — Gore Verbinski (2025)
+- 类型: 电影与剧集 · 出处: Briarcliff Entertainment · 视角: 人工智能
+- 核心想法: 未来被超级智能摧毁，一名男子第 117 次穿越回来，在洛杉矶一家餐馆招募陌生人，要赶在 AI 觉醒前装上安全协议。
+- 视频: https://www.youtube.com/watch?v=Nm4WbapDzDQ
+- 页面: https://en.wikipedia.org/wiki/Good_Luck,_Have_Fun,_Don%27t_Die
 
 #### Atlas — Brad Peyton (director) (2024)
 - 类型: 电影与剧集 · 出处: Netflix · 视角: 人工智能
@@ -19446,6 +19548,16 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 
 对未来技术的行为效应做受控实验：Moral Machine、机器行为、未来自我研究与模拟社会。
 
+#### From Science Fiction to Science Fact: Aerial Drones in Warfare in Russo-Ukraine War — Elina Hiltunen (2026)
+- 类型: 论文 · 出处: Journal of Futures Studies 31(2)
+- 核心想法: 拿美国陆军关于 2030—2050 年战争的科幻报告对照乌克兰的无人机战争：有些设想已成现实，有些尚未出现。
+- 页面: https://jfsdigital.org/2026-2/vol-31-no-2-december-2026/from-science-fiction-to-science-fact-aerial-drones-in-warfare-in-russo-ukraine-war/
+
+#### How Science Fiction Writers Think (And Why It Matters for Futures Studies) — Helen Marshall (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Futures & Foresight Science
+- 核心想法: 借助勒古恩、德拉尼与罗宾逊的自述，指出科幻作家能带给前瞻研究的两种能力：跨领域综合，以及在想象世界的模型中推演后果。
+- 论文: https://doi.org/10.1002/ffo2.70065 (Futures & Foresight Science) doi:10.1002/ffo2.70065
+
 #### Delegation to artificial intelligence can increase dishonest behaviour — Nils Köbis, Zoe Rahwan, Raluca Rilla, Bramantyo Ibrahim Supriyatno, Clara Bersch, Tamer Ajaj, Jean-François Bonnefon, Iyad Rahwan (2025)
 - 类型: 论文 · 状态: 同行评审 · 出处: Nature 646: 126–134 · 视角: 人工智能
 - 核心想法: 当人们能用笼统目标把任务交给机器时，作弊更多；大语言模型执行彻底不诚实指令的比例远高于人类代理人。
@@ -20769,6 +20881,11 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 
 中华未来主义与技术东方主义、海湾未来主义与阿拉伯未来主义、奇卡纳未来主义、民族未来主义与多元世界。
 
+#### Countervisualizing Science Fiction and Dispossession in Contemporary Puerto Rican Art — Joseph M. Sussi (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Extrapolation 67 · 视角: 去殖民与非西方, 气候与生态
+- 核心想法: 呈现波多黎各艺术家如何反用科幻影像，揭示这片群岛曾被当作殖民实验场的历史。
+- 论文: https://doi.org/10.3828/extr.2026.12 (Extrapolation 67) doi:10.3828/extr.2026.12
+
 #### The Future Is Disabled: Prophecies, Love Notes and Mourning Songs — Leah Lakshmi Piepzna-Samarasinha (2022)
 - 类型: 书 · 出处: Arsenal Pulp Press · 视角: 政策与政府, 气候与生态
 - 核心想法: 以残障正义穿越疫情与气候崩溃：残障者早已知道如何在未来中幸存。
@@ -21959,6 +22076,11 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 - 核心想法: AI 预测系统已接近超级预测者水平；研究表明，集成的收益主要来自组合准确而彼此不同的模型，因为前沿模型的预测高度相关。
 - 论文: https://arxiv.org/abs/2606.29661 (arXiv (ICML 2026 Workshop on Forecasting as a New Frontier of Intelligence))
 
+#### Can language models forecast inductively? — Liv G. d'Aliberti, Lillio Mok, Kate Sieck, Manoel Horta Ribeiro (2026)
+- 类型: 论文 · 状态: 预印本 · 出处: arXiv (ICLR 2027) · 视角: 人工智能
+- 核心想法: 在预测市场与合成环境中检验语言模型能否从稀少证据归纳出预测关系：能做到，但迁移到陌生结构时不够稳定。
+- 论文: https://arxiv.org/abs/2612.33534 (arXiv (ICLR 2027))
+
 #### Which Economic Tasks are Performed with AI? Evidence from Millions of Claude Conversations — Kunal Handa, Alex Tamkin, Miles McCain, Saffron Huang et al. (Anthropic) (2025)
 - 类型: 论文 · 状态: 预印本 · 出处: arXiv (Anthropic Economic Index) · 视角: 商业与企业
 - 核心想法: 首份 Anthropic 经济指数把真实的 AI 使用映射到职业任务：增强多于自动化，集中在软件与写作。
@@ -22202,6 +22324,11 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 - 类型: 文章与报告 · 出处: dwarkesh.com · 视角: 人工智能, 政策与政府
 - 核心想法: 给 Amodei 的等待期加一条修正：模型须先向公众开放至少九十天，才可用于研发下一代，以消除内部与公开模型的差距。
 - 页面: https://www.dwarkesh.com/p/no-internal-external-gap
+
+#### Brake before reaching the cliff — Daniel Kokotajlo (2026)
+- 类型: 文章与报告 · 出处: AI Futures Project · 视角: 人工智能, 政策与政府
+- 核心想法: 把竞相实现 AI 研发自动化的公司比作驶向悬崖的巴士，主张先停车或大幅减速，直到有了像样的方案再决定是否前行。
+- 页面: https://blog.aifutures.org/p/brake-before-reaching-the-cliff
 
 #### Gradual Disempowerment: Systemic Existential Risks from Incremental AI Development — Jan Kulveit, Raymond Douglas, Nora Ammann, Deger Turan, David Krueger, David Duvenaud (2025)
 - 类型: 论文 · 状态: 预印本 · 出处: arXiv · 关键概念: 渐进式失权

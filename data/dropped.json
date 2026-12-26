@@ -54,6 +54,12 @@
    "error": null
   },
   {
+   "id": "abdulla-2019-manifesto-decolonising-design",
+   "what": "doi",
+   "key": "doi:10.6531/jfs.201903_23(3).0012",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
    "id": "park-2024-generative-agent-simulations-1",
    "what": "arxiv-title-mismatch",
    "key": "arxiv:2411.10109",
@@ -85,6 +91,767 @@
    "what": "doi",
    "key": "doi:10.6531/jfs.201903_23(3).0003",
    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "id": "hippo-426-de-civitate-dei-city",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/City_of_God_Manuscript.jpg",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "marx-1848-manifest-der-kommunistischen-partei",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Communist-manifesto.png",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "buterin-2023-my-techno-optimism",
+   "what": "image",
+   "url": "http://vitalik.ca/images/icon.png",
+   "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+  },
+  {
+   "id": "evanspritchard-1937-witchcraft-oracles-magic-among",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/en/c/c9/Witchcraft%2C_Oracles_and_Magic_Among_the_Azande.png",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests (015d12c)"
+  },
+  {
+   "id": "hacking-1975-emergence-probability",
+   "what": "image",
+   "url": "https://covers.openlibrary.org/b/id/353655-L.jpg",
+   "error": "ValueError: too small (119, 180)"
+  },
+  {
+   "id": "toyota-2020-woven-city",
+   "what": "image",
+   "url": "https://toyota-cms-media.s3.amazonaws.com/wp-content/uploads/2020/01/Aerial_v002_V3-1000x600.jpg",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "id": "dunne-2010-between-reality-impossible",
+   "what": "image",
+   "url": "https://researchonline.rca.ac.uk/style/images/minus.png",
+   "error": "ValueError: too small (14, 14)"
+  },
+  {
+   "id": "business-2012-zed",
+   "what": "image",
+   "url": "http://www.zed.to/facebookthumb2.jpg",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "id": "protokoll-2014-welt-klimakonferenz-world-climate",
+   "what": "image",
+   "url": "https://www.rimini-protokoll.de/website/media/welt-klimakonferenz/Welt-Klimakonferenz_© Benno Tobler.jpeg",
+   "error": "InvalidURL: URL can't contain control characters. '/website/media/welt-klimakonferenz/Welt-Klimakonferenz_© Benno Tobler.jpeg' (found at least ' ')"
+  },
+  {
+   "id": "republic-1889-exposition-universelle-1889",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/La_Tour_Eiffel_from_North_of_the_Trocadero%2C_1889_-_Flickr_14382709664.jpg",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "morrison-1951-festival-britain",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Festival_of_Britain.jpg",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "waterkeyn-1958-expo-58",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/The_Atomium_during_civil_twilight_%28DSCF1135%29.jpg",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "drapeau-1967-expo-67",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Expo67_USA_Pavilion_2_minirail.jpg",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "shanghai-2010-expo-2010-shanghai",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Expo_2010_Shanghai_flags_and_China_Pavilion.jpg",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "reichardt-1968-cybernetic-serendipity",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Quad_1_at_Cybernetic_Serendipity.png",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "leopoldseder-1979-ars-electronica",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/ARS_Electronica_Linz_Austria_%283822117769%29.jpg",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "williams-2013-accelerate-manifesto-accelerationist-politics",
+   "what": "image",
+   "url": "https://i0.wp.com/criticallegalthinking.b-cdn.net/wp-content/uploads/2013/05/Indian-call-center.jpg?fit=1200%2C799&ssl=1",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "id": "national-science-1971-science-technology-foresight-survey",
+   "what": "image",
+   "url": "https://web.archive.org/web/20261205232104im_/https://www.nistep.go.jp/en/wp-content/themes/NISPTEP_2012/images/header/bt_nihongo.jpg",
+   "error": "ValueError: too small (50, 28)"
+  },
+  {
+   "id": "miyazaki-1984-nausicaa-valley-wind",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Kaze_no_Tani_no_Naushika_original.png",
+   "error": "ValueError: too small (308, 54)"
+  },
+  {
+   "id": "nowlan-1929-buck-rogers-25th-century",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/FamousFunniesNo210.jpg",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "wagner-1977-judge-dredd",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Dragon_Con_2013_-_Dredd_%289659524071%29.jpg",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "wright-1989-simcity",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/SimCity-Indigo.gif",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "pope-2013-papers-please",
+   "what": "image",
+   "url": "https://papersplea.se/img/Quote.png",
+   "error": "ValueError: blank image"
+  },
+  {
+   "id": "borges-1941-el-jardin-de-senderos",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Borges_el_jard%C3%ADn.gif",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "clute-2011-encyclopedia-science-fiction-third",
+   "what": "image",
+   "url": "https://sf-encyclopedia.com/static/img/sfe.png",
+   "error": "ValueError: too small (68, 43)"
+  },
+  {
+   "id": "boucher-2003-drift-table",
+   "what": "image",
+   "url": "https://research.gold.ac.uk/images/flavour.png",
+   "error": "ValueError: too small (48, 48)"
+  },
+  {
+   "id": "jeremijenko-2007-environmental-health-clinic",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/en/1/1e/RaftmobileOffice.jpg",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests (015d12c)"
+  },
+  {
+   "id": "santelia-1914-la-citta-nuova-new",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Stazione_Sant%27Elia.jpg",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "formafantasma-2017-ore-streams",
+   "what": "image",
+   "url": "http://formafantasma.com/templates/formafantasma/img/ff-web.jpg",
+   "error": "UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x79ceebd83b00>"
+  },
+  {
+   "id": "dunne-2009-b",
+   "what": "image",
+   "url": "https://web.archive.org/web/20260927225930im_/https://dunneandraby.co.uk/img/projects/small/a_b-0.jpg",
+   "error": "ValueError: too small (112, 112)"
+  },
+  {
+   "id": "whitehouse-2002-national-security-strategy",
+   "what": "image",
+   "url": "https://georgewbush-whitehouse.archives.gov/imgs/infocus_top2.jpg",
+   "error": "ValueError: too small (234, 50)"
+  },
+  {
+   "id": "platonov-1930-foundation-pit",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/The_Foundation_Pit_1973.jpg",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "lighthill-1973-artificial-intelligence-general-survey",
+   "what": "image",
+   "url": "https://www.chilton-computing.org.uk/acl/pngs/hamburger.png",
+   "error": "ValueError: too small (32, 32)"
+  },
+  {
+   "id": "buterin-2025-d-acc-one-year",
+   "what": "image",
+   "url": "http://vitalik.ca/images/icon.png",
+   "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+  },
+  {
+   "id": "cac-2023-interim-measures-generative-ai",
+   "what": "image",
+   "url": "https://www.cac.gov.cn/lib/mobile/scheme/images/search.png",
+   "error": "ValueError: too small (38, 38)"
+  },
+  {
+   "id": "tc260-2024-ai-safety-governance-framework",
+   "what": "image",
+   "url": "https://www.tc260.org.cn/tc260/xhtml/images/new/ssico.png",
+   "error": "ValueError: too small (22, 22)"
+  },
+  {
+   "id": "alladomcdowell-2020-pharmako-ai",
+   "what": "image",
+   "url": "http://ignota.org/cdn/shop/products/PharmakoAItop.png?v=1646999636",
+   "error": "HTTPError: HTTP Error 500: Internal Server Error"
+  },
+  {
+   "id": "clarke-2023-concerning-trend",
+   "what": "image",
+   "url": "https://neil-clarke.com/wp-content/uploads/2020/05/cropped-113.png",
+   "error": "ValueError: blank image"
+  },
+  {
+   "id": "ptolemy-1940-tetrabiblos",
+   "what": "image",
+   "url": "http://www.loebclassics.com/loeb-facebook-icon.png",
+   "error": "HTTPError: HTTP Error 405: Not Allowed"
+  },
+  {
+   "id": "design-2020-mercedes-benz-vision-avtr",
+   "what": "image",
+   "url": "https://www.ces.tech/ces-social.jpg",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "id": "revell-2015-haunted-machines",
+   "what": "image",
+   "url": "https://www.northernsoul.me.uk/wp-content/uploads/2015/03/Natalie-Kane-2-300x225.jpg",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "id": "roosegaarde-2015-smog-free-tower",
+   "what": "image",
+   "url": "https://cdn.prod.website-files.com/6683beecb76948bee8843558/66f2df040d92850ad0c9b37f_05_Smog%20Free%20Project_Rotterdam_NL_photocredits%20-%20Willem%20de%20Kam.avif",
+   "error": "UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x79ceebd49260>"
+  },
+  {
+   "id": "eklund-2014-futurecoast",
+   "what": "image",
+   "url": "http://futurecoast.org/wp-content/themes/futurecoast/images/top-fold.png",
+   "error": "UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x79ceebd119e0>"
+  },
+  {
+   "id": "future-governance-2013-reconstitutional-convention",
+   "what": "image",
+   "url": "http://web.archive.org/web/20171027100612im_/http://www.iftf.org/fileadmin/templates/images/IFTF-SocialLinks_FB.png",
+   "error": "ValueError: too small (16, 16)"
+  },
+  {
+   "id": "mcgonigal-2010-evoke",
+   "what": "image",
+   "url": "https://web.archive.org/web/20240423091454im_/https://storage.ning.com/topology/rest/1.0/file/get/2746192259?profile=UPSCALE_150x150",
+   "error": "ValueError: too small (64, 64)"
+  },
+  {
+   "id": "artefact-2018-tarot-cards-tech",
+   "what": "image",
+   "url": "https://www.artefactgroup.com/the-tarot-cards-of-tech/images/title_scatter.png",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "id": "republic-1900-exposition-universelle-1900",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Paris_Exposition_rolling_platform%2C_Paris%2C_France%2C_1900.jpg",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "century-progress-1933-century-progress-international-exposition",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/en/b/be/Federal_Building_and_Hall_of_States_at_the_Century_of_Progress_world%27s_exposition_in_Chicago%2C_as_viewed_from_across_the_North_Lagoon_in_1934.jpg",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests (015d12c)"
+  },
+  {
+   "id": "century-21-1962-century-21-exposition",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Aerial_of_Seattle_World%27s_Fair%2C_1962_%2849357305316%29.jpg",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "disney-1964-carousel-progress",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Walt_Disney%27s_Carousel_of_Progress_%2829419642074%29.jpg",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "85-1985-expo-85-tsukuba",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Expo85_fuyo.jpg",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "hannover-2000-expo-2000",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/2000-08-Expo-Hannover-Expo-Dach-03.jpg",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "aichi-2005-expo-2005-aichi",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Expo_2005_Flaggs_and_Corporate_Pavillion_Zone.jpg",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "aichi-2005-expo-2005-aichi",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Aichi_Pavilion_Nagakute.jpg",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "marinetti-1914-zang-tumb-tuuum",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Zang_Tumb_Tumb.jpg",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "design-2019-solarpunk-manifesto",
+   "what": "image",
+   "url": "https://i.creativecommons.org/l/by-sa/4.0/88x31.png",
+   "error": "ValueError: too small (88, 31)"
+  },
+  {
+   "id": "qadiri-2014-alien-technology",
+   "what": "image",
+   "url": "https://www.moniraalqadiri.com/wp-content/uploads/2019/12/Alien-Technology-Image-courtesy-PinchukArtCentre-©-2019-photo_-Maksym-Bilousov-11.jpg",
+   "error": "UnicodeEncodeError: 'ascii' codec can't encode character '\\xa9' in position 81: ordinal not in range(128)"
+  },
+  {
+   "id": "piepznasamarasinha-2022-future-is-disabled-prophecies",
+   "what": "image",
+   "url": "https://covers.openlibrary.org/b/id/12587119-L.jpg",
+   "error": "ValueError: too small (60, 40)"
+  },
+  {
+   "id": "nostradamus-1555-les-propheties",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Nostradamus_Centuries_1555.jpg",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "emirates-2017-uae-centennial-2071",
+   "what": "image",
+   "url": "https://assets.u.ae/api/public/content/b3efc357fe19446ca276b56ecc61d3a3?v=bb778a40",
+   "error": "UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7364a77039c0>"
+  },
+  {
+   "id": "zhang-2025-alternative-imagination-speculative",
+   "what": "image",
+   "url": "https://imgservice.suning.cn/uimg1/b2c/image/otEYe_Mkx6lpDCDirup9Iw.jpg_800w_800h_4e",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "id": "gates-2021-how-avoid-climate-disaster",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/How_to_Avoid_a_Climate_Disaster_%28Bill_Gates%29.png",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "pichel-1950-destination-moon",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/DestinationMoonFawcett2.png",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "nyby-1951-thing-from-another-world",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/The_Thing_from_Another_World_promotional_image.jpg",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "miyazaki-1982-nausicaa-valley-wind-manga",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Kaze_no_Tani_no_Naushika_original.png",
+   "error": "ValueError: too small (308, 54)"
+  },
+  {
+   "id": "blankenship-1990-gurps-cyberpunk",
+   "what": "image",
+   "url": "https://www.sjgames.com/navbar/carwars-menu.png",
+   "error": "ValueError: too small (67, 30)"
+  },
+  {
+   "id": "pulver-2002-transhuman-space",
+   "what": "image",
+   "url": "https://www.sjgames.com/navbar/carwars-menu.png",
+   "error": "ValueError: too small (67, 30)"
+  },
+  {
+   "id": "kojima-1988-snatcher",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Snatcher_-_MSX_2_Screen.png",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "koch-2021-tribes-europa",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Tribes_Of_Europa_Title_Text.png",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "ball-2014-maze-runner",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/The_Maze_Runner_%28no%29.jpg",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "belyaev-1928-amphibian-man",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/2009._%D0%9C%D0%B0%D1%80%D0%BA%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%82_%D1%81_%D0%BE%D1%80%D0%B8%D0%B3%D0%B8%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9_%D0%BC%D0%B0%D1%80%D0%BA%D0%BE%D0%B9%2C_%D0%BF%D0%BE%D1%81%D0%B2%D1%8F%D1%89%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D1%83_%D0%91%D0%B5%D0%BB%D1%8F%D0%B5%D0%B2%D1%83.jpg",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "tolstoy-1927-garin-death-ray",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/%D0%93%D0%B8%D0%BF%D0%B5%D1%80%D0%B1%D0%BE%D0%BB%D0%BE%D0%B8%D0%B4_%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%B0_%D0%93%D0%B0%D1%80%D0%B8%D0%BD%D0%B0%2C_1_%D0%B8%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5%2C_%D0%93%D0%BE%D1%81%D0%B8%D0%B7%D0%B4%D0%B0%D1%82_1927.png",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "capek-1922-tovarna-na-absolutno-absolute",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Tov%C3%A1rna_na_absolutno_-_Josef_%C4%8Capek_01.png",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "karinthy-1916-utazas-faremidoba-voyage-faremido",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Voyage_to_Faremido_%28Frigyes_Karinthy%29%2C_Covers_72437.jpg",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "vance-1958-languages-pao",
+   "what": "image",
+   "url": "https://covers.openlibrary.org/b/id/1000606-L.jpg",
+   "error": "ValueError: too small (95, 148)"
+  },
+  {
+   "id": "dick-1964-martian-time-slip",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Worlds_of_tomorrow_196308.jpg",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "houellebecq-2005-la-possibilite-d-une",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/La_possibilit%C3%A9_d%27une_%C3%AEle_%28fran%C3%A7ais%29%2C_Michel_Houellebecq.jpg",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "freedman-2000-critical-theory-science-fiction",
+   "what": "image",
+   "url": "https://covers.openlibrary.org/b/id/1554959-L.jpg",
+   "error": "ValueError: blank image"
+  },
+  {
+   "id": "boucher-2004-history-tablecloth",
+   "what": "image",
+   "url": "https://research.gold.ac.uk/images/flavour.png",
+   "error": "ValueError: too small (48, 48)"
+  },
+  {
+   "id": "wodiczko-1993-mouthpiece-porte-parole",
+   "what": "image",
+   "url": "https://rhizome.org/static-media/uploads/blog/3247/tmpunnQ2p",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "id": "organization-1993-barbie-liberation-organization",
+   "what": "image",
+   "url": "https://web.archive.org/web/20250817194507im_/https://www.barbieliberation.org/media/4c7a04_60cd78f8b89546f789107cb571200cd2-mv2_png/v1/fill/w_49-h_26-al_c-q_85-usm_0.66_1.00_0.01-blur_2-enc_auto/4c7a04_60cd78f8b89546f789107cb571200cd2-mv2.png",
+   "error": "ValueError: too small (49, 26)"
+  },
+  {
+   "id": "etoy-1999-toywar",
+   "what": "image",
+   "url": "https://etoy.com/files/images/site/etoy-corporation.png",
+   "error": "ValueError: too small (487, 55)"
+  },
+  {
+   "id": "dunne-2010-impact",
+   "what": "image",
+   "url": "https://researchonline.rca.ac.uk/style/images/minus.png",
+   "error": "ValueError: too small (14, 14)"
+  },
+  {
+   "id": "raby-2011-what-if",
+   "what": "image",
+   "url": "https://researchonline.rca.ac.uk/style/images/minus.png",
+   "error": "ValueError: too small (14, 14)"
+  },
+  {
+   "id": "paik-2012-when-we-all-live",
+   "what": "image",
+   "url": "https://web.archive.org/web/20121001015048im_/http://www.design-interactions.rca.ac.uk/sites/default/files/imagecache/project_image/jaemin.paik/web_Jaemin-01-Renewal_0.jpg",
+   "error": "HTTPError: HTTP Error 404: NOT FOUND"
+  },
+  {
+   "id": "papadopoulou-2009-cloud-project",
+   "what": "image",
+   "url": "https://web.archive.org/web/20120719062358im_/http://www.design-interactions.rca.ac.uk/sites/default/files/imagecache/project_image/zoe.papadopoulou/blackboard.jpg",
+   "error": "HTTPError: HTTP Error 404: NOT FOUND"
+  },
+  {
+   "id": "hayoun-2009-super-k-sonic-booooum",
+   "what": "image",
+   "url": "https://web.archive.org/web/20111028214415im_/http://www.nellyben.com/wp-content/uploads/2011/10/3-Super-K-Sonic-BOOOum-by-Nelly-Ben-Hayouncredit-photo-Nick-Ballon-Low-res-940x468.jpg",
+   "error": "HTTPError: HTTP Error 404: NOT FOUND"
+  },
+  {
+   "id": "soleri-1970-arcosanti",
+   "what": "image",
+   "url": "https://arcosanti.org/wp-content/uploads/2026/04/hamburger-white.png",
+   "error": "ValueError: blank image"
+  },
+  {
+   "id": "formafantasma-2020-cambio",
+   "what": "image",
+   "url": "http://formafantasma.com/templates/formafantasma/img/ff-web.jpg",
+   "error": "UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x79ceebd83b00>"
+  },
+  {
+   "id": "quicksand-2018-decentralising-digital",
+   "what": "image",
+   "url": "https://quicksand.co.in/work/decentralising-digital/\"\"",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "id": "thackara-2013-republic-salivation-michael-burton",
+   "what": "image",
+   "url": "http://designandviolence.moma.org/wp-content/uploads/2013/12/SalivationHighRes.jpg",
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "id": "lear-2006-radical-hope-ethics-face",
+   "what": "image",
+   "url": "https://covers.openlibrary.org/b/id/412693-L.jpg",
+   "error": "ValueError: too small (119, 180)"
+  },
+  {
+   "id": "whitehead-1929-process-reality",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Process_and_Reality.jpg",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "platonov-1928-chevengur",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Chevengur_1930.jpg",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "harriman-1914-llano-del-rio-colony",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/LlanoDelRio1.jpg",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "gordillo-1979-marinaleda",
+   "what": "image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Polideportivo_Che_Guevara.jpg",
+   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+  },
+  {
+   "id": "ars-electronica",
+   "what": "org-image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/ARS_Electronica_Linz_Austria_%283822117769%29.jpg"
+  },
+  {
+   "id": "jungk-bibliothek",
+   "what": "org-image",
+   "url": "https://i0.wp.com/jungk-bibliothek.org/wp-content/uploads/2025/01/jbz_logo.png?fit=640%2C259&ssl=1"
+  },
+  {
+   "id": "nss",
+   "what": "org-image",
+   "url": "https://nss.org/wp-content/uploads/NSS-Logo-White_no-text.png"
+  },
+  {
+   "id": "ngfs",
+   "what": "org-image",
+   "url": "https://www.ngfs.net/system/files/2024-12/ngfs_hp.png"
+  },
+  {
+   "id": "everyday-design-studio",
+   "what": "org-image",
+   "url": "https://www.sfu.ca/content/dam/sfu/siat/People/Research_Faculty/RonWakkary copy.jpeg"
+  },
+  {
+   "id": "interactive-institute-se",
+   "what": "org-image",
+   "url": "https://ijdesign.org/public/journals/1/TOC/492.png"
+  },
+  {
+   "id": "the-natural-step",
+   "what": "org-image",
+   "url": "https://s0.wp.com/i/blank.jpg"
+  },
+  {
+   "id": "mosfilm",
+   "what": "org-image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Mosfilm_territory%2C_September_2022.jpeg"
+  },
+  {
+   "id": "asfs",
+   "what": "org-image",
+   "url": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQelDSJJuu9woERjpji2ZMPWwxpxddgujG6uWuWnz6HPmF8XlASQnpkgghBc0TN3ZMM_-dBJrhqTouPQJU0PAp3j0OrEKZJ8Y-6jP_SQjtInaEVMt-qlUSGkKEPWZzWdL_VNBNRnhI6eRSCizXgucuqL7mhNFyeuD1XV4nE-16RAGfsddDeMBh94qAYr=w16383"
+  },
+  {
+   "id": "yes-men",
+   "what": "org-image",
+   "url": "https://theyesmen.org/themes/custom/revolting/images/bigger-logo.png"
+  },
+  {
+   "id": "quicksand",
+   "what": "org-image",
+   "url": "https://quicksand.co.in/\"\""
+  },
+  {
+   "id": "mpifg",
+   "what": "org-image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/MPIfG-Gebaeude.jpg"
+  },
+  {
+   "id": "sra",
+   "what": "org-image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/SRA_logo.png"
+  },
+  {
+   "id": "lizzie-magie",
+   "what": "org-image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Lizzie_Magie_-_My_Betrothed%2C_and_Other_Poems.jpg"
+  },
+  {
+   "id": "mary-flanagan",
+   "what": "org-image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Mary_Flanagan_at_work.png"
+  },
+  {
+   "id": "joseph-paxton",
+   "what": "org-image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Joseph_Paxton_by_Octavius_Oakley%2C_c1850.jpg"
+  },
+  {
+   "id": "christiana-figueres",
+   "what": "org-image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Christiana_Figueres_in_London_-_2018_%2839536174340%29_%28cropped%29.jpg"
+  },
+  {
+   "id": "rosi-braidotti",
+   "what": "org-image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Braidotti.jpg"
+  },
+  {
+   "id": "freeman-dyson",
+   "what": "org-image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Freeman_Dyson.jpg"
+  },
+  {
+   "id": "nikolai-kardashev",
+   "what": "org-image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Nikolai_Kardashev_1980.jpg"
+  },
+  {
+   "id": "wassily-leontief",
+   "what": "org-image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Wassily_Leontief_1973.jpg"
+  },
+  {
+   "id": "christopher-frayling",
+   "what": "org-image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Christopher_Frayling_University_of_Bath_%28cropped%29.jpg"
+  },
+  {
+   "id": "benjamin-bratton",
+   "what": "org-image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Bhbratton.jpg"
+  },
+  {
+   "id": "paul-j-h-schoemaker",
+   "what": "org-image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Photo_Paul_Schoemaker_2020.jpg"
+  },
+  {
+   "id": "haruomi-hosono",
+   "what": "org-image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/YMOHosono2008%28cropped%29.jpg"
+  },
+  {
+   "id": "ken-adam",
+   "what": "org-image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Boulevard_der_Stars_2012_Sir_Kenneth_Adam_%28cropped%29_%28cropped%29.jpg"
+  },
+  {
+   "id": "chi-ta-wei",
+   "what": "org-image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Chi_ta-wei.jpg"
+  },
+  {
+   "id": "vandana-singh",
+   "what": "org-image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Vandana_Singh_for_The_British_Library.jpg"
+  },
+  {
+   "id": "angelica-gorodischer",
+   "what": "org-image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Arcal_Gorodischer.jpg"
+  },
+  {
+   "id": "rita-indiana",
+   "what": "org-image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Rita_Indiana_Hernadez.JPG"
+  },
+  {
+   "id": "iyad-rahwan",
+   "what": "org-image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Iyad_Rahwan_%2824346536449%29.jpg"
+  },
+  {
+   "id": "alexandra-daisy-ginsberg",
+   "what": "org-image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Alexandra_Daisy_Ginsberg_at_Columbia_GSAPP.jpg"
+  },
+  {
+   "id": "sascha-pohflepp",
+   "what": "org-image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Lift_Asia_2009_-_Sascha_Pohflepp_%283937061970%29.jpg"
+  },
+  {
+   "id": "jens-beckert",
+   "what": "org-image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Beckert.jpg"
+  },
+  {
+   "id": "fred-turner",
+   "what": "org-image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/A_Conversation_with_Fred_Turner_on_Democracy_and_Media_7m24s.jpg"
+  },
+  {
+   "id": "louise-amoore",
+   "what": "org-image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Prof_Louise_Amoore_%28cropped%29.jpg"
+  },
+  {
+   "id": "zygmunt-bauman",
+   "what": "org-image",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Zigmunt_Bauman_na_20_Forumi_vydavciv%28Cropped%29.jpg"
   },
   {
    "id": "anticipation-discipline",

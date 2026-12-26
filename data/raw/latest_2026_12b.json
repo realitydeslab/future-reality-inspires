@@ -1,0 +1,782 @@
+{
+ "batch": "latest_2026_12b",
+ "works": [
+  {
+   "id": "kokotajlo-2026-brake-before-reaching-cliff",
+   "title": "Brake before reaching the cliff",
+   "year": 2026,
+   "authors": "Daniel Kokotajlo",
+   "field": "ai",
+   "sub": "scenarios",
+   "kind": "essay",
+   "venue": "AI Futures Project",
+   "source_url": "https://blog.aifutures.org/p/brake-before-reaching-the-cliff",
+   "idea_en": "Compares AI companies racing to automate AI research to a bus heading for a cliff, and argues for stopping or sharply slowing it until an adequate plan exists.",
+   "idea_zh": "把竞相实现 AI 研发自动化的公司比作驶向悬崖的巴士，主张先停车或大幅减速，直到有了像样的方案再决定是否前行。",
+   "lenses": [
+    "ai",
+    "policy"
+   ],
+   "status": "other",
+   "date": "2026-12",
+   "images": [
+    {
+     "url": "https://substackcdn.com/image/fetch/$s_!Kllx!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0760964c-b2da-4b81-8b21-4f410a5384c2_1920x1080.png",
+     "kind": "og",
+     "credit": "© blog.aifutures.org",
+     "licence": "© blog.aifutures.org, from the project page",
+     "source": "https://blog.aifutures.org/p/brake-before-reaching-the-cliff"
+    }
+   ],
+   "verified": "page 2026-12-26"
+  },
+  {
+   "id": "daliberti-2026-can-language-models-forecast",
+   "title": "Can language models forecast inductively?",
+   "year": 2026,
+   "authors": "Liv G. d'Aliberti, Lillio Mok, Kate Sieck, Manoel Horta Ribeiro",
+   "field": "ai",
+   "sub": "forecasting",
+   "kind": "paper",
+   "venue": "arXiv (ICLR 2027)",
+   "source_url": "",
+   "idea_en": "Tests whether language models learn from sparse evidence what predicts what, on prediction markets and synthetic worlds; they do, though transfer to unfamiliar structures is less consistent.",
+   "idea_zh": "在预测市场与合成环境中检验语言模型能否从稀少证据归纳出预测关系：能做到，但迁移到陌生结构时不够稳定。",
+   "lenses": [
+    "ai"
+   ],
+   "paper": {
+    "doi": "",
+    "arxiv": "2612.33534",
+    "venue": "arXiv (ICLR 2027)",
+    "title": "Can language models forecast inductively?",
+    "url": "https://arxiv.org/abs/2612.33534"
+   },
+   "status": "preprint",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-26",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "who-2026-from-risk-to-resilience",
+   "title": "From Risk to Resilience: Shaping the Future of Dual-Use Research in One Health. Four Scenarios for 2040",
+   "year": 2026,
+   "authors": "World Health Organization, with FAO, UNEP and WOAH",
+   "field": "institutions",
+   "sub": "international",
+   "kind": "policy",
+   "venue": "World Health Organization",
+   "source_url": "https://www.who.int/news/item/21-12-2026-new-foresight-report-explores-future-of-dual-use-research",
+   "idea_en": "Uses horizon scanning and four scenarios for 2040 to ask how life-science research that could also do harm should be governed: by consent, communication, collaboration and commons.",
+   "idea_zh": "以地平线扫描和四个 2040 年情景，探讨可能被滥用的生命科学研究该如何治理，提出同意、沟通、协作与共享四块基石。",
+   "lenses": [
+    "policy",
+    "bio"
+   ],
+   "status": "other",
+   "date": "2026-12",
+   "images": [],
+   "verified": "page 2026-12-26",
+   "_check": {
+    "page_title": "New foresight report explores future of dual-use research",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "atlanticcouncil-2026-global-foresight-2036",
+   "title": "Global Foresight 2036",
+   "year": 2026,
+   "authors": "Scowcroft Center for Strategy and Security, Atlantic Council",
+   "field": "institutions",
+   "sub": "security",
+   "kind": "policy",
+   "venue": "Atlantic Council Strategy Papers",
+   "source_url": "https://www.atlanticcouncil.org/content-series/atlantic-council-strategy-paper-series/global-foresight-2036/",
+   "idea_en": "Polls nearly 450 strategists and foresight practitioners on the coming decade, names six overlooked “snow leopards”, and asks whether AI can predict global affairs.",
+   "idea_zh": "就未来十年调查近 450 位战略与前瞻专家，列出六只易被忽视的“雪豹”，并追问人工智能能否预测国际事务。",
+   "lenses": [
+    "policy",
+    "ai"
+   ],
+   "status": "other",
+   "date": "2026-02",
+   "images": [
+    {
+     "url": "https://www.atlanticcouncil.org/wp-content/uploads/2026/01/Web-0210-SCSS-Global-Foresight-2036.png",
+     "kind": "og",
+     "credit": "© Atlantic Council",
+     "licence": "© Atlantic Council, from the project page",
+     "source": "https://www.atlanticcouncil.org/content-series/atlantic-council-strategy-paper-series/global-foresight-2036/"
+    }
+   ],
+   "verified": "page 2026-12-26"
+  },
+  {
+   "id": "heimstadt-2026-maintaining-future-preserving-allure",
+   "title": "Maintaining the future: Preserving the allure of predictions in bureaucratic organizations",
+   "year": 2026,
+   "authors": "Maximilian Heimstädt, Simon Egbert",
+   "field": "hyperstition",
+   "sub": "performativity",
+   "kind": "paper",
+   "venue": "Futures",
+   "source_url": "",
+   "idea_en": "Ethnography of predictive policing in Germany: analysts who turn scores into coloured maps also work to preserve the fragile belief that the future can be known precisely.",
+   "idea_zh": "对德国预测性警务的民族志研究：分析员把分数转成彩色地图，同时也在维护“未来可以精确预知”这一脆弱信念。",
+   "lenses": [
+    "ai",
+    "policy"
+   ],
+   "paper": {
+    "doi": "10.1016/j.futures.2026.103998",
+    "arxiv": "",
+    "venue": "Futures",
+    "title": "Maintaining the future: Preserving the allure of predictions in bureaucratic organizations",
+    "url": "https://doi.org/10.1016/j.futures.2026.103998"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-26",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "stoopendahl-2026-foresight-without-trends-how",
+   "title": "Foresight without trends: How marketing practitioners reject and replace formal forecasting",
+   "year": 2026,
+   "authors": "Patrik Stoopendahl",
+   "field": "methods",
+   "sub": "scanning",
+   "kind": "paper",
+   "venue": "Futures",
+   "source_url": "",
+   "idea_en": "Fifteen interviews in Sweden show marketers who sell anticipation while refusing formal foresight, even the word trend, and relying on team-tested hypotheses and cultivated judgement.",
+   "idea_zh": "对瑞典营销从业者的十五次访谈：他们以预判为业，却拒绝正式的前瞻方法乃至“趋势”一词，转而依靠团队检验的假设与个人判断力。",
+   "lenses": [
+    "business"
+   ],
+   "paper": {
+    "doi": "10.1016/j.futures.2026.103993",
+    "arxiv": "",
+    "venue": "Futures",
+    "title": "Foresight without trends: How marketing practitioners reject and replace formal forecasting",
+    "url": "https://doi.org/10.1016/j.futures.2026.103993"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-26",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "legallic-2026-credibility-legitimacy-work-construction",
+   "title": "Credibility and legitimacy work in the construction of sufficiency futures: Evidence from French mitigation scenario-building",
+   "year": 2026,
+   "authors": "Thomas Le Gallic, Emma Drago, Christophe Cassen",
+   "field": "methods",
+   "sub": "scenarios",
+   "kind": "paper",
+   "venue": "Futures",
+   "source_url": "",
+   "idea_en": "Studies four French climate scenario exercises to show how modellers justify assumptions about living with less, such as distances driven and floor area per person.",
+   "idea_zh": "考察法国四次气候情景编制，分析建模者如何论证“够用即可”的生活假设，如人均驾车里程与居住面积。",
+   "also": [
+    "planetary"
+   ],
+   "lenses": [
+    "ecology",
+    "policy"
+   ],
+   "paper": {
+    "doi": "10.1016/j.futures.2026.103995",
+    "arxiv": "",
+    "venue": "Futures",
+    "title": "Credibility and legitimacy work in the construction of sufficiency futures: Evidence from French mitigation scenario-building",
+    "url": "https://doi.org/10.1016/j.futures.2026.103995"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-26",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "marshall-2026-how-science-fiction-writers",
+   "title": "How Science Fiction Writers Think (And Why It Matters for Futures Studies)",
+   "year": 2026,
+   "authors": "Helen Marshall",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Futures & Foresight Science",
+   "source_url": "",
+   "idea_en": "Drawing on Le Guin, Delany and Robinson, names two skills SF writers bring to foresight: synthesis across domains, and extrapolation by running a model of an imagined world.",
+   "idea_zh": "借助勒古恩、德拉尼与罗宾逊的自述，指出科幻作家能带给前瞻研究的两种能力：跨领域综合，以及在想象世界的模型中推演后果。",
+   "also": [
+    "sfstudies"
+   ],
+   "paper": {
+    "doi": "10.1002/ffo2.70065",
+    "arxiv": "",
+    "venue": "Futures & Foresight Science",
+    "title": "How Science Fiction Writers Think (And Why It Matters for Futures Studies)",
+    "url": "https://doi.org/10.1002/ffo2.70065"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-26",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "hiltunen-2026-from-science-fiction-science",
+   "title": "From Science Fiction to Science Fact: Aerial Drones in Warfare in Russo-Ukraine War",
+   "year": 2026,
+   "authors": "Elina Hiltunen",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Journal of Futures Studies 31(2)",
+   "source_url": "https://jfsdigital.org/2026-2/vol-31-no-2-december-2026/from-science-fiction-to-science-fact-aerial-drones-in-warfare-in-russo-ukraine-war/",
+   "idea_en": "Checks a US Army science fiction report on warfare in 2030–2050 against the drone war in Ukraine: some of its visions are already real, others are not.",
+   "idea_zh": "拿美国陆军关于 2030—2050 年战争的科幻报告对照乌克兰的无人机战争：有些设想已成现实，有些尚未出现。",
+   "also": [
+    "institutions"
+   ],
+   "status": "other",
+   "date": "2026-12",
+   "images": [],
+   "verified": "page 2026-12-26",
+   "_check": {
+    "page_title": "From Science Fiction to Science Fact: Aerial Drones in Warfare in Russo-Ukraine War * Journal of Futures Studies",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "tang-2026-myth-cla-cross-cultural",
+   "title": "Myth in CLA: A Cross-Cultural Challenge",
+   "year": 2026,
+   "authors": "Kai-jie Tang",
+   "field": "futures",
+   "sub": "global",
+   "kind": "paper",
+   "venue": "Journal of Futures Studies 31(2)",
+   "source_url": "https://jfsdigital.org/2026-2/vol-31-no-2-december-2026/myth-in-cla-a-cross-cultural-challenge/",
+   "idea_en": "Argues that the myth layer of Causal Layered Analysis is hard to grasp in Chinese, and proposes translating it as core belief or heroic myth.",
+   "idea_zh": "指出因果层次分析中的 myth 一层在中文语境里难以理解和运用，建议译为“核心信念”与“英雄神话”。",
+   "also": [
+    "methods"
+   ],
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "date": "2026-12",
+   "images": [],
+   "verified": "page 2026-12-26",
+   "_check": {
+    "page_title": "Myth in CLA: A Cross-Cultural Challenge * Journal of Futures Studies",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "cruz-2026-tale-three-futures-conquest",
+   "title": "The Tale of Three Futures: Conquest, Reverence or Reconciliation?",
+   "year": 2026,
+   "authors": "Shermon Cruz",
+   "field": "futures",
+   "sub": "global",
+   "kind": "paper",
+   "venue": "Journal of Futures Studies 31(2)",
+   "source_url": "https://jfsdigital.org/2026-2/vol-31-no-2-december-2026/the-tale-of-three-futures-conquest-reverence-or-reconciliation/",
+   "idea_en": "Reads the governance of urban rivers through Causal Layered Analysis: the river as resource, as living being with rights, and a transcolonial view that seeks to reconcile them.",
+   "idea_zh": "以因果层次分析解读城市河流治理：河流是资源，是拥有权利的生命，还是在两者之间寻求和解的“跨殖民”视角。",
+   "lenses": [
+    "decolonial",
+    "ecology",
+    "city"
+   ],
+   "status": "other",
+   "date": "2026-12",
+   "images": [],
+   "verified": "page 2026-12-26",
+   "_check": {
+    "page_title": "The Tale of Three Futures: Conquest, Reverence or Reconciliation? * Journal of Futures Studies",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "uymaz-2026-internal-architecture-futures-literacy",
+   "title": "The Internal Architecture of Futures Literacy: Anticipatory Dimensions Reconstructed through Historical Speculative Foresight",
+   "year": 2026,
+   "authors": "Mehmet Uymaz",
+   "field": "futures",
+   "sub": "schools",
+   "kind": "paper",
+   "venue": "Journal of Futures Studies (in press)",
+   "source_url": "https://jfsdigital.org/the-internal-architecture-of-futures-literacy-anticipatory-dimensions-reconstructed-through-historical-speculative-foresight/",
+   "idea_en": "Rereads Arthur C. Clarke's Profiles of the Future (1962) to draw out seven dimensions of futures literacy, layered from perception through strategy to agency.",
+   "idea_zh": "重读阿瑟·克拉克的 Profiles of the Future（1962），从中归纳出未来素养的七个维度，由感知、策略到行动力分层排列。",
+   "also": [
+    "theory"
+   ],
+   "status": "other",
+   "date": "2026-12",
+   "images": [],
+   "verified": "page 2026-12-26",
+   "_check": {
+    "page_title": "The Internal Architecture of Futures Literacy: Anticipatory Dimensions Reconstructed through Historical Speculative Foresight * Journal of Futures Studies",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "gleason-2026-futures-that-travel-by",
+   "title": "Futures that Travel by Footpath: Cultural Anchoring and Pathways of Change in Papua New Guinea's Taro Communities",
+   "year": 2026,
+   "authors": "Kimberly Gleason",
+   "field": "futures",
+   "sub": "global",
+   "kind": "paper",
+   "venue": "Journal of Futures Studies (in press)",
+   "source_url": "https://jfsdigital.org/futures-that-travel-by-footpath-cultural-anchoring-and-pathways-of-change-in-papua-new-guineas-taro-communities/",
+   "idea_en": "Participatory foresight with taro farmers in Papua New Guinea yields four futures, and shows wantok reciprocity working as a form of anticipation that formal planning must fit.",
+   "idea_zh": "与巴布亚新几内亚的芋头种植者一起做参与式前瞻，得出四种未来，并说明 wantok 互惠关系本身就是一种预期方式，正式规划须与之契合。",
+   "lenses": [
+    "indigenous",
+    "ecology"
+   ],
+   "status": "other",
+   "date": "2026-12",
+   "images": [],
+   "verified": "page 2026-12-26",
+   "_check": {
+    "page_title": "Futures that Travel by Footpath: Cultural Anchoring and Pathways of Change in Papua New Guinea’s Taro Communities * Journal of Futures Studies",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "reevesevison-2026-futures-making-speculative-art",
+   "title": "Futures in the Making: Speculative Art for a Burning World",
+   "year": 2026,
+   "authors": "Theo Reeves-Evison",
+   "field": "speculative",
+   "sub": "theory",
+   "kind": "book",
+   "venue": "MIT Press",
+   "source_url": "https://penguinrandomhouse.com/books/830506/futures-in-the-making-by-theo-reeves-evison",
+   "idea_en": "Traces scenario planning, prospecting and geoengineering as tools that produce environmental futures, and argues that art can widen what counts as making a future.",
+   "idea_zh": "追溯情景规划、勘探与地球工程等制造环境未来的工具，主张艺术能拓宽“制造未来”的含义。",
+   "also": [
+    "planetary"
+   ],
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "date": "2026-10",
+   "images": [
+    {
+     "url": "https://images3.penguinrandomhouse.com/smedia/9780262056120",
+     "kind": "cover",
+     "credit": "© PenguinRandomhouse.com",
+     "licence": "© PenguinRandomhouse.com, from the publisher page",
+     "source": "https://www.penguinrandomhouse.com/books/830506/futures-in-the-making-by-theo-reeves-evison/"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-26"
+  },
+  {
+   "id": "ozorhon-2026-speculating-city-designing-istanbul",
+   "title": "Speculating the City: Designing Istanbul's Amphibious Futures",
+   "year": 2026,
+   "authors": "Guliz Ozorhon, Özge Keskin, Eda Nur Kış",
+   "field": "speculative",
+   "sub": "after",
+   "kind": "paper",
+   "venue": "Journal of Futures Studies (in press)",
+   "source_url": "https://jfsdigital.org/speculating-the-city-designing-istanbuls-amphibious-futures/",
+   "idea_en": "Sets out a five-stage process joining urban futures and speculative design, tried on an amphibious Istanbul in the Terraqua project, to expose administrative and political blind spots.",
+   "idea_zh": "提出把城市未来与思辨设计结合的五步流程，并在 Terraqua 项目中设想水陆两栖的伊斯坦布尔，以揭示行政与政治上的盲区。",
+   "lenses": [
+    "city",
+    "ecology"
+   ],
+   "status": "other",
+   "date": "2026-12",
+   "images": [],
+   "verified": "page 2026-12-26",
+   "_check": {
+    "page_title": "Speculating the City: Designing Istanbul’s Amphibious Futures * Journal of Futures Studies",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "superflux-2026-craftocene",
+   "title": "The Craftocene",
+   "year": 2026,
+   "authors": "Superflux",
+   "field": "experiential",
+   "sub": "exhibitions",
+   "kind": "exhibition",
+   "venue": "Weltmuseum Wien, Vienna",
+   "source_url": "https://superflux.in/index.php/work/the-craftocene/",
+   "idea_en": "Superflux's first major solo show sets three works among ethnographic objects; in the new Relics of Abundance, descendants revere our sneakers and smartphones as relics.",
+   "idea_zh": "Superflux 的首个大型个展，把三件作品置于民族志藏品之间；新作 Relics of Abundance 设想后人把球鞋与智能手机奉为圣物。",
+   "also": [
+    "speculative"
+   ],
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "date": "2026-03",
+   "images": [
+    {
+     "url": "https://superflux.in/img/2026/04/The-Craftocene_three-rooms-001.jpg",
+     "kind": "og",
+     "credit": "© Superflux",
+     "licence": "© Superflux, from the project page",
+     "source": "https://superflux.in/work/the-craftocene/"
+    }
+   ],
+   "verified": "page 2026-12-26"
+  },
+  {
+   "id": "chiu-2026-curating-public-futures-local",
+   "title": "Curating Public Futures: Local Knowledge, Cultural Sustainability, and Anticipatory Governance—A Case of the “Futures City Museum Project”",
+   "year": 2026,
+   "authors": "Chunta Chiu",
+   "field": "experiential",
+   "sub": "exhibitions",
+   "kind": "paper",
+   "venue": "Journal of Futures Studies 31(2)",
+   "source_url": "https://jfsdigital.org/2026-2/vol-31-no-2-december-2026/curating-public-futures-local-knowledge-cultural-sustainability-and-anticipatory-governance-a-case-of-the-futures-city-museum-project/",
+   "idea_en": "Action research with two community universities in Taiwan argues that curating, more than one-off workshops, lets futures thinking reach the public and last.",
+   "idea_zh": "与台湾淡水、凤山两所社区大学合作的行动研究，主张以策展而非一次性工作坊，让未来思考进入公众并持续下去。",
+   "also": [
+    "futures"
+   ],
+   "lenses": [
+    "policy",
+    "city"
+   ],
+   "status": "other",
+   "date": "2026-12",
+   "images": [],
+   "verified": "page 2026-12-26",
+   "_check": {
+    "page_title": "Curating Public Futures: Local Knowledge, Cultural Sustainability, and Anticipatory Governance—A Case of the “Futures City Museum Project” * Journal of Futures Studies",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "luckhurst-2026-uses-science-fiction-contemporary",
+   "title": "On the Uses of Science Fiction in Contemporary Art as the Planet Burns Down",
+   "year": 2026,
+   "authors": "Roger Luckhurst",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "paper",
+   "venue": "Extrapolation 67",
+   "source_url": "",
+   "idea_en": "Explains why contemporary art has turned to science fiction to frame the climate crisis, from Afrofuturism and Gulf futurism to the 2024 Paris exhibition Arabofuture.",
+   "idea_zh": "解释当代艺术为何转向科幻来把握气候危机，从非洲未来主义、海湾未来主义一直谈到 2024 年巴黎的 Arabofuture 展。",
+   "also": [
+    "futurisms"
+   ],
+   "lenses": [
+    "ecology"
+   ],
+   "paper": {
+    "doi": "10.3828/extr.2026.10",
+    "arxiv": "",
+    "venue": "Extrapolation 67",
+    "title": "On the Uses of Science Fiction in Contemporary Art as the Planet Burns Down",
+    "url": "https://doi.org/10.3828/extr.2026.10"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-26",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "lubek-2026-growing-up-with-magnetrine",
+   "title": "Growing Up with Magnetrine Ships and Cooling Towers: Visualizing the Capitalocene in Simon Stålenhag's Tales from the Loop and Things from the Flood",
+   "year": 2026,
+   "authors": "Tom Lubek",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "paper",
+   "venue": "Extrapolation 67",
+   "source_url": "",
+   "idea_en": "Reads Simon Stålenhag's painted alternative Sweden as a picture of capitalism remaking nature, and doubts that techno-utopian nostalgia can lead to fairer futures.",
+   "idea_zh": "把西蒙·斯塔伦哈格笔下的另一个瑞典读作资本主义重塑自然的图景，并质疑技术乌托邦式的怀旧能否通向更公正的未来。",
+   "also": [
+    "screen"
+   ],
+   "lenses": [
+    "ecology"
+   ],
+   "paper": {
+    "doi": "10.3828/extr.2026.14",
+    "arxiv": "",
+    "venue": "Extrapolation 67",
+    "title": "Growing Up with Magnetrine Ships and Cooling Towers: Visualizing the Capitalocene in Simon Stålenhag's Tales from the Loop and Things from the Flood",
+    "url": "https://doi.org/10.3828/extr.2026.14"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-26",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "sussi-2026-countervisualizing-science-fiction-dispossession",
+   "title": "Countervisualizing Science Fiction and Dispossession in Contemporary Puerto Rican Art",
+   "year": 2026,
+   "authors": "Joseph M. Sussi",
+   "field": "futurisms",
+   "sub": "global",
+   "kind": "paper",
+   "venue": "Extrapolation 67",
+   "source_url": "",
+   "idea_en": "Shows Puerto Rican artists turning science fiction's own images against it, to expose how the islands were used as a site of colonial experiment.",
+   "idea_zh": "呈现波多黎各艺术家如何反用科幻影像，揭示这片群岛曾被当作殖民实验场的历史。",
+   "also": [
+    "sfstudies"
+   ],
+   "lenses": [
+    "decolonial",
+    "ecology"
+   ],
+   "paper": {
+    "doi": "10.3828/extr.2026.12",
+    "arxiv": "",
+    "venue": "Extrapolation 67",
+    "title": "Countervisualizing Science Fiction and Dispossession in Contemporary Puerto Rican Art",
+    "url": "https://doi.org/10.3828/extr.2026.12"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-26",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "klarskov-2026-future-is-always-vulnerable",
+   "title": "“The Future Is Always Vulnerable and Unused”: Ecological and Social Futures in Agnes Denes's Pyramid Series and Large-Scale Environmental Works",
+   "year": 2026,
+   "authors": "Aurea Klarskov",
+   "field": "planetary",
+   "sub": "deeptime",
+   "kind": "paper",
+   "venue": "Extrapolation 67",
+   "source_url": "",
+   "idea_en": "Follows Agnes Denes from rigid pyramids to open systems, and reads forests planted to grow for centuries, such as Tree Mountain, as a feminist utopian strategy.",
+   "idea_zh": "梳理艾格尼丝·丹尼斯从僵硬金字塔走向开放系统的过程，把 Tree Mountain 等以数百年计的造林作品读作女性主义乌托邦策略。",
+   "also": [
+    "utopia"
+   ],
+   "lenses": [
+    "feminist",
+    "ecology"
+   ],
+   "paper": {
+    "doi": "10.3828/extr.2026.11",
+    "arxiv": "",
+    "venue": "Extrapolation 67",
+    "title": "“The Future Is Always Vulnerable and Unused”: Ecological and Social Futures in Agnes Denes's Pyramid Series and Large-Scale Environmental Works",
+    "url": "https://doi.org/10.3828/extr.2026.11"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-26",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "harrison-2026-end-everything",
+   "title": "The End of Everything",
+   "year": 2026,
+   "authors": "M. John Harrison",
+   "field": "sflit",
+   "sub": "contemporary",
+   "kind": "fiction",
+   "venue": "Serpent's Tail",
+   "source_url": "https://openlibrary.org/works/OL45793279W",
+   "idea_en": "In a near-future England disrupted by unexplained alien columns, a beachcomber sells the artefacts they shed; winner of the 2026 Booker Prize.",
+   "idea_zh": "近未来的英格兰被来历不明的外星巨柱扰乱，一名拾荒者靠贩卖它们留下的器物为生；获 2026 年布克奖。",
+   "also": [
+    "utopia"
+   ],
+   "status": "other",
+   "date": "2026",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/15771528-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of The End of Everything (2026)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL45793279W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-26"
+  },
+  {
+   "id": "tchaikovsky-2026-children-strife",
+   "title": "Children of Strife",
+   "year": 2026,
+   "authors": "Adrian Tchaikovsky",
+   "field": "sflit",
+   "sub": "contemporary",
+   "kind": "fiction",
+   "venue": "Tor",
+   "source_url": "https://www.panmacmillan.com/authors/adrian-tchaikovsky/children-of-strife/9781035057801",
+   "idea_en": "Fourth Children of Time novel: a human scientist, a mantis-shrimp captain and a ship's AI search a planet that a rogue terraforming team remade millennia ago.",
+   "idea_zh": "《时间之子》系列第四部：一位人类科学家、一位螳螂虾船长和飞船 AI，在数千年前被一支失控的地球化团队改造过的行星上搜寻同伴。",
+   "lenses": [
+    "space",
+    "bio"
+   ],
+   "status": "other",
+   "date": "2026-03",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/15164053-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Children of Strife (2026)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL44335925W"
+    }
+   ],
+   "verified": "page, openlibrary 2026-12-26"
+  },
+  {
+   "id": "bird-2026-ray-gunn",
+   "title": "Ray Gunn",
+   "year": 2026,
+   "authors": "Brad Bird",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "Skydance Animation / Netflix",
+   "source_url": "https://en.wikipedia.org/wiki/Ray_Gunn",
+   "idea_en": "Brad Bird's animated noir follows the last human private detective through Metropia, a future as the 1930s and 1940s imagined it, where aliens are second-class citizens.",
+   "idea_zh": "布拉德·伯德的动画黑色电影：最后一位人类私家侦探穿行于 1930—40 年代想象中的未来城市 Metropia，外星人在那里是二等公民。",
+   "also": [
+    "futurisms"
+   ],
+   "lenses": [
+    "city"
+   ],
+   "status": "other",
+   "date": "2026-12",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=VL-xjzQFWsY",
+    "credit": "Netflix"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-26"
+  },
+  {
+   "id": "verbinski-2025-good-luck-have-fun",
+   "title": "Good Luck, Have Fun, Don't Die",
+   "year": 2025,
+   "authors": "Gore Verbinski",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "Briarcliff Entertainment",
+   "source_url": "https://en.wikipedia.org/wiki/Good_Luck,_Have_Fun,_Don%27t_Die",
+   "idea_en": "On his 117th attempt, a man from a future destroyed by superintelligence recruits strangers in a Los Angeles diner to install safety protocols before the AI wakes.",
+   "idea_zh": "未来被超级智能摧毁，一名男子第 117 次穿越回来，在洛杉矶一家餐馆招募陌生人，要赶在 AI 觉醒前装上安全协议。",
+   "also": [
+    "ai"
+   ],
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "date": "2025-09",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=Nm4WbapDzDQ",
+    "credit": "Briarcliff Entertainment"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-26"
+  }
+ ],
+ "people": [],
+ "events": [],
+ "concepts": [],
+ "distinctions": [],
+ "models": [],
+ "methods": [],
+ "qualities": [],
+ "meta": {},
+ "leads": [
+  {
+   "title": "Vishalkumar Jani, 'After work, after knowledge: Four scenarios for low- and middle-income countries when machines can think and make', Futures (doi 10.1016/j.futures.2026.103999)",
+   "why": "DOI and title confirmed on Crossref, but no abstract could be read, so no one-line idea was written."
+  },
+  {
+   "title": "Emiliano Guaraldo & Alison Sperling, 'Editorial Introduction: Science Fiction and Ecology in Contemporary Art', Extrapolation 67 (doi 10.3828/extr.2026.9)",
+   "why": "Confirmed on Crossref; no abstract. Four articles of the special issue are entered."
+  },
+  {
+   "title": "陈楸帆《刹海》; 王诺诺《脑洞问答机：关于人类未来的20种想象》 (Galaxy Award, best original book, 2026)",
+   "why": "Seen only in news reports of the 37th Galaxy Awards; publisher, year and premise not yet checked."
+  },
+  {
+   "title": "arXiv, 12-26 December 2026: speculative design, design fiction, science fiction",
+   "why": "The arXiv API refused requests (HTTP 429) during the refresh of 26 Dec 2026 and only a web search was possible; search this window next time."
+  }
+ ],
+ "dropped": []
+}

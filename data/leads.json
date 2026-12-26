@@ -285,13 +285,8 @@
   "batch": "latest_2026_12"
  },
  {
-  "title": "Atlantic Council, Global Foresight 2036 (April 2026)",
-  "why": "The report page did not load for an automated request; add to institutions/security once the page is checked by hand.",
-  "batch": "latest_2026_12"
- },
- {
-  "title": "Disclosure Day (Steven Spielberg, 2026) and Good Luck, Have Fun, Don't Die (Gore Verbinski, 2025)",
-  "why": "Both confirmed on Wikipedia; left out of this batch as less central to futures than the four screen works entered.",
+  "title": "Disclosure Day (Steven Spielberg, 2026)",
+  "why": "Confirmed on Wikipedia; left out of this batch as less central to futures than the four screen works entered.",
   "batch": "latest_2026_12"
  },
  {
@@ -303,6 +298,26 @@
   "title": "Neuromancer (Apple TV series)",
   "why": "Wikipedia gives the premiere as 22 January 2027; add after release.",
   "batch": "latest_2026_12"
+ },
+ {
+  "title": "Vishalkumar Jani, 'After work, after knowledge: Four scenarios for low- and middle-income countries when machines can think and make', Futures (doi 10.1016/j.futures.2026.103999)",
+  "why": "DOI and title confirmed on Crossref, but no abstract could be read, so no one-line idea was written.",
+  "batch": "latest_2026_12b"
+ },
+ {
+  "title": "Emiliano Guaraldo & Alison Sperling, 'Editorial Introduction: Science Fiction and Ecology in Contemporary Art', Extrapolation 67 (doi 10.3828/extr.2026.9)",
+  "why": "Confirmed on Crossref; no abstract. Four articles of the special issue are entered.",
+  "batch": "latest_2026_12b"
+ },
+ {
+  "title": "陈楸帆《刹海》; 王诺诺《脑洞问答机：关于人类未来的20种想象》 (Galaxy Award, best original book, 2026)",
+  "why": "Seen only in news reports of the 37th Galaxy Awards; publisher, year and premise not yet checked.",
+  "batch": "latest_2026_12b"
+ },
+ {
+  "title": "arXiv, 12-26 December 2026: speculative design, design fiction, science fiction",
+  "why": "The arXiv API refused requests (HTTP 429) during the refresh of 26 Dec 2026 and only a web search was possible; search this window next time.",
+  "batch": "latest_2026_12b"
  },
  {
   "title": "George Chaplin, Glenn D. Paige (eds.), Hawaii 2000: Continuing Experiment in Anticipatory Democracy (University Press of Hawaii)",

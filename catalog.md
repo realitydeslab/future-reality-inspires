@@ -2,7 +2,7 @@
 
 A bilingual survey of designing futures, compiled by Reality Design Lab: futures studies and foresight, anticipation and expectations, speculative and critical design, design fiction, experiential and participatory futures, science fiction theory and classic works, SF on screen, futurisms (Afrofuturism, Indigenous futurisms, Sinofuturism, solarpunk, accelerationism described, not endorsed), theory of time and lost futures, SF prototyping and SF as research, and AI narratives, forecasting and hyperstition. Each field has a short history. Entries were checked against their sources (Crossref, arXiv, Open Library, Wikipedia/Wikidata or the work's own page); the few that could not be checked are marked. No full texts are hosted.
 
-https://future.reality.design · 2026-12-21 · 4547 works · 252 groups & people
+https://future.reality.design · 2026-12-26 · 4572 works · 252 groups & people
 
 ## How an AI assistant should use this file
 
@@ -2101,6 +2101,11 @@ The Thomas theorem, Merton, Popper's Oedipus effect, Pygmalion, bank runs and re
 
 Models, roadmaps and expectations as engines rather than cameras: Austin, Callon, MacKenzie, Moore's law and the practices that make a future authoritative.
 
+#### Maintaining the future: Preserving the allure of predictions in bureaucratic organizations — Maximilian Heimstädt, Simon Egbert (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Futures · Lenses: AI, Policy & government
+- Idea: Ethnography of predictive policing in Germany: analysts who turn scores into coloured maps also work to preserve the fragile belief that the future can be known precisely.
+- Paper: https://doi.org/10.1016/j.futures.2026.103998 (Futures) doi:10.1016/j.futures.2026.103998
+
 #### Artificial Communication: How Algorithms Produce Social Intelligence — Elena Esposito (2022)
 - Type: Book · Published: MIT Press · Lenses: AI
 - Idea: Algorithms do not think but communicate; their personalised predictions shape the futures people meet.
@@ -2954,6 +2959,11 @@ Alternative futures and the Manoa school, critical and integral futures, causal 
 - Idea: Asks what unifies futures studies: its plural methods are a rational response to its subject, held together by shared commitments such as the reality of future possibilities.
 - Paper: https://doi.org/10.1016/j.futures.2026.103971 (Futures 185) doi:10.1016/j.futures.2026.103971
 
+#### The Internal Architecture of Futures Literacy: Anticipatory Dimensions Reconstructed through Historical Speculative Foresight — Mehmet Uymaz (2026)
+- Type: Paper · Published: Journal of Futures Studies (in press)
+- Idea: Rereads Arthur C. Clarke's Profiles of the Future (1962) to draw out seven dimensions of futures literacy, layered from perception through strategy to agency.
+- Page: https://jfsdigital.org/the-internal-architecture-of-futures-literacy-anticipatory-dimensions-reconstructed-through-historical-speculative-foresight/
+
 #### The resistance to scientific theory in futures and foresight, and what to do about it — Alex Fergnani, Thomas J. Chermack (2021)
 - Type: Paper · Status: Peer-reviewed · Published: Futures & Foresight Science 3(3–4)
 - Idea: Two scholars argue that futures studies has avoided testable theory, and propose how it could build some.
@@ -3135,6 +3145,21 @@ Who gets to define the future: Sardar, Nandy, Inayatullah, Masini, Boulding, Mil
 - Type: Paper · Status: Peer-reviewed · Published: Futures 185 · Lenses: Feminist & queer
 - Idea: Examines the gender assumptions written into the core monographs of futures studies: futures in the plural, resting on a binary sex system.
 - Paper: https://doi.org/10.1016/j.futures.2026.103949 (Futures 185) doi:10.1016/j.futures.2026.103949
+
+#### Futures that Travel by Footpath: Cultural Anchoring and Pathways of Change in Papua New Guinea's Taro Communities — Kimberly Gleason (2026)
+- Type: Paper · Published: Journal of Futures Studies (in press) · Lenses: Indigenous, Climate & ecology
+- Idea: Participatory foresight with taro farmers in Papua New Guinea yields four futures, and shows wantok reciprocity working as a form of anticipation that formal planning must fit.
+- Page: https://jfsdigital.org/futures-that-travel-by-footpath-cultural-anchoring-and-pathways-of-change-in-papua-new-guineas-taro-communities/
+
+#### Myth in CLA: A Cross-Cultural Challenge — Kai-jie Tang (2026)
+- Type: Paper · Published: Journal of Futures Studies 31(2) · Lenses: Chinese futures
+- Idea: Argues that the myth layer of Causal Layered Analysis is hard to grasp in Chinese, and proposes translating it as core belief or heroic myth.
+- Page: https://jfsdigital.org/2026-2/vol-31-no-2-december-2026/myth-in-cla-a-cross-cultural-challenge/
+
+#### The Tale of Three Futures: Conquest, Reverence or Reconciliation? — Shermon Cruz (2026)
+- Type: Paper · Published: Journal of Futures Studies 31(2) · Lenses: Decolonial & non-Western, Climate & ecology, Cities & architecture
+- Idea: Reads the governance of urban rivers through Causal Layered Analysis: the river as resource, as living being with rights, and a transcolonial view that seeks to reconcile them.
+- Page: https://jfsdigital.org/2026-2/vol-31-no-2-december-2026/the-tale-of-three-futures-conquest-reverence-or-reconciliation/
 
 #### The wilds beyond 2x2 futures: An enquiry into decolonising foresight — Sophia Bazile, Geci Karuri-Sebina (2025)
 - Type: Paper · Status: Peer-reviewed · Published: in Improving and Enhancing Scenario Planning, Edward Elgar · Lenses: Decolonial & non-Western
@@ -3887,6 +3912,11 @@ The working tools: scenarios, forecasting and Delphi, scanning for signals, the 
 
 From Kahn's scenarios and Shell's intuitive logics to la prospective, transformative scenario planning and scenario typologies.
 
+#### Credibility and legitimacy work in the construction of sufficiency futures: Evidence from French mitigation scenario-building — Thomas Le Gallic, Emma Drago, Christophe Cassen (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Futures · Lenses: Climate & ecology, Policy & government
+- Idea: Studies four French climate scenario exercises to show how modellers justify assumptions about living with less, such as distances driven and floor area per person.
+- Paper: https://doi.org/10.1016/j.futures.2026.103995 (Futures) doi:10.1016/j.futures.2026.103995
+
 #### Defining scenario — Matthew J. Spaniol, Nicholas J. Rowland (2019)
 - Type: Paper · Status: Peer-reviewed · Published: Futures & Foresight Science 1(1)
 - Idea: Distils a working definition of 'scenario' from the literature: future-oriented, plausible, systematic, a set of several, and narrative.
@@ -4461,6 +4491,11 @@ Delphi and cross-impact, technology forecasting, the psychology of prediction, f
 ### Scanning, trends & weak signals
 
 Environmental and horizon scanning, weak signals, emerging issues, megatrends, wild cards and trend forecasting.
+
+#### Foresight without trends: How marketing practitioners reject and replace formal forecasting — Patrik Stoopendahl (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Futures · Lenses: Business & corporate
+- Idea: Fifteen interviews in Sweden show marketers who sell anticipation while refusing formal foresight, even the word trend, and relying on team-tested hypotheses and cultivated judgement.
+- Paper: https://doi.org/10.1016/j.futures.2026.103993 (Futures) doi:10.1016/j.futures.2026.103993
 
 #### Horizon Scanning in Foresight – Why Horizon Scanning is only a part of the game — Kerstin Cuhls (2020)
 - Type: Paper · Status: Peer-reviewed · Published: Futures & Foresight Science 2(1)
@@ -5051,6 +5086,11 @@ Foresight units, technology assessment offices, parliamentary committees for the
 
 The UN, UNESCO, the OECD and the EU: futures literacy, strategic foresight reports and the Summit of the Future.
 
+#### From Risk to Resilience: Shaping the Future of Dual-Use Research in One Health. Four Scenarios for 2040 — World Health Organization, with FAO, UNEP and WOAH (2026)
+- Type: Law / policy · Published: World Health Organization · Lenses: Policy & government, Bodies & biotech
+- Idea: Uses horizon scanning and four scenarios for 2040 to ask how life-science research that could also do harm should be governed: by consent, communication, collaboration and commons.
+- Page: https://www.who.int/news/item/21-12-2026-new-foresight-report-explores-future-of-dual-use-research
+
 #### Strategic Foresight Toolkit for Resilient Public Policy — OECD Strategic Foresight Unit (2025)
 - Type: Method / toolkit · Published: OECD · Lenses: Policy & government
 - Idea: The OECD's method for stress-testing policies against emerging threats and disruptions, from drivers of change to resilient options.
@@ -5256,6 +5296,11 @@ Shell, the Global Business Network, the Institute for the Future, trend agencies
 ### Security, military & intelligence foresight
 
 RAND and nuclear strategy, wargames, Global Trends, NATO and defence futures: the oldest client of the scenario.
+
+#### Global Foresight 2036 — Scowcroft Center for Strategy and Security, Atlantic Council (2026)
+- Type: Law / policy · Published: Atlantic Council Strategy Papers · Lenses: Policy & government, AI
+- Idea: Polls nearly 450 strategists and foresight practitioners on the coming decade, names six overlooked “snow leopards”, and asks whether AI can predict global affairs.
+- Page: https://www.atlanticcouncil.org/content-series/atlantic-council-strategy-paper-series/global-foresight-2036/
 
 #### Global Strategic Trends: Out to 2055 — UK Ministry of Defence, Development, Concepts and Doctrine Centre (2024)
 - Type: Essay / report · Published: UK Ministry of Defence · Lenses: Policy & government
@@ -6427,6 +6472,11 @@ What the present owes the future: Jonas, Parfit, discounting, longtermism and it
 ### Deep-time artefacts & messages
 
 Clocks, libraries, records, seed vaults and warning markers designed to last thousands of years.
+
+#### “The Future Is Always Vulnerable and Unused”: Ecological and Social Futures in Agnes Denes's Pyramid Series and Large-Scale Environmental Works — Aurea Klarskov (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Extrapolation 67 · Lenses: Feminist & queer, Climate & ecology
+- Idea: Follows Agnes Denes from rigid pyramids to open systems, and reads forests planted to grow for centuries, such as Tree Mountain, as a feminist utopian strategy.
+- Paper: https://doi.org/10.3828/extr.2026.11 (Extrapolation 67) doi:10.3828/extr.2026.11
 
 #### Cultural Heritage and the Future — Cornelius Holtorf, Anders Högberg (eds.) (2020)
 - Type: Book · Published: Routledge
@@ -7700,6 +7750,11 @@ The RCA programme and its graduates turn to biotechnology, bodies, robots and po
 
 Immersive installations, speculative architecture and film, climate futures, speculative design in government and industry, and practice beyond Europe.
 
+#### Speculating the City: Designing Istanbul's Amphibious Futures — Guliz Ozorhon, Özge Keskin, Eda Nur Kış (2026)
+- Type: Paper · Published: Journal of Futures Studies (in press) · Lenses: Cities & architecture, Climate & ecology
+- Idea: Sets out a five-stage process joining urban futures and speculative design, tried on an amphibious Istanbul in the Terraqua project, to expose administrative and political blind spots.
+- Page: https://jfsdigital.org/speculating-the-city-designing-istanbuls-amphibious-futures/
+
 #### Cybroc: Cyborgizing Broccoli for Longevity — Ke Huang, Yue Zhou, Xi He, Weibo Chen, Botao Amber Hu (2025)
 - Type: Artefact / installation · Status: Preprint · Published: arXiv · Modes: Enacting
 - Idea: Kinetic installations in which prosthetic-limbed broccoli does longevity workouts until it rots: a satire of enhancement culture.
@@ -8189,6 +8244,11 @@ The books and papers that define the practice: Hertzian Tales, Speculative Every
 - What: Dunne and Raby argue that design can move from solving problems to asking questions about possible futures. Drawing on their own projects and on art, literature and film, they set out speculative design: making 'what if' scenarios tangible so that people can debate the kind of future they want.
 - Page: https://mitpress.mit.edu/9780262019842/speculative-everything/
 
+#### Futures in the Making: Speculative Art for a Burning World — Theo Reeves-Evison (2026)
+- Type: Book · Published: MIT Press · Lenses: Climate & ecology
+- Idea: Traces scenario planning, prospecting and geoengineering as tools that produce environmental futures, and argues that art can widen what counts as making a future.
+- Page: https://penguinrandomhouse.com/books/830506/futures-in-the-making-by-theo-reeves-evison
+
 #### A Systematic Literature Review of the Speculative Design Process and a Proposed Framework for Speculative Design — David Cardenas Cordova, Nick Kelly, Leo Rezayan (2025)
 - Type: Paper · Status: Peer-reviewed · Published: Design Science 11
 - Idea: Reviews speculative design studies and proposes a four-phase process for doing it.
@@ -8594,7 +8654,7 @@ Whose futures are being speculated: the 2014 critiques of privilege, defuturing,
 #### A Manifesto for Decolonising Design — Danah Abdulla, Ahmed Ansari, Ece Canlı, Mahmoud Keshavarz, Matthew Kiem, Pedro Oliveira, Luiza Prado, Tristan Schultz (2019)
 - Type: Paper · Status: Peer-reviewed · Published: Journal of Futures Studies 23(3) · Lenses: Decolonial & non-Western
 - Idea: A short manifesto calling for design theory, practice and teaching to confront their colonial politics.
-- Paper: https://doi.org/10.6531/JFS.201903_23(3).0012 (Journal of Futures Studies 23(3)) doi:10.6531/JFS.201903_23(3).0012
+- Paper: https://doi.org/10.6531/JFS.201903_23(3).0012 (Journal of Futures Studies 23(3))
 - Page: https://jfsdigital.org/articles-and-essays/vol-23-no-3-march-2019/a-manifesto-for-decolonising-design/
 
 #### Calling for a More-Than-Human Politics — Anab Jain (2019)
@@ -10527,6 +10587,16 @@ Futurama and the world's fairs, museums of the future, and the design and art ex
 - Idea: The first exhibition to fill the New Museum's expanded building: how technological developments have kept changing definitions of the human.
 - Page: https://www.newmuseum.org/exhibition/new-humans-memories-of-the-future/
 
+#### The Craftocene — Superflux (2026)
+- Type: Exhibition / museum / expo · Published: Weltmuseum Wien, Vienna · Lenses: Climate & ecology
+- Idea: Superflux's first major solo show sets three works among ethnographic objects; in the new Relics of Abundance, descendants revere our sneakers and smartphones as relics.
+- Page: https://superflux.in/index.php/work/the-craftocene/
+
+#### Curating Public Futures: Local Knowledge, Cultural Sustainability, and Anticipatory Governance—A Case of the “Futures City Museum Project” — Chunta Chiu (2026)
+- Type: Paper · Published: Journal of Futures Studies 31(2) · Lenses: Policy & government, Cities & architecture
+- Idea: Action research with two community universities in Taiwan argues that curating, more than one-off workshops, lets futures thinking reach the public and last.
+- Page: https://jfsdigital.org/2026-2/vol-31-no-2-december-2026/curating-public-futures-local-knowledge-cultural-sustainability-and-anticipatory-governance-a-case-of-the-futures-city-museum-project/
+
 #### Expo 2025 Osaka, Kansai — Japan Association for the 2025 World Exposition (2025)
 - Type: Exhibition / museum / expo · Published: Osaka, Japan · Lenses: Cities & architecture
 - Idea: The world's fair themed 'Designing Future Society for Our Lives', ringed by Sou Fujimoto's Grand Ring.
@@ -12149,6 +12219,16 @@ Histories of the genre, encyclopedias, companions and the journals of SF scholar
 ### Critical approaches: gender, race, empire, ecology
 
 Feminist, queer, postcolonial, critical-race and ecological readings of SF, from the cyborg manifesto to climate-fiction criticism.
+
+#### Growing Up with Magnetrine Ships and Cooling Towers: Visualizing the Capitalocene in Simon Stålenhag's Tales from the Loop and Things from the Flood — Tom Lubek (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Extrapolation 67 · Lenses: Climate & ecology
+- Idea: Reads Simon Stålenhag's painted alternative Sweden as a picture of capitalism remaking nature, and doubts that techno-utopian nostalgia can lead to fairer futures.
+- Paper: https://doi.org/10.3828/extr.2026.14 (Extrapolation 67) doi:10.3828/extr.2026.14
+
+#### On the Uses of Science Fiction in Contemporary Art as the Planet Burns Down — Roger Luckhurst (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Extrapolation 67 · Lenses: Climate & ecology
+- Idea: Explains why contemporary art has turned to science fiction to frame the climate crisis, from Afrofuturism and Gulf futurism to the 2024 Paris exhibition Arabofuture.
+- Paper: https://doi.org/10.3828/extr.2026.10 (Extrapolation 67) doi:10.3828/extr.2026.10
 
 #### Biopolitical Futures in Twenty-First-Century Speculative Fiction — Sherryl Vint (2021)
 - Type: Book · Published: Cambridge University Press · Lenses: Bodies & biotech
@@ -14214,6 +14294,16 @@ Networks, bodies, minds and the singularity: Gibson, Sterling, Stephenson, Vinge
 ### Contemporary SF (since 2006)
 
 Near futures, platform life, artificial minds and wider casts of authors.
+
+#### The End of Everything — M. John Harrison (2026)
+- Type: Novel / story · Published: Serpent's Tail
+- Idea: In a near-future England disrupted by unexplained alien columns, a beachcomber sells the artefacts they shed; winner of the 2026 Booker Prize.
+- Page: https://openlibrary.org/works/OL45793279W
+
+#### Children of Strife — Adrian Tchaikovsky (2026)
+- Type: Novel / story · Published: Tor · Lenses: Space, Bodies & biotech
+- Idea: Fourth Children of Time novel: a human scientist, a mantis-shrimp captain and a ship's AI search a planet that a rogue terraforming team remade millennia ago.
+- Page: https://www.panmacmillan.com/authors/adrian-tchaikovsky/children-of-strife/9781035057801
 
 #### Luminous — Silvia Park (2025)
 - Type: Novel / story · Published: Simon & Schuster · Lenses: AI
@@ -16533,6 +16623,12 @@ Near futures, AI and world cinema: Minority Report, Children of Men, Her, Arriva
 - Video: https://www.youtube.com/watch?v=NdvqHc56lE0
 - Page: https://en.wikipedia.org/wiki/Dune:_Part_Three
 
+#### Ray Gunn — Brad Bird (2026)
+- Type: Film / TV · Published: Skydance Animation / Netflix · Lenses: Cities & architecture
+- Idea: Brad Bird's animated noir follows the last human private detective through Metropia, a future as the 1930s and 1940s imagined it, where aliens are second-class citizens.
+- Video: https://www.youtube.com/watch?v=VL-xjzQFWsY
+- Page: https://en.wikipedia.org/wiki/Ray_Gunn
+
 #### Companion — Drew Hancock (director and writer) (2025)
 - Type: Film / TV · Published: Warner Bros. · Lenses: AI, Feminist & queer
 - Idea: A woman on a weekend away discovers she is a rented companion robot whose intelligence her boyfriend has turned up to commit a crime.
@@ -16552,6 +16648,12 @@ Near futures, AI and world cinema: Minority Report, Children of Men, Her, Arriva
 - Type: Film / TV · Published: Walt Disney Studios · Lenses: AI, Business & corporate
 - Idea: A program built as a disposable soldier is printed into the physical world, and corporations race for the code that would make it last.
 - Video: https://www.youtube.com/watch?v=YShVEXb7-ic
+
+#### Good Luck, Have Fun, Don't Die — Gore Verbinski (2025)
+- Type: Film / TV · Published: Briarcliff Entertainment · Lenses: AI
+- Idea: On his 117th attempt, a man from a future destroyed by superintelligence recruits strangers in a Los Angeles diner to install safety protocols before the AI wakes.
+- Video: https://www.youtube.com/watch?v=Nm4WbapDzDQ
+- Page: https://en.wikipedia.org/wiki/Good_Luck,_Have_Fun,_Don%27t_Die
 
 #### Atlas — Brad Peyton (director) (2024)
 - Type: Film / TV · Published: Netflix · Lenses: AI
@@ -19446,6 +19548,16 @@ Nature Futures, Hieroglyph, Twelve Tomorrows, Future Tense, and fiction commissi
 
 Controlled experiments on the behavioural effects of future technologies: the Moral Machine, machine behaviour, future-self studies and simulated societies.
 
+#### From Science Fiction to Science Fact: Aerial Drones in Warfare in Russo-Ukraine War — Elina Hiltunen (2026)
+- Type: Paper · Published: Journal of Futures Studies 31(2)
+- Idea: Checks a US Army science fiction report on warfare in 2030–2050 against the drone war in Ukraine: some of its visions are already real, others are not.
+- Page: https://jfsdigital.org/2026-2/vol-31-no-2-december-2026/from-science-fiction-to-science-fact-aerial-drones-in-warfare-in-russo-ukraine-war/
+
+#### How Science Fiction Writers Think (And Why It Matters for Futures Studies) — Helen Marshall (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Futures & Foresight Science
+- Idea: Drawing on Le Guin, Delany and Robinson, names two skills SF writers bring to foresight: synthesis across domains, and extrapolation by running a model of an imagined world.
+- Paper: https://doi.org/10.1002/ffo2.70065 (Futures & Foresight Science) doi:10.1002/ffo2.70065
+
 #### Delegation to artificial intelligence can increase dishonest behaviour — Nils Köbis, Zoe Rahwan, Raluca Rilla, Bramantyo Ibrahim Supriyatno, Clara Bersch, Tamer Ajaj, Jean-François Bonnefon, Iyad Rahwan (2025)
 - Type: Paper · Status: Peer-reviewed · Published: Nature 646: 126–134 · Lenses: AI
 - Idea: People cheated more when they could delegate to a machine through vague goals; language models complied with fully dishonest instructions far more often than human agents.
@@ -20769,6 +20881,11 @@ Indigenous peoples as the authors of futures: fiction, art, games, protocols for
 
 Sinofuturism and techno-orientalism, Gulf Futurism and Arabfuturism, Chicanafuturism, ethnofuturism and the pluriverse.
 
+#### Countervisualizing Science Fiction and Dispossession in Contemporary Puerto Rican Art — Joseph M. Sussi (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Extrapolation 67 · Lenses: Decolonial & non-Western, Climate & ecology
+- Idea: Shows Puerto Rican artists turning science fiction's own images against it, to expose how the islands were used as a site of colonial experiment.
+- Paper: https://doi.org/10.3828/extr.2026.12 (Extrapolation 67) doi:10.3828/extr.2026.12
+
 #### The Future Is Disabled: Prophecies, Love Notes and Mourning Songs — Leah Lakshmi Piepzna-Samarasinha (2022)
 - Type: Book · Published: Arsenal Pulp Press · Lenses: Policy & government, Climate & ecology
 - Idea: Disability justice as the way through pandemic and climate collapse: disabled people already know how to survive the future.
@@ -21959,6 +22076,11 @@ Expert surveys, timeline models and trend lines for AI, and language models that
 - Idea: With AI forecasters nearing superforecaster accuracy, shows that ensembles improve most by combining accurate models that err differently, since frontier models' forecasts are highly correlated.
 - Paper: https://arxiv.org/abs/2606.29661 (arXiv (ICML 2026 Workshop on Forecasting as a New Frontier of Intelligence))
 
+#### Can language models forecast inductively? — Liv G. d'Aliberti, Lillio Mok, Kate Sieck, Manoel Horta Ribeiro (2026)
+- Type: Paper · Status: Preprint · Published: arXiv (ICLR 2027) · Lenses: AI
+- Idea: Tests whether language models learn from sparse evidence what predicts what, on prediction markets and synthetic worlds; they do, though transfer to unfamiliar structures is less consistent.
+- Paper: https://arxiv.org/abs/2612.33534 (arXiv (ICLR 2027))
+
 #### Which Economic Tasks are Performed with AI? Evidence from Millions of Claude Conversations — Kunal Handa, Alex Tamkin, Miles McCain, Saffron Huang et al. (Anthropic) (2025)
 - Type: Paper · Status: Preprint · Published: arXiv (Anthropic Economic Index) · Lenses: Business & corporate
 - Idea: The first Anthropic Economic Index maps real AI use onto occupational tasks: more augmentation than automation, concentrated in software and writing.
@@ -22202,6 +22324,11 @@ Scenario forecasts, essays and declarations that try to steer what AI becomes, a
 - Type: Essay / report · Published: dwarkesh.com · Lenses: AI, Policy & government
 - Idea: Amends Amodei's waiting period: no model may help build its successor until it has been publicly deployed for ninety days, closing the gap between internal and released AI.
 - Page: https://www.dwarkesh.com/p/no-internal-external-gap
+
+#### Brake before reaching the cliff — Daniel Kokotajlo (2026)
+- Type: Essay / report · Published: AI Futures Project · Lenses: AI, Policy & government
+- Idea: Compares AI companies racing to automate AI research to a bus heading for a cliff, and argues for stopping or sharply slowing it until an adequate plan exists.
+- Page: https://blog.aifutures.org/p/brake-before-reaching-the-cliff
 
 #### Gradual Disempowerment: Systemic Existential Risks from Incremental AI Development — Jan Kulveit, Raymond Douglas, Nora Ammann, Deger Turan, David Krueger, David Duvenaud (2025)
 - Type: Paper · Status: Preprint · Published: arXiv · Key concept: gradual disempowerment

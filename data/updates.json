@@ -1,5 +1,37 @@
 [
  {
+  "date": "2026-12-26",
+  "note_en": "25 works: Daniel Kokotajlo's Brake before reaching the cliff and an ICLR paper on whether language models can forecast; the WHO's four scenarios for dual-use research in 2040 and the Atlantic Council's Global Foresight 2036; December papers from Futures, Futures & Foresight Science, the Journal of Futures Studies and Extrapolation's special issue on SF and ecology in contemporary art; Futures in the Making (MIT Press) and Superflux's The Craftocene; The End of Everything, winner of the 2026 Booker Prize, and Children of Strife; Ray Gunn and Good Luck, Have Fun, Don't Die.",
+  "note_zh": "新增 25 项：Daniel Kokotajlo 的 Brake before reaching the cliff，以及一篇检验语言模型能否做预测的 ICLR 论文；世界卫生组织关于 2040 年两用研究的四个情景，与大西洋理事会的 Global Foresight 2036；Futures、Futures & Foresight Science、Journal of Futures Studies 的 12 月论文，以及 Extrapolation 关于当代艺术中科幻与生态的专号；Futures in the Making（MIT Press）与 Superflux 的 The Craftocene 展；2026 年布克奖得主 The End of Everything 与 Children of Strife；影片 Ray Gunn 与 Good Luck, Have Fun, Don't Die。",
+  "works": [
+   "kokotajlo-2026-brake-before-reaching-cliff",
+   "daliberti-2026-can-language-models-forecast",
+   "who-2026-from-risk-to-resilience",
+   "atlanticcouncil-2026-global-foresight-2036",
+   "heimstadt-2026-maintaining-future-preserving-allure",
+   "stoopendahl-2026-foresight-without-trends-how",
+   "legallic-2026-credibility-legitimacy-work-construction",
+   "marshall-2026-how-science-fiction-writers",
+   "hiltunen-2026-from-science-fiction-science",
+   "tang-2026-myth-cla-cross-cultural",
+   "cruz-2026-tale-three-futures-conquest",
+   "uymaz-2026-internal-architecture-futures-literacy",
+   "gleason-2026-futures-that-travel-by",
+   "reevesevison-2026-futures-making-speculative-art",
+   "ozorhon-2026-speculating-city-designing-istanbul",
+   "superflux-2026-craftocene",
+   "chiu-2026-curating-public-futures-local",
+   "luckhurst-2026-uses-science-fiction-contemporary",
+   "lubek-2026-growing-up-with-magnetrine",
+   "sussi-2026-countervisualizing-science-fiction-dispossession",
+   "klarskov-2026-future-is-always-vulnerable",
+   "harrison-2026-end-everything",
+   "tchaikovsky-2026-children-strife",
+   "bird-2026-ray-gunn",
+   "verbinski-2025-good-luck-have-fun"
+  ]
+ },
+ {
   "date": "2026-12-21",
   "note_en": "Highlights: a new tab of 433 classics in 15 sections, from theories of the future and foresight to speculative design, SF novels and short stories, Chinese SF, film and TV, futurisms, AI and climate futures, and the popular debate. 1,383 more works: 28 Black Mirror episodes and 25 Love, Death & Robots episodes that imagine a future, with 48 more films and series; 200 classic stories of the future, from The Machine Stops to Children of Ruin and Murderbot; 66 works of theory of the future (Bloch, Jonas, Koselleck, Appadurai …) and 58 of the popular debate (Kurzweil, Harari, Wired, Kurzgesagt, AI 2027 …); 102 design works; and some 850 earlier records now checked and published.",
   "note_zh": "精选：新增一个标签页，分 15 个分区收录 433 部经典，从关于未来的理论与前瞻，到思辨设计、科幻长篇与短篇、中国科幻、电影与剧集、各种未来主义、人工智能与气候的未来，以及大众讨论。作品新增 1,383 项：《黑镜》中想象未来的 28 集与《爱，死亡和机器人》中的 25 集，另有 48 部电影与剧集；从《机器休止》到《时间之子》续作与《杀手机器人日记》的 200 部经典未来故事；66 部关于未来的理论（布洛赫、约纳斯、科泽勒克、阿帕杜莱……）与 58 部大众讨论之作（库兹韦尔、赫拉利、《连线》、Kurzgesagt、《AI 2027》……）；102 项设计作品；以及约 850 条此前已写好、现已核验发布的记录。"

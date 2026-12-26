@@ -113,10 +113,8 @@ WORKS = [
 LEADS = [
  {"title": "Taejun (David) Lee, 'Rethinking anticipation in the age of generative AI: Toward a theory of hybrid anticipation', Futures 185 (doi 10.1016/j.futures.2026.103958)",
   "why": "DOI and title confirmed on Crossref, but no abstract could be read (publisher page refuses automated requests), so no one-line idea was written."},
- {"title": "Atlantic Council, Global Foresight 2036 (April 2026)",
-  "why": "The report page did not load for an automated request; add to institutions/security once the page is checked by hand."},
- {"title": "Disclosure Day (Steven Spielberg, 2026) and Good Luck, Have Fun, Don't Die (Gore Verbinski, 2025)",
-  "why": "Both confirmed on Wikipedia; left out of this batch as less central to futures than the four screen works entered."},
+ {"title": "Disclosure Day (Steven Spielberg, 2026)",
+  "why": "Confirmed on Wikipedia; left out of this batch as less central to futures than the four screen works entered."},
  {"title": "UNEP, Emissions Gap Report 2026: The Point of Return (21 Oct 2026); EU Strategic Foresight Report 2026; International AI Safety Report 2026",
   "why": "Yearly editions of series that already have one entry each (planetary/climate, institutions/international, ai/singularity); not entered again."},
  {"title": "Neuromancer (Apple TV series)",
