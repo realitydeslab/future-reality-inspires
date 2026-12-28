@@ -1,0 +1,515 @@
+{
+ "batch": "latest_2026_12c",
+ "works": [
+  {
+   "id": "vallejosromero-2026-using-future-present-green",
+   "title": "Using the future in the present. Green hydrogen, promise and territorial acceptability in Magallanes, Chile",
+   "year": 2026,
+   "authors": "Arturo Vallejos-Romero",
+   "field": "theory",
+   "sub": "expectations",
+   "kind": "paper",
+   "venue": "Futures",
+   "source_url": "",
+   "idea_en": "Interviews in southern Chile show green hydrogen at work before it is built: promoters use its future to justify action now, while memories of extraction narrow that future.",
+   "idea_zh": "智利南部的访谈显示，绿氢尚未建成就已起作用：推动者借它的未来为当下行动辩护，而当地对资源开采的记忆又收窄了这一未来。",
+   "also": [
+    "planetary"
+   ],
+   "lenses": [
+    "ecology",
+    "policy"
+   ],
+   "paper": {
+    "doi": "10.1016/j.futures.2026.103992",
+    "arxiv": "",
+    "venue": "Futures",
+    "title": "Using the future in the present. Green hydrogen, promise and territorial acceptability in Magallanes, Chile",
+    "url": "https://doi.org/10.1016/j.futures.2026.103992"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-27",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "keys-2026-counterintuitive-climate-futures-participatory",
+   "title": "Counterintuitive climate futures: a participatory method for exploring societal responses when mitigation and climate impacts diverge",
+   "year": 2026,
+   "authors": "Patrick W. Keys, Manjana Milkoreit, Michele-Lee Moore, et al.",
+   "field": "planetary",
+   "sub": "climate",
+   "kind": "paper",
+   "venue": "Environmental Research: Climate",
+   "source_url": "",
+   "idea_en": "Workshops write eleven scenarios for futures that break the usual logic: little mitigation with mild impacts, or strong mitigation with severe ones, and ask how societies respond.",
+   "idea_zh": "工作坊写出十一个打破常规逻辑的情景：减排很少而影响轻微，或大力减排却影响严重，并追问社会将如何应对。",
+   "also": [
+    "methods"
+   ],
+   "lenses": [
+    "ecology"
+   ],
+   "paper": {
+    "doi": "10.1088/2752-5295/aed246",
+    "arxiv": "",
+    "venue": "Environmental Research: Climate",
+    "title": "Counterintuitive climate futures: a participatory method for exploring societal responses when mitigation and climate impacts diverge",
+    "url": "https://doi.org/10.1088/2752-5295/aed246"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-27",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "correiadebarros-2026-participatory-speculative-design",
+   "title": "Participatory Speculative Design to Enter Unfamiliar Worlds of Policymaking and Possible Futures of Work in Manufacturing",
+   "year": 2026,
+   "authors": "Ana Correia de Barros, Inês Silva, Mariana Pereira, et al.",
+   "field": "speculative",
+   "sub": "after",
+   "kind": "paper",
+   "venue": "Interaction Design & Architecture(s) Journal 70",
+   "source_url": "",
+   "idea_en": "A long-term study with factory workers in Portugal uses speculative design workshops to bring them into debates on policy and on the technologies that may change their work.",
+   "idea_zh": "在葡萄牙与制造业工人开展的长期研究：以思辨设计工作坊，让工人参与政策以及将改变其工作的技术的讨论。",
+   "also": [
+    "methods"
+   ],
+   "lenses": [
+    "policy",
+    "hci"
+   ],
+   "paper": {
+    "doi": "10.55612/s-5002-070-005",
+    "arxiv": "",
+    "venue": "Interaction Design & Architecture(s) Journal 70",
+    "title": "Participatory Speculative Design to Enter Unfamiliar Worlds of Policymaking and Possible Futures of Work in Manufacturing",
+    "url": "https://doi.org/10.55612/s-5002-070-005"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-27",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "sardar-2026-introduction-islamic-futures",
+   "title": "Introduction to Islamic Futures",
+   "year": 2026,
+   "authors": "Ziauddin Sardar, Mirza Sarajkić",
+   "field": "futures",
+   "sub": "global",
+   "kind": "book",
+   "venue": "International Institute of Islamic Thought / Centre for Postnormal Policy and Futures Studies",
+   "source_url": "https://ziauddinsardar.com/books/introduction-islamic-futures",
+   "idea_en": "Defines Islamic futures as a field, sets its conceptual boundaries, and argues for its importance in navigating uncertain times.",
+   "idea_zh": "把“伊斯兰未来研究”界定为一个领域，划定其概念边界，并论证它对应对不确定时代的重要性。",
+   "lenses": [
+    "decolonial"
+   ],
+   "status": "other",
+   "isbn": "9798891934160",
+   "date": "2026",
+   "images": [],
+   "verified": "page(bot-wall) 2026-12-27",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "thon-2026-ai-characters-collective-imaginaries",
+   "title": "AI characters and collective imaginaries",
+   "year": 2026,
+   "authors": "Jan-Noël Thon, Lukas Roland Wilde",
+   "field": "ai",
+   "sub": "narratives",
+   "kind": "paper",
+   "venue": "MediArXiv",
+   "source_url": "",
+   "idea_en": "Argues that film, television, comics and games almost always turn artificial intelligences into characters, and that these characters shape what people think generative AI is and should be.",
+   "idea_zh": "指出影视、漫画与游戏几乎总把人工智能写成角色，而这些角色又影响人们如何理解生成式 AI 是什么、应当是什么。",
+   "also": [
+    "screen"
+   ],
+   "lenses": [
+    "ai"
+   ],
+   "paper": {
+    "doi": "10.33767/osf.io/nk4uy",
+    "arxiv": "",
+    "venue": "MediArXiv",
+    "title": "AI characters and collective imaginaries",
+    "url": "https://doi.org/10.33767/osf.io/nk4uy"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-27",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "brand-2026-speculative-petroleum-ecologies",
+   "title": "Speculative Petroleum Ecologies",
+   "year": 2026,
+   "authors": "Carina Brand",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "paper",
+   "venue": "Extrapolation 67",
+   "source_url": "",
+   "idea_en": "Reads the art of Tala Madani and Jala Wahid through Reza Negarestani's Cyclonopedia, and answers its masculine view of oil by linking petroleum to the reproductive body.",
+   "idea_zh": "借 Cyclonopedia 解读 Tala Madani 与 Jala Wahid 的艺术，并把石油与生育的身体相连，批评其男性化视角。",
+   "also": [
+    "hyperstition"
+   ],
+   "lenses": [
+    "feminist",
+    "ecology"
+   ],
+   "paper": {
+    "doi": "10.3828/extr.2026.15",
+    "arxiv": "",
+    "venue": "Extrapolation 67",
+    "title": "Speculative Petroleum Ecologies",
+    "url": "https://doi.org/10.3828/extr.2026.15"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-27",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "fontana-2026-theirstory-virtual-reality",
+   "title": "“Theirstory” in Virtual Reality",
+   "year": 2026,
+   "authors": "Margherita Fontana",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "paper",
+   "venue": "Extrapolation 67",
+   "source_url": "",
+   "idea_en": "Studies Corinne Mazzoli's The Gossips' Chronicles (2024), live performance joined with VR, as feminist and transfeminist science fiction that retells history through queer paths.",
+   "idea_zh": "把 Corinne Mazzoli 融合现场表演与 VR 的作品（2024）读作女性主义科幻：以酷儿路径重述历史。",
+   "also": [
+    "experiential"
+   ],
+   "lenses": [
+    "feminist"
+   ],
+   "paper": {
+    "doi": "10.3828/extr.2026.13",
+    "arxiv": "",
+    "venue": "Extrapolation 67",
+    "title": "“Theirstory” in Virtual Reality",
+    "url": "https://doi.org/10.3828/extr.2026.13"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-27",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "muller-2026-monuments-future",
+   "title": "Monuments for the Future",
+   "year": 2026,
+   "authors": "Nat Muller",
+   "field": "futurisms",
+   "sub": "global",
+   "kind": "paper",
+   "venue": "Extrapolation 67",
+   "source_url": "",
+   "idea_en": "Interview with artist Monira Al Qadiri on oil as cursed and magical substance and as research method, from Kuwait's pearl-diving past to environmental collapse.",
+   "idea_zh": "与艺术家 Monira Al Qadiri 的访谈：石油既是被诅咒的魔力之物，也是一种研究方法，从科威特的采珠往昔谈到环境崩溃。",
+   "also": [
+    "sfstudies"
+   ],
+   "lenses": [
+    "decolonial",
+    "ecology"
+   ],
+   "paper": {
+    "doi": "10.3828/extr.2026.16",
+    "arxiv": "",
+    "venue": "Extrapolation 67",
+    "title": "Monuments for the Future",
+    "url": "https://doi.org/10.3828/extr.2026.16"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-27",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "diken-2026-pluribus-as-realized-utopia",
+   "title": "Pluribus as Realized Utopia",
+   "year": 2026,
+   "authors": "Bülent Diken, Gülçin Çaktuğ Kurt",
+   "field": "utopia",
+   "sub": "studies",
+   "kind": "paper",
+   "venue": "Sociology Lens",
+   "source_url": "",
+   "idea_en": "Reads Vince Gilligan's series as a utopia already achieved, happy, peaceful and united, where ethics and politics become redundant and flattery and flattened values take over.",
+   "idea_zh": "把文斯·吉利根的剧集读作已经实现的乌托邦：幸福、和平、统一，伦理与政治因此多余，剩下的是奉承与价值的扁平化。",
+   "also": [
+    "screen"
+   ],
+   "paper": {
+    "doi": "10.1111/johs.70107",
+    "arxiv": "",
+    "venue": "Sociology Lens",
+    "title": "Pluribus as Realized Utopia",
+    "url": "https://doi.org/10.1111/johs.70107"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-27",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "aqeeli-2026-origin-future-climate-fiction",
+   "title": "The Origin and Future of Climate Fiction: From Narratives of Inevitability to Modes of Engagement",
+   "year": 2026,
+   "authors": "Ammar Aqeeli",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "paper",
+   "venue": "Ars Aeterna 18(2)",
+   "source_url": "",
+   "idea_en": "Argues that climate fiction works best when the warnings of extrapolative realism, which can leave readers passive, are joined to the open visions of critical utopia.",
+   "idea_zh": "主张气候小说应把推演式现实主义的警告（容易令读者消极）与批判性乌托邦的开放愿景结合起来，才最有力量。",
+   "also": [
+    "utopia"
+   ],
+   "lenses": [
+    "ecology"
+   ],
+   "paper": {
+    "doi": "10.17846/aa-2026-18-2-57-77",
+    "arxiv": "",
+    "venue": "Ars Aeterna 18(2)",
+    "title": "The Origin and Future of Climate Fiction: From Narratives of Inevitability to Modes of Engagement",
+    "url": "https://doi.org/10.17846/aa-2026-18-2-57-77"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-27",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "isaev-2026-geographical-images-antarctica-soviet",
+   "title": "Geographical images of Antarctica in Soviet science fiction",
+   "year": 2026,
+   "authors": "Ilya Isaev",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "paper",
+   "venue": "InterCarto. InterGIS 32",
+   "source_url": "",
+   "idea_en": "Finds some three dozen Soviet SF works set in or mentioning Antarctica, most from 1957 to 1965, and maps the places where they put mines, settlements and alien encounters.",
+   "idea_zh": "找出约三十余部以南极为背景或提及南极的苏联科幻，多写于 1957—1965 年，并把其中的资源、定居点与外星相遇之地绘成地图。",
+   "paper": {
+    "doi": "10.35595/2414-9179-2026-4-32-92-102",
+    "arxiv": "",
+    "venue": "InterCarto. InterGIS 32",
+    "title": "Geographical images of Antarctica in Soviet science fiction",
+    "url": "https://doi.org/10.35595/2414-9179-2026-4-32-92-102"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-27",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "chen-2025-chahai",
+   "title": "刹海",
+   "year": 2025,
+   "authors": "陈楸帆 (Chen Qiufan)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "花城出版社",
+   "source_url": "https://www.chinawriter.com.cn/n1/2025/1127/c405064-40612886.html",
+   "idea_en": "On a zero-emission artificial island hosting a decisive climate summit, tycoons, activists, displaced islanders and a girl from coastal China collide; Galaxy and Chinese Nebula awards, 2026.",
+   "idea_zh": "一座零排放人工岛上将召开决定人类命运的环境大会，资本巨头、环保者、流离的原住民与来自南方沿海的少女在此交汇；2026 年获银河奖与华语科幻星云奖。",
+   "lenses": [
+    "chinese",
+    "ecology",
+    "ai"
+   ],
+   "status": "other",
+   "isbn": "9787574906112",
+   "date": "2025-09",
+   "images": [],
+   "verified": "page 2026-12-27",
+   "_check": {
+    "page_title": "《刹海》--书汇--中国作家网",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "mandel-2026-exit-party",
+   "title": "Exit Party",
+   "year": 2026,
+   "authors": "Emily St. John Mandel",
+   "field": "sflit",
+   "sub": "contemporary",
+   "kind": "fiction",
+   "venue": "Alfred A. Knopf",
+   "source_url": "https://openlibrary.org/works/OL46028544W",
+   "idea_en": "In 2031 a coup and civil war have broken the United States into republics and militia lands; in an alternate reality the country survives as an oppressive one-party state.",
+   "idea_zh": "2031 年，政变与内战使美国分裂为多个共和国和民兵割据地；而在另一重现实里，它仍是一个压迫性的一党制国家。",
+   "also": [
+    "utopia"
+   ],
+   "status": "other",
+   "date": "2026-09",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/15259341-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Exit Party (2026)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL46028544W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-27"
+  },
+  {
+   "id": "waititi-2026-klara-sun",
+   "title": "Klara and the Sun",
+   "year": 2026,
+   "authors": "Taika Waititi",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "Columbia Pictures",
+   "source_url": "https://en.wikipedia.org/wiki/Klara_and_the_Sun_(film)",
+   "idea_en": "Film of Kazuo Ishiguro's novel: in a world where children's intelligence is enhanced by gene therapy, an android companion believes the Sun can heal the sick girl she was bought for.",
+   "idea_zh": "改编自石黑一雄的小说：在以基因疗法增强儿童智力的世界里，陪伴机器人克拉拉相信太阳能治好她所陪伴的患病女孩。",
+   "also": [
+    "ai"
+   ],
+   "lenses": [
+    "ai",
+    "bio"
+   ],
+   "status": "other",
+   "date": "2026-10",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=wixzainceAE",
+    "credit": "Sony Pictures Entertainment"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-27"
+  },
+  {
+   "id": "bekmambetov-2026-mercy",
+   "title": "Mercy",
+   "year": 2026,
+   "authors": "Timur Bekmambetov",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "Amazon MGM Studios",
+   "source_url": "https://en.wikipedia.org/wiki/Mercy_(2026_film)",
+   "idea_en": "A detective accused of killing his wife has 90 minutes to prove his innocence to an artificial intelligence that acts as judge, or be executed.",
+   "idea_zh": "一名警探被控杀妻，必须在 90 分钟内向担任法官的人工智能证明自己清白，否则将被处决。",
+   "also": [
+    "ai"
+   ],
+   "lenses": [
+    "ai",
+    "policy"
+   ],
+   "status": "other",
+   "date": "2026-01",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=dSS4yqd0x6o",
+    "credit": "Amazon MGM Studios"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-27"
+  }
+ ],
+ "people": [],
+ "events": [],
+ "concepts": [],
+ "distinctions": [],
+ "models": [],
+ "methods": [],
+ "qualities": [],
+ "meta": {},
+ "leads": [
+  {
+   "title": "王诺诺《脑洞问答机：关于人类未来的20种想象》 (四川大学出版社; Galaxy Award, best original book, 2026)",
+   "why": "Publisher and premise confirmed on 中国作家网 (from her 2021 column in 科幻世界); publication year not yet found."
+  },
+  {
+   "title": "Futures, December 2026: Hirvilammi et al. (doi 10.1016/j.futures.2026.103996), Kristiansen & Karsten (10.1016/j.futures.2026.103994), Kyere (10.1016/j.futures.2026.103991), Akbar (10.1016/j.futures.2026.104000)",
+   "why": "Confirmed on Crossref, but no abstract could be read, so no one-line idea was written."
+  },
+  {
+   "title": "European Parliament Policy Foresight Unit, four scenarios for the EU in 2040 (Reacting, Sharing, Juggling, Balancing)",
+   "why": "Seen only in press reports of a leaked paper; add when the Parliament publishes it."
+  },
+  {
+   "title": "Song Mingwei, 'Exploring Future Possibilities of Science Fiction in the Age of AI', Journal of Digital Humanities and Science Fiction Studies (doi 10.64058/dhsfs260202efpsf)",
+   "why": "Confirmed on Crossref; abstract not read."
+  }
+ ],
+ "dropped": []
+}

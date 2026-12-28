@@ -5605,8 +5605,10 @@
 "h": 467
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/4/46/SimCity-Indigo.gif": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/33dc8c7272c99773.webp",
+"w": 800,
+"h": 600,
+"c": "#899179"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Ziauddin_Sardar_in_Quito.jpg/1280px-Ziauddin_Sardar_in_Quito.jpg": {
 "src": "assets/img/542e4836bb7ecf16.webp",
@@ -16822,8 +16824,10 @@
 "c": "#8c867f"
 },
 "loc:https://upload.wikimedia.org/wikipedia/en/1/1e/RaftmobileOffice.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too Many Requests (015d12c)"
+"src": "assets/img/0ebffa151637f951.webp",
+"w": 640,
+"h": 480,
+"c": "#71828f"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Malthus_-_Essay_on_the_principle_of_population%2C_1826_-_5884843.tif/lossy-page1-1280px-Malthus_-_Essay_on_the_principle_of_population%2C_1826_-_5884843.tif.jpg": {
 "src": "assets/img/f5dcc4e22cd26683.webp",
@@ -20959,8 +20963,10 @@
 "c": "#8e8e8f"
 },
 "loc:https://upload.wikimedia.org/wikipedia/en/c/c9/Witchcraft%2C_Oracles_and_Magic_Among_the_Azande.png": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too Many Requests (015d12c)"
+"src": "assets/img/503f258193c26e4a.webp",
+"w": 235,
+"h": 424,
+"c": "#a18c67"
 },
 "loc:https://web.archive.org/web/20131215030411im_/http://www.pohflepp.com/sites/default/files/images/blinksandbuttons4_0.jpg": {
 "src": "assets/img/b177ffe177df36a2.webp",
@@ -37969,8 +37975,10 @@
 "error": "ValueError: too small (16, 16)"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/8/86/Communist-manifesto.png": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/180c755f3429d1de.webp",
+"w": 800,
+"h": 1254,
+"c": "#889263"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/The_Skylon_at_the_Festival_of_Britain%2C_1951_BW_Lee_%283%29.jpg/1280px-The_Skylon_at_the_Festival_of_Britain%2C_1951_BW_Lee_%283%29.jpg": {
 "src": "assets/img/a44f893d2bb5741e.webp",
@@ -38001,12 +38009,16 @@
 "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/0/07/Nostradamus_Centuries_1555.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/187b1f2eb4438777.webp",
+"w": 800,
+"h": 1262,
+"c": "#d7d5d3"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/7/76/Tribes_Of_Europa_Title_Text.png": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/80f1eff5f16af847.webp",
+"w": 650,
+"h": 150,
+"c": "#464646"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/3/33/Mosfilm_territory%2C_September_2022.jpeg": {
 "failed": true,
@@ -38025,8 +38037,10 @@
 "c": "#b77143"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/5/52/City_of_God_Manuscript.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/f410a537b5dc05ce.webp",
+"w": 534,
+"h": 760,
+"c": "#aea8a5"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Anton_Vidokle.jpg/1280px-Anton_Vidokle.jpg": {
 "src": "assets/img/1d249f7362e55e25.webp",
@@ -38323,12 +38337,16 @@
 "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/6/62/The_Thing_from_Another_World_promotional_image.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/e97203cc965d0cbd.webp",
+"w": 670,
+"h": 842,
+"c": "#333333"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/1/1a/LlanoDelRio1.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/cdc8a8b1fa2734ff.webp",
+"w": 800,
+"h": 307,
+"c": "#a3937e"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Crystal_Palace_from_the_northeast_from_Dickinson%27s_Comprehensive_Pictures_of_the_Great_Exhibition_of_1851._1854.jpg/1280px-Crystal_Palace_from_the_northeast_from_Dickinson%27s_Comprehensive_Pictures_of_the_Great_Exhibition_of_1851._1854.jpg": {
 "src": "assets/img/7c49fb90f7946831.webp",
@@ -38405,8 +38423,10 @@
 "c": "#94b9c1"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/2/2f/Festival_of_Britain.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/9e8eb823cd5da422.webp",
+"w": 640,
+"h": 438,
+"c": "#b8b8b8"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Orphan_black_0001_uncropped.jpg/1280px-Orphan_black_0001_uncropped.jpg": {
 "src": "assets/img/bbaca0650539454a.webp",
@@ -38427,8 +38447,10 @@
 "c": "#db5a51"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/7/70/How_to_Avoid_a_Climate_Disaster_%28Bill_Gates%29.png": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/d6eeb2c856808b7e.webp",
+"w": 696,
+"h": 1019,
+"c": "#d6ced5"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Rahmenbau_Komplettansicht_documenta6.jpg/1280px-Rahmenbau_Komplettansicht_documenta6.jpg": {
 "src": "assets/img/a5bb5410381a6215.webp",
@@ -38491,8 +38513,10 @@
 "c": "#8b847b"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/a/a1/Snatcher_-_MSX_2_Screen.png": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/fc0ee9b025384337.webp",
+"w": 401,
+"h": 203,
+"c": "#454845"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/2/2f/Eml%C3%A9kek_film_1995_f%C5%91c%C3%ADm.png": {
 "src": "assets/img/414aa0640ed31889.webp",
@@ -38733,8 +38757,10 @@
 "c": "#f2f2f2"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/6/67/The_Atomium_during_civil_twilight_%28DSCF1135%29.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/6ac45bbf1c82bebf.webp",
+"w": 800,
+"h": 1008,
+"c": "#9d9da9"
 },
 "loc:https://web.archive.org/web/20130513051940im_/http://www.kevingrennan.com/wp-content/uploads/2011/06/1A.jpg": {
 "src": "assets/img/0bbae4dd5c495ca9.webp",
@@ -38767,8 +38793,10 @@
 "c": "#8d7273"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/e/e9/Zang_Tumb_Tumb.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/34a4ce72f59dbe94.webp",
+"w": 300,
+"h": 423,
+"c": "#dc874c"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/e/e2/Aliette_de_Bodard_2021-12-29.jpg": {
 "src": "assets/img/4169ad7a274ae123.webp",
@@ -38947,8 +38975,10 @@
 "c": "#6e7266"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/3/3d/Lizzie_Magie_-_My_Betrothed%2C_and_Other_Poems.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/21d67bfb8134f0d5.webp",
+"w": 736,
+"h": 999,
+"c": "#979490"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/8/80/If_195802.jpg": {
 "src": "assets/img/5bc446930d14b3c3.webp",
@@ -38991,12 +39021,16 @@
 "c": "#7c615a"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/3/36/Zigmunt_Bauman_na_20_Forumi_vydavciv%28Cropped%29.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/45704153e792212b.webp",
+"w": 800,
+"h": 1131,
+"c": "#928275"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/3/36/Wassily_Leontief_1973.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/fa1a9c7b1381b99a.webp",
+"w": 693,
+"h": 924,
+"c": "#8b8b8b"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/I_Ching_Song_Dynasty_print.jpg/1280px-I_Ching_Song_Dynasty_print.jpg": {
 "src": "assets/img/f99c291d47d009ae.webp",
@@ -39239,5 +39273,237 @@
 "w": 325,
 "h": 500,
 "c": "#35716d"
+},
+"video:youtube:wixzainceAE": {
+"url": "https://www.youtube.com/watch?v=wixzainceAE",
+"ok": true,
+"platform": "youtube",
+"id": "wixzainceAE",
+"title": "KLARA AND THE SUN – Official Trailer (4K)",
+"author": "Sony Pictures Entertainment",
+"thumbnail": "https://i.ytimg.com/vi/wixzainceAE/hqdefault.jpg"
+},
+"video:youtube:dSS4yqd0x6o": {
+"url": "https://www.youtube.com/watch?v=dSS4yqd0x6o",
+"ok": true,
+"platform": "youtube",
+"id": "dSS4yqd0x6o",
+"title": "Mercy | Official Trailer",
+"author": "Amazon MGM Studios",
+"thumbnail": "https://i.ytimg.com/vi/dSS4yqd0x6o/hqdefault.jpg"
+},
+"doi:10.1016/j.futures.2026.103992": {
+"doi": "10.1016/j.futures.2026.103992",
+"ok": true,
+"type": "doi",
+"title": "Using the future in the present. Green hydrogen, promise and territorial acceptability in Magallanes, Chile",
+"authors": [
+"Arturo Vallejos-Romero"
+],
+"n_authors": 1,
+"year": 2027,
+"venue": "Futures",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.1016/j.futures.2026.103992"
+},
+"doi:10.1088/2752-5295/aed246": {
+"doi": "10.1088/2752-5295/aed246",
+"ok": true,
+"type": "doi",
+"title": "Counterintuitive climate futures: a participatory method for exploring societal responses when mitigation and climate impacts diverge",
+"authors": [
+"Patrick W Keys",
+"Manjana Milkoreit",
+"Michele Lee Moore",
+"Lynn Badia",
+"Rebecca A Bolinger",
+"Clint P Carney",
+"…"
+],
+"n_authors": 9,
+"year": 2026,
+"venue": "Environmental Research: Climate",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.1088/2752-5295/aed246"
+},
+"doi:10.55612/s-5002-070-005": {
+"doi": "10.55612/s-5002-070-005",
+"ok": true,
+"type": "doi",
+"title": "Participatory Speculative Design to Enter Unfamiliar Worlds of Policymaking and Possible Futures of Work in Manufacturing",
+"authors": [
+"Ana Correia de Barros",
+"Inês Silva",
+"Mariana Pereira",
+"Maria Miguel Costa",
+"Martin Kruse",
+"Giovanni Marin",
+"…"
+],
+"n_authors": 9,
+"year": 2026,
+"venue": "Interaction Design &amp; Architecture(s) Journal",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.55612/s-5002-070-005"
+},
+"doi:10.33767/osf.io/nk4uy": {
+"doi": "10.33767/osf.io/nk4uy",
+"ok": true,
+"type": "doi",
+"title": "AI characters and collective imaginaries",
+"authors": [
+"Jan-Noël Thon",
+"Lukas Roland Wilde"
+],
+"n_authors": 2,
+"year": 2026,
+"venue": "",
+"crossref_type": "posted-content",
+"preprint": true,
+"licence": "https://creativecommons.org/licenses/by/4.0/legalcode",
+"is_cc": true,
+"url": "https://doi.org/10.33767/osf.io/nk4uy"
+},
+"doi:10.3828/extr.2026.15": {
+"doi": "10.3828/extr.2026.15",
+"ok": true,
+"type": "doi",
+"title": "Speculative Petroleum Ecologies",
+"authors": [
+"Carina Brand"
+],
+"n_authors": 1,
+"year": 2026,
+"venue": "Extrapolation",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.3828/extr.2026.15"
+},
+"doi:10.3828/extr.2026.13": {
+"doi": "10.3828/extr.2026.13",
+"ok": true,
+"type": "doi",
+"title": "“Theirstory” in Virtual Reality",
+"authors": [
+"Margherita Fontana"
+],
+"n_authors": 1,
+"year": 2026,
+"venue": "Extrapolation",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.3828/extr.2026.13"
+},
+"doi:10.3828/extr.2026.16": {
+"doi": "10.3828/extr.2026.16",
+"ok": true,
+"type": "doi",
+"title": "Monuments for the Future",
+"authors": [
+"Nat Muller"
+],
+"n_authors": 1,
+"year": 2026,
+"venue": "Extrapolation",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.3828/extr.2026.16"
+},
+"doi:10.1111/johs.70107": {
+"doi": "10.1111/johs.70107",
+"ok": true,
+"type": "doi",
+"title": "Pluribus as Realized Utopia",
+"authors": [
+"Bülent Diken",
+"Gülçin Çaktuğ Kurt"
+],
+"n_authors": 2,
+"year": 2026,
+"venue": "Sociology Lens",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.1111/johs.70107"
+},
+"doi:10.17846/aa-2026-18-2-57-77": {
+"doi": "10.17846/aa-2026-18-2-57-77",
+"ok": true,
+"type": "doi",
+"title": "The Origin and Future of Climate Fiction: From Narratives of Inevitability to Modes of Engagement",
+"authors": [
+"Ammar Aqeeli"
+],
+"n_authors": 1,
+"year": 2026,
+"venue": "Ars Aeterna",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.17846/aa-2026-18-2-57-77"
+},
+"doi:10.35595/2414-9179-2026-4-32-92-102": {
+"doi": "10.35595/2414-9179-2026-4-32-92-102",
+"ok": true,
+"type": "doi",
+"title": "Geographical images of Antarctica in Soviet science fiction",
+"authors": [
+"Ilya Isaev"
+],
+"n_authors": 1,
+"year": 2026,
+"venue": "InterCarto InterGIS",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.35595/2414-9179-2026-4-32-92-102"
+},
+"loc:https://i.ytimg.com/vi/dSS4yqd0x6o/maxresdefault.jpg": {
+"src": "assets/img/a253e7f4fb997008.webp",
+"w": 800,
+"h": 450,
+"c": "#a2a09f"
+},
+"loc:https://i.ytimg.com/vi/dSS4yqd0x6o/hqdefault.jpg": {
+"src": "assets/img/baa63b6d47a9239c.webp",
+"w": 480,
+"h": 360,
+"c": "#797878"
+},
+"loc:https://i.ytimg.com/vi/wixzainceAE/hqdefault.jpg": {
+"src": "assets/img/6e69fd60bbaa04c4.webp",
+"w": 480,
+"h": 360,
+"c": "#3e3c38"
+},
+"loc:https://covers.openlibrary.org/b/id/15259341-L.jpg": {
+"src": "assets/img/4268c7c474342a92.webp",
+"w": 309,
+"h": 466,
+"c": "#867e6d"
+},
+"loc:https://i.ytimg.com/vi/wixzainceAE/maxresdefault.jpg": {
+"src": "assets/img/90c724e9bd869438.webp",
+"w": 800,
+"h": 450,
+"c": "#524f4a"
 }
 }

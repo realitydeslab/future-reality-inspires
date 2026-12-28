@@ -2,7 +2,7 @@
 
 一份关于未来设计的双语综述，由 Reality Design Lab 整理：未来学与前瞻、预期与期望、思辨与批判设计、设计虚构、经验性与参与式未来、科幻理论与经典作品、银幕上的科幻、各种未来主义（非洲未来主义、原住民未来主义、中华未来主义、太阳朋克；加速主义仅作描述、不作背书）、关于时间与失落未来的理论、科幻原型与作为研究方法的科幻，以及 AI 叙事、预测与超信。每个领域都有简史。条目均对照来源（Crossref、arXiv、Open Library、维基百科/维基数据或作品自己的页面）核实，少数无法核实的已标明；本站不托管任何全文。
 
-https://future.reality.design · 2026-12-26 · 4572 项 · 252 个团队与人物
+https://future.reality.design · 2026-12-28 · 4587 项 · 252 个团队与人物
 
 ## AI 助手应如何使用这个文件
 
@@ -1286,6 +1286,11 @@ Koselleck 的期待视域、Bloch 的“尚未”、当下的未来与未来的�
 ### 期望、承诺与炒作
 
 期望社会学、经济中的虚构预期、承诺式科学与炒作周期。
+
+#### Using the future in the present. Green hydrogen, promise and territorial acceptability in Magallanes, Chile — Arturo Vallejos-Romero (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Futures · 视角: 气候与生态, 政策与政府
+- 核心想法: 智利南部的访谈显示，绿氢尚未建成就已起作用：推动者借它的未来为当下行动辩护，而当地对资源开采的记忆又收窄了这一未来。
+- 论文: https://doi.org/10.1016/j.futures.2026.103992 (Futures) doi:10.1016/j.futures.2026.103992
 
 #### Predictions without futures — Sun-ha Hong (2022)
 - 类型: 论文 · 状态: 同行评审 · 出处: History and Theory 61(3) · 视角: 人工智能
@@ -3140,6 +3145,11 @@ Polak、de Jouvenel、Berger、Jungk、Kahn、Bell、Gabor、McHale、Toffler、
 ### 去殖民、女性主义与非西方的未来学
 
 谁有权定义未来：Sardar、Nandy、Inayatullah、Masini、Boulding、Milojević、巴里洛切模型，以及亚洲、非洲、拉丁美洲与伊斯兰世界的未来研究。
+
+#### Introduction to Islamic Futures — Ziauddin Sardar, Mirza Sarajkić (2026)
+- 类型: 书 · 出处: International Institute of Islamic Thought / Centre for Postnormal Policy and Futures Studies · 视角: 去殖民与非西方
+- 核心想法: 把“伊斯兰未来研究”界定为一个领域，划定其概念边界，并论证它对应对不确定时代的重要性。
+- 页面: https://ziauddinsardar.com/books/introduction-islamic-futures
 
 #### Plural futures, binary sex system: Gender assumptions in core futures studies monographs — Vangelis Liotzis (2026)
 - 类型: 论文 · 状态: 同行评审 · 出处: Futures 185 · 视角: 女性主义与酷儿
@@ -5766,6 +5776,11 @@ RAND 与核战略、兵棋推演、《全球趋势》、北约与国防未来：
 
 IPCC 排放情景、共享社会经济路径、行星边界与临界点。
 
+#### Counterintuitive climate futures: a participatory method for exploring societal responses when mitigation and climate impacts diverge — Patrick W. Keys, Manjana Milkoreit, Michele-Lee Moore, et al. (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Environmental Research: Climate · 视角: 气候与生态
+- 核心想法: 工作坊写出十一个打破常规逻辑的情景：减排很少而影响轻微，或大力减排却影响严重，并追问社会将如何应对。
+- 论文: https://doi.org/10.1088/2752-5295/aed246 (Environmental Research: Climate) doi:10.1088/2752-5295/aed246
+
 #### Global Tipping Points Report 2025 — Global Systems Institute, University of Exeter, with 160 authors (2025)
 - 类型: 文章与报告 · 出处: University of Exeter · 视角: 气候与生态, 政策与政府
 - 核心想法: 160 位作者评估地球系统的临界点及其治理；指出升温 1.4 °C 时暖水珊瑚礁已在越过临界点，并梳理了正向临界点。
@@ -7749,6 +7764,11 @@ Dunne 与 Raby 在皇家艺术学院提出批判设计；游戏性、反思性�
 ### 2015 年以来的思辨设计
 
 沉浸式装置、思辨建筑与影像、气候未来、政府与产业中的思辨设计，以及欧洲之外的实践。
+
+#### Participatory Speculative Design to Enter Unfamiliar Worlds of Policymaking and Possible Futures of Work in Manufacturing — Ana Correia de Barros, Inês Silva, Mariana Pereira, et al. (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Interaction Design & Architecture(s) Journal 70 · 视角: 政策与政府, 人机交互研究
+- 核心想法: 在葡萄牙与制造业工人开展的长期研究：以思辨设计工作坊，让工人参与政策以及将改变其工作的技术的讨论。
+- 论文: https://doi.org/10.55612/s-5002-070-005 (Interaction Design & Architecture(s) Journal 70) doi:10.55612/s-5002-070-005
 
 #### Speculating the City: Designing Istanbul's Amphibious Futures — Guliz Ozorhon, Özge Keskin, Eda Nur Kış (2026)
 - 类型: 论文 · 出处: Journal of Futures Studies (in press) · 视角: 城市与建筑, 气候与生态
@@ -11695,6 +11715,11 @@ Futurama 与历届世博会、各地的未来博物馆，以及展示未来的�
 
 Mannheim、Bloch、Sargent、Levitas、Moylan、Jameson 与 Wright：乌托邦是什么、做什么、怎么用。
 
+#### Pluribus as Realized Utopia — Bülent Diken, Gülçin Çaktuğ Kurt (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Sociology Lens
+- 核心想法: 把文斯·吉利根的剧集读作已经实现的乌托邦：幸福、和平、统一，伦理与政治因此多余，剩下的是奉承与价值的扁平化。
+- 论文: https://doi.org/10.1111/johs.70107 (Sociology Lens) doi:10.1111/johs.70107
+
 #### An American Utopia: Dual Power and the Universal Army — Fredric Jameson (2016)
 - 类型: 书 · 出处: Verso · 尚未与来源页面核对
 - 核心想法: Jameson 的挑衅性提议：全民兵役可以作为把美国带向社会主义的制度。
@@ -12230,6 +12255,21 @@ Mannheim、Bloch、Sargent、Levitas、Moylan、Jameson 与 Wright：乌托邦�
 - 核心想法: 解释当代艺术为何转向科幻来把握气候危机，从非洲未来主义、海湾未来主义一直谈到 2024 年巴黎的 Arabofuture 展。
 - 论文: https://doi.org/10.3828/extr.2026.10 (Extrapolation 67) doi:10.3828/extr.2026.10
 
+#### Speculative Petroleum Ecologies — Carina Brand (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Extrapolation 67 · 视角: 女性主义与酷儿, 气候与生态
+- 核心想法: 借 Cyclonopedia 解读 Tala Madani 与 Jala Wahid 的艺术，并把石油与生育的身体相连，批评其男性化视角。
+- 论文: https://doi.org/10.3828/extr.2026.15 (Extrapolation 67) doi:10.3828/extr.2026.15
+
+#### The Origin and Future of Climate Fiction: From Narratives of Inevitability to Modes of Engagement — Ammar Aqeeli (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Ars Aeterna 18(2) · 视角: 气候与生态
+- 核心想法: 主张气候小说应把推演式现实主义的警告（容易令读者消极）与批判性乌托邦的开放愿景结合起来，才最有力量。
+- 论文: https://doi.org/10.17846/aa-2026-18-2-57-77 (Ars Aeterna 18(2)) doi:10.17846/aa-2026-18-2-57-77
+
+#### “Theirstory” in Virtual Reality — Margherita Fontana (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Extrapolation 67 · 视角: 女性主义与酷儿
+- 核心想法: 把 Corinne Mazzoli 融合现场表演与 VR 的作品（2024）读作女性主义科幻：以酷儿路径重述历史。
+- 论文: https://doi.org/10.3828/extr.2026.13 (Extrapolation 67) doi:10.3828/extr.2026.13
+
 #### Biopolitical Futures in Twenty-First-Century Speculative Fiction — Sherryl Vint (2021)
 - 类型: 书 · 出处: Cambridge University Press · 视角: 身体与生物技术
 - 核心想法: 近年的科幻如何想象生命政治下的生活：生物经济、移民、克隆与器官市场。
@@ -12407,6 +12447,11 @@ Mannheim、Bloch、Sargent、Levitas、Moylan、Jameson 与 Wright：乌托邦�
 ### 中国与世界科幻研究
 
 关于中文、日文、俄文等英美中心之外的科幻传统的研究。
+
+#### Geographical images of Antarctica in Soviet science fiction — Ilya Isaev (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: InterCarto. InterGIS 32
+- 核心想法: 找出约三十余部以南极为背景或提及南极的苏联科幻，多写于 1957—1965 年，并把其中的资源、定居点与外星相遇之地绘成地图。
+- 论文: https://doi.org/10.35595/2414-9179-2026-4-32-92-102 (InterCarto. InterGIS 32) doi:10.35595/2414-9179-2026-4-32-92-102
 
 #### Fear of Seeing: A Poetics of Chinese Science Fiction — 宋明炜 (Mingwei Song) (2023)
 - 类型: 书 · 出处: Columbia University Press · 视角: 中文世界的未来
@@ -14305,6 +14350,11 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 - 核心想法: 《时间之子》系列第四部：一位人类科学家、一位螳螂虾船长和飞船 AI，在数千年前被一支失控的地球化团队改造过的行星上搜寻同伴。
 - 页面: https://www.panmacmillan.com/authors/adrian-tchaikovsky/children-of-strife/9781035057801
 
+#### Exit Party — Emily St. John Mandel (2026)
+- 类型: 小说 · 出处: Alfred A. Knopf
+- 核心想法: 2031 年，政变与内战使美国分裂为多个共和国和民兵割据地；而在另一重现实里，它仍是一个压迫性的一党制国家。
+- 页面: https://openlibrary.org/works/OL46028544W
+
 #### Luminous — Silvia Park (2025)
 - 类型: 小说 · 出处: Simon & Schuster · 视角: 人工智能
 - 核心想法: 近未来统一后的朝鲜半岛，机器人随处可见，法律上是财产，却被一些人当作家人；故事围绕两人一机三位手足展开。
@@ -14969,6 +15019,11 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 ### 中文科幻
 
 从晚清的未来想象到刘慈欣、韩松、郝景芳、陈楸帆，以及台湾与香港的作家。
+
+#### 刹海 — 陈楸帆 (Chen Qiufan) (2025)
+- 类型: 小说 · 出处: 花城出版社 · 视角: 中文世界的未来, 气候与生态, 人工智能
+- 核心想法: 一座零排放人工岛上将召开决定人类命运的环境大会，资本巨头、环保者、流离的原住民与来自南方沿海的少女在此交汇；2026 年获银河奖与华语科幻星云奖。
+- 页面: https://www.chinawriter.com.cn/n1/2025/1127/c405064-40612886.html
 
 #### The Way Spring Arrives and Other Stories — Yu Chen, Regina Kanyu Wang (eds.) (2022)
 - 类型: 书 · 出处: Tordotcom · 视角: 中文世界的未来, 女性主义与酷儿
@@ -16611,11 +16666,23 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 
 近未来、AI 与世界电影：《少数派报告》《人类之子》《她》《降临》《流浪地球》。
 
+#### Mercy — Timur Bekmambetov (2026)
+- 类型: 电影与剧集 · 出处: Amazon MGM Studios · 视角: 人工智能, 政策与政府
+- 核心想法: 一名警探被控杀妻，必须在 90 分钟内向担任法官的人工智能证明自己清白，否则将被处决。
+- 视频: https://www.youtube.com/watch?v=dSS4yqd0x6o
+- 页面: https://en.wikipedia.org/wiki/Mercy_(2026_film)
+
 #### Project Hail Mary — Phil Lord, Christopher Miller (from Andy Weir) (2026)
 - 类型: 电影与剧集 · 出处: Amazon MGM Studios · 视角: 太空
 - 核心想法: 一位中学教师在星际飞船上独自醒来，不记得自己的任务；改编自 Andy Weir 以科学解题推进的小说，飞船场景以实景搭建拍摄。
 - 视频: https://www.youtube.com/watch?v=m08TxIsFTRI
 - 页面: https://en.wikipedia.org/wiki/Project_Hail_Mary_(film)
+
+#### Klara and the Sun — Taika Waititi (2026)
+- 类型: 电影与剧集 · 出处: Columbia Pictures · 视角: 人工智能, 身体与生物技术
+- 核心想法: 改编自石黑一雄的小说：在以基因疗法增强儿童智力的世界里，陪伴机器人克拉拉相信太阳能治好她所陪伴的患病女孩。
+- 视频: https://www.youtube.com/watch?v=wixzainceAE
+- 页面: https://en.wikipedia.org/wiki/Klara_and_the_Sun_(film)
 
 #### Dune: Part Three — Denis Villeneuve (2026)
 - 类型: 电影与剧集 · 出处: Warner Bros. / Legendary · 视角: 太空
@@ -20886,6 +20953,11 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 - 核心想法: 呈现波多黎各艺术家如何反用科幻影像，揭示这片群岛曾被当作殖民实验场的历史。
 - 论文: https://doi.org/10.3828/extr.2026.12 (Extrapolation 67) doi:10.3828/extr.2026.12
 
+#### Monuments for the Future — Nat Muller (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Extrapolation 67 · 视角: 去殖民与非西方, 气候与生态
+- 核心想法: 与艺术家 Monira Al Qadiri 的访谈：石油既是被诅咒的魔力之物，也是一种研究方法，从科威特的采珠往昔谈到环境崩溃。
+- 论文: https://doi.org/10.3828/extr.2026.16 (Extrapolation 67) doi:10.3828/extr.2026.16
+
 #### The Future Is Disabled: Prophecies, Love Notes and Mourning Songs — Leah Lakshmi Piepzna-Samarasinha (2022)
 - 类型: 书 · 出处: Arsenal Pulp Press · 视角: 政策与政府, 气候与生态
 - 核心想法: 以残障正义穿越疫情与气候崩溃：残障者早已知道如何在未来中幸存。
@@ -21570,6 +21642,11 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 ### AI 叙事与想象
 
 智能机器如何被想象、被许诺、被恐惧，以及为何这些故事重要的研究。
+
+#### AI characters and collective imaginaries — Jan-Noël Thon, Lukas Roland Wilde (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: MediArXiv · 视角: 人工智能
+- 核心想法: 指出影视、漫画与游戏几乎总把人工智能写成角色，而这些角色又影响人们如何理解生成式 AI 是什么、应当是什么。
+- 论文: https://doi.org/10.33767/osf.io/nk4uy (MediArXiv) doi:10.33767/osf.io/nk4uy
 
 #### AI as Normal Technology — Arvind Narayanan, Sayash Kapoor (2025)
 - 类型: 文章与报告 · 出处: Knight First Amendment Institute · 视角: 政策与政府

@@ -310,14 +310,24 @@
   "batch": "latest_2026_12b"
  },
  {
-  "title": "陈楸帆《刹海》; 王诺诺《脑洞问答机：关于人类未来的20种想象》 (Galaxy Award, best original book, 2026)",
-  "why": "Seen only in news reports of the 37th Galaxy Awards; publisher, year and premise not yet checked.",
-  "batch": "latest_2026_12b"
+  "title": "王诺诺《脑洞问答机：关于人类未来的20种想象》 (四川大学出版社; Galaxy Award, best original book, 2026)",
+  "why": "Publisher and premise confirmed on 中国作家网 (from her 2021 column in 科幻世界); publication year not yet found.",
+  "batch": "latest_2026_12c"
  },
  {
-  "title": "arXiv, 12-26 December 2026: speculative design, design fiction, science fiction",
-  "why": "The arXiv API refused requests (HTTP 429) during the refresh of 26 Dec 2026 and only a web search was possible; search this window next time.",
-  "batch": "latest_2026_12b"
+  "title": "Futures, December 2026: Hirvilammi et al. (doi 10.1016/j.futures.2026.103996), Kristiansen & Karsten (10.1016/j.futures.2026.103994), Kyere (10.1016/j.futures.2026.103991), Akbar (10.1016/j.futures.2026.104000)",
+  "why": "Confirmed on Crossref, but no abstract could be read, so no one-line idea was written.",
+  "batch": "latest_2026_12c"
+ },
+ {
+  "title": "European Parliament Policy Foresight Unit, four scenarios for the EU in 2040 (Reacting, Sharing, Juggling, Balancing)",
+  "why": "Seen only in press reports of a leaked paper; add when the Parliament publishes it.",
+  "batch": "latest_2026_12c"
+ },
+ {
+  "title": "Song Mingwei, 'Exploring Future Possibilities of Science Fiction in the Age of AI', Journal of Digital Humanities and Science Fiction Studies (doi 10.64058/dhsfs260202efpsf)",
+  "why": "Confirmed on Crossref; abstract not read.",
+  "batch": "latest_2026_12c"
  },
  {
   "title": "George Chaplin, Glenn D. Paige (eds.), Hawaii 2000: Continuing Experiment in Anticipatory Democracy (University Press of Hawaii)",

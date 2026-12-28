@@ -2,7 +2,7 @@
 
 A bilingual survey of designing futures, compiled by Reality Design Lab: futures studies and foresight, anticipation and expectations, speculative and critical design, design fiction, experiential and participatory futures, science fiction theory and classic works, SF on screen, futurisms (Afrofuturism, Indigenous futurisms, Sinofuturism, solarpunk, accelerationism described, not endorsed), theory of time and lost futures, SF prototyping and SF as research, and AI narratives, forecasting and hyperstition. Each field has a short history. Entries were checked against their sources (Crossref, arXiv, Open Library, Wikipedia/Wikidata or the work's own page); the few that could not be checked are marked. No full texts are hosted.
 
-https://future.reality.design · 2026-12-26 · 4572 works · 252 groups & people
+https://future.reality.design · 2026-12-28 · 4587 works · 252 groups & people
 
 ## How an AI assistant should use this file
 
@@ -1286,6 +1286,11 @@ Anticipatory systems, anticipation studies and futures literacy, and the psychol
 ### Expectations, promises & hype
 
 The sociology of expectations, fictional expectations in the economy, promissory science and the hype cycle.
+
+#### Using the future in the present. Green hydrogen, promise and territorial acceptability in Magallanes, Chile — Arturo Vallejos-Romero (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Futures · Lenses: Climate & ecology, Policy & government
+- Idea: Interviews in southern Chile show green hydrogen at work before it is built: promoters use its future to justify action now, while memories of extraction narrow that future.
+- Paper: https://doi.org/10.1016/j.futures.2026.103992 (Futures) doi:10.1016/j.futures.2026.103992
 
 #### Predictions without futures — Sun-ha Hong (2022)
 - Type: Paper · Status: Peer-reviewed · Published: History and Theory 61(3) · Lenses: AI
@@ -3140,6 +3145,11 @@ Alternative futures and the Manoa school, critical and integral futures, causal 
 ### Decolonial, feminist & non-Western futures studies
 
 Who gets to define the future: Sardar, Nandy, Inayatullah, Masini, Boulding, Milojević, the Bariloche model, and futures work in Asia, Africa, Latin America and the Islamic world.
+
+#### Introduction to Islamic Futures — Ziauddin Sardar, Mirza Sarajkić (2026)
+- Type: Book · Published: International Institute of Islamic Thought / Centre for Postnormal Policy and Futures Studies · Lenses: Decolonial & non-Western
+- Idea: Defines Islamic futures as a field, sets its conceptual boundaries, and argues for its importance in navigating uncertain times.
+- Page: https://ziauddinsardar.com/books/introduction-islamic-futures
 
 #### Plural futures, binary sex system: Gender assumptions in core futures studies monographs — Vangelis Liotzis (2026)
 - Type: Paper · Status: Peer-reviewed · Published: Futures 185 · Lenses: Feminist & queer
@@ -5766,6 +5776,11 @@ World Dynamics, The Limits to Growth and their rivals and critics: the first com
 
 IPCC emissions scenarios, shared socioeconomic pathways, planetary boundaries and tipping points.
 
+#### Counterintuitive climate futures: a participatory method for exploring societal responses when mitigation and climate impacts diverge — Patrick W. Keys, Manjana Milkoreit, Michele-Lee Moore, et al. (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Environmental Research: Climate · Lenses: Climate & ecology
+- Idea: Workshops write eleven scenarios for futures that break the usual logic: little mitigation with mild impacts, or strong mitigation with severe ones, and ask how societies respond.
+- Paper: https://doi.org/10.1088/2752-5295/aed246 (Environmental Research: Climate) doi:10.1088/2752-5295/aed246
+
 #### Global Tipping Points Report 2025 — Global Systems Institute, University of Exeter, with 160 authors (2025)
 - Type: Essay / report · Published: University of Exeter · Lenses: Climate & ecology, Policy & government
 - Idea: 160 authors assess Earth-system tipping points and how to govern them; finds warm-water coral reefs already crossing theirs at 1.4 °C, and maps positive tipping points.
@@ -7749,6 +7764,11 @@ The RCA programme and its graduates turn to biotechnology, bodies, robots and po
 ### Speculative design since 2015
 
 Immersive installations, speculative architecture and film, climate futures, speculative design in government and industry, and practice beyond Europe.
+
+#### Participatory Speculative Design to Enter Unfamiliar Worlds of Policymaking and Possible Futures of Work in Manufacturing — Ana Correia de Barros, Inês Silva, Mariana Pereira, et al. (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Interaction Design & Architecture(s) Journal 70 · Lenses: Policy & government, HCI research
+- Idea: A long-term study with factory workers in Portugal uses speculative design workshops to bring them into debates on policy and on the technologies that may change their work.
+- Paper: https://doi.org/10.55612/s-5002-070-005 (Interaction Design & Architecture(s) Journal 70) doi:10.55612/s-5002-070-005
 
 #### Speculating the City: Designing Istanbul's Amphibious Futures — Guliz Ozorhon, Özge Keskin, Eda Nur Kış (2026)
 - Type: Paper · Published: Journal of Futures Studies (in press) · Lenses: Cities & architecture, Climate & ecology
@@ -11695,6 +11715,11 @@ Phalansteries, garden cities, planned capitals, communes and closed ecologies: a
 
 Mannheim, Bloch, Sargent, Levitas, Moylan, Jameson and Wright: what utopia is, what it does and how to use it.
 
+#### Pluribus as Realized Utopia — Bülent Diken, Gülçin Çaktuğ Kurt (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Sociology Lens
+- Idea: Reads Vince Gilligan's series as a utopia already achieved, happy, peaceful and united, where ethics and politics become redundant and flattery and flattened values take over.
+- Paper: https://doi.org/10.1111/johs.70107 (Sociology Lens) doi:10.1111/johs.70107
+
 #### An American Utopia: Dual Power and the Universal Army — Fredric Jameson (2016)
 - Type: Book · Published: Verso · not yet checked against a source page
 - Idea: Jameson's provocation: universal conscription as the institution that could carry the United States toward socialism.
@@ -12230,6 +12255,21 @@ Feminist, queer, postcolonial, critical-race and ecological readings of SF, from
 - Idea: Explains why contemporary art has turned to science fiction to frame the climate crisis, from Afrofuturism and Gulf futurism to the 2024 Paris exhibition Arabofuture.
 - Paper: https://doi.org/10.3828/extr.2026.10 (Extrapolation 67) doi:10.3828/extr.2026.10
 
+#### Speculative Petroleum Ecologies — Carina Brand (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Extrapolation 67 · Lenses: Feminist & queer, Climate & ecology
+- Idea: Reads the art of Tala Madani and Jala Wahid through Reza Negarestani's Cyclonopedia, and answers its masculine view of oil by linking petroleum to the reproductive body.
+- Paper: https://doi.org/10.3828/extr.2026.15 (Extrapolation 67) doi:10.3828/extr.2026.15
+
+#### The Origin and Future of Climate Fiction: From Narratives of Inevitability to Modes of Engagement — Ammar Aqeeli (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Ars Aeterna 18(2) · Lenses: Climate & ecology
+- Idea: Argues that climate fiction works best when the warnings of extrapolative realism, which can leave readers passive, are joined to the open visions of critical utopia.
+- Paper: https://doi.org/10.17846/aa-2026-18-2-57-77 (Ars Aeterna 18(2)) doi:10.17846/aa-2026-18-2-57-77
+
+#### “Theirstory” in Virtual Reality — Margherita Fontana (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Extrapolation 67 · Lenses: Feminist & queer
+- Idea: Studies Corinne Mazzoli's The Gossips' Chronicles (2024), live performance joined with VR, as feminist and transfeminist science fiction that retells history through queer paths.
+- Paper: https://doi.org/10.3828/extr.2026.13 (Extrapolation 67) doi:10.3828/extr.2026.13
+
 #### Biopolitical Futures in Twenty-First-Century Speculative Fiction — Sherryl Vint (2021)
 - Type: Book · Published: Cambridge University Press · Lenses: Bodies & biotech
 - Idea: How recent SF imagines life under biopolitics: bioeconomy, migration, clones and organ markets.
@@ -12407,6 +12447,11 @@ Feminist, queer, postcolonial, critical-race and ecological readings of SF, from
 ### Chinese & world SF studies
 
 Scholarship on science fiction in Chinese, Japanese, Russian and other traditions outside the Anglo-American centre.
+
+#### Geographical images of Antarctica in Soviet science fiction — Ilya Isaev (2026)
+- Type: Paper · Status: Peer-reviewed · Published: InterCarto. InterGIS 32
+- Idea: Finds some three dozen Soviet SF works set in or mentioning Antarctica, most from 1957 to 1965, and maps the places where they put mines, settlements and alien encounters.
+- Paper: https://doi.org/10.35595/2414-9179-2026-4-32-92-102 (InterCarto. InterGIS 32) doi:10.35595/2414-9179-2026-4-32-92-102
 
 #### Fear of Seeing: A Poetics of Chinese Science Fiction — 宋明炜 (Mingwei Song) (2023)
 - Type: Book · Published: Columbia University Press · Lenses: Chinese futures
@@ -14305,6 +14350,11 @@ Near futures, platform life, artificial minds and wider casts of authors.
 - Idea: Fourth Children of Time novel: a human scientist, a mantis-shrimp captain and a ship's AI search a planet that a rogue terraforming team remade millennia ago.
 - Page: https://www.panmacmillan.com/authors/adrian-tchaikovsky/children-of-strife/9781035057801
 
+#### Exit Party — Emily St. John Mandel (2026)
+- Type: Novel / story · Published: Alfred A. Knopf
+- Idea: In 2031 a coup and civil war have broken the United States into republics and militia lands; in an alternate reality the country survives as an oppressive one-party state.
+- Page: https://openlibrary.org/works/OL46028544W
+
 #### Luminous — Silvia Park (2025)
 - Type: Novel / story · Published: Simon & Schuster · Lenses: AI
 - Idea: Three siblings, two human and one robotic, in a near-future reunified Korea where robots are common and legally property, yet treated by some as family.
@@ -14969,6 +15019,11 @@ Novels of ecological crisis and repair, from The Drowned World to The Ministry f
 ### Chinese-language SF
 
 From late-Qing futures to Liu Cixin, Han Song, Hao Jingfang, Chen Qiufan and writers in Taiwan and Hong Kong.
+
+#### 刹海 — 陈楸帆 (Chen Qiufan) (2025)
+- Type: Novel / story · Published: 花城出版社 · Lenses: Chinese futures, Climate & ecology, AI
+- Idea: On a zero-emission artificial island hosting a decisive climate summit, tycoons, activists, displaced islanders and a girl from coastal China collide; Galaxy and Chinese Nebula awards, 2026.
+- Page: https://www.chinawriter.com.cn/n1/2025/1127/c405064-40612886.html
 
 #### The Way Spring Arrives and Other Stories — Yu Chen, Regina Kanyu Wang (eds.) (2022)
 - Type: Book · Published: Tordotcom · Lenses: Chinese futures, Feminist & queer
@@ -16611,11 +16666,23 @@ Used futures, cyberpunk and simulation: Alien, Blade Runner, Brazil, Gattaca, Th
 
 Near futures, AI and world cinema: Minority Report, Children of Men, Her, Arrival, The Wandering Earth.
 
+#### Mercy — Timur Bekmambetov (2026)
+- Type: Film / TV · Published: Amazon MGM Studios · Lenses: AI, Policy & government
+- Idea: A detective accused of killing his wife has 90 minutes to prove his innocence to an artificial intelligence that acts as judge, or be executed.
+- Video: https://www.youtube.com/watch?v=dSS4yqd0x6o
+- Page: https://en.wikipedia.org/wiki/Mercy_(2026_film)
+
 #### Project Hail Mary — Phil Lord, Christopher Miller (from Andy Weir) (2026)
 - Type: Film / TV · Published: Amazon MGM Studios · Lenses: Space
 - Idea: A schoolteacher wakes alone on a starship with no memory of his mission; Andy Weir's novel of science as problem-solving, filmed largely on practical sets.
 - Video: https://www.youtube.com/watch?v=m08TxIsFTRI
 - Page: https://en.wikipedia.org/wiki/Project_Hail_Mary_(film)
+
+#### Klara and the Sun — Taika Waititi (2026)
+- Type: Film / TV · Published: Columbia Pictures · Lenses: AI, Bodies & biotech
+- Idea: Film of Kazuo Ishiguro's novel: in a world where children's intelligence is enhanced by gene therapy, an android companion believes the Sun can heal the sick girl she was bought for.
+- Video: https://www.youtube.com/watch?v=wixzainceAE
+- Page: https://en.wikipedia.org/wiki/Klara_and_the_Sun_(film)
 
 #### Dune: Part Three — Denis Villeneuve (2026)
 - Type: Film / TV · Published: Warner Bros. / Legendary · Lenses: Space
@@ -20886,6 +20953,11 @@ Sinofuturism and techno-orientalism, Gulf Futurism and Arabfuturism, Chicanafutu
 - Idea: Shows Puerto Rican artists turning science fiction's own images against it, to expose how the islands were used as a site of colonial experiment.
 - Paper: https://doi.org/10.3828/extr.2026.12 (Extrapolation 67) doi:10.3828/extr.2026.12
 
+#### Monuments for the Future — Nat Muller (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Extrapolation 67 · Lenses: Decolonial & non-Western, Climate & ecology
+- Idea: Interview with artist Monira Al Qadiri on oil as cursed and magical substance and as research method, from Kuwait's pearl-diving past to environmental collapse.
+- Paper: https://doi.org/10.3828/extr.2026.16 (Extrapolation 67) doi:10.3828/extr.2026.16
+
 #### The Future Is Disabled: Prophecies, Love Notes and Mourning Songs — Leah Lakshmi Piepzna-Samarasinha (2022)
 - Type: Book · Published: Arsenal Pulp Press · Lenses: Policy & government, Climate & ecology
 - Idea: Disability justice as the way through pandemic and climate collapse: disabled people already know how to survive the future.
@@ -21570,6 +21642,11 @@ The future as told about, forecast for and now generated by artificial intellige
 ### AI narratives & imaginaries
 
 How intelligent machines have been imagined, promised and feared, and research on why those stories matter.
+
+#### AI characters and collective imaginaries — Jan-Noël Thon, Lukas Roland Wilde (2026)
+- Type: Paper · Status: Peer-reviewed · Published: MediArXiv · Lenses: AI
+- Idea: Argues that film, television, comics and games almost always turn artificial intelligences into characters, and that these characters shape what people think generative AI is and should be.
+- Paper: https://doi.org/10.33767/osf.io/nk4uy (MediArXiv) doi:10.33767/osf.io/nk4uy
 
 #### AI as Normal Technology — Arvind Narayanan, Sayash Kapoor (2025)
 - Type: Essay / report · Published: Knight First Amendment Institute · Lenses: Policy & government
