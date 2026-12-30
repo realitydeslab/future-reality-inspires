@@ -310,11 +310,6 @@
   "batch": "latest_2026_12b"
  },
  {
-  "title": "王诺诺《脑洞问答机：关于人类未来的20种想象》 (四川大学出版社; Galaxy Award, best original book, 2026)",
-  "why": "Publisher and premise confirmed on 中国作家网 (from her 2021 column in 科幻世界); publication year not yet found.",
-  "batch": "latest_2026_12c"
- },
- {
   "title": "Futures, December 2026: Hirvilammi et al. (doi 10.1016/j.futures.2026.103996), Kristiansen & Karsten (10.1016/j.futures.2026.103994), Kyere (10.1016/j.futures.2026.103991), Akbar (10.1016/j.futures.2026.104000)",
   "why": "Confirmed on Crossref, but no abstract could be read, so no one-line idea was written.",
   "batch": "latest_2026_12c"
@@ -328,6 +323,21 @@
   "title": "Song Mingwei, 'Exploring Future Possibilities of Science Fiction in the Age of AI', Journal of Digital Humanities and Science Fiction Studies (doi 10.64058/dhsfs260202efpsf)",
   "why": "Confirmed on Crossref; abstract not read.",
   "batch": "latest_2026_12c"
+ },
+ {
+  "title": "Futures, December 2026: Tabouret, 'Reservoirs as environing infrastructures' (doi 10.1016/j.futures.2026.103997)",
+  "why": "Confirmed on Crossref, but no abstract could be read, so no one-line idea was written.",
+  "batch": "latest_2026_12d"
+ },
+ {
+  "title": "Soto-Ferrari & Dobrian, 'Four futures of medical education', Technological Forecasting and Social Change 236 (doi 10.1016/j.techfore.2026.125010)",
+  "why": "Confirmed on Crossref; no abstract could be read.",
+  "batch": "latest_2026_12d"
+ },
+ {
+  "title": "Designing Otherwise: Speculative Futures (TMU, DesignTO, Toronto, 22-31 Jan 2027); Occupy Time (FUTURES, Riga, from 22 Jan 2027)",
+  "why": "Announced exhibitions seen only in search results; add after they open, from the organisers' pages.",
+  "batch": "latest_2026_12d"
  },
  {
   "title": "George Chaplin, Glenn D. Paige (eds.), Hawaii 2000: Continuing Experiment in Anticipatory Democracy (University Press of Hawaii)",

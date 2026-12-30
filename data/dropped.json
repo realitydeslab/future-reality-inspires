@@ -237,12 +237,6 @@
    "error": "ValueError: too small (234, 50)"
   },
   {
-   "id": "platonov-1930-foundation-pit",
-   "what": "image",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/The_Foundation_Pit_1973.jpg",
-   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
-  },
-  {
    "id": "lighthill-1973-artificial-intelligence-general-survey",
    "what": "image",
    "url": "https://www.chilton-computing.org.uk/acl/pngs/hamburger.png",
@@ -650,11 +644,6 @@
    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/SRA_logo.png"
   },
   {
-   "id": "mary-flanagan",
-   "what": "org-image",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Mary_Flanagan_at_work.png"
-  },
-  {
    "id": "joseph-paxton",
    "what": "org-image",
    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Joseph_Paxton_by_Octavius_Oakley%2C_c1850.jpg"
@@ -695,34 +684,14 @@
    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Photo_Paul_Schoemaker_2020.jpg"
   },
   {
-   "id": "haruomi-hosono",
-   "what": "org-image",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/YMOHosono2008%28cropped%29.jpg"
-  },
-  {
    "id": "ken-adam",
    "what": "org-image",
    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Boulevard_der_Stars_2012_Sir_Kenneth_Adam_%28cropped%29_%28cropped%29.jpg"
   },
   {
-   "id": "chi-ta-wei",
-   "what": "org-image",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Chi_ta-wei.jpg"
-  },
-  {
-   "id": "vandana-singh",
-   "what": "org-image",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Vandana_Singh_for_The_British_Library.jpg"
-  },
-  {
    "id": "angelica-gorodischer",
    "what": "org-image",
    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Arcal_Gorodischer.jpg"
-  },
-  {
-   "id": "rita-indiana",
-   "what": "org-image",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Rita_Indiana_Hernadez.JPG"
   },
   {
    "id": "iyad-rahwan",
@@ -743,11 +712,6 @@
    "id": "jens-beckert",
    "what": "org-image",
    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Beckert.jpg"
-  },
-  {
-   "id": "fred-turner",
-   "what": "org-image",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/A_Conversation_with_Fred_Turner_on_Democracy_and_Media_7m24s.jpg"
   },
   {
    "id": "louise-amoore",

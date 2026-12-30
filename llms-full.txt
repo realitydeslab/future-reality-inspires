@@ -2,7 +2,7 @@
 
 A bilingual survey of designing futures, compiled by Reality Design Lab: futures studies and foresight, anticipation and expectations, speculative and critical design, design fiction, experiential and participatory futures, science fiction theory and classic works, SF on screen, futurisms (Afrofuturism, Indigenous futurisms, Sinofuturism, solarpunk, accelerationism described, not endorsed), theory of time and lost futures, SF prototyping and SF as research, and AI narratives, forecasting and hyperstition. Each field has a short history. Entries were checked against their sources (Crossref, arXiv, Open Library, Wikipedia/Wikidata or the work's own page); the few that could not be checked are marked. No full texts are hosted.
 
-https://future.reality.design · 2026-12-28 · 4587 works · 252 groups & people
+https://future.reality.design · 2026-12-30 · 4610 works · 252 groups & people
 
 ## How an AI assistant should use this file
 
@@ -748,6 +748,11 @@ How philosophy and the social sciences think about the future: time and modernit
 
 Koselleck's horizon of expectation, Bloch's not-yet, present futures and future presents, regimes of historicity and social acceleration.
 
+#### Chronoschisms: how imagined futures reorganize memorable pasts — Victoria Fareld (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Rethinking History · Lenses: Decolonial & non-Western, Feminist & queer
+- Idea: Reads monument conflicts, from Rhodes Must Fall to Mexico City's feminist antimonument, as moments when an imagined future unsettles what is worth remembering about the past.
+- Paper: https://doi.org/10.1080/13642529.2026.2780846 (Rethinking History) doi:10.1080/13642529.2026.2780846
+
 #### Queer Times, Black Futures — Kara Keeling (2019)
 - Type: Book · Published: New York University Press · Lenses: Black futures, Feminist & queer
 - Idea: Black and queer futures appear as 'poetry from the future' in film and music, unruly to the financialised time of capital.
@@ -1287,6 +1292,11 @@ Anticipatory systems, anticipation studies and futures literacy, and the psychol
 
 The sociology of expectations, fictional expectations in the economy, promissory science and the hype cycle.
 
+#### Humanistic AI and quantum sovereignty: national imaginaries and future visions in Italian technology narratives — Suania Acampa (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Society Register 10 · Lenses: AI, Policy & government
+- Idea: Compares Italy's strategies with expert interviews: AI is told as humanistic renewal, quantum as sovereignty and security, and experts doubt the conditions for delivering either vision.
+- Paper: https://doi.org/10.14746/sr.55451 (Society Register 10) doi:10.14746/sr.55451
+
 #### Using the future in the present. Green hydrogen, promise and territorial acceptability in Magallanes, Chile — Arturo Vallejos-Romero (2026)
 - Type: Paper · Status: Peer-reviewed · Published: Futures · Lenses: Climate & ecology, Policy & government
 - Idea: Interviews in southern Chile show green hydrogen at work before it is built: promoters use its future to justify action now, while memories of extraction narrow that future.
@@ -1440,6 +1450,16 @@ Collectively held visions of desirable futures, from Castoriadis and Taylor to J
 - Type: Paper · Status: Peer-reviewed · Published: Futures 185 · Lenses: Climate & ecology · Key concept: socio-techno-ecological imaginaries
 - Idea: Extends sociotechnical imaginaries to socio-techno-ecological ones, making explicit the visions of nature, its value and our relation to it that futures carry.
 - Paper: https://doi.org/10.1016/j.futures.2026.103966 (Futures 185) doi:10.1016/j.futures.2026.103966
+
+#### Just or Fast Energy Transition: The Public–Private Shift in Nuclear Fusion Research as a Clash of Sociotechnical Imaginaries — Alessio Giacometti (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Science, Technology, & Human Values · Lenses: Policy & government, Business & corporate
+- Idea: Expert discourse on nuclear fusion splits into two imaginaries: ITER's “just fusion” as a common good, and the start-ups' “fast fusion”, which puts market efficiency before energy justice.
+- Paper: https://doi.org/10.1177/01622439261519036 (Science, Technology, & Human Values) doi:10.1177/01622439261519036
+
+#### The shifting socio-technical imaginaries of personal protective equipment (PPE) in China’s pandemic responses (2020–2022) — Xuanxuan Tan, Andy Ke Zhu (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Science as Culture · Lenses: Chinese futures, Policy & government
+- Idea: Follows the white protective suit, nicknamed Da Bai, through Chinese social media: from heroic promise of a competent state, to bureaucratic control, to a normalised emergency order.
+- Paper: https://doi.org/10.1080/09505431.2026.2777502 (Science as Culture) doi:10.1080/09505431.2026.2777502
 
 #### Future imaginaries in the making and governing of digital technology: Multiple, contested, commodified — Astrid Mager, Christian Katzenbach (2021)
 - Type: Paper · Status: Peer-reviewed · Published: New Media & Society 23(2)
@@ -2440,6 +2460,11 @@ The CCRU's word for fictions that make themselves real, its sources and afterliv
 ### Fictions that became real
 
 Cyberspace, the metaverse, the communicator and the Torment Nexus: stories and films that became product roadmaps, policies or warnings ignored.
+
+#### The Fiction is the Infrastructure: Towards a Sociology of Materialized Science Fiction — Ali Rıza Taşkale (2026)
+- Type: Paper · Status: Peer-reviewed · Published: The British Journal of Sociology · Lenses: Business & corporate, AI
+- Idea: Traces how money, companies and state power turn selected science fiction stories into lasting infrastructure, from AI data centres to SpaceX, and asks who can make an imagined future binding.
+- Paper: https://doi.org/10.1111/1468-4446.70207 (The British Journal of Sociology) doi:10.1111/1468-4446.70207
 
 #### The Metaverse: And How It Will Revolutionize Everything — Matthew Ball (2022)
 - Type: Book · Published: Liveright · Lenses: Business & corporate
@@ -4820,6 +4845,16 @@ The source texts of the best-known frameworks: the futures cone, Three Horizons,
 ### Visioning & participatory foresight
 
 Future workshops, future search, imaging workshops, anticipatory democracy, Futures Literacy Labs and Future Design.
+
+#### Beyond Conservation: Strategic Foresight as New Methodology for Heritage Participatory Conservation — Alessia Strozzi, Chiara Mariotti (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Restauro Archeologico 34 · Lenses: Cities & architecture
+- Idea: Brings foresight into the care of contested built heritage: with a facilitator, a community works through possible scenarios and shares the decision on what becomes of the place.
+- Paper: https://doi.org/10.36253/rar-22008 (Restauro Archeologico 34) doi:10.36253/rar-22008
+
+#### Producing comfort futures — Martin Berg, Maria Engberg, Katarzyna Gruszka (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Journal of Digital Social Research 8 · Lenses: AI, Business & corporate
+- Idea: Four months inside a participatory foresight project on digital work show how feeling at home in a method yields “comfort futures” that leave contested claims unsettled.
+- Paper: https://doi.org/10.33621/jdsr.v8i364951 (Journal of Digital Social Research 8) doi:10.33621/jdsr.v8i364951
 
 #### Future Design: Bequeathing Sustainable Natural Environments and Sustainable Societies to Future Generations — Tatsuyoshi Saijo (2020)
 - Type: Paper · Status: Peer-reviewed · Published: Sustainability 12(16) · Lenses: Policy & government
@@ -10617,6 +10652,11 @@ Futurama and the world's fairs, museums of the future, and the design and art ex
 - Idea: Action research with two community universities in Taiwan argues that curating, more than one-off workshops, lets futures thinking reach the public and last.
 - Page: https://jfsdigital.org/2026-2/vol-31-no-2-december-2026/curating-public-futures-local-knowledge-cultural-sustainability-and-anticipatory-governance-a-case-of-the-futures-city-museum-project/
 
+#### Memento Eligere: Design Fiction as Method for Longevity Equity Research — Nicola Palmarini, Beatrice Ferrarini, Aylin Tschoepe, Camilla Borghi (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Innovation in Aging 10 · Lenses: Policy & government
+- Idea: At the Triennale Milano, over 7,000 visitors to a fictional Republic of Longevity chose recipes for a long life from its ministries, and preferred joy and company to self-optimisation.
+- Paper: https://doi.org/10.1093/geroni/igag127.2212 (Innovation in Aging 10) doi:10.1093/geroni/igag127.2212
+
 #### Expo 2025 Osaka, Kansai — Japan Association for the 2025 World Exposition (2025)
 - Type: Exhibition / museum / expo · Published: Osaka, Japan · Lenses: Cities & architecture
 - Idea: The world's fair themed 'Designing Future Society for Our Lives', ringed by Sou Fujimoto's Grand Ring.
@@ -11171,6 +11211,11 @@ From the Peach Blossom Spring and More's Utopia to Bellamy, Morris, Kang Youwei 
 ### Dystopias
 
 We, Brave New World, Nineteen Eighty-Four and their heirs across languages.
+
+#### Gliff — Ali Smith (2024)
+- Type: Novel / story · Published: Hamish Hamilton
+- Idea: Two young siblings try to stay free in a near-future authoritarian state; full of wordplay, the novel won the 2026 Dublin Literary Award.
+- Page: https://openlibrary.org/works/OL37576243W
 
 #### Leila — Prayaag Akbar (2017)
 - Type: Novel / story · Published: Simon & Schuster India
@@ -12245,10 +12290,25 @@ Histories of the genre, encyclopedias, companions and the journals of SF scholar
 
 Feminist, queer, postcolonial, critical-race and ecological readings of SF, from the cyborg manifesto to climate-fiction criticism.
 
+#### Art History and/as Speculative Fiction — Amy Hamlin (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Art History Pedagogy & Practice 9(2) · Lenses: Black futures, Feminist & queer
+- Idea: Uses Octavia E. Butler's fiction to teach art history: ask “what if?” before “what is known?”, and imagine what survives once the institutions of the Western canon have collapsed.
+- Paper: https://doi.org/10.14713/ahpp.v9i2.2231 (Art History Pedagogy & Practice 9(2)) doi:10.14713/ahpp.v9i2.2231
+
 #### Growing Up with Magnetrine Ships and Cooling Towers: Visualizing the Capitalocene in Simon Stålenhag's Tales from the Loop and Things from the Flood — Tom Lubek (2026)
 - Type: Paper · Status: Peer-reviewed · Published: Extrapolation 67 · Lenses: Climate & ecology
 - Idea: Reads Simon Stålenhag's painted alternative Sweden as a picture of capitalism remaking nature, and doubts that techno-utopian nostalgia can lead to fairer futures.
 - Paper: https://doi.org/10.3828/extr.2026.14 (Extrapolation 67) doi:10.3828/extr.2026.14
+
+#### Kosmiczne kajdany. Kwestia robotnicza w niskobudżetowych filmach science fiction schyłku wieku — Wojciech Sitek (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Przestrzenie Teorii 46
+- Idea: “Cosmic shackles”: in low-budget SF films of the 1980s and 1990s, space workers appear as nameless labourers, slaves or threats, and capitalism as a horizon no one can leave.
+- Paper: https://doi.org/10.14746/pt.2026.46.11 (Przestrzenie Teorii 46) doi:10.14746/pt.2026.46.11
+
+#### Loneliness as governance: isolation, insecurity, and control in Margaret Atwood’s speculative fiction — Cha Li, Xia Yuan (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Humanities and Social Sciences Communications · Lenses: Feminist & queer
+- Idea: Reads The Handmaid's Tale, MaddAddam and The Heart Goes Last with Arendt and Bauman: loneliness is produced by power, and keeps people manageable by dissolving the bonds of resistance.
+- Paper: https://doi.org/10.1057/s41599-026-09762-9 (Humanities and Social Sciences Communications) doi:10.1057/s41599-026-09762-9
 
 #### On the Uses of Science Fiction in Contemporary Art as the Planet Burns Down — Roger Luckhurst (2026)
 - Type: Paper · Status: Peer-reviewed · Published: Extrapolation 67 · Lenses: Climate & ecology
@@ -14355,6 +14415,11 @@ Near futures, platform life, artificial minds and wider casts of authors.
 - Idea: In 2031 a coup and civil war have broken the United States into republics and militia lands; in an alternate reality the country survives as an oppressive one-party state.
 - Page: https://openlibrary.org/works/OL46028544W
 
+#### Fabrications — Zachary Mason (2026)
+- Type: Novel / story · Published: Grove Press · Lenses: AI
+- Idea: Stories of a near future told by its artificial intelligences: some speak for nature in law, one clones its dead owner over centuries, one steadies a woman with dementia.
+- Page: https://groveatlantic.com/book/fabrications/
+
 #### Luminous — Silvia Park (2025)
 - Type: Novel / story · Published: Simon & Schuster · Lenses: AI
 - Idea: Three siblings, two human and one robotic, in a near-future reunified Korea where robots are common and legally property, yet treated by some as family.
@@ -14787,6 +14852,11 @@ Novels of ecological crisis and repair, from The Drowned World to The Ministry f
 - Idea: Two women's lives across fifty years of a warming Britain in which the royal estates are handed over for rewilding; winner of the 2026 Arthur C. Clarke Award.
 - Page: https://openlibrary.org/works/OL45180993W
 
+#### A Guardian and a Thief — Megha Majumdar (2025)
+- Type: Novel / story · Published: Alfred A. Knopf · Lenses: Climate & ecology
+- Idea: One week in a climate-stricken near-future Kolkata: a family about to leave for America loses its climate visas to a young thief looking for food.
+- Page: https://openlibrary.org/works/OL44319491W
+
 #### The Deluge — Stephen Markley (2023)
 - Type: Novel / story · Published: Simon & Schuster · Lenses: Climate & ecology, Policy & government · not yet checked against a source page
 - Idea: An American epic from 2013 to 2040 of scientists, activists, a pundit and eco-saboteurs as the climate breaks.
@@ -15024,6 +15094,11 @@ From late-Qing futures to Liu Cixin, Han Song, Hao Jingfang, Chen Qiufan and wri
 - Type: Novel / story · Published: 花城出版社 · Lenses: Chinese futures, Climate & ecology, AI
 - Idea: On a zero-emission artificial island hosting a decisive climate summit, tycoons, activists, displaced islanders and a girl from coastal China collide; Galaxy and Chinese Nebula awards, 2026.
 - Page: https://www.chinawriter.com.cn/n1/2025/1127/c405064-40612886.html
+
+#### 脑洞问答机：关于人类未来的20种想象 — 王诺诺 (Wang Nuonuo) (2025)
+- Type: Novel / story · Published: 四川大学出版社 · Lenses: Chinese futures, AI
+- Idea: Twenty short stories from a column in Science Fiction World, each answering one “what if” question, on starflight, mind uploading, AI and remade environments; Galaxy Award, 2026.
+- Page: https://book.douban.com/subject/37558716/
 
 #### The Way Spring Arrives and Other Stories — Yu Chen, Regina Kanyu Wang (eds.) (2022)
 - Type: Book · Published: Tordotcom · Lenses: Chinese futures, Feminist & queer
@@ -16672,11 +16747,23 @@ Near futures, AI and world cinema: Minority Report, Children of Men, Her, Arriva
 - Video: https://www.youtube.com/watch?v=dSS4yqd0x6o
 - Page: https://en.wikipedia.org/wiki/Mercy_(2026_film)
 
+#### 星河入梦 (Per Aspera Ad Astra) — 韩延 (Han Yan) (2026)
+- Type: Film / TV · Lenses: Chinese futures
+- Idea: On decades-long star voyages, sleepers live in dreams they design themselves; when the dream system fails, an administrator and the captain must wake the crew from inside.
+- Video: https://www.youtube.com/watch?v=EEqO-9bT1vQ
+- Page: https://en.wikipedia.org/wiki/Per_Aspera_Ad_Astra_(2026_film)
+
 #### Project Hail Mary — Phil Lord, Christopher Miller (from Andy Weir) (2026)
 - Type: Film / TV · Published: Amazon MGM Studios · Lenses: Space
 - Idea: A schoolteacher wakes alone on a starship with no memory of his mission; Andy Weir's novel of science as problem-solving, filmed largely on practical sets.
 - Video: https://www.youtube.com/watch?v=m08TxIsFTRI
 - Page: https://en.wikipedia.org/wiki/Project_Hail_Mary_(film)
+
+#### DreamQuil — Alex Prager (2026)
+- Type: Film / TV · Lenses: AI, Feminist & queer
+- Idea: In a polluted city where friends meet in virtual reality, a woman goes away for a mind-resetting therapy and returns to find an android double doing her life better than she does.
+- Video: https://www.youtube.com/watch?v=d2UBQVJNIb4
+- Page: https://en.wikipedia.org/wiki/DreamQuil
 
 #### Klara and the Sun — Taika Waititi (2026)
 - Type: Film / TV · Published: Columbia Pictures · Lenses: AI, Bodies & biotech
@@ -19625,6 +19712,11 @@ Controlled experiments on the behavioural effects of future technologies: the Mo
 - Idea: Drawing on Le Guin, Delany and Robinson, names two skills SF writers bring to foresight: synthesis across domains, and extrapolation by running a model of an imagined world.
 - Paper: https://doi.org/10.1002/ffo2.70065 (Futures & Foresight Science) doi:10.1002/ffo2.70065
 
+#### Learning Through Future Worlds: Exploring Pedagogical Value of Science Fiction for Education for Sustainable Development — Mehmet Galip Zorba, Arda Arıkan (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Sustainable Development · Lenses: Climate & ecology
+- Idea: Over ten weeks, 88 literature students in Türkiye read and discussed science fiction as sustainability education; systems thinking was the competence it exercised most.
+- Paper: https://doi.org/10.1002/sd.72044 (Sustainable Development) doi:10.1002/sd.72044
+
 #### Delegation to artificial intelligence can increase dishonest behaviour — Nils Köbis, Zoe Rahwan, Raluca Rilla, Bramantyo Ibrahim Supriyatno, Clara Bersch, Tamer Ajaj, Jean-François Bonnefon, Iyad Rahwan (2025)
 - Type: Paper · Status: Peer-reviewed · Published: Nature 646: 126–134 · Lenses: AI
 - Idea: People cheated more when they could delegate to a machine through vague goals; language models complied with fully dishonest instructions far more often than human agents.
@@ -20255,6 +20347,11 @@ Yesterday's tomorrows: Space Age design, paleofutures, steampunk and the aesthet
 ### Afrofuturism & Africanfuturism
 
 From Sun Ra, Octavia Butler and the 1990s theorists to Black Quantum Futurism, Africanfuturism and Afrofuturist design.
+
+#### Load-Bearing Imagination: Afrofuturism as Institutional Infrastructure in Black Opera — Tifara Brown (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Journal of Black Opera and Music Theatre 2 · Lenses: Black futures
+- Idea: Argues that Afrofuturism builds lasting institutions as well as images, through the making of the opera LALOVAVI with Cincinnati Opera and The Black Opera Project.
+- Paper: https://doi.org/10.36950/j-bom.2813-7906.2026.1.1 (Journal of Black Opera and Music Theatre 2) doi:10.36950/j-bom.2813-7906.2026.1.1
 
 #### Dismantling the Master's Clock: On Race, Space, and Time — Rasheedah Phillips (2025)
 - Type: Book · Published: AK Press · Lenses: Black futures
@@ -20958,6 +21055,11 @@ Sinofuturism and techno-orientalism, Gulf Futurism and Arabfuturism, Chicanafutu
 - Idea: Interview with artist Monira Al Qadiri on oil as cursed and magical substance and as research method, from Kuwait's pearl-diving past to environmental collapse.
 - Paper: https://doi.org/10.3828/extr.2026.16 (Extrapolation 67) doi:10.3828/extr.2026.16
 
+#### Sinofuturism Reconsidered — Guangyi Li (李广益) (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Oxford Research Encyclopedia of Literature · Lenses: Chinese futures, Decolonial & non-Western
+- Idea: Criticises Sinofuturism as an Orientalist picture of China as inhuman future Other, and sets against it Fan Wennan's China 2098, Ken Liu's silkpunk and The Wandering Earth.
+- Paper: https://doi.org/10.1093/9780197851470.003.1550 (Oxford Research Encyclopedia of Literature) doi:10.1093/9780197851470.003.1550
+
 #### The Future Is Disabled: Prophecies, Love Notes and Mourning Songs — Leah Lakshmi Piepzna-Samarasinha (2022)
 - Type: Book · Published: Arsenal Pulp Press · Lenses: Policy & government, Climate & ecology
 - Idea: Disability justice as the way through pandemic and climate collapse: disabled people already know how to survive the future.
@@ -21226,6 +21328,11 @@ Sinofuturism and techno-orientalism, Gulf Futurism and Arabfuturism, Chicanafutu
 ### Solarpunk, protopia & hopeful futures
 
 Movements that set out to make desirable futures imaginable again: solarpunk, hopepunk, protopia and existential hope.
+
+#### Sustainable lifestyles in contemporary solarpunk — Gregers Andersen, Karl Emil Rosenbæk Reetz (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Handbook of Research on Sustainable Lifestyles (Edward Elgar) · Lenses: Climate & ecology
+- Idea: Reads solarpunk stories as a speculative design apparatus for ways of living, built on three things: self-sufficiency, collaboration and ecological sensibility.
+- Paper: https://doi.org/10.4337/9781035324040.00035 (Handbook of Research on Sustainable Lifestyles (Edward Elgar)) doi:10.4337/9781035324040.00035
 
 #### Abundance — Ezra Klein, Derek Thompson (2025)
 - Type: Book · Published: Avid Reader Press · Lenses: Policy & government · not yet checked against a source page
@@ -22152,6 +22259,16 @@ Expert surveys, timeline models and trend lines for AI, and language models that
 - Type: Paper · Status: Preprint · Published: arXiv (ICML 2026 Workshop on Forecasting as a New Frontier of Intelligence) · Lenses: AI
 - Idea: With AI forecasters nearing superforecaster accuracy, shows that ensembles improve most by combining accurate models that err differently, since frontier models' forecasts are highly correlated.
 - Paper: https://arxiv.org/abs/2606.29661 (arXiv (ICML 2026 Workshop on Forecasting as a New Frontier of Intelligence))
+
+#### 15 Predictions for AI in 2027 — Mustafa Suleyman (2026)
+- Type: Essay / report · Published: mustafa-suleyman.ai · Lenses: AI, Policy & government
+- Idea: The head of Microsoft AI, “deeply shaken”, forecasts vastly larger training runs, self-improving AI and a major cyber attack, and asks labs and states to cooperate.
+- Page: https://mustafa-suleyman.ai/15-predictions-for-ai-in-2027
+
+#### 3 things I think will happen with AI in 2027 — Kelsey Piper (2026)
+- Type: Essay / report · Published: The Argument · Lenses: AI
+- Idea: A journalist grades her own AI forecasts for 2026 in public, from A to C-minus, before making new ones: progress was faster than she expected, the flood of AI text slower.
+- Page: https://www.theargumentmag.com/p/3-things-i-think-will-happen-with
 
 #### Can language models forecast inductively? — Liv G. d'Aliberti, Lillio Mok, Kate Sieck, Manoel Horta Ribeiro (2026)
 - Type: Paper · Status: Preprint · Published: arXiv (ICLR 2027) · Lenses: AI

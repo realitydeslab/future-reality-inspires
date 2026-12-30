@@ -89,8 +89,6 @@ WORKS = [
 ]
 
 LEADS = [
- {"title": "王诺诺《脑洞问答机：关于人类未来的20种想象》 (四川大学出版社; Galaxy Award, best original book, 2026)",
-  "why": "Publisher and premise confirmed on 中国作家网 (from her 2021 column in 科幻世界); publication year not yet found."},
  {"title": "Futures, December 2026: Hirvilammi et al. (doi 10.1016/j.futures.2026.103996), Kristiansen & Karsten (10.1016/j.futures.2026.103994), Kyere (10.1016/j.futures.2026.103991), Akbar (10.1016/j.futures.2026.104000)",
   "why": "Confirmed on Crossref, but no abstract could be read, so no one-line idea was written."},
  {"title": "European Parliament Policy Foresight Unit, four scenarios for the EU in 2040 (Reacting, Sharing, Juggling, Balancing)",

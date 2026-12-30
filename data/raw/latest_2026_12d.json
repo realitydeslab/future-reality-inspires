@@ -1,0 +1,776 @@
+{
+ "batch": "latest_2026_12d",
+ "works": [
+  {
+   "id": "taskale-2026-fiction-is-infrastructure-towards",
+   "title": "The Fiction is the Infrastructure: Towards a Sociology of Materialized Science Fiction",
+   "year": 2026,
+   "authors": "Ali Rıza Taşkale",
+   "field": "hyperstition",
+   "sub": "sfreal",
+   "kind": "paper",
+   "venue": "The British Journal of Sociology",
+   "source_url": "",
+   "idea_en": "Traces how money, companies and state power turn selected science fiction stories into lasting infrastructure, from AI data centres to SpaceX, and asks who can make an imagined future binding.",
+   "idea_zh": "追踪资本、公司与国家权力如何把选中的科幻故事变成持久的基础设施，从 AI 数据中心到 SpaceX，并追问谁有能力让想象的未来具有约束力。",
+   "also": [
+    "theory"
+   ],
+   "lenses": [
+    "business",
+    "ai"
+   ],
+   "paper": {
+    "doi": "10.1111/1468-4446.70207",
+    "arxiv": "",
+    "venue": "The British Journal of Sociology",
+    "title": "The Fiction is the Infrastructure: Towards a Sociology of Materialized Science Fiction",
+    "url": "https://doi.org/10.1111/1468-4446.70207"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-30",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "giacometti-2026-just-fast-energy-transition",
+   "title": "Just or Fast Energy Transition: The Public–Private Shift in Nuclear Fusion Research as a Clash of Sociotechnical Imaginaries",
+   "year": 2026,
+   "authors": "Alessio Giacometti",
+   "field": "theory",
+   "sub": "imaginaries",
+   "kind": "paper",
+   "venue": "Science, Technology, & Human Values",
+   "source_url": "",
+   "idea_en": "Expert discourse on nuclear fusion splits into two imaginaries: ITER's “just fusion” as a common good, and the start-ups' “fast fusion”, which puts market efficiency before energy justice.",
+   "idea_zh": "关于核聚变的专家话语分成两种想象：ITER 把聚变视为公共品的“公正聚变”，与初创公司把市场效率置于能源正义之上的“快速聚变”。",
+   "also": [
+    "planetary"
+   ],
+   "lenses": [
+    "policy",
+    "business"
+   ],
+   "paper": {
+    "doi": "10.1177/01622439261519036",
+    "arxiv": "",
+    "venue": "Science, Technology, & Human Values",
+    "title": "Just or Fast Energy Transition: The Public–Private Shift in Nuclear Fusion Research as a Clash of Sociotechnical Imaginaries",
+    "url": "https://doi.org/10.1177/01622439261519036"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-30",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "tan-2026-shifting-socio-technical-imaginaries",
+   "title": "The shifting socio-technical imaginaries of personal protective equipment (PPE) in China’s pandemic responses (2020–2022)",
+   "year": 2026,
+   "authors": "Xuanxuan Tan, Andy Ke Zhu",
+   "field": "theory",
+   "sub": "imaginaries",
+   "kind": "paper",
+   "venue": "Science as Culture",
+   "source_url": "",
+   "idea_en": "Follows the white protective suit, nicknamed Da Bai, through Chinese social media: from heroic promise of a competent state, to bureaucratic control, to a normalised emergency order.",
+   "idea_zh": "在中国社交媒体中追踪被称作“大白”的防护服：从彰显国家能力的英雄想象，到官僚化的管控，再到常态化的紧急秩序。",
+   "lenses": [
+    "chinese",
+    "policy"
+   ],
+   "paper": {
+    "doi": "10.1080/09505431.2026.2777502",
+    "arxiv": "",
+    "venue": "Science as Culture",
+    "title": "The shifting socio-technical imaginaries of personal protective equipment (PPE) in China’s pandemic responses (2020–2022)",
+    "url": "https://doi.org/10.1080/09505431.2026.2777502"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-30",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "acampa-2026-humanistic-ai-quantum-sovereignty",
+   "title": "Humanistic AI and quantum sovereignty: national imaginaries and future visions in Italian technology narratives",
+   "year": 2026,
+   "authors": "Suania Acampa",
+   "field": "theory",
+   "sub": "expectations",
+   "kind": "paper",
+   "venue": "Society Register 10",
+   "source_url": "",
+   "idea_en": "Compares Italy's strategies with expert interviews: AI is told as humanistic renewal, quantum as sovereignty and security, and experts doubt the conditions for delivering either vision.",
+   "idea_zh": "对照意大利国家战略与专家访谈：AI 被讲成人文复兴，量子技术被讲成主权与安全，而专家怀疑实现这些愿景的条件是否具备。",
+   "also": [
+    "ai"
+   ],
+   "lenses": [
+    "ai",
+    "policy"
+   ],
+   "paper": {
+    "doi": "10.14746/sr.55451",
+    "arxiv": "",
+    "venue": "Society Register 10",
+    "title": "Humanistic AI and quantum sovereignty: national imaginaries and future visions in Italian technology narratives",
+    "url": "https://doi.org/10.14746/sr.55451"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-11",
+   "images": [],
+   "verified": "curator 2026-12-30",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "fareld-2026-chronoschisms-how-imagined-futures",
+   "title": "Chronoschisms: how imagined futures reorganize memorable pasts",
+   "year": 2026,
+   "authors": "Victoria Fareld",
+   "field": "theory",
+   "sub": "time",
+   "kind": "paper",
+   "venue": "Rethinking History",
+   "source_url": "",
+   "idea_en": "Reads monument conflicts, from Rhodes Must Fall to Mexico City's feminist antimonument, as moments when an imagined future unsettles what is worth remembering about the past.",
+   "idea_zh": "从 Rhodes Must Fall 到墨西哥城的女性主义“反纪念碑”，把纪念碑之争解读为想象的未来动摇了过去何者值得记住。",
+   "lenses": [
+    "decolonial",
+    "feminist"
+   ],
+   "paper": {
+    "doi": "10.1080/13642529.2026.2780846",
+    "arxiv": "",
+    "venue": "Rethinking History",
+    "title": "Chronoschisms: how imagined futures reorganize memorable pasts",
+    "url": "https://doi.org/10.1080/13642529.2026.2780846"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-30",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "berg-2026-producing-comfort-futures",
+   "title": "Producing comfort futures",
+   "year": 2026,
+   "authors": "Martin Berg, Maria Engberg, Katarzyna Gruszka",
+   "field": "methods",
+   "sub": "visioning",
+   "kind": "paper",
+   "venue": "Journal of Digital Social Research 8",
+   "source_url": "",
+   "idea_en": "Four months inside a participatory foresight project on digital work show how feeling at home in a method yields “comfort futures” that leave contested claims unsettled.",
+   "idea_zh": "在一个关于数字工作的参与式前瞻项目中观察四个月：参与者对方法越自在，越容易产出回避争议的“舒适未来”。",
+   "lenses": [
+    "ai",
+    "business"
+   ],
+   "paper": {
+    "doi": "10.33621/jdsr.v8i364951",
+    "arxiv": "",
+    "venue": "Journal of Digital Social Research 8",
+    "title": "Producing comfort futures",
+    "url": "https://doi.org/10.33621/jdsr.v8i364951"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-30",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "strozzi-2026-beyond-conservation-strategic-foresight",
+   "title": "Beyond Conservation: Strategic Foresight as New Methodology for Heritage Participatory Conservation",
+   "year": 2026,
+   "authors": "Alessia Strozzi, Chiara Mariotti",
+   "field": "methods",
+   "sub": "visioning",
+   "kind": "paper",
+   "venue": "Restauro Archeologico 34",
+   "source_url": "",
+   "idea_en": "Brings foresight into the care of contested built heritage: with a facilitator, a community works through possible scenarios and shares the decision on what becomes of the place.",
+   "idea_zh": "把前瞻方法引入有争议的建筑遗产保护：在引导者协助下，社区探索多种可能情景，并共同决定遗产的去向。",
+   "lenses": [
+    "city"
+   ],
+   "paper": {
+    "doi": "10.36253/rar-22008",
+    "arxiv": "",
+    "venue": "Restauro Archeologico 34",
+    "title": "Beyond Conservation: Strategic Foresight as New Methodology for Heritage Participatory Conservation",
+    "url": "https://doi.org/10.36253/rar-22008"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-30",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "palmarini-2026-memento-eligere-design-fiction",
+   "title": "Memento Eligere: Design Fiction as Method for Longevity Equity Research",
+   "year": 2026,
+   "authors": "Nicola Palmarini, Beatrice Ferrarini, Aylin Tschoepe, Camilla Borghi",
+   "field": "experiential",
+   "sub": "exhibitions",
+   "kind": "paper",
+   "venue": "Innovation in Aging 10",
+   "source_url": "",
+   "idea_en": "At the Triennale Milano, over 7,000 visitors to a fictional Republic of Longevity chose recipes for a long life from its ministries, and preferred joy and company to self-optimisation.",
+   "idea_zh": "在米兰三年展虚构的“长寿共和国”里，七千多名观众从各“部委”挑选长寿配方，结果更偏爱快乐与相伴，而非自我优化。",
+   "also": [
+    "designfiction"
+   ],
+   "lenses": [
+    "policy"
+   ],
+   "paper": {
+    "doi": "10.1093/geroni/igag127.2212",
+    "arxiv": "",
+    "venue": "Innovation in Aging 10",
+    "title": "Memento Eligere: Design Fiction as Method for Longevity Equity Research",
+    "url": "https://doi.org/10.1093/geroni/igag127.2212"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-30",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "li-2026-sinofuturism-reconsidered",
+   "title": "Sinofuturism Reconsidered",
+   "year": 2026,
+   "authors": "Guangyi Li (李广益)",
+   "field": "futurisms",
+   "sub": "global",
+   "kind": "paper",
+   "venue": "Oxford Research Encyclopedia of Literature",
+   "source_url": "",
+   "idea_en": "Criticises Sinofuturism as an Orientalist picture of China as inhuman future Other, and sets against it Fan Wennan's China 2098, Ken Liu's silkpunk and The Wandering Earth.",
+   "idea_zh": "批评“中华未来主义”把中国塑造成非人的未来他者，延续东方主义；并以范文南的《中国2098》、刘宇昆的丝绸朋克与《流浪地球》提出另一种想象。",
+   "also": [
+    "sfstudies"
+   ],
+   "lenses": [
+    "chinese",
+    "decolonial"
+   ],
+   "paper": {
+    "doi": "10.1093/9780197851470.003.1550",
+    "arxiv": "",
+    "venue": "Oxford Research Encyclopedia of Literature",
+    "title": "Sinofuturism Reconsidered",
+    "url": "https://doi.org/10.1093/9780197851470.003.1550"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-30",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "brown-2026-load-bearing-imagination-afrofuturism",
+   "title": "Load-Bearing Imagination: Afrofuturism as Institutional Infrastructure in Black Opera",
+   "year": 2026,
+   "authors": "Tifara Brown",
+   "field": "futurisms",
+   "sub": "afro",
+   "kind": "paper",
+   "venue": "Journal of Black Opera and Music Theatre 2",
+   "source_url": "",
+   "idea_en": "Argues that Afrofuturism builds lasting institutions as well as images, through the making of the opera LALOVAVI with Cincinnati Opera and The Black Opera Project.",
+   "idea_zh": "以与辛辛那提歌剧院等合作的歌剧 LALOVAVI 为例，主张非洲未来主义不仅生产图像，也能建立持久的制度。",
+   "lenses": [
+    "black"
+   ],
+   "paper": {
+    "doi": "10.36950/j-bom.2813-7906.2026.1.1",
+    "arxiv": "",
+    "venue": "Journal of Black Opera and Music Theatre 2",
+    "title": "Load-Bearing Imagination: Afrofuturism as Institutional Infrastructure in Black Opera",
+    "url": "https://doi.org/10.36950/j-bom.2813-7906.2026.1.1"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-30",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "andersen-2026-sustainable-lifestyles-contemporary-solarpunk",
+   "title": "Sustainable lifestyles in contemporary solarpunk",
+   "year": 2026,
+   "authors": "Gregers Andersen, Karl Emil Rosenbæk Reetz",
+   "field": "futurisms",
+   "sub": "hopeful",
+   "kind": "paper",
+   "venue": "Handbook of Research on Sustainable Lifestyles (Edward Elgar)",
+   "source_url": "",
+   "idea_en": "Reads solarpunk stories as a speculative design apparatus for ways of living, built on three things: self-sufficiency, collaboration and ecological sensibility.",
+   "idea_zh": "把太阳朋克故事读作一种关于生活方式的思辨设计装置，其核心有三：自给自足、协作与生态感受力。",
+   "also": [
+    "speculative"
+   ],
+   "lenses": [
+    "ecology"
+   ],
+   "paper": {
+    "doi": "10.4337/9781035324040.00035",
+    "arxiv": "",
+    "venue": "Handbook of Research on Sustainable Lifestyles (Edward Elgar)",
+    "title": "Sustainable lifestyles in contemporary solarpunk",
+    "url": "https://doi.org/10.4337/9781035324040.00035"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-30",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "hamlin-2026-art-history-as-speculative",
+   "title": "Art History and/as Speculative Fiction",
+   "year": 2026,
+   "authors": "Amy Hamlin",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "paper",
+   "venue": "Art History Pedagogy & Practice 9(2)",
+   "source_url": "",
+   "idea_en": "Uses Octavia E. Butler's fiction to teach art history: ask “what if?” before “what is known?”, and imagine what survives once the institutions of the Western canon have collapsed.",
+   "idea_zh": "用奥克塔维娅·巴特勒的小说来教艺术史：先问“假如”，再问“已知什么”，并想象西方正典的机构崩塌之后还有什么留存。",
+   "also": [
+    "sfmethod"
+   ],
+   "lenses": [
+    "black",
+    "feminist"
+   ],
+   "paper": {
+    "doi": "10.14713/ahpp.v9i2.2231",
+    "arxiv": "",
+    "venue": "Art History Pedagogy & Practice 9(2)",
+    "title": "Art History and/as Speculative Fiction",
+    "url": "https://doi.org/10.14713/ahpp.v9i2.2231"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-30",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "li-2026-loneliness-as-governance-isolation",
+   "title": "Loneliness as governance: isolation, insecurity, and control in Margaret Atwood’s speculative fiction",
+   "year": 2026,
+   "authors": "Cha Li, Xia Yuan",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "paper",
+   "venue": "Humanities and Social Sciences Communications",
+   "source_url": "",
+   "idea_en": "Reads The Handmaid's Tale, MaddAddam and The Heart Goes Last with Arendt and Bauman: loneliness is produced by power, and keeps people manageable by dissolving the bonds of resistance.",
+   "idea_zh": "借阿伦特与鲍曼重读《使女的故事》、《疯癫亚当》三部曲与《最后死亡的是心脏》：孤独由权力制造，它瓦解反抗所需的纽带，使人易于管控。",
+   "also": [
+    "utopia"
+   ],
+   "lenses": [
+    "feminist"
+   ],
+   "paper": {
+    "doi": "10.1057/s41599-026-09762-9",
+    "arxiv": "",
+    "venue": "Humanities and Social Sciences Communications",
+    "title": "Loneliness as governance: isolation, insecurity, and control in Margaret Atwood’s speculative fiction",
+    "url": "https://doi.org/10.1057/s41599-026-09762-9"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-30",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "sitek-2026-kosmiczne-kajdany-kwestia-robotnicza",
+   "title": "Kosmiczne kajdany. Kwestia robotnicza w niskobudżetowych filmach science fiction schyłku wieku",
+   "year": 2026,
+   "authors": "Wojciech Sitek",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "paper",
+   "venue": "Przestrzenie Teorii 46",
+   "source_url": "",
+   "idea_en": "“Cosmic shackles”: in low-budget SF films of the 1980s and 1990s, space workers appear as nameless labourers, slaves or threats, and capitalism as a horizon no one can leave.",
+   "idea_zh": "《宇宙镣铐》：在 1980—90 年代的低成本科幻片里，太空工人多是无名劳力、奴隶或威胁，资本主义则是无法逾越的地平线。",
+   "also": [
+    "screen"
+   ],
+   "paper": {
+    "doi": "10.14746/pt.2026.46.11",
+    "arxiv": "",
+    "venue": "Przestrzenie Teorii 46",
+    "title": "Kosmiczne kajdany. Kwestia robotnicza w niskobudżetowych filmach science fiction schyłku wieku",
+    "url": "https://doi.org/10.14746/pt.2026.46.11"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-30",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "zorba-2026-learning-through-future-worlds",
+   "title": "Learning Through Future Worlds: Exploring Pedagogical Value of Science Fiction for Education for Sustainable Development",
+   "year": 2026,
+   "authors": "Mehmet Galip Zorba, Arda Arıkan",
+   "field": "sfmethod",
+   "sub": "sfscience",
+   "kind": "paper",
+   "venue": "Sustainable Development",
+   "source_url": "",
+   "idea_en": "Over ten weeks, 88 literature students in Türkiye read and discussed science fiction as sustainability education; systems thinking was the competence it exercised most.",
+   "idea_zh": "土耳其 88 名文学专业学生用十周阅读并讨论科幻，作为可持续发展教育；其中锻炼最多的是系统思维。",
+   "also": [
+    "planetary"
+   ],
+   "lenses": [
+    "ecology"
+   ],
+   "paper": {
+    "doi": "10.1002/sd.72044",
+    "arxiv": "",
+    "venue": "Sustainable Development",
+    "title": "Learning Through Future Worlds: Exploring Pedagogical Value of Science Fiction for Education for Sustainable Development",
+    "url": "https://doi.org/10.1002/sd.72044"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-30",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "suleyman-2026-15-predictions-ai-2027",
+   "title": "15 Predictions for AI in 2027",
+   "year": 2026,
+   "authors": "Mustafa Suleyman",
+   "field": "ai",
+   "sub": "forecasting",
+   "kind": "essay",
+   "venue": "mustafa-suleyman.ai",
+   "source_url": "https://mustafa-suleyman.ai/15-predictions-for-ai-in-2027",
+   "idea_en": "The head of Microsoft AI, “deeply shaken”, forecasts vastly larger training runs, self-improving AI and a major cyber attack, and asks labs and states to cooperate.",
+   "idea_zh": "微软 AI 负责人自称“深感震动”，预测 2027 年训练算力暴增、AI 自我改进、关键设施遭大规模网络攻击，并呼吁实验室与各国合作。",
+   "also": [
+    "futures"
+   ],
+   "lenses": [
+    "ai",
+    "policy"
+   ],
+   "status": "other",
+   "date": "2026-12",
+   "images": [
+    {
+     "url": "https://mustafa-suleyman.ai/images/posts/15-predictions-for-ai-in-2027-currents.jpg",
+     "kind": "og",
+     "credit": "© mustafa-suleyman.ai",
+     "licence": "© mustafa-suleyman.ai, from the project page",
+     "source": "https://mustafa-suleyman.ai/15-predictions-for-ai-in-2027"
+    }
+   ],
+   "verified": "page 2026-12-30"
+  },
+  {
+   "id": "piper-2026-3-things-i-think",
+   "title": "3 things I think will happen with AI in 2027",
+   "year": 2026,
+   "authors": "Kelsey Piper",
+   "field": "ai",
+   "sub": "forecasting",
+   "kind": "essay",
+   "venue": "The Argument",
+   "source_url": "https://www.theargumentmag.com/p/3-things-i-think-will-happen-with",
+   "idea_en": "A journalist grades her own AI forecasts for 2026 in public, from A to C-minus, before making new ones: progress was faster than she expected, the flood of AI text slower.",
+   "idea_zh": "一位记者先公开为自己对 2026 年的 AI 预测打分（从 A 到 C-），再作新的预测：技术进步比预想更快，AI 文字的泛滥则比预想更慢。",
+   "also": [
+    "methods"
+   ],
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "date": "2026-12",
+   "images": [
+    {
+     "url": "https://substackcdn.com/image/fetch/$s_!OUt2!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8ba46bf9-0fdf-4306-8662-162d4f377373_1536x1024.png",
+     "kind": "og",
+     "credit": "© theargumentmag.com",
+     "licence": "© theargumentmag.com, from the project page",
+     "source": "https://www.theargumentmag.com/p/3-things-i-think-will-happen-with"
+    }
+   ],
+   "verified": "page 2026-12-30"
+  },
+  {
+   "id": "mason-2026-fabrications",
+   "title": "Fabrications",
+   "year": 2026,
+   "authors": "Zachary Mason",
+   "field": "sflit",
+   "sub": "contemporary",
+   "kind": "fiction",
+   "venue": "Grove Press",
+   "source_url": "https://groveatlantic.com/book/fabrications/",
+   "idea_en": "Stories of a near future told by its artificial intelligences: some speak for nature in law, one clones its dead owner over centuries, one steadies a woman with dementia.",
+   "idea_zh": "由人工智能讲述的近未来故事集：有的代表自然成为法律主体，有的在数百年间一再克隆已故的主人，有的陪护失智的女子。",
+   "also": [
+    "ai"
+   ],
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "isbn": "9780802168665",
+   "date": "2026-12",
+   "images": [
+    {
+     "url": "https://groveatlantic.com/core/wp-content/uploads/2026/03/9780802168665_FC.jpg",
+     "kind": "cover",
+     "credit": "© Grove Atlantic",
+     "licence": "© Grove Atlantic, from the publisher page",
+     "source": "https://groveatlantic.com/book/fabrications/"
+    }
+   ],
+   "verified": "page 2026-12-30"
+  },
+  {
+   "id": "wang-2025-naodong-wendaji",
+   "title": "脑洞问答机：关于人类未来的20种想象",
+   "year": 2025,
+   "authors": "王诺诺 (Wang Nuonuo)",
+   "field": "sflit",
+   "sub": "chinese",
+   "kind": "fiction",
+   "venue": "四川大学出版社",
+   "source_url": "https://book.douban.com/subject/37558716/",
+   "idea_en": "Twenty short stories from a column in Science Fiction World, each answering one “what if” question, on starflight, mind uploading, AI and remade environments; Galaxy Award, 2026.",
+   "idea_zh": "选自《科幻世界》同名专栏的二十个短篇，每篇回答一个“脑洞问题”，涉及星际探索、意识上传、人工智能与环境改造；2026 年获银河奖。",
+   "lenses": [
+    "chinese",
+    "ai"
+   ],
+   "status": "other",
+   "isbn": "9787569080117",
+   "date": "2025-09",
+   "images": [],
+   "verified": "page 2026-12-30",
+   "_check": {
+    "page_title": "脑洞问答机 (豆瓣)",
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "smith-2024-gliff",
+   "title": "Gliff",
+   "year": 2024,
+   "authors": "Ali Smith",
+   "field": "utopia",
+   "sub": "dystopias",
+   "kind": "fiction",
+   "venue": "Hamish Hamilton",
+   "source_url": "https://openlibrary.org/works/OL37576243W",
+   "idea_en": "Two young siblings try to stay free in a near-future authoritarian state; full of wordplay, the novel won the 2026 Dublin Literary Award.",
+   "idea_zh": "在不远未来的威权国家里，一对年幼的手足设法保持自由；这部充满文字游戏的小说获 2026 年都柏林文学奖。",
+   "also": [
+    "sflit"
+   ],
+   "status": "other",
+   "date": "2024-10",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/14841804-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Gliff (2024)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL37576243W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-30"
+  },
+  {
+   "id": "majumdar-2025-guardian-thief",
+   "title": "A Guardian and a Thief",
+   "year": 2025,
+   "authors": "Megha Majumdar",
+   "field": "sflit",
+   "sub": "climate",
+   "kind": "fiction",
+   "venue": "Alfred A. Knopf",
+   "source_url": "https://openlibrary.org/works/OL44319491W",
+   "idea_en": "One week in a climate-stricken near-future Kolkata: a family about to leave for America loses its climate visas to a young thief looking for food.",
+   "idea_zh": "气候灾变后不远未来的加尔各答，一周之内：即将赴美的一家人，被一个找食物的年轻小偷偷走了气候签证。",
+   "also": [
+    "planetary"
+   ],
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "date": "2025",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/15137825-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of A Guardian and a Thief (2025)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL44319491W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-30"
+  },
+  {
+   "id": "prager-2026-dreamquil",
+   "title": "DreamQuil",
+   "year": 2026,
+   "authors": "Alex Prager",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/DreamQuil",
+   "idea_en": "In a polluted city where friends meet in virtual reality, a woman goes away for a mind-resetting therapy and returns to find an android double doing her life better than she does.",
+   "idea_zh": "在污染严重、朋友只在虚拟现实中相见的城市里，一名女子离家接受“重置心智”疗法，回来却发现替身机器人把她的生活过得更好。",
+   "also": [
+    "ai"
+   ],
+   "lenses": [
+    "ai",
+    "feminist"
+   ],
+   "status": "other",
+   "date": "2026-10",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=d2UBQVJNIb4",
+    "credit": "Paramount Movies"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-30"
+  },
+  {
+   "id": "han-2026-per-aspera-ad-astra",
+   "title": "星河入梦 (Per Aspera Ad Astra)",
+   "year": 2026,
+   "authors": "韩延 (Han Yan)",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Per_Aspera_Ad_Astra_(2026_film)",
+   "idea_en": "On decades-long star voyages, sleepers live in dreams they design themselves; when the dream system fails, an administrator and the captain must wake the crew from inside.",
+   "idea_zh": "在长达数十年的星际航行中，休眠者活在自己设计的梦里；梦境系统失灵后，管理员与舰长必须从梦中唤醒船员。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "date": "2026-02",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=EEqO-9bT1vQ",
+    "credit": "CMC Pictures"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-30"
+  }
+ ],
+ "people": [],
+ "events": [],
+ "concepts": [],
+ "distinctions": [],
+ "models": [],
+ "methods": [],
+ "qualities": [],
+ "meta": {},
+ "leads": [
+  {
+   "title": "Futures, December 2026: Tabouret, 'Reservoirs as environing infrastructures' (doi 10.1016/j.futures.2026.103997)",
+   "why": "Confirmed on Crossref, but no abstract could be read, so no one-line idea was written."
+  },
+  {
+   "title": "Soto-Ferrari & Dobrian, 'Four futures of medical education', Technological Forecasting and Social Change 236 (doi 10.1016/j.techfore.2026.125010)",
+   "why": "Confirmed on Crossref; no abstract could be read."
+  },
+  {
+   "title": "Designing Otherwise: Speculative Futures (TMU, DesignTO, Toronto, 22-31 Jan 2027); Occupy Time (FUTURES, Riga, from 22 Jan 2027)",
+   "why": "Announced exhibitions seen only in search results; add after they open, from the organisers' pages."
+  }
+ ],
+ "dropped": []
+}

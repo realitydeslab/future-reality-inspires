@@ -2,7 +2,7 @@
 
 一份关于未来设计的双语综述，由 Reality Design Lab 整理：未来学与前瞻、预期与期望、思辨与批判设计、设计虚构、经验性与参与式未来、科幻理论与经典作品、银幕上的科幻、各种未来主义（非洲未来主义、原住民未来主义、中华未来主义、太阳朋克；加速主义仅作描述、不作背书）、关于时间与失落未来的理论、科幻原型与作为研究方法的科幻，以及 AI 叙事、预测与超信。每个领域都有简史。条目均对照来源（Crossref、arXiv、Open Library、维基百科/维基数据或作品自己的页面）核实，少数无法核实的已标明；本站不托管任何全文。
 
-https://future.reality.design · 2026-12-28 · 4587 项 · 252 个团队与人物
+https://future.reality.design · 2026-12-30 · 4610 项 · 252 个团队与人物
 
 ## AI 助手应如何使用这个文件
 
@@ -748,6 +748,11 @@ Wells 呼吁建立关于未来的科学；五年计划、技术统治论、“�
 
 Koselleck 的期待视域、Bloch 的“尚未”、当下的未来与未来的当下、历史性的体制与社会加速。
 
+#### Chronoschisms: how imagined futures reorganize memorable pasts — Victoria Fareld (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Rethinking History · 视角: 去殖民与非西方, 女性主义与酷儿
+- 核心想法: 从 Rhodes Must Fall 到墨西哥城的女性主义“反纪念碑”，把纪念碑之争解读为想象的未来动摇了过去何者值得记住。
+- 论文: https://doi.org/10.1080/13642529.2026.2780846 (Rethinking History) doi:10.1080/13642529.2026.2780846
+
 #### Queer Times, Black Futures — Kara Keeling (2019)
 - 类型: 书 · 出处: New York University Press · 视角: 黑人未来, 女性主义与酷儿
 - 核心想法: 黑人与酷儿的未来作为“来自未来的诗”出现在电影与音乐中，不服从资本的金融化时间。
@@ -1287,6 +1292,11 @@ Koselleck 的期待视域、Bloch 的“尚未”、当下的未来与未来的�
 
 期望社会学、经济中的虚构预期、承诺式科学与炒作周期。
 
+#### Humanistic AI and quantum sovereignty: national imaginaries and future visions in Italian technology narratives — Suania Acampa (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Society Register 10 · 视角: 人工智能, 政策与政府
+- 核心想法: 对照意大利国家战略与专家访谈：AI 被讲成人文复兴，量子技术被讲成主权与安全，而专家怀疑实现这些愿景的条件是否具备。
+- 论文: https://doi.org/10.14746/sr.55451 (Society Register 10) doi:10.14746/sr.55451
+
 #### Using the future in the present. Green hydrogen, promise and territorial acceptability in Magallanes, Chile — Arturo Vallejos-Romero (2026)
 - 类型: 论文 · 状态: 同行评审 · 出处: Futures · 视角: 气候与生态, 政策与政府
 - 核心想法: 智利南部的访谈显示，绿氢尚未建成就已起作用：推动者借它的未来为当下行动辩护，而当地对资源开采的记忆又收窄了这一未来。
@@ -1440,6 +1450,16 @@ Koselleck 的期待视域、Bloch 的“尚未”、当下的未来与未来的�
 - 类型: 论文 · 状态: 同行评审 · 出处: Futures 185 · 视角: 气候与生态 · 关键概念: 社会—技术—生态想象
 - 核心想法: 把“社会技术想象”扩展为“社会—技术—生态想象”，让未来愿景中关于自然是什么、价值何在、人应如何相处的设定显现出来。
 - 论文: https://doi.org/10.1016/j.futures.2026.103966 (Futures 185) doi:10.1016/j.futures.2026.103966
+
+#### Just or Fast Energy Transition: The Public–Private Shift in Nuclear Fusion Research as a Clash of Sociotechnical Imaginaries — Alessio Giacometti (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Science, Technology, & Human Values · 视角: 政策与政府, 商业与企业
+- 核心想法: 关于核聚变的专家话语分成两种想象：ITER 把聚变视为公共品的“公正聚变”，与初创公司把市场效率置于能源正义之上的“快速聚变”。
+- 论文: https://doi.org/10.1177/01622439261519036 (Science, Technology, & Human Values) doi:10.1177/01622439261519036
+
+#### The shifting socio-technical imaginaries of personal protective equipment (PPE) in China’s pandemic responses (2020–2022) — Xuanxuan Tan, Andy Ke Zhu (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Science as Culture · 视角: 中文世界的未来, 政策与政府
+- 核心想法: 在中国社交媒体中追踪被称作“大白”的防护服：从彰显国家能力的英雄想象，到官僚化的管控，再到常态化的紧急秩序。
+- 论文: https://doi.org/10.1080/09505431.2026.2777502 (Science as Culture) doi:10.1080/09505431.2026.2777502
 
 #### Future imaginaries in the making and governing of digital technology: Multiple, contested, commodified — Astrid Mager, Christian Katzenbach (2021)
 - 类型: 论文 · 状态: 同行评审 · 出处: New Media & Society 23(2)
@@ -2440,6 +2460,11 @@ CCRU 用来指“使自身成真的虚构”的词，它的来源与余波，以
 ### 成真的虚构
 
 赛博空间、元宇宙、通讯器与“折磨枢纽”：变成产品路线图、政策或被无视的警告的小说与电影。
+
+#### The Fiction is the Infrastructure: Towards a Sociology of Materialized Science Fiction — Ali Rıza Taşkale (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: The British Journal of Sociology · 视角: 商业与企业, 人工智能
+- 核心想法: 追踪资本、公司与国家权力如何把选中的科幻故事变成持久的基础设施，从 AI 数据中心到 SpaceX，并追问谁有能力让想象的未来具有约束力。
+- 论文: https://doi.org/10.1111/1468-4446.70207 (The British Journal of Sociology) doi:10.1111/1468-4446.70207
 
 #### The Metaverse: And How It Will Revolutionize Everything — Matthew Ball (2022)
 - 类型: 书 · 出处: Liveright · 视角: 商业与企业
@@ -4820,6 +4845,16 @@ Polak、de Jouvenel、Berger、Jungk、Kahn、Bell、Gabor、McHale、Toffler、
 ### 愿景与参与式前瞻
 
 未来工作坊、未来探索会议、意象工作坊、预期民主、未来素养实验室与“未来设计”。
+
+#### Beyond Conservation: Strategic Foresight as New Methodology for Heritage Participatory Conservation — Alessia Strozzi, Chiara Mariotti (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Restauro Archeologico 34 · 视角: 城市与建筑
+- 核心想法: 把前瞻方法引入有争议的建筑遗产保护：在引导者协助下，社区探索多种可能情景，并共同决定遗产的去向。
+- 论文: https://doi.org/10.36253/rar-22008 (Restauro Archeologico 34) doi:10.36253/rar-22008
+
+#### Producing comfort futures — Martin Berg, Maria Engberg, Katarzyna Gruszka (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Journal of Digital Social Research 8 · 视角: 人工智能, 商业与企业
+- 核心想法: 在一个关于数字工作的参与式前瞻项目中观察四个月：参与者对方法越自在，越容易产出回避争议的“舒适未来”。
+- 论文: https://doi.org/10.33621/jdsr.v8i364951 (Journal of Digital Social Research 8) doi:10.33621/jdsr.v8i364951
 
 #### Future Design: Bequeathing Sustainable Natural Environments and Sustainable Societies to Future Generations — Tatsuyoshi Saijo (2020)
 - 类型: 论文 · 状态: 同行评审 · 出处: Sustainability 12(16) · 视角: 政策与政府
@@ -10617,6 +10652,11 @@ Futurama 与历届世博会、各地的未来博物馆，以及展示未来的�
 - 核心想法: 与台湾淡水、凤山两所社区大学合作的行动研究，主张以策展而非一次性工作坊，让未来思考进入公众并持续下去。
 - 页面: https://jfsdigital.org/2026-2/vol-31-no-2-december-2026/curating-public-futures-local-knowledge-cultural-sustainability-and-anticipatory-governance-a-case-of-the-futures-city-museum-project/
 
+#### Memento Eligere: Design Fiction as Method for Longevity Equity Research — Nicola Palmarini, Beatrice Ferrarini, Aylin Tschoepe, Camilla Borghi (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Innovation in Aging 10 · 视角: 政策与政府
+- 核心想法: 在米兰三年展虚构的“长寿共和国”里，七千多名观众从各“部委”挑选长寿配方，结果更偏爱快乐与相伴，而非自我优化。
+- 论文: https://doi.org/10.1093/geroni/igag127.2212 (Innovation in Aging 10) doi:10.1093/geroni/igag127.2212
+
 #### Expo 2025 Osaka, Kansai — Japan Association for the 2025 World Exposition (2025)
 - 类型: 展览、博物馆与博览会 · 出处: Osaka, Japan · 视角: 城市与建筑
 - 核心想法: 主题为“构想未来社会，闪耀生命光辉”的世博会，由藤本壮介的“大屋顶环”环绕。
@@ -11171,6 +11211,11 @@ Futurama 与历届世博会、各地的未来博物馆，以及展示未来的�
 ### 反乌托邦
 
 《我们》《美丽新世界》《一九八四》及其在各种语言中的后继者。
+
+#### Gliff — Ali Smith (2024)
+- 类型: 小说 · 出处: Hamish Hamilton
+- 核心想法: 在不远未来的威权国家里，一对年幼的手足设法保持自由；这部充满文字游戏的小说获 2026 年都柏林文学奖。
+- 页面: https://openlibrary.org/works/OL37576243W
 
 #### Leila — Prayaag Akbar (2017)
 - 类型: 小说 · 出处: Simon & Schuster India
@@ -12245,10 +12290,25 @@ Mannheim、Bloch、Sargent、Levitas、Moylan、Jameson 与 Wright：乌托邦�
 
 对科幻的女性主义、酷儿、后殖民、种族批判与生态解读：从赛博格宣言到气候小说批评。
 
+#### Art History and/as Speculative Fiction — Amy Hamlin (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Art History Pedagogy & Practice 9(2) · 视角: 黑人未来, 女性主义与酷儿
+- 核心想法: 用奥克塔维娅·巴特勒的小说来教艺术史：先问“假如”，再问“已知什么”，并想象西方正典的机构崩塌之后还有什么留存。
+- 论文: https://doi.org/10.14713/ahpp.v9i2.2231 (Art History Pedagogy & Practice 9(2)) doi:10.14713/ahpp.v9i2.2231
+
 #### Growing Up with Magnetrine Ships and Cooling Towers: Visualizing the Capitalocene in Simon Stålenhag's Tales from the Loop and Things from the Flood — Tom Lubek (2026)
 - 类型: 论文 · 状态: 同行评审 · 出处: Extrapolation 67 · 视角: 气候与生态
 - 核心想法: 把西蒙·斯塔伦哈格笔下的另一个瑞典读作资本主义重塑自然的图景，并质疑技术乌托邦式的怀旧能否通向更公正的未来。
 - 论文: https://doi.org/10.3828/extr.2026.14 (Extrapolation 67) doi:10.3828/extr.2026.14
+
+#### Kosmiczne kajdany. Kwestia robotnicza w niskobudżetowych filmach science fiction schyłku wieku — Wojciech Sitek (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Przestrzenie Teorii 46
+- 核心想法: 《宇宙镣铐》：在 1980—90 年代的低成本科幻片里，太空工人多是无名劳力、奴隶或威胁，资本主义则是无法逾越的地平线。
+- 论文: https://doi.org/10.14746/pt.2026.46.11 (Przestrzenie Teorii 46) doi:10.14746/pt.2026.46.11
+
+#### Loneliness as governance: isolation, insecurity, and control in Margaret Atwood’s speculative fiction — Cha Li, Xia Yuan (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Humanities and Social Sciences Communications · 视角: 女性主义与酷儿
+- 核心想法: 借阿伦特与鲍曼重读《使女的故事》、《疯癫亚当》三部曲与《最后死亡的是心脏》：孤独由权力制造，它瓦解反抗所需的纽带，使人易于管控。
+- 论文: https://doi.org/10.1057/s41599-026-09762-9 (Humanities and Social Sciences Communications) doi:10.1057/s41599-026-09762-9
 
 #### On the Uses of Science Fiction in Contemporary Art as the Planet Burns Down — Roger Luckhurst (2026)
 - 类型: 论文 · 状态: 同行评审 · 出处: Extrapolation 67 · 视角: 气候与生态
@@ -14355,6 +14415,11 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 - 核心想法: 2031 年，政变与内战使美国分裂为多个共和国和民兵割据地；而在另一重现实里，它仍是一个压迫性的一党制国家。
 - 页面: https://openlibrary.org/works/OL46028544W
 
+#### Fabrications — Zachary Mason (2026)
+- 类型: 小说 · 出处: Grove Press · 视角: 人工智能
+- 核心想法: 由人工智能讲述的近未来故事集：有的代表自然成为法律主体，有的在数百年间一再克隆已故的主人，有的陪护失智的女子。
+- 页面: https://groveatlantic.com/book/fabrications/
+
 #### Luminous — Silvia Park (2025)
 - 类型: 小说 · 出处: Simon & Schuster · 视角: 人工智能
 - 核心想法: 近未来统一后的朝鲜半岛，机器人随处可见，法律上是财产，却被一些人当作家人；故事围绕两人一机三位手足展开。
@@ -14787,6 +14852,11 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 - 核心想法: 两位女性在气候恶化的英国度过五十年，王室地产被交给国家用于再野化；获 2026 年阿瑟·克拉克奖。
 - 页面: https://openlibrary.org/works/OL45180993W
 
+#### A Guardian and a Thief — Megha Majumdar (2025)
+- 类型: 小说 · 出处: Alfred A. Knopf · 视角: 气候与生态
+- 核心想法: 气候灾变后不远未来的加尔各答，一周之内：即将赴美的一家人，被一个找食物的年轻小偷偷走了气候签证。
+- 页面: https://openlibrary.org/works/OL44319491W
+
 #### The Deluge — Stephen Markley (2023)
 - 类型: 小说 · 出处: Simon & Schuster · 视角: 气候与生态, 政策与政府 · 尚未与来源页面核对
 - 核心想法: 从 2013 到 2040 年的美国史诗，在气候崩溃中跟随科学家、行动者、评论员与生态破坏分子。
@@ -15024,6 +15094,11 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 - 类型: 小说 · 出处: 花城出版社 · 视角: 中文世界的未来, 气候与生态, 人工智能
 - 核心想法: 一座零排放人工岛上将召开决定人类命运的环境大会，资本巨头、环保者、流离的原住民与来自南方沿海的少女在此交汇；2026 年获银河奖与华语科幻星云奖。
 - 页面: https://www.chinawriter.com.cn/n1/2025/1127/c405064-40612886.html
+
+#### 脑洞问答机：关于人类未来的20种想象 — 王诺诺 (Wang Nuonuo) (2025)
+- 类型: 小说 · 出处: 四川大学出版社 · 视角: 中文世界的未来, 人工智能
+- 核心想法: 选自《科幻世界》同名专栏的二十个短篇，每篇回答一个“脑洞问题”，涉及星际探索、意识上传、人工智能与环境改造；2026 年获银河奖。
+- 页面: https://book.douban.com/subject/37558716/
 
 #### The Way Spring Arrives and Other Stories — Yu Chen, Regina Kanyu Wang (eds.) (2022)
 - 类型: 书 · 出处: Tordotcom · 视角: 中文世界的未来, 女性主义与酷儿
@@ -16672,11 +16747,23 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 - 视频: https://www.youtube.com/watch?v=dSS4yqd0x6o
 - 页面: https://en.wikipedia.org/wiki/Mercy_(2026_film)
 
+#### 星河入梦 (Per Aspera Ad Astra) — 韩延 (Han Yan) (2026)
+- 类型: 电影与剧集 · 视角: 中文世界的未来
+- 核心想法: 在长达数十年的星际航行中，休眠者活在自己设计的梦里；梦境系统失灵后，管理员与舰长必须从梦中唤醒船员。
+- 视频: https://www.youtube.com/watch?v=EEqO-9bT1vQ
+- 页面: https://en.wikipedia.org/wiki/Per_Aspera_Ad_Astra_(2026_film)
+
 #### Project Hail Mary — Phil Lord, Christopher Miller (from Andy Weir) (2026)
 - 类型: 电影与剧集 · 出处: Amazon MGM Studios · 视角: 太空
 - 核心想法: 一位中学教师在星际飞船上独自醒来，不记得自己的任务；改编自 Andy Weir 以科学解题推进的小说，飞船场景以实景搭建拍摄。
 - 视频: https://www.youtube.com/watch?v=m08TxIsFTRI
 - 页面: https://en.wikipedia.org/wiki/Project_Hail_Mary_(film)
+
+#### DreamQuil — Alex Prager (2026)
+- 类型: 电影与剧集 · 视角: 人工智能, 女性主义与酷儿
+- 核心想法: 在污染严重、朋友只在虚拟现实中相见的城市里，一名女子离家接受“重置心智”疗法，回来却发现替身机器人把她的生活过得更好。
+- 视频: https://www.youtube.com/watch?v=d2UBQVJNIb4
+- 页面: https://en.wikipedia.org/wiki/DreamQuil
 
 #### Klara and the Sun — Taika Waititi (2026)
 - 类型: 电影与剧集 · 出处: Columbia Pictures · 视角: 人工智能, 身体与生物技术
@@ -19625,6 +19712,11 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 - 核心想法: 借助勒古恩、德拉尼与罗宾逊的自述，指出科幻作家能带给前瞻研究的两种能力：跨领域综合，以及在想象世界的模型中推演后果。
 - 论文: https://doi.org/10.1002/ffo2.70065 (Futures & Foresight Science) doi:10.1002/ffo2.70065
 
+#### Learning Through Future Worlds: Exploring Pedagogical Value of Science Fiction for Education for Sustainable Development — Mehmet Galip Zorba, Arda Arıkan (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Sustainable Development · 视角: 气候与生态
+- 核心想法: 土耳其 88 名文学专业学生用十周阅读并讨论科幻，作为可持续发展教育；其中锻炼最多的是系统思维。
+- 论文: https://doi.org/10.1002/sd.72044 (Sustainable Development) doi:10.1002/sd.72044
+
 #### Delegation to artificial intelligence can increase dishonest behaviour — Nils Köbis, Zoe Rahwan, Raluca Rilla, Bramantyo Ibrahim Supriyatno, Clara Bersch, Tamer Ajaj, Jean-François Bonnefon, Iyad Rahwan (2025)
 - 类型: 论文 · 状态: 同行评审 · 出处: Nature 646: 126–134 · 视角: 人工智能
 - 核心想法: 当人们能用笼统目标把任务交给机器时，作弊更多；大语言模型执行彻底不诚实指令的比例远高于人类代理人。
@@ -20255,6 +20347,11 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 ### 非洲未来主义
 
 从 Sun Ra、Octavia Butler 与 1990 年代的理论家，到黑人量子未来主义、Africanfuturism 与非洲未来主义设计。
+
+#### Load-Bearing Imagination: Afrofuturism as Institutional Infrastructure in Black Opera — Tifara Brown (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Journal of Black Opera and Music Theatre 2 · 视角: 黑人未来
+- 核心想法: 以与辛辛那提歌剧院等合作的歌剧 LALOVAVI 为例，主张非洲未来主义不仅生产图像，也能建立持久的制度。
+- 论文: https://doi.org/10.36950/j-bom.2813-7906.2026.1.1 (Journal of Black Opera and Music Theatre 2) doi:10.36950/j-bom.2813-7906.2026.1.1
 
 #### Dismantling the Master's Clock: On Race, Space, and Time — Rasheedah Phillips (2025)
 - 类型: 书 · 出处: AK Press · 视角: 黑人未来
@@ -20958,6 +21055,11 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 - 核心想法: 与艺术家 Monira Al Qadiri 的访谈：石油既是被诅咒的魔力之物，也是一种研究方法，从科威特的采珠往昔谈到环境崩溃。
 - 论文: https://doi.org/10.3828/extr.2026.16 (Extrapolation 67) doi:10.3828/extr.2026.16
 
+#### Sinofuturism Reconsidered — Guangyi Li (李广益) (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Oxford Research Encyclopedia of Literature · 视角: 中文世界的未来, 去殖民与非西方
+- 核心想法: 批评“中华未来主义”把中国塑造成非人的未来他者，延续东方主义；并以范文南的《中国2098》、刘宇昆的丝绸朋克与《流浪地球》提出另一种想象。
+- 论文: https://doi.org/10.1093/9780197851470.003.1550 (Oxford Research Encyclopedia of Literature) doi:10.1093/9780197851470.003.1550
+
 #### The Future Is Disabled: Prophecies, Love Notes and Mourning Songs — Leah Lakshmi Piepzna-Samarasinha (2022)
 - 类型: 书 · 出处: Arsenal Pulp Press · 视角: 政策与政府, 气候与生态
 - 核心想法: 以残障正义穿越疫情与气候崩溃：残障者早已知道如何在未来中幸存。
@@ -21226,6 +21328,11 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 ### 太阳朋克、渐进乌托邦与希望的未来
 
 要让可欲的未来重新变得可以想象的运动：太阳朋克、希望朋克、渐进乌托邦与“存在的希望”。
+
+#### Sustainable lifestyles in contemporary solarpunk — Gregers Andersen, Karl Emil Rosenbæk Reetz (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Handbook of Research on Sustainable Lifestyles (Edward Elgar) · 视角: 气候与生态
+- 核心想法: 把太阳朋克故事读作一种关于生活方式的思辨设计装置，其核心有三：自给自足、协作与生态感受力。
+- 论文: https://doi.org/10.4337/9781035324040.00035 (Handbook of Research on Sustainable Lifestyles (Edward Elgar)) doi:10.4337/9781035324040.00035
 
 #### Abundance — Ezra Klein, Derek Thompson (2025)
 - 类型: 书 · 出处: Avid Reader Press · 视角: 政策与政府 · 尚未与来源页面核对
@@ -22152,6 +22259,16 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 - 类型: 论文 · 状态: 预印本 · 出处: arXiv (ICML 2026 Workshop on Forecasting as a New Frontier of Intelligence) · 视角: 人工智能
 - 核心想法: AI 预测系统已接近超级预测者水平；研究表明，集成的收益主要来自组合准确而彼此不同的模型，因为前沿模型的预测高度相关。
 - 论文: https://arxiv.org/abs/2606.29661 (arXiv (ICML 2026 Workshop on Forecasting as a New Frontier of Intelligence))
+
+#### 15 Predictions for AI in 2027 — Mustafa Suleyman (2026)
+- 类型: 文章与报告 · 出处: mustafa-suleyman.ai · 视角: 人工智能, 政策与政府
+- 核心想法: 微软 AI 负责人自称“深感震动”，预测 2027 年训练算力暴增、AI 自我改进、关键设施遭大规模网络攻击，并呼吁实验室与各国合作。
+- 页面: https://mustafa-suleyman.ai/15-predictions-for-ai-in-2027
+
+#### 3 things I think will happen with AI in 2027 — Kelsey Piper (2026)
+- 类型: 文章与报告 · 出处: The Argument · 视角: 人工智能
+- 核心想法: 一位记者先公开为自己对 2026 年的 AI 预测打分（从 A 到 C-），再作新的预测：技术进步比预想更快，AI 文字的泛滥则比预想更慢。
+- 页面: https://www.theargumentmag.com/p/3-things-i-think-will-happen-with
 
 #### Can language models forecast inductively? — Liv G. d'Aliberti, Lillio Mok, Kate Sieck, Manoel Horta Ribeiro (2026)
 - 类型: 论文 · 状态: 预印本 · 出处: arXiv (ICLR 2027) · 视角: 人工智能

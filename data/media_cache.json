@@ -37859,8 +37859,10 @@
 "c": "#7c7c7c"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/8/86/The_Foundation_Pit_1973.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/8a67400a7cd67257.webp",
+"w": 528,
+"h": 827,
+"c": "#f3f3eb"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Fordlandia.JPG/1280px-Fordlandia.JPG": {
 "src": "assets/img/24a50d4eb08c9f74.webp",
@@ -38005,8 +38007,10 @@
 "c": "#6f7783"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/f/f3/A_Conversation_with_Fred_Turner_on_Democracy_and_Media_7m24s.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/7133a04b0dc98fcb.webp",
+"w": 632,
+"h": 842,
+"c": "#a39594"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/0/07/Nostradamus_Centuries_1555.jpg": {
 "src": "assets/img/187b1f2eb4438777.webp",
@@ -38147,8 +38151,10 @@
 "c": "#d5d5d5"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/a/ae/YMOHosono2008%28cropped%29.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/2ff1c1765052c45b.webp",
+"w": 800,
+"h": 783,
+"c": "#3c3f3c"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/c/c2/Oesterheld_joven.jpg": {
 "src": "assets/img/a90ef266a28ec217.webp",
@@ -38285,8 +38291,10 @@
 "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/a/a7/Chi_ta-wei.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/b82f3fb8bad39007.webp",
+"w": 800,
+"h": 808,
+"c": "#78756f"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/4/4f/Stazione_Sant%27Elia.jpg": {
 "failed": true,
@@ -38469,8 +38477,10 @@
 "c": "#707070"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/f/fe/Rita_Indiana_Hernadez.JPG": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/001b9afba78fa009.webp",
+"w": 375,
+"h": 565,
+"c": "#607779"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Sapiens_-_A_Brief_History_of_Humankind.jpg/1280px-Sapiens_-_A_Brief_History_of_Humankind.jpg": {
 "src": "assets/img/173d224fe32bf7ae.webp",
@@ -38649,8 +38659,10 @@
 "c": "#9f8884"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/f/f2/Mary_Flanagan_at_work.png": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/aac4140616683dc6.webp",
+"w": 790,
+"h": 1182,
+"c": "#9c9086"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/7/78/Blackout_%28Marc_Elsberg%2C_2012%29.jpg": {
 "src": "assets/img/d29b4b8433a84918.webp",
@@ -38927,8 +38939,10 @@
 "c": "#558782"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/2/20/Vandana_Singh_for_The_British_Library.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/c9c6a77db99b7e92.webp",
+"w": 800,
+"h": 760,
+"c": "#908f88"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Hiromi_Ozaki_by_Joi_Ito.jpg/1280px-Hiromi_Ozaki_by_Joi_Ito.jpg": {
 "src": "assets/img/43d2be6e5a75b51b.webp",
@@ -39505,5 +39519,342 @@
 "w": 800,
 "h": 450,
 "c": "#524f4a"
+},
+"video:youtube:d2UBQVJNIb4": {
+"url": "https://www.youtube.com/watch?v=d2UBQVJNIb4",
+"ok": true,
+"platform": "youtube",
+"id": "d2UBQVJNIb4",
+"title": "Dreamquil (2026) | Official Trailer (feat. Elizabeth Banks) | Watch At Home",
+"author": "Paramount Movies",
+"thumbnail": "https://i.ytimg.com/vi/d2UBQVJNIb4/hqdefault.jpg"
+},
+"video:youtube:EEqO-9bT1vQ": {
+"url": "https://www.youtube.com/watch?v=EEqO-9bT1vQ",
+"ok": true,
+"platform": "youtube",
+"id": "EEqO-9bT1vQ",
+"title": "Per Aspera Ad Astra International Trailer | 《星河入梦》国际预告",
+"author": "CMC Pictures",
+"thumbnail": "https://i.ytimg.com/vi/EEqO-9bT1vQ/hqdefault.jpg"
+},
+"doi:10.1111/1468-4446.70207": {
+"doi": "10.1111/1468-4446.70207",
+"ok": true,
+"type": "doi",
+"title": "The Fiction is the Infrastructure: Towards a Sociology of Materialized Science Fiction",
+"authors": [
+"Ali Rıza Taşkale"
+],
+"n_authors": 1,
+"year": 2026,
+"venue": "The British Journal of Sociology",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://onlinelibrary.wiley.com/termsAndConditions#vor",
+"is_cc": false,
+"url": "https://doi.org/10.1111/1468-4446.70207"
+},
+"doi:10.1177/01622439261519036": {
+"doi": "10.1177/01622439261519036",
+"ok": true,
+"type": "doi",
+"title": "Just or Fast Energy Transition: The Public–Private Shift in Nuclear Fusion Research as a Clash of Sociotechnical Imaginaries",
+"authors": [
+"Alessio Giacometti"
+],
+"n_authors": 1,
+"year": 2026,
+"venue": "Science, Technology, &amp; Human Values",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.1177/01622439261519036"
+},
+"doi:10.1080/09505431.2026.2777502": {
+"doi": "10.1080/09505431.2026.2777502",
+"ok": true,
+"type": "doi",
+"title": "The shifting socio-technical imaginaries of personal protective equipment (PPE) in China’s pandemic responses (2020–2022)",
+"authors": [
+"Xuanxuan Tan",
+"Andy Ke Zhu"
+],
+"n_authors": 2,
+"year": 2026,
+"venue": "Science as Culture",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://doi.org/10.1080/policies-text-data-mining",
+"is_cc": false,
+"url": "https://doi.org/10.1080/09505431.2026.2777502"
+},
+"doi:10.14746/sr.55451": {
+"doi": "10.14746/sr.55451",
+"ok": true,
+"type": "doi",
+"title": "Humanistic AI and quantum sovereignty: national imaginaries and future visions in Italian technology narratives",
+"authors": [
+"Suania Acampa"
+],
+"n_authors": 1,
+"year": 2026,
+"venue": "Society Register",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://creativecommons.org/licenses/by-nc/4.0",
+"is_cc": true,
+"url": "https://doi.org/10.14746/sr.55451"
+},
+"doi:10.1080/13642529.2026.2780846": {
+"doi": "10.1080/13642529.2026.2780846",
+"ok": true,
+"type": "doi",
+"title": "Chronoschisms: how imagined futures reorganize memorable pasts",
+"authors": [
+"Victoria Fareld"
+],
+"n_authors": 1,
+"year": 2026,
+"venue": "Rethinking History",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.1080/13642529.2026.2780846"
+},
+"doi:10.33621/jdsr.v8i364951": {
+"doi": "10.33621/jdsr.v8i364951",
+"ok": true,
+"type": "doi",
+"title": "Producing comfort futures",
+"authors": [
+"Martin Berg",
+"Maria Engberg",
+"Katarzyna Gruszka"
+],
+"n_authors": 3,
+"year": 2026,
+"venue": "Journal of Digital Social Research",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://creativecommons.org/licenses/by-sa/4.0",
+"is_cc": true,
+"url": "https://doi.org/10.33621/jdsr.v8i364951"
+},
+"doi:10.36253/rar-22008": {
+"doi": "10.36253/rar-22008",
+"ok": true,
+"type": "doi",
+"title": "Beyond Conservation: Strategic Foresight as New Methodology for Heritage Participatory Conservation",
+"authors": [
+"Alessia Strozzi",
+"Chiara Mariotti"
+],
+"n_authors": 2,
+"year": 2026,
+"venue": "Restauro Archeologico",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://creativecommons.org/licenses/by/4.0",
+"is_cc": true,
+"url": "https://doi.org/10.36253/rar-22008"
+},
+"doi:10.1093/geroni/igag127.2212": {
+"doi": "10.1093/geroni/igag127.2212",
+"ok": true,
+"type": "doi",
+"title": "Memento Eligere: Design Fiction as Method for Longevity Equity Research",
+"authors": [
+"Nicola Palmarini",
+"Beatrice Ferrarini",
+"Aylin Tschoepe",
+"Camilla Borghi"
+],
+"n_authors": 4,
+"year": 2026,
+"venue": "Innovation in Aging",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.1093/geroni/igag127.2212"
+},
+"doi:10.1093/9780197851470.003.1550": {
+"doi": "10.1093/9780197851470.003.1550",
+"ok": true,
+"type": "doi",
+"title": "Sinofuturism Reconsidered",
+"authors": [
+"Guangyi Li"
+],
+"n_authors": 1,
+"year": 2026,
+"venue": "Oxford Research Encyclopedia of Literature",
+"crossref_type": "reference-entry",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.1093/9780197851470.003.1550"
+},
+"doi:10.36950/j-bom.2813-7906.2026.1.1": {
+"doi": "10.36950/j-bom.2813-7906.2026.1.1",
+"ok": true,
+"type": "doi",
+"title": "Load-Bearing Imagination: Afrofuturism as Institutional Infrastructure in Black Opera",
+"authors": [
+"Tifara Brown"
+],
+"n_authors": 1,
+"year": 2026,
+"venue": "Journal of Black Opera and Music Theatre",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.36950/j-bom.2813-7906.2026.1.1"
+},
+"doi:10.4337/9781035324040.00035": {
+"doi": "10.4337/9781035324040.00035",
+"ok": true,
+"type": "doi",
+"title": "Sustainable lifestyles in contemporary solarpunk",
+"authors": [
+"Gregers Andersen",
+"Karl Emil Rosenbæk Reetz"
+],
+"n_authors": 2,
+"year": 2026,
+"venue": "Handbook of Research on Sustainable Lifestyles",
+"crossref_type": "book-chapter",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.4337/9781035324040.00035"
+},
+"doi:10.14713/ahpp.v9i2.2231": {
+"doi": "10.14713/ahpp.v9i2.2231",
+"ok": true,
+"type": "doi",
+"title": "Art History and/as Speculative Fiction",
+"authors": [
+"Amy Hamlin"
+],
+"n_authors": 1,
+"year": 2026,
+"venue": "Art History Pedagogy &amp; Practice",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.14713/ahpp.v9i2.2231"
+},
+"doi:10.1057/s41599-026-09762-9": {
+"doi": "10.1057/s41599-026-09762-9",
+"ok": true,
+"type": "doi",
+"title": "Loneliness as governance: isolation, insecurity, and control in Margaret Atwood’s speculative fiction",
+"authors": [
+"Cha Li",
+"Xia Yuan"
+],
+"n_authors": 2,
+"year": 2026,
+"venue": "Humanities and Social Sciences Communications",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+"is_cc": true,
+"url": "https://doi.org/10.1057/s41599-026-09762-9"
+},
+"doi:10.14746/pt.2026.46.11": {
+"doi": "10.14746/pt.2026.46.11",
+"ok": true,
+"type": "doi",
+"title": "Kosmiczne kajdany. Kwestia robotnicza w niskobudżetowych filmach science fiction schyłku wieku",
+"authors": [
+"Wojciech Sitek"
+],
+"n_authors": 1,
+"year": 2026,
+"venue": "Przestrzenie Teorii",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+"is_cc": true,
+"url": "https://doi.org/10.14746/pt.2026.46.11"
+},
+"doi:10.1002/sd.72044": {
+"doi": "10.1002/sd.72044",
+"ok": true,
+"type": "doi",
+"title": "Learning Through Future Worlds: Exploring Pedagogical Value of Science Fiction for Education for Sustainable Development",
+"authors": [
+"Mehmet Galip Zorba",
+"Arda Arıkan"
+],
+"n_authors": 2,
+"year": 2026,
+"venue": "Sustainable Development",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://onlinelibrary.wiley.com/termsAndConditions#vor",
+"is_cc": false,
+"url": "https://doi.org/10.1002/sd.72044"
+},
+"loc:https://i.ytimg.com/vi/EEqO-9bT1vQ/hqdefault.jpg": {
+"src": "assets/img/4dba67fa03feceab.webp",
+"w": 480,
+"h": 360,
+"c": "#393133"
+},
+"loc:https://i.ytimg.com/vi/d2UBQVJNIb4/maxresdefault.jpg": {
+"src": "assets/img/67133dafe3c8a6e3.webp",
+"w": 800,
+"h": 450,
+"c": "#60503f"
+},
+"loc:https://i.ytimg.com/vi/EEqO-9bT1vQ/maxresdefault.jpg": {
+"src": "assets/img/fbbeb51f92733511.webp",
+"w": 800,
+"h": 450,
+"c": "#4c4044"
+},
+"loc:https://substackcdn.com/image/fetch/$s_!OUt2!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8ba46bf9-0fdf-4306-8662-162d4f377373_1536x1024.png": {
+"src": "assets/img/09c400e847dbdf5e.webp",
+"w": 800,
+"h": 450,
+"c": "#403d36"
+},
+"loc:https://i.ytimg.com/vi/d2UBQVJNIb4/hqdefault.jpg": {
+"src": "assets/img/156c69ded174b02c.webp",
+"w": 480,
+"h": 360,
+"c": "#483c2f"
+},
+"loc:https://mustafa-suleyman.ai/images/posts/15-predictions-for-ai-in-2027-currents.jpg": {
+"src": "assets/img/3f35388379931eec.webp",
+"w": 800,
+"h": 452,
+"c": "#dfccb2"
+},
+"loc:https://covers.openlibrary.org/b/id/14841804-L.jpg": {
+"src": "assets/img/d4251e79b15f89aa.webp",
+"w": 139,
+"h": 220,
+"c": "#42792b"
+},
+"loc:https://covers.openlibrary.org/b/id/15137825-L.jpg": {
+"src": "assets/img/27a8e9d439cf70e5.webp",
+"w": 146,
+"h": 219,
+"c": "#ccb281"
+},
+"loc:https://groveatlantic.com/core/wp-content/uploads/2026/03/9780802168665_FC.jpg": {
+"src": "assets/img/f9d8d6d3d04be2a5.webp",
+"w": 800,
+"h": 1218,
+"c": "#ca9a72"
 }
 }
