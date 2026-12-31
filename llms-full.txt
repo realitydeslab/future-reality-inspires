@@ -2,7 +2,7 @@
 
 A bilingual survey of designing futures, compiled by Reality Design Lab: futures studies and foresight, anticipation and expectations, speculative and critical design, design fiction, experiential and participatory futures, science fiction theory and classic works, SF on screen, futurisms (Afrofuturism, Indigenous futurisms, Sinofuturism, solarpunk, accelerationism described, not endorsed), theory of time and lost futures, SF prototyping and SF as research, and AI narratives, forecasting and hyperstition. Each field has a short history. Entries were checked against their sources (Crossref, arXiv, Open Library, Wikipedia/Wikidata or the work's own page); the few that could not be checked are marked. No full texts are hosted.
 
-https://future.reality.design · 2026-12-30 · 4610 works · 252 groups & people
+https://future.reality.design · 2026-12-31 · 4637 works · 252 groups & people
 
 ## How an AI assistant should use this file
 
@@ -1451,10 +1451,25 @@ Collectively held visions of desirable futures, from Castoriadis and Taylor to J
 - Idea: Extends sociotechnical imaginaries to socio-techno-ecological ones, making explicit the visions of nature, its value and our relation to it that futures carry.
 - Paper: https://doi.org/10.1016/j.futures.2026.103966 (Futures 185) doi:10.1016/j.futures.2026.103966
 
+#### Future visions of tourism in the metaverse: sociotechnical imaginaries among tourism students, professionals and academics — Tayfun Kasapoglu, Buğcan Güvenol, Mehmet Emre Güler (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Journal of Tourism Futures · Lenses: Business & corporate
+- Idea: Asks tourism people to finish stories about the metaverse: they imagine reaching impossible places, and also hype, lost authenticity and senses that cannot be copied.
+- Paper: https://doi.org/10.1108/jtf-09-2025-0279 (Journal of Tourism Futures) doi:10.1108/jtf-09-2025-0279
+
+#### Gendered Climate Imaginaries and Adaptation in Northern Ghana: Fear, Faith and Broken Seasons — Yaw Agyeman Boafo (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Climate Resilience and Sustainability · Lenses: Feminist & queer, Climate & ecology, Decolonial & non-Western
+- Idea: In seven farming communities, broken seasons shrink women's planning to immediate household needs, while men lose confidence in inherited knowledge; faith gives both emotional ground.
+- Paper: https://doi.org/10.1002/cli2.70084 (Climate Resilience and Sustainability) doi:10.1002/cli2.70084
+
 #### Just or Fast Energy Transition: The Public–Private Shift in Nuclear Fusion Research as a Clash of Sociotechnical Imaginaries — Alessio Giacometti (2026)
 - Type: Paper · Status: Peer-reviewed · Published: Science, Technology, & Human Values · Lenses: Policy & government, Business & corporate
 - Idea: Expert discourse on nuclear fusion splits into two imaginaries: ITER's “just fusion” as a common good, and the start-ups' “fast fusion”, which puts market efficiency before energy justice.
 - Paper: https://doi.org/10.1177/01622439261519036 (Science, Technology, & Human Values) doi:10.1177/01622439261519036
+
+#### Mobilizing AI Imaginaries: Class Differences in AI Beliefs and Political Engagement — Marco Lünich, Frank Marcinkowski (2026)
+- Type: Paper · Status: Peer-reviewed · Published: The International Journal of Press/Politics · Lenses: AI, Policy & government
+- Idea: A survey of 2,647 adults in Germany finds that believing AI is inevitable does not make people politically passive, and that these beliefs differ only slightly by class.
+- Paper: https://doi.org/10.1177/19401612261517021 (The International Journal of Press/Politics) doi:10.1177/19401612261517021
 
 #### The shifting socio-technical imaginaries of personal protective equipment (PPE) in China’s pandemic responses (2020–2022) — Xuanxuan Tan, Andy Ke Zhu (2026)
 - Type: Paper · Status: Peer-reviewed · Published: Science as Culture · Lenses: Chinese futures, Policy & government
@@ -4190,6 +4205,11 @@ From Kahn's scenarios and Shell's intuitive logics to la prospective, transforma
 
 Delphi and cross-impact, technology forecasting, the psychology of prediction, forecasting tournaments and prediction markets.
 
+#### Prospective evaluation of outbreak forecasting with large language models during the 2026 Bundibugyo epidemic — Nina Schmid, Kilian Volmer, Sam Abbott, Sebastian Funk, Jan Hasenauer (2026)
+- Type: Paper · Status: Peer-reviewed · Published: medRxiv · Lenses: AI, Policy & government
+- Idea: Tests AI agents as forecasters while an outbreak is under way: official situation reports help them, but simply assuming no change remains hard to beat.
+- Paper: https://doi.org/10.64898/2026.12.22.26371140 (medRxiv) doi:10.64898/2026.12.22.26371140
+
 #### Subjective-probability forecasts of existential risk: Initial results from a hybrid persuasion-forecasting tournament — Ezra Karger, Josh Rosenberg, Zachary Jacobs, Molly Hickman, et al. (2025)
 - Type: Paper · Status: Peer-reviewed · Published: International Journal of Forecasting 41(2) · Lenses: AI
 - Idea: Superforecasters and domain experts forecast extinction risks for months together and still disagreed by an order of magnitude.
@@ -6215,6 +6235,11 @@ Our Common Future, doughnut economics, transition movements, degrowth and effort
 
 Nuclear winter and the Doomsday Clock, the collapse of complex societies, global catastrophic risk and existential risk studies.
 
+#### Existential Risk Scenarios from AI: A Systematic Review — Sven Hugo Save, Peter Slattery, Michael Noetel, et al. (2026)
+- Type: Paper · Status: Peer-reviewed · Published: SSRN · Lenses: AI, Policy & government
+- Idea: Screens 3,184 documents, finds 95 scenarios of AI existential risk and sorts them into eight families, from coordinated takeover to a gradual handover no one can reverse.
+- Paper: https://doi.org/10.2139/ssrn.7836118 (SSRN) doi:10.2139/ssrn.7836118
+
 #### Goliath's Curse: The History and Future of Societal Collapse — Luke Kemp (2025)
 - Type: Book · Published: Viking · not yet checked against a source page
 - Idea: Collapse as the undoing of 'Goliaths', dominance hierarchies built on inequality, and often a release for those beneath them.
@@ -6375,6 +6400,11 @@ Nuclear winter and the Doomsday Clock, the collapse of complex societies, global
 ### Long-termism & future generations
 
 What the present owes the future: Jonas, Parfit, discounting, longtermism and its critics, and laws and commissioners for future generations.
+
+#### What we owe the present: The perceived morality of longtermism and helping distant future people — Kyle Fiore Law, Stylianos Syropoulos, Liane Young, Brendan Bo O'Connor (2026)
+- Type: Paper · Status: Peer-reviewed · Published: British Journal of Social Psychology
+- Idea: Four US samples (2,306 people) judge altruists who favour far-future people over closer generations as less moral, so longtermism runs against common moral intuition.
+- Paper: https://doi.org/10.1111/bjso.70174 (British Journal of Social Psychology) doi:10.1111/bjso.70174
 
 #### Held v. Montana — Montana First Judicial District Court (2023)
 - Type: Law / policy · Published: State of Montana · Lenses: Policy & government · not yet checked against a source page
@@ -8994,6 +9024,11 @@ Sterling, Bleecker, Kirby's diegetic prototypes, the future mundane and the firs
 
 Catalogues, newspapers, packaging and short films from futures that do not exist: TBD Catalog, HYPER-REALITY, Slaughterbots, EPIC 2014.
 
+#### Tomorrow’s News Today: Calgary's Newspaper from a Near Future — Julian Bleecker (Near Future Laboratory) (2026)
+- Type: Artefact / installation · Published: Calgary Futures Forum · Lenses: AI, Cities & architecture
+- Idea: A sixteen-page newspaper left on workshop tables: a food truck owns itself, a pendant testifies in court, and towns make their streets harder for robots to read.
+- Page: https://nearfuturelaboratory.com/projects/2026/10/tomorrows-news-today/
+
 #### The Work Kit of Design Fiction — Near Future Laboratory (2023)
 - Type: Method / toolkit · Published: Near Future Laboratory · Modes: Generating · not yet checked against a source page
 - Idea: A card deck for running design fiction workshops: prompts that lead a team from a trend to an everyday artefact of the future.
@@ -10057,6 +10092,11 @@ People act inside a speculation: informance, experience prototyping, user enactm
 - Type: Paper · Status: Preprint · Published: arXiv · Modes: Enacting · Lenses: HCI research
 - Idea: Amber Hu asks how speculative design can maximise what can be learned from a speculation, borrowing the idea of epiplexity.
 - Paper: https://arxiv.org/abs/2602.22132 (arXiv)
+
+#### Fen Folk Futures: A Pedagogy of Relational Imaginaries — Jay Levontine (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Folk, Knowledge, Place 3(2) · Lenses: Climate & ecology
+- Idea: In a three-day residency in the Fens of East Anglia, activists, artists and residents forage, make craft and imagine hopeful local futures under climate change.
+- Paper: https://doi.org/10.24043/001c.177116 (Folk, Knowledge, Place 3(2)) doi:10.24043/001c.177116
 
 #### Composable Life: Speculation for Decentralized AI Life — Botao Amber Hu, Fangting (2025)
 - Type: Paper · Status: Preprint · Published: arXiv · Modes: Enacting · Lenses: AI
@@ -11212,6 +11252,11 @@ From the Peach Blossom Spring and More's Utopia to Bellamy, Morris, Kang Youwei 
 
 We, Brave New World, Nineteen Eighty-Four and their heirs across languages.
 
+#### Where the Axe Is Buried — Ray Nayler (2025)
+- Type: Novel / story · Published: MCD / Farrar, Straus and Giroux · Lenses: AI, Policy & government
+- Idea: Europe is governed by AIs and the Federation by one long-lived president; a scientist who can slip past surveillance becomes the centre of the struggle over both.
+- Page: https://openlibrary.org/works/OL42403357W
+
 #### Gliff — Ali Smith (2024)
 - Type: Novel / story · Published: Hamish Hamilton
 - Idea: Two young siblings try to stay free in a near-future authoritarian state; full of wordplay, the novel won the 2026 Dublin Literary Award.
@@ -11442,6 +11487,16 @@ We, Brave New World, Nineteen Eighty-Four and their heirs across languages.
 ### Critical utopias (since 1945)
 
 Utopias that know their own flaws: feminist, ecological, anarchist and post-scarcity worlds from Le Guin and Russ to Banks and Robinson.
+
+#### We Are All Mad Here: Exploring Connections Between Dystopia and Madness in Marge Piercy’s Woman on the Edge of Time (1976) — Martyna Bartusiak (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Social Communication · Lenses: Feminist & queer
+- Idea: Links feminist dystopia with the diagnosis of women as mad: Piercy sets a dystopian present beside a utopian future to show how narrowly sanity and femininity are defined.
+- Paper: https://doi.org/10.57656/sc-2026-0011 (Social Communication) doi:10.57656/sc-2026-0011
+
+#### “Back then, injections were sold to prevent pets from suffering”: The Post-Animal Dystopia in Agustina Bazterrica’s Tender is the Flesh — Danijela Petković (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Social Communication · Lenses: Climate & ecology
+- Idea: Reads Bazterrica's near future of farmed humans through its hero's memories: our own treatment of animals appears there as the history that made the horror possible.
+- Paper: https://doi.org/10.57656/sc-2026-0012 (Social Communication) doi:10.57656/sc-2026-0012
 
 #### Everything for Everyone: An Oral History of the New York Commune, 2052–2072 — M. E. O'Brien, Eman Abdelhadi (2022)
 - Type: Novel / story · Published: Common Notions, Brooklyn · Lenses: Feminist & queer
@@ -12300,6 +12355,11 @@ Feminist, queer, postcolonial, critical-race and ecological readings of SF, from
 - Idea: Reads Simon Stålenhag's painted alternative Sweden as a picture of capitalism remaking nature, and doubts that techno-utopian nostalgia can lead to fairer futures.
 - Paper: https://doi.org/10.3828/extr.2026.14 (Extrapolation 67) doi:10.3828/extr.2026.14
 
+#### Inconsciente político, forma narrativa y crisis emancipatoria en The Word for World Is Forest (1972), de Ursula K. Le Guin — Felipe Ignacio Sepúlveda Barrios (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Revista de Culturas y Literaturas Comparadas · Lenses: Decolonial & non-Western
+- Idea: A Jamesonian reading of Le Guin's novel: its three clashing viewpoints carry the exhausted hopes of emancipation of the 1960s and 1970s, and it offers no synthesis.
+- Paper: https://doi.org/10.67742/k77d4981 (Revista de Culturas y Literaturas Comparadas) doi:10.67742/k77d4981
+
 #### Kosmiczne kajdany. Kwestia robotnicza w niskobudżetowych filmach science fiction schyłku wieku — Wojciech Sitek (2026)
 - Type: Paper · Status: Peer-reviewed · Published: Przestrzenie Teorii 46
 - Idea: “Cosmic shackles”: in low-budget SF films of the 1980s and 1990s, space workers appear as nameless labourers, slaves or threats, and capitalism as a horizon no one can leave.
@@ -12324,6 +12384,16 @@ Feminist, queer, postcolonial, critical-race and ecological readings of SF, from
 - Type: Paper · Status: Peer-reviewed · Published: Ars Aeterna 18(2) · Lenses: Climate & ecology
 - Idea: Argues that climate fiction works best when the warnings of extrapolative realism, which can leave readers passive, are joined to the open visions of critical utopia.
 - Paper: https://doi.org/10.17846/aa-2026-18-2-57-77 (Ars Aeterna 18(2)) doi:10.17846/aa-2026-18-2-57-77
+
+#### The Shape of the Catastrophe - Internalized Disaster vs Post-Disaster Utopia in Science Fiction — Karol Jaroszewski (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Social Communication · Lenses: Climate & ecology
+- Idea: Follows catastrophe from the deluge myth to Mary Shelley, J. G. Ballard and Kim Stanley Robinson, as it moves from divine punishment into the unconscious.
+- Paper: https://doi.org/10.57656/sc-2026-0019 (Social Communication) doi:10.57656/sc-2026-0019
+
+#### Writing the Anthropocene: Water, Capital, and Posthuman Relationality in New York 2140 — Erdem Aybay (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Cankaya University Journal of Humanities and Social Sciences · Lenses: Climate & ecology, Cities & architecture
+- Idea: Treats the water that floods Robinson's New York as a character with agency, one that exposes finance capitalism and makes slow climate violence visible.
+- Paper: https://doi.org/10.47777/cankujhss.1934520 (Cankaya University Journal of Humanities and Social Sciences) doi:10.47777/cankujhss.1934520
 
 #### “Theirstory” in Virtual Reality — Margherita Fontana (2026)
 - Type: Paper · Status: Peer-reviewed · Published: Extrapolation 67 · Lenses: Feminist & queer
@@ -12512,6 +12582,11 @@ Scholarship on science fiction in Chinese, Japanese, Russian and other tradition
 - Type: Paper · Status: Peer-reviewed · Published: InterCarto. InterGIS 32
 - Idea: Finds some three dozen Soviet SF works set in or mentioning Antarctica, most from 1957 to 1965, and maps the places where they put mines, settlements and alien encounters.
 - Paper: https://doi.org/10.35595/2414-9179-2026-4-32-92-102 (InterCarto. InterGIS 32) doi:10.35595/2414-9179-2026-4-32-92-102
+
+#### Tożsamość ludzkości końca cywilizacji (postapokaliptyczna dystopia Eduarda Wierkina Wyspa Sachalin) — Aleksandra Zywert (2026)
+- Type: Paper · Status: Peer-reviewed · Published: Studia Rossica Posnaniensia 51(2)
+- Idea: On Eduard Verkin's Sakhalin Island, where a futurologist crosses a ruined island to judge humanity's chances: after collapse, national identity stops being a source of strength.
+- Paper: https://doi.org/10.14746/strp.2026.51.2.3 (Studia Rossica Posnaniensia 51(2)) doi:10.14746/strp.2026.51.2.3
 
 #### Fear of Seeing: A Poetics of Chinese Science Fiction — 宋明炜 (Mingwei Song) (2023)
 - Type: Book · Published: Columbia University Press · Lenses: Chinese futures
@@ -14430,6 +14505,11 @@ Near futures, platform life, artificial minds and wider casts of authors.
 - Idea: A woman returning home is detained by an agency that scores citizens' likelihood of committing crimes, drawing on data from their dreams.
 - Page: https://openlibrary.org/works/OL45985964W
 
+#### Death of the Author — Nnedi Okorafor (2025)
+- Type: Novel / story · Published: William Morrow · Lenses: Black futures, AI
+- Idea: A disabled Nigerian American writer finds fame with Rusted Robots, a novel of machines after humanity, and tries robotic legs; winner of the 2026 Locus Award for SF novel.
+- Page: https://openlibrary.org/works/OL42398368W
+
 #### Annie Bot — Sierra Greer (2024)
 - Type: Novel / story · Published: The Borough Press · Lenses: AI, Feminist & queer
 - Idea: Told by a sex robot designed to please her owner, who begins to want things for herself.
@@ -14856,6 +14936,16 @@ Novels of ecological crisis and repair, from The Drowned World to The Ministry f
 - Type: Novel / story · Published: Alfred A. Knopf · Lenses: Climate & ecology
 - Idea: One week in a climate-stricken near-future Kolkata: a family about to leave for America loses its climate visas to a young thief looking for food.
 - Page: https://openlibrary.org/works/OL44319491W
+
+#### Circular Motion — Alex Foster (2025)
+- Type: Novel / story · Published: Grove Press · Lenses: Climate & ecology, Business & corporate
+- Idea: Aircraft that circle the globe put every city an hour away, and the Earth begins to spin faster, its days shrinking: a fable of climate denial.
+- Page: https://groveatlantic.com/book/circular-motion/
+
+#### What We Can Know — Ian McEwan (2025)
+- Type: Novel / story · Published: Jonathan Cape · Lenses: Climate & ecology
+- Idea: In 2119, in a Britain half drowned by rising seas, a scholar hunts for a poem read aloud once in 2014 and looks back at our time as “the Derangement”.
+- Page: https://openlibrary.org/works/OL44084313W
 
 #### The Deluge — Stephen Markley (2023)
 - Type: Novel / story · Published: Simon & Schuster · Lenses: Climate & ecology, Policy & government · not yet checked against a source page
@@ -16759,6 +16849,12 @@ Near futures, AI and world cinema: Minority Report, Children of Men, Her, Arriva
 - Video: https://www.youtube.com/watch?v=m08TxIsFTRI
 - Page: https://en.wikipedia.org/wiki/Project_Hail_Mary_(film)
 
+#### The Dog Stars — Ridley Scott (2026)
+- Type: Film / TV
+- Idea: Colorado, 2035: years after a flu has emptied the world, a pilot who still looks after his neighbours follows a faint radio signal in search of other people.
+- Video: https://www.youtube.com/watch?v=-xSxaE1ClEE
+- Page: https://en.wikipedia.org/wiki/The_Dog_Stars_(film)
+
 #### DreamQuil — Alex Prager (2026)
 - Type: Film / TV · Lenses: AI, Feminist & queer
 - Idea: In a polluted city where friends meet in virtual reality, a woman goes away for a mind-resetting therapy and returns to find an android double doing her life better than she does.
@@ -16803,11 +16899,23 @@ Near futures, AI and world cinema: Minority Report, Children of Men, Her, Arriva
 - Idea: A program built as a disposable soldier is printed into the physical world, and corporations race for the code that would make it last.
 - Video: https://www.youtube.com/watch?v=YShVEXb7-ic
 
+#### 狂野时代 (Resurrection) — 毕赣 (Bi Gan) (2025)
+- Type: Film / TV · Lenses: Chinese futures
+- Idea: Humanity has given up dreaming in exchange for long life; one last dreamer hides inside films and relives a hundred years of cinema before he dies.
+- Video: https://www.youtube.com/watch?v=ZIJezWgFUEY
+- Page: https://en.wikipedia.org/wiki/Resurrection_(2025_film)
+
 #### Good Luck, Have Fun, Don't Die — Gore Verbinski (2025)
 - Type: Film / TV · Published: Briarcliff Entertainment · Lenses: AI
 - Idea: On his 117th attempt, a man from a future destroyed by superintelligence recruits strangers in a Los Angeles diner to install safety protocols before the AI wakes.
 - Video: https://www.youtube.com/watch?v=Nm4WbapDzDQ
 - Page: https://en.wikipedia.org/wiki/Good_Luck,_Have_Fun,_Don%27t_Die
+
+#### The Running Man — Edgar Wright (2025)
+- Type: Film / TV
+- Idea: In an America ruled by a television network, a blacklisted worker joins a deadly game show to pay for his daughter's medicine; the second film of Stephen King's 1982 novel.
+- Video: https://www.youtube.com/watch?v=KD18ddeFuyM
+- Page: https://en.wikipedia.org/wiki/The_Running_Man_(2025_film)
 
 #### Atlas — Brad Peyton (director) (2024)
 - Type: Film / TV · Published: Netflix · Lenses: AI
@@ -17415,6 +17523,18 @@ Near futures, AI and world cinema: Minority Report, Children of Men, Her, Arriva
 ### Television & series
 
 Star Trek, The Jetsons, Tomorrow's World, Black Mirror, Severance and the long-form future.
+
+#### The Testaments — Bruce Miller (2026)
+- Type: Film / TV · Published: Hulu · Lenses: Feminist & queer
+- Idea: The sequel to The Handmaid's Tale: a generation of girls raised inside Gilead, and one newcomer from beyond its borders, come of age under its rule.
+- Video: https://www.youtube.com/watch?v=KpWyxrPqkeA
+- Page: https://en.wikipedia.org/wiki/The_Testaments_(TV_series)
+
+#### Star City — Ben Nedivi, Matt Wolpert, Ronald D. Moore (2026)
+- Type: Film / TV · Published: Apple TV · Lenses: Space
+- Idea: The Soviet side of For All Mankind: an alternate space race seen from the cosmonauts' closed town, its engineers and the KGB officers who listen in on them.
+- Video: https://www.youtube.com/watch?v=V-yAMs307W4
+- Page: https://en.wikipedia.org/wiki/Star_City_(TV_series)
 
 #### Blade Runner 2099 — Silka Luisa (creator) (2026)
 - Type: Film / TV · Published: Amazon Prime Video · Lenses: AI, Cities & architecture
@@ -18034,6 +18154,12 @@ Astro Boy, Akira, Ghost in the Shell, Dennō Coil, Métal Hurlant, The Eternaut.
 #### 400 Boys (Love, Death & Robots) — Robert Valley (director), Marc Laidlaw (story), Tim Miller (screenplay) (2025)
 - Type: Film / TV · Published: Netflix, Love, Death & Robots volume 4, episode 4 · Lenses: Cities & architecture · not yet checked against a source page
 - Idea: In a ruined post-apocalyptic city, rival street gangs unite against an army of giant boys destroying everything in their path.
+
+#### Arco — Ugo Bienvenu (2025)
+- Type: Film / TV · Lenses: Climate & ecology
+- Idea: A boy from 2932, when people live above the clouds, falls by rainbow into 2075, where robots raise the children and glass bubbles keep out fires and storms.
+- Video: https://www.youtube.com/watch?v=e4RrOe8IbI8
+- Page: https://en.wikipedia.org/wiki/Arco_(film)
 
 #### Golgotha (Love, Death & Robots) — Tim Miller (director), Dave Hutchinson (story), Joe Abercrombie (screenplay) (2025)
 - Type: Film / TV · Published: Netflix, Love, Death & Robots volume 4, episode 6 · Lenses: Space · not yet checked against a source page
@@ -20348,6 +20474,11 @@ Yesterday's tomorrows: Space Age design, paleofutures, steampunk and the aesthet
 
 From Sun Ra, Octavia Butler and the 1990s theorists to Black Quantum Futurism, Africanfuturism and Afrofuturist design.
 
+#### Afrofuturismo e economia solidária: primeiras aproximações — Gustavo Domingos Coelho Botelho, Antônio Flor Maciel da Silva (2026)
+- Type: Paper · Status: Peer-reviewed · Published: RELACult · Lenses: Black futures, Decolonial & non-Western
+- Idea: Argues for a Brazilian Afrofuturism built on cooperation, from quilombos to terreiro communities, in place of a cyber aesthetic that sells ancestral tradition as a commodity.
+- Paper: https://doi.org/10.23899/afenxy91 (RELACult) doi:10.23899/afenxy91
+
 #### Load-Bearing Imagination: Afrofuturism as Institutional Infrastructure in Black Opera — Tifara Brown (2026)
 - Type: Paper · Status: Peer-reviewed · Published: Journal of Black Opera and Music Theatre 2 · Lenses: Black futures
 - Idea: Argues that Afrofuturism builds lasting institutions as well as images, through the making of the opera LALOVAVI with Cincinnati Opera and The Black Opera Project.
@@ -22255,6 +22386,11 @@ The intelligence explosion from Good and Vinge to Bostrom, and the arguments abo
 
 Expert surveys, timeline models and trend lines for AI, and language models that forecast.
 
+#### 12 Predictions for AI 2027 — Cyborg Psychology Group & Advancing Humans with AI (MIT Media Lab) (2026)
+- Type: Essay / report · Published: MIT Media Lab · Lenses: AI
+- Idea: Twelve deliberately strange predictions, from AI mob bosses and chatbot cults to worlds that always agree with you, offered as prompts for caution and not as validated forecasts.
+- Page: https://www.media.mit.edu/projects/ai2027-prediction/overview/
+
 #### Diversity is the Strength of the AI Crowd — Matthew Aitchison, Scott Jeen, Toby Shevlane, Ben Day (2026)
 - Type: Paper · Status: Preprint · Published: arXiv (ICML 2026 Workshop on Forecasting as a New Frontier of Intelligence) · Lenses: AI
 - Idea: With AI forecasters nearing superforecaster accuracy, shows that ensembles improve most by combining accurate models that err differently, since frontier models' forecasts are highly correlated.
@@ -22269,6 +22405,11 @@ Expert surveys, timeline models and trend lines for AI, and language models that
 - Type: Essay / report · Published: The Argument · Lenses: AI
 - Idea: A journalist grades her own AI forecasts for 2026 in public, from A to C-minus, before making new ones: progress was faster than she expected, the flood of AI text slower.
 - Page: https://www.theargumentmag.com/p/3-things-i-think-will-happen-with
+
+#### A landmark report forecast AI doom by 2030. We checked if it’s on track — Amit Katwala (2026)
+- Type: Essay / report · Published: MIT Technology Review · Lenses: AI
+- Idea: Holds the AI 2027 scenario against what happened: its technical forecasts are broadly on track, its social, economic and regulatory ones much less so.
+- Page: https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track
 
 #### Can language models forecast inductively? — Liv G. d'Aliberti, Lillio Mok, Kate Sieck, Manoel Horta Ribeiro (2026)
 - Type: Paper · Status: Preprint · Published: arXiv (ICLR 2027) · Lenses: AI

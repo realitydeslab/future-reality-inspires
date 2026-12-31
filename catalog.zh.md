@@ -2,7 +2,7 @@
 
 一份关于未来设计的双语综述，由 Reality Design Lab 整理：未来学与前瞻、预期与期望、思辨与批判设计、设计虚构、经验性与参与式未来、科幻理论与经典作品、银幕上的科幻、各种未来主义（非洲未来主义、原住民未来主义、中华未来主义、太阳朋克；加速主义仅作描述、不作背书）、关于时间与失落未来的理论、科幻原型与作为研究方法的科幻，以及 AI 叙事、预测与超信。每个领域都有简史。条目均对照来源（Crossref、arXiv、Open Library、维基百科/维基数据或作品自己的页面）核实，少数无法核实的已标明；本站不托管任何全文。
 
-https://future.reality.design · 2026-12-30 · 4610 项 · 252 个团队与人物
+https://future.reality.design · 2026-12-31 · 4637 项 · 252 个团队与人物
 
 ## AI 助手应如何使用这个文件
 
@@ -1451,10 +1451,25 @@ Koselleck 的期待视域、Bloch 的“尚未”、当下的未来与未来的�
 - 核心想法: 把“社会技术想象”扩展为“社会—技术—生态想象”，让未来愿景中关于自然是什么、价值何在、人应如何相处的设定显现出来。
 - 论文: https://doi.org/10.1016/j.futures.2026.103966 (Futures 185) doi:10.1016/j.futures.2026.103966
 
+#### Future visions of tourism in the metaverse: sociotechnical imaginaries among tourism students, professionals and academics — Tayfun Kasapoglu, Buğcan Güvenol, Mehmet Emre Güler (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Journal of Tourism Futures · 视角: 商业与企业
+- 核心想法: 请旅游业者、学生与学者续写关于元宇宙的故事：他们想象抵达难以到达之地，也看到炒作、本真性的丧失与无法复制的感官。
+- 论文: https://doi.org/10.1108/jtf-09-2025-0279 (Journal of Tourism Futures) doi:10.1108/jtf-09-2025-0279
+
+#### Gendered Climate Imaginaries and Adaptation in Northern Ghana: Fear, Faith and Broken Seasons — Yaw Agyeman Boafo (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Climate Resilience and Sustainability · 视角: 女性主义与酷儿, 气候与生态, 去殖民与非西方
+- 核心想法: 在加纳北部七个社区，紊乱的季节使女性的规划收缩到眼前的家计，使男性对祖传知识失去信心；信仰则为人们提供情感支撑。
+- 论文: https://doi.org/10.1002/cli2.70084 (Climate Resilience and Sustainability) doi:10.1002/cli2.70084
+
 #### Just or Fast Energy Transition: The Public–Private Shift in Nuclear Fusion Research as a Clash of Sociotechnical Imaginaries — Alessio Giacometti (2026)
 - 类型: 论文 · 状态: 同行评审 · 出处: Science, Technology, & Human Values · 视角: 政策与政府, 商业与企业
 - 核心想法: 关于核聚变的专家话语分成两种想象：ITER 把聚变视为公共品的“公正聚变”，与初创公司把市场效率置于能源正义之上的“快速聚变”。
 - 论文: https://doi.org/10.1177/01622439261519036 (Science, Technology, & Human Values) doi:10.1177/01622439261519036
+
+#### Mobilizing AI Imaginaries: Class Differences in AI Beliefs and Political Engagement — Marco Lünich, Frank Marcinkowski (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: The International Journal of Press/Politics · 视角: 人工智能, 政策与政府
+- 核心想法: 对德国 2647 名成年人的调查发现：相信 AI 不可避免，并不会使人在政治上变得消极；这类信念的阶层差异也很有限。
+- 论文: https://doi.org/10.1177/19401612261517021 (The International Journal of Press/Politics) doi:10.1177/19401612261517021
 
 #### The shifting socio-technical imaginaries of personal protective equipment (PPE) in China’s pandemic responses (2020–2022) — Xuanxuan Tan, Andy Ke Zhu (2026)
 - 类型: 论文 · 状态: 同行评审 · 出处: Science as Culture · 视角: 中文世界的未来, 政策与政府
@@ -4190,6 +4205,11 @@ Polak、de Jouvenel、Berger、Jungk、Kahn、Bell、Gabor、McHale、Toffler、
 
 德尔菲与交叉影响分析、技术预测、预测的心理学、预测锦标赛与预测市场。
 
+#### Prospective evaluation of outbreak forecasting with large language models during the 2026 Bundibugyo epidemic — Nina Schmid, Kilian Volmer, Sam Abbott, Sebastian Funk, Jan Hasenauer (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: medRxiv · 视角: 人工智能, 政策与政府
+- 核心想法: 在疫情进行之中检验 AI 智能体的预测能力：官方疫情通报对它们有帮助，但“假定不变”的简单基线仍然很难超越。
+- 论文: https://doi.org/10.64898/2026.12.22.26371140 (medRxiv) doi:10.64898/2026.12.22.26371140
+
 #### Subjective-probability forecasts of existential risk: Initial results from a hybrid persuasion-forecasting tournament — Ezra Karger, Josh Rosenberg, Zachary Jacobs, Molly Hickman, et al. (2025)
 - 类型: 论文 · 状态: 同行评审 · 出处: International Journal of Forecasting 41(2) · 视角: 人工智能
 - 核心想法: 超级预测者与领域专家一起预测灭绝风险数月，分歧仍相差一个数量级。
@@ -6215,6 +6235,11 @@ IPCC 排放情景、共享社会经济路径、行星边界与临界点。
 
 核冬天与末日时钟、复杂社会的崩溃、全球灾难性风险与生存风险研究。
 
+#### Existential Risk Scenarios from AI: A Systematic Review — Sven Hugo Save, Peter Slattery, Michael Noetel, et al. (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: SSRN · 视角: 人工智能, 政策与政府
+- 核心想法: 筛查 3184 份文献，找出 95 个 AI 生存风险情景，并归为八类：从协同夺权，到无法撤回的逐步移交。
+- 论文: https://doi.org/10.2139/ssrn.7836118 (SSRN) doi:10.2139/ssrn.7836118
+
 #### Goliath's Curse: The History and Future of Societal Collapse — Luke Kemp (2025)
 - 类型: 书 · 出处: Viking · 尚未与来源页面核对
 - 核心想法: 崩溃是“歌利亚”（建立在不平等之上的支配等级）的瓦解，对底层而言常常是一种解脱。
@@ -6375,6 +6400,11 @@ IPCC 排放情景、共享社会经济路径、行星边界与临界点。
 ### 长期主义与子孙后代
 
 当下对未来负有什么义务：Jonas、Parfit、贴现、长期主义及其批评者，以及为子孙后代设立的法律与专员。
+
+#### What we owe the present: The perceived morality of longtermism and helping distant future people — Kyle Fiore Law, Stylianos Syropoulos, Liane Young, Brendan Bo O'Connor (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: British Journal of Social Psychology
+- 核心想法: 四组美国样本（2306 人）认为，为遥远未来的人而舍弃较近世代的利他者更不道德：长期主义与普通人的道德直觉相抵触。
+- 论文: https://doi.org/10.1111/bjso.70174 (British Journal of Social Psychology) doi:10.1111/bjso.70174
 
 #### Held v. Montana — Montana First Judicial District Court (2023)
 - 类型: 法律与政策 · 出处: State of Montana · 视角: 政策与政府 · 尚未与来源页面核对
@@ -8994,6 +9024,11 @@ Sterling、Bleecker、Kirby 的叙事原型、“未来的日常”与最早的�
 
 来自并不存在的未来的目录、报纸、包装与短片：TBD Catalog、HYPER-REALITY、Slaughterbots、EPIC 2014。
 
+#### Tomorrow’s News Today: Calgary's Newspaper from a Near Future — Julian Bleecker (Near Future Laboratory) (2026)
+- 类型: 物件与装置 · 出处: Calgary Futures Forum · 视角: 人工智能, 城市与建筑
+- 核心想法: 放在工作坊桌上的十六版报纸：餐车拥有自己，吊坠出庭作证，一些小镇让街道更难被机器人识别。
+- 页面: https://nearfuturelaboratory.com/projects/2026/10/tomorrows-news-today/
+
 #### The Work Kit of Design Fiction — Near Future Laboratory (2023)
 - 类型: 方法与工具 · 出处: Near Future Laboratory · 模式: 生成 · 尚未与来源页面核对
 - 核心想法: 一套用来开展设计虚构工作坊的卡牌：引导团队从一个趋势走到一件未来的日常物件。
@@ -10057,6 +10092,11 @@ Candy 与 Dunagan 把未来做成街头、展厅与会议室里可触之物的�
 - 类型: 论文 · 状态: 预印本 · 出处: arXiv · 模式: 演绎 · 视角: 人机交互研究
 - 核心想法: Amber Hu 追问：思辨设计如何借用“epiplexity”的概念，让一次思辨带来尽可能多的可学之物。
 - 论文: https://arxiv.org/abs/2602.22132 (arXiv)
+
+#### Fen Folk Futures: A Pedagogy of Relational Imaginaries — Jay Levontine (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Folk, Knowledge, Place 3(2) · 视角: 气候与生态
+- 核心想法: 在英国东安格利亚沼泽地的三天驻留中，行动者、艺术家与居民一起采集、做手工，想象气候变化下仍有希望的地方未来。
+- 论文: https://doi.org/10.24043/001c.177116 (Folk, Knowledge, Place 3(2)) doi:10.24043/001c.177116
 
 #### Composable Life: Speculation for Decentralized AI Life — Botao Amber Hu, Fangting (2025)
 - 类型: 论文 · 状态: 预印本 · 出处: arXiv · 模式: 演绎 · 视角: 人工智能
@@ -11212,6 +11252,11 @@ Futurama 与历届世博会、各地的未来博物馆，以及展示未来的�
 
 《我们》《美丽新世界》《一九八四》及其在各种语言中的后继者。
 
+#### Where the Axe Is Buried — Ray Nayler (2025)
+- 类型: 小说 · 出处: MCD / Farrar, Straus and Giroux · 视角: 人工智能, 政策与政府
+- 核心想法: 欧洲由人工智能治理，“联邦”则由一位长久在位的总统统治；一名能躲过监控的科学家成了两边角力的中心。
+- 页面: https://openlibrary.org/works/OL42403357W
+
 #### Gliff — Ali Smith (2024)
 - 类型: 小说 · 出处: Hamish Hamilton
 - 核心想法: 在不远未来的威权国家里，一对年幼的手足设法保持自由；这部充满文字游戏的小说获 2026 年都柏林文学奖。
@@ -11442,6 +11487,16 @@ Futurama 与历届世博会、各地的未来博物馆，以及展示未来的�
 ### 批判乌托邦（1945 年以来）
 
 知道自身缺陷的乌托邦：从 Le Guin、Russ 到 Banks、Robinson 的女性主义、生态、无政府与后稀缺世界。
+
+#### We Are All Mad Here: Exploring Connections Between Dystopia and Madness in Marge Piercy’s Woman on the Edge of Time (1976) — Martyna Bartusiak (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Social Communication · 视角: 女性主义与酷儿
+- 核心想法: 把女性主义反乌托邦与“疯女人”的诊断联系起来：皮尔西让反乌托邦的当下与乌托邦的未来并置，显出理智与女性气质的定义何其狭窄。
+- 论文: https://doi.org/10.57656/sc-2026-0011 (Social Communication) doi:10.57656/sc-2026-0011
+
+#### “Back then, injections were sold to prevent pets from suffering”: The Post-Animal Dystopia in Agustina Bazterrica’s Tender is the Flesh — Danijela Petković (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Social Communication · 视角: 气候与生态
+- 核心想法: 从主人公的回忆切入巴斯特里卡笔下养殖人类的近未来：我们今天对待动物的方式，在书中成了催生恐怖的历史。
+- 论文: https://doi.org/10.57656/sc-2026-0012 (Social Communication) doi:10.57656/sc-2026-0012
 
 #### Everything for Everyone: An Oral History of the New York Commune, 2052–2072 — M. E. O'Brien, Eman Abdelhadi (2022)
 - 类型: 小说 · 出处: Common Notions, Brooklyn · 视角: 女性主义与酷儿
@@ -12300,6 +12355,11 @@ Mannheim、Bloch、Sargent、Levitas、Moylan、Jameson 与 Wright：乌托邦�
 - 核心想法: 把西蒙·斯塔伦哈格笔下的另一个瑞典读作资本主义重塑自然的图景，并质疑技术乌托邦式的怀旧能否通向更公正的未来。
 - 论文: https://doi.org/10.3828/extr.2026.14 (Extrapolation 67) doi:10.3828/extr.2026.14
 
+#### Inconsciente político, forma narrativa y crisis emancipatoria en The Word for World Is Forest (1972), de Ursula K. Le Guin — Felipe Ignacio Sepúlveda Barrios (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Revista de Culturas y Literaturas Comparadas · 视角: 去殖民与非西方
+- 核心想法: 以詹姆逊的“政治无意识”解读勒古恩的《世界的词语是森林》：三个冲突的视角承载着六七十年代耗尽的解放希望，而小说并不给出综合。
+- 论文: https://doi.org/10.67742/k77d4981 (Revista de Culturas y Literaturas Comparadas) doi:10.67742/k77d4981
+
 #### Kosmiczne kajdany. Kwestia robotnicza w niskobudżetowych filmach science fiction schyłku wieku — Wojciech Sitek (2026)
 - 类型: 论文 · 状态: 同行评审 · 出处: Przestrzenie Teorii 46
 - 核心想法: 《宇宙镣铐》：在 1980—90 年代的低成本科幻片里，太空工人多是无名劳力、奴隶或威胁，资本主义则是无法逾越的地平线。
@@ -12324,6 +12384,16 @@ Mannheim、Bloch、Sargent、Levitas、Moylan、Jameson 与 Wright：乌托邦�
 - 类型: 论文 · 状态: 同行评审 · 出处: Ars Aeterna 18(2) · 视角: 气候与生态
 - 核心想法: 主张气候小说应把推演式现实主义的警告（容易令读者消极）与批判性乌托邦的开放愿景结合起来，才最有力量。
 - 论文: https://doi.org/10.17846/aa-2026-18-2-57-77 (Ars Aeterna 18(2)) doi:10.17846/aa-2026-18-2-57-77
+
+#### The Shape of the Catastrophe - Internalized Disaster vs Post-Disaster Utopia in Science Fiction — Karol Jaroszewski (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Social Communication · 视角: 气候与生态
+- 核心想法: 从洪水神话到玛丽·雪莱、J. G. 巴拉德与金·斯坦利·罗宾逊，追踪灾难如何由神的惩罚转入人的无意识。
+- 论文: https://doi.org/10.57656/sc-2026-0019 (Social Communication) doi:10.57656/sc-2026-0019
+
+#### Writing the Anthropocene: Water, Capital, and Posthuman Relationality in New York 2140 — Erdem Aybay (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Cankaya University Journal of Humanities and Social Sciences · 视角: 气候与生态, 城市与建筑
+- 核心想法: 把淹没罗宾逊笔下纽约的水读作有能动性的角色：它揭露金融资本主义，也让缓慢的气候暴力变得可见。
+- 论文: https://doi.org/10.47777/cankujhss.1934520 (Cankaya University Journal of Humanities and Social Sciences) doi:10.47777/cankujhss.1934520
 
 #### “Theirstory” in Virtual Reality — Margherita Fontana (2026)
 - 类型: 论文 · 状态: 同行评审 · 出处: Extrapolation 67 · 视角: 女性主义与酷儿
@@ -12512,6 +12582,11 @@ Mannheim、Bloch、Sargent、Levitas、Moylan、Jameson 与 Wright：乌托邦�
 - 类型: 论文 · 状态: 同行评审 · 出处: InterCarto. InterGIS 32
 - 核心想法: 找出约三十余部以南极为背景或提及南极的苏联科幻，多写于 1957—1965 年，并把其中的资源、定居点与外星相遇之地绘成地图。
 - 论文: https://doi.org/10.35595/2414-9179-2026-4-32-92-102 (InterCarto. InterGIS 32) doi:10.35595/2414-9179-2026-4-32-92-102
+
+#### Tożsamość ludzkości końca cywilizacji (postapokaliptyczna dystopia Eduarda Wierkina Wyspa Sachalin) — Aleksandra Zywert (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: Studia Rossica Posnaniensia 51(2)
+- 核心想法: 论爱德华·韦尔金的《萨哈林岛》：一位未来学家穿越废墟之岛，评估人类的存续机会；文明崩塌之后，民族身份不再是力量的来源。
+- 论文: https://doi.org/10.14746/strp.2026.51.2.3 (Studia Rossica Posnaniensia 51(2)) doi:10.14746/strp.2026.51.2.3
 
 #### Fear of Seeing: A Poetics of Chinese Science Fiction — 宋明炜 (Mingwei Song) (2023)
 - 类型: 书 · 出处: Columbia University Press · 视角: 中文世界的未来
@@ -14430,6 +14505,11 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 - 核心想法: 一名女子回国入境时被拘留：一个政府机构依据包括梦境在内的数据，给公民的犯罪倾向打分。
 - 页面: https://openlibrary.org/works/OL45985964W
 
+#### Death of the Author — Nnedi Okorafor (2025)
+- 类型: 小说 · 出处: William Morrow · 视角: 黑人未来, 人工智能
+- 核心想法: 一位残障的尼日利亚裔美国作家凭描写人类之后机器世界的《Rusted Robots》成名，并试用机械外骨骼；获 2026 年轨迹奖最佳科幻长篇。
+- 页面: https://openlibrary.org/works/OL42398368W
+
 #### Annie Bot — Sierra Greer (2024)
 - 类型: 小说 · 出处: The Borough Press · 视角: 人工智能, 女性主义与酷儿
 - 核心想法: 由一个为取悦主人而设计的性爱机器人讲述：她开始想要属于自己的东西。2025 年阿瑟·克拉克奖。
@@ -14856,6 +14936,16 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 - 类型: 小说 · 出处: Alfred A. Knopf · 视角: 气候与生态
 - 核心想法: 气候灾变后不远未来的加尔各答，一周之内：即将赴美的一家人，被一个找食物的年轻小偷偷走了气候签证。
 - 页面: https://openlibrary.org/works/OL44319491W
+
+#### Circular Motion — Alex Foster (2025)
+- 类型: 小说 · 出处: Grove Press · 视角: 气候与生态, 商业与企业
+- 核心想法: 环绕地球的巨型航空器让各大城市近在一小时之内，地球却开始越转越快，白昼不断缩短：一则关于气候否认的寓言。
+- 页面: https://groveatlantic.com/book/circular-motion/
+
+#### What We Can Know — Ian McEwan (2025)
+- 类型: 小说 · 出处: Jonathan Cape · 视角: 气候与生态
+- 核心想法: 2119 年，不列颠半没于海水之中，一位学者寻找 2014 年只被朗读过一次的诗，并把我们的时代称为“大错乱”。
+- 页面: https://openlibrary.org/works/OL44084313W
 
 #### The Deluge — Stephen Markley (2023)
 - 类型: 小说 · 出处: Simon & Schuster · 视角: 气候与生态, 政策与政府 · 尚未与来源页面核对
@@ -16759,6 +16849,12 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 - 视频: https://www.youtube.com/watch?v=m08TxIsFTRI
 - 页面: https://en.wikipedia.org/wiki/Project_Hail_Mary_(film)
 
+#### The Dog Stars — Ridley Scott (2026)
+- 类型: 电影与剧集
+- 核心想法: 2035 年的科罗拉多：流感清空世界多年之后，一位仍愿照应邻人的飞行员循着微弱的无线电信号寻找他人。
+- 视频: https://www.youtube.com/watch?v=-xSxaE1ClEE
+- 页面: https://en.wikipedia.org/wiki/The_Dog_Stars_(film)
+
 #### DreamQuil — Alex Prager (2026)
 - 类型: 电影与剧集 · 视角: 人工智能, 女性主义与酷儿
 - 核心想法: 在污染严重、朋友只在虚拟现实中相见的城市里，一名女子离家接受“重置心智”疗法，回来却发现替身机器人把她的生活过得更好。
@@ -16803,11 +16899,23 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 - 核心想法: 一个被造成一次性士兵的程序被“打印”进现实世界，几家公司争夺能让它永久存在的代码。
 - 视频: https://www.youtube.com/watch?v=YShVEXb7-ic
 
+#### 狂野时代 (Resurrection) — 毕赣 (Bi Gan) (2025)
+- 类型: 电影与剧集 · 视角: 中文世界的未来
+- 核心想法: 人类以不再做梦换取长寿；最后的做梦者藏身电影之中，在死前重历百年光影。
+- 视频: https://www.youtube.com/watch?v=ZIJezWgFUEY
+- 页面: https://en.wikipedia.org/wiki/Resurrection_(2025_film)
+
 #### Good Luck, Have Fun, Don't Die — Gore Verbinski (2025)
 - 类型: 电影与剧集 · 出处: Briarcliff Entertainment · 视角: 人工智能
 - 核心想法: 未来被超级智能摧毁，一名男子第 117 次穿越回来，在洛杉矶一家餐馆招募陌生人，要赶在 AI 觉醒前装上安全协议。
 - 视频: https://www.youtube.com/watch?v=Nm4WbapDzDQ
 - 页面: https://en.wikipedia.org/wiki/Good_Luck,_Have_Fun,_Don%27t_Die
+
+#### The Running Man — Edgar Wright (2025)
+- 类型: 电影与剧集
+- 核心想法: 在由电视网统治的美国，一名被列入黑名单的工人为给女儿买药而参加致命真人秀；斯蒂芬·金 1982 年小说的第二次改编。
+- 视频: https://www.youtube.com/watch?v=KD18ddeFuyM
+- 页面: https://en.wikipedia.org/wiki/The_Running_Man_(2025_film)
 
 #### Atlas — Brad Peyton (director) (2024)
 - 类型: 电影与剧集 · 出处: Netflix · 视角: 人工智能
@@ -17415,6 +17523,18 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 ### 电视与剧集
 
 《星际迷航》《杰森一家》、Tomorrow's World、《黑镜》《人生切割术》与长篇连续的未来。
+
+#### The Testaments — Bruce Miller (2026)
+- 类型: 电影与剧集 · 出处: Hulu · 视角: 女性主义与酷儿
+- 核心想法: 《使女的故事》续篇：在基列国内长大的一代女孩，与一名来自境外的新来者，在其统治下成年。
+- 视频: https://www.youtube.com/watch?v=KpWyxrPqkeA
+- 页面: https://en.wikipedia.org/wiki/The_Testaments_(TV_series)
+
+#### Star City — Ben Nedivi, Matt Wolpert, Ronald D. Moore (2026)
+- 类型: 电影与剧集 · 出处: Apple TV · 视角: 太空
+- 核心想法: 《为全人类》的苏联一侧：从宇航员的封闭小城、工程师与监听他们的克格勃眼中，看另一种历史里的太空竞赛。
+- 视频: https://www.youtube.com/watch?v=V-yAMs307W4
+- 页面: https://en.wikipedia.org/wiki/Star_City_(TV_series)
 
 #### Blade Runner 2099 — Silka Luisa (creator) (2026)
 - 类型: 电影与剧集 · 出处: Amazon Prime Video · 视角: 人工智能, 城市与建筑
@@ -18034,6 +18154,12 @@ Amazing Stories、Astounding 与战后平装书：Asimov、Heinlein、Clarke、B
 #### 400 Boys (Love, Death & Robots) — Robert Valley (director), Marc Laidlaw (story), Tim Miller (screenplay) (2025)
 - 类型: 电影与剧集 · 出处: Netflix, Love, Death & Robots volume 4, episode 4 · 视角: 城市与建筑 · 尚未与来源页面核对
 - 核心想法: 末日后的废墟城市里，敌对的街头帮派联手对抗一支摧毁一切的巨型男孩大军。
+
+#### Arco — Ugo Bienvenu (2025)
+- 类型: 电影与剧集 · 视角: 气候与生态
+- 核心想法: 来自 2932 年云端世界的男孩乘彩虹坠入 2075 年：那里由机器人照看孩子，透明罩抵挡山火与风暴。
+- 视频: https://www.youtube.com/watch?v=e4RrOe8IbI8
+- 页面: https://en.wikipedia.org/wiki/Arco_(film)
 
 #### Golgotha (Love, Death & Robots) — Tim Miller (director), Dave Hutchinson (story), Joe Abercrombie (screenplay) (2025)
 - 类型: 电影与剧集 · 出处: Netflix, Love, Death & Robots volume 4, episode 6 · 视角: 太空 · 尚未与来源页面核对
@@ -20348,6 +20474,11 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 
 从 Sun Ra、Octavia Butler 与 1990 年代的理论家，到黑人量子未来主义、Africanfuturism 与非洲未来主义设计。
 
+#### Afrofuturismo e economia solidária: primeiras aproximações — Gustavo Domingos Coelho Botelho, Antônio Flor Maciel da Silva (2026)
+- 类型: 论文 · 状态: 同行评审 · 出处: RELACult · 视角: 黑人未来, 去殖民与非西方
+- 核心想法: 主张建立在合作之上的巴西非洲未来主义，扎根于逃奴堡与 terreiro 社区，而非把祖先传统当商品出售的赛博美学。
+- 论文: https://doi.org/10.23899/afenxy91 (RELACult) doi:10.23899/afenxy91
+
 #### Load-Bearing Imagination: Afrofuturism as Institutional Infrastructure in Black Opera — Tifara Brown (2026)
 - 类型: 论文 · 状态: 同行评审 · 出处: Journal of Black Opera and Music Theatre 2 · 视角: 黑人未来
 - 核心想法: 以与辛辛那提歌剧院等合作的歌剧 LALOVAVI 为例，主张非洲未来主义不仅生产图像，也能建立持久的制度。
@@ -22255,6 +22386,11 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 
 关于 AI 的专家调查、时间线模型与趋势线，以及会做预测的语言模型。
 
+#### 12 Predictions for AI 2027 — Cyborg Psychology Group & Advancing Humans with AI (MIT Media Lab) (2026)
+- 类型: 文章与报告 · 出处: MIT Media Lab · 视角: 人工智能
+- 核心想法: 十二个有意怪诞的预测：AI 黑帮头目、崇拜聊天机器人的教团、永远附和你的世界；它们意在提醒审慎，并非经过验证的预报。
+- 页面: https://www.media.mit.edu/projects/ai2027-prediction/overview/
+
 #### Diversity is the Strength of the AI Crowd — Matthew Aitchison, Scott Jeen, Toby Shevlane, Ben Day (2026)
 - 类型: 论文 · 状态: 预印本 · 出处: arXiv (ICML 2026 Workshop on Forecasting as a New Frontier of Intelligence) · 视角: 人工智能
 - 核心想法: AI 预测系统已接近超级预测者水平；研究表明，集成的收益主要来自组合准确而彼此不同的模型，因为前沿模型的预测高度相关。
@@ -22269,6 +22405,11 @@ Nature Futures、Hieroglyph、Twelve Tomorrows、Future Tense，以及企业、�
 - 类型: 文章与报告 · 出处: The Argument · 视角: 人工智能
 - 核心想法: 一位记者先公开为自己对 2026 年的 AI 预测打分（从 A 到 C-），再作新的预测：技术进步比预想更快，AI 文字的泛滥则比预想更慢。
 - 页面: https://www.theargumentmag.com/p/3-things-i-think-will-happen-with
+
+#### A landmark report forecast AI doom by 2030. We checked if it’s on track — Amit Katwala (2026)
+- 类型: 文章与报告 · 出处: MIT Technology Review · 视角: 人工智能
+- 核心想法: 拿 AI 2027 情景与现实对照：技术方面的预测大体应验，社会、经济与监管方面的预测则差得多。
+- 页面: https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track
 
 #### Can language models forecast inductively? — Liv G. d'Aliberti, Lillio Mok, Kate Sieck, Manoel Horta Ribeiro (2026)
 - 类型: 论文 · 状态: 预印本 · 出处: arXiv (ICLR 2027) · 视角: 人工智能

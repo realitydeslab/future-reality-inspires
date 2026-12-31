@@ -447,12 +447,6 @@
    "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
   },
   {
-   "id": "karinthy-1916-utazas-faremidoba-voyage-faremido",
-   "what": "image",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Voyage_to_Faremido_%28Frigyes_Karinthy%29%2C_Covers_72437.jpg",
-   "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
-  },
-  {
    "id": "vance-1958-languages-pao",
    "what": "image",
    "url": "https://covers.openlibrary.org/b/id/1000606-L.jpg",
@@ -644,11 +638,6 @@
    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/SRA_logo.png"
   },
   {
-   "id": "joseph-paxton",
-   "what": "org-image",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Joseph_Paxton_by_Octavius_Oakley%2C_c1850.jpg"
-  },
-  {
    "id": "christiana-figueres",
    "what": "org-image",
    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Christiana_Figueres_in_London_-_2018_%2839536174340%29_%28cropped%29.jpg"
@@ -664,11 +653,6 @@
    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Freeman_Dyson.jpg"
   },
   {
-   "id": "nikolai-kardashev",
-   "what": "org-image",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Nikolai_Kardashev_1980.jpg"
-  },
-  {
    "id": "christopher-frayling",
    "what": "org-image",
    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Christopher_Frayling_University_of_Bath_%28cropped%29.jpg"
@@ -677,11 +661,6 @@
    "id": "benjamin-bratton",
    "what": "org-image",
    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Bhbratton.jpg"
-  },
-  {
-   "id": "paul-j-h-schoemaker",
-   "what": "org-image",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Photo_Paul_Schoemaker_2020.jpg"
   },
   {
    "id": "ken-adam",

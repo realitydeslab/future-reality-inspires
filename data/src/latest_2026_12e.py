@@ -1,0 +1,146 @@
+"""Latest works, fifth batch of December 2026 (refresh of 31 Dec 2026): works that appeared or became known after the
+refresh of 30 Dec 2026, and 2025-26 works the gallery had missed. Each W() names its own field. See data/src/_w.py.
+
+Sources read on 31 Dec 2026 (besides the pipeline's own checks):
+- papers: Crossref records created since 27 Dec 2026 and their abstracts; Fen Folk Futures: the abstract on the journal's page;
+- 12 Predictions for AI 2027, Tomorrow's News Today, the MIT Technology Review article, Circular Motion: their own pages;
+- Where the Axe Is Buried: the Orion page and Open Library; the other novels, films and series: English Wikipedia."""
+import _w
+from _w import W
+
+_w.FIELD = ""
+
+WORKS = [
+ # ───── theory / planetary / methods
+ W("imaginaries", "paper", 2026, "Mobilizing AI Imaginaries: Class Differences in AI Beliefs and Political Engagement", "Marco Lünich, Frank Marcinkowski", "The International Journal of Press/Politics", "",
+   "A survey of 2,647 adults in Germany finds that believing AI is inevitable does not make people politically passive, and that these beliefs differ only slightly by class.",
+   "对德国 2647 名成年人的调查发现：相信 AI 不可避免，并不会使人在政治上变得消极；这类信念的阶层差异也很有限。",
+   field="theory", also=["ai"], doi="10.1177/19401612261517021", lenses=["ai", "policy"], date="2026-12"),
+ W("imaginaries", "paper", 2026, "Gendered Climate Imaginaries and Adaptation in Northern Ghana: Fear, Faith and Broken Seasons", "Yaw Agyeman Boafo", "Climate Resilience and Sustainability", "",
+   "In seven farming communities, broken seasons shrink women's planning to immediate household needs, while men lose confidence in inherited knowledge; faith gives both emotional ground.",
+   "在加纳北部七个社区，紊乱的季节使女性的规划收缩到眼前的家计，使男性对祖传知识失去信心；信仰则为人们提供情感支撑。",
+   field="theory", also=["planetary"], doi="10.1002/cli2.70084", lenses=["feminist", "ecology", "decolonial"], date="2026-12"),
+ W("imaginaries", "paper", 2026, "Future visions of tourism in the metaverse: sociotechnical imaginaries among tourism students, professionals and academics", "Tayfun Kasapoglu, Buğcan Güvenol, Mehmet Emre Güler", "Journal of Tourism Futures", "",
+   "Asks tourism people to finish stories about the metaverse: they imagine reaching impossible places, and also hype, lost authenticity and senses that cannot be copied.",
+   "请旅游业者、学生与学者续写关于元宇宙的故事：他们想象抵达难以到达之地，也看到炒作、本真性的丧失与无法复制的感官。",
+   field="theory", also=["methods"], doi="10.1108/jtf-09-2025-0279", lenses=["business"], date="2026-12"),
+ W("ethics", "paper", 2026, "What we owe the present: The perceived morality of longtermism and helping distant future people", "Kyle Fiore Law, Stylianos Syropoulos, Liane Young, Brendan Bo O'Connor", "British Journal of Social Psychology", "",
+   "Four US samples (2,306 people) judge altruists who favour far-future people over closer generations as less moral, so longtermism runs against common moral intuition.",
+   "四组美国样本（2306 人）认为，为遥远未来的人而舍弃较近世代的利他者更不道德：长期主义与普通人的道德直觉相抵触。",
+   field="planetary", doi="10.1111/bjso.70174", date="2026-12"),
+ W("xrisk", "paper", 2026, "Existential Risk Scenarios from AI: A Systematic Review", "Sven Hugo Save, Peter Slattery, Michael Noetel, et al.", "SSRN", "",
+   "Screens 3,184 documents, finds 95 scenarios of AI existential risk and sorts them into eight families, from coordinated takeover to a gradual handover no one can reverse.",
+   "筛查 3184 份文献，找出 95 个 AI 生存风险情景，并归为八类：从协同夺权，到无法撤回的逐步移交。",
+   field="planetary", also=["ai"], doi="10.2139/ssrn.7836118", lenses=["ai", "policy"], date="2026-12"),
+ W("forecasting", "paper", 2026, "Prospective evaluation of outbreak forecasting with large language models during the 2026 Bundibugyo epidemic", "Nina Schmid, Kilian Volmer, Sam Abbott, Sebastian Funk, Jan Hasenauer", "medRxiv", "",
+   "Tests AI agents as forecasters while an outbreak is under way: official situation reports help them, but simply assuming no change remains hard to beat.",
+   "在疫情进行之中检验 AI 智能体的预测能力：官方疫情通报对它们有帮助，但“假定不变”的简单基线仍然很难超越。",
+   field="methods", also=["ai"], doi="10.64898/2026.12.22.26371140", lenses=["ai", "policy"], date="2026-12"),
+
+ # ───── designing futures
+ W("artefacts", "artefact", 2026, "Tomorrow’s News Today: Calgary's Newspaper from a Near Future", "Julian Bleecker (Near Future Laboratory)", "Calgary Futures Forum", "https://nearfuturelaboratory.com/projects/2026/10/tomorrows-news-today/",
+   "A sixteen-page newspaper left on workshop tables: a food truck owns itself, a pendant testifies in court, and towns make their streets harder for robots to read.",
+   "放在工作坊桌上的十六版报纸：餐车拥有自己，吊坠出庭作证，一些小镇让街道更难被机器人识别。",
+   field="designfiction", also=["experiential"], lenses=["ai", "city"], date="2026-11", expect="News Today"),
+ W("enactment", "paper", 2026, "Fen Folk Futures: A Pedagogy of Relational Imaginaries", "Jay Levontine", "Folk, Knowledge, Place 3(2)", "",
+   "In a three-day residency in the Fens of East Anglia, activists, artists and residents forage, make craft and imagine hopeful local futures under climate change.",
+   "在英国东安格利亚沼泽地的三天驻留中，行动者、艺术家与居民一起采集、做手工，想象气候变化下仍有希望的地方未来。",
+   field="experiential", also=["planetary"], doi="10.24043/001c.177116", lenses=["ecology"], date="2026-12"),
+
+ # ───── AI futures
+ W("forecasting", "essay", 2026, "12 Predictions for AI 2027", "Cyborg Psychology Group & Advancing Humans with AI (MIT Media Lab)", "MIT Media Lab", "https://www.media.mit.edu/projects/ai2027-prediction/overview/",
+   "Twelve deliberately strange predictions, from AI mob bosses and chatbot cults to worlds that always agree with you, offered as prompts for caution and not as validated forecasts.",
+   "十二个有意怪诞的预测：AI 黑帮头目、崇拜聊天机器人的教团、永远附和你的世界；它们意在提醒审慎，并非经过验证的预报。",
+   field="ai", also=["designfiction"], id="mit-media-lab-2026-12-predictions-ai-2027", lenses=["ai"], expect="12 Predictions"),
+ W("forecasting", "essay", 2026, "A landmark report forecast AI doom by 2030. We checked if it’s on track", "Amit Katwala", "MIT Technology Review", "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track",
+   "Holds the AI 2027 scenario against what happened: its technical forecasts are broadly on track, its social, economic and regulatory ones much less so.",
+   "拿 AI 2027 情景与现实对照：技术方面的预测大体应验，社会、经济与监管方面的预测则差得多。",
+   field="ai", also=["methods"], lenses=["ai"], date="2026-12"),
+
+ # ───── SF studies, utopia, futurisms
+ W("critical", "paper", 2026, "“Back then, injections were sold to prevent pets from suffering”: The Post-Animal Dystopia in Agustina Bazterrica’s Tender is the Flesh", "Danijela Petković", "Social Communication", "",
+   "Reads Bazterrica's near future of farmed humans through its hero's memories: our own treatment of animals appears there as the history that made the horror possible.",
+   "从主人公的回忆切入巴斯特里卡笔下养殖人类的近未来：我们今天对待动物的方式，在书中成了催生恐怖的历史。",
+   field="utopia", also=["sfstudies"], doi="10.57656/sc-2026-0012", lenses=["ecology"], date="2026-12"),
+ W("critical", "paper", 2026, "We Are All Mad Here: Exploring Connections Between Dystopia and Madness in Marge Piercy’s Woman on the Edge of Time (1976)", "Martyna Bartusiak", "Social Communication", "",
+   "Links feminist dystopia with the diagnosis of women as mad: Piercy sets a dystopian present beside a utopian future to show how narrowly sanity and femininity are defined.",
+   "把女性主义反乌托邦与“疯女人”的诊断联系起来：皮尔西让反乌托邦的当下与乌托邦的未来并置，显出理智与女性气质的定义何其狭窄。",
+   field="utopia", also=["sfstudies"], doi="10.57656/sc-2026-0011", lenses=["feminist"], date="2026-12"),
+ W("critical", "paper", 2026, "The Shape of the Catastrophe - Internalized Disaster vs Post-Disaster Utopia in Science Fiction", "Karol Jaroszewski", "Social Communication", "",
+   "Follows catastrophe from the deluge myth to Mary Shelley, J. G. Ballard and Kim Stanley Robinson, as it moves from divine punishment into the unconscious.",
+   "从洪水神话到玛丽·雪莱、J. G. 巴拉德与金·斯坦利·罗宾逊，追踪灾难如何由神的惩罚转入人的无意识。",
+   field="sfstudies", also=["utopia"], doi="10.57656/sc-2026-0019", lenses=["ecology"], date="2026-12"),
+ W("critical", "paper", 2026, "Writing the Anthropocene: Water, Capital, and Posthuman Relationality in New York 2140", "Erdem Aybay", "Cankaya University Journal of Humanities and Social Sciences", "",
+   "Treats the water that floods Robinson's New York as a character with agency, one that exposes finance capitalism and makes slow climate violence visible.",
+   "把淹没罗宾逊笔下纽约的水读作有能动性的角色：它揭露金融资本主义，也让缓慢的气候暴力变得可见。",
+   field="sfstudies", also=["planetary"], doi="10.47777/cankujhss.1934520", lenses=["ecology", "city"], date="2026-12"),
+ W("critical", "paper", 2026, "Inconsciente político, forma narrativa y crisis emancipatoria en The Word for World Is Forest (1972), de Ursula K. Le Guin", "Felipe Ignacio Sepúlveda Barrios", "Revista de Culturas y Literaturas Comparadas", "",
+   "A Jamesonian reading of Le Guin's novel: its three clashing viewpoints carry the exhausted hopes of emancipation of the 1960s and 1970s, and it offers no synthesis.",
+   "以詹姆逊的“政治无意识”解读勒古恩的《世界的词语是森林》：三个冲突的视角承载着六七十年代耗尽的解放希望，而小说并不给出综合。",
+   field="sfstudies", id="sepulveda-2026-inconsciente-politico-le-guin", doi="10.67742/k77d4981", lenses=["decolonial"], date="2026-12"),
+ W("global", "paper", 2026, "Tożsamość ludzkości końca cywilizacji (postapokaliptyczna dystopia Eduarda Wierkina Wyspa Sachalin)", "Aleksandra Zywert", "Studia Rossica Posnaniensia 51(2)", "",
+   "On Eduard Verkin's Sakhalin Island, where a futurologist crosses a ruined island to judge humanity's chances: after collapse, national identity stops being a source of strength.",
+   "论爱德华·韦尔金的《萨哈林岛》：一位未来学家穿越废墟之岛，评估人类的存续机会；文明崩塌之后，民族身份不再是力量的来源。",
+   field="sfstudies", also=["utopia"], doi="10.14746/strp.2026.51.2.3", date="2026-12"),
+ W("afro", "paper", 2026, "Afrofuturismo e economia solidária: primeiras aproximações", "Gustavo Domingos Coelho Botelho, Antônio Flor Maciel da Silva", "RELACult", "",
+   "Argues for a Brazilian Afrofuturism built on cooperation, from quilombos to terreiro communities, in place of a cyber aesthetic that sells ancestral tradition as a commodity.",
+   "主张建立在合作之上的巴西非洲未来主义，扎根于逃奴堡与 terreiro 社区，而非把祖先传统当商品出售的赛博美学。",
+   field="futurisms", doi="10.23899/afenxy91", lenses=["black", "decolonial"], date="2026-12"),
+
+ # ───── fiction
+ W("climate", "fiction", 2025, "What We Can Know", "Ian McEwan", "Jonathan Cape", "",
+   "In 2119, in a Britain half drowned by rising seas, a scholar hunts for a poem read aloud once in 2014 and looks back at our time as “the Derangement”.",
+   "2119 年，不列颠半没于海水之中，一位学者寻找 2014 年只被朗读过一次的诗，并把我们的时代称为“大错乱”。",
+   field="sflit", also=["planetary"], lenses=["ecology"], date="2025-09", wiki="What We Can Know"),
+ W("contemporary", "fiction", 2025, "Death of the Author", "Nnedi Okorafor", "William Morrow", "",
+   "A disabled Nigerian American writer finds fame with Rusted Robots, a novel of machines after humanity, and tries robotic legs; winner of the 2026 Locus Award for SF novel.",
+   "一位残障的尼日利亚裔美国作家凭描写人类之后机器世界的《Rusted Robots》成名，并试用机械外骨骼；获 2026 年轨迹奖最佳科幻长篇。",
+   field="sflit", also=["futurisms", "ai"], lenses=["black", "ai"], date="2025-01", wiki="Death of the Author (novel)"),
+ W("dystopias", "fiction", 2025, "Where the Axe Is Buried", "Ray Nayler", "MCD / Farrar, Straus and Giroux", "",
+   "Europe is governed by AIs and the Federation by one long-lived president; a scientist who can slip past surveillance becomes the centre of the struggle over both.",
+   "欧洲由人工智能治理，“联邦”则由一位长久在位的总统统治；一名能躲过监控的科学家成了两边角力的中心。",
+   field="utopia", also=["sflit", "ai"], isbn="9780374615369", lenses=["ai", "policy"], date="2025-04", ol=True, cover=False,
+   img=[{"url": "https://www.orionbooks.co.uk/wp-content/uploads/2024/10/hbg-title-where-the-axe-is-buried-3-57.jpg", "kind": "cover", "credit": "© Orion Publishing Group",
+         "licence": "© Orion Publishing Group, from the publisher page", "source": "https://www.orionbooks.co.uk/titles/ray-nayler/where-the-axe-is-buried/9781399627917"}]),
+ W("climate", "fiction", 2025, "Circular Motion", "Alex Foster", "Grove Press", "https://groveatlantic.com/book/circular-motion/",
+   "Aircraft that circle the globe put every city an hour away, and the Earth begins to spin faster, its days shrinking: a fable of climate denial.",
+   "环绕地球的巨型航空器让各大城市近在一小时之内，地球却开始越转越快，白昼不断缩短：一则关于气候否认的寓言。",
+   field="sflit", also=["planetary"], isbn="9780802164483", lenses=["ecology", "business"], date="2025-05", og=False, ol=False,
+   img=[{"url": "https://groveatlantic.com/core/wp-content/uploads/2024/11/CircularMotion-HC-PNG-340x509.png", "kind": "cover", "credit": "© Grove Atlantic",
+         "licence": "© Grove Atlantic, from the publisher page", "source": "https://groveatlantic.com/book/circular-motion/"}]),
+
+ # ───── screen
+ W("anime", "film", 2025, "Arco", "Ugo Bienvenu", "", "",
+   "A boy from 2932, when people live above the clouds, falls by rainbow into 2075, where robots raise the children and glass bubbles keep out fires and storms.",
+   "来自 2932 年云端世界的男孩乘彩虹坠入 2075 年：那里由机器人照看孩子，透明罩抵挡山火与风暴。",
+   field="screen", also=["planetary"], lenses=["ecology"], date="2025-05", wiki="Arco (film)", yt="Arco Official Trailer Ugo Bienvenu|NEON", commons=False),
+ W("film-now", "film", 2025, "狂野时代 (Resurrection)", "毕赣 (Bi Gan)", "", "",
+   "Humanity has given up dreaming in exchange for long life; one last dreamer hides inside films and relives a hundred years of cinema before he dies.",
+   "人类以不再做梦换取长寿；最后的做梦者藏身电影之中，在死前重历百年光影。",
+   field="screen", id="bi-2025-resurrection", lenses=["chinese"], date="2025-05", wiki="Resurrection (2025 film)", yt="Bi Gan Resurrection official trailer Janus Films|JANUS", commons=False),
+ W("tv", "film", 2026, "Star City", "Ben Nedivi, Matt Wolpert, Ronald D. Moore", "Apple TV", "",
+   "The Soviet side of For All Mankind: an alternate space race seen from the cosmonauts' closed town, its engineers and the KGB officers who listen in on them.",
+   "《为全人类》的苏联一侧：从宇航员的封闭小城、工程师与监听他们的克格勃眼中，看另一种历史里的太空竞赛。",
+   field="screen", lenses=["space"], date="2026-05", wiki="Star City (TV series)", yt="Star City Official Trailer|Apple TV", commons=False),
+ W("tv", "film", 2026, "The Testaments", "Bruce Miller", "Hulu", "",
+   "The sequel to The Handmaid's Tale: a generation of girls raised inside Gilead, and one newcomer from beyond its borders, come of age under its rule.",
+   "《使女的故事》续篇：在基列国内长大的一代女孩，与一名来自境外的新来者，在其统治下成年。",
+   field="screen", also=["utopia"], lenses=["feminist"], date="2026-04", wiki="The Testaments (TV series)", yt="The Testaments Official Trailer|Hulu", commons=False),
+ W("film-now", "film", 2026, "The Dog Stars", "Ridley Scott", "", "",
+   "Colorado, 2035: years after a flu has emptied the world, a pilot who still looks after his neighbours follows a faint radio signal in search of other people.",
+   "2035 年的科罗拉多：流感清空世界多年之后，一位仍愿照应邻人的飞行员循着微弱的无线电信号寻找他人。",
+   field="screen", date="2026-08", wiki="The Dog Stars (film)", yt="The Dog Stars Official Trailer|20th Century Studios", commons=False),
+ W("film-now", "film", 2025, "The Running Man", "Edgar Wright", "", "",
+   "In an America ruled by a television network, a blacklisted worker joins a deadly game show to pay for his daughter's medicine; the second film of Stephen King's 1982 novel.",
+   "在由电视网统治的美国，一名被列入黑名单的工人为给女儿买药而参加致命真人秀；斯蒂芬·金 1982 年小说的第二次改编。",
+   field="screen", also=["utopia"], date="2025-11", wiki="The Running Man (2025 film)", yt="The Running Man Official Trailer 2025|Paramount Pictures", commons=False),
+]
+
+LEADS = [
+ {"title": "Lorraine Wilson, The Salt Oracle (2025)",
+  "why": "On the 2026 Arthur C. Clarke Award shortlist; no publisher page was read, so year, ISBN and premise are not confirmed."},
+ {"title": "Puck, '10 bold AI predictions for 2027' (Dec 2026)",
+  "why": "The page refuses automated requests (403); author and content could not be read."},
+ {"title": "'Realization Levels and Future Prospects of Energy Technologies Depicted in Science Fiction' (doi 10.29056/jdmct.2026.12.08); 'Planetary Islanding in Science Fiction' (doi 10.26840/jki.38.4.25)",
+  "why": "Confirmed on Crossref; no abstract could be read."},
+]

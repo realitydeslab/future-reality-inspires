@@ -16938,8 +16938,10 @@
 "c": "#6abf79"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/e/ef/Photo_Paul_Schoemaker_2020.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/c9364e7b7ebd1022.webp",
+"w": 468,
+"h": 533,
+"c": "#af9d98"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Manuscrit_des_%C5%92uvres_Opportunes_d%E2%80%99H%C3%A9siode.jpg/1280px-Manuscrit_des_%C5%92uvres_Opportunes_d%E2%80%99H%C3%A9siode.jpg": {
 "src": "assets/img/4ef707a917730c32.webp",
@@ -37969,8 +37971,10 @@
 "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/b/bc/Nikolai_Kardashev_1980.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/82edf96517192b9f.webp",
+"w": 800,
+"h": 1166,
+"c": "#4d5344"
 },
 "loc:http://web.archive.org/web/20171027100612im_/http://www.iftf.org/fileadmin/templates/images/IFTF-SocialLinks_FB.png": {
 "failed": true,
@@ -38341,8 +38345,10 @@
 "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/f/fd/Voyage_to_Faremido_%28Frigyes_Karinthy%29%2C_Covers_72437.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/e8df14a7835c1c10.webp",
+"w": 327,
+"h": 500,
+"c": "#7b725f"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/6/62/The_Thing_from_Another_World_promotional_image.jpg": {
 "src": "assets/img/e97203cc965d0cbd.webp",
@@ -38621,8 +38627,10 @@
 "error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
 },
 "loc:https://upload.wikimedia.org/wikipedia/commons/4/4f/Joseph_Paxton_by_Octavius_Oakley%2C_c1850.jpg": {
-"failed": true,
-"error": "HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+"src": "assets/img/d29c3a40b6691dc2.webp",
+"w": 577,
+"h": 754,
+"c": "#cfc0bb"
 },
 "loc:https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/%C5%9A._p._Jan_Bloch_%2855665%29_%28cropped%29.jpg/1280px-%C5%9A._p._Jan_Bloch_%2855665%29_%28cropped%29.jpg": {
 "src": "assets/img/c96cd66b50452079.webp",
@@ -39856,5 +39864,428 @@
 "w": 800,
 "h": 1218,
 "c": "#ca9a72"
+},
+"video:youtube:e4RrOe8IbI8": {
+"url": "https://www.youtube.com/watch?v=e4RrOe8IbI8",
+"ok": true,
+"platform": "youtube",
+"id": "e4RrOe8IbI8",
+"title": "ARCO - Official Trailer - In Select Theaters January 23 / Everywhere January 30",
+"author": "NEON",
+"thumbnail": "https://i.ytimg.com/vi/e4RrOe8IbI8/hqdefault.jpg"
+},
+"video:youtube:ZIJezWgFUEY": {
+"url": "https://www.youtube.com/watch?v=ZIJezWgFUEY",
+"ok": true,
+"platform": "youtube",
+"id": "ZIJezWgFUEY",
+"title": "RESURRECTION -  Official Trailer",
+"author": "JANUS",
+"thumbnail": "https://i.ytimg.com/vi/ZIJezWgFUEY/hqdefault.jpg"
+},
+"video:youtube:V-yAMs307W4": {
+"url": "https://www.youtube.com/watch?v=V-yAMs307W4",
+"ok": true,
+"platform": "youtube",
+"id": "V-yAMs307W4",
+"title": "Star City — Official Trailer | Apple TV",
+"author": "Apple TV",
+"thumbnail": "https://i.ytimg.com/vi/V-yAMs307W4/hqdefault.jpg"
+},
+"video:youtube:KpWyxrPqkeA": {
+"url": "https://www.youtube.com/watch?v=KpWyxrPqkeA",
+"ok": true,
+"platform": "youtube",
+"id": "KpWyxrPqkeA",
+"title": "The Testaments | Trailer | Hulu",
+"author": "Hulu",
+"thumbnail": "https://i.ytimg.com/vi/KpWyxrPqkeA/hqdefault.jpg"
+},
+"video:youtube:-xSxaE1ClEE": {
+"url": "https://www.youtube.com/watch?v=-xSxaE1ClEE",
+"ok": true,
+"platform": "youtube",
+"id": "-xSxaE1ClEE",
+"title": "The Dog Stars | Official Trailer | In Theaters August 28",
+"author": "20th Century Studios",
+"thumbnail": "https://i.ytimg.com/vi/-xSxaE1ClEE/hqdefault.jpg"
+},
+"video:youtube:KD18ddeFuyM": {
+"url": "https://www.youtube.com/watch?v=KD18ddeFuyM",
+"ok": true,
+"platform": "youtube",
+"id": "KD18ddeFuyM",
+"title": "The Running Man | Official Trailer (2025 Movie) - Edgar Wright, Glen Powell",
+"author": "Paramount Pictures",
+"thumbnail": "https://i.ytimg.com/vi/KD18ddeFuyM/hqdefault.jpg"
+},
+"doi:10.1177/19401612261517021": {
+"doi": "10.1177/19401612261517021",
+"ok": true,
+"type": "doi",
+"title": "Mobilizing AI Imaginaries: Class Differences in AI Beliefs and Political Engagement",
+"authors": [
+"Marco Lünich",
+"Frank Marcinkowski"
+],
+"n_authors": 2,
+"year": 2026,
+"venue": "The International Journal of Press/Politics",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.1177/19401612261517021"
+},
+"doi:10.1002/cli2.70084": {
+"doi": "10.1002/cli2.70084",
+"ok": true,
+"type": "doi",
+"title": "Gendered Climate Imaginaries and Adaptation in Northern Ghana: Fear, Faith and Broken Seasons",
+"authors": [
+"Yaw Agyeman Boafo"
+],
+"n_authors": 1,
+"year": 2026,
+"venue": "Climate Resilience and Sustainability",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.1002/cli2.70084"
+},
+"doi:10.1108/jtf-09-2025-0279": {
+"doi": "10.1108/jtf-09-2025-0279",
+"ok": true,
+"type": "doi",
+"title": "Future visions of tourism in the metaverse: sociotechnical imaginaries among tourism students, professionals and academics",
+"authors": [
+"Tayfun Kasapoglu",
+"Buğcan Güvenol",
+"Mehmet Emre Güler"
+],
+"n_authors": 3,
+"year": 2026,
+"venue": "Journal of Tourism Futures",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://creativecommons.org/licences/by/4.0/",
+"is_cc": false,
+"url": "https://doi.org/10.1108/jtf-09-2025-0279"
+},
+"doi:10.1111/bjso.70174": {
+"doi": "10.1111/bjso.70174",
+"ok": true,
+"type": "doi",
+"title": "What we owe the present: The perceived morality of longtermism and helping distant future people",
+"authors": [
+"Kyle Fiore Law",
+"Stylianos Syropoulos",
+"Liane Young",
+"Brendan Bo O'Connor"
+],
+"n_authors": 4,
+"year": 2027,
+"venue": "British Journal of Social Psychology",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.1111/bjso.70174"
+},
+"doi:10.2139/ssrn.7836118": {
+"doi": "10.2139/ssrn.7836118",
+"ok": true,
+"type": "doi",
+"title": "Existential Risk Scenarios from AI: A Systematic Review",
+"authors": [
+"Sven Hugo Save",
+"Peter Slattery",
+"Michael Noetel",
+"Risto Uuk",
+"Martin Veron",
+"David Africa",
+"…"
+],
+"n_authors": 20,
+"year": 2026,
+"venue": "",
+"crossref_type": "posted-content",
+"preprint": true,
+"licence": "https://creativecommons.org/licenses/by/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.2139/ssrn.7836118"
+},
+"doi:10.64898/2026.12.22.26371140": {
+"doi": "10.64898/2026.12.22.26371140",
+"ok": true,
+"type": "doi",
+"title": "Prospective evaluation of outbreak forecasting with large language models during the 2026 Bundibugyo epidemic",
+"authors": [
+"Nina Schmid",
+"Kilian Volmer",
+"Sam Abbott",
+"Sebastian Funk",
+"Jan Hasenauer"
+],
+"n_authors": 5,
+"year": 2026,
+"venue": "medRxiv",
+"crossref_type": "posted-content",
+"preprint": true,
+"licence": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+"is_cc": true,
+"url": "https://doi.org/10.64898/2026.12.22.26371140"
+},
+"doi:10.24043/001c.177116": {
+"doi": "10.24043/001c.177116",
+"ok": true,
+"type": "doi",
+"title": "Fen Folk Futures: A Pedagogy of Relational Imaginaries",
+"authors": [
+"Jay Levontine"
+],
+"n_authors": 1,
+"year": 2026,
+"venue": "Folk, Knowledge, Place",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://creativecommons.org/licenses/by/4.0",
+"is_cc": true,
+"url": "https://doi.org/10.24043/001c.177116"
+},
+"doi:10.57656/sc-2026-0012": {
+"doi": "10.57656/sc-2026-0012",
+"ok": true,
+"type": "doi",
+"title": "“Back then, injections were sold to prevent pets from suffering”: The Post-Animal Dystopia in Agustina Bazterrica’s <i>Tender is the Flesh</i>",
+"authors": [
+"Danijela Petković"
+],
+"n_authors": 1,
+"year": 2026,
+"venue": "Social Communication",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.57656/sc-2026-0012"
+},
+"doi:10.57656/sc-2026-0011": {
+"doi": "10.57656/sc-2026-0011",
+"ok": true,
+"type": "doi",
+"title": "We Are All Mad Here: Exploring Connections Between Dystopia and Madness in Marge Piercy’s <i>Woman on the Edge of Time</i> (1976)",
+"authors": [
+"Martyna Bartusiak"
+],
+"n_authors": 1,
+"year": 2026,
+"venue": "Social Communication",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.57656/sc-2026-0011"
+},
+"doi:10.57656/sc-2026-0019": {
+"doi": "10.57656/sc-2026-0019",
+"ok": true,
+"type": "doi",
+"title": "The Shape of the Catastrophe - Internalized Disaster vs Post-Disaster Utopia in Science Fiction",
+"authors": [
+"Karol Jaroszewski"
+],
+"n_authors": 1,
+"year": 2026,
+"venue": "Social Communication",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.57656/sc-2026-0019"
+},
+"doi:10.47777/cankujhss.1934520": {
+"doi": "10.47777/cankujhss.1934520",
+"ok": true,
+"type": "doi",
+"title": "Writing the Anthropocene: Water, Capital, and Posthuman Relationality in New York 2140",
+"authors": [
+"Erdem Aybay"
+],
+"n_authors": 1,
+"year": 2026,
+"venue": "Cankaya University Journal of Humanities and Social Sciences",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "",
+"is_cc": false,
+"url": "https://doi.org/10.47777/cankujhss.1934520"
+},
+"doi:10.67742/k77d4981": {
+"doi": "10.67742/k77d4981",
+"ok": true,
+"type": "doi",
+"title": "Inconsciente político, forma narrativa y crisis emancipatoria en <i>The Word for World Is Forest</i> (1972), de Ursula K. Le Guin",
+"authors": [
+"Felipe Ignacio Sepúlveda Barrios"
+],
+"n_authors": 1,
+"year": 2026,
+"venue": "Revista de Culturas y Literaturas Comparadas",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "http://creativecommons.org/licenses/by-nc-nd/4.0",
+"is_cc": true,
+"url": "https://doi.org/10.67742/k77d4981"
+},
+"doi:10.14746/strp.2026.51.2.3": {
+"doi": "10.14746/strp.2026.51.2.3",
+"ok": true,
+"type": "doi",
+"title": "Tożsamość ludzkości końca cywilizacji (postapokaliptyczna dystopia Eduarda Wierkina Wyspa Sachalin)",
+"authors": [
+"Aleksandra Zywert"
+],
+"n_authors": 1,
+"year": 2026,
+"venue": "Studia Rossica Posnaniensia",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://creativecommons.org/licenses/by-nc-sa/4.0",
+"is_cc": true,
+"url": "https://doi.org/10.14746/strp.2026.51.2.3"
+},
+"doi:10.23899/afenxy91": {
+"doi": "10.23899/afenxy91",
+"ok": true,
+"type": "doi",
+"title": "Afrofuturismo e economia solidária: primeiras aproximações",
+"authors": [
+"Gustavo Domingos Coelho Botelho",
+"Antônio Flor Maciel da Silva"
+],
+"n_authors": 2,
+"year": 2026,
+"venue": "RELACult - Revista Latino-Americana de Estudos em Cultura e Sociedade",
+"crossref_type": "journal-article",
+"preprint": false,
+"licence": "https://creativecommons.org/licenses/by/4.0",
+"is_cc": true,
+"url": "https://doi.org/10.23899/afenxy91"
+},
+"loc:https://i.ytimg.com/vi/V-yAMs307W4/hqdefault.jpg": {
+"src": "assets/img/b112c4f54b559e39.webp",
+"w": 480,
+"h": 360,
+"c": "#2f261f"
+},
+"loc:https://i.ytimg.com/vi/e4RrOe8IbI8/hqdefault.jpg": {
+"src": "assets/img/7cea80955f5ed330.webp",
+"w": 480,
+"h": 360,
+"c": "#8f908a"
+},
+"loc:https://i.ytimg.com/vi/ZIJezWgFUEY/maxresdefault.jpg": {
+"src": "assets/img/29d50e713d79e2ed.webp",
+"w": 800,
+"h": 450,
+"c": "#84120c"
+},
+"loc:https://i.ytimg.com/vi/KpWyxrPqkeA/maxresdefault.jpg": {
+"src": "assets/img/0e427b83b87c5725.webp",
+"w": 800,
+"h": 450,
+"c": "#31252e"
+},
+"loc:https://i.ytimg.com/vi/V-yAMs307W4/maxresdefault.jpg": {
+"src": "assets/img/46b7f2ec7e2cd7b4.webp",
+"w": 800,
+"h": 450,
+"c": "#3f332a"
+},
+"loc:https://i.ytimg.com/vi/-xSxaE1ClEE/hqdefault.jpg": {
+"src": "assets/img/fb61bd349ff30bce.webp",
+"w": 480,
+"h": 360,
+"c": "#283c3b"
+},
+"loc:https://i.ytimg.com/vi/ZIJezWgFUEY/hqdefault.jpg": {
+"src": "assets/img/bbcc8c73ce3957af.webp",
+"w": 480,
+"h": 360,
+"c": "#630e0a"
+},
+"loc:https://wp.technologyreview.com/wp-content/uploads/2026/12/predictions1b.jpg?resize=1200,600": {
+"src": "assets/img/1cd04579483a4631.webp",
+"w": 800,
+"h": 400,
+"c": "#babce0"
+},
+"loc:https://i.ytimg.com/vi/KD18ddeFuyM/maxresdefault.jpg": {
+"src": "assets/img/ef246cf100237926.webp",
+"w": 800,
+"h": 450,
+"c": "#373531"
+},
+"loc:https://i.ytimg.com/vi/KD18ddeFuyM/hqdefault.jpg": {
+"src": "assets/img/39cc2fa79654b018.webp",
+"w": 480,
+"h": 360,
+"c": "#292825"
+},
+"loc:https://i.ytimg.com/vi/-xSxaE1ClEE/maxresdefault.jpg": {
+"src": "assets/img/9b90aa0eeba156dd.webp",
+"w": 800,
+"h": 450,
+"c": "#34504f"
+},
+"loc:https://i.ytimg.com/vi/KpWyxrPqkeA/hqdefault.jpg": {
+"src": "assets/img/24105a1c4c5b72c6.webp",
+"w": 480,
+"h": 360,
+"c": "#251c23"
+},
+"loc:https://i.ytimg.com/vi/e4RrOe8IbI8/maxresdefault.jpg": {
+"src": "assets/img/f4f688672609ab1c.webp",
+"w": 800,
+"h": 450,
+"c": "#bfc1b8"
+},
+"loc:https://imagedelivery.net/gaLGizR3kCgx5yRLtiRIOw/55fccc6d-73f6-439b-c896-518a9de55800/full?format=webp": {
+"src": "assets/img/fd3d1702982b37ad.webp",
+"w": 768,
+"h": 768,
+"c": "#a29891"
+},
+"loc:https://dam-prod.media.mit.edu/uuid-thumb/640734ca-4521-4eb0-bcc1-1b73aea6fbc7.1400x1400.jpg": {
+"src": "assets/img/a88ea61b2dad71b3.webp",
+"w": 800,
+"h": 800,
+"c": "#3c4348"
+},
+"loc:https://groveatlantic.com/core/wp-content/uploads/2024/11/CircularMotion-HC-PNG-340x509.png": {
+"src": "assets/img/d60576a6b93314f7.webp",
+"w": 340,
+"h": 509,
+"c": "#335161"
+},
+"loc:https://covers.openlibrary.org/b/id/15127252-L.jpg": {
+"src": "assets/img/7a43615049c61030.webp",
+"w": 315,
+"h": 500,
+"c": "#64755c"
+},
+"loc:https://covers.openlibrary.org/b/id/15231876-L.jpg": {
+"src": "assets/img/b0c24185d7ca8588.webp",
+"w": 333,
+"h": 500,
+"c": "#584035"
+},
+"loc:https://www.orionbooks.co.uk/wp-content/uploads/2024/10/hbg-title-where-the-axe-is-buried-3-57.jpg": {
+"src": "assets/img/63cee155904f7f93.webp",
+"w": 800,
+"h": 1229,
+"c": "#a79945"
 }
 }

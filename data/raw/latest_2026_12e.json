@@ -1,0 +1,881 @@
+{
+ "batch": "latest_2026_12e",
+ "works": [
+  {
+   "id": "lunich-2026-mobilizing-ai-imaginaries-class",
+   "title": "Mobilizing AI Imaginaries: Class Differences in AI Beliefs and Political Engagement",
+   "year": 2026,
+   "authors": "Marco Lünich, Frank Marcinkowski",
+   "field": "theory",
+   "sub": "imaginaries",
+   "kind": "paper",
+   "venue": "The International Journal of Press/Politics",
+   "source_url": "",
+   "idea_en": "A survey of 2,647 adults in Germany finds that believing AI is inevitable does not make people politically passive, and that these beliefs differ only slightly by class.",
+   "idea_zh": "对德国 2647 名成年人的调查发现：相信 AI 不可避免，并不会使人在政治上变得消极；这类信念的阶层差异也很有限。",
+   "also": [
+    "ai"
+   ],
+   "lenses": [
+    "ai",
+    "policy"
+   ],
+   "paper": {
+    "doi": "10.1177/19401612261517021",
+    "arxiv": "",
+    "venue": "The International Journal of Press/Politics",
+    "title": "Mobilizing AI Imaginaries: Class Differences in AI Beliefs and Political Engagement",
+    "url": "https://doi.org/10.1177/19401612261517021"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-31",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "boafo-2026-gendered-climate-imaginaries-adaptation",
+   "title": "Gendered Climate Imaginaries and Adaptation in Northern Ghana: Fear, Faith and Broken Seasons",
+   "year": 2026,
+   "authors": "Yaw Agyeman Boafo",
+   "field": "theory",
+   "sub": "imaginaries",
+   "kind": "paper",
+   "venue": "Climate Resilience and Sustainability",
+   "source_url": "",
+   "idea_en": "In seven farming communities, broken seasons shrink women's planning to immediate household needs, while men lose confidence in inherited knowledge; faith gives both emotional ground.",
+   "idea_zh": "在加纳北部七个社区，紊乱的季节使女性的规划收缩到眼前的家计，使男性对祖传知识失去信心；信仰则为人们提供情感支撑。",
+   "also": [
+    "planetary"
+   ],
+   "lenses": [
+    "feminist",
+    "ecology",
+    "decolonial"
+   ],
+   "paper": {
+    "doi": "10.1002/cli2.70084",
+    "arxiv": "",
+    "venue": "Climate Resilience and Sustainability",
+    "title": "Gendered Climate Imaginaries and Adaptation in Northern Ghana: Fear, Faith and Broken Seasons",
+    "url": "https://doi.org/10.1002/cli2.70084"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-31",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "kasapoglu-2026-future-visions-tourism-metaverse",
+   "title": "Future visions of tourism in the metaverse: sociotechnical imaginaries among tourism students, professionals and academics",
+   "year": 2026,
+   "authors": "Tayfun Kasapoglu, Buğcan Güvenol, Mehmet Emre Güler",
+   "field": "theory",
+   "sub": "imaginaries",
+   "kind": "paper",
+   "venue": "Journal of Tourism Futures",
+   "source_url": "",
+   "idea_en": "Asks tourism people to finish stories about the metaverse: they imagine reaching impossible places, and also hype, lost authenticity and senses that cannot be copied.",
+   "idea_zh": "请旅游业者、学生与学者续写关于元宇宙的故事：他们想象抵达难以到达之地，也看到炒作、本真性的丧失与无法复制的感官。",
+   "also": [
+    "methods"
+   ],
+   "lenses": [
+    "business"
+   ],
+   "paper": {
+    "doi": "10.1108/jtf-09-2025-0279",
+    "arxiv": "",
+    "venue": "Journal of Tourism Futures",
+    "title": "Future visions of tourism in the metaverse: sociotechnical imaginaries among tourism students, professionals and academics",
+    "url": "https://doi.org/10.1108/jtf-09-2025-0279"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-31",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "law-2026-what-we-owe-present",
+   "title": "What we owe the present: The perceived morality of longtermism and helping distant future people",
+   "year": 2026,
+   "authors": "Kyle Fiore Law, Stylianos Syropoulos, Liane Young, Brendan Bo O'Connor",
+   "field": "planetary",
+   "sub": "ethics",
+   "kind": "paper",
+   "venue": "British Journal of Social Psychology",
+   "source_url": "",
+   "idea_en": "Four US samples (2,306 people) judge altruists who favour far-future people over closer generations as less moral, so longtermism runs against common moral intuition.",
+   "idea_zh": "四组美国样本（2306 人）认为，为遥远未来的人而舍弃较近世代的利他者更不道德：长期主义与普通人的道德直觉相抵触。",
+   "paper": {
+    "doi": "10.1111/bjso.70174",
+    "arxiv": "",
+    "venue": "British Journal of Social Psychology",
+    "title": "What we owe the present: The perceived morality of longtermism and helping distant future people",
+    "url": "https://doi.org/10.1111/bjso.70174"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-31",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "save-2026-existential-risk-scenarios-from",
+   "title": "Existential Risk Scenarios from AI: A Systematic Review",
+   "year": 2026,
+   "authors": "Sven Hugo Save, Peter Slattery, Michael Noetel, et al.",
+   "field": "planetary",
+   "sub": "xrisk",
+   "kind": "paper",
+   "venue": "SSRN",
+   "source_url": "",
+   "idea_en": "Screens 3,184 documents, finds 95 scenarios of AI existential risk and sorts them into eight families, from coordinated takeover to a gradual handover no one can reverse.",
+   "idea_zh": "筛查 3184 份文献，找出 95 个 AI 生存风险情景，并归为八类：从协同夺权，到无法撤回的逐步移交。",
+   "also": [
+    "ai"
+   ],
+   "lenses": [
+    "ai",
+    "policy"
+   ],
+   "paper": {
+    "doi": "10.2139/ssrn.7836118",
+    "arxiv": "",
+    "venue": "SSRN",
+    "title": "Existential Risk Scenarios from AI: A Systematic Review",
+    "url": "https://doi.org/10.2139/ssrn.7836118"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-31",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "schmid-2026-prospective-evaluation-outbreak-forecasting",
+   "title": "Prospective evaluation of outbreak forecasting with large language models during the 2026 Bundibugyo epidemic",
+   "year": 2026,
+   "authors": "Nina Schmid, Kilian Volmer, Sam Abbott, Sebastian Funk, Jan Hasenauer",
+   "field": "methods",
+   "sub": "forecasting",
+   "kind": "paper",
+   "venue": "medRxiv",
+   "source_url": "",
+   "idea_en": "Tests AI agents as forecasters while an outbreak is under way: official situation reports help them, but simply assuming no change remains hard to beat.",
+   "idea_zh": "在疫情进行之中检验 AI 智能体的预测能力：官方疫情通报对它们有帮助，但“假定不变”的简单基线仍然很难超越。",
+   "also": [
+    "ai"
+   ],
+   "lenses": [
+    "ai",
+    "policy"
+   ],
+   "paper": {
+    "doi": "10.64898/2026.12.22.26371140",
+    "arxiv": "",
+    "venue": "medRxiv",
+    "title": "Prospective evaluation of outbreak forecasting with large language models during the 2026 Bundibugyo epidemic",
+    "url": "https://doi.org/10.64898/2026.12.22.26371140"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-31",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "bleecker-2026-tomorrows-news-today-calgary",
+   "title": "Tomorrow’s News Today: Calgary's Newspaper from a Near Future",
+   "year": 2026,
+   "authors": "Julian Bleecker (Near Future Laboratory)",
+   "field": "designfiction",
+   "sub": "artefacts",
+   "kind": "artefact",
+   "venue": "Calgary Futures Forum",
+   "source_url": "https://nearfuturelaboratory.com/projects/2026/10/tomorrows-news-today/",
+   "idea_en": "A sixteen-page newspaper left on workshop tables: a food truck owns itself, a pendant testifies in court, and towns make their streets harder for robots to read.",
+   "idea_zh": "放在工作坊桌上的十六版报纸：餐车拥有自己，吊坠出庭作证，一些小镇让街道更难被机器人识别。",
+   "also": [
+    "experiential"
+   ],
+   "lenses": [
+    "ai",
+    "city"
+   ],
+   "status": "other",
+   "date": "2026-11",
+   "images": [
+    {
+     "url": "https://imagedelivery.net/gaLGizR3kCgx5yRLtiRIOw/55fccc6d-73f6-439b-c896-518a9de55800/full?format=webp",
+     "kind": "og",
+     "credit": "© Near Future Laboratory",
+     "licence": "© Near Future Laboratory, from the project page",
+     "source": "https://nearfuturelaboratory.com/projects/2026/10/tomorrows-news-today/"
+    }
+   ],
+   "verified": "page 2026-12-31"
+  },
+  {
+   "id": "levontine-2026-fen-folk-futures-pedagogy",
+   "title": "Fen Folk Futures: A Pedagogy of Relational Imaginaries",
+   "year": 2026,
+   "authors": "Jay Levontine",
+   "field": "experiential",
+   "sub": "enactment",
+   "kind": "paper",
+   "venue": "Folk, Knowledge, Place 3(2)",
+   "source_url": "",
+   "idea_en": "In a three-day residency in the Fens of East Anglia, activists, artists and residents forage, make craft and imagine hopeful local futures under climate change.",
+   "idea_zh": "在英国东安格利亚沼泽地的三天驻留中，行动者、艺术家与居民一起采集、做手工，想象气候变化下仍有希望的地方未来。",
+   "also": [
+    "planetary"
+   ],
+   "lenses": [
+    "ecology"
+   ],
+   "paper": {
+    "doi": "10.24043/001c.177116",
+    "arxiv": "",
+    "venue": "Folk, Knowledge, Place 3(2)",
+    "title": "Fen Folk Futures: A Pedagogy of Relational Imaginaries",
+    "url": "https://doi.org/10.24043/001c.177116"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-31",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "mit-media-lab-2026-12-predictions-ai-2027",
+   "title": "12 Predictions for AI 2027",
+   "year": 2026,
+   "authors": "Cyborg Psychology Group & Advancing Humans with AI (MIT Media Lab)",
+   "field": "ai",
+   "sub": "forecasting",
+   "kind": "essay",
+   "venue": "MIT Media Lab",
+   "source_url": "https://www.media.mit.edu/projects/ai2027-prediction/overview/",
+   "idea_en": "Twelve deliberately strange predictions, from AI mob bosses and chatbot cults to worlds that always agree with you, offered as prompts for caution and not as validated forecasts.",
+   "idea_zh": "十二个有意怪诞的预测：AI 黑帮头目、崇拜聊天机器人的教团、永远附和你的世界；它们意在提醒审慎，并非经过验证的预报。",
+   "also": [
+    "designfiction"
+   ],
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "images": [
+    {
+     "url": "https://dam-prod.media.mit.edu/uuid-thumb/640734ca-4521-4eb0-bcc1-1b73aea6fbc7.1400x1400.jpg",
+     "kind": "og",
+     "credit": "© MIT Media Lab",
+     "licence": "© MIT Media Lab, from the project page",
+     "source": "https://www.media.mit.edu/projects/ai2027-prediction/overview/"
+    }
+   ],
+   "verified": "page 2026-12-31"
+  },
+  {
+   "id": "katwala-2026-landmark-report-forecast-ai",
+   "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+   "year": 2026,
+   "authors": "Amit Katwala",
+   "field": "ai",
+   "sub": "forecasting",
+   "kind": "essay",
+   "venue": "MIT Technology Review",
+   "source_url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track",
+   "idea_en": "Holds the AI 2027 scenario against what happened: its technical forecasts are broadly on track, its social, economic and regulatory ones much less so.",
+   "idea_zh": "拿 AI 2027 情景与现实对照：技术方面的预测大体应验，社会、经济与监管方面的预测则差得多。",
+   "also": [
+    "methods"
+   ],
+   "lenses": [
+    "ai"
+   ],
+   "status": "other",
+   "date": "2026-12",
+   "images": [
+    {
+     "url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/predictions1b.jpg?resize=1200,600",
+     "kind": "og",
+     "credit": "© MIT Technology Review",
+     "licence": "© MIT Technology Review, from the project page",
+     "source": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track"
+    }
+   ],
+   "verified": "page 2026-12-31"
+  },
+  {
+   "id": "petkovic-2026-back-then-injections-were",
+   "title": "“Back then, injections were sold to prevent pets from suffering”: The Post-Animal Dystopia in Agustina Bazterrica’s Tender is the Flesh",
+   "year": 2026,
+   "authors": "Danijela Petković",
+   "field": "utopia",
+   "sub": "critical",
+   "kind": "paper",
+   "venue": "Social Communication",
+   "source_url": "",
+   "idea_en": "Reads Bazterrica's near future of farmed humans through its hero's memories: our own treatment of animals appears there as the history that made the horror possible.",
+   "idea_zh": "从主人公的回忆切入巴斯特里卡笔下养殖人类的近未来：我们今天对待动物的方式，在书中成了催生恐怖的历史。",
+   "also": [
+    "sfstudies"
+   ],
+   "lenses": [
+    "ecology"
+   ],
+   "paper": {
+    "doi": "10.57656/sc-2026-0012",
+    "arxiv": "",
+    "venue": "Social Communication",
+    "title": "“Back then, injections were sold to prevent pets from suffering”: The Post-Animal Dystopia in Agustina Bazterrica’s Tender is the Flesh",
+    "url": "https://doi.org/10.57656/sc-2026-0012"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-31",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "bartusiak-2026-we-are-all-mad",
+   "title": "We Are All Mad Here: Exploring Connections Between Dystopia and Madness in Marge Piercy’s Woman on the Edge of Time (1976)",
+   "year": 2026,
+   "authors": "Martyna Bartusiak",
+   "field": "utopia",
+   "sub": "critical",
+   "kind": "paper",
+   "venue": "Social Communication",
+   "source_url": "",
+   "idea_en": "Links feminist dystopia with the diagnosis of women as mad: Piercy sets a dystopian present beside a utopian future to show how narrowly sanity and femininity are defined.",
+   "idea_zh": "把女性主义反乌托邦与“疯女人”的诊断联系起来：皮尔西让反乌托邦的当下与乌托邦的未来并置，显出理智与女性气质的定义何其狭窄。",
+   "also": [
+    "sfstudies"
+   ],
+   "lenses": [
+    "feminist"
+   ],
+   "paper": {
+    "doi": "10.57656/sc-2026-0011",
+    "arxiv": "",
+    "venue": "Social Communication",
+    "title": "We Are All Mad Here: Exploring Connections Between Dystopia and Madness in Marge Piercy’s Woman on the Edge of Time (1976)",
+    "url": "https://doi.org/10.57656/sc-2026-0011"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-31",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "jaroszewski-2026-shape-catastrophe-internalized-disaster",
+   "title": "The Shape of the Catastrophe - Internalized Disaster vs Post-Disaster Utopia in Science Fiction",
+   "year": 2026,
+   "authors": "Karol Jaroszewski",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "paper",
+   "venue": "Social Communication",
+   "source_url": "",
+   "idea_en": "Follows catastrophe from the deluge myth to Mary Shelley, J. G. Ballard and Kim Stanley Robinson, as it moves from divine punishment into the unconscious.",
+   "idea_zh": "从洪水神话到玛丽·雪莱、J. G. 巴拉德与金·斯坦利·罗宾逊，追踪灾难如何由神的惩罚转入人的无意识。",
+   "also": [
+    "utopia"
+   ],
+   "lenses": [
+    "ecology"
+   ],
+   "paper": {
+    "doi": "10.57656/sc-2026-0019",
+    "arxiv": "",
+    "venue": "Social Communication",
+    "title": "The Shape of the Catastrophe - Internalized Disaster vs Post-Disaster Utopia in Science Fiction",
+    "url": "https://doi.org/10.57656/sc-2026-0019"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-31",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "aybay-2026-writing-anthropocene-water-capital",
+   "title": "Writing the Anthropocene: Water, Capital, and Posthuman Relationality in New York 2140",
+   "year": 2026,
+   "authors": "Erdem Aybay",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "paper",
+   "venue": "Cankaya University Journal of Humanities and Social Sciences",
+   "source_url": "",
+   "idea_en": "Treats the water that floods Robinson's New York as a character with agency, one that exposes finance capitalism and makes slow climate violence visible.",
+   "idea_zh": "把淹没罗宾逊笔下纽约的水读作有能动性的角色：它揭露金融资本主义，也让缓慢的气候暴力变得可见。",
+   "also": [
+    "planetary"
+   ],
+   "lenses": [
+    "ecology",
+    "city"
+   ],
+   "paper": {
+    "doi": "10.47777/cankujhss.1934520",
+    "arxiv": "",
+    "venue": "Cankaya University Journal of Humanities and Social Sciences",
+    "title": "Writing the Anthropocene: Water, Capital, and Posthuman Relationality in New York 2140",
+    "url": "https://doi.org/10.47777/cankujhss.1934520"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-31",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "sepulveda-2026-inconsciente-politico-le-guin",
+   "title": "Inconsciente político, forma narrativa y crisis emancipatoria en The Word for World Is Forest (1972), de Ursula K. Le Guin",
+   "year": 2026,
+   "authors": "Felipe Ignacio Sepúlveda Barrios",
+   "field": "sfstudies",
+   "sub": "critical",
+   "kind": "paper",
+   "venue": "Revista de Culturas y Literaturas Comparadas",
+   "source_url": "",
+   "idea_en": "A Jamesonian reading of Le Guin's novel: its three clashing viewpoints carry the exhausted hopes of emancipation of the 1960s and 1970s, and it offers no synthesis.",
+   "idea_zh": "以詹姆逊的“政治无意识”解读勒古恩的《世界的词语是森林》：三个冲突的视角承载着六七十年代耗尽的解放希望，而小说并不给出综合。",
+   "lenses": [
+    "decolonial"
+   ],
+   "paper": {
+    "doi": "10.67742/k77d4981",
+    "arxiv": "",
+    "venue": "Revista de Culturas y Literaturas Comparadas",
+    "title": "Inconsciente político, forma narrativa y crisis emancipatoria en The Word for World Is Forest (1972), de Ursula K. Le Guin",
+    "url": "https://doi.org/10.67742/k77d4981"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-31",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "zywert-2026-tozsamosc-ludzkosci-konca-cywilizacji",
+   "title": "Tożsamość ludzkości końca cywilizacji (postapokaliptyczna dystopia Eduarda Wierkina Wyspa Sachalin)",
+   "year": 2026,
+   "authors": "Aleksandra Zywert",
+   "field": "sfstudies",
+   "sub": "global",
+   "kind": "paper",
+   "venue": "Studia Rossica Posnaniensia 51(2)",
+   "source_url": "",
+   "idea_en": "On Eduard Verkin's Sakhalin Island, where a futurologist crosses a ruined island to judge humanity's chances: after collapse, national identity stops being a source of strength.",
+   "idea_zh": "论爱德华·韦尔金的《萨哈林岛》：一位未来学家穿越废墟之岛，评估人类的存续机会；文明崩塌之后，民族身份不再是力量的来源。",
+   "also": [
+    "utopia"
+   ],
+   "paper": {
+    "doi": "10.14746/strp.2026.51.2.3",
+    "arxiv": "",
+    "venue": "Studia Rossica Posnaniensia 51(2)",
+    "title": "Tożsamość ludzkości końca cywilizacji (postapokaliptyczna dystopia Eduarda Wierkina Wyspa Sachalin)",
+    "url": "https://doi.org/10.14746/strp.2026.51.2.3"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-31",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "botelho-2026-afrofuturismo-e-economia-solidaria",
+   "title": "Afrofuturismo e economia solidária: primeiras aproximações",
+   "year": 2026,
+   "authors": "Gustavo Domingos Coelho Botelho, Antônio Flor Maciel da Silva",
+   "field": "futurisms",
+   "sub": "afro",
+   "kind": "paper",
+   "venue": "RELACult",
+   "source_url": "",
+   "idea_en": "Argues for a Brazilian Afrofuturism built on cooperation, from quilombos to terreiro communities, in place of a cyber aesthetic that sells ancestral tradition as a commodity.",
+   "idea_zh": "主张建立在合作之上的巴西非洲未来主义，扎根于逃奴堡与 terreiro 社区，而非把祖先传统当商品出售的赛博美学。",
+   "lenses": [
+    "black",
+    "decolonial"
+   ],
+   "paper": {
+    "doi": "10.23899/afenxy91",
+    "arxiv": "",
+    "venue": "RELACult",
+    "title": "Afrofuturismo e economia solidária: primeiras aproximações",
+    "url": "https://doi.org/10.23899/afenxy91"
+   },
+   "status": "peer-reviewed",
+   "date": "2026-12",
+   "images": [],
+   "verified": "curator 2026-12-31",
+   "_check": {
+    "page_title": null,
+    "ol": null,
+    "wiki": null
+   }
+  },
+  {
+   "id": "mcewan-2025-what-we-can-know",
+   "title": "What We Can Know",
+   "year": 2025,
+   "authors": "Ian McEwan",
+   "field": "sflit",
+   "sub": "climate",
+   "kind": "fiction",
+   "venue": "Jonathan Cape",
+   "source_url": "https://openlibrary.org/works/OL44084313W",
+   "idea_en": "In 2119, in a Britain half drowned by rising seas, a scholar hunts for a poem read aloud once in 2014 and looks back at our time as “the Derangement”.",
+   "idea_zh": "2119 年，不列颠半没于海水之中，一位学者寻找 2014 年只被朗读过一次的诗，并把我们的时代称为“大错乱”。",
+   "also": [
+    "planetary"
+   ],
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "date": "2025-09",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/15127252-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of What We Can Know (2025)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL44084313W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-31"
+  },
+  {
+   "id": "okorafor-2025-death-author",
+   "title": "Death of the Author",
+   "year": 2025,
+   "authors": "Nnedi Okorafor",
+   "field": "sflit",
+   "sub": "contemporary",
+   "kind": "fiction",
+   "venue": "William Morrow",
+   "source_url": "https://openlibrary.org/works/OL42398368W",
+   "idea_en": "A disabled Nigerian American writer finds fame with Rusted Robots, a novel of machines after humanity, and tries robotic legs; winner of the 2026 Locus Award for SF novel.",
+   "idea_zh": "一位残障的尼日利亚裔美国作家凭描写人类之后机器世界的《Rusted Robots》成名，并试用机械外骨骼；获 2026 年轨迹奖最佳科幻长篇。",
+   "also": [
+    "futurisms",
+    "ai"
+   ],
+   "lenses": [
+    "black",
+    "ai"
+   ],
+   "status": "other",
+   "date": "2025-01",
+   "images": [
+    {
+     "url": "https://covers.openlibrary.org/b/id/15231876-L.jpg",
+     "kind": "cover",
+     "credit": "Cover of Death of the Author (2025)",
+     "licence": "© the publisher; cover via Open Library",
+     "source": "https://openlibrary.org/works/OL42398368W"
+    }
+   ],
+   "verified": "openlibrary, wikipedia 2026-12-31"
+  },
+  {
+   "id": "nayler-2025-where-axe-is-buried",
+   "title": "Where the Axe Is Buried",
+   "year": 2025,
+   "authors": "Ray Nayler",
+   "field": "utopia",
+   "sub": "dystopias",
+   "kind": "fiction",
+   "venue": "MCD / Farrar, Straus and Giroux",
+   "source_url": "https://openlibrary.org/works/OL42403357W",
+   "idea_en": "Europe is governed by AIs and the Federation by one long-lived president; a scientist who can slip past surveillance becomes the centre of the struggle over both.",
+   "idea_zh": "欧洲由人工智能治理，“联邦”则由一位长久在位的总统统治；一名能躲过监控的科学家成了两边角力的中心。",
+   "also": [
+    "sflit",
+    "ai"
+   ],
+   "lenses": [
+    "ai",
+    "policy"
+   ],
+   "status": "other",
+   "isbn": "9780374615369",
+   "date": "2025-04",
+   "images": [
+    {
+     "url": "https://www.orionbooks.co.uk/wp-content/uploads/2024/10/hbg-title-where-the-axe-is-buried-3-57.jpg",
+     "kind": "cover",
+     "credit": "© Orion Publishing Group",
+     "licence": "© Orion Publishing Group, from the publisher page",
+     "source": "https://www.orionbooks.co.uk/titles/ray-nayler/where-the-axe-is-buried/9781399627917"
+    }
+   ],
+   "verified": "openlibrary 2026-12-31"
+  },
+  {
+   "id": "foster-2025-circular-motion",
+   "title": "Circular Motion",
+   "year": 2025,
+   "authors": "Alex Foster",
+   "field": "sflit",
+   "sub": "climate",
+   "kind": "fiction",
+   "venue": "Grove Press",
+   "source_url": "https://groveatlantic.com/book/circular-motion/",
+   "idea_en": "Aircraft that circle the globe put every city an hour away, and the Earth begins to spin faster, its days shrinking: a fable of climate denial.",
+   "idea_zh": "环绕地球的巨型航空器让各大城市近在一小时之内，地球却开始越转越快，白昼不断缩短：一则关于气候否认的寓言。",
+   "also": [
+    "planetary"
+   ],
+   "lenses": [
+    "ecology",
+    "business"
+   ],
+   "status": "other",
+   "isbn": "9780802164483",
+   "date": "2025-05",
+   "images": [
+    {
+     "url": "https://groveatlantic.com/core/wp-content/uploads/2024/11/CircularMotion-HC-PNG-340x509.png",
+     "kind": "cover",
+     "credit": "© Grove Atlantic",
+     "licence": "© Grove Atlantic, from the publisher page",
+     "source": "https://groveatlantic.com/book/circular-motion/"
+    }
+   ],
+   "verified": "page 2026-12-31"
+  },
+  {
+   "id": "bienvenu-2025-arco",
+   "title": "Arco",
+   "year": 2025,
+   "authors": "Ugo Bienvenu",
+   "field": "screen",
+   "sub": "anime",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Arco_(film)",
+   "idea_en": "A boy from 2932, when people live above the clouds, falls by rainbow into 2075, where robots raise the children and glass bubbles keep out fires and storms.",
+   "idea_zh": "来自 2932 年云端世界的男孩乘彩虹坠入 2075 年：那里由机器人照看孩子，透明罩抵挡山火与风暴。",
+   "also": [
+    "planetary"
+   ],
+   "lenses": [
+    "ecology"
+   ],
+   "status": "other",
+   "date": "2025-05",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=e4RrOe8IbI8",
+    "credit": "NEON"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-31"
+  },
+  {
+   "id": "bi-2025-resurrection",
+   "title": "狂野时代 (Resurrection)",
+   "year": 2025,
+   "authors": "毕赣 (Bi Gan)",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/Resurrection_(2025_film)",
+   "idea_en": "Humanity has given up dreaming in exchange for long life; one last dreamer hides inside films and relives a hundred years of cinema before he dies.",
+   "idea_zh": "人类以不再做梦换取长寿；最后的做梦者藏身电影之中，在死前重历百年光影。",
+   "lenses": [
+    "chinese"
+   ],
+   "status": "other",
+   "date": "2025-05",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=ZIJezWgFUEY",
+    "credit": "JANUS"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-31"
+  },
+  {
+   "id": "nedivi-2026-star-city",
+   "title": "Star City",
+   "year": 2026,
+   "authors": "Ben Nedivi, Matt Wolpert, Ronald D. Moore",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Apple TV",
+   "source_url": "https://en.wikipedia.org/wiki/Star_City_(TV_series)",
+   "idea_en": "The Soviet side of For All Mankind: an alternate space race seen from the cosmonauts' closed town, its engineers and the KGB officers who listen in on them.",
+   "idea_zh": "《为全人类》的苏联一侧：从宇航员的封闭小城、工程师与监听他们的克格勃眼中，看另一种历史里的太空竞赛。",
+   "lenses": [
+    "space"
+   ],
+   "status": "other",
+   "date": "2026-05",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=V-yAMs307W4",
+    "credit": "Apple TV and Sony Pictures Television"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-31"
+  },
+  {
+   "id": "miller-2026-testaments",
+   "title": "The Testaments",
+   "year": 2026,
+   "authors": "Bruce Miller",
+   "field": "screen",
+   "sub": "tv",
+   "kind": "film",
+   "venue": "Hulu",
+   "source_url": "https://en.wikipedia.org/wiki/The_Testaments_(TV_series)",
+   "idea_en": "The sequel to The Handmaid's Tale: a generation of girls raised inside Gilead, and one newcomer from beyond its borders, come of age under its rule.",
+   "idea_zh": "《使女的故事》续篇：在基列国内长大的一代女孩，与一名来自境外的新来者，在其统治下成年。",
+   "also": [
+    "utopia"
+   ],
+   "lenses": [
+    "feminist"
+   ],
+   "status": "other",
+   "date": "2026-04",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=KpWyxrPqkeA",
+    "credit": "Hulu"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-31"
+  },
+  {
+   "id": "scott-2026-dog-stars",
+   "title": "The Dog Stars",
+   "year": 2026,
+   "authors": "Ridley Scott",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/The_Dog_Stars_(film)",
+   "idea_en": "Colorado, 2035: years after a flu has emptied the world, a pilot who still looks after his neighbours follows a faint radio signal in search of other people.",
+   "idea_zh": "2035 年的科罗拉多：流感清空世界多年之后，一位仍愿照应邻人的飞行员循着微弱的无线电信号寻找他人。",
+   "status": "other",
+   "date": "2026-08",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=-xSxaE1ClEE",
+    "credit": "20th Century Studios"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-31"
+  },
+  {
+   "id": "wright-2025-running-man",
+   "title": "The Running Man",
+   "year": 2025,
+   "authors": "Edgar Wright",
+   "field": "screen",
+   "sub": "film-now",
+   "kind": "film",
+   "venue": "",
+   "source_url": "https://en.wikipedia.org/wiki/The_Running_Man_(2025_film)",
+   "idea_en": "In an America ruled by a television network, a blacklisted worker joins a deadly game show to pay for his daughter's medicine; the second film of Stephen King's 1982 novel.",
+   "idea_zh": "在由电视网统治的美国，一名被列入黑名单的工人为给女儿买药而参加致命真人秀；斯蒂芬·金 1982 年小说的第二次改编。",
+   "also": [
+    "utopia"
+   ],
+   "status": "other",
+   "date": "2025-11",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=KD18ddeFuyM",
+    "credit": "Paramount Pictures"
+   },
+   "images": [],
+   "verified": "wikipedia 2026-12-31"
+  }
+ ],
+ "people": [],
+ "events": [],
+ "concepts": [],
+ "distinctions": [],
+ "models": [],
+ "methods": [],
+ "qualities": [],
+ "meta": {},
+ "leads": [
+  {
+   "title": "Lorraine Wilson, The Salt Oracle (2025)",
+   "why": "On the 2026 Arthur C. Clarke Award shortlist; no publisher page was read, so year, ISBN and premise are not confirmed."
+  },
+  {
+   "title": "Puck, '10 bold AI predictions for 2027' (Dec 2026)",
+   "why": "The page refuses automated requests (403); author and content could not be read."
+  },
+  {
+   "title": "'Realization Levels and Future Prospects of Energy Technologies Depicted in Science Fiction' (doi 10.29056/jdmct.2026.12.08); 'Planetary Islanding in Science Fiction' (doi 10.26840/jki.38.4.25)",
+   "why": "Confirmed on Crossref; no abstract could be read."
+  }
+ ],
+ "dropped": []
+}
